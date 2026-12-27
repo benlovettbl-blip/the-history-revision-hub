@@ -459,6 +459,7 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   igcse_edexcel_ww1: 'female_historian',
 
   // KS3 & KS2 Units
+  pre_1066_britain: 'female_historian',
   medieval_england: 'female_historian',
   monarchy_religion_power: 'male_historian',
   first_british_empire: 'female_historian',

@@ -1,0 +1,156 @@
+{
+  "unitId": "pre_1066_britain",
+  "voiceKey": "female_historian",
+  "blocks": {
+    "l4_vikings_cnut_dark_ages_myth_b1": {
+      "hash": "a2cdcb0a2f0db157",
+      "bytes": 163917,
+      "words": 82,
+      "updatedAt": "2026-12-27T14:37:06.966Z"
+    },
+    "l4_vikings_cnut_dark_ages_myth_b2": {
+      "hash": "b54bc4e917c05f40",
+      "bytes": 190413,
+      "words": 88,
+      "updatedAt": "2026-12-27T15:50:00.574Z"
+    },
+    "l4_vikings_cnut_dark_ages_myth_b3": {
+      "hash": "bac9d640a5083553",
+      "bytes": 180621,
+      "words": 91,
+      "updatedAt": "2026-12-27T15:50:01.035Z"
+    },
+    "l4_vikings_cnut_dark_ages_myth_b4": {
+      "hash": "1c9d33058eda0d36",
+      "bytes": 180237,
+      "words": 82,
+      "updatedAt": "2026-12-27T14:37:09.497Z"
+    },
+    "l4_vikings_cnut_dark_ages_myth_b5": {
+      "hash": "47ee9d570ccd33c7",
+      "bytes": 183597,
+      "words": 88,
+      "updatedAt": "2026-12-27T15:50:01.486Z"
+    },
+    "l5_emma_godwin_prize_1066_b1": {
+      "hash": "960eefe8d7a237a9",
+      "bytes": 183885,
+      "words": 95,
+      "updatedAt": "2026-12-27T14:37:12.260Z"
+    },
+    "l5_emma_godwin_prize_1066_b2": {
+      "hash": "d13322885bf1bb4b",
+      "bytes": 176877,
+      "words": 87,
+      "updatedAt": "2026-12-27T14:37:13.753Z"
+    },
+    "l5_emma_godwin_prize_1066_b3": {
+      "hash": "604ebc1014cac620",
+      "bytes": 152685,
+      "words": 80,
+      "updatedAt": "2026-12-27T14:37:14.634Z"
+    },
+    "l5_emma_godwin_prize_1066_b4": {
+      "hash": "9d7009036ce0f40b",
+      "bytes": 139245,
+      "words": 73,
+      "updatedAt": "2026-12-27T14:37:15.655Z"
+    },
+    "l5_emma_godwin_prize_1066_b5": {
+      "hash": "8102e86a10b1d91f",
+      "bytes": 193005,
+      "words": 88,
+      "updatedAt": "2026-12-27T15:50:01.949Z"
+    },
+    "l1_iron_age_roman_voices_b1": {
+      "hash": "47748bd86311e39d",
+      "bytes": 191757,
+      "words": 90,
+      "updatedAt": "2026-12-27T14:37:21.264Z"
+    },
+    "l1_iron_age_roman_voices_b2": {
+      "hash": "c20f3c1707f6d686",
+      "bytes": 204813,
+      "words": 101,
+      "updatedAt": "2026-12-27T15:49:59.683Z"
+    },
+    "l1_iron_age_roman_voices_b3": {
+      "hash": "b0508e97e95ad3d0",
+      "bytes": 162765,
+      "words": 86,
+      "updatedAt": "2026-12-27T15:50:00.115Z"
+    },
+    "l1_iron_age_roman_voices_b4": {
+      "hash": "0cd5b26a7808941e",
+      "bytes": 176685,
+      "words": 81,
+      "updatedAt": "2026-12-27T14:37:22.838Z"
+    },
+    "l1_iron_age_roman_voices_b5": {
+      "hash": "ca804d09faf756ab",
+      "bytes": 185997,
+      "words": 89,
+      "updatedAt": "2026-12-27T14:37:23.376Z"
+    },
+    "l2_kingdoms_faith_global_links_b1": {
+      "hash": "c76e9aaec6d56879",
+      "bytes": 193005,
+      "words": 85,
+      "updatedAt": "2026-12-27T14:37:23.875Z"
+    },
+    "l2_kingdoms_faith_global_links_b2": {
+      "hash": "893eccc93a9c33d7",
+      "bytes": 176877,
+      "words": 88,
+      "updatedAt": "2026-12-27T14:37:24.402Z"
+    },
+    "l2_kingdoms_faith_global_links_b3": {
+      "hash": "aeec5bd4260ca981",
+      "bytes": 166413,
+      "words": 82,
+      "updatedAt": "2026-12-27T14:37:24.818Z"
+    },
+    "l2_kingdoms_faith_global_links_b4": {
+      "hash": "7b45c0033a441fdc",
+      "bytes": 172653,
+      "words": 89,
+      "updatedAt": "2026-12-27T14:37:25.270Z"
+    },
+    "l2_kingdoms_faith_global_links_b5": {
+      "hash": "2f768385efb3e9b8",
+      "bytes": 210093,
+      "words": 94,
+      "updatedAt": "2026-12-27T14:37:25.819Z"
+    },
+    "l3_alfred_aethelflaed_england_b1": {
+      "hash": "721ac2f38628f25b",
+      "bytes": 179853,
+      "words": 86,
+      "updatedAt": "2026-12-27T14:37:26.271Z"
+    },
+    "l3_alfred_aethelflaed_england_b2": {
+      "hash": "d64c1bcd61c6eec7",
+      "bytes": 171693,
+      "words": 92,
+      "updatedAt": "2026-12-27T14:37:26.830Z"
+    },
+    "l3_alfred_aethelflaed_england_b3": {
+      "hash": "2e159d5b703f5631",
+      "bytes": 174957,
+      "words": 91,
+      "updatedAt": "2026-12-27T14:37:27.289Z"
+    },
+    "l3_alfred_aethelflaed_england_b4": {
+      "hash": "c2dd6131a15e5a9a",
+      "bytes": 186477,
+      "words": 83,
+      "updatedAt": "2026-12-27T14:37:27.745Z"
+    },
+    "l3_alfred_aethelflaed_england_b5": {
+      "hash": "9db73713918e5ee3",
+      "bytes": 196269,
+      "words": 88,
+      "updatedAt": "2026-12-27T14:37:28.188Z"
+    }
+  }
+}

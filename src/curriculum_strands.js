@@ -81,6 +81,7 @@ export const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'ks2_ww2', phase: 'KS2', cohort: 'Upper KS2 (Y5–6)', displayTitle: 'World War II & The Home Front (1933–1945)' },
 
   // Key Stage 3 (12 Courses)
+  { unitId: 'pre_1066_britain', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Before 1066: Thinking Like a Historian & Early Britain (c. 400 BC – Jan 1066)' },
   { unitId: 'water_and_sanitation', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Water & Sanitation Through Time (1250–Present)' },
   { unitId: 'medieval_england', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Medieval England (1066–1485)' },
   { unitId: 'ks3_migration_britain', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Migration to Britain Through Time (c. AD 43–1905)' },

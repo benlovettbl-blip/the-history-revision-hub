@@ -18461,5 +18461,263 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "text": "Beside Bristol’s gallery display indoors, this square marks the debate between tested history and shared public memory."
       }
     ]
+  },
+  "pre1066_01": {
+    "audio": "/audio/museum_tours/pre1066_01.mp3?v=8834c4ae",
+    "durationSec": 32.78,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Twisted Gold Ropes",
+        "startSec": 0,
+        "endSec": 10.42,
+        "scale": 1.55,
+        "originX": 55,
+        "originY": 32,
+        "spotlight": null,
+        "text": "Eight heavy ropes of gold and silver alloy twist together here, built from sixty-four thin wires hammered with startling care."
+      },
+      {
+        "id": "b2",
+        "label": "Hollow Cast Ends",
+        "startSec": 10.97,
+        "endSec": 21.32,
+        "scale": 1.65,
+        "originX": 39,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Swirling Iron Age patterns stamp across these hollow terminals — craftwork made in Norfolk roughly a century before Rome invaded."
+      },
+      {
+        "id": "b3",
+        "label": "Testing Caesar",
+        "startSec": 21.87,
+        "endSec": 32.21,
+        "scale": 1.05,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Roman writers painted Britons as primitive outsiders. One gleaming kilogram of buried gold forces us to question written pride."
+      }
+    ]
+  },
+  "pre1066_02": {
+    "audio": "/audio/museum_tours/pre1066_02.mp3?v=8c93de32",
+    "durationSec": 31.72,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Silver Noblewoman",
+        "startSec": 0,
+        "endSec": 8.29,
+        "scale": 1.55,
+        "originX": 52,
+        "originY": 23,
+        "spotlight": null,
+        "text": "Wide eyes and a gilt diadem give this late Roman silver bust the calm stare of a wealthy noblewoman."
+      },
+      {
+        "id": "b2",
+        "label": "Jewels & Scroll",
+        "startSec": 8.84,
+        "endSec": 20.38,
+        "scale": 1.6,
+        "originX": 53,
+        "originY": 68,
+        "spotlight": null,
+        "text": "Her jewelled collar and tiny scroll hide the secret: a spinning base underneath sprinkled crushed black pepper across Suffolk dinners."
+      },
+      {
+        "id": "b3",
+        "label": "Global Table",
+        "startSec": 20.93,
+        "endSec": 31.15,
+        "scale": 1.05,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Black pepper grew thousands of miles away in India. Even around AD 407, Roman Britain stayed linked to distant trade."
+      }
+    ]
+  },
+  "pre1066_03": {
+    "audio": "/audio/museum_tours/pre1066_03.mp3?v=27eb32f4",
+    "durationSec": 29.49,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Northern Legend",
+        "startSec": 0,
+        "endSec": 8.59,
+        "scale": 1.75,
+        "originX": 18,
+        "originY": 61,
+        "spotlight": null,
+        "text": "On the left, a Northumbrian carver cut Weland the Smith from older northern myth straight into pale whalebone."
+      },
+      {
+        "id": "b2",
+        "label": "Christian Story",
+        "startSec": 9.14,
+        "endSec": 17.8,
+        "scale": 1.75,
+        "originX": 66,
+        "originY": 61,
+        "spotlight": null,
+        "text": "Just inches across the panel, three bearded travellers bring gifts to Mary and the baby Jesus inside a pillared arch."
+      },
+      {
+        "id": "b3",
+        "label": "Mixed Worlds",
+        "startSec": 18.35,
+        "endSec": 28.92,
+        "scale": 1.05,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Old English runes frame both stories with a whale riddle — proof that faith and older legend lived comfortably side by side."
+      }
+    ]
+  },
+  "pre1066_04": {
+    "audio": "/audio/museum_tours/pre1066_04.mp3?v=a6e2235b",
+    "durationSec": 34.5,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Gold Filigree",
+        "startSec": 0,
+        "endSec": 11.14,
+        "scale": 1.75,
+        "originX": 58,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Tiny coiled gold wires and glowing amber studs crown this Scottish silver-gilt cloak pin crafted around AD 700."
+      },
+      {
+        "id": "b2",
+        "label": "Shared Styles",
+        "startSec": 11.69,
+        "endSec": 21.65,
+        "scale": 1.65,
+        "originX": 50,
+        "originY": 73,
+        "spotlight": null,
+        "text": "Irish, Pictish, Scottish, and Anglo-Saxon designs meet in delicate sunken panels across its wide gleaming ring."
+      },
+      {
+        "id": "b3",
+        "label": "Norse Runes",
+        "startSec": 22.2,
+        "endSec": 33.93,
+        "scale": 1.05,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Roughly two centuries later, someone scratched Norse runes on its back naming a Gaelic owner — proving prized treasures crossed cultures."
+      }
+    ]
+  },
+  "pre1066_05": {
+    "audio": "/audio/museum_tours/pre1066_05.mp3?v=27d60e35",
+    "durationSec": 30.04,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Signed in Silver",
+        "startSec": 0,
+        "endSec": 9.33,
+        "scale": 2,
+        "originX": 53,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Hammered into dark Kentish iron, bright silver lettering spells out the proud name of the blade’s maker: Sigeberht."
+      },
+      {
+        "id": "b2",
+        "label": "Brass & Teeth",
+        "startSec": 9.88,
+        "endSec": 19.55,
+        "scale": 1.9,
+        "originX": 43,
+        "originY": 55,
+        "spotlight": null,
+        "text": "Alternating saw-tooth strips of brass and silver run along the spine, turning a sharp weapon into a jewel of metalcraft."
+      },
+      {
+        "id": "b3",
+        "label": "Craft & Pride",
+        "startSec": 20.1,
+        "endSec": 29.47,
+        "scale": 1.05,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Made in Alfred’s century, this signed fighting knife shows skill and personal pride flourished even during decades of war."
+      }
+    ]
+  },
+  "pre1066_06": {
+    "audio": "/audio/museum_tours/pre1066_06.mp3?v=4f397268",
+    "durationSec": 33.5,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Wide-Eyed Sight",
+        "startSec": 0,
+        "endSec": 10.39,
+        "scale": 1.85,
+        "originX": 50,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Right in the centre, a staring figure with huge alert eyes stands for Sight — holding two curved leafy stems."
+      },
+      {
+        "id": "b2",
+        "label": "Surrounding Senses",
+        "startSec": 10.94,
+        "endSec": 21.79,
+        "scale": 1.65,
+        "originX": 35,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Around him, four figures act out Hearing, Smell, Taste, and Touch in hammered bright silver against dark black niello."
+      },
+      {
+        "id": "b3",
+        "label": "Not a Dark Age",
+        "startSec": 22.34,
+        "endSec": 32.93,
+        "scale": 1.05,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "This clever image of the Five Senses proves late Anglo-Saxon England prized curiosity, humour, and dazzling silver art."
+      }
+    ]
   }
 };

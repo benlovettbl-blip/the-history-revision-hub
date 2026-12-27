@@ -1,0 +1,45 @@
+{
+  "unitId": "pre_1066_britain",
+  "clips": {
+    "r2": {
+      "hash": "9461dfa5279e8a6188d3578f",
+      "bytes": 314637,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Archival Reading",
+      "words": 211,
+      "updatedAt": "2026-12-27T14:33:20.836Z"
+    },
+    "r3": {
+      "hash": "7616b7621687b12c5b0185b7",
+      "bytes": 318285,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Storied History",
+      "words": 201,
+      "updatedAt": "2026-12-27T14:33:21.363Z"
+    },
+    "r4": {
+      "hash": "cbddf8282829bea502526180",
+      "bytes": 339693,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Archival Reading",
+      "words": 197,
+      "updatedAt": "2026-12-27T14:33:22.046Z"
+    },
+    "r0": {
+      "hash": "826c265d752161aaeb33ea19",
+      "bytes": 354573,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Storied History",
+      "words": 210,
+      "updatedAt": "2026-12-27T14:33:23.523Z"
+    },
+    "r1": {
+      "hash": "538ced2f3f76214ddd5b8d04",
+      "bytes": 370605,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Classic Literature",
+      "words": 191,
+      "updatedAt": "2026-12-27T14:33:24.106Z"
+    }
+  }
+}

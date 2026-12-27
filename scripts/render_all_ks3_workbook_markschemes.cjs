@@ -34,6 +34,7 @@ function loadWorkbookPageMap() {
 const WORKBOOK_PAGE_MAP = loadWorkbookPageMap();
 
 const ALL_KS3_UNITS = [
+  { id: 'pre_1066_britain', year: 'Year 7', accent: '#7c2d12', light: '#fff7ed', border: '#fed7aa', label: 'Before 1066: Thinking Like a Historian & Early Britain (c. 400 BC–Jan 1066)' },
   { id: 'water_and_sanitation', year: 'Year 7', accent: '#0369a1', light: '#f0f9ff', border: '#bae6fd', label: 'Water & Sanitation Through Time' },
   { id: 'medieval_england', year: 'Year 7', accent: '#7c2d12', light: '#fff7ed', border: '#fed7aa', label: 'Medieval England, 1066–1485' },
   { id: 'medieval_world_connected', year: 'KS3', accent: '#163a5f', light: '#f8fafc', border: '#cbd5e1', label: 'The Medieval World Connected (c. 900–1500)' },

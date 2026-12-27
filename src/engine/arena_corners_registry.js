@@ -37,6 +37,7 @@ import { MONARCHY_RELIGION_POWER_CORNERS } from './arena_corners/monarchy_religi
 import { STUARTS_CIVIL_WAR_CORNERS } from './arena_corners/stuarts_civil_war.js';
 import { KS3_LOCAL_HISTORY_DETECTIVE_CORNERS } from './arena_corners/ks3_local_history_detective.js';
 import { KS3_MIGRATION_BRITAIN_CORNERS } from './arena_corners/ks3_migration_britain.js';
+import { PRE_1066_BRITAIN_CORNERS } from './arena_corners/pre_1066_britain.js';
 import { INDUSTRIALISATION_AND_EMPIRE_CORNERS } from './arena_corners/industrialisation_and_empire.js';
 import { GREAT_WAR_CORNERS } from './arena_corners/great_war.js';
 import { GREAT_WAR_PART2_CORNERS } from './arena_corners/great_war_part2.js';
@@ -113,6 +114,7 @@ export const ARENA_CORNERS_REGISTRY = {
   stuarts_civil_war: STUARTS_CIVIL_WAR_CORNERS,
   ks3_local_history_detective: KS3_LOCAL_HISTORY_DETECTIVE_CORNERS,
   ks3_migration_britain: KS3_MIGRATION_BRITAIN_CORNERS,
+  pre_1066_britain: PRE_1066_BRITAIN_CORNERS,
   industrialisation_and_empire: INDUSTRIALISATION_AND_EMPIRE_CORNERS,
   great_war: GREAT_WAR_CORNERS,
   great_war_part2: GREAT_WAR_PART2_CORNERS,

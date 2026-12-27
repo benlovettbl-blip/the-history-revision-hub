@@ -1,0 +1,420 @@
+{
+  "unitId": "pre_1066_britain",
+  "tours": [
+    {
+      "id": "pre1066_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "pre_1066_britain_l1_iron_age_roman_voices_banner"
+      ],
+      "title": "Maiden Castle Hillfort — Iron Age Earthworks in Dorset",
+      "eyebrow": "IRON AGE SITE • DORSET",
+      "image": "/images/pre_1066_britain/pre1066_l1_maiden_castle.jpg",
+      "credit": "Wikimedia Commons contributor • Maiden Castle, Dorset (CC BY-SA)",
+      "styleSuffix": "speaking with warm investigative wonder and crisp BBC documentary clarity",
+      "watchQuestion": "Before iron machines or Roman stone roads arrived, what do these towering grass-covered ditches suggest about how organised early British tribes already were?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sweeping Turf Banks",
+          "scale": 1.55,
+          "originX": 46,
+          "originY": 44,
+          "text": "Grass hides the muscle once needed here; teams hauling wicker baskets shaped banks taller than a two-storey house centuries before Rome arrived."
+        },
+        {
+          "id": "b2",
+          "label": "2. Deep Defensive Ditches",
+          "scale": 1.52,
+          "originX": 54,
+          "originY": 64,
+          "text": "Follow that curving valley floor between steep slopes — attackers climbing these chalk ridges lost breath long before reaching wooden gates."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rival Stories Waiting",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Outside writers soon called Britons wild and scattered, yet this vast Dorset ridge quietly pushes back against their pride."
+        }
+      ]
+    },
+    {
+      "id": "pre1066_l1_src_d",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "p1066_l1_src_d"
+      ],
+      "matchImageSubstrings": [
+        "pre1066_l1_bath_curse_tablet.jpg"
+      ],
+      "title": "Roman Lead Curse Tablet — Aquae Sulis (Bath)",
+      "eyebrow": "ARCHAEOLOGICAL OBJECT • ROMAN BATH",
+      "image": "/images/pre_1066_britain/pre1066_l1_bath_curse_tablet.jpg",
+      "credit": "Wikimedia Commons contributor • Bath Curse Tablet (CC BY-SA)",
+      "styleSuffix": "speaking with intimate forensic curiosity like an archaeologist examining a fragile find",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Scratched Lead Lines",
+          "scale": 1.72,
+          "originX": 50,
+          "originY": 38,
+          "text": "Thin scratched strokes crowd tightly across dull grey lead — no marble sculptor worked here, just an angry visitor holding a pointed stylus."
+        },
+        {
+          "id": "b2",
+          "label": "2. Everyday Loss",
+          "scale": 1.62,
+          "originX": 48,
+          "originY": 58,
+          "text": "These cramped letters begged a goddess to punish thieves stealing hooded cloaks or bronze jugs beside the steaming bathhouse benches."
+        },
+        {
+          "id": "b3",
+          "label": "3. Voices Without Statues",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Emperors paid writers to flatter victories; muddy scraps sunk inside green spring water preserve honest voices from ordinary streets."
+        }
+      ]
+    },
+    {
+      "id": "pre1066_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "pre_1066_britain_l2_kingdoms_faith_global_links_banner"
+      ],
+      "title": "Sutton Hoo Royal Burial Mounds — Suffolk",
+      "eyebrow": "ROYAL BURIAL GROUND • SUFFOLK",
+      "image": "/images/pre_1066_britain/pre1066_l2_sutton_hoo_mounds.jpg",
+      "credit": "Wikimedia Commons contributor • Sutton Hoo Mounds, Suffolk (CC BY-SA)",
+      "styleSuffix": "speaking with quiet atmospheric intrigue evoking coastal Suffolk mist",
+      "watchQuestion": "Why would seventh-century rulers drag a twenty-seven-metre ocean ship uphill from the river just to bury it beneath quiet grass mounds like these?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rising Burial Earth",
+          "scale": 1.5,
+          "originX": 52,
+          "originY": 52,
+          "text": "Low rounded humps look harmless under open sky, yet deep below lay an entire timber ship packed with royal weapons and gold."
+        },
+        {
+          "id": "b2",
+          "label": "2. Open Coastal Sky",
+          "scale": 1.44,
+          "originX": 30,
+          "originY": 44,
+          "text": "Set high beside a tidal river leading straight toward Europe, these mounds signalled power to passing traders and rival kings alike."
+        },
+        {
+          "id": "b3",
+          "label": "3. Distant Treasures Hidden",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Wait until you see what came from Constantinople and India inside the turf — seventh-century Britain was never cut off."
+        }
+      ]
+    },
+    {
+      "id": "pre1066_l2_src_d",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "p1066_l2_src_e"
+      ],
+      "matchImageSubstrings": [
+        "pre1066_l2_offa_dinar.jpg"
+      ],
+      "title": "King Offa’s Imitation Gold Dinar (c. AD 774)",
+      "eyebrow": "GOLD COIN • MERCIA & BAGHDAD",
+      "image": "/images/pre_1066_britain/pre1066_l2_offa_dinar.jpg",
+      "credit": "Wikimedia Commons contributor • Offa Gold Dinar (Public Domain / CC0)",
+      "styleSuffix": "speaking with crisp analytical excitement over a surprising global artefact",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Arabic Lines Preserved",
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 42,
+          "text": "Raised curls across this golden disc copy Abbasid Arabic script minted thousands of miles east in bustling Baghdad."
+        },
+        {
+          "id": "b2",
+          "label": "2. Latin Name Inserted",
+          "scale": 1.68,
+          "originX": 50,
+          "originY": 56,
+          "text": "Right between those eastern lines, an English moneyer punched King Offa’s Latin title upside down — borrowing prestige from the richest coin in Eurasia."
+        },
+        {
+          "id": "b3",
+          "label": "3. Britain on a Wide Map",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Mercia clearly knew what distant empires traded; one tiny gold piece breaks the tired myth of a silent island cut off after Rome."
+        }
+      ]
+    },
+    {
+      "id": "pre1066_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "pre_1066_britain_l3_alfred_aethelflaed_england_banner"
+      ],
+      "title": "Wareham Burh Earthworks — Wessex",
+      "eyebrow": "FORTIFIED BURH • DORSET",
+      "image": "/images/pre_1066_britain/pre1066_l3_wareham_burh.jpg",
+      "credit": "Wikimedia Commons contributor • Wareham Town Walls (CC BY-SA)",
+      "styleSuffix": "speaking with steady purposeful momentum suited to strategy and survival",
+      "watchQuestion": "Why did towns across Wessex throw up huge square turf banks like this one — and who had to turn up whenever Viking horns sounded?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steep Grass Rampart",
+          "scale": 1.56,
+          "originX": 46,
+          "originY": 56,
+          "text": "Walk this towering grassy spine wrapping Wareham and picture timber palisades crowning the ridge against fast Viking raiders."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hidden Corner View",
+          "scale": 1.48,
+          "originX": 72,
+          "originY": 44,
+          "text": "Straight planned lines let guards rush fast along inner walkways, keeping local families, crops, and silver coins safely inside."
+        },
+        {
+          "id": "b3",
+          "label": "3. Taxes Tied to Turf",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "No lone hero dug banks this vast — strict written land lists forced neighbouring villages to share defence year-round."
+        }
+      ]
+    },
+    {
+      "id": "pre1066_l3_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "p1066_l3_src_a"
+      ],
+      "matchImageSubstrings": [
+        "pre1066_l3_alfred_jewel.jpg"
+      ],
+      "title": "The Alfred Jewel (c. AD 880s)",
+      "eyebrow": "ROYAL OBJECT • SOMERSET",
+      "image": "/images/pre_1066_britain/pre1066_l3_alfred_jewel.jpg",
+      "credit": "Wikimedia Commons contributor • The Alfred Jewel (CC BY-SA)",
+      "styleSuffix": "speaking with refined curiosity highlighting goldsmith precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Enamel Figure Inside Crystal",
+          "scale": 1.78,
+          "originX": 50,
+          "originY": 40,
+          "text": "Sealed behind polished rock crystal, wide eyes grip two flowering rods — widely read as human sight awakened by learning."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gold Letters Around the Edge",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 64,
+          "text": "Openwork gold letters run boldly around the rim spelling out Alfred’s direct command: he ordered this precious piece to be made."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pointer for Books",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "A hollow beast-head socket once gripped an ivory rod guiding readers along translated English pages — weapons guarded Wessex, books shaped England."
+        }
+      ]
+    },
+    {
+      "id": "pre1066_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "pre_1066_britain_l4_vikings_cnut_dark_ages_myth_banner"
+      ],
+      "title": "Tynwald Hill — Open-Air Norse Assembly Mound",
+      "eyebrow": "NORSE ASSEMBLY • ISLE OF MAN",
+      "image": "/images/pre_1066_britain/pre1066_l4_tynwald_hill.jpg",
+      "credit": "Wikimedia Commons contributor • Tynwald Hill, Isle of Man (CC BY-SA)",
+      "styleSuffix": "speaking with resonant openness bridging raiding stereotypes and law-making",
+      "watchQuestion": "If Vikings were strictly lawless burners of books and towns, why did they leave tiered open-air law mounds like this standing across the Irish Sea?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Four Stepped Terraces",
+          "scale": 1.56,
+          "originX": 50,
+          "originY": 52,
+          "text": "Carefully cut turf steps stack neatly into a calm raised platform designed so crowds below could hear new laws spoken aloud."
+        },
+        {
+          "id": "b2",
+          "label": "2. Meeting Ground Path",
+          "scale": 1.48,
+          "originX": 30,
+          "originY": 62,
+          "text": "Straight grassy avenues carried farmers, traders, and chieftains across the green to settle disputes by voice rather than axe alone."
+        },
+        {
+          "id": "b3",
+          "label": "3. Raiders or Settlers?",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Brutal raids certainly tore coastal abbeys apart — yet calm law mounds prove Norse newcomers also built rules lasting over a thousand years."
+        }
+      ]
+    },
+    {
+      "id": "pre1066_l4_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "p1066_l4_src_b"
+      ],
+      "matchImageSubstrings": [
+        "pre1066_l4_gosforth_cross.jpg"
+      ],
+      "title": "The Gosforth Cross — Red Sandstone (10th Century)",
+      "eyebrow": "SCULPTED CROSS • CUMBRIA",
+      "image": "/images/pre_1066_britain/pre1066_l4_gosforth_cross.jpg",
+      "credit": "Wikimedia Commons contributor • Gosforth Cross, Cumbria (CC BY-SA)",
+      "styleSuffix": "speaking with poised wonder at blended northern and Christian carving",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tall Interlace Shaft",
+          "scale": 1.72,
+          "originX": 50,
+          "originY": 36,
+          "text": "Standing over four metres tall in Cumbrian red sandstone, braided knots climb tightly up a slender shaft topped by a round cross-head."
+        },
+        {
+          "id": "b2",
+          "label": "2. Carved Mythic Figures",
+          "scale": 1.66,
+          "originX": 50,
+          "originY": 62,
+          "text": "Closer inspection catches Norse gods and beasts from end-of-the-world legend carved right below Christian scenes on the exact same stone."
+        },
+        {
+          "id": "b3",
+          "label": "3. Blended Communities",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Neither side simply wiped the other out; Norse settlers and English Christians told their stories together inside shared parish yards."
+        }
+      ]
+    },
+    {
+      "id": "pre1066_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "pre_1066_britain_l5_emma_godwin_prize_1066_banner"
+      ],
+      "title": "Earls Barton Church Tower — Late Anglo-Saxon Craft",
+      "eyebrow": "STONE ARCHITECTURE • NORTHAMPTONSHIRE",
+      "image": "/images/pre_1066_britain/pre1066_l5_earls_barton_tower.jpg",
+      "credit": "Wikimedia Commons contributor • Earls Barton Tower (CC BY-SA)",
+      "styleSuffix": "speaking with measured authority approaching the threshold of January 1066",
+      "watchQuestion": "Look closely at the patterned stone strips across this thousand-year-old tower — what kind of kingdom could build landmarks like this right before 1066?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Raised Stone Lattice",
+          "scale": 1.62,
+          "originX": 50,
+          "originY": 42,
+          "text": "Criss-crossing stone ribs copy skilled timber framing across tall walls — bold, confident craftsmanship built before any Norman master arrived."
+        },
+        {
+          "id": "b2",
+          "label": "2. Arched Bell Openings",
+          "scale": 1.54,
+          "originX": 50,
+          "originY": 28,
+          "text": "Neat turned stone shafts divide upper bell windows ringing across prosperous farming parishes tied tightly to shire taxes."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Prize Worth Fighting For",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "By January 1066, rich churches, silver pennies, and sealed writs waited for whoever claimed a suddenly empty throne."
+        }
+      ]
+    },
+    {
+      "id": "pre1066_l5_src_c",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "p1066_l5_src_c"
+      ],
+      "matchImageSubstrings": [
+        "pre1066_l5_encomium_emmae.jpg"
+      ],
+      "title": "Frontispiece of Encomium Emmae Reginae (c. AD 1041–1042)",
+      "eyebrow": "ROYAL MANUSCRIPT • ENGLAND",
+      "image": "/images/pre_1066_britain/pre1066_l5_encomium_emmae.jpg",
+      "credit": "British Library Add MS 33241 (Public Domain)",
+      "styleSuffix": "speaking with sharp editorial insight unpacking royal spin and gender power",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Enthroned Queen Emma",
+          "scale": 1.72,
+          "originX": 50,
+          "originY": 44,
+          "text": "Crown gleams right at the dead centre as Queen Emma receives her finished Latin book straight from a kneeling Flemish monk."
+        },
+        {
+          "id": "b2",
+          "label": "2. Two Watchful Royal Sons",
+          "scale": 1.62,
+          "originX": 76,
+          "originY": 46,
+          "text": "Harthacnut and Edward look on from the side arches — arranged carefully to advertise unity when rival claims threatened war."
+        },
+        {
+          "id": "b3",
+          "label": "3. Reading the Patron’s Aim",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Paying for her own praise proves bias shaped every line — yet it also proves royal women steered politics long before 1066."
+        }
+      ]
+    }
+  ]
+}

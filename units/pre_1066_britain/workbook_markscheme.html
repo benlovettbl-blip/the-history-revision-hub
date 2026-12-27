@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Copy — Before 1066: Thinking Like a Historian &amp; Early Britain</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+    * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
+    .p1-cover-wrap { --p1-s: 1; display: flex; flex-direction: column; }
+    .p1-cover-wrap .banner { background: linear-gradient(135deg, #7c2d12 0%, #0f172a 100%); color: #ffffff; padding: calc(14px * var(--p1-s)) calc(18px * var(--p1-s)); border-radius: 9px; margin-bottom: calc(10px * var(--p1-s)); }
+    .p1-cover-wrap .banner-eyebrow { font-size: calc(8.0pt * var(--p1-s)); text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800; }
+    .p1-cover-wrap .banner h1 { margin: calc(4px * var(--p1-s)) 0 calc(3px * var(--p1-s)) 0; font-size: calc(15.2pt * var(--p1-s)); line-height: 1.22; }
+    .p1-cover-wrap .banner-sub { font-size: calc(9.2pt * var(--p1-s)); color: #f8fafc; line-height: 1.34; }
+    .overview-map-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .overview-intro { font-size: calc(9.1pt * var(--p1-s)); line-height: 1.38; color: #334155; margin-bottom: calc(7px * var(--p1-s)); }
+    .p1-progression-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(6px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill-row { margin-bottom: calc(4px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .spec-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .q-title { font-size: calc(11.0pt * var(--p1-s)); }
+    .p1-cover-wrap .cf-compact-box { font-size: calc(8.4pt * var(--p1-s)); line-height: 1.32; padding: calc(5px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .level-table { font-size: calc(8.8pt * var(--p1-s)); line-height: 1.32; }
+    .p1-cover-wrap .level-table th, .p1-cover-wrap .level-table td { padding: calc(3.6px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .p1-footer { margin-top: calc(4px * var(--p1-s)); padding-top: calc(5px * var(--p1-s)); border-top: 1px solid #cbd5e1; font-size: calc(7.8pt * var(--p1-s)); color: #64748b; text-align: center; line-height: 1.3; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 4px; }
+    .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 3px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 6px; margin-top: 6px; }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.79rem; font-weight: 800; color: #7c2d12; text-transform: uppercase; margin-bottom: 2px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #fff7ed; color: #7c2d12; border: 1px solid #fed7aa; padding: 1px 6px; border-radius: 4px; font-size: 0.70rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.4pt; color: #0f172a; margin-bottom: 4px; line-height: 1.32; }
+    .step1-caption { font-size: 0.75rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 2px 0 2px 0; break-after: avoid; page-break-after: avoid; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.36; margin-bottom: 5px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c2d12; border-radius: 5px; padding: 5px 8px; margin-bottom: 4px; font-size: 9.0pt; line-height: 1.34; break-inside: avoid; page-break-inside: avoid; }
+    .recto-q-answer:last-child { margin-bottom: 0; }
+    .recto-q-head { margin-bottom: 2px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-prompt { color: #475569; font-weight: 600; }
+    .recto-q-body { color: #1e293b; }
+    .key-ans-tag { display: inline-block; background: #fff7ed; color: #7c2d12; border: 1px solid #fed7aa; font-size: 0.68rem; font-weight: 800; padding: 0 5px; border-radius: 3px; margin-right: 5px; text-transform: uppercase; letter-spacing: 0.02em; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 5px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.34; margin-top: 6px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #7c2d12; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #7c2d12; border-radius: 5px; padding: 5px 8px; margin: 0 0 5px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #7c2d12; margin-bottom: 2px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.38; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 9.0pt; line-height: 1.32; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 3.5px 6px; text-align: left; vertical-align: top; }
+    .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
+    .print-btn { background: #7c2d12; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0; background: #ffffff; max-width: none; }
+      .p1-cover-wrap { page-break-after: avoid; break-after: avoid; }
+      .enquiry-card { break-before: page; page-break-before: always; border: none; padding: 0; margin: 0; border-radius: 0; }
+      .overview-map-card, .p1-progression-card { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap, .step1-caption { break-after: avoid; page-break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+    <a href="/?unit=pre_1066_britain&view=lessons" style="color: #7c2d12; text-decoration: none; font-weight: 700; font-size: 0.9rem;">&larr; Back to Before 1066: Thinking Like a Historian &amp; Early Britain (c. 400 BC–Jan 1066) Hub</a>
+    <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
+  </div>
+  
+    <div class="p1-cover-wrap">
+      <div class="banner">
+        <div class="banner-eyebrow">
+          HistoryStep &bull; Page-Matched Year 7 Teacher Copy &amp; Tiered WAGOLLs
+        </div>
+        <h1>
+          Before 1066: Thinking Like a Historian &amp; Early Britain — Pupil Workbook Teacher Copy
+        </h1>
+        <div class="banner-sub">
+          Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
+        </div>
+      </div>
+
+      <div class="q-card overview-map-card">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Whole-Unit At-a-Glance Map</span>
+          <span class="spec-pill">Year 7 &bull; 5 Enquiries</span>
+        </div>
+        <div class="overview-intro">
+          <strong>How to Use This Teacher Copy:</strong> Each enquiry starts on a clean page and matches the printed pupil workbook spread numbers, giving you <strong>bolded 2-second scan anchors</strong> across the 5-Stage Crib, Right-Page Answer Key, and multi-paragraph Top-Band WAGOLL.
+        </div>
+        <table class="level-table" style="margin-top: 0;">
+          <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+          <tbody>
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 1: Iron Age Power &amp; Roman Voices (c. 400 BC – AD 410)</td>
+          <td>BC and BCE years count backwards towards year AD 1, so 400 BC came centuries before 54 BC.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 2: Kingdoms, Faith &amp; Global Links (c. AD 410 – 796)</td>
+          <td>Roman towns and central tax systems broke apart after AD 410 into rival kingdoms.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 3: Alfred, Æthelflæd &amp; Making England (AD 871 – 954)</td>
+          <td>By January AD 878, Viking armies had broken rival English kingdoms and chased Alfred into Athelney.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 4: Raiders, Traders &amp; the &quot;Dark Ages&quot; Myth (c. AD 866 – 1035)</td>
+          <td>Viking settlers brought violent raids yet also built towns and open-air law meetings called things.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 5: Emma, Godwin &amp; the Prize of 1066 (c. 1002 – Jan 1066)</td>
+          <td>Seventy licensed English towns struck pure silver pennies bearing one king’s head.</td>
+        </tr></tbody>
+        </table>
+      </div>
+
+      <div class="q-card p1-progression-card" style="border-color: #0284c7;">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #0284c7;">KS3 5-Band Progression &amp; Marking Key</span>
+          <span class="spec-pill">Back Cover &amp; Live Marking Reference</span>
+        </div>
+        <div class="q-title" style="margin-bottom: calc(5px * var(--p1-s, 1));">5-Band Progression Descriptors &amp; Centrefold Map</div>
+        
+        <table class="level-table">
+          <thead><tr><th style="width: 19%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+            <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+            <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured analytical paragraphs with accurate evidence.</td></tr>
+            <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+            <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p1-footer">
+        HistoryStep &bull; Before 1066: Thinking Like a Historian &amp; Early Britain (c. 400 BC–Jan 1066) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
+      </div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 2–3</span>
+        <span class="spec-pill">Enquiry 1 of 5 &bull; Year 7</span>
+      </div>
+      <div class="q-title">Enquiry 1: Iron Age Power &amp; Roman Voices (c. 400 BC – AD 410)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> What can buried Iron Age treasures, curse tablets, and Roman histories reveal about Britain before AD 410 — and what do they leave out?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 2 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why do historians treat Caesar’s account of Britons with care?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>BC and BCE years count backwards towards year AD 1, so 400 BC came centuries before 54 BC.</li><li>Iron Age Britons raised <strong>hillfort</strong> walls and crafted bronze shields long before Rome landed.</li><li>Caesar barely saw inland Britain, yet his Senate report painted Britons as blue-painted outsiders.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Cartimandua keep power while Rome ruled nearby?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Queen Cartimandua ruled the Brigantes as a client queen trading peace with Rome for power.</li><li>Tacitus noticed British elites enjoying stone baths, Latin speech, and fine feasts.</li><li>He warned Roman comforts softened resistance and masked foreign rule inside Britain.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Who wrote the lead tablets dropped into the Bath spring?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>At Aquae Sulis, modern Bath, ordinary locals dropped thin scratched lead sheets into the pool.</li><li>They begged Sulis Minerva to punish thieves who stole cloaks, vessels, or silver coins.</li><li>Hot-spring mud preserved everyday voices that rich Roman history books left out completely.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What does the Hoxne Hoard suggest about Britain near AD 408?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Roman troops withdrew after AD 400 to guard borders and rival emperors across Europe.</li><li>In Suffolk near AD 408, a wealthy family buried over <strong>15,000</strong> coins in an oak chest.</li><li>That Hoxne <strong>Hoard</strong> stayed hidden for centuries, proving sudden fear gripped late Roman Britain.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why must historians read Roman books beside buried objects?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Bias does not make Caesar or Tacitus useless; <strong>provenance</strong> reveals Roman aims and attitudes.</li><li>Buried finds fill blind spots on Iron Age skill, ordinary bathers, and sudden late-Roman panic.</li><li>Historians always read written ink beside surviving objects for a fuller past.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Page 3 &bull; Right-Page Enquiry Task Guide &bull; Reading the Bath Lead Curse Tablet Beside Roman Histories</span>
+        <span class="tariff-chip">SOURCE DETECTIVE HALO • ORDINARY VOICES VS ROMAN AUTHORS</span>
+      </div>
+      
+      <div class="stem-line">Reading the Bath Lead Curse Tablet Beside Roman Histories</div>
+      <div class="clue-box" style="margin-bottom: 6px;">
+        <strong>Centrepiece Source:</strong> 
+        <ul style="margin: 4px 0 0 0; padding-left: 18px;"><li><strong>:</strong> </li><li><strong>:</strong> </li><li><strong>:</strong> </li><li><strong>:</strong> </li></ul>
+      </div>
+      
+      
+      
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 12–13 &bull; Using Evidence • Iron Age &amp; Roman Voices</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">What can buried Iron Age treasures, curse tablets, and Roman histories reveal about Britain before AD 410 — and what do they leave out?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Buried metal objects reveal rich skills and everyday voices that Roman writers skipped. The Battersea Shield shows Iron Age Britons crafted gleaming bronze and red glass for sacred river offerings rather than fighting wildly. Centuries later, thin lead tablets dropped into Bath’s spring preserved ordinary anger over stolen cloaks and coins. Meanwhile, the Hoxne Hoard of over 15,000 coins and spice pots proved Britain remained wealthy until panic struck near AD 408.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Roman histories still matter, as long as we test their provenance. Caesar wrote to impress Rome, so he painted inland Britons as skin-clad outsiders who painted themselves blue. Tacitus later claimed Roman baths and togas helped soften British resistance into “enslavement.” Those books reveal Roman aims and fears, even where they exaggerate. Reading Roman ink beside buried finds gives a fuller, fairer picture of Britain before AD 410.</p>
+      </div>
+        </div>
+        
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Which is longer: 400 BC to AD 43, or AD 43 to AD 410?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 4–5</span>
+        <span class="spec-pill">Enquiry 2 of 5 &bull; Year 7</span>
+      </div>
+      <div class="q-title">Enquiry 2: Kingdoms, Faith &amp; Global Links (c. AD 410 – 796)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> How far did Britain change between the end of Roman rule and the reign of King Offa (c. AD 410–796)?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 4 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Where did the silver buried at Sutton Hoo come from?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Roman towns and central tax systems broke apart after AD 410 into rival kingdoms.</li><li>Northumbria, Mercia, Wessex, and East Anglia formed a shifting seven-kingdom <strong>Heptarchy</strong>.</li><li>Sutton Hoo Mound 1 still held gold clasps and <strong>Byzantine</strong> silver from over <strong>1,500</strong> miles away.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Hild and Bede keep Latin learning alive?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>At Jarrow in AD 731, Bede finished his History of the English Church and People in Latin.</li><li>At Whitby, Abbess Hild advised kings and trained five bishops inside a double <strong>monastery</strong>.</li><li>Latin kept clear <strong>continuity</strong> with Rome even though Bede aimed to picture one English people.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What did the Aberlemno and Eliseg stones celebrate?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Pictish carvers in Scotland chiselled riding warriors onto Aberlemno sandstone slabs.</li><li>King Cyngen of Powys raised the Pillar of Eliseg honouring Welsh resistance to Mercia.</li><li>Four nations held proud languages, armies, and stone records beside Anglo-Saxon kings.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Which distant coin did King Offa copy in gold?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>King Offa of Mercia struck a gold <strong>dinar</strong> around AD 774 copying Caliph al-Mansur of Baghdad.</li><li>His mint stamped OFFA REX across Arabic script, linking Mercia to distant gold trade.</li><li>Along the Welsh border, Offa dug an 82-mile <strong>earthwork</strong> marking Mercia’s frontier line.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why do modern historians reject the “Dark Ages” label?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Calling AD 410 to 796 the <strong>Dark Ages</strong> hides real rebuilding beneath political division.</li><li>Towns certainly shrank, yet libraries, carved monuments, and global trade stayed alive.</li><li>By AD 796, Mercia corresponded with Charlemagne and looked outward to the wider world.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Page 5 &bull; Right-Page Enquiry Task Guide &bull; Was Post-Roman Britain Really a “Dark Age”?</span>
+        <span class="tariff-chip">LIVING GRAPH • CONNECTEDNESS, LEARNING &amp; POWER (AD 410–796)</span>
+      </div>
+      
+      <div class="stem-line"></div>
+      <table class="level-table"><thead><tr><th>Stage Anchor</th><th>Living Graph Turning Point (Connectedness, Learning &amp; Royal Power (0–10))</th></tr></thead><tbody><tr><td style="width: 24%; font-weight: 800;"></td><td>c. AD 410</td></tr>
+<tr><td style="width: 24%; font-weight: 800;"></td><td>c. AD 625</td></tr>
+<tr><td style="width: 24%; font-weight: 800;"></td><td>AD 731</td></tr>
+<tr><td style="width: 24%; font-weight: 800;"></td><td>c. AD 685–820</td></tr>
+<tr><td style="width: 24%; font-weight: 800;"></td><td>c. AD 774</td></tr></tbody></table>
+      
+      
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 12–13 &bull; Change &amp; Continuity • AD 410–796</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">How far did Britain change between the end of Roman rule and the reign of King Offa (c. AD 410–796)?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — First Factor / Point</div>
+        <p>Political life in Britain changed sharply after Roman troops departed around AD 410. Large Roman towns emptied, central taxes faded, and the island split into rival realms including the Anglo-Saxon Heptarchy, Welsh kingdoms such as Powys, and Pictland in the north. Borders mattered fiercely, shown by Offa’s 82-mile border bank and Wales’s Pillar of Eliseg.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Yet learning, art, and long-distance trade never vanished. Abbess Hild at Whitby and Bede at Jarrow kept Latin reading and history alive across monasteries. Buried treasure at Sutton Hoo held Byzantine silver from Constantinople, while King Offa later struck a gold dinar copying Caliph al-Mansur’s coin from Abbasid Baghdad.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Substantiated Verdict</div>
+        <p>Overall, Britain transformed from one Roman province into competing kingdoms, yet rebuilding grew strongly by AD 796. Dismissing these centuries as the “Dark Ages” hides both real loss after Rome and impressive global links across four nations.</p>
+      </div>
+        </div>
+        
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Did Roman towns and Latin writing change at the same speed?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 6–7</span>
+        <span class="spec-pill">Enquiry 3 of 5 &bull; Year 7</span>
+      </div>
+      <div class="q-title">Enquiry 3: Alfred, Æthelflæd &amp; Making England (AD 871 – 954)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> Why did Wessex and Mercia survive the Viking wars and forge one Kingdom of England?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 6 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Where did Alfred shelter before fighting back in AD 878?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>By January AD 878, Viking armies had broken rival English kingdoms and chased Alfred into Athelney.</li><li>That spring, Alfred rallied Wessex fighters and beat Guthrum at the Battle of Edington.</li><li>Peace bought time for Alfred to redesign how Wessex guarded villages and towns.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did burhs and English books protect Alfred’s kingdom?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Alfred built over thirty fortified burhs so villagers reached safety within one day’s march.</li><li>Half the local fyrd stayed farming while half guarded earth walls like Wareham.</li><li>Old English books and jewelled <strong>aestel</strong> pointers tied laws and leaders together across Wessex.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Which source preserved Æthelflæd’s Mercian victories?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Alfred’s daughter Æthelflæd ruled Mercia from AD 911 to 918 alongside her brother Edward.</li><li>She rebuilt Chester’s stone walls and fortified Stafford and Tamworth against the Danelaw.</li><li>Only the <strong>Mercian Register</strong> saved her victories after the main Wessex chronicle left them out.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Which rival rulers united against Æthelstan in AD 937?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Raised in Mercia, Alfred’s grandson Æthelstan took York in AD 927 and issued witnessed charters.</li><li>At Brunanburh in AD 937, he defeated Alba, Strathclyde, and Norse Dublin in fierce fighting.</li><li>English kings gained lasting rule over York by AD 954, completing early union.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Wessex and Mercia survive the Viking wars?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>No single clash created England; survival began with paid walls, taxes, and shared books.</li><li>Æthelflæd’s Mercian fortresses and Æthelstan’s northern alliances turned defence into union.</li><li>Checking rival chronicles proves silence can erase major leaders unless historians look wider.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Page 7 &bull; Right-Page Enquiry Task Guide &bull; How Walls, Books, and Æthelflæd Forged England</span>
+        <span class="tariff-chip">CAUSAL WEB • REFORMS, LEADERSHIP &amp; UNION (AD 871–954)</span>
+      </div>
+      
+      <div class="stem-line">How Walls, Books, and Æthelflæd Forged England</div>
+      <table class="level-table" style="margin-bottom: 6px;"><thead><tr><th>Chronological Band</th><th>Key Turning-Point Focus</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">Turning Point 1</td><td>[object Object]</td></tr>
+<tr><td style="width: 34%; font-weight: 800;">Turning Point 2</td><td>[object Object]</td></tr>
+<tr><td style="width: 34%; font-weight: 800;">Turning Point 3</td><td>[object Object]</td></tr>
+<tr><td style="width: 34%; font-weight: 800;">Turning Point 4</td><td>[object Object]</td></tr></tbody></table>
+      
+      
+      
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 12–13 &bull; Explaining Causes • Surviving &amp; Forging England</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Why did Wessex and Mercia survive the Viking wars and forge one Kingdom of England?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — First Factor / Point</div>
+        <p>Wessex survived first because King Alfred turned survival into a strict system. After winning at Edington in AD 878, he built over thirty fortified burhs within a day’s march of most villages. The Burghal Hidage tax list assigned farm hides to repair and guard every wall, while half the fyrd stood watch and half worked the land. Fast Viking raiders could no longer seize towns easily.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Defence worked even better alongside shared books and strong Mercian leadership. Alfred translated key texts into Old English and mailed jewelled aestel pointers to bishops so leaders shared language and laws. North of Wessex, his daughter Æthelflæd ruled Mercia from AD 911 to 918, rebuilding Chester’s stone walls and raising fortresses at Stafford and Tamworth. Without the Mercian Register, later readers would miss her vital role.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Substantiated Verdict</div>
+        <p>Together, those walls, taxes, and family alliances let Alfred’s grandson Æthelstan turn survival into union. He took York in AD 927 and defeated Alba, Strathclyde, and Norse Dublin at Brunanburh in AD 937. Military organisation started survival, yet teamwork between Wessex and Mercia forged one lasting kingdom by AD 954.</p>
+      </div>
+        </div>
+        
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Could walls have worked without tax lists and loyal leaders?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 8–9</span>
+        <span class="spec-pill">Enquiry 4 of 5 &bull; Year 7</span>
+      </div>
+      <div class="q-title">Enquiry 4: Raiders, Traders &amp; the &quot;Dark Ages&quot; Myth (c. AD 866 – 1035)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> Why do historians disagree about whether pre-1066 Britain was a violent &quot;Dark Age&quot; or a connected golden age?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 8 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What did Cuerdale’s silver and Gosforth’s cross show?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Viking settlers brought violent raids yet also built towns and open-air law meetings called things.</li><li>Lancashire’s Cuerdale Hoard held <strong>8,600</strong> coins and <strong>hacksilver</strong> pieces from across Europe and Asia.</li><li>Cumbria’s Gosforth Cross blended Norse myths directly beside Christian stone carvings.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Archbishop Wulfstan write his grim 1014 sermon?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Renewed raids after 991 forced England to raise heavy <strong>Danegeld</strong> silver taxes for weak truces.</li><li>Archbishop Wulfstan’s 1014 sermon blamed fear, raids, and wrongdoing across every shire.</li><li>Even massive taxes proved England’s coin system worked well before Cnut conquered in 1016.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Which three kingdoms belonged to Cnut’s North Sea Empire?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>By AD 1028, Danish king Cnut united England, Denmark, and Norway inside one <strong>North Sea Empire</strong>.</li><li>In AD 1027, he visited Rome and mailed a letter promising fair law for poor subjects.</li><li>Henry of Huntingdon first wrote the tide <strong>legend</strong> a century later to teach Christian humility.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why do Victorian and modern views of Vikings disagree?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Earlier Victorian writers pushed the Traditional View highlighting blood, flames, and coastal fear.</li><li>Modern scholars use silver hoards, crosses, and royal letters to build a connected Modern View.</li><li>Manuscripts show Cnut and Queen Emma acting as Christian patrons inside English churches.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why can two historians reach opposite views of one era?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Historians disagree because writers choose different clues from the exact same century.</li><li>Wartime sermons highlight panic, whereas trade hoards and royal letters highlight law and contact.</li><li>A balanced verdict notes both violence and global trade shaped Britain before 1066.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Page 9 &bull; Right-Page Enquiry Task Guide &bull; Why Do Two Views of Pre-1066 Britain Clash?</span>
+        <span class="tariff-chip">HISTORIAN AUDIT • TRADITIONAL VS MODERN VIEWPOINTS</span>
+      </div>
+      
+      <div class="stem-line">Why Do Two Views of Pre-1066 Britain Clash?</div>
+      <table class="level-table"><thead><tr><th>Historical Interpretation</th><th>Audit Passage (Claim, Tone &amp; Omissions)</th></tr></thead><tbody><tr><td style="width: 30%; font-weight: 700;">View 1 • The Traditional View<div style="font-weight: 600; color: #475569; margin-top: 2px;"></div></td><td>For two centuries before 1066, savage raiders burned monasteries, plunged England into chaos, and dragged learning backwards into a bleak Dark Age.</td></tr>
+<tr><td style="width: 30%; font-weight: 700;">View 2 • The Modern View<div style="font-weight: 600; color: #475569; margin-top: 2px;"></div></td><td>Alongside brutal raids, Norse settlers farmed, minted silver, carved Christian crosses, and helped bind Britain into a thriving North Sea world under King Cnut.</td></tr></tbody></table>
+      
+      
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 12–13 &bull; Weighing Interpretations • Violent Age or Golden Age?</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Why do historians disagree about whether pre-1066 Britain was a violent &quot;Dark Age&quot; or a connected golden age?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — First Factor / Point</div>
+        <p>The Traditional View paints Viking-age Britain as a violent “Dark Age” ruled by bloodshed and terror. Writers holding this view focus on burning towns, heavy Danegeld taxes, and Archbishop Wulfstan’s grim AD 1014 sermon warning of raids and defeat. Later Victorian prints also locked fierce images of coastal attacks into popular memory.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>By contrast, the Modern View describes a lively, connected northern age. Scholars leaning on archaeology point to Cuerdale’s 8,600 silver pieces linking England, Ireland, and Islamic trade, Tynwald’s Norse law meetings, and Cumbria’s Gosforth Cross blending Norse and Christian art. King Cnut’s AD 1027 letter also presents a ruler governing England, Denmark, and Norway under Christian law.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Substantiated Verdict</div>
+        <p>Historians disagree because both sides happened across the same century — choosing wartime sermons versus trade hoards flips the final verdict. The Modern View gives the fuller picture, especially once later legends like Cnut ordering the tide back (c. 1129) are set aside as moral storytelling rather than fact.</p>
+      </div>
+        </div>
+        
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Which source backs the Traditional View most strongly?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 10–11</span>
+        <span class="spec-pill">Enquiry 5 of 5 &bull; Year 7</span>
+      </div>
+      <div class="q-title">Enquiry 5: Emma, Godwin &amp; the Prize of 1066 (c. 1002 – Jan 1066)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> How significant was England’s royal system — and Emma of Normandy’s cross-Channel ties — in making 1066 a crown worth fighting for?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 10 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did kings control money and orders across each shire?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Seventy licensed English towns struck pure silver pennies bearing one king’s head.</li><li>Each <strong>shire</strong> obeyed a royal <strong>sheriff</strong> carrying out short wax-sealed writs written in Old English.</li><li>Stone churches like Earls Barton rested on busy village farms feeding royal tax wealth.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Queen Emma pay for her own Latin history book?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Emma of Normandy married King Æthelred and later Cnut, linking Normandy to England’s throne.</li><li>During exile in Bruges, she paid a monk to write the Encomium Emmae Reginae around 1041.</li><li>That glowing book acted as royal spin smoothing over rivalries to protect her surviving sons.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What happened during the clash between Edward and Godwin?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Edward the Confessor returned in AD 1042 leaning on Norman friends against Earl Godwin.</li><li>A sharp quarrel in AD 1051 briefly sent Godwin abroad, sparking later Norman crown claims.</li><li>Within a year, Godwin sailed back with ships and regained his vast southern power.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Edward leaving no child worry English nobles?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Edward rebuilt Westminster Abbey while Godwin’s son Harold managed much daily government.</li><li>Queen Edith funded the Vita Ædwardi praising her husband and defending her family’s name.</li><li>Yet Edward and Edith had no child, leaving England open to ambitious foreign claimants.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why was England in January 1066 such a prize?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>5 January 1066</strong>, King Edward died childless, placing the <strong>Witan</strong> inside a sudden crisis.</li><li>Trusted silver pennies, strong <strong>shire</strong> courts, and Emma’s cross-Channel ties raised the stakes.</li><li>England stood wealthy and united right at the doorstep where your next unit begins.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Page 11 &bull; Right-Page Enquiry Task Guide &bull; Mapping the Prize &amp; Weighing Why 1066 Mattered</span>
+        <span class="tariff-chip">CHANNEL MAP &amp; SIGNIFICANCE MATRIX • EVE OF 1066</span>
+      </div>
+      
+      <div class="stem-line">Mark five key locations around England and the Channel, then score the three factors behind January 1066.</div>
+      <table class="level-table"><thead><tr><th>Analytical Focus</th><th>Regional &amp; Evidence Proof Focus</th></tr></thead><tbody><tr><td style="width: 26%; font-weight: 800;"></td><td></td></tr>
+<tr><td style="width: 26%; font-weight: 800;"></td><td></td></tr>
+<tr><td style="width: 26%; font-weight: 800;"></td><td></td></tr></tbody></table>
+      
+      
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 12–13 &bull; Judgement on Significance • The Prize of 1066</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">How significant was England’s royal system — and Emma of Normandy’s cross-Channel ties — in making 1066 a crown worth fighting for?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — First Factor / Point</div>
+        <p>England’s royal system was hugely significant because it created a kingdom worth conquering. Around seventy licensed mints struck pure silver pennies, while sheriffs ran taxed shires and obeyed short wax-sealed writs sent from Westminster in Old English. Beneath that treasury stood hardworking village farmers ploughing grain and rearing sheep. Foreign leaders did not eye a weak island; they coveted northern Europe’s best-organised realm.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Queen Emma of Normandy’s cross-Channel ties mattered just as deeply by linking Normandy directly to that throne. Married first to Æthelred and then to Cnut, she paid writers to craft the Encomium Emmae Reginae, smoothing over rivalries to protect her sons. When her son Edward later exiled Earl Godwin in AD 1051, Duke William claimed he had been promised the crown during the quarrel.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Substantiated Verdict</div>
+        <p>Above all, wealth and diplomacy collided because Edward died childless on 5 January 1066. Had Edward left a strong adult son, rivals would have struggled to claim Westminster. Instead, England’s rich treasury met an empty throne, turning decades of clever state-building into an irresistible prize.</p>
+      </div>
+        </div>
+        
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> How did Alfred’s literacy legacy survive inside Edward’s writs?</div>
+    </div>
+  <script>
+    window.__autoFitPage1 = function () {
+      var wrap = document.querySelector('.p1-cover-wrap');
+      if (!wrap) return { p1Scale: 1, p1Height: 0 };
+      var chosen = 0.74;
+      for (var s = 1.18; s >= 0.74; s -= 0.015) {
+        wrap.style.setProperty('--p1-s', s.toFixed(3));
+        var h = wrap.getBoundingClientRect().height;
+        if (h <= 1010) {
+          chosen = s;
+          break;
+        }
+      }
+      wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+      var finalH = Math.round(wrap.getBoundingClientRect().height);
+      wrap.dataset.p1Scale = chosen.toFixed(3);
+      wrap.dataset.p1Height = String(finalH);
+      return { p1Scale: Number(chosen.toFixed(3)), p1Height: finalH };
+    };
+    window.addEventListener('beforeprint', window.__autoFitPage1);
+  </script>
+</body>
+</html>

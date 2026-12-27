@@ -28,6 +28,7 @@ const ACCENTS = {
   ks2_stone_to_iron_age: '#57534e',
   ks2_anglo_saxons_vikings: '#1e3a8a',
   // Key Stage 3
+  pre_1066_britain: '#7c2d12',
   medieval_england: '#7f1d1d',
   monarchy_religion_power: '#5b21b6',
   water_and_sanitation: '#075985',
@@ -62,6 +63,7 @@ const ACCENTS = {
 };
 
 const KS3_UNITS = new Set([
+  'pre_1066_britain',
   'medieval_england',
   'monarchy_religion_power',
   'water_and_sanitation',

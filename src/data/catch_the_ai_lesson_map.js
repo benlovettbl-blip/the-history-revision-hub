@@ -51,6 +51,7 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "ocr_foundations_of_rome",
   "ocr_persian_empire",
   "post_war_britain",
+  "pre_1066_britain",
   "richard_and_john",
   "russia_soviet_union",
   "second_british_empire",
@@ -1444,5 +1445,25 @@ export const CATCH_THE_AI_LESSON_MAP = {
   "ks3_local_history_detective::4": {
     "id": "lhd_plinths_public_memory",
     "label": "Evidence Audit: Did Britain’s Cities Agree on One Single Solution for Contested Statues?"
+  },
+  "pre_1066_britain::0": {
+    "id": "pre1066_roman_and_iron_age_evidence",
+    "label": "Evidence Audit: Should Historians Trust Caesar’s Books — and Did Britain Fall Silent After AD 410?"
+  },
+  "pre_1066_britain::1": {
+    "id": "pre1066_roman_and_iron_age_evidence",
+    "label": "Evidence Audit: Should Historians Trust Caesar’s Books — and Did Britain Fall Silent After AD 410?"
+  },
+  "pre_1066_britain::2": {
+    "id": "pre1066_alfred_vikings_dark_ages",
+    "label": "Evidence Audit: Did Alfred Save England Alone — and Were Vikings Strictly Violent Raiders?"
+  },
+  "pre_1066_britain::3": {
+    "id": "pre1066_alfred_vikings_dark_ages",
+    "label": "Evidence Audit: Did Alfred Save England Alone — and Were Vikings Strictly Violent Raiders?"
+  },
+  "pre_1066_britain::4": {
+    "id": "pre1066_emma_and_1066_prize",
+    "label": "Evidence Audit: Was Queen Emma’s Book Unbiased — and Did Kings Rule England With Empty Pockets?"
   }
 };

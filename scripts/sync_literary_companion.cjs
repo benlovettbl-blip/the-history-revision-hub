@@ -39,6 +39,7 @@ const KS2_KS3_UNITS = [
   'ks2_crime_and_punishment',
   'ks2_local_history_detective',
   'ks2_ww2',
+  'pre_1066_britain',
   'water_and_sanitation',
   'medieval_england',
   'ks3_migration_britain',

@@ -102,7 +102,8 @@ export function refreshSidebarUnits() {
     const ks3Units = getOrderedUnits([
       'water_and_sanitation',
       'medieval_england',
-      'ks3_migration_britain',
+      'pre_1066_britain',
+  'ks3_migration_britain',
       'medieval_world_connected',
       'monarchy_religion_power',
       'stuarts_civil_war',

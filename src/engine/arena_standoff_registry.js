@@ -38,6 +38,7 @@ import { MONARCHY_RELIGION_POWER_STANDOFFS } from './arena_standoffs/monarchy_re
 import { STUARTS_CIVIL_WAR_STANDOFFS } from './arena_standoffs/stuarts_civil_war.js';
 import { KS3_LOCAL_HISTORY_DETECTIVE_STANDOFFS } from './arena_standoffs/ks3_local_history_detective.js';
 import { KS3_MIGRATION_BRITAIN_STANDOFFS } from './arena_standoffs/ks3_migration_britain.js';
+import { PRE_1066_BRITAIN_STANDOFFS } from './arena_standoffs/pre_1066_britain.js';
 import { INDUSTRIALISATION_AND_EMPIRE_STANDOFFS } from './arena_standoffs/industrialisation_and_empire.js';
 import { GREAT_WAR_STANDOFFS } from './arena_standoffs/great_war.js';
 import { GREAT_WAR_PART2_STANDOFFS } from './arena_standoffs/great_war_part2.js';
@@ -114,6 +115,7 @@ export const ARENA_STANDOFF_REGISTRY = {
   stuarts_civil_war: STUARTS_CIVIL_WAR_STANDOFFS,
   ks3_local_history_detective: KS3_LOCAL_HISTORY_DETECTIVE_STANDOFFS,
   ks3_migration_britain: KS3_MIGRATION_BRITAIN_STANDOFFS,
+  pre_1066_britain: PRE_1066_BRITAIN_STANDOFFS,
   industrialisation_and_empire: INDUSTRIALISATION_AND_EMPIRE_STANDOFFS,
   great_war: GREAT_WAR_STANDOFFS,
   great_war_part2: GREAT_WAR_PART2_STANDOFFS,

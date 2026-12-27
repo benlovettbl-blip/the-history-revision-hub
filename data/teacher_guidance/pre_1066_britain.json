@@ -1,0 +1,134 @@
+{
+  "unit_id": "pre_1066_britain",
+  "title": "Before 1066: Thinking Like a Historian & Early Britain",
+  "year_group": "Year 7",
+  "overview": "A warm, rigorous 5-enquiry Year 7 Autumn 1 induction teaching chronology, provenance, inference, interpretations, and significance INSIDE real pre-1066 British history. Zero overlap with Migration L1, and hands off cleanly at 5 January 1066 to medieval_england Lesson 1.",
+  "safeguarding_and_impartiality": "Balanced multi-perspective framing throughout: includes British women (Cartimandua, Hild, Æthelflæd, Emma, Edith), Four Nations voices (Pictland/Alba, Powys/Wales, Ireland), ordinary Britons (Bath curse tablets, Cotton Tiberius ploughmen), and wider-world links (Byzantium, Abbasid Baghdad, Rome).",
+  "lessons": [
+    {
+      "lesson_number": 1,
+      "id": "l1_iron_age_roman_voices",
+      "title": "Enquiry 1: Iron Age Power & Roman Voices (c. 400 BC – AD 410)",
+      "enquiry": "What can buried Iron Age treasures, curse tablets, and Roman histories reveal about Britain before AD 410 — and what do they leave out?",
+      "primer": "Year 7 September induction taught strictly inside real Iron Age and Roman history rather than abstract “detective” worksheets. Pupils practise BC/AD/BCE/CE chronology, provenance without “bias = useless”, inference from objects, and recovering non-elite voices — with zero overlap with Migration L1 (no Vindolanda, Arbeia, or Aurelian Moors).",
+      "objectives": [
+        {
+          "objective": "Order BC/BCE and AD/CE dates confidently across Iron Age and Roman Britain.",
+          "primer": "Check Block 1 countdown line before starting.",
+          "question": "Which is longer: 400 BC to AD 43, or AD 43 to AD 410?"
+        },
+        {
+          "objective": "Explain why buried artefacts and written texts reveal different sides of the past.",
+          "primer": "Pair Source A with Source B, then Source D with Source C.",
+          "question": "Why do wooden homes disappear while gold shields and stone walls survive?"
+        },
+        {
+          "objective": "Explain provenance accurately without dismissing biased sources as useless.",
+          "primer": "Focus on Caesar and Tacitus’s audiences.",
+          "question": "What useful fact can we still learn from a boastful Roman book?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers BC/AD timeline hook, Narrative Blocks 1–4, and Sources A–C. Lesson B inspects Bath curse tablet Source D, Hoxne Hoard Source E, the Centrepiece Source Halo Thinking Lab, Partner Talk, and the 2-paragraph writing task."
+    },
+    {
+      "lesson_number": 2,
+      "id": "l2_kingdoms_faith_global_links",
+      "title": "Enquiry 2: Kingdoms, Faith & Global Links (c. AD 410 – 796)",
+      "enquiry": "How far did Britain change between the end of Roman rule and the reign of King Offa (c. AD 410–796)?",
+      "primer": "Challenges the outdated “Dark Ages” label through real change-and-continuity weighting (collapse of Roman urban tax systems vs rebuilding of literate kingdoms, Abbess Hild, Bede, Four Nations monuments, and Byzantine/Baghdad global ties).",
+      "objectives": [
+        {
+          "objective": "Distinguish what collapsed after AD 410 from what endured across Britain.",
+          "primer": "Use the Living Graph scale to avoid all-or-nothing answers.",
+          "question": "Did Roman towns and Latin writing change at the same speed?"
+        },
+        {
+          "objective": "Explain why Sutton Hoo’s eastern finds and Offa’s gold dinar reshape our view of early England.",
+          "primer": "Inspect Source A and Source D together.",
+          "question": "How did Mercia connect to Baghdad without flying there?"
+        },
+        {
+          "objective": "Recognise Welsh, Pictish, and Irish realms alongside Anglo-Saxon kingdoms.",
+          "primer": "Anchor Aberlemno and Pillar of Eliseg on the Layer 2 map.",
+          "question": "Why would teaching Mercia alone give an incomplete picture?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A maps AD 410–796 using Blocks 1–4 and Sources A–C. Lesson B examines Offa’s dinar (Source D) and Pillar of Eliseg (Source E), completes the Living Graph Thinking Lab, runs Partner Talk, and drafts the 3-step Change & Continuity response."
+    },
+    {
+      "lesson_number": 3,
+      "id": "l3_alfred_aethelflaed_england",
+      "title": "Enquiry 3: Alfred, Æthelflæd & Making England (AD 871 – 954)",
+      "enquiry": "Why did Wessex and Mercia survive the Viking wars and forge one Kingdom of England?",
+      "primer": "Teaches multi-causal weighing alongside reading chronicle silences/omissions. Steps above KS2’s heroic Alfred narrative by uniting Burghal Hidage tax maths, Æthelflæd’s erased Mercian Register role, and Irish Annals of Ulster balance on Brunanburh (937).",
+      "objectives": [
+        {
+          "objective": "Link military reform, literacy, and leadership as causes of English survival.",
+          "primer": "Use the Causal Web Thinking Lab to link boxes rather than listing.",
+          "question": "Could walls have worked without tax lists and loyal leaders?"
+        },
+        {
+          "objective": "Explain why reading the Mercian Register changes our view of Æthelflæd.",
+          "primer": "Direct pupils to Source D omission.",
+          "question": "What disappears when we trust only one royal chronicle?"
+        },
+        {
+          "objective": "Contrast English and Irish accounts of AD 937.",
+          "primer": "Compare praise poetry with dry mourning in Source E.",
+          "question": "How does winning change the adjectives a writer picks?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Blocks 1–4 and Sources A–C (walls + books). Lesson B compares Wessex silence vs Mercian Register (Source D) and Brunanburh perspectives (Source E), builds the Causal Web Thinking Lab, runs Partner Talk, and writes the 2–3 paragraph causal essay."
+    },
+    {
+      "lesson_number": 4,
+      "id": "l4_vikings_cnut_dark_ages_myth",
+      "title": "Enquiry 4: Raiders, Traders & the \"Dark Ages\" Myth (c. AD 866 – 1035)",
+      "enquiry": "Why do historians disagree about whether pre-1066 Britain was a violent \"Dark Age\" or a connected golden age?",
+      "primer": "Builds Year 7 Historical Interpretations clearly without intimidating university jargon (“The Traditional View” vs “The Modern View”). Pupils discover WHY honest historians reach opposite verdicts from the exact same century and learn to separate contemporary records (Cnut 1027) from later legends (tide story c. 1129).",
+      "objectives": [
+        {
+          "objective": "Contrast the Traditional View and Modern View of Viking-age England.",
+          "primer": "Use the Historian Audit grid to pair claims with exact clues.",
+          "question": "Which source backs the Traditional View most strongly?"
+        },
+        {
+          "objective": "Explain why later legends like Cnut and the tide differ from contemporary records.",
+          "primer": "Compare 1027 (Source D) with c. 1129 (Source E).",
+          "question": "What happens to a king’s story over one hundred years?"
+        },
+        {
+          "objective": "Explain that interpretations differ mainly because writers choose different evidence.",
+          "primer": "Synthesise Cuerdale, Gosforth, Wulfstan, and Cnut.",
+          "question": "Can both violence and peaceful trade be true at once?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A investigates Blocks 1–4 and Sources A–C. Lesson B contrasts Cnut’s 1027 Letter (Source D) and the c. 1129 tide engraving (Source E), runs the Historian Extract Audit Thinking Lab, Partner Talk, and the 3-step Interpretations response."
+    },
+    {
+      "lesson_number": 5,
+      "id": "l5_emma_godwin_prize_1066",
+      "title": "Enquiry 5: Emma, Godwin & the Prize of 1066 (c. 1002 – Jan 1066)",
+      "enquiry": "How significant was England’s royal system — and Emma of Normandy’s cross-Channel ties — in making 1066 a crown worth fighting for?",
+      "primer": "Culminates Year 7 Autumn 1 by synthesizing 1,400 years into a Significance judgement and setting up medieval_england Lesson 1 at 5 January 1066 — stopping cleanly at Edward’s deathbed with zero Stamford Bridge or Hastings retelling.",
+      "objectives": [
+        {
+          "objective": "Explain why England’s shires, sheriffs, writs, and silver mints made it a wealthy prize.",
+          "primer": "Inspect Sources A, B, and D together.",
+          "question": "How did Alfred’s literacy legacy survive inside Edward’s writs?"
+        },
+        {
+          "objective": "Explain how Queen Emma and Queen Edith used written history as political propaganda.",
+          "primer": "Compare Source C and Source E side by side.",
+          "question": "Why did both queens spend money on books instead of swords?"
+        },
+        {
+          "objective": "Judge which factor mattered most in triggering the January 1066 crisis.",
+          "primer": "Map factors on the Significance Matrix before drafting.",
+          "question": "Would Normandy have invaded a poor, weak island?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Blocks 1–4 and Sources A–D (wealth, writs, Emma, farm labour). Lesson B evaluates Queen Edith (Source E) and the 5 Jan 1066 handoff, completes the Significance Matrix Thinking Lab, runs Partner Talk, and writes the 3-paragraph Significance essay."
+    }
+  ]
+}

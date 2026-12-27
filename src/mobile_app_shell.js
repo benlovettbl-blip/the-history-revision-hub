@@ -80,6 +80,7 @@ export const CANONICAL_COURSES = [
 
   // Key Stage 3 (12 Units)
   { id: 'water_and_sanitation', title: 'Water & Sanitation (1250–Present)', group: 'ks3', badge: 'KS3 Thematic' },
+  { id: 'pre_1066_britain', title: 'Before 1066: Early Britain (c. 400 BC–Jan 1066)', group: 'ks3', badge: 'KS3 Year 7' },
   { id: 'medieval_england', title: 'Medieval England (1066–1485)', group: 'ks3', badge: 'KS3 Medieval' },
   { id: 'ks3_migration_britain', title: 'Migration to Britain (c. AD 43–1905)', group: 'ks3', badge: 'KS3 Thematic' },
   { id: 'medieval_world_connected', title: 'The Medieval World Connected (c. 900–1500)', group: 'ks3', badge: 'KS3 World Study' },
@@ -437,6 +438,7 @@ function getCourseThumbMeta(uId, liveUnit = {}) {
     the_shoah: 'center 20%',
     monarchy_religion_power: 'center 12%',
     stuarts_civil_war: 'center 45%',
+  pre_1066_britain: 'center 48%',
   ks3_local_history_detective: 'center 42%',
     first_british_empire: 'center 52%',
     medieval_england: 'center 38%',

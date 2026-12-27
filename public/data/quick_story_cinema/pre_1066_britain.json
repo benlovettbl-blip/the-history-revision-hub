@@ -1,0 +1,1991 @@
+{
+  "unitId": "pre_1066_britain",
+  "version": 1,
+  "lessons": [
+    {
+      "lessonId": "l1_iron_age_roman_voices",
+      "num": "01",
+      "shortTitle": "Iron Age & Roman Voices",
+      "label": "Iron Age Power & Roman Voices (c. 400 BC – AD 410)",
+      "takeaway": "Buried treasures like the Battersea Shield, Bath curse tablets, and the Hoxne Hoard test Roman books written by outsiders and conquerors.",
+      "cover": {
+        "title": "What Do Buried Objects Fix in Roman Books?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How can a bronze shield, a scratched lead tablet, and buried silver overturn proud Roman reports about early Britain?",
+        "hookSub": "Deep time (BC/BCE), Maiden Castle, Queen Cartimandua, Caesar, Tacitus, Aquae Sulis, and Hoxne.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Maiden Castle Iron Age hillfort earthworks, Dorset (CC BY-SA)",
+        "image": "/images/pre_1066_britain/pre1066_l1_maiden_castle.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Deep Time & Hillforts",
+          "date": "c. 400–54 BC",
+          "top": {
+            "kicker": "COUNTING BACKWARDS",
+            "title": "BC / BCE Before AD 1",
+            "sub": "**400 BC** comes **centuries earlier** than **54 BC**",
+            "tone": "blue"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "ORGANISED TRIBES",
+            "title": "Hillforts & River Bronze",
+            "sub": "**Maiden Castle** and the **Battersea Shield** prove high skill",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Two Views of Britons",
+          "date": "54 BC–AD 98",
+          "top": {
+            "kicker": "JULIUS CAESAR",
+            "num": "54 BC",
+            "sub": "Painted Britons as **wild fighters** clad in **skins**",
+            "tone": "red"
+          },
+          "pill": "CHECK BIAS",
+          "bottom": {
+            "kicker": "TACITUS & ARCHAEOLOGY",
+            "title": "Deals, Baths & Control",
+            "sub": "**Cartimandua** traded peace; **Tacitus** noted Roman **baths as control**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Roman Towns & Bath",
+          "date": "c. AD 100–350",
+          "kicker": "AQUAE SULIS",
+          "num": "Bath Spring",
+          "sub": "Shared worship blended **British Sulis** with **Roman Minerva**",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · LEAD TABLETS",
+              "title": "Ordinary Voices",
+              "sub": "Visitors cursed **cloak thieves** in **cramped Latin**",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · WIDE ACCESS",
+              "title": "Mixed Crowds",
+              "sub": "Men, women, **free and enslaved** shared the **hot pool**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "End of Roman Rule",
+          "date": "c. AD 407–410",
+          "kicker": "SUFFOLK OAK CHEST",
+          "num": "15,000+",
+          "sub": "**Roman gold and silver coins** buried inside the **Hoxne Hoard**",
+          "tone": "red",
+          "bullets": [
+            "Held **200 gold jewels** and **silver dining spoons**",
+            "Families hid wealth as **Roman armies withdrew**",
+            "Tax breakdown left **towns and villas fading**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Written vs Dug Clues",
+          "date": "Method",
+          "top": {
+            "kicker": "WRITTEN BOOKS",
+            "num": "Dates",
+            "sub": "Give **names, wars, and speeches** — yet carry **author bias**",
+            "tone": "blue"
+          },
+          "pill": "PAIR BOTH",
+          "bottom": {
+            "kicker": "ARCHAEOLOGY",
+            "title": "Silent Daily Proof",
+            "sub": "Catches **ordinary lives** that **elite writers** skipped",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Key Clues",
+          "date": "c. 400 BC–AD 410",
+          "rows": [
+            {
+              "kicker": "1 · IRON AGE",
+              "title": "Battersea Shield",
+              "sub": "**27 red glass studs** sunk in the **River Thames**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · ROMAN BATH",
+              "title": "Lead Curse Tablet",
+              "sub": "Ordinary **Latin pleas** dropped into the **hot spring**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · LATE ROME",
+              "title": "Hoxne Silver Hoard",
+              "sub": "**15,000+ coins** hidden around **AD 407–408**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Pair Objects With Books",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "STRENGTH",
+              "title": "Books Name People",
+              "body": "**Caesar** and **Tacitus** preserve **dates and leaders** like **Cartimandua**."
+            },
+            {
+              "kicker": "CHECK",
+              "title": "Objects Test Pride",
+              "body": "**Shields, tablets, and hoards** expose **one-sided boasts**."
+            },
+            {
+              "kicker": "GAP",
+              "title": "No British Books",
+              "body": "Iron Age Britons left **zero written histories** of their own."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which date happened earliest in history?",
+          "opts": [
+            "400 BC",
+            "54 BC",
+            "AD 43"
+          ],
+          "ans": 0,
+          "fb": "BC (or BCE) years count backwards towards year 1, so 400 BC happened centuries before 54 BC."
+        },
+        {
+          "q": "Why are the Bath lead curse tablets so valuable to historians?",
+          "opts": [
+            "They list emperors’ taxes",
+            "They preserve everyday voices of ordinary visitors",
+            "They describe Viking raids on York"
+          ],
+          "ans": 1,
+          "fb": "Scratched by ordinary visitors in Roman Bath, lead tablets reveal everyday thefts and beliefs missed by elite books."
+        },
+        {
+          "q": "Roughly how many coins were buried inside the Hoxne Hoard?",
+          "opts": [
+            "About 150",
+            "About 1,500",
+            "Over 15,000"
+          ],
+          "ans": 2,
+          "fb": "Buried around AD 407–408, the oak chest held over 15,000 Roman gold and silver coins."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l1_maiden_castle.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 8.41,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Early Britain, 400 BC to AD 410. What do buried treasures reveal that proud Roman authors chose to leave out?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Deep Time & Craft",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l1_battersea_shield.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 8.41,
+          "durSec": 11.65,
+          "isPullBack": false,
+          "scale": 1.56,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Years marked BC count backwards toward year 1. Centuries before Rome invaded, skilled British makers riveted twenty-seven red glass studs onto bronze shields like the Battersea Shield."
+        },
+        {
+          "id": "b2",
+          "label": "3. Roman Outsider Books",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l1_roman_verulamium.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 20.06,
+          "durSec": 11.87,
+          "isPullBack": false,
+          "scale": 1.44,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 50,
+          "subtitle": "Julius Caesar barely crossed Kent in 54 BC, yet claimed Britons wore skins and dyed themselves blue. Because Roman books survived, that boast shaped memories for centuries."
+        },
+        {
+          "id": "b3",
+          "label": "4. Queens & Roman Control",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l1_aquae_sulis_bath.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 31.93,
+          "durSec": 12.37,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "When Rome invaded in AD 43, not everyone resisted blindly. Northern queen Cartimandua struck deals for protection. Later, Tacitus admitted baths and togas dressed up Roman control."
+        },
+        {
+          "id": "b4",
+          "label": "5. Bath Curse Tablets",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l1_bath_curse_tablet.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 44.3,
+          "durSec": 9.9,
+          "isPullBack": false,
+          "scale": 1.5,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "At Aquae Sulis, modern Bath, ordinary visitors dropped folded lead sheets into the hot spring. They asked the goddess Sulis Minerva to punish thieves stealing cloaks."
+        },
+        {
+          "id": "b5",
+          "label": "6. Hoxne Silver Panic",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l1_hoxne_hoard.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 54.2,
+          "durSec": 10.89,
+          "isPullBack": false,
+          "scale": 1.44,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "Around AD 407, Roman soldiers and taxes began failing. One nervous Suffolk family buried an oak chest packed with over 15,000 coins and gold jewellery."
+        },
+        {
+          "id": "b6",
+          "label": "7. Why Combine Both",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/pre_1066_britain/pre1066_cover_hero.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 65.09,
+          "durSec": 11.6,
+          "isPullBack": false,
+          "scale": 1.38,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Written accounts preserve exact dates and named leaders like Cartimandua. Yet archaeology tests Roman pride and recovers everyday voices that emperors never cared to record."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Clues Side by Side",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l1_battersea_shield.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 76.69,
+          "durSec": 11.13,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Compare all three finds: fine Iron Age bronze, an everyday lead plea, and panicked late Roman silver. Together they track power shifting across eight centuries.",
+          "compareImages": [
+            {
+              "label": "Battersea Shield",
+              "src": "/images/pre_1066_britain/pre1066_l1_battersea_shield.jpg"
+            },
+            {
+              "label": "Bath Curse Tablet",
+              "src": "/images/pre_1066_britain/pre1066_l1_bath_curse_tablet.jpg"
+            },
+            {
+              "label": "Hoxne Silver Hoard",
+              "src": "/images/pre_1066_britain/pre1066_l1_hoxne_hoard.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l1_maiden_castle.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 8,
+          "graphicPart": null,
+          "startSec": 87.82,
+          "durSec": 8.68,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "So never trust one type of clue alone. Roman books offer dates and names, while buried metal exposes bias and ordinary life."
+        },
+        {
+          "id": "b9",
+          "label": "10. Next Stop: AD 410",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l1_maiden_castle.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 9,
+          "graphicPart": null,
+          "startSec": 96.5,
+          "durSec": 12.01,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Once Roman coins stopped arriving in AD 410, did Britain really collapse into darkness? Next, we dig open Sutton Hoo and check Baghdad’s gold."
+        }
+      ],
+      "audio": "/audio/visual_sheets/pre_1066_britain/l01_cinema.mp3?v=1ade1c1b",
+      "durationSec": 108.5
+    },
+    {
+      "lessonId": "l2_kingdoms_faith_global_links",
+      "num": "02",
+      "shortTitle": "Kingdoms & Global Links",
+      "label": "Kingdoms, Faith & Global Links (c. AD 410 – 796)",
+      "takeaway": "While Roman stone towns shrank after AD 410, Sutton Hoo silver, Bede’s five-language Britain, Pictish and Welsh stones, and Offa’s gold dinar prove vivid global links.",
+      "cover": {
+        "title": "How Much Changed After Rome Left Britain?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Did Britain truly go dark after AD 410 — or did kings, scholars, and traders build new links reaching Baghdad?",
+        "hookSub": "Sutton Hoo, Abbess Hild, Bede, Aberlemno Stone, Pillar of Eliseg, Offa’s Dyke, and the gold dinar.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Sutton Hoo royal burial mounds, Suffolk (CC BY-SA)",
+        "image": "/images/pre_1066_britain/pre1066_l2_sutton_hoo_mounds.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "After Roman Taxes Ended",
+          "date": "c. AD 410",
+          "top": {
+            "kicker": "REAL CHANGE",
+            "title": "Stone Towns Shrank",
+            "sub": "**Paid armies and taxes** ended; villas faded fast",
+            "tone": "red"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "NEW KINGDOMS",
+            "title": "Seven Rival Realms",
+            "sub": "East Anglia, **Northumbria**, and **Mercia** competed with neighbours",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Sutton Hoo Global Finds",
+          "date": "c. AD 625",
+          "top": {
+            "kicker": "MOUND 1 TREASURE",
+            "num": "AD 625",
+            "sub": "Imported **Byzantine silver** and **eastern hunting bucket**",
+            "tone": "gold"
+          },
+          "pill": "GLOBAL",
+          "bottom": {
+            "kicker": "LOCAL POWER",
+            "title": "27-Metre Ship Burial",
+            "sub": "Displayed wealth beside a **tidal Suffolk river**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Learning & Five Tongues",
+          "date": "AD 731",
+          "kicker": "BEDE AT JARROW",
+          "num": "5 Languages",
+          "sub": "Britain spoke **English, Welsh, Irish, Pictish, and Latin**",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · ABBESS HILD",
+              "title": "Whitby Monastery",
+              "sub": "Trained **bishops** and hosted **major debates**",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · BEDE (AD 731)",
+              "title": "English History",
+              "sub": "Used **AD dating** across **early Britain**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Four Nations Stones",
+          "date": "c. AD 685–820",
+          "kicker": "BEYOND ENGLAND",
+          "num": "2 Monuments",
+          "sub": "Carved pride survived across **Scotland** and **Wales**",
+          "tone": "gold",
+          "bullets": [
+            "**Aberlemno Stone** in Angus carved **Pictish shield lines**",
+            "**Pillar of Eliseg** honoured **Powys resisting Mercia**",
+            "Rival borders ran beside **Offa’s massive earth dyke**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Mercia Copies Baghdad",
+          "date": "c. AD 774",
+          "top": {
+            "kicker": "ABBASID CALIPHATE",
+            "num": "Baghdad",
+            "sub": "**Caliph al-Mansur** minted the richest **gold dinar**",
+            "tone": "gold"
+          },
+          "pill": "COPIED",
+          "bottom": {
+            "kicker": "KING OFFA",
+            "title": "Offa’s Imitation Dinar",
+            "sub": "Kept **Arabic lines** around his own **Latin name**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Connected Early Britain",
+          "date": "AD 625–796",
+          "rows": [
+            {
+              "kicker": "1 · EAST ANGLIA",
+              "title": "Sutton Hoo Silver",
+              "sub": "Linked directly to **Byzantine workshops**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · SCOTLAND",
+              "title": "Aberlemno Stone",
+              "sub": "Sculpted **Pictish pride** in Angus",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · MERCIA",
+              "title": "Offa’s Gold Dinar",
+              "sub": "Copied **Abbasid Baghdad** around **AD 774**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Shrinking Towns, Growing Links",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "CHANGE",
+              "title": "No Roman Taxes",
+              "body": "Stone towns and **paid legions** vanished after **AD 410**."
+            },
+            {
+              "kicker": "REBUILDING",
+              "title": "Faith & Books",
+              "body": "**Hild, Bede**, and carved stones kept **learning alive**."
+            },
+            {
+              "kicker": "TRADE",
+              "title": "Global Reach",
+              "body": "**Sutton Hoo** and **Offa’s dinar** reached the **Mediterranean and Baghdad**."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which distant empire’s gold dinar did King Offa’s c. AD 774 coin copy?",
+          "opts": [
+            "The Roman Empire",
+            "The Abbasid Caliphate in Baghdad",
+            "The Inca Empire"
+          ],
+          "ans": 1,
+          "fb": "Offa’s gold coin copied a dinar minted in Baghdad under Abbasid Caliph al-Mansur in AD 773–774."
+        },
+        {
+          "q": "How many spoken languages did Bede list in Britain in AD 731?",
+          "opts": [
+            "Two",
+            "Three",
+            "Five"
+          ],
+          "ans": 2,
+          "fb": "Bede listed English, British (Welsh), Irish, Pictish, and Latin uniting church study."
+        },
+        {
+          "q": "Which monument near Llangollen honours Welsh resistance against Mercia?",
+          "opts": [
+            "The Pillar of Eliseg",
+            "Maiden Castle",
+            "Wareham Burh"
+          ],
+          "ans": 0,
+          "fb": "King Cyngen of Powys raised the Pillar of Eliseg in the early ninth century to celebrate pushing back Mercia."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/pre_1066_britain/pre1066_l2_sutton_hoo_mounds.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 9.02,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Britain, AD 410 to 796. Did leaving Rome plunge these islands into silence, or spark new global links?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Sutton Hoo Gold",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/pre_1066_britain/pre1066_l2_sutton_hoo_buckle.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 9.02,
+          "durSec": 12.58,
+          "isPullBack": false,
+          "scale": 1.54,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Stone towns and Roman taxes truly shrank after AD 410. Yet inside Mound 1 at Sutton Hoo, gold filigree shimmered beside royal weapons around AD 625."
+        },
+        {
+          "id": "b2",
+          "label": "3. Byzantine Silver",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l2_sutton_hoo_silver.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 21.6,
+          "durSec": 10.19,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "An engraved Byzantine hunting bucket and Mediterranean silver lay right inside that Suffolk burial. Even distant kings traded far beyond Britain’s foggy shores."
+        },
+        {
+          "id": "b3",
+          "label": "4. Hild & Bede",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/pre_1066_britain/pre1066_l2_jarrow_church.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 31.78,
+          "durSec": 11.62,
+          "isPullBack": false,
+          "scale": 1.44,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "Monasteries became powerhouses of learning. Abbess Hild ran Whitby’s famous hall. At Jarrow in AD 731, Bede recorded five languages uniting Britain through Latin."
+        },
+        {
+          "id": "b4",
+          "label": "5. Pictish Stone Pride",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l2_aberlemno_stone.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 43.4,
+          "durSec": 9.94,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "North in Scotland, Pictish carvers cut fierce shield lines at Aberlemno. Britain was never purely English; Scots, Picts, and Welsh kingdoms shaped every border."
+        },
+        {
+          "id": "b5",
+          "label": "6. Offa’s Dyke & Wales",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/pre_1066_britain/pre1066_l2_offas_dyke.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 53.34,
+          "durSec": 9.81,
+          "isPullBack": false,
+          "scale": 1.42,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Along Wales, King Offa built a towering earth barrier to mark Mercia’s edge. Yet Welsh rulers answered back, raising the Pillar of Eliseg in Powys."
+        },
+        {
+          "id": "b6",
+          "label": "7. Offa’s Baghdad Gold",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l2_offa_dinar.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 63.15,
+          "durSec": 10.68,
+          "isPullBack": false,
+          "scale": 1.5,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Even more surprising, around AD 774 Offa minted a gold coin copying Caliph al-Mansur’s dinar from Baghdad. Arabic curls framed Offa’s Latin name right on the gold."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Global Links",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/pre_1066_britain/pre1066_l2_pillar_of_eliseg.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 73.83,
+          "durSec": 12.05,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Hold three clues together: eastern Mediterranean silver, carved Pictish stone, and a Baghdad-copied gold dinar. Change after Rome mixed shrinkage with bold new connections.",
+          "compareImages": [
+            {
+              "label": "Sutton Hoo Silver",
+              "src": "/images/pre_1066_britain/pre1066_l2_sutton_hoo_silver.jpg"
+            },
+            {
+              "label": "Aberlemno Stone",
+              "src": "/images/pre_1066_britain/pre1066_l2_aberlemno_stone.jpg"
+            },
+            {
+              "label": "Offa’s Gold Dinar",
+              "src": "/images/pre_1066_britain/pre1066_l2_offa_dinar.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l2_sutton_hoo_mounds.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 8,
+          "graphicPart": null,
+          "startSec": 85.88,
+          "durSec": 9.73,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "So change was real after AD 410, as stone cities emptied. Yet monks, four-nations kings, and distant trade kept early Britain brightly connected."
+        },
+        {
+          "id": "b9",
+          "label": "10. Next Stop: Vikings",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/pre_1066_britain/pre1066_l2_sutton_hoo_mounds.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 9,
+          "graphicPart": null,
+          "startSec": 95.61,
+          "durSec": 11.95,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Then Viking armies smashed three of four English kingdoms. Next, watch Alfred, Æthelflæd, and Æthelstan turn survival into one Kingdom of England."
+        }
+      ],
+      "audio": "/audio/visual_sheets/pre_1066_britain/l02_cinema.mp3?v=53c02869",
+      "durationSec": 107.6
+    },
+    {
+      "lessonId": "l3_alfred_aethelflaed_england",
+      "num": "03",
+      "shortTitle": "Making England",
+      "label": "Alfred, Æthelflæd & Making England (AD 871 – 954)",
+      "takeaway": "England did not appear by accident: walled burhs, translated books, Æthelflæd’s Mercian forts, and Æthelstan’s victory at Brunanburh built one realm together.",
+      "cover": {
+        "title": "How Did Wessex & Mercia Forge One England?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did walled turf towns, Old English books, and a Mercian woman commander stop Viking conquest and unite England?",
+        "hookSub": "Wareham & Chester burhs, Burghal Hidage, Alfred Jewel, Æthelflæd, Charter S416, and Brunanburh.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Wareham burh earthwork walls, Dorset (CC BY-SA)",
+        "image": "/images/pre_1066_britain/pre1066_l3_wareham_burh.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Fortress Network",
+          "date": "AD 878–899",
+          "top": {
+            "kicker": "DEFENCE REFORM",
+            "title": "Burhs & Burghal Hidage",
+            "sub": "**Four men** per pole of **fortress wall** across **Wessex**",
+            "tone": "blue"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "ARMY & SHIPS",
+            "title": "Rotating Fyrd",
+            "sub": "Half farmed while **half fought** beside **longer warships**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Books Build Unity",
+          "date": "c. AD 890",
+          "top": {
+            "kicker": "ALFRED’S WARNING",
+            "num": "Humber",
+            "sub": "Few priests could **translate one Latin letter**",
+            "tone": "red"
+          },
+          "pill": "REVIVAL",
+          "bottom": {
+            "kicker": "ALFRED JEWEL",
+            "title": "Old English Learning",
+            "sub": "Sent **translated books** and **gold pointers** to bishops",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Æthelflæd of Mercia",
+          "date": "AD 911–918",
+          "kicker": "LADY OF THE MERCIANS",
+          "num": "913–918",
+          "sub": "Alfred’s daughter built **forts** across **central England**",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · MERCIAN FORTS",
+              "title": "Tamworth & Chester",
+              "sub": "Repaired walls and took **Derby and Leicester**",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · ARCHIVE SILENCE",
+              "title": "Wessex Left Her Out",
+              "sub": "Separate **Mercian Register** saved her record",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Æthelstan & Union",
+          "date": "AD 924–937",
+          "kicker": "CHARTER S416",
+          "num": "AD 937",
+          "sub": "**King of the English** crowned above rival northern coalitions",
+          "tone": "blue",
+          "bullets": [
+            "**Charter S416** gathered **Welsh princes** and **earls** in **931**",
+            "**Brunanburh (937)** crushed a **northern alliance**",
+            "By **954**, **York** joined one **Kingdom of England**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Who Did Most?",
+          "date": "Causation",
+          "top": {
+            "kicker": "WALLS & ARMS",
+            "num": "Safety",
+            "sub": "Kept **raiders out** so **crops and taxes** survived",
+            "tone": "blue"
+          },
+          "pill": "LINKED",
+          "bottom": {
+            "kicker": "LEADERS & BOOKS",
+            "title": "Shared Identity",
+            "sub": "**Old English**, **Æthelflæd**, and **Æthelstan** forged unity",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Turning Points",
+          "date": "AD 878–937",
+          "rows": [
+            {
+              "kicker": "1 · DEFENCE",
+              "title": "Wareham & Burhs",
+              "sub": "Walled refuges tied to **land tax lists**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "2 · LEARNING",
+              "title": "Alfred Jewel",
+              "sub": "Matched **translated Old English books**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "3 · UNION",
+              "title": "Charter S416 (931)",
+              "sub": "Styled **Æthelstan** King of the **English**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Walls, Books & Teamwork",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "ALFRED",
+              "title": "Saved Wessex",
+              "body": "**Burhs, fyrd**, and **translated books** kept learning alive."
+            },
+            {
+              "kicker": "ÆTHELFLÆD",
+              "title": "Built Mercia’s Line",
+              "body": "Fortified **Tamworth and Chester** to push back **Danelaw**."
+            },
+            {
+              "kicker": "ÆTHELSTAN",
+              "title": "Finished the Union",
+              "body": "**Charter S416** and **Brunanburh** forged one **England**."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What did the Burghal Hidage calculate?",
+          "opts": [
+            "How much wine monks drank",
+            "How many land hides supplied defenders for each walled burh",
+            "The route to Baghdad"
+          ],
+          "ans": 1,
+          "fb": "It tied land taxes straight to wall length: four men for every pole of fortress wall."
+        },
+        {
+          "q": "Why did Wessex’s main chronicle say so little about Æthelflæd’s victories?",
+          "opts": [
+            "She lost every battle",
+            "She ruled in Roman Italy",
+            "Wessex scribes protected her brother Edward’s fame"
+          ],
+          "ans": 2,
+          "fb": "Only the separate Mercian Register preserved her capture of Derby and Leicester without bloodshed."
+        },
+        {
+          "q": "Which title did Charter S416 use for Æthelstan in AD 931?",
+          "opts": [
+            "King of the English",
+            "Emperor of Rome",
+            "Duke of Normandy"
+          ],
+          "ans": 0,
+          "fb": "Royal Charter S416 named Æthelstan ‘King of the English’ alongside witnessing Welsh princes."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l3_wareham_burh.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 8.47,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "England, AD 871 to 954. How did Wessex and Mercia stop Viking conquest and forge one kingdom?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Burhs & Rotating Army",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l3_chester_walls.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 8.47,
+          "durSec": 10.45,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 50,
+          "subtitle": "King Alfred realised lone battles were not enough. He built walled burhs tied to taxes in the Burghal Hidage. Meanwhile, a rotating army kept half the farmers harvesting."
+        },
+        {
+          "id": "b2",
+          "label": "3. Alfred Jewel & Books",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l3_alfred_jewel.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 18.92,
+          "durSec": 13.59,
+          "isPullBack": false,
+          "scale": 1.54,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Walls saved lives, while books saved identity. Alfred mourned empty libraries south of the Humber. He sent bishops Old English translations alongside gold pointers like the Alfred Jewel."
+        },
+        {
+          "id": "b3",
+          "label": "4. Charter S416 & Æthelstan",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l3_charter_s416.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 32.51,
+          "durSec": 12.1,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Alfred’s grandson Æthelstan pushed unity even further. Charter S416 named him King of the English in 931. Six years later, he won a fierce victory at Brunanburh."
+        },
+        {
+          "id": "b4",
+          "label": "5. Mercian Fortifications",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l2_offas_dyke.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 44.61,
+          "durSec": 12.48,
+          "isPullBack": false,
+          "scale": 1.44,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Yet Alfred did not act alone. His daughter Æthelflæd ruled Mercia from 911 to 918. She fortified Tamworth, Stafford, and Chester, capturing Derby and Leicester calmly."
+        },
+        {
+          "id": "b5",
+          "label": "6. Pressure on Danelaw",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l4_cuerdale_hoard.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 57.09,
+          "durSec": 10.63,
+          "isPullBack": false,
+          "scale": 1.42,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Notice how Wessex’s main chronicle kept quiet about Æthelflæd to protect her brother’s fame. Only the separate Mercian Register preserved her crucial role pushing back Danelaw armies."
+        },
+        {
+          "id": "b6",
+          "label": "7. York Joins by 954",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l4_tynwald_hill.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 67.72,
+          "durSec": 11.9,
+          "isPullBack": false,
+          "scale": 1.42,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "By AD 954, Norse kings left York for good. Separate Anglo-Saxon kingdoms had finally become one shared realm — though Scotland, Wales, and the Isle of Man stayed distinct."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Pillars of Union",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l2_pillar_of_eliseg.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 79.62,
+          "durSec": 11.4,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Place the three pillars side by side: turf burhs saved land, translated books shared identity, and bold charters crowned one Kingdom of England.",
+          "compareImages": [
+            {
+              "label": "Wareham Burh",
+              "src": "/images/pre_1066_britain/pre1066_l3_wareham_burh.jpg"
+            },
+            {
+              "label": "Alfred Jewel",
+              "src": "/images/pre_1066_britain/pre1066_l3_alfred_jewel.jpg"
+            },
+            {
+              "label": "Charter S416 (931)",
+              "src": "/images/pre_1066_britain/pre1066_l3_charter_s416.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l3_wareham_burh.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 8,
+          "graphicPart": null,
+          "startSec": 91.01,
+          "durSec": 9.74,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "So Alfred alone did not invent England. Stone walls, shared Old English learning, Æthelflæd’s forts, and Æthelstan’s victories built it together."
+        },
+        {
+          "id": "b9",
+          "label": "10. Next Stop: Vikings",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l3_wareham_burh.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 9,
+          "graphicPart": null,
+          "startSec": 100.75,
+          "durSec": 11.47,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Wait — were Vikings strictly monsters who burned books? Next, we test that ‘Dark Ages’ myth beside forty kilograms of silver and King Cnut’s North Sea Empire."
+        }
+      ],
+      "audio": "/audio/visual_sheets/pre_1066_britain/l03_cinema.mp3?v=d6f0be41",
+      "durationSec": 112.2
+    },
+    {
+      "lessonId": "l4_vikings_cnut_dark_ages_myth",
+      "num": "04",
+      "shortTitle": "The Dark Ages Myth",
+      "label": "Raiders, Traders & the \"Dark Ages\" Myth (c. AD 866 – 1035)",
+      "takeaway": "Historians clash because wartime sermons stress real Viking violence, while Cuerdale silver, Gosforth Cross, and Cnut’s 1027 letter prove trade, blending, and law.",
+      "cover": {
+        "title": "Was Pre-1066 Britain Really a Dark Age?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why do older books call this period a violent Dark Age while modern evidence uncovers silver trade and North Sea laws?",
+        "hookSub": "Cuerdale Hoard, Gosforth Cross, Tynwald Hill, Wulfstan’s Sermon, Cnut’s 1027 letter, and the tide legend.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Tynwald Hill Norse open-air assembly mound, Isle of Man (CC BY-SA)",
+        "image": "/images/pre_1066_britain/pre1066_l4_tynwald_hill.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Two Competing Views",
+          "date": "c. 866–1035",
+          "top": {
+            "kicker": "TRADITIONAL VIEW",
+            "title": "Raids & Fear",
+            "sub": "Built on **burning abbeys** and **Wulfstan’s 1014 sermon**",
+            "tone": "red"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "MODERN VIEW",
+            "title": "Trade, Art & Law",
+            "sub": "Built on **hoards, crosses**, and **Cnut’s 1027 letter**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Silver & Mixing",
+          "date": "c. AD 905",
+          "top": {
+            "kicker": "CUERDALE HOARD",
+            "num": "8,600+",
+            "sub": "**40 kg** of **hacksilver, arm-rings**, and **foreign coins**",
+            "tone": "gold"
+          },
+          "pill": "TRADERS",
+          "bottom": {
+            "kicker": "GOSFORTH CROSS",
+            "title": "Two Faiths on One Stone",
+            "sub": "**Odin and Fenrir** beside **Christian carvings**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "King Cnut’s Empire",
+          "date": "AD 1016–1035",
+          "kicker": "NORTH SEA REALM",
+          "num": "3 Kingdoms",
+          "sub": "Ruled **England, Denmark, and Norway** together",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · 1027 LETTER",
+              "title": "Promise of Fair Law",
+              "sub": "Forbade sheriffs from **robbing the poor**",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · 1129 LEGEND",
+              "title": "Later Tide Story",
+              "sub": "Added nearly a **century after Cnut died**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Why Stories Bend",
+          "date": "Interpretations",
+          "kicker": "HISTORIAN SKILL",
+          "num": "Check Date",
+          "sub": "Separate **lifetime clues** from **later legends**",
+          "tone": "gold",
+          "bullets": [
+            "**Henry of Huntingdon (c. 1129)** wrote a **lesson on pride**",
+            "Later painters turned it into a **silly ruler**",
+            "Always ask **who wrote first** and **why**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Violence Was Real Too",
+          "date": "AD 1014",
+          "top": {
+            "kicker": "ARCHBISHOP WULFSTAN",
+            "num": "1014",
+            "sub": "Warned of **raids, hunger, and bloodshed** in shires",
+            "tone": "red"
+          },
+          "pill": "BALANCE",
+          "bottom": {
+            "kicker": "TYNWALD HILL",
+            "title": "Open-Air Law Mound",
+            "sub": "Norse assemblies settled disputes by **spoken law**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Test Pieces",
+          "date": "c. 905–1129",
+          "rows": [
+            {
+              "kicker": "1 · SILVER",
+              "title": "Cuerdale Hoard",
+              "sub": "**40 kg** of mixed **Norse, English, and Islamic** silver",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · CARVING",
+              "title": "Gosforth Cross",
+              "sub": "**Norse myth** and **Christian scenes** blended together",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · LEGEND",
+              "title": "1129 Tide Story",
+              "sub": "Written **100 years after** Cnut’s reign",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Neither Pure Chaos Nor Calm",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "TRADITIONAL",
+              "title": "Violence Happened",
+              "body": "**Wulfstan’s 1014 sermon** recorded genuine **war and fear**."
+            },
+            {
+              "kicker": "MODERN",
+              "title": "Settlement & Trade",
+              "body": "**Cuerdale, Gosforth**, and **Tynwald** show vibrant **society**."
+            },
+            {
+              "kicker": "SKILL",
+              "title": "Test Later Tales",
+              "body": "Separate **Cnut’s 1027 letter** from **1129 legends**."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which three kingdoms formed King Cnut’s North Sea Empire by 1028?",
+          "opts": [
+            "England, France, and Spain",
+            "England, Denmark, and Norway",
+            "Wales, Ireland, and Scotland"
+          ],
+          "ans": 1,
+          "fb": "Cnut united England, Denmark, and Norway across one linked North Sea Empire."
+        },
+        {
+          "q": "When was the famous beach-chair tide story about Cnut first written down?",
+          "opts": [
+            "During Cnut’s own lifetime (1027)",
+            "Around AD 1129 by Henry of Huntingdon",
+            "In 1066 on the Bayeux Tapestry"
+          ],
+          "ans": 1,
+          "fb": "Henry of Huntingdon wrote the story nearly a century after Cnut died to teach a lesson about humility."
+        },
+        {
+          "q": "What does the Gosforth Cross in Cumbria show?",
+          "opts": [
+            "Only Roman battle scenes",
+            "Purely Islamic geometric patterns",
+            "Norse mythological scenes carved beside Christian images"
+          ],
+          "ans": 2,
+          "fb": "Its red sandstone panels blend Odin and Fenrir right beside Christian scenes, showing shared communities."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/pre_1066_britain/pre1066_l4_tynwald_hill.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 8.88,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Britain, AD 866 to 1035. Why do historians disagree about calling the Viking age a bleak Dark Age?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Cuerdale Trade Silver",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/pre_1066_britain/pre1066_l4_cuerdale_hoard.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 8.88,
+          "durSec": 12.83,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Violence was real — Archbishop Wulfstan warned of bloodshed in 1014. Yet Cuerdale’s hoard held 40 kilograms of hacksilver and coins from across Europe and Islamic lands."
+        },
+        {
+          "id": "b2",
+          "label": "3. Gosforth Cross",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l4_gosforth_cross.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 21.71,
+          "durSec": 9.62,
+          "isPullBack": false,
+          "scale": 1.5,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "In Cumbria, the tall Gosforth Cross mixes Norse myth with Christian art on one stone. Settlers and locals lived side by side, swapping stories and styles."
+        },
+        {
+          "id": "b3",
+          "label": "4. Cnut’s Silver Penny",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/pre_1066_britain/pre1066_l4_cnut_penny.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 31.33,
+          "durSec": 11.12,
+          "isPullBack": false,
+          "scale": 1.52,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "By 1028, Danish king Cnut ruled England, Denmark, and Norway as one North Sea Empire. Trusted silver pennies kept trade buzzing across busy coastal ports."
+        },
+        {
+          "id": "b4",
+          "label": "5. Cnut’s 1027 Letter",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l4_cnut_emma_liber_vitae.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 42.45,
+          "durSec": 8.64,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "In 1027, Cnut wrote openly to England promising fair laws and forbidding sheriffs from robbing the poor. That sounds far from a lawless pirate."
+        },
+        {
+          "id": "b5",
+          "label": "6. The 1129 Tide Legend",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/pre_1066_britain/pre1066_l4_cnut_tide.png",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 51.09,
+          "durSec": 12.22,
+          "isPullBack": false,
+          "scale": 1.44,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Yet most people only know Cnut ordering waves to stop. Henry of Huntingdon invented or recorded that beach tale around 1129 — almost a century after Cnut died."
+        },
+        {
+          "id": "b6",
+          "label": "7. Why Views Clash",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l3_chester_walls.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 63.31,
+          "durSec": 9.61,
+          "isPullBack": false,
+          "scale": 1.4,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Later writers lean hard on dramatic sermons and call the whole era dark. Modern scholars add archaeology, mints, and open-air law mounds to balance the verdict."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Test Clues",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/pre_1066_britain/pre1066_l4_cuerdale_hoard.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 72.93,
+          "durSec": 9.7,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Set Cuerdale silver beside the Gosforth Cross and the later tide painting. Interpretations split because different writers pick different clues and different centuries.",
+          "compareImages": [
+            {
+              "label": "Cuerdale Hoard",
+              "src": "/images/pre_1066_britain/pre1066_l4_cuerdale_hoard.jpg"
+            },
+            {
+              "label": "Gosforth Cross",
+              "src": "/images/pre_1066_britain/pre1066_l4_gosforth_cross.jpg"
+            },
+            {
+              "label": "1129 Tide Legend",
+              "src": "/images/pre_1066_britain/pre1066_l4_cnut_tide.png"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l4_tynwald_hill.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 8,
+          "graphicPart": null,
+          "startSec": 82.63,
+          "durSec": 7.4,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "So Viking Britain held both fierce raids and smart law-making. Dropping the lazy ‘Dark Ages’ label keeps both sides honest."
+        },
+        {
+          "id": "b9",
+          "label": "10. Next Stop: 1066",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/pre_1066_britain/pre1066_l4_tynwald_hill.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 9,
+          "graphicPart": null,
+          "startSec": 90.03,
+          "durSec": 12.11,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "One huge question remains. How did Queen Emma’s ties and England’s silver turn January 1066 into Europe’s richest and most dangerous throne?"
+        }
+      ],
+      "audio": "/audio/visual_sheets/pre_1066_britain/l04_cinema.mp3?v=2a19a18e",
+      "durationSec": 102.2
+    },
+    {
+      "lessonId": "l5_emma_godwin_prize_1066",
+      "num": "05",
+      "shortTitle": "The Prize of 1066",
+      "label": "Emma, Godwin & the Prize of 1066 (c. 1002 – Jan 1066)",
+      "takeaway": "Pure silver pennies, shire writs, rich ploughland, Queen Emma’s Norman ties, and Edward’s childless death turned England in January 1066 into an irresistible prize.",
+      "cover": {
+        "title": "Why Was England Such a Prize in January 1066?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did coins, sealed writs, and Queen Emma’s cross-Channel family make an empty English throne worth risking an invasion for?",
+        "hookSub": "Silver pennies, shires & sheriffs, royal writs, ploughmen, Encomium Emmae, Godwin, and 5 Jan 1066.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Late Anglo-Saxon stone tower at Earls Barton, Northamptonshire (CC BY-SA)",
+        "image": "/images/pre_1066_britain/pre1066_l5_earls_barton_tower.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "A Wealthy Royal System",
+          "date": "c. 1042–1065",
+          "top": {
+            "kicker": "SILVER & TAX",
+            "title": "Pure Silver Pennies",
+            "sub": "Controlled mints struck **trusted royal coins** across towns",
+            "tone": "gold"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "LOCAL CONTROL",
+            "title": "Shires & Sealed Writs",
+            "sub": "**Sheriffs** obeyed short **Old English orders** stamped in wax",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Who Built That Wealth?",
+          "date": "c. AD 1050",
+          "top": {
+            "kicker": "ROYAL COURT",
+            "num": "Writs",
+            "sub": "Kings, **bishops**, and **Godwin earls** held land and silver",
+            "tone": "blue"
+          },
+          "pill": "FED BY",
+          "bottom": {
+            "kicker": "COTTON TIBERIUS",
+            "title": "Peasants & Ploughs",
+            "sub": "Oxen and **farm workers** sustained every **royal crown**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Queen Emma of Normandy",
+          "date": "c. 1002–1042",
+          "kicker": "CROSS-CHANNEL TIES",
+          "num": "2 Kings",
+          "sub": "Married **Æthelred** and **Cnut**, linking three realms",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · HER OWN BOOK",
+              "title": "Encomium Emmae",
+              "sub": "Paid a monk to **defend her sons** in Latin",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · NORMAN BRIDGE",
+              "title": "Edward’s Youth",
+              "sub": "Sheltered across the **Channel in Normandy**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Threshold of 1066",
+          "date": "5 Jan 1066",
+          "kicker": "NO LIVING CHILD",
+          "num": "5 Jan 1066",
+          "sub": "**Edward the Confessor** died childless at **Westminster**",
+          "tone": "red",
+          "bullets": [
+            "**Earl Godwin’s family** held vast English earldoms",
+            "**Normandy** claimed blood ties through **Queen Emma**",
+            "**England’s wealth** waited for whoever claimed the crown"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Three Big Factors",
+          "date": "Significance",
+          "top": {
+            "kicker": "WEALTH & SYSTEM",
+            "num": "Prize",
+            "sub": "**Pennies, shires, and writs** tempted rival rulers",
+            "tone": "gold"
+          },
+          "pill": "CRISIS",
+          "bottom": {
+            "kicker": "NO CLEAR HEIR",
+            "title": "Open Contest",
+            "sub": "**Emma’s ties** and **childless death** lit the fuse",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Clues to 1066",
+          "date": "c. 1041–1065",
+          "rows": [
+            {
+              "kicker": "1 · COINAGE",
+              "title": "Edward’s Silver Penny",
+              "sub": "Pure weight minted across **England**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · ORDER",
+              "title": "Wax-Sealed Writ",
+              "sub": "Short **Old English** commands to sheriffs",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · POLITICS",
+              "title": "Encomium Emmae",
+              "sub": "Queen’s book proving **cross-Channel power**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Threshold of 1066",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "WEALTH",
+              "title": "Silver & Farms",
+              "body": "**Mints, taxes, and ploughs** made England richly tempting."
+            },
+            {
+              "kicker": "POWER",
+              "title": "Shires & Writs",
+              "body": "Swift **royal orders** meant real control from **day one**."
+            },
+            {
+              "kicker": "TRIGGER",
+              "title": "5 January 1066",
+              "body": "**Emma’s ties** and **no heir** opened the race for **Hastings**."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "In which language were Edward the Confessor’s wax-sealed royal writs written?",
+          "opts": [
+            "Old English",
+            "Greek",
+            "French"
+          ],
+          "ans": 0,
+          "fb": "Edward’s writs carried his wax seal and greeted bishops, earls, and local thanes in plain Old English."
+        },
+        {
+          "q": "Why did Queen Emma commission the Encomium Emmae Reginae?",
+          "opts": [
+            "To list wool taxes",
+            "To defend her reputation and her sons’ royal claims",
+            "To teach ploughing methods"
+          ],
+          "ans": 1,
+          "fb": "Paid for by Emma herself around AD 1041–1042, the Latin book praised her family during fierce succession rivalry."
+        },
+        {
+          "q": "On which exact date did Edward the Confessor die childless at Westminster?",
+          "opts": [
+            "14 October 1066",
+            "25 December 1066",
+            "5 January 1066"
+          ],
+          "ans": 2,
+          "fb": "Edward died childless on 5 January 1066 — leaving Europe’s richest kingdom suddenly without a clear heir."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l5_earls_barton_tower.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 8.57,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "England, c. 1002 to January 1066. Why did Europe’s rivals see this throne as such a dazzling prize?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Pure Silver Pennies",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l5_edward_penny.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 8.57,
+          "durSec": 10.76,
+          "isPullBack": false,
+          "scale": 1.54,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "England was remarkably well run. Licensed towns struck pure silver pennies bearing King Edward’s name. Whoever captured the crown captured trusted money and steady taxes."
+        },
+        {
+          "id": "b2",
+          "label": "3. Shires & Sealed Writs",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l5_edward_writ.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 19.33,
+          "durSec": 10.4,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Commands travelled quickly too. Local shires answered royal sheriffs carrying short Old English writs stamped with heavy wax seals. Few European kingdoms matched that reach."
+        },
+        {
+          "id": "b3",
+          "label": "4. Farming Wealth Below",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l5_plough_calendar.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 29.73,
+          "durSec": 10.47,
+          "isPullBack": false,
+          "scale": 1.44,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Behind every silver penny stood hard mud and muscle. Workers guiding oxen across dark English ploughland produced the grain and wool taxes that financed royal power."
+        },
+        {
+          "id": "b4",
+          "label": "5. Queen Emma’s Book",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l5_encomium_emmae.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 40.2,
+          "durSec": 9.95,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Emma of Normandy stood right at the centre. Married to two kings, she paid a monk to write her Encomium around 1041, defending her sons’ claim."
+        },
+        {
+          "id": "b5",
+          "label": "6. Edward & Godwin",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l5_edward_bayeux.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 50.15,
+          "durSec": 9.8,
+          "isPullBack": false,
+          "scale": 1.44,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "When Edward the Confessor took the throne, Earl Godwin’s powerful family rivalled Emma’s Norman relatives. Both camps watched Westminster closely as the king grew older."
+        },
+        {
+          "id": "b6",
+          "label": "7. Across the Channel",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l4_cnut_emma_liber_vitae.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 59.95,
+          "durSec": 10,
+          "isPullBack": false,
+          "scale": 1.42,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Emma’s Norman and Danish ties meant English politics spilled directly across the sea. No rival ruler looked at England as a distant, empty island."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Clues Together",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l5_edward_penny.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 69.95,
+          "durSec": 10.87,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Place coin, writ, and queen’s book side by side. Wealth, sharp administration, and tangled family ties combined to set up Europe’s fiercest succession crisis.",
+          "compareImages": [
+            {
+              "label": "Edward’s Penny",
+              "src": "/images/pre_1066_britain/pre1066_l5_edward_penny.jpg"
+            },
+            {
+              "label": "Wax-Sealed Writ",
+              "src": "/images/pre_1066_britain/pre1066_l5_edward_writ.jpg"
+            },
+            {
+              "label": "Encomium Emmae",
+              "src": "/images/pre_1066_britain/pre1066_l5_encomium_emmae.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l5_earls_barton_tower.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 8,
+          "graphicPart": null,
+          "startSec": 80.82,
+          "durSec": 12.03,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "On 5 January 1066, King Edward died childless at Westminster. England’s wealth made the crown priceless; the empty throne made war almost certain."
+        },
+        {
+          "id": "b9",
+          "label": "10. Bridge to 1066",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/pre_1066_britain/pre1066_l5_earls_barton_tower.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 9,
+          "graphicPart": null,
+          "startSec": 92.85,
+          "durSec": 9.36,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "That brings us straight to the threshold of Hastings. Continue into Medieval England to see who claimed the prize — and who changed Britain next."
+        }
+      ],
+      "audio": "/audio/visual_sheets/pre_1066_britain/l05_cinema.mp3?v=03469edc",
+      "durationSec": 102.2
+    }
+  ]
+}

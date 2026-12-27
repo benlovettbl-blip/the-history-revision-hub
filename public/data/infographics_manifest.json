@@ -22216,5 +22216,142 @@
         "Outcome (Verdict): History vs Public Memory — History vs Public Memory"
       ]
     }
+  ],
+  "pre_1066_britain": [
+    {
+      "unit": "pre_1066_britain",
+      "lessonId": "l1_iron_age_roman_voices",
+      "slug": "pre_1066_britain_l01_visual_story_sheet",
+      "title": "Iron Age Power & Roman Voices (400 BC–AD 410)",
+      "topic": "Enquiry 1: Iron Age Power & Roman Voices (c. 400 BC – AD 410)",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "audio": "/audio/visual_sheets/pre_1066_britain/l01_cinema.mp3?v=1ade1c1b",
+      "durationSec": 108.5,
+      "stepNum": 1,
+      "stepTotal": 5,
+      "lessonIndex": 0,
+      "ktBadge": "KS3 • Enquiry 1",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/pre_1066_britain/pre1066_l1_battersea_shield.jpg",
+      "interactiveUrl": "/units/pre_1066_britain/visual_sheets/lesson_01_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (c. 350–54 BC): Deep Time & Painted Myths — Deep Time & Painted Myths",
+        "Stage 2 (AD 43–98): Client Queens & Roman Bias — Client Queens & Roman Bias",
+        "Stage 3 (2nd–4th C.): Voices From the Bath Spring — Voices From the Bath Spring",
+        "Stage 4 (AD 407–408): Silver Buried in Panic — Silver Buried in Panic",
+        "Stage 5 (Before AD 410): Bias & Buried Clues — Bias & Buried Clues",
+        "Outcome (c. 400 BC–410): Two Lenses Beat One — Two Lenses Beat One"
+      ]
+    },
+    {
+      "unit": "pre_1066_britain",
+      "lessonId": "l2_kingdoms_faith_global_links",
+      "slug": "pre_1066_britain_l02_visual_story_sheet",
+      "title": "Kingdoms, Faith & Global Links (AD 410–796)",
+      "topic": "Enquiry 2: Kingdoms, Faith & Global Links (c. AD 410 – 796)",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "audio": "/audio/visual_sheets/pre_1066_britain/l02_cinema.mp3?v=53c02869",
+      "durationSec": 107.6,
+      "stepNum": 2,
+      "stepTotal": 5,
+      "lessonIndex": 1,
+      "ktBadge": "KS3 • Enquiry 2",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/pre_1066_britain/pre1066_l2_sutton_hoo_buckle.jpg",
+      "interactiveUrl": "/units/pre_1066_britain/visual_sheets/lesson_02_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (AD 410–625): Rival Kingdoms & Silver — Rival Kingdoms & Silver",
+        "Stage 2 (AD 657–731): Hild, Bede & Latin Learning — Hild, Bede & Latin Learning",
+        "Stage 3 (7th–9th C.): Wales, Pictland & Stones — Wales, Pictland & Stones",
+        "Stage 4 (AD 757–796): Offa’s Gold Dinar & Dyke — Offa’s Gold Dinar & Dyke",
+        "Stage 5 (AD 410–796): Rethinking the Dark Ages — Rethinking the Dark Ages",
+        "Outcome (By AD 796): Connected Rebuilding — Connected Rebuilding"
+      ]
+    },
+    {
+      "unit": "pre_1066_britain",
+      "lessonId": "l3_alfred_aethelflaed_england",
+      "slug": "pre_1066_britain_l03_visual_story_sheet",
+      "title": "Alfred, Æthelflæd & Making England (AD 871–954)",
+      "topic": "Enquiry 3: Alfred, Æthelflæd & Making England (AD 871 – 954)",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "audio": "/audio/visual_sheets/pre_1066_britain/l03_cinema.mp3?v=d6f0be41",
+      "durationSec": 112.2,
+      "stepNum": 3,
+      "stepTotal": 5,
+      "lessonIndex": 2,
+      "ktBadge": "KS3 • Enquiry 3",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/pre_1066_britain/pre1066_l3_wareham_burh.jpg",
+      "interactiveUrl": "/units/pre_1066_britain/visual_sheets/lesson_03_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (AD 871–878): One Kingdom Left Standing — One Kingdom Left Standing",
+        "Stage 2 (AD 880–899): Town Walls & English Books — Town Walls & English Books",
+        "Stage 3 (AD 911–918): Æthelflæd & Missing Pages — Æthelflæd & Missing Pages",
+        "Stage 4 (AD 924–954): Brunanburh & One Crown — Brunanburh & One Crown",
+        "Stage 5 (By AD 954): Forging One Kingdom — Forging One Kingdom",
+        "Outcome (AD 871–954): Check Chronicle Silence — Check Chronicle Silence"
+      ]
+    },
+    {
+      "unit": "pre_1066_britain",
+      "lessonId": "l4_vikings_cnut_dark_ages_myth",
+      "slug": "pre_1066_britain_l04_visual_story_sheet",
+      "title": "Raiders, Traders & the Dark Ages Myth (AD 866–1035)",
+      "topic": "Enquiry 4: Raiders, Traders & the \"Dark Ages\" Myth (c. AD 866 – 1035)",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "audio": "/audio/visual_sheets/pre_1066_britain/l04_cinema.mp3?v=2a19a18e",
+      "durationSec": 102.2,
+      "stepNum": 4,
+      "stepTotal": 5,
+      "lessonIndex": 3,
+      "ktBadge": "KS3 • Enquiry 4",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/pre_1066_britain/pre1066_l4_tynwald_hill.jpg",
+      "interactiveUrl": "/units/pre_1066_britain/visual_sheets/lesson_04_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (AD 866–954): Silver Hoards & Stone Cross — Silver Hoards & Stone Cross",
+        "Stage 2 (AD 991–1016): Raids & Heavy Danegeld — Raids & Heavy Danegeld",
+        "Stage 3 (AD 1016–1035): Cnut’s North Sea Empire — Cnut’s North Sea Empire",
+        "Stage 4 (1129–Today): Traditional vs Modern View — Traditional vs Modern View",
+        "Stage 5 (AD 866–1035): Why Historians Disagree — Why Historians Disagree",
+        "Outcome (1035 Verdict): Check Which Clue Counts — Check Which Clue Counts"
+      ]
+    },
+    {
+      "unit": "pre_1066_britain",
+      "lessonId": "l5_emma_godwin_prize_1066",
+      "slug": "pre_1066_britain_l05_visual_story_sheet",
+      "title": "Emma, Godwin & the Prize of 1066 (1002–Jan 1066)",
+      "topic": "Enquiry 5: Emma, Godwin & the Prize of 1066 (c. 1002 – Jan 1066)",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "audio": "/audio/visual_sheets/pre_1066_britain/l05_cinema.mp3?v=03469edc",
+      "durationSec": 102.2,
+      "stepNum": 5,
+      "stepTotal": 5,
+      "lessonIndex": 4,
+      "ktBadge": "KS3 • Enquiry 5",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/pre_1066_britain/pre1066_l5_earls_barton_tower.jpg",
+      "interactiveUrl": "/units/pre_1066_britain/visual_sheets/lesson_05_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (c. 1002–1065): Silver Mints & Sealed Writs — Silver Mints & Sealed Writs",
+        "Stage 2 (AD 1002–1042): Queen Emma & Royal Spin — Queen Emma & Royal Spin",
+        "Stage 3 (AD 1042–1053): Edward, Godwin & 1051 — Edward, Godwin & 1051",
+        "Stage 4 (AD 1053–1065): Westminster & Rural Wealth — Westminster & Rural Wealth",
+        "Stage 5 (5 Jan 1066): Eve of 1066 — Eve of 1066",
+        "Outcome (January 1066): Threshold of Hastings — Threshold of Hastings"
+      ]
+    }
   ]
 }

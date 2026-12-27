@@ -31,6 +31,7 @@ const UNIT_META = {
   ks2_anglo_saxons_vikings: { era: 'medieval', sort: 120, shortTitle: 'Anglo-Saxons & Vikings', year: 'KS2 · Y4–6', dates: 'AD 410 – 1066' },
   ks2_early_islamic_baghdad: { era: 'medieval', sort: 130, shortTitle: 'Early Islamic Baghdad', year: 'KS2 · Y4–6', dates: 'AD 762 – 1258' },
   ks2_kingdom_of_benin: { era: 'medieval', sort: 140, shortTitle: 'Kingdom of Benin', year: 'KS2 · Y4–6', dates: 'c. AD 900 – 1897' },
+  pre_1066_britain: { era: 'ancient', sort: 95, shortTitle: 'Before 1066: Early Britain', year: 'KS3 · Y7', dates: 'c. 400 BC – Jan 1066' },
   medieval_england: { era: 'medieval', sort: 150, shortTitle: 'Medieval England', year: 'KS3 · Y7', dates: '1066 – 1485' },
   ks3_migration_britain: { era: 'medieval', sort: 155, shortTitle: 'Migration to Britain', year: 'KS3 · Y7', dates: 'c. AD 43 – 1905' },
   medieval_world_connected: { era: 'medieval', sort: 160, shortTitle: 'A Connected Medieval World', year: 'KS3 · Y8', dates: 'c. 1000 – 1500' },

@@ -1,0 +1,165 @@
+{
+  "unitId": "pre_1066_britain",
+  "id": "pre1066_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "pre_1066_britain_unit_cover"
+  ],
+  "title": "Before 1066: Thinking Like a Historian & Early Britain",
+  "eyebrow": "KS3 YEAR 7 AUTUMN 1 • c. 400 BC – JAN 1066",
+  "image": "/images/pre_1066_britain/pre1066_cover_hero.jpg",
+  "credit": "Archival plates & museum collections: Roman Baths (Diego Delso, CC BY-SA 4.0), Maiden Castle, Battersea Shield, Aquae Sulis Curse Tablet, Sutton Hoo Mounds, Offa’s Gold Dinar, Wareham Burh, Alfred Jewel, Tynwald Hill, Gosforth Cross, Earls Barton Tower & Encomium Emmae Reginae (Public Domain / CC BY-SA)",
+  "coldOpenSec": 2.1,
+  "actSwellSec": 0.85,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.4,
+  "openingTitle": {
+    "eyebrow": "KS3 HISTORY • YEAR 7",
+    "title": "Before 1066: Early Britain",
+    "subtitle": "How do historians unlock fifteen centuries before the Norman Conquest?"
+  },
+  "closingTitle": {
+    "eyebrow": "IRON AGE, ROME, KINGDOMS & VIKINGS",
+    "title": "January 1066: a wealthy kingdom with no clear heir.",
+    "tagline": "Five Enquiries • Thinking Like a Historian • Early Britain"
+  },
+  "scorePrompt": "Create a 90-second strictly instrumental BBC documentary trailer score for an atmospheric Year 7 history series on ancient and early medieval Britain before 1066. Strictly NO vocals, NO singing, NO humming, NO choir. Three-act arc: Act 1 warm solo acoustic harp and mellow low drone at 74 BPM; Act 2 crisp frame drum pulse and rich orchestral strings rising to 96 BPM; Act 3 drops cleanly to gentle harp and resonant strings ending on an open fifth. Mixed softly in the mid-range for crystal-clear voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we dig into the first mound: When written books and buried objects disagree about the past, which clue should historians trust first?",
+    "tip": "Pick one clue you just glimpsed — a bronze shield, a curse tablet, a gold dinar, or a royal book — and tell your partner why in sixty seconds.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and see whether your detective rule changed.",
+    "museumCta": {
+      "unitId": "pre_1066_britain",
+      "label": "Bonus: Unit Museum"
+    },
+    "enquiries": [
+      { "index": 0, "num": "1", "title": "Iron Age Power & Roman Voices" },
+      { "index": 1, "num": "2", "title": "Kingdoms, Faith & Global Links" },
+      { "index": 2, "num": "3", "title": "Alfred, Æthelflæd & Making England" },
+      { "index": 3, "num": "4", "title": "Raiders, Traders & the Dark Ages Myth" },
+      { "index": 4, "num": "5", "title": "Emma, Godwin & the Prize of 1066" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Before 1066",
+      "eraBadge": "c. 400 BC",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, intriguing British female documentary narrator opening a sweeping journey into deep time",
+      "image": "/images/pre_1066_britain/pre1066_l1_maiden_castle.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.18,
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 48,
+      "pauseAfterSec": 0.14,
+      "text": "History did not start in 1066. Grass hills already hid fortified towns long before Rome arrived."
+    },
+    {
+      "id": "b2",
+      "label": "2. Objects vs Books",
+      "eraBadge": "ROMAN BRITAIN",
+      "speaker": "Curator Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, sharp British male historian weighing physical proof against proud Roman writing",
+      "image": "/images/pre_1066_britain/pre1066_l1_bath_curse_tablet.jpg",
+      "objectPosition": "50% 48%",
+      "compareImages": [
+        { "image": "/images/pre_1066_britain/pre1066_l1_battersea_shield.jpg", "label": "Battersea Shield", "objectPosition": "50% 45%" },
+        { "image": "/images/pre_1066_britain/pre1066_l1_bath_curse_tablet.jpg", "label": "Bath Curse Tablet", "objectPosition": "50% 48%" }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Roman generals wrote boasts; bronze shields and muddy Bath curse tablets tell what they skipped."
+    },
+    {
+      "id": "b3",
+      "label": "3. Connected Kingdoms",
+      "eraBadge": "AD 625–796",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "expansive, luminous British female narrator widening Britain to the medieval world",
+      "image": "/images/pre_1066_britain/pre1066_l2_sutton_hoo_mounds.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.16,
+      "scale": 1.02,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.14,
+      "text": "After Rome left, Sutton Hoo silver and King Offa’s Baghdad-copied gold kept Britain globally linked."
+    },
+    {
+      "id": "b4",
+      "label": "4. Walls & Books",
+      "eraBadge": "AD 871–954",
+      "speaker": "Curator Lens",
+      "voiceKey": "male_historian",
+      "style": "firm, brisk British male historian highlighting teamwork and survival",
+      "image": "/images/pre_1066_britain/pre1066_l3_wareham_burh.jpg",
+      "objectPosition": "50% 52%",
+      "compareImages": [
+        { "image": "/images/pre_1066_britain/pre1066_l3_wareham_burh.jpg", "label": "Walled Burhs", "objectPosition": "50% 52%" },
+        { "image": "/images/pre_1066_britain/pre1066_l3_alfred_jewel.jpg", "label": "Alfred Jewel", "objectPosition": "50% 45%" }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Alfred and Æthelflæd built walled towns and translated books, slowly forging one Kingdom of England."
+    },
+    {
+      "id": "b5",
+      "label": "5. Dark Ages Myth?",
+      "eraBadge": "AD 866–1035",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "thoughtful, challenging British female narrator testing competing historical interpretations",
+      "image": "/images/pre_1066_britain/pre1066_l4_gosforth_cross.jpg",
+      "objectPosition": "50% 44%",
+      "startScale": 1.14,
+      "scale": 1.02,
+      "originX": 50,
+      "originY": 44,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.16,
+      "text": "Vikings brought brutal raids — yet also carved crosses, traded silver, and built Cnut’s North Sea Empire."
+    },
+    {
+      "id": "b6",
+      "label": "6. Queen Emma’s World",
+      "eraBadge": "c. AD 1041",
+      "speaker": "Curator Lens",
+      "voiceKey": "male_historian",
+      "style": "poised, analytical British male historian shifting into late Anglo-Saxon intrigue",
+      "image": "/images/pre_1066_britain/pre1066_l5_encomium_emmae.jpg",
+      "objectPosition": "50% 42%",
+      "startScale": 1.14,
+      "scale": 1.02,
+      "originX": 50,
+      "originY": 42,
+      "scoreDrop": true,
+      "pauseAfterSec": 0.18,
+      "text": "Queen Emma hired monks to defend her name, linking England tightly to Normandy and Denmark."
+    },
+    {
+      "id": "b7",
+      "label": "7. Eve of 1066",
+      "eraBadge": "5 JAN 1066",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, suspenseful British female narrator landing cleanly at the threshold of Hastings",
+      "image": "/images/pre_1066_britain/pre1066_cover_hero.jpg",
+      "objectPosition": "50% 48%",
+      "scale": 1.02,
+      "originX": 50,
+      "originY": 48,
+      "isPullBack": true,
+      "pauseAfterSec": 0.2,
+      "text": "Pure silver, sealed writs, and no clear heir. Five enquiries take you straight to January 1066."
+    }
+  ]
+}

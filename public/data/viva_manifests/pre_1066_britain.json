@@ -1,0 +1,508 @@
+{
+  "unitId": "pre_1066_britain",
+  "unitTitle": "Before 1066: Thinking Like a Historian & Early Britain",
+  "keyStage": "ks3",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "l1_iron_age_roman_voices",
+      "index": 0,
+      "title": "Enquiry 1: Iron Age Power & Roman Voices (c. 400 BC – AD 410)",
+      "enquiry": "What can buried Iron Age treasures, curse tablets, and Roman histories reveal about Britain before AD 410 — and what do they leave out?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "pre1066_l1_task",
+          "tariff": "Enquiry Writing • Evidential Enquiry (2 Paragraphs • KS3)",
+          "prompt": "What can buried Iron Age treasures, curse tablets, and Roman histories reveal about Britain before AD 410 — and what do they leave out?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "c. 400–54 BC: Deep Time and Painted Myths",
+          "question": "Why do historians treat Caesar’s account of Britons with care?",
+          "digest": "Time stretches backwards far past 1066. Years labelled BC , also written BCE , count down towards year AD 1. That means 400 BC came long before 54 BC, when Julius Caesar crossed the sea. During those centuries, British…"
+        },
+        {
+          "step": 2,
+          "title": "AD 43–84: Client Queens and Roman Bias",
+          "question": "How did Cartimandua keep power while Rome ruled nearby?",
+          "digest": "Power did not fall in one battle. When Rome invaded in AD 43, some British rulers fought hard while others cut sharp deals to stay safe. Queen Cartimandua led the powerful Brigantes tribe in northern Britain as a loyal…"
+        },
+        {
+          "step": 3,
+          "title": "2nd–4th Century AD: Voices From the Bath Spring",
+          "question": "Who wrote the lead tablets dropped into the Bath spring?",
+          "digest": "Steaming mineral water bubbled beneath stone arches at Aquae Sulis , modern Bath. Rich guests came to pray and show off wealth. Ordinary locals came too, dropping scratched lead squares into the sacred green pool to beg…"
+        },
+        {
+          "step": 4,
+          "title": "AD 407–410: Silver Buried in Panic",
+          "question": "What does the Hoxne Hoard suggest about Britain near AD 408?",
+          "digest": "Roman rule crumbled quickly after AD 400. Emperors pulled troops away from Britain to fight rival generals across mainland Europe. Without steady wages or garrisons, town markets slowed and raiders probed the eastern…"
+        },
+        {
+          "step": 5,
+          "title": "Weighing Bias and Buried Clues",
+          "question": "Why must historians read Roman books beside buried objects?",
+          "digest": "Written histories from Caesar and Tacitus are biased because both men wrote for Roman readers. Even so, bias does not make a source useless. Checking its provenance tells us what Roman rulers valued, feared, or wished…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Bronze Artefact): The Battersea Shield (c. 350–50 BC)",
+          "provenance": "British Museum, London • Iron Age Britain (found 1857)",
+          "summary": "Discovered in the River Thames at Battersea in 1857, this bronze shield cover measures nearly 80 centimetres tall. Craftworkers riveted twenty-seven red glass studs into curving raised patterns. Its surface shows zero deep sword dents or battle cuts, and…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Written History): Julius Caesar, The Gallic War, Book 5 (c. 54 BC)",
+          "provenance": "Adapted from Julius Caesar, Gallic War 5.14 (written c. 54–52 BC for the Roman Senate)",
+          "summary": "“Most of the inland Britons do not sow corn, but live on milk and flesh, and are clad with skins. All the Britons dye themselves with woad, which makes a bluish colour, so they look more terrible in battle.”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Roman Account): Tacitus, Agricola, Chapter 21 (c. AD 98)",
+          "provenance": "Adapted from Tacitus, Agricola 21 (writing c. AD 98 about his father-in-law’s rule)",
+          "summary": "“To tempt scattered and warlike Britons into peace through comfort, Agricola praised those who built temples, marketplaces, and fine houses. Soon the sons of chiefs wore the toga and enjoyed baths and feasts. In their ignorance, they called it civilisation,…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Lead Tablet): Curse Tablet From Aquae Sulis, Bath (c. 2nd–4th Century AD)",
+          "provenance": "Roman Baths Collection, Bath • Tab. Sulis lead tablets",
+          "summary": "A thin lead sheet scratched by hand and dropped into the hot spring at Bath. Translated examples ask the goddess Sulis Minerva to punish thieves who stole a bronze vessel, a hooded cloak, or six silver coins, praying the thief might find “no sleep” until the…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Buried Hoard): The Hoxne Hoard, Suffolk (c. AD 407–408)",
+          "provenance": "British Museum, London • Discovered Hoxne, Suffolk, 1992",
+          "summary": "Found by a metal detectorist in 1992, this oak chest held over 15,000 Roman gold and silver coins, 200 items of gold jewellery, and silver dining spoons. It even included silver pepper pots, showing spice once reached East Anglia from as far away as India.…"
+        }
+      ],
+      "vocab": [
+        "Chronology",
+        "BC / BCE",
+        "Hillfort",
+        "Provenance",
+        "Inference",
+        "Client Ruler",
+        "Hoard",
+        "Queen Cartimandua",
+        "Tacitus",
+        "Abbess Hild of Whitby",
+        "The Venerable Bede",
+        "King Offa of Mercia",
+        "King Cyngen of Powys",
+        "King Alfred of Wessex",
+        "Æthelflæd, Lady of the Mercians",
+        "King Æthelstan",
+        "King Cnut",
+        "Queen Emma of Normandy",
+        "Queen Edith of Wessex"
+      ]
+    },
+    {
+      "id": "l2_kingdoms_faith_global_links",
+      "index": 1,
+      "title": "Enquiry 2: Kingdoms, Faith & Global Links (c. AD 410 – 796)",
+      "enquiry": "How far did Britain change between the end of Roman rule and the reign of King Offa (c. AD 410–796)?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "pre1066_l2_task",
+          "tariff": "Enquiry Writing • Change & Continuity (3 Short Steps • KS3)",
+          "prompt": "How far did Britain change between the end of Roman rule and the reign of King Offa (c. AD 410–796)?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "AD 410–625: Rival Kingdoms and Distant Silver",
+          "question": "Where did the silver buried at Sutton Hoo come from?",
+          "digest": "Britain broke into rivals after AD 410. Stone towns emptied, Roman coins stopped arriving, and rival kingdoms formed a patchwork called the Heptarchy , including Northumbria, Mercia, and Wessex. Welsh princes and…"
+        },
+        {
+          "step": 2,
+          "title": "AD 657–731: Hild, Bede, and Latin Learning",
+          "question": "How did Hild and Bede keep Latin learning alive?",
+          "digest": "One monk changed how Britain remembered itself. At Jarrow in Northumbria, the Venerable Bede finished his History of the English Church and People in AD 731. He used Latin books, letters, and eyewitness stories to trace…"
+        },
+        {
+          "step": 3,
+          "title": "7th–9th Century: Wales, Pictland, and Proud Stones",
+          "question": "What did the Aberlemno and Eliseg stones celebrate?",
+          "digest": "Old English kings never ruled the whole island. Far north in Pictland , later part of Alba, carvers chiselled detailed warriors and riders onto stone slabs like Aberlemno . Across the Irish Sea, Gaelic monks traded…"
+        },
+        {
+          "step": 4,
+          "title": "AD 757–796: Offa’s Gold Dinar and Great Dyke",
+          "question": "Which distant coin did King Offa copy in gold?",
+          "digest": "King Offa of Mercia thought on a global scale. Around AD 774, his workshop struck a rare gold dinar copying a coin issued by Caliph al-Mansur in Abbasid Baghdad. Arabic script ran around the rim, while bold Latin…"
+        },
+        {
+          "step": 5,
+          "title": "Rethinking the “Dark Ages”",
+          "question": "Why do modern historians reject the “Dark Ages” label?",
+          "digest": "Calling AD 410 to 796 the “Dark Ages” hides a split picture. Roman cities, central tax systems, and paved roads certainly fell apart after AD 410. Britain broke into rival English, Welsh, Pictish, and Irish kingdoms…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Metal Vessel Detail): Byzantine Hunting Bucket From Sutton Hoo (c. AD 625)",
+          "provenance": "Sutton Hoo Collection / British Museum • Early 7th century AD",
+          "summary": "A close-up of an imported eastern Mediterranean copper-alloy bucket buried inside Mound 1 at Sutton Hoo, engraved with a running hunter and curved bow. Made in the Byzantine world far from Suffolk, it lay beside gold clasps and silver dishes marked with…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Monastic Book): Bede, History of the English Church and People (AD 731)",
+          "provenance": "Adapted from Bede, History of the English Church and People, Book I, Chapter 1 (AD 731)",
+          "summary": "“At this present time, in Britain, five languages are spoken: English, British [Welsh], Irish, Pictish, and Latin. Through the study of holy books, Latin has become common to them all.”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Carved Stone): Aberlemno No. 2 Sculpted Pictish Stone (8th Century AD)",
+          "provenance": "Aberlemno, Angus, Scotland • 8th century AD (Public Domain photo)",
+          "summary": "Standing in Aberlemno churchyard in Angus, Scotland, this sandstone slab shows lines of Pictish foot soldiers locking spears and shields against attacking horsemen. Scholars link it to a major Pictish victory over Northumbria in AD 685."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Gold Coin): King Offa’s Imitation Gold Dinar (c. AD 774)",
+          "provenance": "British Museum, London • c. AD 774 (weight 4.28g gold)",
+          "summary": "Struck in Mercia under King Offa (AD 757–796), this gold coin closely copies a dinar minted in Baghdad in AD 773 to 774 by Abbasid Caliph al-Mansur. The engraver kept the Arabic lines around the edge, adding “OFFA REX” upside down across the middle."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Inscribed Cross-Shaft): The Pillar of Eliseg, Powys (Early 9th Century)",
+          "provenance": "Near Valle Crucis Abbey, Llangollen, Wales • Erected early 9th century",
+          "summary": "Raised near Llangollen in Wales by King Cyngen of Powys, this tall carved stone shaft remembers his great-grandfather Eliseg, who pushed back Mercian power. Its weathered Latin words once traced Welsh royal roots back past Rome to early British leaders."
+        }
+      ],
+      "vocab": [
+        "Dark Ages",
+        "Heptarchy",
+        "Continuity",
+        "Monastery",
+        "Byzantine",
+        "Dinar",
+        "Earthwork",
+        "Queen Cartimandua",
+        "Tacitus",
+        "Abbess Hild of Whitby",
+        "The Venerable Bede",
+        "King Offa of Mercia",
+        "King Cyngen of Powys",
+        "King Alfred of Wessex",
+        "Æthelflæd, Lady of the Mercians",
+        "King Æthelstan",
+        "King Cnut",
+        "Queen Emma of Normandy",
+        "Queen Edith of Wessex"
+      ]
+    },
+    {
+      "id": "l3_alfred_aethelflaed_england",
+      "index": 2,
+      "title": "Enquiry 3: Alfred, Æthelflæd & Making England (AD 871 – 954)",
+      "enquiry": "Why did Wessex and Mercia survive the Viking wars and forge one Kingdom of England?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "pre1066_l3_task",
+          "tariff": "Enquiry Writing • Causation (3 Short Paragraphs • KS3)",
+          "prompt": "Why did Wessex and Mercia survive the Viking wars and forge one Kingdom of England?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "AD 871–878: One Kingdom Left Standing",
+          "question": "Where did Alfred shelter before fighting back in AD 878?",
+          "digest": "Winter nearly finished Wessex. By January AD 878, Viking armies had broken Northumbria, East Anglia, and eastern Mercia. Driven from his royal estate, King Alfred hid inside the Somerset marshes at Athelney with a tiny…"
+        },
+        {
+          "step": 2,
+          "title": "AD 880–899: Town Walls and Old English Books",
+          "question": "How did burhs and English books protect Alfred’s kingdom?",
+          "digest": "Alfred turned fear into organised town defence. He ringed Wessex with over thirty fortified towns, each called a burh , placed within a day’s march of most villages. Families sheltered behind steep walls like Wareham…"
+        },
+        {
+          "step": 3,
+          "title": "AD 911–918: Æthelflæd and the Missing Pages",
+          "question": "Which source preserved Æthelflæd’s Mercian victories?",
+          "digest": "Alfred’s daughter proved just as fierce. After her husband died, Æthelflæd ruled as Lady of the Mercians from AD 911 to 918. Working beside her brother Edward of Wessex, she repaired Roman walls at Chester and raised…"
+        },
+        {
+          "step": 4,
+          "title": "AD 924–954: Brunanburh and One Crown",
+          "question": "Which rival rulers united against Æthelstan in AD 937?",
+          "digest": "Raised inside Æthelflæd’s Mercian court, Alfred’s grandson Æthelstan turned defence into union. In AD 927, he took York and claimed overlordship across England, drawing Welsh and Scottish kings into grand meetings…"
+        },
+        {
+          "step": 5,
+          "title": "Why One Kingdom Was Forged",
+          "question": "Why did Wessex and Mercia survive the Viking wars?",
+          "digest": "No single battle created England. Survival started with Alfred’s smart reforms after AD 878: paid town walls, rotating farm-and-army shifts, and Old English books that built shared identity. Without those systems,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Royal Object): The Alfred Jewel (c. AD 880s)",
+          "provenance": "Ashmolean Museum, Oxford • Late 9th century AD (6.2cm long)",
+          "summary": "Discovered near Athelney in Somerset in 1693, this tiny gold, enamel, and rock-crystal pointer holds an inscription reading: “Alfred ordered me to be made.” Experts match it to the costly aestel book-pointers Alfred sent to bishops alongside English…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Royal Letter): Alfred’s Preface to Gregory’s Pastoral Care (c. AD 890)",
+          "provenance": "Adapted from King Alfred’s Preface to Pastoral Care (c. AD 890)",
+          "summary": "“So clean was learning fallen away in England that very few on this side of the Humber could understand their services in English, or translate one letter from Latin. I want every free-born child in England to stay at learning until they can read English…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Tax & Wall List): The Burghal Hidage (Early 10th Century)",
+          "provenance": "Adapted from the Burghal Hidage (early 10th-century administrative survey)",
+          "summary": "“For the defence and keeping of a wall, one man shall go from every hide of land, and four men to every pole of wall. To Wareham belong 1,600 hides; to Winchester belong 2,400 hides.”"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Rival Chronicles): The Mercian Register on Æthelflæd (AD 913–918)",
+          "provenance": "Adapted from Anglo-Saxon Chronicle MSS B & C (Mercian Register)",
+          "summary": "“913: By God’s help, Æthelflæd, Lady of the Mercians, went with all the Mercians to Tamworth and built the fortress there, and before August that at Stafford. 918: In the early part of this year, the people of Leicester submitted peacefully to her.”"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Charter & Rival Reports): Æthelstan’s 931 Charter & Brunanburh (937)",
+          "provenance": "Charter S416 (931, Public Domain photo) • ASC Brunanburh poem & Annals of Ulster (937)",
+          "summary": "Royal Charter S416 (AD 931) names Æthelstan “King of the English” alongside witnessing Welsh princes and earls. Six years later, an English praise poem celebrated his victory at Brunanburh: “Never yet in this island was a greater slaughter.” Yet Ireland’s…"
+        }
+      ],
+      "vocab": [
+        "Burh",
+        "Fyrd",
+        "Burghal Hidage",
+        "Mercian Register",
+        "Aestel",
+        "Charter",
+        "Omission",
+        "Queen Cartimandua",
+        "Tacitus",
+        "Abbess Hild of Whitby",
+        "The Venerable Bede",
+        "King Offa of Mercia",
+        "King Cyngen of Powys",
+        "King Alfred of Wessex",
+        "Æthelflæd, Lady of the Mercians",
+        "King Æthelstan",
+        "King Cnut",
+        "Queen Emma of Normandy",
+        "Queen Edith of Wessex"
+      ]
+    },
+    {
+      "id": "l4_vikings_cnut_dark_ages_myth",
+      "index": 3,
+      "title": "Enquiry 4: Raiders, Traders & the \"Dark Ages\" Myth (c. AD 866 – 1035)",
+      "enquiry": "Why do historians disagree about whether pre-1066 Britain was a violent \"Dark Age\" or a connected golden age?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "pre1066_l4_task",
+          "tariff": "Enquiry Writing • Historical Interpretations (3 Short Steps…",
+          "prompt": "Why do historians disagree about whether pre-1066 Britain was a violent \"Dark Age\" or a connected golden age?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "c. AD 866–950: Blood, Silver, and Law Assemblies",
+          "question": "What did Cuerdale’s silver and Gosforth’s cross show?",
+          "digest": "Viking ships carried both weapons and scales. Armed bands fought across Ireland, Scotland, and England. Yet those same settlers founded Dublin, farmed northern valleys, and met at open-air law meetings called a thing ,…"
+        },
+        {
+          "step": 2,
+          "title": "AD 991–1016: Danegeld and Wulfstan’s Fear",
+          "question": "Why did Archbishop Wulfstan write his grim 1014 sermon?",
+          "digest": "Renewed Viking fleets shattered decades of calm. Under weak leadership, England paid huge silver ransoms called Danegeld to buy short truces that never lasted. In AD 1014, Archbishop Wulfstan warned listeners: “This…"
+        },
+        {
+          "step": 3,
+          "title": "AD 1016–1035: Cnut’s North Sea Empire",
+          "question": "Which three kingdoms belonged to Cnut’s North Sea Empire?",
+          "digest": "Cnut ruled like a statesman, not a raider. By AD 1028, he wore the crowns of England, Denmark, and Norway inside one connected North Sea Empire . Trade flowed smoothly across busy seas while English bishops, scribes,…"
+        },
+        {
+          "step": 4,
+          "title": "Victorian Tales vs Modern Finds",
+          "question": "Why do Victorian and modern views of Vikings disagree?",
+          "digest": "Ask two people about the Vikings and you hear opposite stories. Earlier Victorian writers followed the Traditional View , spotlighting frightened monks, bloody raids, and savage sea-wolves. Paintings showed wild…"
+        },
+        {
+          "step": 5,
+          "title": "Why Honest Historians Disagree",
+          "question": "Why can two historians reach opposite views of one era?",
+          "digest": "Historical interpretations are not random guesses. Writers disagree because they ask different questions and lean on different piles of evidence. Reading only Wulfstan’s frightened sermon makes AD 991 to 1016 look like…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Silver Hoard): The Cuerdale Hoard, Lancashire (c. AD 905)",
+          "provenance": "British Museum, London • Discovered near Preston, 1840",
+          "summary": "Buried beside the River Ribble around AD 905, this lead-lined chest held over 8,600 items weighing roughly 40 kilograms. It mixed bent arm-rings, silver ingots, and chopped hacksilver alongside coins from Anglo-Saxon England, Ireland, France, Scandinavia, and…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Carved Monument): The Gosforth Cross, Cumbria (10th Century AD)",
+          "provenance": "St Mary’s Churchyard, Gosforth, Cumbria • 10th century AD (CC0 photo)",
+          "summary": "Carved from red sandstone in western Cumbria, this 4.4-metre cross places Christian scenes directly beside characters from Norse mythology, including Odin and the wolf Fenrir. It shows settlers blending old stories with Christian beliefs in public village…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Wartime Sermon): Archbishop Wulfstan, Sermon of the Wolf (AD 1014)",
+          "provenance": "Adapted from Archbishop Wulfstan of York, Sermon of the Wolf to the English (AD 1014)",
+          "summary": "“Nothing has gone well for a long time, at home or abroad; raids and hunger, burning and bloodshed have struck almost every shire. The English are often defeated, and pirates have grown strong through God’s anger.”"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Royal Letter): King Cnut’s Letter to the People of England (AD 1027)",
+          "provenance": "Adapted from King Cnut’s Letter sent from Rome to England (AD 1027)",
+          "summary": "“I have vowed to God to amend my life from now on and rule all my kingdoms justly and faithfully. I forbid any sheriff or reeve to rob the poor for money, for I have no need of silver gained unjustly.”"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Later Legend): Henry of Huntingdon on Cnut & the Tide (c. AD 1129)",
+          "provenance": "Adapted from Henry of Huntingdon, History of the English (c. 1129) • Engraving after R. E. Pine (PD)",
+          "summary": "About a century after Cnut died, writer Henry of Huntingdon claimed Cnut placed his chair on a beach and ordered the tide to halt. When waves soaked his cloak, Cnut said no king matched God’s power. Later Victorian prints often drew Cnut reproving flatterers…"
+        }
+      ],
+      "vocab": [
+        "Interpretation",
+        "Hacksilver",
+        "Thing",
+        "Danegeld",
+        "North Sea Empire",
+        "Pilgrimage",
+        "Legend",
+        "Queen Cartimandua",
+        "Tacitus",
+        "Abbess Hild of Whitby",
+        "The Venerable Bede",
+        "King Offa of Mercia",
+        "King Cyngen of Powys",
+        "King Alfred of Wessex",
+        "Æthelflæd, Lady of the Mercians",
+        "King Æthelstan",
+        "King Cnut",
+        "Queen Emma of Normandy",
+        "Queen Edith of Wessex"
+      ]
+    },
+    {
+      "id": "l5_emma_godwin_prize_1066",
+      "index": 4,
+      "title": "Enquiry 5: Emma, Godwin & the Prize of 1066 (c. 1002 – Jan 1066)",
+      "enquiry": "How significant was England’s royal system — and Emma of Normandy’s cross-Channel ties — in making 1066 a crown worth fighting for?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "pre1066_l5_task",
+          "tariff": "Enquiry Writing • Historical Significance (3 Short…",
+          "prompt": "How significant was England’s royal system — and Emma of Normandy’s cross-Channel ties — in making 1066 a crown worth fighting for?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "c. 1002–1065: Shires, Silver, and Stone Wealth",
+          "question": "How did kings control money and orders across each shire?",
+          "digest": "England glittered with organised wealth. Farming villages fed busy markets, stone churches like Earl’s Barton rose across parishes, and roughly seventy towns hosted a licensed silver mint . Every few years, kings…"
+        },
+        {
+          "step": 2,
+          "title": "AD 1002–1042: Emma of Normandy’s Two Crowns",
+          "question": "Why did Queen Emma pay for her own Latin history book?",
+          "digest": "Emma of Normandy linked two rivals forever. Arriving from Normandy in AD 1002, she married King Æthelred and later Danish conqueror Cnut. She became queen twice and mother to two future kings, shaping northern Europe…"
+        },
+        {
+          "step": 3,
+          "title": "AD 1042–1055: Earl Godwin and Royal Tension",
+          "question": "What happened during the clash between Edward and Godwin?",
+          "digest": "Emma’s eldest living son took the crown in AD 1042. Raised largely in Normandy, King Edward the Confessor relied heavily on Norman friends. Meanwhile, England’s richest noble, Earl Godwin of Wessex , held huge lands and…"
+        },
+        {
+          "step": 4,
+          "title": "AD 1055–1065: Queen Edith and the Empty Cradle",
+          "question": "Why did Edward leaving no child worry English nobles?",
+          "digest": "King Edward’s grand plans had one flaw. He rebuilt stone Westminster Abbey and left daily ruling to Godwin’s tough son, Harold, Earl of Wessex. Meanwhile, Edward’s wife Queen Edith paid for her own Latin book defending…"
+        },
+        {
+          "step": 5,
+          "title": "5 January 1066: Threshold of a Storm",
+          "question": "Why was England in January 1066 such a prize?",
+          "digest": "On 5 January 1066 , King Edward the Confessor died at Westminster with no direct heir. England’s council of lords, the Witan , faced an urgent succession crisis . Across 1,400 years, Iron Age tribes, Roman roads,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Royal Coin): Silver Penny of Edward the Confessor (c. 1059–1062)",
+          "provenance": "British Museum / Numismatic collection • Late Anglo-Saxon mint",
+          "summary": "A pure silver penny struck during Edward the Confessor’s reign showing his crowned profile and Latin title “EADWARD REX”. Royal control ensured coins carried trusted silver weight across England, allowing taxes, wages, and trade to flow smoothly."
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Royal Order): Wax-Sealed Writ of Edward the Confessor (Mid-11th Century)",
+          "provenance": "Westminster Abbey / Public Domain archival reproduction",
+          "summary": "A narrow strip of parchment written in Old English and stamped with King Edward’s heavy wax seal, greeting the local bishop, earl, and thanes of Staffordshire with a clear land order. Writs travelled fast from court straight to shire officials."
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Royal Spin Book): Frontispiece of Encomium Emmae Reginae (c. AD 1041–1042)",
+          "provenance": "British Library, Add MS 33241, f. 1v–2r (c. 1041–1042, Public Domain)",
+          "summary": "Painted inside a Latin book paid for by Queen Emma herself, this drawing shows Emma crowned on a royal throne receiving the volume from a kneeling monk while her two sons Harthacnut and Edward look on from behind. The book carefully skips awkward facts from…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Manuscript Art): Ploughing Scene, Cotton Tiberius Calendar (c. AD 1050)",
+          "provenance": "British Library, Cotton MS Tiberius B.v • c. AD 1050 (Public Domain)",
+          "summary": "From an Anglo-Saxon calendar drawn around AD 1050, three farm workers drive four oxen pulling a wheeled wooden plough across dark English soil. Behind all royal writs and gold crowns stood millions of working hours growing grain, wool, and food."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Queen’s Book): Life of King Edward (Vita Ædwardi, c. AD 1065–1067)",
+          "provenance": "Adapted summary of Vita Ædwardi Regis (commissioned by Queen Edith, c. 1065–67)",
+          "summary": "Paid for by Edward’s wife, Queen Edith, this biography praises Edward as a gentle saintly king and Earl Godwin’s sons as loyal shields of England — yet warns darkly of sorrow looming as Edward lay dying with no child to wear the crown."
+        }
+      ],
+      "vocab": [
+        "Shire",
+        "Sheriff",
+        "Writ",
+        "Mint",
+        "Propaganda",
+        "Witan",
+        "Succession Crisis",
+        "Queen Cartimandua",
+        "Tacitus",
+        "Abbess Hild of Whitby",
+        "The Venerable Bede",
+        "King Offa of Mercia",
+        "King Cyngen of Powys",
+        "King Alfred of Wessex",
+        "Æthelflæd, Lady of the Mercians",
+        "King Æthelstan",
+        "King Cnut",
+        "Queen Emma of Normandy",
+        "Queen Edith of Wessex"
+      ]
+    }
+  ]
+}

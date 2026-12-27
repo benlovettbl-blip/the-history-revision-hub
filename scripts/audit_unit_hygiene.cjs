@@ -221,6 +221,24 @@ function auditUnit(unitId, registry) {
     }
   }
 
+  // 5. Advisory warning: empty placeholder block.sources: [] paired with root lesson.sources[].target_stage
+  lessons.forEach((lesson, li) => {
+    const rSrcs = Array.isArray(lesson.sources) ? lesson.sources : [];
+    const blks = Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : [];
+    const hasTargetStage = rSrcs.some(
+      (s) => s && Number.isInteger(Number(s.target_stage)) && Number(s.target_stage) >= 1
+    );
+    const allBlocksEmptyArr =
+      blks.length > 0 &&
+      blks.some((b) => b && Array.isArray(b.sources)) &&
+      blks.every((b) => !b || !Array.isArray(b.sources) || b.sources.length === 0);
+    if (hasTargetStage && allBlocksEmptyArr) {
+      warnings.push(
+        `L${li + 1}: narrative_blocks carry placeholder empty sources: [] while lesson.sources uses target_stage (omit block.sources so inline placement stays clean)`
+      );
+    }
+  });
+
   return { unitId, errors, warnings };
 }
 

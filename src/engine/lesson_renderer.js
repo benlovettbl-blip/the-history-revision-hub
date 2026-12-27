@@ -5907,9 +5907,14 @@ export function renderLesson(lesson) {
       const hasExplicitTargetStages =
         Array.isArray(lesson.sources) &&
         lesson.sources.some((s) => s && Number.isInteger(Number(s.target_stage)) && Number(s.target_stage) >= 1);
-      const isOptionAExplicitStage = Boolean(Array.isArray(block.sources) || hasExplicitTargetStages);
+      const hasAnyBlockSources =
+        Array.isArray(lesson.narrative_blocks) &&
+        lesson.narrative_blocks.some((b) => b && Array.isArray(b.sources) && b.sources.length > 0);
+      const isOptionAExplicitStage = Boolean(
+        (Array.isArray(block.sources) && hasAnyBlockSources) || hasExplicitTargetStages,
+      );
 
-      if (Array.isArray(block.sources)) {
+      if (Array.isArray(block.sources) && (block.sources.length > 0 || hasAnyBlockSources)) {
         rawSourcesList.push(...block.sources.map(mergeWithLessonSource));
       } else if (Array.isArray(block.source)) {
         rawSourcesList.push(...block.source.map(mergeWithLessonSource));

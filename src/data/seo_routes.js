@@ -720,6 +720,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.85',
   },
   {
+    unitId: 'pre_1066_britain',
+    slug: 'ks3-pre-1066-britain',
+    aliases: ['before-1066-ks3', 'pre-1066-britain'],
+    keyStage: 'Key Stage 3',
+    examBoard: 'UK National Curriculum Key Stage 3 History',
+    heading: 'Before 1066: Thinking Like a Historian & Early Britain',
+    seoTitle:
+      'Before 1066 | KS3 Year 7 History Induction, Iron Age, Romans, Anglo-Saxons & Vikings | HistoryStep',
+    metaDescription:
+      'Year 7 Autumn 1 KS3 History induction teaching chronology, provenance, inference, interpretations, and significance through the Battersea Shield, Bath curse tablets, Sutton Hoo, Offa’s gold dinar, Alfred and Æthelflæd, Cnut’s North Sea Empire, and Emma of Normandy’s England on 5 January 1066.',
+    priority: '0.85',
+  },
+  {
     unitId: 'medieval_world_connected',
     slug: 'medieval-world-connected-baghdad-silk-roads-crusades-mali-900-1500',
     aliases: ['ks3-medieval-world', 'mansa-musa-mali-silk-roads'],

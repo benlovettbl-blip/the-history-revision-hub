@@ -1863,6 +1863,48 @@ export const CURATED_COMPARE_PAIRS = {
     },
   ],
 
+  pre_1066_britain: [
+    {
+      label: 'Tacitus vs Cartimandua',
+      badge: 'Iron Age & Rome',
+      a: 'Tacitus',
+      b: 'Queen Cartimandua',
+      takeaway:
+        'Tacitus critiqued Roman conquest and comforts from inside the Senate; Queen Cartimandua cut sharp deals with Rome to keep Brigantes power in northern Britain.',
+    },
+    {
+      label: 'Abbess Hild vs Bede',
+      badge: 'Learning & Faith',
+      a: 'Abbess Hild of Whitby',
+      b: 'The Venerable Bede',
+      takeaway:
+        'Hild led a major northern monastery hosting scholars and kings; Bede recorded Britain’s five living languages and Latin learning by AD 731.',
+    },
+    {
+      label: 'King Offa vs King Cyngen',
+      badge: 'Four Nations Borders',
+      a: 'King Offa of Mercia',
+      b: 'King Cyngen of Powys',
+      takeaway:
+        'Offa raised a frontier dyke and copied Baghdad’s gold dinar; Cyngen raised the Pillar of Eliseg in Wales remembering resistance to Mercia.',
+    },
+    {
+      label: 'Alfred vs Æthelflæd',
+      badge: 'Forging England',
+      a: 'King Alfred of Wessex',
+      b: 'Æthelflæd, Lady of the Mercians',
+      takeaway:
+        'Alfred rebuilt walled burhs and Old English books in Wessex; his daughter Æthelflæd fortified Mercian towns and pushed Viking frontiers north.',
+    },
+    {
+      label: 'Cnut vs Queen Emma',
+      badge: 'North Sea & 1066',
+      a: 'King Cnut',
+      b: 'Queen Emma of Normandy',
+      takeaway:
+        'Cnut ruled England, Denmark, and Norway together; Queen Emma linked rival courts through marriage and commissioned her own Latin book.',
+    },
+  ],
   ks3_migration_britain: [
     {
       label: 'Regina vs John Blanke',

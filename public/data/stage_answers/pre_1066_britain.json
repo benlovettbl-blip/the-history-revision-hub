@@ -1,0 +1,866 @@
+{
+  "unit_id": "pre_1066_britain",
+  "plain_english_verified": true,
+  "lessons": {
+    "l1_iron_age_roman_voices": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "BC & BCE scale",
+            "bullet": "BC and BCE years count backwards towards year AD 1, so 400 BC came centuries before 54 BC."
+          },
+          {
+            "hint": "Hillforts & shields",
+            "bullet": "Iron Age Britons raised hillfort walls and crafted bronze shields long before Rome landed."
+          },
+          {
+            "hint": "Caesar’s Senate aim",
+            "bullet": "Caesar barely saw inland Britain, yet his Senate report painted Britons as blue-painted outsiders."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Iron Age Britons built hillforts and bronze shields before Caesar wrote biased tales."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Deep Time & Painted Myths mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "a72ff7a5e1",
+        "prose_fp": "09eec5bb",
+        "question_hash": "215426e4b0"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Queen Cartimandua",
+            "bullet": "Queen Cartimandua ruled the Brigantes as a client queen trading peace with Rome for power."
+          },
+          {
+            "hint": "Baths & feasts",
+            "bullet": "Tacitus noticed British elites enjoying stone baths, Latin speech, and fine feasts."
+          },
+          {
+            "hint": "Tacitus’s warning",
+            "bullet": "He warned Roman comforts softened resistance and masked foreign rule inside Britain."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Local rulers like Cartimandua negotiated while Tacitus questioned Roman luxury."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Client Queens & Roman Bias mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "6106cadca3",
+        "prose_fp": "7354fc00",
+        "question_hash": "05055e7112"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Bath hot spring",
+            "bullet": "At Aquae Sulis, modern Bath, ordinary locals dropped thin scratched lead sheets into the pool."
+          },
+          {
+            "hint": "Stolen everyday goods",
+            "bullet": "They begged Sulis Minerva to punish thieves who stole cloaks, vessels, or silver coins."
+          },
+          {
+            "hint": "Mud saved lead",
+            "bullet": "Hot-spring mud preserved everyday voices that rich Roman history books left out completely."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Ordinary visitors scratched lead curse tablets seeking justice over stolen goods."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Voices From the Bath Spring mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "f429c16e6f",
+        "prose_fp": "da0b785d",
+        "question_hash": "73cee4cbd1"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Troops pulled out",
+            "bullet": "Roman troops withdrew after AD 400 to guard borders and rival emperors across Europe."
+          },
+          {
+            "hint": "Hoxne oak chest",
+            "bullet": "In Suffolk near AD 408, a wealthy family buried over 15,000 coins in an oak chest."
+          },
+          {
+            "hint": "Fear near AD 408",
+            "bullet": "That Hoxne Hoard stayed hidden for centuries, proving sudden fear gripped late Roman Britain."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "As troops withdrew after AD 400, families hid wealth like the Hoxne Hoard."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Silver Buried in Panic mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "0c60f5e666",
+        "prose_fp": "d46c28da",
+        "question_hash": "f87416ccdf"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Checking provenance",
+            "bullet": "Bias does not make Caesar or Tacitus useless; provenance reveals Roman aims and attitudes."
+          },
+          {
+            "hint": "Buried metal clues",
+            "bullet": "Buried finds fill blind spots on Iron Age skill, ordinary bathers, and sudden late-Roman panic."
+          },
+          {
+            "hint": "Pairing both sources",
+            "bullet": "Historians always read written ink beside surviving objects for a fuller past."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Pairing flawed texts with surviving metal creates a truer history."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Bias & Buried Clues mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "02881e8a3b",
+        "prose_fp": "0436a7ff",
+        "question_hash": "c79b76ab88"
+      }
+    ],
+    "l2_kingdoms_faith_global_links": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Towns broke apart",
+            "bullet": "Roman towns and central tax systems broke apart after AD 410 into rival kingdoms."
+          },
+          {
+            "hint": "Seven-kingdom Heptarchy",
+            "bullet": "Northumbria, Mercia, Wessex, and East Anglia formed a shifting seven-kingdom Heptarchy."
+          },
+          {
+            "hint": "Byzantine silver trade",
+            "bullet": "Sutton Hoo Mound 1 still held gold clasps and Byzantine silver from over 1,500 miles away."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Towns shrank after AD 410, yet Sutton Hoo proved trade reached Byzantium."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Rival Kingdoms & Distant Silver mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "ddd0b6b165",
+        "prose_fp": "09c136fe",
+        "question_hash": "1041d32802"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Bede’s 731 book",
+            "bullet": "At Jarrow in AD 731, Bede finished his History of the English Church and People in Latin."
+          },
+          {
+            "hint": "Abbess Hild’s Whitby",
+            "bullet": "At Whitby, Abbess Hild advised kings and trained five bishops inside a double monastery."
+          },
+          {
+            "hint": "Latin link to Rome",
+            "bullet": "Latin kept clear continuity with Rome even though Bede aimed to picture one English people."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Abbess Hild and Bede built strong Latin scholarship inside monasteries."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Hild, Bede & Latin Learning mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "7101c4088a",
+        "prose_fp": "72fe9848",
+        "question_hash": "f6984fa2ad"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Aberlemno stone",
+            "bullet": "Pictish carvers in Scotland chiselled riding warriors onto Aberlemno sandstone slabs."
+          },
+          {
+            "hint": "Pillar of Eliseg",
+            "bullet": "King Cyngen of Powys raised the Pillar of Eliseg honouring Welsh resistance to Mercia."
+          },
+          {
+            "hint": "Four proud nations",
+            "bullet": "Four nations held proud languages, armies, and stone records beside Anglo-Saxon kings."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Welsh and Pictish kings carved rival victories and roots into stone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Wales, Pictland & Proud Stones mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "631613dc66",
+        "prose_fp": "5bbf7981",
+        "question_hash": "81f0de4b25"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Offa’s gold dinar",
+            "bullet": "King Offa of Mercia struck a gold dinar around AD 774 copying Caliph al-Mansur of Baghdad."
+          },
+          {
+            "hint": "OFFA REX stamp",
+            "bullet": "His mint stamped OFFA REX across Arabic script, linking Mercia to distant gold trade."
+          },
+          {
+            "hint": "82-mile border bank",
+            "bullet": "Along the Welsh border, Offa dug an 82-mile earthwork marking Mercia’s frontier line."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Mercia expanded with an 82-mile border bank and a Baghdad-style gold coin."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Offa’s Gold Dinar & Dyke mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "22093ed96e",
+        "prose_fp": "5aa5e4db",
+        "question_hash": "05bf865a96"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Dark Ages myth",
+            "bullet": "Calling AD 410 to 796 the Dark Ages hides real rebuilding beneath political division."
+          },
+          {
+            "hint": "Library & trade life",
+            "bullet": "Towns certainly shrank, yet libraries, carved monuments, and global trade stayed alive."
+          },
+          {
+            "hint": "Outward-looking Mercia",
+            "bullet": "By AD 796, Mercia corresponded with Charlemagne and looked outward to the wider world."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Political breakup mixed with real cultural rebuilding and wide global trade."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Rethinking the Dark Ages mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "8d099ff0dd",
+        "prose_fp": "761029ef",
+        "question_hash": "e5b3e2accb"
+      }
+    ],
+    "l3_alfred_aethelflaed_england": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Athelney winter 878",
+            "bullet": "By January AD 878, Viking armies had broken rival English kingdoms and chased Alfred into Athelney."
+          },
+          {
+            "hint": "Victory at Edington",
+            "bullet": "That spring, Alfred rallied Wessex fighters and beat Guthrum at the Battle of Edington."
+          },
+          {
+            "hint": "Time to rebuild",
+            "bullet": "Peace bought time for Alfred to redesign how Wessex guarded villages and towns."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Edington in 878 saved Wessex and won time to rebuild."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "One Kingdom Left Standing mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "0cfa84fedd",
+        "prose_fp": "cc04fb6d",
+        "question_hash": "ba0ab81e5f"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Thirty fortified burhs",
+            "bullet": "Alfred built over thirty fortified burhs so villagers reached safety within one day’s march."
+          },
+          {
+            "hint": "Fyrd farm shifts",
+            "bullet": "Half the local fyrd stayed farming while half guarded earth walls like Wareham."
+          },
+          {
+            "hint": "English books & aestel",
+            "bullet": "Old English books and jewelled aestel pointers tied laws and leaders together across Wessex."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Alfred paired burhs and Burghal Hidage maths with English literacy."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Town Walls & English Books mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "39692fd6fc",
+        "prose_fp": "02361dbf",
+        "question_hash": "3c4e8beb70"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Æthelflæd’s Mercia",
+            "bullet": "Alfred’s daughter Æthelflæd ruled Mercia from AD 911 to 918 alongside her brother Edward."
+          },
+          {
+            "hint": "Chester & Stafford",
+            "bullet": "She rebuilt Chester’s stone walls and fortified Stafford and Tamworth against the Danelaw."
+          },
+          {
+            "hint": "Mercian Register proof",
+            "bullet": "Only the Mercian Register saved her victories after the main Wessex chronicle left them out."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Æthelflæd fortified Mercia while Wessex writers skipped her name."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Æthelflæd & Missing Pages mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "79a72bd592",
+        "prose_fp": "23f46225",
+        "question_hash": "9d1ed7b3b7"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "York taken AD 927",
+            "bullet": "Raised in Mercia, Alfred’s grandson Æthelstan took York in AD 927 and issued witnessed charters."
+          },
+          {
+            "hint": "Brunanburh AD 937",
+            "bullet": "At Brunanburh in AD 937, he defeated Alba, Strathclyde, and Norse Dublin in fierce fighting."
+          },
+          {
+            "hint": "York held AD 954",
+            "bullet": "English kings gained lasting rule over York by AD 954, completing early union."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Æthelstan took York in 927 and beat northern rivals at Brunanburh in 937."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Brunanburh & One Crown mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "d2f1c7f6e6",
+        "prose_fp": "766a6594",
+        "question_hash": "a713f94fbd"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Linked wall system",
+            "bullet": "No single clash created England; survival began with paid walls, taxes, and shared books."
+          },
+          {
+            "hint": "Mercia & alliances",
+            "bullet": "Æthelflæd’s Mercian fortresses and Æthelstan’s northern alliances turned defence into union."
+          },
+          {
+            "hint": "Chronicle omissions",
+            "bullet": "Checking rival chronicles proves silence can erase major leaders unless historians look wider."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Walls, taxes, female leadership, and alliances together forged England."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Forging One Kingdom mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "3a4a19552d",
+        "prose_fp": "6cb940fd",
+        "question_hash": "abee2368ee"
+      }
+    ],
+    "l4_vikings_cnut_dark_ages_myth": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Open-air things",
+            "bullet": "Viking settlers brought violent raids yet also built towns and open-air law meetings called things."
+          },
+          {
+            "hint": "Cuerdale silver hoard",
+            "bullet": "Lancashire’s Cuerdale Hoard held 8,600 coins and hacksilver pieces from across Europe and Asia."
+          },
+          {
+            "hint": "Gosforth stone cross",
+            "bullet": "Cumbria’s Gosforth Cross blended Norse myths directly beside Christian stone carvings."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Cuerdale hacksilver, Tynwald things, and Gosforth Cross show trade and mixing."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Blood, Silver & Law Assemblies mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "fd51d2f5be",
+        "prose_fp": "7ce7007e",
+        "question_hash": "7603e12382"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Heavy Danegeld tax",
+            "bullet": "Renewed raids after 991 forced England to raise heavy Danegeld silver taxes for weak truces."
+          },
+          {
+            "hint": "Wulfstan’s 1014 sermon",
+            "bullet": "Archbishop Wulfstan’s 1014 sermon blamed fear, raids, and wrongdoing across every shire."
+          },
+          {
+            "hint": "Cnut conquers 1016",
+            "bullet": "Even massive taxes proved England’s coin system worked well before Cnut conquered in 1016."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Heavy silver taxes and Wulfstan’s 1014 sermon exposed brutal raid years."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Danegeld & Wulfstan’s Fear mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "6f9fb9ac8f",
+        "prose_fp": "ad4e45a0",
+        "question_hash": "1a663ce596"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "North Sea Empire",
+            "bullet": "By AD 1028, Danish king Cnut united England, Denmark, and Norway inside one North Sea Empire."
+          },
+          {
+            "hint": "1027 Rome letter",
+            "bullet": "In AD 1027, he visited Rome and mailed a letter promising fair law for poor subjects."
+          },
+          {
+            "hint": "Later tide legend",
+            "bullet": "Henry of Huntingdon first wrote the tide legend a century later to teach Christian humility."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "By 1028 Cnut linked England, Denmark, and Norway under Christian law."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Cnut’s North Sea Empire mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "005d6db861",
+        "prose_fp": "2042deb9",
+        "question_hash": "14824b6015"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Traditional View",
+            "bullet": "Earlier Victorian writers pushed the Traditional View highlighting blood, flames, and coastal fear."
+          },
+          {
+            "hint": "Modern archaeology",
+            "bullet": "Modern scholars use silver hoards, crosses, and royal letters to build a connected Modern View."
+          },
+          {
+            "hint": "Christian royal patrons",
+            "bullet": "Manuscripts show Cnut and Queen Emma acting as Christian patrons inside English churches."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Traditional writers spotlighted blood while modern digs spotlight connections."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Victorian Tales vs Modern Finds mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "01b7f0bb30",
+        "prose_fp": "af24e6f1",
+        "question_hash": "81b4a2f9da"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Evidence choice",
+            "bullet": "Historians disagree because writers choose different clues from the exact same century."
+          },
+          {
+            "hint": "Sermons vs hoards",
+            "bullet": "Wartime sermons highlight panic, whereas trade hoards and royal letters highlight law and contact."
+          },
+          {
+            "hint": "Balanced verdict",
+            "bullet": "A balanced verdict notes both violence and global trade shaped Britain before 1066."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Choosing sermons versus trade hoards flips a historian’s overall verdict."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Why Historians Disagree mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "132777016b",
+        "prose_fp": "1992101c",
+        "question_hash": "14fd4bc0b1"
+      }
+    ],
+    "l5_emma_godwin_prize_1066": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Seventy silver mints",
+            "bullet": "Seventy licensed English towns struck pure silver pennies bearing one king’s head."
+          },
+          {
+            "hint": "Sheriffs & writs",
+            "bullet": "Each shire obeyed a royal sheriff carrying out short wax-sealed writs written in Old English."
+          },
+          {
+            "hint": "Earls Barton wealth",
+            "bullet": "Stone churches like Earls Barton rested on busy village farms feeding royal tax wealth."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Seventy mints, sheriffs, and sealed writs built rich, tight royal control."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Shires, Silver & Stone Wealth mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "5db02eda69",
+        "prose_fp": "222d0538",
+        "question_hash": "5da34c58c5"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Emma’s two crowns",
+            "bullet": "Emma of Normandy married King Æthelred and later Cnut, linking Normandy to England’s throne."
+          },
+          {
+            "hint": "Bruges exile book",
+            "bullet": "During exile in Bruges, she paid a monk to write the Encomium Emmae Reginae around 1041."
+          },
+          {
+            "hint": "Royal propaganda spin",
+            "bullet": "That glowing book acted as royal spin smoothing over rivalries to protect her surviving sons."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Emma’s marriages and Encomium tied Normandy directly to England’s throne."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Emma of Normandy’s Two Crowns mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "17e248ddc0",
+        "prose_fp": "b13b1f76",
+        "question_hash": "0dd3f0c21e"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Edward & Normans",
+            "bullet": "Edward the Confessor returned in AD 1042 leaning on Norman friends against Earl Godwin."
+          },
+          {
+            "hint": "1051 Godwin clash",
+            "bullet": "A sharp quarrel in AD 1051 briefly sent Godwin abroad, sparking later Norman crown claims."
+          },
+          {
+            "hint": "Godwin’s return",
+            "bullet": "Within a year, Godwin sailed back with ships and regained his vast southern power."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "The 1051 quarrel sparked rival promises and armed noble tension."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Earl Godwin & Royal Tension mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "6d2ec91745",
+        "prose_fp": "866e5596",
+        "question_hash": "c4673188dd"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Westminster Abbey",
+            "bullet": "Edward rebuilt Westminster Abbey while Godwin’s son Harold managed much daily government."
+          },
+          {
+            "hint": "Queen Edith’s book",
+            "bullet": "Queen Edith funded the Vita Ædwardi praising her husband and defending her family’s name."
+          },
+          {
+            "hint": "No royal heir",
+            "bullet": "Yet Edward and Edith had no child, leaving England open to ambitious foreign claimants."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Edith’s book praised peace, yet Edward produced no royal child."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Queen Edith & Empty Cradle mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "fdef2a10af",
+        "prose_fp": "52fac46f",
+        "question_hash": "6f621274b7"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "5 January 1066",
+            "bullet": "On 5 January 1066, King Edward died childless, placing the Witan inside a sudden crisis."
+          },
+          {
+            "hint": "Wealth & family ties",
+            "bullet": "Trusted silver pennies, strong shire courts, and Emma’s cross-Channel ties raised the stakes."
+          },
+          {
+            "hint": "Stage set for 1066",
+            "bullet": "England stood wealthy and united right on the threshold of 1066."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "On 5 January 1066, rich government met an empty throne."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Threshold of a Storm mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "0d8b7f5d02",
+        "prose_fp": "38e86a4a",
+        "question_hash": "a76abd897e"
+      }
+    ]
+  }
+}

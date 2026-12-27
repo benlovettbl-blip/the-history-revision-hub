@@ -1,0 +1,298 @@
+{
+  "unitId": "pre_1066_britain",
+  "version": 1,
+  "lessons": {
+    "l1_iron_age_roman_voices": {
+      "archetype": "centrepiece_source_halo",
+      "hotspots": [
+        {
+          "num": 1,
+          "xPct": 48,
+          "yPct": 30,
+          "label": "Scratched Roman letters",
+          "stageRef": "[1.3]",
+          "hint": "Check [1.3]: Who used cheap scrap lead and Latin script here?",
+          "check": "Ordinary Britons wrote daily complaints directly instead of waiting for rich Roman authors."
+        },
+        {
+          "num": 2,
+          "xPct": 34,
+          "yPct": 58,
+          "label": "Thin, low-cost lead sheet",
+          "stageRef": "[1.3]",
+          "hint": "Compare cheap lead against carved stone temple walls.",
+          "check": "Low-cost metal lets ordinary shoppers and bathers leave permanent records."
+        },
+        {
+          "num": 3,
+          "xPct": 68,
+          "yPct": 50,
+          "label": "Prayer to Sulis Minerva",
+          "stageRef": "[1.3]",
+          "hint": "What everyday crime did worshippers beg the goddess to punish?",
+          "check": "Stolen cloaks, bronze vessels, or six silver coins from inside the bathhouse."
+        },
+        {
+          "num": 4,
+          "xPct": 52,
+          "yPct": 76,
+          "label": "Saved by hot-spring mud",
+          "stageRef": "[1.3]",
+          "hint": "Why do these fragile sheets survive while wooden letters rot?",
+          "check": "Wet, oxygen-poor spring mud preserved over 130 tablets for almost two thousand years."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "bottomSource",
+          "stageRef": "[1.1–1.5]",
+          "hint": "Compare the Bath tablet against Caesar and Tacitus.",
+          "check": "Roman texts reveal elite motives and bias; buried lead shows ordinary lives those writers ignored."
+        }
+      ]
+    },
+    "l2_kingdoms_faith_global_links": {
+      "archetype": "living_graph",
+      "points": [
+        {
+          "index": 0,
+          "score": 3,
+          "stageRef": "[2.1]",
+          "hint": "Check [2.1]: What collapsed around AD 410?",
+          "check": "Low score (3/10): Roman towns emptied, central taxes ended, and Britain broke into rivals."
+        },
+        {
+          "index": 1,
+          "score": 6,
+          "stageRef": "[2.1]",
+          "hint": "Check [2.1]: Where did Sutton Hoo’s silver come from?",
+          "check": "Clear rise (6/10): Eastern Mediterranean Byzantine silver arrived in East Anglia around AD 625."
+        },
+        {
+          "index": 2,
+          "score": 7,
+          "stageRef": "[2.2]",
+          "hint": "Check [2.2]: What kept scholars linked across Britain in AD 731?",
+          "check": "Strong rebuilding (7/10): Abbess Hild and Bede kept Latin reading and history alive."
+        },
+        {
+          "index": 3,
+          "score": 8,
+          "stageRef": "[2.3]",
+          "hint": "Check [2.3]: Were non-English kingdoms thriving too?",
+          "check": "High cultural activity (8/10): Aberlemno Pictish carving and Welsh Pillar of Eliseg stood proud."
+        },
+        {
+          "index": 4,
+          "score": 9,
+          "stageRef": "[2.4]",
+          "hint": "Check [2.4]: Who did King Offa copy in gold around AD 774?",
+          "check": "Peak link (9/10): Offa’s gold dinar copied Caliph al-Mansur’s Baghdad coin and reached Charlemagne."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "bottomSource",
+          "stageRef": "[2.5]",
+          "hint": "Does your curve stay flat at 1 or climb sharply?",
+          "check": "Political loss hit after 410, yet climbing literacy and global links disprove a flat “Dark Age”."
+        }
+      ]
+    },
+    "l3_alfred_aethelflaed_england": {
+      "archetype": "chronological_causal_web",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[3.1]",
+          "hint": "Check [3.1]: What happened in Somerset and at Edington in AD 878?",
+          "check": "Victory at Edington saved Wessex and won King Alfred vital time to plan reforms."
+        },
+        {
+          "index": 1,
+          "stageRef": "[3.2]",
+          "hint": "Check [3.2]: Name the walls, tax list, and book push under Alfred.",
+          "check": "Over thirty burhs, the Burghal Hidage, fyrd shifts, and Old English books glued Wessex together."
+        },
+        {
+          "index": 2,
+          "stageRef": "[3.3]",
+          "hint": "Check [3.3]: How did Æthelflæd squeeze the Danelaw?",
+          "check": "From AD 911–918 she fortified Chester, Stafford, and Tamworth alongside brother Edward."
+        },
+        {
+          "index": 3,
+          "stageRef": "[3.4]",
+          "hint": "Check [3.4]: What happened in AD 927, 937, and 954?",
+          "check": "Æthelstan took York (927), won Brunanburh (937), and English kings held York for good by 954."
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "Bought time for reforms"
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "Copied into Mercia"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "label": "Opened road to York"
+        }
+      ],
+      "prompts": [
+        {
+          "id": "verdictPrompt",
+          "stageRef": "[3.5]",
+          "hint": "Pick the heaviest link and explain what fails without it.",
+          "check": "Walls, taxes, literacy, and Æthelflæd’s Mercia each relied on the others to forge one realm."
+        }
+      ]
+    },
+    "l4_vikings_cnut_dark_ages_myth": {
+      "archetype": "historian_extract_audit",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[4.2, 4.4]",
+          "hint": "Check [4.2]: What dramatic evidence backs the Traditional View?",
+          "check": "Danegeld taxes, violent raids, and Archbishop Wulfstan’s frightened 1014 sermon."
+        },
+        "r0_c2": {
+          "stageRef": "[4.1, 4.3]",
+          "hint": "Check [4.1, 4.3]: What finds back the Modern View?",
+          "check": "Cuerdale’s 8,600 silver pieces, Tynwald things, Gosforth Cross, and Cnut’s 1027 letter."
+        },
+        "r1_c1": {
+          "stageRef": "[4.4]",
+          "hint": "What everyday life does the Traditional View leave out?",
+          "check": "It hides bustling northern markets, Christian Norse patrons, and law assemblies."
+        },
+        "r1_c2": {
+          "stageRef": "[4.2]",
+          "hint": "What harsh reality must the Modern View still admit?",
+          "check": "Brutal coastal raids, burnt farms, and conquest in 1016 happened alongside trade."
+        },
+        "r2_c1": {
+          "stageRef": "[4.3, 4.4]",
+          "hint": "Check [4.3]: Why is Cnut’s tide story risky evidence?",
+          "check": "Henry of Huntingdon wrote it roughly a century later as a moral lesson, not an eyewitness record."
+        },
+        "r2_c2": {
+          "stageRef": "[4.5]",
+          "hint": "Sum up why honest historians reach opposite verdicts.",
+          "check": "Choosing wartime sermons versus trade hoards flips a writer’s conclusion about the same century."
+        }
+      },
+      "prompts": [
+        {
+          "id": "closingQuestion",
+          "stageRef": "[4.5]",
+          "hint": "Weigh both sides together.",
+          "check": "Both violence and northern trade shaped the same era; checking evidence choice explains the clash."
+        }
+      ]
+    },
+    "l5_emma_godwin_prize_1066": {
+      "archetype": "d3_geo_significance_matrix",
+      "map": {
+        "viewBox": "0 0 700 290",
+        "pins": [
+          {
+            "id": "winchester",
+            "num": 1,
+            "x": 315,
+            "y": 155,
+            "label": "Winchester Treasury",
+            "group": "primary",
+            "stageRef": "[5.1]",
+            "hint": "Royal treasury and Cnut/Emma centre.",
+            "check": "Stored tax wealth and linked directly to England’s silver mint network.",
+            "mapLabel": "Winchester",
+            "labelPos": "left"
+          },
+          {
+            "id": "westminster",
+            "num": 2,
+            "x": 358,
+            "y": 138,
+            "label": "Westminster Palace",
+            "group": "primary",
+            "stageRef": "[5.4–5.5]",
+            "hint": "Where Edward died on 5 January 1066.",
+            "check": "Edward rebuilt Westminster Abbey and died childless here on 5 Jan 1066.",
+            "mapLabel": "Westminster",
+            "labelPos": "right"
+          },
+          {
+            "id": "york",
+            "num": 3,
+            "x": 332,
+            "y": 65,
+            "label": "York Northern Mint",
+            "group": "secondary",
+            "stageRef": "[5.1]",
+            "hint": "Key northern shire and coin hub.",
+            "check": "One of roughly seventy licensed mints striking trusted royal pennies.",
+            "mapLabel": "York Mint",
+            "labelPos": "right"
+          },
+          {
+            "id": "normandy",
+            "num": 4,
+            "x": 342,
+            "y": 238,
+            "label": "Duchy of Normandy",
+            "group": "primary",
+            "stageRef": "[5.2–5.3]",
+            "hint": "Emma’s homeland across the Channel.",
+            "check": "Emma’s marriages and Edward’s youth linked Normandy directly to England’s throne.",
+            "mapLabel": "Normandy",
+            "labelPos": "right"
+          },
+          {
+            "id": "bruges",
+            "num": 5,
+            "x": 470,
+            "y": 175,
+            "label": "Bruges Exile Base",
+            "group": "secondary",
+            "stageRef": "[5.2]",
+            "hint": "Where Emma commissioned her 1041 book.",
+            "check": "Emma fought back with propaganda during exile from 1037 to 1040.",
+            "mapLabel": "Bruges",
+            "labelPos": "right"
+          }
+        ]
+      },
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[5.1]",
+          "hint": "Check [5.1]: How did money and writs make England desirable?",
+          "check": "Seventy mints, sheriffs, and sealed Old English writs gave kings tight wealth and control."
+        },
+        "r0_c2": {
+          "stageRef": "[5.2]",
+          "hint": "Check [5.2]: How did Emma pull foreign eyes towards Westminster?",
+          "check": "Two royal marriages and her Encomium linked Normandy directly to England’s crown."
+        },
+        "r0_c3": {
+          "stageRef": "[5.3–5.5]",
+          "hint": "Check [5.3–5.5]: What happened on 5 January 1066?",
+          "check": "Edward died with no child while Earl Godwin’s powerful family watched beside foreign rivals."
+        }
+      },
+      "prompts": [
+        {
+          "id": "synthesis",
+          "stageRef": "[5.5]",
+          "hint": "Weigh wealth vs Emma vs empty throne.",
+          "check": "Wealth made England a prize, Emma built Normandy’s link, and no heir opened the crisis on 5 Jan 1066."
+        }
+      ]
+    }
+  }
+}

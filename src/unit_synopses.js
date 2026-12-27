@@ -251,6 +251,18 @@ export const unitSynopses = {
       'Contested Public Memory (Bristol & Edinburgh)',
     ],
   },
+  pre_1066_britain: {
+    period: 'c. 400 BC – Jan 1066',
+    synopsis:
+      'Step inside September Year 7 history by learning chronology, provenance, inference, interpretations, and significance directly through Iron Age shields, Bath curse tablets, Sutton Hoo Byzantine silver, Offa’s Baghdad-style gold dinar, Alfred and Æthelflæd, Cnut’s North Sea Empire, and Emma of Normandy’s England on the eve of 5 January 1066.',
+    tags: [
+      'Iron Age & Roman Voices (c. 400 BC–AD 410)',
+      'Kingdoms, Four Nations & Global Links (410–796)',
+      'Alfred, Æthelflæd & Making England (871–954)',
+      'Cnut & the “Dark Ages” Myth (866–1035)',
+      'Emma, Godwin & Prize of 1066 (1002–Jan 1066)',
+    ],
+  },
   medieval_world_connected: {
     period: 'c. 900 – 1500',
     synopsis:
@@ -1133,6 +1145,8 @@ export const UNIT_HOME_HOOKS = {
     'Explore Stuart Britain and Ireland from the 1603 Union of the Crowns and Gunpowder Plot through Scottish, Irish, and English rebellions, Levellers and Diggers, the 1645–1647 witchcraft trials, Cromwell’s rule, the Plague and Great Fire, and the 1689 Bill of Rights.',
   ks3_local_history_detective:
     'Investigate five real UK regional exemplars — Milton Keynes, Dundee, Belfast, Cardiff’s Butetown, and Bristol alongside Edinburgh — to master map regression, census record linkage, war memorials, critical oral history, and contested public memory on your own town’s doorstep.',
+  pre_1066_britain:
+    'Learn chronology, provenance, inference, interpretations, and significance inside real early British history — from the Battersea Shield, Bath curse tablets, and Offa’s gold dinar to Æthelflæd’s Mercia, Cnut’s North Sea Empire, and Emma of Normandy’s England on 5 January 1066.',
   medieval_world_connected:
     'Journey from Abbasid Baghdad, Fatimid Cairo, and Umayyad Córdoba across monsoon Indian Ocean sea lanes and Mongol highways to Mansa Musa’s Mali, Great Zimbabwe, and Benin—testing chronicles against manuscripts, coins, and maps to see why Western Europe sat on the outer edge before 1500.',
   age_of_revolutions:

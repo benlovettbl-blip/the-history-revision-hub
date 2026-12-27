@@ -2005,5 +2005,68 @@
     "coverPullQuote": "“Walk a single muddy footpath beside the new grid and older centuries poke straight through the grass.”",
     "coverPullAttribution": "Local History Detective Toolkit · Four Nations",
     "coverHook": "Hidden abbey walls, tired mill half-timers, thirteen night-time fire engines, Tiger Bay tapes, and two contested plinths."
+  },
+  "pre_1066_britain": {
+    "tone": "ks3",
+    "eraSceneSetter": "Drop a folded lead curse into Bath’s steaming Roman spring, listen to clever Anglo-Saxon riddles beside a crackling fire, open King Alfred’s honest letter about empty libraries, watch later writers bend King Cnut’s beach chair, and sit beside Queen Emma’s painted book as England reaches the eve of 1066.",
+    "coverHighlights": [
+      "A furious Roman visitor begging a spring goddess to catch a cloak thief",
+      "Two playful Old English riddles turning a moth and a shield into puzzles",
+      "King Alfred sending gold-and-crystal pointers to rebuild English reading",
+      "A queen paying a Flemish monk to guard her name before 1066"
+    ],
+    "stories": [
+      {
+        "teaser": "Someone steals a hooded cloak at Bath—so a shivering visitor drops his fury straight into the hot spring.",
+        "printCredit": "Aquae Sulis Curse Tablets · Roman Bath",
+        "sceneLead": "While Roman emperors carved boasts in marble, ordinary visitors scratched angry pleas onto scraps of lead.",
+        "sparkSummary": "Tiny everyday artefacts reveal voices of men, women, free citizens, and enslaved people that grand books miss.",
+        "coverQuote": "Ordinary people dropped tiny scraps of lead into **muddy water**.",
+        "coverSpeaker": "Aquae Sulis · Roman Britain"
+      },
+      {
+        "teaser": "A moth chews through wise ink and a battered shield braces for morning in two Old English hall puzzles.",
+        "printCredit": "The Exeter Book · c. AD 970",
+        "sceneLead": "Around hall fires and quiet monasteries, Anglo-Saxon poets delighted in clever riddles about books and battle.",
+        "sparkSummary": "Wit, ink, and wooden shields challenge the lazy myth that early medieval Britain was silent or ‘dark’.",
+        "coverQuote": "It grew no wiser for the **food it ate**!",
+        "coverSpeaker": "Exeter Book Riddle · c. AD 970"
+      },
+      {
+        "teaser": "With burned libraries behind him, King Alfred sends bishops an urgent letter and a precious reading pointer.",
+        "printCredit": "Alfred’s Preface · c. AD 890",
+        "sceneLead": "Few priests south of the Humber could turn a Latin letter into English when Alfred took the throne.",
+        "sparkSummary": "Translating great books into English turned Wessex’s survival into a lasting school and reading plan.",
+        "coverQuote": "Let every free-born child learn to read **English writing first**.",
+        "coverSpeaker": "King Alfred · c. AD 890"
+      },
+      {
+        "teaser": "Nearly a century after Cnut ruled three nations, a writer put a royal chair beside the roaring English tide.",
+        "printCredit": "Henry of Huntingdon · c. AD 1129",
+        "sceneLead": "Later painters mocked a ruler shouting at waves—turning a clever moral lesson into a silly joke.",
+        "sparkSummary": "Checking who wrote first and why separates a real North Sea king from a century-old legend.",
+        "coverQuote": "Later retellers dropped the joke and kept only a **silly ruler**.",
+        "coverSpeaker": "Cnut & the Tide · c. 1129"
+      },
+      {
+        "teaser": "Queen Emma hires a monk from Flanders to write a glowing Latin book defending her sons and her crown.",
+        "printCredit": "Encomium Emmae Reginae · c. AD 1041",
+        "sceneLead": "In the painted opening page, Emma sits crowned at the centre while two future kings look on.",
+        "sparkSummary": "A royal patron shapes what stays in ink—proving women steered politics and memory before 1066.",
+        "coverQuote": "Royal women did not sit quietly **behind thrones**.",
+        "coverSpeaker": "Queen Emma · c. AD 1041"
+      }
+    ],
+    "coverStyle": "museum_gold",
+    "coverFocalPos": "50% 48%",
+    "coverHighlightPages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "coverPullQuote": "“Check who wrote first, check why they wrote, and even a famous wet chair tells a smarter truth.”",
+    "coverPullAttribution": "Before 1066 · Year 7 Anthology",
+    "coverHook": "Stolen Roman cloaks, mead-hall riddles, Alfred’s golden pointer, Cnut’s wet chair, and Queen Emma’s painted book."
   }
 }

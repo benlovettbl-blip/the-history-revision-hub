@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-27T14:15:01.866Z",
+  "updatedAt": "2026-12-27T15:50:15.904Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -282564,6 +282564,608 @@
       "bytes": 174765,
       "mtimeMs": 1798360777400,
       "uploadedAt": "2026-12-27T08:41:34.810Z"
+    },
+    "audio/lessons/pre_1066_britain/l1_iron_age_roman_voices_prologue.mp3": {
+      "sha256": "4ae878eeeb32d640dc5914da7b8a307c745b337182dac01156c1ffdf9c6b83ea",
+      "md5": "5bbb0ddd96c8fee1776e20b17aa5f28d",
+      "bytes": 89613,
+      "mtimeMs": 1798381845037,
+      "uploadedAt": "2026-12-27T14:42:36.720Z"
+    },
+    "audio/lessons/pre_1066_britain/l2_kingdoms_faith_global_links_b2.mp3": {
+      "sha256": "61cc2529c5b647802c61ada0770cc82d6681eb4ab9019fe16de4aed0d995eb3b",
+      "md5": "5f3afe0ae65194bdf8240f153771ff7b",
+      "bytes": 176877,
+      "mtimeMs": 1798382244391,
+      "uploadedAt": "2026-12-27T14:42:36.739Z"
+    },
+    "audio/lessons/pre_1066_britain/l3_alfred_aethelflaed_england_b3.mp3": {
+      "sha256": "534d629f5c592b320e91c78f9f67d8bdc05953f44184f214d74b18236ef85a47",
+      "md5": "1c7838a416821a7b5a89890c351a7ad1",
+      "bytes": 174957,
+      "mtimeMs": 1798382247278,
+      "uploadedAt": "2026-12-27T14:42:36.751Z"
+    },
+    "audio/lessons/pre_1066_britain/l1_iron_age_roman_voices_b5.mp3": {
+      "sha256": "b926e3151162593f5bd44f815707a34141623dcefa938a8b5af6fcb73a2d275a",
+      "md5": "b0d6f0e50c7a392fecf6c6bd4e24c62d",
+      "bytes": 185997,
+      "mtimeMs": 1798382243364,
+      "uploadedAt": "2026-12-27T14:42:36.755Z"
+    },
+    "audio/lessons/pre_1066_britain/l3_alfred_aethelflaed_england_b2.mp3": {
+      "sha256": "48e5ea9ed3cc8d5c2a943979c4fc374fadeab81309b148984041e83248274d52",
+      "md5": "cdab4f35b7933734db76bd311e25759f",
+      "bytes": 171693,
+      "mtimeMs": 1798382246816,
+      "uploadedAt": "2026-12-27T14:42:36.757Z"
+    },
+    "audio/lessons/pre_1066_britain/l1_iron_age_roman_voices_b4.mp3": {
+      "sha256": "f412d222245cc54599d5d7b04d3d07058992891c2dc0cfaa0f54ec2c70d88dab",
+      "md5": "f431d89b730f06c8c732f2717d702c33",
+      "bytes": 176685,
+      "mtimeMs": 1798382242826,
+      "uploadedAt": "2026-12-27T14:42:36.767Z"
+    },
+    "audio/lessons/pre_1066_britain/l2_kingdoms_faith_global_links_b5.mp3": {
+      "sha256": "e6831a42fb58247d62cd4a5b6c000f257134283b3a874eeb0f3c6473db50b2c1",
+      "md5": "aaca6b41d4eca9e293f0fc867b0917cc",
+      "bytes": 210093,
+      "mtimeMs": 1798382245810,
+      "uploadedAt": "2026-12-27T14:42:36.775Z"
+    },
+    "audio/lessons/pre_1066_britain/l2_kingdoms_faith_global_links_prologue.mp3": {
+      "sha256": "0389e074faa26a69a94712533a26a3849cd8765904933e2c2da033c855e510e9",
+      "md5": "3c57831930e8006fc7287c915d3a2a4a",
+      "bytes": 83949,
+      "mtimeMs": 1798381845806,
+      "uploadedAt": "2026-12-27T14:42:36.778Z"
+    },
+    "audio/lessons/pre_1066_britain/l2_kingdoms_faith_global_links_b4.mp3": {
+      "sha256": "bd7179b7bb8d3f08083be144d5a09060f194078787143a1ba08a88f2c4f671a7",
+      "md5": "be578e9f5ddc21933e79a9053406bb73",
+      "bytes": 172653,
+      "mtimeMs": 1798382245255,
+      "uploadedAt": "2026-12-27T14:42:36.782Z"
+    },
+    "audio/lessons/pre_1066_britain/l1_iron_age_roman_voices_b2.mp3": {
+      "sha256": "84a7a47c9b80d80b520e9635cb41c7596212716568526ae285e5be7e4db26777",
+      "md5": "8355b44cf7a81aede85e43bafa29573c",
+      "bytes": 204813,
+      "mtimeMs": 1798386599667,
+      "uploadedAt": "2026-12-27T15:50:15.887Z"
+    },
+    "audio/lessons/pre_1066_britain/l3_alfred_aethelflaed_england_b4.mp3": {
+      "sha256": "f9ec908c5cfdca1c85e6c1811ef9bbcf6a4e00df59a79867ca4c6e2ba15e0d98",
+      "md5": "3d5091ea4d45bac2a18f38c021a90df0",
+      "bytes": 186477,
+      "mtimeMs": 1798382247736,
+      "uploadedAt": "2026-12-27T14:42:36.797Z"
+    },
+    "audio/lessons/pre_1066_britain/l1_iron_age_roman_voices_b3.mp3": {
+      "sha256": "53b58e565c5c33d22d70ba522935ececde5f708fa8171b1d7ddfb801a4d20261",
+      "md5": "15c44a74b79ee3750798b6a81d85db57",
+      "bytes": 162765,
+      "mtimeMs": 1798386600104,
+      "uploadedAt": "2026-12-27T15:50:15.832Z"
+    },
+    "audio/lessons/pre_1066_britain/l3_alfred_aethelflaed_england_b1.mp3": {
+      "sha256": "46402564a6270ae59d8e79012aeb64a3379c22669260032b100e06735e0a233b",
+      "md5": "70a7b07a67e6c4194e70fa4ade8ba1d4",
+      "bytes": 179853,
+      "mtimeMs": 1798382246259,
+      "uploadedAt": "2026-12-27T14:42:36.805Z"
+    },
+    "audio/lessons/pre_1066_britain/l2_kingdoms_faith_global_links_b3.mp3": {
+      "sha256": "593c6b53c7881a1b55ce33f7f1424727856c71c779d607c1e95bed17519b810f",
+      "md5": "dd432d040b3100c22feab49c66a6ce6a",
+      "bytes": 166413,
+      "mtimeMs": 1798382244809,
+      "uploadedAt": "2026-12-27T14:42:36.821Z"
+    },
+    "audio/lessons/pre_1066_britain/l1_iron_age_roman_voices_b1.mp3": {
+      "sha256": "b9ff9d1d69f3198c992bba5e28397000c46250e56723c0315043f82e274477dc",
+      "md5": "52d63d96c6198672c63c81fb1e7d8ec6",
+      "bytes": 191757,
+      "mtimeMs": 1798382241252,
+      "uploadedAt": "2026-12-27T14:42:36.850Z"
+    },
+    "audio/lessons/pre_1066_britain/l3_alfred_aethelflaed_england_prologue.mp3": {
+      "sha256": "b9bd1113ab8aea00b51f418a51866f79caec97563fc23eb2c493bfd18a221e25",
+      "md5": "5435ee2531a2c43c3f51cc2f4e19397a",
+      "bytes": 103149,
+      "mtimeMs": 1798381846798,
+      "uploadedAt": "2026-12-27T14:42:36.864Z"
+    },
+    "audio/lessons/pre_1066_britain/l2_kingdoms_faith_global_links_b1.mp3": {
+      "sha256": "7b9faca472ad19a9620135bf701b7bd814a408278e122e83f3cf1a2f3a09ea36",
+      "md5": "cdf96f71aed9aa2be4ac39e731814d57",
+      "bytes": 193005,
+      "mtimeMs": 1798382243854,
+      "uploadedAt": "2026-12-27T14:42:36.892Z"
+    },
+    "audio/lessons/pre_1066_britain/l5_emma_godwin_prize_1066_b1.mp3": {
+      "sha256": "a6c1e05ec9c093c3e94fad5491662faa572f0015a041f7a52ca8704a816a1ebd",
+      "md5": "2341d62789925c76faa336991349e608",
+      "bytes": 183885,
+      "mtimeMs": 1798382232216,
+      "uploadedAt": "2026-12-27T14:42:36.902Z"
+    },
+    "audio/lessons/pre_1066_britain/l4_vikings_cnut_dark_ages_myth_b2.mp3": {
+      "sha256": "c9c657a9756e49bdd1aa2949200f93002f0a69109101b1f8a2be22944497fa8d",
+      "md5": "921417d3f7fc412274984f3007b6769d",
+      "bytes": 190413,
+      "mtimeMs": 1798386600564,
+      "uploadedAt": "2026-12-27T15:50:15.876Z"
+    },
+    "audio/lessons/pre_1066_britain/l4_vikings_cnut_dark_ages_myth_b1.mp3": {
+      "sha256": "1c6375eb83ef1b3d255f5473e03e3fe32ca42ee4e5c9d772c564c749a327c322",
+      "md5": "bf0fba44abe9c8f676b5bd663623e5bc",
+      "bytes": 163917,
+      "mtimeMs": 1798382226945,
+      "uploadedAt": "2026-12-27T14:42:36.911Z"
+    },
+    "audio/lessons/pre_1066_britain/l3_alfred_aethelflaed_england_b5.mp3": {
+      "sha256": "68773ca778f41608447c5a10fbe93d8b156df176112c21a4843cad01bf26b924",
+      "md5": "06a1871a1e429f6b3fe9198e21bbb57b",
+      "bytes": 196269,
+      "mtimeMs": 1798382248178,
+      "uploadedAt": "2026-12-27T14:42:36.917Z"
+    },
+    "audio/lessons/pre_1066_britain/l4_vikings_cnut_dark_ages_myth_b3.mp3": {
+      "sha256": "86170b0a4930fb296f8280d2f38d5107a0c4ea50e39db71f94398c002db0363a",
+      "md5": "e4f6e15fcf4216cb77bddf7bab459b9f",
+      "bytes": 180621,
+      "mtimeMs": 1798386601025,
+      "uploadedAt": "2026-12-27T15:50:15.884Z"
+    },
+    "audio/lessons/pre_1066_britain/l5_emma_godwin_prize_1066_b4.mp3": {
+      "sha256": "468446bd4b9881806342bca99f6a8a57c129819dec7b9604ab72bf91be62fa23",
+      "md5": "35e99290e90527c84c0e9c3fd8bfe286",
+      "bytes": 139245,
+      "mtimeMs": 1798382235630,
+      "uploadedAt": "2026-12-27T14:42:36.933Z"
+    },
+    "audio/lessons/pre_1066_britain/l4_vikings_cnut_dark_ages_myth_prologue.mp3": {
+      "sha256": "2c2258a9e7994eace761ea562e8a75be055c19484de98e3a327e6c5d6a511b06",
+      "md5": "34561ad74502ce5a5edfdc8747fc000a",
+      "bytes": 84717,
+      "mtimeMs": 1798381852311,
+      "uploadedAt": "2026-12-27T14:42:36.944Z"
+    },
+    "audio/lessons/pre_1066_britain/l5_emma_godwin_prize_1066_prologue.mp3": {
+      "sha256": "afe3ef517f95697d077e6ce90a23ee974fa6059c6698833db4b1f3e5892ce26c",
+      "md5": "c89744adc10ac8dea165179a8d8154c8",
+      "bytes": 87309,
+      "mtimeMs": 1798381853077,
+      "uploadedAt": "2026-12-27T14:42:36.961Z"
+    },
+    "audio/lessons/pre_1066_britain/l4_vikings_cnut_dark_ages_myth_b5.mp3": {
+      "sha256": "4ae70e50b64316fab8a37452e48e129c3ddad36274cecba580391fb8b6d5ecb9",
+      "md5": "f5f1cb315f769d96274b3b8b6449348a",
+      "bytes": 183597,
+      "mtimeMs": 1798386601476,
+      "uploadedAt": "2026-12-27T15:50:15.904Z"
+    },
+    "audio/lessons/pre_1066_britain/l5_emma_godwin_prize_1066_b3.mp3": {
+      "sha256": "cb2718256fd0841a0feec2cfbd4086e07525a571667eda2dcb9a286186ec80f4",
+      "md5": "aa0cc56e57b003937a3a0c688eb6f7b3",
+      "bytes": 152685,
+      "mtimeMs": 1798382234615,
+      "uploadedAt": "2026-12-27T14:42:36.982Z"
+    },
+    "audio/lessons/pre_1066_britain/l5_emma_godwin_prize_1066_b2.mp3": {
+      "sha256": "d3bc85fd7e57cfe5e8438fa76ea22786ae497a1b812cbc7e127a38c6ebe7deb2",
+      "md5": "b7c6860759ab6e60eff95deddd728a24",
+      "bytes": 176877,
+      "mtimeMs": 1798382233721,
+      "uploadedAt": "2026-12-27T14:42:36.990Z"
+    },
+    "audio/lessons/pre_1066_britain/l5_emma_godwin_prize_1066_b5.mp3": {
+      "sha256": "02d4b2355de186b266f7b635d6888f061fb2baa759678849f49182c403248994",
+      "md5": "2729b2c408da9b5a17e4a3a472a4c06e",
+      "bytes": 193005,
+      "mtimeMs": 1798386601940,
+      "uploadedAt": "2026-12-27T15:50:15.869Z"
+    },
+    "audio/lessons/pre_1066_britain/timings.json": {
+      "sha256": "19b3a91f586ade3a9b6497d59771a8db9ff31db7c3891678b0a56166afac8d25",
+      "md5": "63f735d1721307f47a30a5fa78f9c189",
+      "bytes": 10564,
+      "mtimeMs": 1798386605060,
+      "uploadedAt": "2026-12-27T15:50:15.899Z"
+    },
+    "audio/lessons/pre_1066_britain/l4_vikings_cnut_dark_ages_myth_b4.mp3": {
+      "sha256": "d5fca23212e022ad3f5cc798d7f034e20446952a410da9ecb75e5cab612fbf6f",
+      "md5": "cf1d0af9681ff0a241da23731a59d665",
+      "bytes": 180237,
+      "mtimeMs": 1798382229466,
+      "uploadedAt": "2026-12-27T14:42:37.297Z"
+    },
+    "audio/sources/pre_1066_britain/l1_iron_age_roman_voices_sB.mp3": {
+      "sha256": "102fb2814295d6aaa9bee8de7d7ddf816380c8fc59a2ca19b9b62372fe8f596f",
+      "md5": "0199f8821dbdd39666a557d9a9f6559a",
+      "bytes": 63213,
+      "mtimeMs": 1798381849554,
+      "uploadedAt": "2026-12-27T14:42:37.990Z"
+    },
+    "audio/sources/pre_1066_britain/l1_iron_age_roman_voices_sA.mp3": {
+      "sha256": "bc658b819ee4020e8a54604e53b5a19671db5c6ea0cd208eee7eea0517a8a5d0",
+      "md5": "b615a194bea7296b3b16f0804d2bb803",
+      "bytes": 106125,
+      "mtimeMs": 1798381845311,
+      "uploadedAt": "2026-12-27T14:42:37.995Z"
+    },
+    "audio/sources/pre_1066_britain/l3_alfred_aethelflaed_england_sA.mp3": {
+      "sha256": "36d9c9e4a78288ca5ba042731d3c3535525c89ea76733a67cfa4769dd9f4b71c",
+      "md5": "6be24e06f50c5c6c962affa0bb8debaf",
+      "bytes": 88749,
+      "mtimeMs": 1798381851583,
+      "uploadedAt": "2026-12-27T14:42:37.998Z"
+    },
+    "audio/sources/pre_1066_britain/l2_kingdoms_faith_global_links_sA.mp3": {
+      "sha256": "fa9dad4cb82c30c8accc23e77bb8687cc973d4630cd662017416fde6818e8e0f",
+      "md5": "e28374ee05e6c80c7b4f7d4eb56b8e5d",
+      "bytes": 97581,
+      "mtimeMs": 1798381846055,
+      "uploadedAt": "2026-12-27T14:42:38.007Z"
+    },
+    "audio/sources/pre_1066_britain/l3_alfred_aethelflaed_england_sD.mp3": {
+      "sha256": "0c970abce5792e05b713f8cbe89f2d22e3d74105b549bab661b3972c6a0eeca5",
+      "md5": "718ef333483f630abf50be1bd0c4374d",
+      "bytes": 119181,
+      "mtimeMs": 1798381852078,
+      "uploadedAt": "2026-12-27T15:29:53.274Z"
+    },
+    "audio/sources/pre_1066_britain/l3_alfred_aethelflaed_england_sC.mp3": {
+      "sha256": "4a0246b7db089e45fb7b4c634cf1ec5ba63981fca898ee6c191b20057dab6d99",
+      "md5": "47d2527f914b39db5983116a62f602f8",
+      "bytes": 89613,
+      "mtimeMs": 1798381851085,
+      "uploadedAt": "2026-12-27T15:29:53.284Z"
+    },
+    "audio/sources/pre_1066_britain/l4_vikings_cnut_dark_ages_myth_sA.mp3": {
+      "sha256": "6512e3b48f2233d97164b96b8ebfa09c1e706af9bbac0dc07bdc5a336eca7690",
+      "md5": "ea9970f46e8b49452b49357935ed51b2",
+      "bytes": 112653,
+      "mtimeMs": 1798381852590,
+      "uploadedAt": "2026-12-27T14:42:38.032Z"
+    },
+    "audio/sources/pre_1066_britain/l2_kingdoms_faith_global_links_sE.mp3": {
+      "sha256": "655fd25c56f8f373be2b79e199110aa72498b8ddb9c6cc01d6fe65c37f216d81",
+      "md5": "5145d9d9ec0ad80169ebdce999e9649e",
+      "bytes": 103149,
+      "mtimeMs": 1798381850576,
+      "uploadedAt": "2026-12-27T15:29:53.227Z"
+    },
+    "audio/sources/pre_1066_britain/l3_alfred_aethelflaed_england_sE.mp3": {
+      "sha256": "a180d11a83d92d0bd7fa6b81e3701c82112757120b419f84a9d3cfc5d74d00e6",
+      "md5": "5e7d3bac72d43b34560a1de7741dd60c",
+      "bytes": 69933,
+      "mtimeMs": 1798381851805,
+      "uploadedAt": "2026-12-27T15:29:53.244Z"
+    },
+    "audio/sources/pre_1066_britain/l1_iron_age_roman_voices_sD.mp3": {
+      "sha256": "f89933bbcfb417ed5feca98497f83cccbb7e541a325e405a6a2d74f31b0ca6de",
+      "md5": "897dfb011b24450e719e550ea07129c6",
+      "bytes": 95757,
+      "mtimeMs": 1798381850074,
+      "uploadedAt": "2026-12-27T14:42:38.045Z"
+    },
+    "audio/sources/pre_1066_britain/l1_iron_age_roman_voices_sE.mp3": {
+      "sha256": "c8998c7cbb67f023aac6f43aa0380440c5c71834951c5f41f8249fc984c78f55",
+      "md5": "9ec8672f2f6be5db1a5f14639daead0b",
+      "bytes": 124365,
+      "mtimeMs": 1798381845579,
+      "uploadedAt": "2026-12-27T14:42:38.047Z"
+    },
+    "audio/sources/pre_1066_britain/l2_kingdoms_faith_global_links_sC.mp3": {
+      "sha256": "6e63a8bb620ebc71d3c15288612403fe41fa1daec956cdf36c2cd1822139cf17",
+      "md5": "2f603104e562255abdbe1351ff02f55b",
+      "bytes": 82989,
+      "mtimeMs": 1798381846293,
+      "uploadedAt": "2026-12-27T14:42:38.048Z"
+    },
+    "audio/sources/pre_1066_britain/l2_kingdoms_faith_global_links_sD.mp3": {
+      "sha256": "7cc0497ddcd39980f3fc949704da975f91772aa0040ae196ea8a0796d3de9f90",
+      "md5": "8a4d3deed514f6ba41a6d73eda2ad1fd",
+      "bytes": 96141,
+      "mtimeMs": 1798381846543,
+      "uploadedAt": "2026-12-27T15:29:53.222Z"
+    },
+    "audio/sources/pre_1066_britain/l2_kingdoms_faith_global_links_sB.mp3": {
+      "sha256": "eefbb5ce1bee9418f4b712c71c7c204f1a42dc9495339c40f527b02b54cf7ea3",
+      "md5": "04ed1ff7b10f9bbdc25293d04c6dc0c1",
+      "bytes": 66669,
+      "mtimeMs": 1798381850297,
+      "uploadedAt": "2026-12-27T14:42:38.059Z"
+    },
+    "audio/sources/pre_1066_britain/l3_alfred_aethelflaed_england_sB.mp3": {
+      "sha256": "41583db5c51b5c927a451706c5be728231ef57c1147d0f78dcd7342ee7883c8e",
+      "md5": "871e607a19ccfa97a189575efa929968",
+      "bytes": 83469,
+      "mtimeMs": 1798381850839,
+      "uploadedAt": "2026-12-27T14:42:38.073Z"
+    },
+    "audio/sources/pre_1066_britain/l1_iron_age_roman_voices_sC.mp3": {
+      "sha256": "0ef8098b19121f89b0f768e7d079df00d8ba3372eba5f75e33e71f1b09e3016c",
+      "md5": "24ab60fc6663fd20a18babdae2fb4537",
+      "bytes": 94029,
+      "mtimeMs": 1798381849816,
+      "uploadedAt": "2026-12-27T14:42:38.074Z"
+    },
+    "audio/sources/pre_1066_britain/l5_emma_godwin_prize_1066_sA.mp3": {
+      "sha256": "1349e45b2c303708480d467ed5822720d23c7b3725bfb8ea883321af6298dc07",
+      "md5": "cc140a46db0d4758886bdda4c12fda01",
+      "bytes": 84429,
+      "mtimeMs": 1798381853310,
+      "uploadedAt": "2026-12-27T14:42:38.147Z"
+    },
+    "audio/sources/pre_1066_britain/l4_vikings_cnut_dark_ages_myth_sD.mp3": {
+      "sha256": "7a92752d118d8da8e23e9e8bb7607c7d1979d4d4d007ebfedcda243847ba7323",
+      "md5": "6f8afb2395ba554e136eb29655169c36",
+      "bytes": 82509,
+      "mtimeMs": 1798381847736,
+      "uploadedAt": "2026-12-27T14:42:38.149Z"
+    },
+    "audio/sources/pre_1066_britain/l5_emma_godwin_prize_1066_sB.mp3": {
+      "sha256": "9ed75b7f9de30c946a4f08b08f53b8b23049ed495098c0789dce7d66dea37640",
+      "md5": "71a128b9684e40dd69c9e5f18accd85d",
+      "bytes": 98157,
+      "mtimeMs": 1798381847994,
+      "uploadedAt": "2026-12-27T14:42:38.164Z"
+    },
+    "audio/sources/pre_1066_britain/l4_vikings_cnut_dark_ages_myth_sC.mp3": {
+      "sha256": "ddc89884783f817a4ec5a82a99788f4c0af3552f08f5f379094d45ca56c8af0d",
+      "md5": "308004e9e5269357f831cb4c8b7fdb5e",
+      "bytes": 66477,
+      "mtimeMs": 1798381847499,
+      "uploadedAt": "2026-12-27T14:42:38.170Z"
+    },
+    "audio/sources/pre_1066_britain/timings.json": {
+      "sha256": "bc6638d38e9388553f31ab4b372ab21aae60953600f640ecdddbc0c979e653ff",
+      "md5": "0ae94b87cf022749831dfa8d760df445",
+      "bytes": 4568,
+      "mtimeMs": 1798385312935,
+      "uploadedAt": "2026-12-27T15:29:53.223Z"
+    },
+    "audio/sources/pre_1066_britain/l5_emma_godwin_prize_1066_sC.mp3": {
+      "sha256": "65c229c6d127fe095734657579bfe3b3a98150b2baa19ee943c9e82d3ece1aad",
+      "md5": "1e950377cff0273b381fc9e5bff828de",
+      "bytes": 92109,
+      "mtimeMs": 1798381843848,
+      "uploadedAt": "2026-12-27T14:42:38.179Z"
+    },
+    "audio/sources/pre_1066_britain/l4_vikings_cnut_dark_ages_myth_sB.mp3": {
+      "sha256": "bcbff936c43e4a4aa752e368ec812a489a0b67ba7a25bd4e643d5ddc4a46fb53",
+      "md5": "89753866f7198a0d6091a121cfde2157",
+      "bytes": 88557,
+      "mtimeMs": 1798381851304,
+      "uploadedAt": "2026-12-27T14:42:38.183Z"
+    },
+    "audio/sources/pre_1066_britain/l5_emma_godwin_prize_1066_sE.mp3": {
+      "sha256": "a8f34778408c2d02764902c86b9f05c61dbbf3a57c2fda677b8743befe86000a",
+      "md5": "82815f4710959bbff70899ba71a7263d",
+      "bytes": 93357,
+      "mtimeMs": 1798381848260,
+      "uploadedAt": "2026-12-27T15:29:53.258Z"
+    },
+    "audio/sources/pre_1066_britain/l5_emma_godwin_prize_1066_sD.mp3": {
+      "sha256": "32696154cdcd45d9ab0decd4242441b337d5298b1f0094f9796add87cc2f7cd9",
+      "md5": "86cb3a6163a25bd9e732642b452e439c",
+      "bytes": 78765,
+      "mtimeMs": 1798381848505,
+      "uploadedAt": "2026-12-27T15:29:53.231Z"
+    },
+    "audio/sources/pre_1066_britain/l4_vikings_cnut_dark_ages_myth_sE.mp3": {
+      "sha256": "024666b0146093f85a12faee942cb4a5523ffd179cceac5c82eedcc80c4f06c3",
+      "md5": "977cae23053a87df9ba64dc67fa24cd4",
+      "bytes": 90765,
+      "mtimeMs": 1798381852840,
+      "uploadedAt": "2026-12-27T14:42:38.233Z"
+    },
+    "audio/reading/pre_1066_britain/r4.mp3": {
+      "sha256": "52ddc12da4e325687e547579f53a4a60eccc0a02aea1e01f39576f4f1ee0c64d",
+      "md5": "b8cd7f4ec1904da02f9dc934bcb8afb8",
+      "bytes": 339693,
+      "mtimeMs": 1798382002048,
+      "uploadedAt": "2026-12-27T14:42:38.860Z"
+    },
+    "audio/reading/pre_1066_britain/timings.json": {
+      "sha256": "7838380e78a3cac2311be2447abad17dbc64a462298e5e5134bb50822dfee51f",
+      "md5": "4f2d623af493e20aac3712fdafac4f04",
+      "bytes": 3429,
+      "mtimeMs": 1798382004625,
+      "uploadedAt": "2026-12-27T14:42:38.861Z"
+    },
+    "audio/reading/pre_1066_britain/r1.mp3": {
+      "sha256": "f08dff07e87dcb0d136b12430bb114143e0ea577208e0bd670898478c23292d8",
+      "md5": "b691fcfcca16273720568bb5d16998ce",
+      "bytes": 370605,
+      "mtimeMs": 1798382004113,
+      "uploadedAt": "2026-12-27T14:42:38.865Z"
+    },
+    "audio/reading/pre_1066_britain/r0.mp3": {
+      "sha256": "47b88fa5febdde91cdcf42653a062c00168c6bc95d80b6e601eaa924243f3a19",
+      "md5": "37188c5501c83d9be62cf451a725cf8c",
+      "bytes": 354573,
+      "mtimeMs": 1798382003528,
+      "uploadedAt": "2026-12-27T14:42:38.883Z"
+    },
+    "audio/reading/pre_1066_britain/r3.mp3": {
+      "sha256": "bd51191c1a3a8dad60a6ab09c147cad1b237fe736bcda4ccb5e175357eb3f9b6",
+      "md5": "93e913a10250832e1cbdb761582dc7c9",
+      "bytes": 318285,
+      "mtimeMs": 1798382001370,
+      "uploadedAt": "2026-12-27T14:42:38.913Z"
+    },
+    "audio/reading/pre_1066_britain/r2.mp3": {
+      "sha256": "1986aa303969f48e104c3576cbd259ece99d2f677262436b161c66a974ad37df",
+      "md5": "157d9a107b017c09f6247a5e84d2df08",
+      "bytes": 314637,
+      "mtimeMs": 1798382000843,
+      "uploadedAt": "2026-12-27T14:42:38.951Z"
+    },
+    "audio/source_tours/pre1066_l4_src_b.mp3": {
+      "sha256": "5505c9bb1cfce24bb889a5a9f605e3fce6c5e195d78ed2926d1ec3f4dd1d0923",
+      "md5": "2e954ef9a44c15cdcf090ff3799c8de8",
+      "bytes": 194925,
+      "mtimeMs": 1798382280819,
+      "uploadedAt": "2026-12-27T14:42:39.623Z"
+    },
+    "audio/source_tours/pre1066_l5_src_c.mp3": {
+      "sha256": "c7f15c5368ab00edb3c1005733aa9770f09eecfc8bd4ee51a2e312d5b36dfa2b",
+      "md5": "4048d1c8fdc5b478465de5f54a429dd9",
+      "bytes": 163101,
+      "mtimeMs": 1798382281406,
+      "uploadedAt": "2026-12-27T14:42:39.630Z"
+    },
+    "audio/source_tours/pre1066_l1_banner.mp3": {
+      "sha256": "7dd3108c0d0af2739e009ae319b5d0959834865904dfd5d5c9c3c65b99476fc5",
+      "md5": "746b88822622495c45762cc3043e5272",
+      "bytes": 197373,
+      "mtimeMs": 1798382277554,
+      "uploadedAt": "2026-12-27T14:42:39.648Z"
+    },
+    "audio/source_tours/pre1066_l4_banner.mp3": {
+      "sha256": "09ef90c6d45c52229bad1b14551d3983106f33fa8974a88e07fae4e86ee7341f",
+      "md5": "65ec31f25087ad31da07dfe64a3db7fb",
+      "bytes": 199101,
+      "mtimeMs": 1798382282090,
+      "uploadedAt": "2026-12-27T14:42:39.655Z"
+    },
+    "audio/source_tours/pre1066_l5_banner.mp3": {
+      "sha256": "42e37e53f5af92bf5d1b752ed127e4455c293cbcc7798e5e26a8be8ec1abfe89",
+      "md5": "b27d5997585f6b51cb27cfdc3fc84e04",
+      "bytes": 194925,
+      "mtimeMs": 1798382282527,
+      "uploadedAt": "2026-12-27T14:42:39.662Z"
+    },
+    "audio/source_tours/pre1066_l3_src_a.mp3": {
+      "sha256": "05c7394af2449af905e7cdde24a04101b523ad2cde3dc49de8f5104c264a8d52",
+      "md5": "5e5c96841ae3666be08240cd98b710ba",
+      "bytes": 207597,
+      "mtimeMs": 1798382277928,
+      "uploadedAt": "2026-12-27T14:42:39.666Z"
+    },
+    "audio/source_tours/pre1066_l2_banner.mp3": {
+      "sha256": "df204aaf082408b66f91396900ce2d06492020079b88ee45247cf3c3992f2071",
+      "md5": "7f3e544905b19cfc0283363091047c5c",
+      "bytes": 177069,
+      "mtimeMs": 1798382276887,
+      "uploadedAt": "2026-12-27T14:42:39.676Z"
+    },
+    "audio/source_tours/pre1066_l2_src_d.mp3": {
+      "sha256": "555ea193f8fed1219c6e978f567cdef1ff9ae1283a0eaf350eebd000bd5a5646",
+      "md5": "0bafc2d1b2bd5526f8b37f01348d365c",
+      "bytes": 193485,
+      "mtimeMs": 1798382278232,
+      "uploadedAt": "2026-12-27T14:42:39.679Z"
+    },
+    "audio/source_tours/pre1066_unit_cover_score.mp3": {
+      "sha256": "1405e5fc94b41349237cded6a7da0db96c7cbfe85c03c24f90d78689e6b7afc0",
+      "md5": "7a5fc0e1fe5f45bed4924f3690b0f780",
+      "bytes": 778703,
+      "mtimeMs": 1798382400955,
+      "uploadedAt": "2026-12-27T14:42:39.683Z"
+    },
+    "audio/source_tours/pre1066_l3_banner.mp3": {
+      "sha256": "c510b70c7277ba202264ba90b16ffce5f2b0c8de1e53c85c9ccd5a0e88834543",
+      "md5": "e5681cde8d521a97ed738e6614d3256a",
+      "bytes": 178077,
+      "mtimeMs": 1798382276071,
+      "uploadedAt": "2026-12-27T14:42:39.713Z"
+    },
+    "audio/source_tours/pre1066_l1_src_d.mp3": {
+      "sha256": "5a9fd0c0c49c831ade3c0f478324fb41799dd7154c01b48e666e41b9d5fda7b4",
+      "md5": "182df8546817d1f59ad6d949cd869593",
+      "bytes": 193917,
+      "mtimeMs": 1798382277223,
+      "uploadedAt": "2026-12-27T14:42:39.729Z"
+    },
+    "audio/source_tours/pre1066_unit_cover_voice.mp3": {
+      "sha256": "3695676239171cd0b7a4b3e365be9d2b0a564d82cebc940dcb47f8a48a08c206",
+      "md5": "67fdefe8135b04e9d68fca103b370440",
+      "bytes": 519021,
+      "mtimeMs": 1798382371827,
+      "uploadedAt": "2026-12-27T14:42:39.745Z"
+    },
+    "audio/visual_sheets/pre_1066_britain/l02_cinema.mp3": {
+      "sha256": "cb551db6d61f672424e2bac2e00b8cc0e6a237b9ec4f8c6ad06fe99d1902a47c",
+      "md5": "ac27c317591f5efe491a30e140d17990",
+      "bytes": 1291725,
+      "mtimeMs": 1798382505331,
+      "uploadedAt": "2026-12-27T14:42:40.505Z"
+    },
+    "audio/visual_sheets/pre_1066_britain/l05_cinema.mp3": {
+      "sha256": "d4f71e19d0b523b719a6c4dfebfc6934368d0ad47f0b9e4f0dca8e56d7b5f7c6",
+      "md5": "cf09c019919655f4923100f84236da3c",
+      "bytes": 1227501,
+      "mtimeMs": 1798382516842,
+      "uploadedAt": "2026-12-27T14:42:40.529Z"
+    },
+    "audio/visual_sheets/pre_1066_britain/l03_cinema.mp3": {
+      "sha256": "f27012fbe7305c2d3acec601291cdecc8f379c8f69366f4bf958fe0338222409",
+      "md5": "14e4909ff92b547ed1c8adfef1fe3b85",
+      "bytes": 1347597,
+      "mtimeMs": 1798382509268,
+      "uploadedAt": "2026-12-27T14:42:40.538Z"
+    },
+    "audio/visual_sheets/pre_1066_britain/l01_cinema.mp3": {
+      "sha256": "c020f3e2d52a64583b9d8ac275e091514e92dae546c87b3bb706f7c5158b1eeb",
+      "md5": "f03f006f96df4e8203a797cdfa22e838",
+      "bytes": 1303245,
+      "mtimeMs": 1798382501339,
+      "uploadedAt": "2026-12-27T14:42:40.554Z"
+    },
+    "audio/visual_sheets/pre_1066_britain/l04_cinema.mp3": {
+      "sha256": "cc2ea1ee77bdcb0d4b40d3e0f2057a97bb895e7d845839ae01a936191a63bb80",
+      "md5": "017446b8d60aa30faa04dae1a807c2cd",
+      "bytes": 1226637,
+      "mtimeMs": 1798382513075,
+      "uploadedAt": "2026-12-27T14:42:40.572Z"
+    },
+    "audio/museum_tours/pre1066_01.mp3": {
+      "sha256": "e33268140377b12dc23ae74fd8fff00438d78711207349622284e14bc2e3ea5a",
+      "md5": "2e1b5a1c99747c8da727426760e6ff45",
+      "bytes": 197085,
+      "mtimeMs": 1798382337501,
+      "uploadedAt": "2026-12-27T14:42:41.184Z"
+    },
+    "audio/museum_tours/pre1066_05.mp3": {
+      "sha256": "411888b19087d531a35693ca8a1930f51056460fdd4cf0f41a8172cc3569a7f0",
+      "md5": "a297c4bf783232ced7a9535b0159ce5d",
+      "bytes": 180669,
+      "mtimeMs": 1798382341430,
+      "uploadedAt": "2026-12-27T14:42:41.185Z"
+    },
+    "audio/museum_tours/pre1066_06.mp3": {
+      "sha256": "dd6824f72c2da278f3eab696891bdd2ed065597bc43f990bfbc6557cdd6db434",
+      "md5": "580c6c43012e0edb6442530f0371c4c1",
+      "bytes": 201405,
+      "mtimeMs": 1798382342476,
+      "uploadedAt": "2026-12-27T14:42:41.186Z"
+    },
+    "audio/museum_tours/pre1066_04.mp3": {
+      "sha256": "24c1c1543cc05ab2fa92f62435cf22bcfcf0a4d7550325b6b4bc9905d41760b0",
+      "md5": "10bfd0b237b62385a9ac15c79fb64c7d",
+      "bytes": 207453,
+      "mtimeMs": 1798382340468,
+      "uploadedAt": "2026-12-27T14:42:41.186Z"
+    },
+    "audio/museum_tours/pre1066_02.mp3": {
+      "sha256": "8be80a615fbd72ffd3a3895c674476b705ed6c23412645cb8810030a256891c9",
+      "md5": "7bc9d7193c7a6a774a784822675fb3ee",
+      "bytes": 190749,
+      "mtimeMs": 1798382338487,
+      "uploadedAt": "2026-12-27T14:42:41.200Z"
+    },
+    "audio/museum_tours/pre1066_03.mp3": {
+      "sha256": "beda671e1782cafe484019e527be1dcaa921222dcf98a2763558616328e3d247",
+      "md5": "38507f4960a02ba925b7b34fcf4e9ba2",
+      "bytes": 177357,
+      "mtimeMs": 1798382339453,
+      "uploadedAt": "2026-12-27T14:42:41.205Z"
     }
   }
 }

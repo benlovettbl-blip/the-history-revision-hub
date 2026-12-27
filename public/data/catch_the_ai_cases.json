@@ -86,7 +86,8 @@
         "bg": "#f3e8ff",
         "desc": "Assumes elite or official records tell the whole story and leaves out missing voices."
       }
-    }
+    },
+    "totalCases": 173
   },
   "cases": [
     {
@@ -12436,6 +12437,229 @@
           ],
           "historianNote": "Beyond the Evidence! Source E (L5) stresses tension between moral verdicts and historians’ caution over checking parliamentary motives before carving accusations.",
           "correctedSentence": "Plaque debates reflect ongoing tension between campaigners’ moral clarity and historians’ insistence on checking primary evidence before wording accusations."
+        }
+      ]
+    },
+    {
+      "id": "pre1066_roman_and_iron_age_evidence",
+      "unitId": "pre_1066_britain",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Before 1066: Early Britain",
+      "lessonIndex": 0,
+      "lessonId": "l1_iron_age_roman_voices",
+      "lessonLabel": "Enquiries 1 & 2: Iron Age Craft, Roman Books & Post-Roman Links",
+      "title": "Should Historians Trust Caesar’s Books — and Did Britain Fall Silent After AD 410?",
+      "examLink": "KS3 Enquiry: Testing Written Bias Against Material Archaeology",
+      "missingVoicesPrompt": "Roman generals wrote to impress readers back home, while pre-Roman Britons left zero surviving books—making bronze shields, Bath curse tablets, Sutton Hoo, and Offa’s gold dinar vital.",
+      "sourceUids": [
+        "pre_1066_britain::0::A",
+        "pre_1066_britain::0::B",
+        "pre_1066_britain::0::D",
+        "pre_1066_britain::1::B",
+        "pre_1066_britain::1::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Found in the River Thames, the Battersea Shield used twenty-seven red glass studs, proving Iron Age British craftworkers held advanced metalworking skill.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "pre_1066_britain::0::A"
+          ],
+          "historianNote": "Supported! Source A (Enquiry 1) shows the bronze shield cover riveted with twenty-seven red glass studs."
+        },
+        {
+          "id": "s2",
+          "text": "Because Julius Caesar’s Gallic War claims inland Britons grew no corn and lived only in skins, historians know Iron Age Britain lacked skilled makers.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "pre_1066_britain::0::A",
+            "pre_1066_britain::0::B"
+          ],
+          "historianNote": "Overstated! Caesar wrote as a conquering Roman general; fine bronze objects like the Battersea Shield directly contradict simple stereotypes.",
+          "correctedSentence": "Caesar’s Gallic War presents an outsider’s wartime view, so historians test it directly against fine Iron Age artefacts like the Battersea Shield."
+        },
+        {
+          "id": "s3",
+          "text": "After Rome withdrew, Britain spoke only English and completely broke off trade with Europe and the Middle East until 1066.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "pre_1066_britain::1::B",
+            "pre_1066_britain::1::E"
+          ],
+          "historianNote": "Contradicted! Bede (AD 731) lists five spoken languages, and King Offa’s gold dinar (c. AD 774) copied an Abbasid coin minted in Baghdad.",
+          "correctedSentence": "Bede recorded five languages in Britain by AD 731, and King Offa struck a gold coin imitating Caliph al-Mansur’s Baghdad dinar."
+        },
+        {
+          "id": "s4",
+          "text": "Julius Caesar’s campaign report and Bede’s Latin church history give us the exact voices of Iron Age women and enslaved workers inside Roman Bath.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "pre_1066_britain::0::B",
+            "pre_1066_britain::0::D",
+            "pre_1066_britain::1::B"
+          ],
+          "historianNote": "Beyond the Archive! Caesar and Bede wrote elite male Latin histories; ordinary voices at Bath surface only through scratched lead curse tablets.",
+          "correctedSentence": "Elite books rarely record everyday Britons; fragile lead curse tablets dropped into Aquae Sulis reveal ordinary visitors’ complaints."
+        }
+      ]
+    },
+    {
+      "id": "pre1066_alfred_vikings_dark_ages",
+      "unitId": "pre_1066_britain",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Before 1066: Early Britain",
+      "lessonIndex": 2,
+      "lessonId": "l3_alfred_aethelflaed_england",
+      "lessonLabel": "Enquiries 3 & 4: Alfred, Æthelflæd, Vikings & the “Dark Ages” Myth",
+      "title": "Did Alfred Save England Alone — and Were Vikings Strictly Violent Raiders?",
+      "examLink": "KS3 Enquiry: Causation, Interpretations & Evidence Checking",
+      "missingVoicesPrompt": "Wessex chroniclers celebrated King Alfred while often keeping his daughter Æthelflæd quiet, and wartime sermons stressed raids while overlooking hoards and shared crosses.",
+      "sourceUids": [
+        "pre_1066_britain::2::C",
+        "pre_1066_britain::2::E",
+        "pre_1066_britain::3::A",
+        "pre_1066_britain::3::B",
+        "pre_1066_britain::3::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The Burghal Hidage linked land taxes directly to wall defence, requiring four men for every pole of fortress wall across towns like Wareham and Winchester.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "pre_1066_britain::2::E"
+          ],
+          "historianNote": "Supported! Source E (Enquiry 3) sets out the formula tying hides of land to fortified burh walls."
+        },
+        {
+          "id": "s2",
+          "text": "King Alfred built every single Mercian fortress himself, with no help from his daughter Æthelflæd.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "pre_1066_britain::2::C"
+          ],
+          "historianNote": "Contradicted! The Mercian Register explicitly records Æthelflæd fortifying Tamworth, Stafford, and other Mercian strongholds between AD 913 and 918.",
+          "correctedSentence": "While Alfred defended Wessex, the Mercian Register credits his daughter Æthelflæd with fortifying Mercian burhs such as Tamworth and Stafford."
+        },
+        {
+          "id": "s3",
+          "text": "Because the Gosforth Cross in Cumbria mixes Odin and Fenrir with Christian images, historians can conclude zero violent Viking raids ever struck Britain.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "pre_1066_britain::3::A",
+            "pre_1066_britain::3::B"
+          ],
+          "historianNote": "Overstated! The Gosforth Cross proves cultural mixing alongside settlement, not that earlier raids never occurred.",
+          "correctedSentence": "The Gosforth Cross and Cuerdale silver prove trade and cultural blending sat alongside genuine periods of violent raiding."
+        },
+        {
+          "id": "s4",
+          "text": "Henry of Huntingdon’s beach-chair legend around 1129 lets historians hear King Cnut’s exact spoken diary from his lifetime.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "pre_1066_britain::3::E"
+          ],
+          "historianNote": "Beyond the Archive! Henry wrote nearly a century after Cnut died — it is a later moral tale, not a contemporary diary.",
+          "correctedSentence": "Henry of Huntingdon recorded the tide story roughly a century after Cnut’s death, so it reflects later medieval storytelling rather than Cnut’s own voice."
+        }
+      ]
+    },
+    {
+      "id": "pre1066_emma_and_1066_prize",
+      "unitId": "pre_1066_britain",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Before 1066: Early Britain",
+      "lessonIndex": 4,
+      "lessonId": "l5_emma_godwin_prize_1066",
+      "lessonLabel": "Enquiry 5: Emma, Godwin & the Prize of 1066",
+      "title": "Was Queen Emma’s Book Unbiased — and Did Kings Rule England With Empty Pockets?",
+      "examLink": "KS3 Enquiry: Significance, Patronage & Reliability on the Eve of 1066",
+      "missingVoicesPrompt": "Royal coins, wax writs, and queen-commissioned Latin books spotlight the royal court—making calendar drawings of farm ploughmen vital to see who fed the realm.",
+      "sourceUids": [
+        "pre_1066_britain::4::A",
+        "pre_1066_britain::4::B",
+        "pre_1066_britain::4::C",
+        "pre_1066_britain::4::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Edward the Confessor’s narrow parchment writs carried a heavy wax seal and greeted bishops, earls, and local thanes in Old English.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "pre_1066_britain::4::B"
+          ],
+          "historianNote": "Supported! Source B (Enquiry 5) confirms short Old English royal writs stamped with Edward’s wax seal."
+        },
+        {
+          "id": "s2",
+          "text": "Queen Emma’s Latin book, Encomium Emmae Reginae, was written by a totally neutral outsider with zero reason to favour Emma or her sons.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "pre_1066_britain::4::C"
+          ],
+          "historianNote": "Contradicted! Queen Emma directly commissioned and paid the Flemish monk who wrote it to protect her own reputation and her sons’ claims.",
+          "correctedSentence": "Because Queen Emma commissioned and paid for the Encomium herself, the author strongly praised her and softened harsher deeds."
+        },
+        {
+          "id": "s3",
+          "text": "King Edward’s stamped silver pennies alone prove every single farm worker across England grew rich and comfortable before 1066.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "pre_1066_britain::4::A",
+            "pre_1066_britain::4::E"
+          ],
+          "historianNote": "Overstated! Trusted royal silver coins prove a strong tax and mint system, not equal comfort for the peasants pulling wooden ploughs.",
+          "correctedSentence": "Royal silver pennies prove tight minting and wealthy taxes, while heavy plough work pictured in the Cotton Tiberius calendar sustained it."
+        },
+        {
+          "id": "s4",
+          "text": "Royal writs, coins, and queen-commissioned biographies preserve the private complaints and dreams of ordinary English ploughmen.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "pre_1066_britain::4::B",
+            "pre_1066_britain::4::C",
+            "pre_1066_britain::4::E"
+          ],
+          "historianNote": "Beyond the Archive! Coins, writs, and praise books reflect kings, queens, and monks — leaving ordinary farm workers largely voiceless.",
+          "correctedSentence": "Royal records reveal powerful rulers and wealthy networks, leaving the thoughts and complaints of ordinary rural workers unrecorded."
         }
       ]
     }

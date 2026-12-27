@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "clips": {
+    "l5_emma_godwin_prize_1066_sC": {
+      "hash": "2b27a9863d9d389d",
+      "bytes": 92109,
+      "voiceKey": "female_historian",
+      "badge": "Frontispiece of Encomium Emmae R…",
+      "updatedAt": "2026-12-27T14:30:43.855Z"
+    },
+    "l1_iron_age_roman_voices_sA": {
+      "hash": "dd1e9bd2cc41a979",
+      "bytes": 106125,
+      "voiceKey": "female_historian",
+      "badge": "The Battersea Shield (c. 350–50 BC)",
+      "updatedAt": "2026-12-27T14:30:45.316Z"
+    },
+    "l1_iron_age_roman_voices_sE": {
+      "hash": "18b65a3709ef9fc8",
+      "bytes": 124365,
+      "voiceKey": "female_historian",
+      "badge": "The Hoxne Hoard",
+      "updatedAt": "2026-12-27T14:30:45.594Z"
+    },
+    "l2_kingdoms_faith_global_links_sA": {
+      "hash": "987c95eab10a4d93",
+      "bytes": 97581,
+      "voiceKey": "female_historian",
+      "badge": "Byzantine Hunting Bucket From Su…",
+      "updatedAt": "2026-12-27T14:30:46.072Z"
+    },
+    "l2_kingdoms_faith_global_links_sC": {
+      "hash": "2761adf32aee4d77",
+      "bytes": 82989,
+      "voiceKey": "female_historian",
+      "badge": "Aberlemno No. 2 Sculpted Pictish…",
+      "updatedAt": "2026-12-27T14:30:46.302Z"
+    },
+    "l2_kingdoms_faith_global_links_sE": {
+      "hash": "4d83e06349882395",
+      "bytes": 103149,
+      "voiceKey": "male_historian",
+      "badge": "King Offa’s Imitation Gold Dinar…",
+      "updatedAt": "2026-12-27T14:30:50.598Z"
+    },
+    "l4_vikings_cnut_dark_ages_myth_sC": {
+      "hash": "8f9bb1bf8e3ddea9",
+      "bytes": 66477,
+      "voiceKey": "male_historian",
+      "badge": "Archbishop Wulfstan",
+      "updatedAt": "2026-12-27T14:30:47.506Z"
+    },
+    "l4_vikings_cnut_dark_ages_myth_sD": {
+      "hash": "41669360805c57aa",
+      "bytes": 82509,
+      "voiceKey": "male_historian",
+      "badge": "King Cnut’s Letter to the People…",
+      "updatedAt": "2026-12-27T14:30:47.752Z"
+    },
+    "l5_emma_godwin_prize_1066_sB": {
+      "hash": "4083ae883e44b589",
+      "bytes": 98157,
+      "voiceKey": "male_historian",
+      "badge": "Wax-Sealed Writ of Edward the Co…",
+      "updatedAt": "2026-12-27T14:30:48.006Z"
+    },
+    "l5_emma_godwin_prize_1066_sD": {
+      "hash": "cb9803fc2cb53ec9",
+      "bytes": 78765,
+      "voiceKey": "male_historian",
+      "badge": "Life of King Edward",
+      "updatedAt": "2026-12-27T14:30:48.515Z"
+    },
+    "l5_emma_godwin_prize_1066_sE": {
+      "hash": "1a9d6d0fdc9697ce",
+      "bytes": 93357,
+      "voiceKey": "male_historian",
+      "badge": "Ploughing Scene",
+      "updatedAt": "2026-12-27T14:30:48.269Z"
+    },
+    "l1_iron_age_roman_voices_sB": {
+      "hash": "440f9638d39ee7e1",
+      "bytes": 63213,
+      "voiceKey": "male_historian",
+      "badge": "Julius Caesar",
+      "updatedAt": "2026-12-27T14:30:49.568Z"
+    },
+    "l1_iron_age_roman_voices_sC": {
+      "hash": "05299e1a2da7fb98",
+      "bytes": 94029,
+      "voiceKey": "male_historian",
+      "badge": "Tacitus",
+      "updatedAt": "2026-12-27T14:30:49.824Z"
+    },
+    "l1_iron_age_roman_voices_sD": {
+      "hash": "ebedf9f4f8201c7f",
+      "bytes": 95757,
+      "voiceKey": "male_historian",
+      "badge": "Curse Tablet From Aquae Sulis, B…",
+      "updatedAt": "2026-12-27T14:30:50.082Z"
+    },
+    "l2_kingdoms_faith_global_links_sB": {
+      "hash": "7c665edbe0518008",
+      "bytes": 66669,
+      "voiceKey": "male_historian",
+      "badge": "Bede",
+      "updatedAt": "2026-12-27T14:30:50.312Z"
+    },
+    "l2_kingdoms_faith_global_links_sD": {
+      "hash": "84b434b27b9119d0",
+      "bytes": 96141,
+      "voiceKey": "female_historian",
+      "badge": "The Pillar of Eliseg",
+      "updatedAt": "2026-12-27T14:30:46.557Z"
+    },
+    "l3_alfred_aethelflaed_england_sB": {
+      "hash": "66bcc35bfc0289ca",
+      "bytes": 83469,
+      "voiceKey": "male_historian",
+      "badge": "Alfred’s Preface to Gregory’s Pa…",
+      "updatedAt": "2026-12-27T14:30:50.851Z"
+    },
+    "l3_alfred_aethelflaed_england_sD": {
+      "hash": "a5e72ffe833cbeca",
+      "bytes": 119181,
+      "voiceKey": "female_historian",
+      "badge": "Æthelstan’s 931 Charter & Brunan…",
+      "updatedAt": "2026-12-27T14:30:52.085Z"
+    },
+    "l4_vikings_cnut_dark_ages_myth_sB": {
+      "hash": "59249135a429e2cf",
+      "bytes": 88557,
+      "voiceKey": "male_historian",
+      "badge": "The Gosforth Cross",
+      "updatedAt": "2026-12-27T14:30:51.323Z"
+    },
+    "l3_alfred_aethelflaed_england_sA": {
+      "hash": "6ccf0b1ac38bf442",
+      "bytes": 88749,
+      "voiceKey": "female_historian",
+      "badge": "The Alfred Jewel (c. AD 880s)",
+      "updatedAt": "2026-12-27T14:30:51.600Z"
+    },
+    "l3_alfred_aethelflaed_england_sC": {
+      "hash": "ca7901c4997f521f",
+      "bytes": 89613,
+      "voiceKey": "male_historian",
+      "badge": "The Mercian Register on Æthelflæ…",
+      "updatedAt": "2026-12-27T14:30:51.091Z"
+    },
+    "l3_alfred_aethelflaed_england_sE": {
+      "hash": "b50ba79c85731ab8",
+      "bytes": 69933,
+      "voiceKey": "female_historian",
+      "badge": "The Burghal Hidage",
+      "updatedAt": "2026-12-27T14:30:51.812Z"
+    },
+    "l4_vikings_cnut_dark_ages_myth_sA": {
+      "hash": "a30d3d8ee4675cc8",
+      "bytes": 112653,
+      "voiceKey": "female_historian",
+      "badge": "The Cuerdale Hoard",
+      "updatedAt": "2026-12-27T14:30:52.608Z"
+    },
+    "l4_vikings_cnut_dark_ages_myth_sE": {
+      "hash": "93ed682dd81a0eb8",
+      "bytes": 90765,
+      "voiceKey": "female_historian",
+      "badge": "Henry of Huntingdon on Cnut & th…",
+      "updatedAt": "2026-12-27T14:30:52.852Z"
+    },
+    "l5_emma_godwin_prize_1066_sA": {
+      "hash": "608f9a22365ba431",
+      "bytes": 84429,
+      "voiceKey": "female_historian",
+      "badge": "Silver Penny of Edward the Confe…",
+      "updatedAt": "2026-12-27T14:30:53.317Z"
+    }
+  }
+}

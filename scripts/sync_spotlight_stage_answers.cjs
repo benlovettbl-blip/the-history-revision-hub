@@ -74,6 +74,7 @@ const CANONICAL_UNITS = [
   'second_british_empire',
   'stuarts_civil_war',
   'ks3_local_history_detective',
+  'pre_1066_britain',
   'the_shoah',
   'us_civil_rights',
   'usa',

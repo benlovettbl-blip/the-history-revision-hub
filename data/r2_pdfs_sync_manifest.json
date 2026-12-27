@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-27T14:18:14.970Z",
+  "updatedAt": "2026-12-27T15:49:01.135Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -18202,6 +18202,97 @@
       "bytes": 2723038,
       "mtimeMs": 1798366395254,
       "uploadedAt": "2026-12-27T10:15:01.767Z"
+    },
+    "pdfs/pre_1066_britain_retrieval_answer_key.pdf": {
+      "sha256": "44eec2193c5582e9d304edf4c5ae534669c2b92b2f0cb90834aa56c096e3d0c0",
+      "md5": "bcef5110841bfb3756db2bbd16e6d4f5",
+      "bytes": 330126,
+      "mtimeMs": 1798385374240,
+      "uploadedAt": "2026-12-27T15:29:54.070Z"
+    },
+    "pdfs/pre_1066_britain/pre_1066_britain_lesson_02_workbook.pdf": {
+      "sha256": "5064e06c59a021a6e20157365e89ca31002c0b7e228f8c6ad4fe073aeb910065",
+      "md5": "e0efad605b323ae53c3cff7b76529905",
+      "bytes": 529449,
+      "mtimeMs": 1798385352202,
+      "uploadedAt": "2026-12-27T15:29:54.145Z"
+    },
+    "pdfs/pre_1066_britain/pre_1066_britain_lesson_01_workbook.pdf": {
+      "sha256": "3af0f4e939e8464c47f67f74a2ed706d2a2a94c6fe47d170a17cd0404c24b0f1",
+      "md5": "6899c8cfb0537af8fc742795ba4bf101",
+      "bytes": 834915,
+      "mtimeMs": 1798385351924,
+      "uploadedAt": "2026-12-27T15:29:54.153Z"
+    },
+    "pdfs/pre_1066_britain_literary_companion.pdf": {
+      "sha256": "f31e03b15b8f4112e278cf8d69d3c7f8023bb96421efda57cc34739a8657a91f",
+      "md5": "21482776e4d91eef4135428e4798aef1",
+      "bytes": 1888521,
+      "mtimeMs": 1798382138975,
+      "uploadedAt": "2026-12-27T14:42:41.980Z"
+    },
+    "pdfs/pre_1066_britain_retrieval_companion.pdf": {
+      "sha256": "55576635ce167fd0fa4f6aa4ed21ba083f8c26528832bb152c23b5d3361a7811",
+      "md5": "899925c3a4dd0657cfba3b1b3e435768",
+      "bytes": 1333953,
+      "mtimeMs": 1798385372967,
+      "uploadedAt": "2026-12-27T15:29:54.119Z"
+    },
+    "pdfs/pre_1066_britain/pre_1066_britain_lesson_04_workbook.pdf": {
+      "sha256": "000ec2580d6228daadc8483927ea8cc46cc23cb2b8e9d193ff7afd3d29d4bb75",
+      "md5": "bf047820ac76fb5895aa12b708945f59",
+      "bytes": 520307,
+      "mtimeMs": 1798385352889,
+      "uploadedAt": "2026-12-27T15:29:54.288Z"
+    },
+    "pdfs/pre_1066_britain/pre_1066_britain_lesson_03_workbook.pdf": {
+      "sha256": "fafa444f85ed89b8b626a7416968df17003fc268761399397b0723644a5b8d36",
+      "md5": "91f1405d5ef14fad1cdc6ab9af7b3af9",
+      "bytes": 489475,
+      "mtimeMs": 1798385352529,
+      "uploadedAt": "2026-12-27T15:29:54.078Z"
+    },
+    "pdfs/pre_1066_britain/pre_1066_britain_lesson_05_workbook.pdf": {
+      "sha256": "34078f22d36c2aca9bb408e137a1cac7abf7a4d5935fb971d13a6073934e6330",
+      "md5": "2d4d2ad3847226145536368eaca0034f",
+      "bytes": 719663,
+      "mtimeMs": 1798385353250,
+      "uploadedAt": "2026-12-27T15:29:54.323Z"
+    },
+    "pdfs/pre_1066_britain_pupil_workbook_markscheme.pdf": {
+      "sha256": "6478f5cfd6fe56a11c1af98d9ff329c892138ef099e19474fa4404dcacf0cd69",
+      "md5": "00c243f744388bef7c41e20ed9bc0201",
+      "bytes": 926554,
+      "mtimeMs": 1798385377345,
+      "uploadedAt": "2026-12-27T15:29:54.169Z"
+    },
+    "pdfs/pre_1066_britain_pupil_workbook.pdf": {
+      "sha256": "f3b2ccf086d3c00ed3f6f6e73e7d48990219fdd003d9cf68dd5cf016cb9704c2",
+      "md5": "ac653fb0848ea59dacfda420e07b111c",
+      "bytes": 3523641,
+      "mtimeMs": 1798385349917,
+      "uploadedAt": "2026-12-27T15:29:54.442Z"
+    },
+    "pdfs/pre_1066_britain_textbook.pdf": {
+      "sha256": "4dbc8f80dd16ecf7b684dfafaea2a7928adc55a1d7b71407e7de08b4b7ad42d1",
+      "md5": "4491a4b2843ecf68b5292b9a8745ec9c",
+      "bytes": 2642602,
+      "mtimeMs": 1798386531186,
+      "uploadedAt": "2026-12-27T15:49:01.134Z"
+    },
+    "pdfs/pre_1066_britain/pre_1066_britain_source_bibliography.pdf": {
+      "sha256": "4c8dc600e2187f56bf71b89c3dd6fa92d95e151bcb4a0e581beceaae9effd452",
+      "md5": "0e81efb4fa240d0c33b71f86dfcd28f8",
+      "bytes": 518042,
+      "mtimeMs": 1798382048085,
+      "uploadedAt": "2026-12-27T14:42:42.145Z"
+    },
+    "pdfs/pre_1066_britain/pre_1066_britain_pupil_workbook.pdf": {
+      "sha256": "f3b2ccf086d3c00ed3f6f6e73e7d48990219fdd003d9cf68dd5cf016cb9704c2",
+      "md5": "ac653fb0848ea59dacfda420e07b111c",
+      "bytes": 3523641,
+      "mtimeMs": 1798385349917,
+      "uploadedAt": "2026-12-27T15:29:54.603Z"
     }
   }
 }

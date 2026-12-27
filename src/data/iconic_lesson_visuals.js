@@ -582,6 +582,29 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
 
+  pre_1066_britain: {
+    l1_iron_age_roman_voices: {
+      cardImage: "/images/pre_1066_britain/pre1066_l1_maiden_castle.jpg",
+      cardPosition: "center 48%",
+    },
+    l2_kingdoms_faith_global_links: {
+      cardImage: "/images/pre_1066_britain/pre1066_l2_sutton_hoo_mounds.jpg",
+      cardPosition: "center 45%",
+    },
+    l3_alfred_aethelflaed_england: {
+      cardImage: "/images/pre_1066_britain/pre1066_l3_wareham_burh.jpg",
+      cardPosition: "center 45%",
+    },
+    l4_vikings_cnut_dark_ages_myth: {
+      cardImage: "/images/pre_1066_britain/pre1066_l4_tynwald_hill.jpg",
+      cardPosition: "center 45%",
+    },
+    l5_emma_godwin_prize_1066: {
+      cardImage: "/images/pre_1066_britain/pre1066_l5_earls_barton_tower.jpg",
+      cardPosition: "center 35%",
+    },
+  },
+
   ks3_migration_britain: {
     l1_roman_anglo_saxon_viking: {
       cardImage: "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg",

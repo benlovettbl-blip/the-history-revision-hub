@@ -145,6 +145,11 @@ export const UNIT_TITLE_REGISTRY = {
     shortTitle: 'Local History Detective',
     stage: 'ks3',
   },
+  pre_1066_britain: {
+    title: 'Before 1066: Thinking Like a Historian & Early Britain',
+    shortTitle: 'Before 1066',
+    stage: 'ks3',
+  },
   first_british_empire: {
     title: 'The First British Empire: Slavery, Resistance & Abolition (1600–1838)',
     shortTitle: 'First British Empire & Abolition',

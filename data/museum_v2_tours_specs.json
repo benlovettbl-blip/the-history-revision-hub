@@ -16713,6 +16713,234 @@
           "text": "Beside Bristol’s gallery display indoors, this square marks the debate between tested history and shared public memory."
         }
       ]
+    },
+    {
+      "id": "pre1066_01",
+      "unitId": "pre_1066_britain",
+      "title": "The Snettisham Great Torc",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/pre_1066_britain/museum/pre1066_mus_snettisham_torc.jpg",
+      "styleSuffix": "speaking with warm investigative clarity and measured British documentary pace",
+      "defaultPauseAfterSec": 0.55,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Twisted Gold Ropes",
+          "scale": 1.55,
+          "originX": 55,
+          "originY": 32,
+          "text": "Eight heavy ropes of gold and silver alloy twist together here, built from sixty-four thin wires hammered with startling care."
+        },
+        {
+          "id": "b2",
+          "label": "Hollow Cast Ends",
+          "scale": 1.65,
+          "originX": 39,
+          "originY": 52,
+          "text": "Swirling Iron Age patterns stamp across these hollow terminals — craftwork made in Norfolk roughly a century before Rome invaded."
+        },
+        {
+          "id": "b3",
+          "label": "Testing Caesar",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Roman writers painted Britons as primitive outsiders. One gleaming kilogram of buried gold forces us to question written pride."
+        }
+      ]
+    },
+    {
+      "id": "pre1066_02",
+      "unitId": "pre_1066_britain",
+      "title": "Hoxne “Empress” Pepper Pot",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/pre_1066_britain/museum/pre1066_mus_hoxne_pepper_pot.jpg",
+      "styleSuffix": "speaking with warm investigative clarity and measured British documentary pace",
+      "defaultPauseAfterSec": 0.55,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Silver Noblewoman",
+          "scale": 1.55,
+          "originX": 52,
+          "originY": 23,
+          "text": "Wide eyes and a gilt diadem give this late Roman silver bust the calm stare of a wealthy noblewoman."
+        },
+        {
+          "id": "b2",
+          "label": "Jewels & Scroll",
+          "scale": 1.6,
+          "originX": 53,
+          "originY": 68,
+          "text": "Her jewelled collar and tiny scroll hide the secret: a spinning base underneath sprinkled crushed black pepper across Suffolk dinners."
+        },
+        {
+          "id": "b3",
+          "label": "Global Table",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Black pepper grew thousands of miles away in India. Even around AD 407, Roman Britain stayed linked to distant trade."
+        }
+      ]
+    },
+    {
+      "id": "pre1066_03",
+      "unitId": "pre_1066_britain",
+      "title": "Franks Casket (Front Panel)",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/pre_1066_britain/museum/pre1066_mus_franks_casket.jpg",
+      "styleSuffix": "speaking with warm investigative clarity and measured British documentary pace",
+      "defaultPauseAfterSec": 0.55,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Northern Legend",
+          "scale": 1.75,
+          "originX": 18,
+          "originY": 61,
+          "text": "On the left, a Northumbrian carver cut Weland the Smith from older northern myth straight into pale whalebone."
+        },
+        {
+          "id": "b2",
+          "label": "Christian Story",
+          "scale": 1.75,
+          "originX": 66,
+          "originY": 61,
+          "text": "Just inches across the panel, three bearded travellers bring gifts to Mary and the baby Jesus inside a pillared arch."
+        },
+        {
+          "id": "b3",
+          "label": "Mixed Worlds",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Old English runes frame both stories with a whale riddle — proof that faith and older legend lived comfortably side by side."
+        }
+      ]
+    },
+    {
+      "id": "pre1066_04",
+      "unitId": "pre_1066_britain",
+      "title": "The Hunterston Brooch",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/pre_1066_britain/museum/pre1066_mus_hunterston_brooch.jpg",
+      "styleSuffix": "speaking with warm investigative clarity and measured British documentary pace",
+      "defaultPauseAfterSec": 0.55,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Gold Filigree",
+          "scale": 1.75,
+          "originX": 58,
+          "originY": 22,
+          "text": "Tiny coiled gold wires and glowing amber studs crown this Scottish silver-gilt cloak pin crafted around AD 700."
+        },
+        {
+          "id": "b2",
+          "label": "Shared Styles",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 73,
+          "text": "Irish, Pictish, Scottish, and Anglo-Saxon designs meet in delicate sunken panels across its wide gleaming ring."
+        },
+        {
+          "id": "b3",
+          "label": "Norse Runes",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Roughly two centuries later, someone scratched Norse runes on its back naming a Gaelic owner — proving prized treasures crossed cultures."
+        }
+      ]
+    },
+    {
+      "id": "pre1066_05",
+      "unitId": "pre_1066_britain",
+      "title": "The Sittingbourne Seax",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/pre_1066_britain/museum/pre1066_mus_sittingbourne_seax.jpg",
+      "styleSuffix": "speaking with warm investigative clarity and measured British documentary pace",
+      "defaultPauseAfterSec": 0.55,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Signed in Silver",
+          "scale": 2,
+          "originX": 53,
+          "originY": 44,
+          "text": "Hammered into dark Kentish iron, bright silver lettering spells out the proud name of the blade’s maker: Sigeberht."
+        },
+        {
+          "id": "b2",
+          "label": "Brass & Teeth",
+          "scale": 1.9,
+          "originX": 43,
+          "originY": 55,
+          "text": "Alternating saw-tooth strips of brass and silver run along the spine, turning a sharp weapon into a jewel of metalcraft."
+        },
+        {
+          "id": "b3",
+          "label": "Craft & Pride",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Made in Alfred’s century, this signed fighting knife shows skill and personal pride flourished even during decades of war."
+        }
+      ]
+    },
+    {
+      "id": "pre1066_06",
+      "unitId": "pre_1066_britain",
+      "title": "The Fuller Brooch",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/pre_1066_britain/museum/pre1066_mus_fuller_brooch.jpg",
+      "styleSuffix": "speaking with warm investigative clarity and measured British documentary pace",
+      "defaultPauseAfterSec": 0.55,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Wide-Eyed Sight",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 42,
+          "text": "Right in the centre, a staring figure with huge alert eyes stands for Sight — holding two curved leafy stems."
+        },
+        {
+          "id": "b2",
+          "label": "Surrounding Senses",
+          "scale": 1.65,
+          "originX": 35,
+          "originY": 36,
+          "text": "Around him, four figures act out Hearing, Smell, Taste, and Touch in hammered bright silver against dark black niello."
+        },
+        {
+          "id": "b3",
+          "label": "Not a Dark Age",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "This clever image of the Five Senses proves late Anglo-Saxon England prized curiosity, humour, and dazzling silver art."
+        }
+      ]
     }
   ]
 }

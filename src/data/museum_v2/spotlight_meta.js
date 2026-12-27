@@ -436,6 +436,24 @@ export const MUSEUM_SPOTLIGHT_META = {
   "lhd_02": {
     "hook": "Two hundred years before the new city, iron canals carried heavy cargo straight over this valley."
   },
+  "pre1066_01": {
+    "hook": "Why did Iron Age metalworkers bury a kilogram of twisted gold inside a muddy Norfolk field?"
+  },
+  "pre1066_03": {
+    "hook": "Why does one Northumbrian whalebone box carve a Norse legend right beside the birth of Jesus?"
+  },
+  "pre1066_05": {
+    "hook": "Why would an Anglo-Saxon blacksmith hammer pure silver letters right onto an iron knife?"
+  },
+  "pre1066_04": {
+    "hook": "Made in Scotland around AD 700, why did a Viking owner scratch a Celtic name onto its back?"
+  },
+  "pre1066_06": {
+    "hook": "Look at the wide-eyed face in the centre: why does an Anglo-Saxon brooch celebrate the five human senses?"
+  },
+  "pre1066_02": {
+    "hook": "How did an expensive table pot meant for Indian pepper end up buried under a Suffolk farm?"
+  },
   "ks2ww2_01": {
     "hook": "One folded card handed to every door in Britain in September 1939."
   },

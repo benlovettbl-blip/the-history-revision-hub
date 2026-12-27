@@ -1,0 +1,234 @@
+{
+  "unitId": "pre_1066_britain",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Before 1066: Thinking Like a Historian & Early Britain",
+  "eyebrow": "KEY STAGE 3 HISTORY • YEAR 7 PRE-1066 CHRONOLOGY • 18 MILESTONES",
+  "beatLabels": {
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Leads To →"
+  },
+  "streamFilters": [],
+  "eras": [
+    {
+      "id": "era_1",
+      "code": "E1",
+      "badge": "E1 • 400 BC–AD 410",
+      "pillLabel": "Iron Age & Rome",
+      "title": "Enquiry 1: Iron Age Power & Roman Voices",
+      "color": "#991b1b",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "era_2",
+      "code": "E2",
+      "badge": "E2 • AD 410–796",
+      "pillLabel": "Kingdoms & Links",
+      "title": "Enquiry 2: Kingdoms, Faith & Global Links",
+      "color": "#0f766e",
+      "accent": "#0d9488",
+      "softBg": "#f0fdfa",
+      "softBorder": "#99f6e4"
+    },
+    {
+      "id": "era_3",
+      "code": "E3",
+      "badge": "E3 • AD 871–954",
+      "pillLabel": "Alfred & Æthelflæd",
+      "title": "Enquiry 3: Alfred, Æthelflæd & Making England",
+      "color": "#1d4ed8",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "era_4",
+      "code": "E4",
+      "badge": "E4 • AD 866–1035",
+      "pillLabel": "Raiders & Cnut",
+      "title": "Enquiry 4: Raiders, Traders & the Dark Ages Myth",
+      "color": "#b45309",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "era_5",
+      "code": "E5",
+      "badge": "E5 • 1002–Jan 1066",
+      "pillLabel": "Prize of 1066",
+      "title": "Enquiry 5: Emma, Godwin & Eve of 1066",
+      "color": "#6d28d9",
+      "accent": "#7c3aed",
+      "softBg": "#f5f3ff",
+      "softBorder": "#ddd6fe"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "m1",
+      "eraId": "era_1",
+      "date": "c. 350–50 BC",
+      "year": -200,
+      "title": "Battersea Shield Offered",
+      "summary": "Craftworkers sank a gleaming bronze and red-glass shield into the Thames without battle dents.",
+      "lessonIndex": 0
+    },
+    {
+      "id": "m2",
+      "eraId": "era_1",
+      "date": "55–54 BC",
+      "year": -54,
+      "title": "Julius Caesar Crosses",
+      "summary": "Caesar landed in Kent and wrote biased accounts painting Britons as fierce outsiders.",
+      "lessonIndex": 0
+    },
+    {
+      "id": "m3",
+      "eraId": "era_1",
+      "date": "AD 43–79",
+      "year": 43,
+      "title": "Conquest & Queen Cartimandua",
+      "summary": "Rome invaded while northern Brigantes queen Cartimandua kept peace as a client ruler.",
+      "lessonIndex": 0
+    },
+    {
+      "id": "m4",
+      "eraId": "era_1",
+      "date": "c. AD 98",
+      "year": 98,
+      "title": "Tacitus Writes Agricola",
+      "summary": "Tacitus warned Roman comforts softened British resistance into quiet control.",
+      "lessonIndex": 0
+    },
+    {
+      "id": "m5",
+      "eraId": "era_1",
+      "date": "AD 407–408",
+      "year": 408,
+      "title": "Hoxne Hoard Buried",
+      "summary": "A wealthy Suffolk family hid over 15,000 coins and spice pots as Roman troops left.",
+      "lessonIndex": 0
+    },
+    {
+      "id": "m6",
+      "eraId": "era_2",
+      "date": "c. AD 625",
+      "year": 625,
+      "title": "Sutton Hoo Mound 1",
+      "summary": "Gold buckles lay beside Byzantine silver shipped over 1,500 miles from Constantinople.",
+      "lessonIndex": 1
+    },
+    {
+      "id": "m7",
+      "eraId": "era_2",
+      "date": "AD 657–680",
+      "year": 664,
+      "title": "Abbess Hild at Whitby",
+      "summary": "Hild ran a leading double monastery and trained five future bishops.",
+      "lessonIndex": 1
+    },
+    {
+      "id": "m8",
+      "eraId": "era_2",
+      "date": "AD 731",
+      "year": 731,
+      "title": "Bede’s History Completed",
+      "summary": "From Jarrow, Bede recorded five languages linked through Latin learning.",
+      "lessonIndex": 1
+    },
+    {
+      "id": "m9",
+      "eraId": "era_2",
+      "date": "c. AD 774–780s",
+      "year": 774,
+      "title": "Offa’s Dinar & Dyke",
+      "summary": "Mercia’s king copied an Abbasid Baghdad gold coin and dug an 82-mile border bank.",
+      "lessonIndex": 1
+    },
+    {
+      "id": "m10",
+      "eraId": "era_2",
+      "date": "Early 9th C.",
+      "year": 820,
+      "title": "Pillar of Eliseg Raised",
+      "summary": "King Cyngen of Powys raised a stone cross-shaft honouring Welsh resistance to Mercia.",
+      "lessonIndex": 1
+    },
+    {
+      "id": "m11",
+      "eraId": "era_3",
+      "date": "AD 878",
+      "year": 878,
+      "title": "Alfred Wins at Edington",
+      "summary": "After hiding at Athelney, Alfred saved Wessex and built thirty fortified burhs.",
+      "lessonIndex": 2
+    },
+    {
+      "id": "m12",
+      "eraId": "era_3",
+      "date": "AD 911–918",
+      "year": 913,
+      "title": "Æthelflæd Rules Mercia",
+      "summary": "Fortified Chester, Stafford, and Tamworth — preserved inside the Mercian Register.",
+      "lessonIndex": 2
+    },
+    {
+      "id": "m13",
+      "eraId": "era_3",
+      "date": "AD 927–937",
+      "year": 937,
+      "title": "Æthelstan & Brunanburh",
+      "summary": "Took York in 927 and beat Alba, Strathclyde, and Dublin in a fierce 937 clash.",
+      "lessonIndex": 2
+    },
+    {
+      "id": "m14",
+      "eraId": "era_4",
+      "date": "c. AD 905",
+      "year": 905,
+      "title": "Cuerdale Silver Hoard",
+      "summary": "Over 8,600 coins and hacksilver pieces linked Ireland, Scandinavia, and Islamic trade.",
+      "lessonIndex": 3
+    },
+    {
+      "id": "m15",
+      "eraId": "era_4",
+      "date": "AD 1014–1028",
+      "year": 1027,
+      "title": "Wulfstan to Cnut’s Empire",
+      "summary": "Fearful raids gave way to Cnut uniting England, Denmark, and Norway under law.",
+      "lessonIndex": 3
+    },
+    {
+      "id": "m16",
+      "eraId": "era_5",
+      "date": "AD 1002–1041",
+      "year": 1041,
+      "title": "Emma’s Encomium Written",
+      "summary": "Twice queen of England, Emma commissioned a polished book defending her family.",
+      "lessonIndex": 4
+    },
+    {
+      "id": "m17",
+      "eraId": "era_5",
+      "date": "AD 1051",
+      "year": 1051,
+      "title": "Edward Clashes With Godwin",
+      "summary": "Brief exile sparked Norman claims that Edward promised William England’s crown.",
+      "lessonIndex": 4
+    },
+    {
+      "id": "m18",
+      "eraId": "era_5",
+      "date": "5 Jan 1066",
+      "year": 1066,
+      "title": "Edward Dies Childless",
+      "summary": "The Witan faced a dangerous crisis over Europe’s richest northern kingdom.",
+      "lessonIndex": 4
+    }
+  ]
+}

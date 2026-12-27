@@ -46,6 +46,7 @@ import { OCR_CLEOPATRA_CURATED } from './ocr_cleopatra.js';
 import { OCR_FOUNDATIONS_OF_ROME_CURATED } from './ocr_foundations_of_rome.js';
 import { OCR_PERSIAN_EMPIRE_CURATED } from './ocr_persian_empire.js';
 import { POST_WAR_BRITAIN_CURATED } from './post_war_britain.js';
+import { PRE_1066_BRITAIN_CURATED } from './pre_1066_britain.js';
 import { RICHARD_AND_JOHN_CURATED } from './richard_and_john.js';
 import { RUSSIA_SOVIET_UNION_CURATED } from './russia_soviet_union.js';
 import { SECOND_BRITISH_EMPIRE_CURATED } from './second_british_empire.js';
@@ -100,6 +101,7 @@ export const ALL_UNIT_CURATED = {
   ...OCR_FOUNDATIONS_OF_ROME_CURATED,
   ...OCR_PERSIAN_EMPIRE_CURATED,
   ...POST_WAR_BRITAIN_CURATED,
+  ...PRE_1066_BRITAIN_CURATED,
   ...RICHARD_AND_JOHN_CURATED,
   ...RUSSIA_SOVIET_UNION_CURATED,
   ...SECOND_BRITISH_EMPIRE_CURATED,

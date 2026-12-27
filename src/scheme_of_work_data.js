@@ -1216,6 +1216,68 @@ const SOW_KS123 = {
       }
     ]
   },
+  "pre_1066_britain": {
+    "unitId": "pre_1066_britain",
+    "yearGroup": "Year 7 (Autumn 1)",
+    "keyStage": "KS3",
+    "title": "Before 1066: Thinking Like a Historian & Early Britain",
+    "subtitle": "Induction & Pre-1066 Bridge — Iron Age Power, Roman Voices, Kingdoms, Vikings & the Eve of 1066",
+    "overarchingEnquiry": "How do historians use buried objects, chronicles, and competing interpretations to uncover Britain before 1066?",
+    "textbookPdf": "/pdfs/pre_1066_britain_textbook.pdf",
+    "workbookPdf": "/pdfs/pre_1066_britain_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "Iron Age Power & Roman Voices (c. 400 BC – AD 410)",
+        "enquiryQuestion": "What can buried Iron Age treasures, curse tablets, and Roman histories reveal about Britain before AD 410 — and what do they leave out?",
+        "disciplinaryFocus": "evidence",
+        "sources": "Battersea Shield; Julius Caesar (54 BC); Tacitus Agricola (AD 98); Aquae Sulis Lead Curse Tablet; Hoxne Hoard (AD 407–408)",
+        "keyFigure": "Queen Cartimandua & Julius Caesar",
+        "figureRole": "Brigantes Ruler & Roman Author",
+        "vocabulary": ["Hillfort", "BC / BCE & AD / CE", "Client Ruler", "Curse Tablet", "Provenance"]
+      },
+      {
+        "num": 2,
+        "title": "Kingdoms, Faith & Global Links (c. AD 410 – 796)",
+        "enquiryQuestion": "How far did Britain change between the end of Roman rule and the reign of King Offa (c. AD 410–796)?",
+        "disciplinaryFocus": "change_continuity",
+        "sources": "Sutton Hoo Byzantine Bucket; Bede (AD 731); Aberlemno Pictish Stone; Pillar of Eliseg; Offa’s Gold Dinar",
+        "keyFigure": "Abbess Hild, Bede & King Offa",
+        "figureRole": "Monastic Scholars & Mercian Ruler",
+        "vocabulary": ["Byzantium", "Monastery", "Dinar", "Picts", "Continuity"]
+      },
+      {
+        "num": 3,
+        "title": "Alfred, Æthelflæd & Making England (AD 871 – 954)",
+        "enquiryQuestion": "Why did Wessex and Mercia survive the Viking wars and forge one Kingdom of England?",
+        "disciplinaryFocus": "causation",
+        "sources": "Alfred Jewel; Pastoral Care Preface (c. 890); Mercian Register (913–918); Charter S416 & Brunanburh; Burghal Hidage",
+        "keyFigure": "King Alfred, Lady Æthelflæd & King Æthelstan",
+        "figureRole": "Wessex & Mercian Leaders",
+        "vocabulary": ["Burh", "Fyrd", "Old English", "Danelaw", "Charter"]
+      },
+      {
+        "num": 4,
+        "title": "Raiders, Traders & the \"Dark Ages\" Myth (c. AD 866 – 1035)",
+        "enquiryQuestion": "Why do historians disagree about whether pre-1066 Britain was a violent \"Dark Age\" or a connected golden age?",
+        "disciplinaryFocus": "interpretations",
+        "sources": "Cuerdale Hoard (c. 905); Gosforth Cross; Wulfstan Sermon (1014); Cnut’s Letter (1027); Henry of Huntingdon (c. 1129)",
+        "keyFigure": "King Cnut & Archbishop Wulfstan",
+        "figureRole": "North Sea Ruler & Chronicler",
+        "vocabulary": ["Hacksilver", "Interpretation", "North Sea Empire", "Thing", "Traditional vs Modern View"]
+      },
+      {
+        "num": 5,
+        "title": "Emma, Godwin & the Prize of 1066 (c. 1002 – Jan 1066)",
+        "enquiryQuestion": "How significant was England’s royal system — and Emma of Normandy’s cross-Channel ties — in making 1066 a crown worth fighting for?",
+        "disciplinaryFocus": "significance",
+        "sources": "Edward Silver Penny; Edward Wax-Sealed Writ; Encomium Emmae Reginae; Vita Ædwardi; Cotton Tiberius Ploughing Scene",
+        "keyFigure": "Queen Emma, Earl Godwin & Edward the Confessor",
+        "figureRole": "Royal Patron & Succession Figures",
+        "vocabulary": ["Shire", "Sheriff", "Royal Writ", "Patron", "Succession Crisis"]
+      }
+    ]
+  },
   "ks3_migration_britain": {
     "unitId": "ks3_migration_britain",
     "yearGroup": "Year 7",

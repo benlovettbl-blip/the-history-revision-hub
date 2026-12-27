@@ -1,0 +1,487 @@
+[
+  {
+    "lesson_index": 0,
+    "lesson_id": "l1_iron_age_roman_voices",
+    "lesson_label": "Enquiry 1",
+    "short_tab_title": "1. A Stolen Cloak",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Roman Bath (c. 2nd–4th Century AD)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "A Stolen Cloak at the Sacred Spring",
+    "author": "HistoryStep · Grounded in the Bath Curse Tablets",
+    "provenance_note": "Original factual micro-history grounded in excavated lead curse tablets thrown into the sacred spring of Aquae Sulis (Roman Bath), including the plea of Solinus.",
+    "author_context": "Roman generals wrote grand books about war and conquest. Inside the hot green pool at Bath, ordinary people dropped thin sheets of lead asking the goddess Sulis Minerva for help with everyday thefts.",
+    "cover_image": "/images/pre_1066_britain/pre1066_l1_bath_curse_tablet.jpg",
+    "cover_caption": "An inscribed Roman lead curse tablet recovered from the sacred spring at Bath (Aquae Sulis).",
+    "vocabVault": [
+      {
+        "term": "Aquae Sulis",
+        "pronunciation": "AH-kway SOO-liss",
+        "def": "The Roman name for Bath, meaning the waters of the goddess Sulis."
+      },
+      {
+        "term": "Stylus",
+        "pronunciation": "STY-lus",
+        "def": "A sharp metal or bone pen used to scratch letters into lead or wax."
+      },
+      {
+        "term": "Sulis Minerva",
+        "pronunciation": "SOO-liss mih-NER-vuh",
+        "def": "The blend of a British spring goddess and a Roman goddess worshipped at Bath."
+      },
+      {
+        "term": "Curse tablet",
+        "pronunciation": "KURS TAB-lit",
+        "def": "A small folded lead sheet asking a god to punish a thief or wrongdoer."
+      }
+    ],
+    "extract": "Warm steam drifted across the stone pool at Aquae Sulis on a grey British morning. Beside the bubbling spring, a furious visitor named Solinus reached for his folded bench clothes and froze. Someone had slipped away with his heavy hooded cloak and his tunic while he bathed.\n\nNo police force waited outside the arched gate. So Solinus did what dozens of angry Britons and Romans did at Bath. He bought a thin square of grey lead and scratched careful Latin lines with a pointed stylus. First, he gifted his stolen clothes to the goddess Sulis Minerva. Now, the thief was stealing from a god, not just a shivering man.\n\nHis words were sharp and plain. Let the thief have no sleep and no peace, whether man or woman, free person or enslaved, until the cloak and tunic came back to the temple. Then Solinus folded the sheet tight, walked to the edge of the steaming pool, and dropped it into the dark green water.\n\nCenturies later, archaeologists dug through deep mud and pulled out over one hundred folded tablets. Emperors carved marble boasts to impress crowds. Ordinary people dropped tiny scraps of lead into muddy water. Together, they tell a far warmer and stranger truth about life in Roman Britain.",
+    "parent_discussion": [
+      {
+        "question": "Why did Solinus give his stolen clothes to the goddess Sulis Minerva?",
+        "answer": "By handing ownership of the stolen cloak and tunic to a goddess, he hoped the thief would be punished by divine power rather than by a shivering mortal."
+      },
+      {
+        "question": "What does the tablet tell us about who visited the hot baths at Aquae Sulis?",
+        "answer": "It shows ordinary men, women, free people, and enslaved people shared the town, and that people used Latin even for everyday anger."
+      },
+      {
+        "question": "Why is a muddy scrap of lead sometimes more useful to a historian than a Roman emperor’s marble statue?",
+        "answer": "Marble statues show how rulers wanted to look; tiny lead tablets catch honest everyday worries that rich writers rarely noticed."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "What did Solinus lose while visiting the spring at Bath?",
+        "options": [
+          "A silver dish and three coins",
+          "A hooded cloak and a tunic",
+          "A bronze shield and spear",
+          "Two leather riding boots"
+        ],
+        "correctIndex": 1,
+        "feedback": "His curse tablet names a stolen hooded cloak and tunic taken from the bathhouse."
+      },
+      {
+        "question": "Which two words blended to name the goddess at the Bath spring?",
+        "options": [
+          "Sulis Minerva",
+          "Boudica Diana",
+          "Britannia Venus",
+          "Isis Victoria"
+        ],
+        "correctIndex": 0,
+        "feedback": "Romans and Britons worshipped Sulis Minerva together, joining a local British spirit with a Roman goddess."
+      },
+      {
+        "question": "Where did Solinus drop his folded lead tablet?",
+        "options": [
+          "Under a stone bench",
+          "Inside a governor’s desk",
+          "Into the sacred hot spring",
+          "Beside the northern wall"
+        ],
+        "correctIndex": 2,
+        "feedback": "He dropped the folded tablet straight into the steaming sacred spring at Aquae Sulis."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "What kind of evidence are the Bath curse tablets, and whose voices do they preserve?",
+      "answer": "Inscribed lead artefacts dropped in the spring that preserve the everyday voices and worries of ordinary people in Roman Britain."
+    },
+    "studio_audio": "/audio/reading/pre_1066_britain/r0.mp3",
+    "studio_voice_label": "Studio Female Historian · Storied History",
+    "audio_file": "/audio/reading/pre_1066_britain/r0.mp3"
+  },
+  {
+    "lesson_index": 1,
+    "lesson_id": "l2_kingdoms_faith_global_links",
+    "lesson_label": "Enquiry 2",
+    "short_tab_title": "2. Riddles of the Hall",
+    "literary_mode": "verbatim_literature",
+    "provenance_tier": "adapted_primary",
+    "source_type": "verbatim_literature",
+    "source_type_label": "Old English Verse · The Exeter Book (10th Century)",
+    "is_primary": true,
+    "is_adapted": true,
+    "book_title": "Riddles of the Mead Hall: The Bookworm and the Shield",
+    "author": "Unknown Anglo-Saxon Poets · From the Exeter Book",
+    "provenance_note": "Faithful modernised verse rendering of Exeter Book Riddle 47 (‘The Bookworm’), Riddle 5 (‘The Shield’), and Riddle 26 (‘The Book’), copied into a single Old English anthology around AD 970 and held at Exeter Cathedral.",
+    "author_context": "Around a smoking fire in an Anglo-Saxon hall or monastery, listeners loved word-games called riddles. A tiny poem turned a war-worn wooden shield or a hungry moth into a clever puzzle.",
+    "cover_image": "/images/pre_1066_britain/pre1066_l2_jarrow_church.jpg",
+    "cover_caption": "St Paul’s Church at Jarrow, where Anglo-Saxon monks copied Latin and English books in stone scriptoria.",
+    "vocabVault": [
+      {
+        "term": "Exeter Book",
+        "pronunciation": "EKS-ih-ter BOOK",
+        "def": "The largest surviving collection of Old English poems and riddles, copied around AD 970."
+      },
+      {
+        "term": "Moth",
+        "pronunciation": "MOTH",
+        "def": "An insect whose young worm eats wool and old animal-skin book pages."
+      },
+      {
+        "term": "Parchment",
+        "pronunciation": "PARCH-ment",
+        "def": "Thin prepared calfskin or sheepskin used as pages in medieval books."
+      },
+      {
+        "term": "Riddle",
+        "pronunciation": "RID-ul",
+        "def": "A playful puzzle poem where an everyday object describes itself without giving away its name."
+      }
+    ],
+    "extract": "<div class=\"reading-stanza\"><strong>Riddle I (The Bookworm)</strong><br>A moth ate words. That seemed to me<br>a wondrous thing to hear and see:<br>a worm had swallowed down a song,<br>a thief in darkness creeping long.<br>It chewed the bright and careful ink,<br>the parchment page where wise minds think.<br>Yet though it feasted on the word,<br>it grew no wiser for the food it ate!</div>\n\n<div class=\"reading-stanza\"><strong>Riddle II (The Shield)</strong><br>I stand alone, by iron torn,<br>wounded by blades, in battle worn.<br>Tired of the edges sharp and bright,<br>I wait for war throughout the night.<br>No comfort heals my splintered wood,<br>no quiet room can do me good.<br>Instead, I know each coming dawn<br>brings fiercer strikes till I am gone.</div>\n\n<div class=\"reading-stanza\"><strong>Riddle III (The Book)</strong><br>An enemy once took my life,<br>stripped off my hide with iron knife,<br>and dipped my skin in water deep,<br>then stretched me in the sun to sleep.<br>A clever hand then trimmed me neat,<br>and folded leaves of vellum sweet.<br>A bird’s grey quill ran dark and wide<br>to leave bright songs across my hide.<br>Now leather boards and golden thread<br>keep safe the living words I spread!</div>",
+    "parent_discussion": [
+      {
+        "question": "In the first riddle, why does the poet find it funny that the moth stayed foolish?",
+        "answer": "It swallowed whole songs and wise thoughts written in ink, yet eating words on a page cannot make an insect wise."
+      },
+      {
+        "question": "Which words in the second riddle make the wooden shield sound like a tired old soldier?",
+        "answer": "Phrases like ‘wounded by blades’, ‘tired of the edges’, and ‘no comfort heals my splintered wood’ give the object human feelings."
+      },
+      {
+        "question": "Why are playful riddles useful for understanding Anglo-Saxon England?",
+        "answer": "They prove that people valued both warfare and books, humour and poetry, far more than the ‘Dark Ages’ label suggests."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Which famous Old English manuscript preserves both of these riddles?",
+        "options": [
+          "The Domesday Survey",
+          "The Exeter Book",
+          "The Bath Register",
+          "The Roman Annals"
+        ],
+        "correctIndex": 1,
+        "feedback": "The tenth-century Exeter Book holds over ninety Old English riddles alongside famous poems."
+      },
+      {
+        "question": "What is the ‘thief in darkness’ that swallows songs in Riddle I?",
+        "options": [
+          "A hungry fox",
+          "A winter storm",
+          "A bookworm moth",
+          "A falling spark"
+        ],
+        "correctIndex": 2,
+        "feedback": "The poet jokes about a moth larva chewing through ink and parchment pages."
+      },
+      {
+        "question": "What happens to the shield in Riddle II whenever dawn returns?",
+        "options": [
+          "It is painted gold",
+          "It faces fresh strikes in battle",
+          "It is locked inside a chest",
+          "It sails across the sea"
+        ],
+        "correctIndex": 1,
+        "feedback": "The battered wooden shield expects fiercer iron blows every time morning arrives."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "What do the Exeter Book riddles prove about everyday Anglo-Saxon culture?",
+      "answer": "They show lively wit, love of poetry, and deep respect for both books and warriors."
+    },
+    "studio_audio": "/audio/reading/pre_1066_britain/r1.mp3",
+    "studio_voice_label": "Studio Female Historian · Classic Literature",
+    "audio_file": "/audio/reading/pre_1066_britain/r1.mp3"
+  },
+  {
+    "lesson_index": 2,
+    "lesson_id": "l3_alfred_aethelflaed_england",
+    "lesson_label": "Enquiry 3",
+    "short_tab_title": "3. Alfred’s Letter",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "adapted_primary",
+    "source_type": "intimate_eyewitness",
+    "source_type_label": "Royal Letter · Wessex (c. AD 890)",
+    "is_primary": true,
+    "is_adapted": true,
+    "book_title": "Alfred’s Letter to His Bishops",
+    "author": "King Alfred of Wessex (c. AD 890)",
+    "provenance_note": "Adapted from King Alfred’s Old English Preface to Pope Gregory’s Pastoral Care, sent to every bishopric in Wessex alongside a precious gold-and-crystal reading pointer (an æstel).",
+    "author_context": "Vikings had burned monasteries and broken libraries across England. Once his kingdom won breathing room, King Alfred sent a quiet, honest letter to his bishops about books and schools.",
+    "cover_image": "/images/pre_1066_britain/pre1066_l3_alfred_jewel.jpg",
+    "cover_caption": "The Alfred Jewel (c. AD 880s), widely believed to be the tip of a reading pointer sent with this letter.",
+    "vocabVault": [
+      {
+        "term": "Humber",
+        "pronunciation": "HUM-ber",
+        "def": "The wide northern river separating southern English kingdoms from Northumbria."
+      },
+      {
+        "term": "Pointer",
+        "pronunciation": "POYN-ter",
+        "def": "A slim rod (an æstel) used to guide a reader’s eyes along expensive parchment lines."
+      },
+      {
+        "term": "Translate",
+        "pronunciation": "tranz-LAYT",
+        "def": "To rewrite words from one language, such as Latin, into another, like Old English."
+      },
+      {
+        "term": "Bishops",
+        "pronunciation": "BISH-ups",
+        "def": "Senior church leaders who ran cathedrals, schools, and monastery libraries."
+      }
+    ],
+    "extract": "King Alfred greets Bishop Wærferth with loving and friendly words. It often comes into my mind how wise men there formerly were throughout England, and how happy those times were! Kings obeyed God, and men came from across the sea to look for wisdom and learning in our land. Now we must search abroad if we wish to find it.\n\nWhen I became king, learning had fallen so low in England that very few south of the Humber could grasp their own church prayers in English. Fewer still could turn one short letter from Latin into our tongue. I remember seeing churches once crowded with treasures and books, before raiders burned and broke them all.\n\nYet I know a way forward. Therefore I ask you to join me in turning the books that matter most into the language we all know. If we keep peace long enough, let every free-born child in England with the means learn to read English writing first. Only then let those trained for the church go on to Latin.\n\nTo every bishop’s seat I send a copy of this book, and with each copy a precious pointer worth fifty mancuses. Let no man ever take the pointer from the book, nor the book from the church.",
+    "parent_discussion": [
+      {
+        "question": "Which language did Alfred want free-born children to read first?",
+        "answer": "He wanted them to learn to read English writing first, before a smaller group moved on to Latin for church work."
+      },
+      {
+        "question": "Why did Alfred sound sad when remembering churches before the Viking raids?",
+        "answer": "He recalled a past golden age when foreign scholars came to England for books, before raids burned monasteries and emptied libraries."
+      },
+      {
+        "question": "Why was sending a reading pointer with every book a clever way to protect his plan?",
+        "answer": "The gold-and-crystal pointer made the book look precious, and his strict warning kept both safe inside the cathedral."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Which northern river does Alfred use as a landmark in his letter?",
+        "options": [
+          "The Thames",
+          "The Humber",
+          "The Severn",
+          "The Clyde"
+        ],
+        "correctIndex": 1,
+        "feedback": "Alfred warns that very few priests south of the River Humber could read their own Latin prayers."
+      },
+      {
+        "question": "Why did Alfred want important books turned into Old English?",
+        "options": [
+          "Because Latin paper was too heavy",
+          "So ordinary leaders and readers could understand them",
+          "To hide secrets from Scottish kings",
+          "Because monks stopped speaking English"
+        ],
+        "correctIndex": 1,
+        "feedback": "He wanted key books translated into ‘the language we all know’ so learning could recover fast."
+      },
+      {
+        "question": "Which surviving object matches the precious pointer described in the letter?",
+        "options": [
+          "The Battersea Shield",
+          "The Gosforth Cross",
+          "The Alfred Jewel",
+          "The Hoxne Chest"
+        ],
+        "correctIndex": 2,
+        "feedback": "Historians match the gold-and-crystal Alfred Jewel to the costly pointers sent out with each copy."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why does Alfred’s letter prove he built more than fortress walls?",
+      "answer": "He rebuilt schools, translated key books into Old English, and spread copies with valuable pointers to every bishop."
+    },
+    "studio_audio": "/audio/reading/pre_1066_britain/r2.mp3",
+    "studio_voice_label": "Studio Female Historian · Archival Reading",
+    "audio_file": "/audio/reading/pre_1066_britain/r2.mp3"
+  },
+  {
+    "lesson_index": 3,
+    "lesson_id": "l4_vikings_cnut_dark_ages_myth",
+    "lesson_label": "Enquiry 4",
+    "short_tab_title": "4. Cnut and the Sea",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · England (c. 1030 vs 1129)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "The King Who Could Not Stop the Sea",
+    "author": "HistoryStep · Grounded in Henry of Huntingdon & Cnut’s 1027 Letter",
+    "provenance_note": "Original narrative contrasting the real reign of King Cnut (1016–1035) with the famous tide legend first recorded nearly a century later by Henry of Huntingdon (c. 1129).",
+    "author_context": "Many people still think King Cnut was foolish enough to order waves to go back. In truth, a church writer nearly a hundred years after Cnut’s death put that beach chair into history.",
+    "cover_image": "/images/pre_1066_britain/pre1066_l4_cnut_tide.png",
+    "cover_caption": "A later nineteenth-century painting imagining King Cnut sitting beside the rising sea.",
+    "vocabVault": [
+      {
+        "term": "Flatterer",
+        "pronunciation": "FLAT-er-er",
+        "def": "Someone who heaps false praise on a ruler to win favours or gold."
+      },
+      {
+        "term": "Interpretation",
+        "pronunciation": "in-ter-prih-TAY-shun",
+        "def": "A later writer’s version or opinion about what happened in the past."
+      },
+      {
+        "term": "North Sea Empire",
+        "pronunciation": "NORTH SEE EM-pyre",
+        "def": "The linked realms of England, Denmark, and Norway ruled together by King Cnut."
+      },
+      {
+        "term": "Chronicle",
+        "pronunciation": "KRON-ih-kul",
+        "def": "A year-by-year written history kept by monks or church scholars."
+      }
+    ],
+    "extract": "Everyone pictures the chair sinking into grey foam. A proud king lifts one hand and shouts at the roaring English tide to stop. Waves soak his royal boots anyway. Yet the real King Cnut was no fool staring blindly at salt water. He ruled England, Denmark, and Norway across one vast North Sea Empire.\n\nNo writer alive during Cnut’s reign ever mentioned a royal chair on a beach. The famous tale first appeared around 1129, almost a century after Cnut died. A church writer named Henry of Huntingdon added the scene to teach a quiet lesson about pride.\n\nIn Henry’s own story, Cnut never expected the waves to obey! Instead, the clever king grew tired of loud flatterers calling him all-powerful. So he marched his court down to the shoreline, sat beside the tide, and waited until freezing water splashed his cloak. Then he jumped back dry-witted and declared how tiny every earthly king was beside God.\n\nLater painters and retellers dropped the joke and kept only a silly ruler shouting at waves. That twist shows how fast a story bends over time. Check who wrote first, check why they wrote, and even a famous wet chair tells a smarter truth.",
+    "parent_discussion": [
+      {
+        "question": "When was the story of Cnut and the tide first written down?",
+        "answer": "Around AD 1129, nearly one hundred years after King Cnut’s death, by the writer Henry of Huntingdon."
+      },
+      {
+        "question": "In Henry’s original tale, was Cnut being foolish or teaching a lesson?",
+        "answer": "He was teaching a sharp lesson to noisy flatterers who claimed he had total power over everything."
+      },
+      {
+        "question": "How does checking the date of Henry’s story help a Year 7 historian?",
+        "answer": "It reminds us to separate evidence from a king’s own lifetime from later legends and paintings built on top."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Which three countries formed King Cnut’s North Sea Empire?",
+        "options": [
+          "England, Wales, and Ireland",
+          "England, Denmark, and Norway",
+          "England, France, and Spain",
+          "Scotland, Norway, and Rome"
+        ],
+        "correctIndex": 1,
+        "feedback": "By 1028, Cnut ruled England, Denmark, and Norway as one linked maritime empire."
+      },
+      {
+        "question": "Who first wrote down the famous beach-chair story around 1129?",
+        "options": [
+          "Julius Caesar",
+          "The monk Bede",
+          "Henry of Huntingdon",
+          "Queen Emma"
+        ],
+        "correctIndex": 2,
+        "feedback": "Henry of Huntingdon recorded the legend almost a century after Cnut died."
+      },
+      {
+        "question": "Why did Henry claim Cnut sat in front of the rising waves?",
+        "options": [
+          "To prove flatterers wrong about royal power",
+          "To test a brand-new wooden boat",
+          "To measure winter floods in York",
+          "To hide from rival Danish soldiers"
+        ],
+        "correctIndex": 0,
+        "feedback": "In Henry’s version, Cnut humiliated his flatterers by showing no king commands the ocean."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why must historians treat Henry of Huntingdon’s beach story carefully?",
+      "answer": "It was written nearly a century after Cnut died, and later retellers twisted Henry’s moral lesson into mockery."
+    },
+    "studio_audio": "/audio/reading/pre_1066_britain/r3.mp3",
+    "studio_voice_label": "Studio Female Historian · Storied History",
+    "audio_file": "/audio/reading/pre_1066_britain/r3.mp3"
+  },
+  {
+    "lesson_index": 4,
+    "lesson_id": "l5_emma_godwin_prize_1066",
+    "lesson_label": "Enquiry 5",
+    "short_tab_title": "5. The Queen’s Own Book",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "adapted_primary",
+    "source_type": "intimate_eyewitness",
+    "source_type_label": "Royal Book Preface · England (c. AD 1041–1042)",
+    "is_primary": true,
+    "is_adapted": true,
+    "book_title": "The Queen’s Own Book",
+    "author": "Monk of Saint-Omer · Commissioned by Queen Emma of Normandy",
+    "provenance_note": "Adapted from the prologue and opening pages of the Encomium Emmae Reginae (‘In Praise of Queen Emma’), written in Latin around AD 1041–1042 by a Flemish monk paid directly by Queen Emma.",
+    "author_context": "Queen Emma married two kings of England and mothered two more. Around 1041, with rival princes fighting over the throne, she hired a monk to write a book defending her name.",
+    "cover_image": "/images/pre_1066_britain/pre1066_l5_encomium_emmae.jpg",
+    "cover_caption": "Queen Emma enthroned, receiving her finished book while her sons Harthacnut and Edward look on.",
+    "vocabVault": [
+      {
+        "term": "Patron",
+        "pronunciation": "PAY-trun",
+        "def": "A rich or royal person who pays a writer or artist to make a work."
+      },
+      {
+        "term": "Encomium",
+        "pronunciation": "en-KOH-mee-um",
+        "def": "A Latin word meaning a formal piece of written praise for a famous person."
+      },
+      {
+        "term": "Flanders",
+        "pronunciation": "FLAN-derz",
+        "def": "A wealthy trading region across the sea in modern Belgium and northern France."
+      },
+      {
+        "term": "Bias",
+        "pronunciation": "BY-us",
+        "def": "Leaning unfairly toward one side because of who paid for or wrote a source."
+      }
+    ],
+    "extract": "To Lady Emma, my queen, in this year 1041, I offer this small book of praise. You asked me to write down the deeds of your family so that no rival might blot out the truth after we are gone. I obey gladly, though my pen trembles before a life so bright.\n\nGreat kings crossed the Channel to seek your hand. You wore the crown of England beside Æthelred, and again beside Cnut the Dane. Through storm and war, you held firm while proud earls whispered behind closed doors. Even when trouble drove you across the sea to Flanders, your eyes never left this island.\n\nNow two royal sons stand beside your throne in my painted picture. I show you crowned at the centre, taking this finished book straight from my kneeling hands. Every word keeps your courage shining like silver.\n\nYet careful readers notice what stays outside my page. Because you paid for the ink and parchment, I tell your side gently and pass softly past harsher deeds. Still, a queen who paid for her own Latin history left proof that royal women did not sit quietly behind thrones. They shaped the stories kings left behind.",
+    "parent_discussion": [
+      {
+        "question": "Why did Queen Emma pay a monk to write the Encomium around AD 1041?",
+        "answer": "To protect her family’s reputation and defend her sons’ claim to the English throne during a bitter succession struggle."
+      },
+      {
+        "question": "In the painted frontispiece, how does the artist show Emma’s power?",
+        "answer": "She sits crowned at the centre on a throne receiving the book, while both of her royal sons watch from the side."
+      },
+      {
+        "question": "What warning should a careful historian keep in mind when reading a book paid for by its own hero?",
+        "answer": "The patron pays for praise, so harsher events get softened or left out—even while the book still proves how powerful she was."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "What does the Latin word ‘encomium’ mean?",
+        "options": [
+          "A land tax",
+          "A written praise",
+          "A peace treaty",
+          "A sea voyage"
+        ],
+        "correctIndex": 1,
+        "feedback": "Encomium means formal written praise—here praising Queen Emma and her family."
+      },
+      {
+        "question": "Where did Emma shelter across the sea when driven out of England?",
+        "options": [
+          "Flanders",
+          "Rome",
+          "Iceland",
+          "Ireland"
+        ],
+        "correctIndex": 0,
+        "feedback": "Emma took refuge across the Channel in Flanders while keeping close watch on English politics."
+      },
+      {
+        "question": "Why does the author soften harsher deeds inside Queen Emma’s book?",
+        "options": [
+          "He lost his ink bottles",
+          "Queen Emma was paying him as his patron",
+          "No monk knew what happened",
+          "The king burned half the pages"
+        ],
+        "correctIndex": 1,
+        "feedback": "Because Emma commissioned the book herself, the writer naturally leaned strongly in her favour."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "What makes Queen Emma’s book both biased and deeply valuable?",
+      "answer": "It is biased because she paid for it, yet deeply valuable because it proves royal women actively shaped memory and politics before 1066."
+    },
+    "studio_audio": "/audio/reading/pre_1066_britain/r4.mp3",
+    "studio_voice_label": "Studio Female Historian · Archival Reading",
+    "audio_file": "/audio/reading/pre_1066_britain/r4.mp3"
+  }
+]

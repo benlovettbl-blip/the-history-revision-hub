@@ -24,6 +24,7 @@ const CORE_V2_UNITS = [
   'interwar_ww2',
   'ks3_migration_britain',
   'ks3_local_history_detective',
+  'pre_1066_britain',
   'medieval_england',
   'medieval_world_connected',
   'monarchy_religion_power',
