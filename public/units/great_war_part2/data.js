@@ -1437,7 +1437,7 @@ export default {
           "viewing_task": "How did Alfred Leete’s design make viewers feel personally targeted, and why is the tiny \"London Opinion\" credit at the bottom significant?",
           "model_answer": "Kitchener’s foreshortened pointing finger and direct eye contact created an inescapable sense of personal duty, while the London Opinion credit reveals it began as a commercial magazine cover rather than an official government poster.",
           "publish_at": "2027-01-10T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ],
       "disciplinary_focus": "causation",
@@ -3067,7 +3067,7 @@ export default {
           "viewing_task": "What does Sargent’s contrast between the line of blindfolded casualties and the tiny background football match suggest about the Western Front?",
           "model_answer": "Placing an ordinary football game behind a line of mustard-gas casualties highlights how mass suffering had become a routine, almost unnoticed part of daily life behind the front lines.",
           "publish_at": "2026-12-13T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ],
       "disciplinary_focus": "interpretations",
@@ -5921,7 +5921,7 @@ export default {
           "image": "/images/gw_ration_book.jpg",
           "src": "/images/gw_ration_book.jpg",
           "caption": "Front cover of an original Ministry of Food Child's Ration Book (A), issued by the Weymouth Rural Food Office on 28 October 1918 to Gwendoline M. E. Bourne.",
-          "citation": "The History Revision Hub Archive / Ministry of Food, Form N.1 (Nov 1918).",
+          "citation": "HistoryStep Archive / Ministry of Food, Form N.1 (Nov 1918).",
           "context": "Following German unrestricted submarine warfare in 1917, Britain was reduced to just six weeks of grain supplies. To prevent starvation and end panic buying, Lord Rhondda’s Ministry of Food introduced national rationing books in early 1918, covering meat, sugar, butter, and tea.",
           "question_badge": "Historical Utility",
           "question": "What does this original ration book reveal about how the British government managed food supplies in the final year of the war?",
@@ -7598,7 +7598,7 @@ export default {
           "viewing_task": "What message was Sir William Orpen sending by painting the Big Three and German delegates so small at the bottom of the Hall of Mirrors?",
           "model_answer": "Dwarfing the politicians beneath Louis XIV’s grand mirrors expressed Orpen’s cynicism that self-important diplomats were far smaller than the vast sacrifice of ordinary soldiers in the First World War.",
           "publish_at": "2026-12-27T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ],
       "disciplinary_focus": "evidence",
@@ -7760,7 +7760,7 @@ export default {
       "is_primary": false,
       "is_adapted": false,
       "book_title": "7:30 a.m. on 1 July 1916: From Somme Disaster to the Creeping Barrage at Amiens",
-      "author": "The History Revision Hub · Historical Story (1916–1918)",
+      "author": "HistoryStep · Historical Story (1916–1918)",
       "provenance_note": "Original true historical story tracing the British Army’s tactical arc from 1 July 1916 on the Somme to combined-arms victory at Amiens on 8 August 1918.",
       "author_context": "Few debates divide Great War historians more fiercely than General Sir Douglas Haig and the Somme. Following the war from the whistles of 1 July 1916 to the dawn breakthrough at Amiens in August 1918 shows both catastrophic human loss and rapid industrial learning.",
       "cover_image": "/images/upgraded/ks3-empire-gw/gw2_l2_banner_somme_advance_ginchy_1916_q1302.jpg",

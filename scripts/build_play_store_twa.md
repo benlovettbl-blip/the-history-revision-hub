@@ -1,23 +1,23 @@
 # Google Play Store Packaging Guide (Trusted Web Activity / TWA)
 
-This step-by-step owner's guide packages **The History Revision Hub** (`https://historyrevisionhub.co.uk`) into an official Google Play Store Android App Bundle (`.aab`) using Google's official `@bubblewrap/cli` Trusted Web Activity (TWA) builder.
+This step-by-step owner's guide packages **HistoryStep** (`https://historystep.co.uk`) into an official Google Play Store Android App Bundle (`.aab`) using Google's official `@bubblewrap/cli` Trusted Web Activity (TWA) builder.
 
 Because the web app already ships with:
 - Crisp `192x192`, `512x512`, and adaptive `maskable` `512x512` PNG icons (`public/icon-192.png`, `public/icon-512.png`, `public/icon-maskable-512.png`),
-- A Play-Store-ready Web App Manifest (`https://historyrevisionhub.co.uk/manifest.json`),
-- A dedicated Privacy & Data Safety page (`https://historyrevisionhub.co.uk/privacy.html`), and
-- Digital Asset Links endpoint (`https://historyrevisionhub.co.uk/.well-known/assetlinks.json`),
+- A Play-Store-ready Web App Manifest (`https://historystep.co.uk/manifest.json`),
+- A dedicated Privacy & Data Safety page (`https://historystep.co.uk/privacy.html`), and
+- Digital Asset Links endpoint (`https://historystep.co.uk/.well-known/assetlinks.json`),
 
 you only need **4 steps** to build and publish to Google Play Console.
 
 ---
 
 ## Before You Start (One-Time Prerequisites)
-1. Ensure your latest site changes (`manifest.json`, PNG icons, `privacy.html`, and `.well-known/assetlinks.json`) are deployed live at `https://historyrevisionhub.co.uk`.
+1. Ensure your latest site changes (`manifest.json`, PNG icons, `privacy.html`, and `.well-known/assetlinks.json`) are deployed live at `https://historystep.co.uk`.
 2. Create an empty folder **outside** this repository for your Android build workspace (so Android keystores and build files never mix into Git):
    ```powershell
-   mkdir C:\Projects\history-hub-android-twa
-   cd C:\Projects\history-hub-android-twa
+   mkdir C:\Projects\historystep-android-twa
+   cd C:\Projects\historystep-android-twa
    ```
 
 ---
@@ -27,26 +27,26 @@ you only need **4 steps** to build and publish to Google Play Console.
 Run Bubblewrap pointed at your live manifest:
 
 ```powershell
-npx @bubblewrap/cli init --manifest=https://historyrevisionhub.co.uk/manifest.json
+npx @bubblewrap/cli init --manifest=https://historystep.co.uk/manifest.json
 ```
 
 - On first run, if Bubblewrap asks to download a local copy of **JDK 17** and **Android SDK Command Line Tools**, answer **`Yes`** (`Y`) — it handles everything automatically.
 - Confirm or enter these exact values when prompted:
-  - **Domain:** `historyrevisionhub.co.uk`
-  - **Application ID (Package Name):** `uk.co.historyrevisionhub.app` *(must match `public/.well-known/assetlinks.json`)*
-  - **App Name:** `The History Revision Hub`
-  - **Short Name:** `History Hub`
+  - **Domain:** `historystep.co.uk`
+  - **Application ID (Package Name):** `uk.co.historystep.app` *(must match `public/.well-known/assetlinks.json`)*
+  - **App Name:** `HistoryStep`
+  - **Short Name:** `HistoryStep`
   - **Display Mode:** `standalone`
   - **Status Bar / Navigation Bar / Splash Color:** `#0f172a`
-  - **Icon URL:** `https://historyrevisionhub.co.uk/icon-512.png`
-  - **Maskable Icon URL:** `https://historyrevisionhub.co.uk/icon-maskable-512.png`
+  - **Icon URL:** `https://historystep.co.uk/icon-512.png`
+  - **Maskable Icon URL:** `https://historystep.co.uk/icon-maskable-512.png`
   - **Signing Key:** Choose to create a new keystore (`android.keystore`) and store your keystore password safely in your password manager.
 
 ---
 
 ## Step 2 — Build the Signed `.aab` Bundle (`bubblewrap build`)
 
-Inside `C:\Projects\history-hub-android-twa`, run:
+Inside `C:\Projects\historystep-android-twa`, run:
 
 ```powershell
 npx @bubblewrap/cli build
@@ -60,9 +60,9 @@ Bubblewrap outputs two signed files in that folder:
 
 ## Step 3 — Paste the SHA-256 Fingerprint into `assetlinks.json`
 
-Android hides the Chrome address bar inside your app **only** when `https://historyrevisionhub.co.uk/.well-known/assetlinks.json` lists Google Play's **App Signing certificate SHA-256 fingerprint**.
+Android hides the Chrome address bar inside your app **only** when `https://historystep.co.uk/.well-known/assetlinks.json` lists Google Play's **App Signing certificate SHA-256 fingerprint**.
 
-1. Log in to [Google Play Console](https://play.google.com/console), create your app (**The History Revision Hub**), and upload `app-release-bundle.aab` to **Internal testing** (or Production) so Play App Signing generates your production signing certificate.
+1. Log in to [Google Play Console](https://play.google.com/console), create your app (**HistoryStep**), and upload `app-release-bundle.aab` to **Internal testing** (or Production) so Play App Signing generates your production signing certificate.
 2. In Google Play Console, open **Test and release -> Setup -> App signing** (or **Release -> Setup -> App integrity -> App signing**).
 3. Under **App signing key certificate**, copy the **SHA-256 certificate fingerprint** (it looks like `14:6D:E9:83:C5:73:...`).
    *(Tip: If you also test the local `app-release-signed.apk` before Play Store download, you can view your local upload key SHA-256 via `keytool -list -v -keystore android.keystore` and include both strings in the `sha256_cert_fingerprints` array.)*
@@ -75,7 +75,7 @@ Android hides the Chrome address bar inside your app **only** when `https://hist
        ],
        "target": {
          "namespace": "android_app",
-         "package_name": "uk.co.historyrevisionhub.app",
+         "package_name": "uk.co.historystep.app",
          "sha256_cert_fingerprints": [
            "PASTE_YOUR_PLAY_CONSOLE_SHA256_FINGERPRINT_HERE"
          ]
@@ -83,7 +83,7 @@ Android hides the Chrome address bar inside your app **only** when `https://hist
      }
    ]
    ```
-5. Deploy the updated web repository so `https://historyrevisionhub.co.uk/.well-known/assetlinks.json` serves the live fingerprint over HTTPS.
+5. Deploy the updated web repository so `https://historystep.co.uk/.well-known/assetlinks.json` serves the live fingerprint over HTTPS.
 
 ---
 
@@ -93,7 +93,7 @@ In **Google Play Console** (`App content` & `Main store listing`):
 
 1. **Privacy Policy URL:** Enter:
    ```text
-   https://historyrevisionhub.co.uk/privacy.html
+   https://historystep.co.uk/privacy.html
    ```
 2. **App Access:** Select **"All functionality is available without special access"** (pupils can open all History courses, quizzes, and audio lessons with zero login).
 3. **Ads:** Select **"No, my app does not contain ads."**

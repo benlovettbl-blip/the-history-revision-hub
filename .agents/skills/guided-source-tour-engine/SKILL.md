@@ -1,11 +1,11 @@
 ---
 name: Guided Source Tour Engine
-description: Official publishing, selection, Eyes-First visual verification, 50/50 British Male/Female Studio Historian narration, and Evergreen Audio standard for rolling out Guided Documentary Audio Tours across Lesson Banners, Cameos, Layer 2 Visual Plates, and In-Lesson Sources on The History Revision Hub.
+description: Official publishing, selection, Eyes-First visual verification, 50/50 British Male/Female Studio Historian narration, and Evergreen Audio standard for rolling out Guided Documentary Audio Tours across Lesson Banners, Cameos, Layer 2 Visual Plates, and In-Lesson Sources on HistoryStep.
 ---
 
 # Guided Source Tour Engine (`SKILL.md`)
 
-Use this skill whenever authoring, updating, or rolling out **Guided Documentary Audio Tours** across any KS2, KS3, or GCSE unit on **The History Revision Hub**.
+Use this skill whenever authoring, updating, or rolling out **Guided Documentary Audio Tours** across any KS2, KS3, or GCSE unit on **HistoryStep**.
 
 ---
 

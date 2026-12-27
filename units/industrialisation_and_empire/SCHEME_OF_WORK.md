@@ -3,7 +3,7 @@
 ## Departmental Curriculum Rationale & Disciplinary Blueprint
 **Level:** Key Stage 3 (Year 8)  
 **Time Allocation:** Term 2 & 3 (8 Core Double-Page Enquiries + Synoptic Capstone Synthesis)  
-**Publisher Imprint:** The History Revision Hub • Student Curriculum Edition  
+**Publisher Imprint:** HistoryStep • Student Curriculum Edition  
 **Department Branding:** The History Department (Commercial School-Neutral Standard)  
 
 ---
@@ -120,6 +120,6 @@ To maintain rigorous historical authenticity and student engagement, every enqui
 ---
 
 ## Pedagogical Priming & Quality Gates
-1. **Strict School Anonymity:** 0 instances of prohibited school identifiers; use "The History Revision Hub • Student Curriculum Edition" or "The History Department".
+1. **Strict School Anonymity:** 0 instances of prohibited school identifiers; use "HistoryStep • Student Curriculum Edition" or "The History Department".
 2. **Authentic Primary Evidence:** 100% authentic archival dispatches, maps, patents, and cartoons; zero AI imagery.
 3. **Parity of Historical Agency:** Equal disciplinary status accorded to named political leaders (`KEY HISTORICAL INDIVIDUAL`) and collective working people (`REPRESENTATIVE HISTORICAL VOICE`).

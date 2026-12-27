@@ -6594,7 +6594,7 @@ window.UNIT_DATA = {
       "source_type": "micro_history",
       "source_type_label": "True Historical Story",
       "book_title": "Mist Over Athelney: How Alfred Saved Wessex (AD 878)",
-      "author": "The History Revision Hub (from Bishop Asser & the Anglo-Saxon Chronicle)",
+      "author": "HistoryStep (from Bishop Asser & the Anglo-Saxon Chronicle)",
       "provenance_note": "Original true historical story grounded in Bishop Asser's Life of King Alfred (AD 893), the Anglo-Saxon Chronicle (AD 878–896), and the Ashmolean Museum's Alfred Jewel.",
       "author_context": "By winter AD 878, Viking armies had conquered every Anglo-Saxon kingdom except Wessex—forcing young King Alfred to hide inside freezing Somerset marshes and plan a comeback!",
       "cover_image": "/units/ks2_anglo_saxons_vikings/assets/alfred_jewel_ashmolean.jpg",

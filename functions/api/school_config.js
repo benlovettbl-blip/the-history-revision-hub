@@ -223,7 +223,7 @@ function buildDefaultConfig(slug) {
   if (slug === 'demo') {
     return {
       slug: 'demo',
-      schoolName: 'The History Revision Hub — Full Catalogue Demo',
+      schoolName: 'HistoryStep — Full Catalogue Demo',
       enabledUnits: null,
       gamesHubEnabled: true,
       allowedGames: null,

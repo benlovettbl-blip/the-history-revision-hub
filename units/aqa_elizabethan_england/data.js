@@ -14,7 +14,7 @@ const unitData = {
   "year_group": "Years 10–11",
   "exam_board": "AQA GCSE (9–1) History (8145/2B/C)",
   "specification_file": "aqa_8145_elizabethan_england.json",
-  "non_endorsement_notice": "AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by The History Revision Hub — not endorsed by AQA.",
+  "non_endorsement_notice": "AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by HistoryStep — not endorsed by AQA.",
   "desc": "Explore Elizabeth I’s court, Burghley and Walsingham, Parliament, Essex’s 1601 rebellion, Hardwick Hall, Shakespeare’s Globe, the 1601 Poor Law, Drake and Raleigh, Catholics, Puritans, Mary Queen of Scots, the 1588 Armada, and 2027–2029 Historic Environment sites.",
   "icon": "fa-crown",
   "color": "#6b1d2f",

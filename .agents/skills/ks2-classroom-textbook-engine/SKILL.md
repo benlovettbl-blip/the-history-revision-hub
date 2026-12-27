@@ -39,7 +39,7 @@ For Key Stage 2 pupils, eye-tracking between narrow columns causes visual fatigu
 
 ### Model 1A: 8-Page Master Classroom Textbook (2 Folded A3 Sheets)
 *For compact KS2 units (5 enquiries).*
-- **Page 1: Master Front Cover** — Top Masthead (`THE HISTORY REVISION HUB • KEY STAGE 2 DISCIPLINARY CLASSROOM TEXTBOOK`), Date Pill & Main Title in `Cinzel` 900, Hero Artwork Plate with archival caption, Canonical Narrative Overview in Playfair Display italic, and 5-Enquiry Scheme of Learning Directory.
+- **Page 1: Master Front Cover** — Top Masthead (`HISTORYSTEP • KEY STAGE 2 DISCIPLINARY CLASSROOM TEXTBOOK`), Date Pill & Main Title in `Cinzel` 900, Hero Artwork Plate with archival caption, Canonical Narrative Overview in Playfair Display italic, and 5-Enquiry Scheme of Learning Directory.
 - **Page 2: Master Chronological Milestone Spine** — 10–12 defining causal milestones along a vertical spine with dates and titles.
 - **Pages 3–7: Five Canonical Enquiries (1 Full Page per Enquiry)** — Single Wide-Margin Column with section headers `[X.1]` to `[X.3]`, calibrated `12.8pt`–`13.8pt`.
 - **Page 8: Master Knowledge Retrieval Quiz Back Cover (20–25 Questions)** — 5 Enquiry Quiz Cards (4–5 questions each) in clear, accessible typography. Zero answers printed.
@@ -68,7 +68,7 @@ For Key Stage 2 pupils, eye-tracking between narrow columns causes visual fatigu
 ## 4. Word Budget & Automated Reprographics Quality Gates
 - **Optimal Single-Page Budget:** `240`–`380` words (`< 220` words triggers underflow advisory; `> 420` words risks footer collision).
 - **Automated Auto-Balancer:** Execute `scripts/engine/auto_balancer.cjs` / `scripts/auto_calibrate_engine.cjs` in headless Chromium before `scripts/audit_page_budget.cjs`.
-- **Quality Gates:** `0px` overflow (`scrollHeight <= clientHeight + 2px`), `>= +10px` footer clearance, `>= 95%` vertical space utilization (`✅ OPTIMAL`), strict institutional neutrality (*"The History Revision Hub"*), and 100% dynamic loading from `units/<unit_id>/data.js`.
+- **Quality Gates:** `0px` overflow (`scrollHeight <= clientHeight + 2px`), `>= +10px` footer clearance, `>= 95%` vertical space utilization (`✅ OPTIMAL`), strict institutional neutrality (*"HistoryStep"*), and 100% dynamic loading from `units/<unit_id>/data.js`.
 
 ---
 

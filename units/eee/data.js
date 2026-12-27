@@ -4485,8 +4485,8 @@ export default {
               "source": "/images/eee/kt1/eee_map_l3_catholic_strongholds_mary_scots_1569_87.svg",
               "caption": "Historical GIS map contrasting the shaded Protestant-dominated south-east (London, Dover, Portsmouth) with Northern Catholic strongholds of the 1569 Rising (Durham, Topcliffe, York) and Mary, Queen of Scots’s southward captivity transfers from Carlisle (1568) through Bolton, Sheffield, Tutbury, and Chartley to Fotheringhay Castle (1587).",
               "desc": "Historical GIS map contrasting Northern Catholic strongholds of 1569 with Mary, Queen of Scots’s southward captivity trail and the Protestant south-east.",
-              "provenance": "Deterministic Natural Earth 1:10m GIS reconstruction map of Elizabethan England (1568–1587), The History Revision Hub Cartographic Studio.",
-              "citation": "The History Revision Hub Archival Cartography Series (HUB-GIS-EEE-L3C).",
+              "provenance": "Deterministic Natural Earth 1:10m GIS reconstruction map of Elizabethan England (1568–1587), HistoryStep Cartographic Studio.",
+              "citation": "HistoryStep Archival Cartography Series (HUB-GIS-EEE-L3C).",
               "source_context": "Historical GIS map contrasting the predominantly Protestant south-east around London and the Channel ports with northern centres of the 1569 Northern Rebellion (Durham, Topcliffe, York) and Mary, Queen of Scots's staged southward transfers from Carlisle (1568) to her execution at Fotheringhay Castle (1587).",
               "context": "Geographical divide between Northern Catholic strongholds and the Protestant south-east (1568–1587).",
               "question_badge": "Cause & Consequence",
@@ -4994,8 +4994,8 @@ export default {
           "source": "/images/eee/kt1/eee_map_l3_catholic_strongholds_mary_scots_1569_87.svg",
           "caption": "Historical GIS map contrasting the shaded Protestant-dominated south-east (London, Dover, Portsmouth) with Northern Catholic strongholds of the 1569 Rising (Durham, Topcliffe, York) and Mary, Queen of Scots’s southward captivity transfers from Carlisle (1568) through Bolton, Sheffield, Tutbury, and Chartley to Fotheringhay Castle (1587).",
           "desc": "Historical GIS map contrasting Northern Catholic strongholds of 1569 with Mary, Queen of Scots’s southward captivity trail and the Protestant south-east.",
-          "provenance": "Deterministic Natural Earth 1:10m GIS reconstruction map of Elizabethan England (1568–1587), The History Revision Hub Cartographic Studio.",
-          "citation": "The History Revision Hub Archival Cartography Series (HUB-GIS-EEE-L3C).",
+          "provenance": "Deterministic Natural Earth 1:10m GIS reconstruction map of Elizabethan England (1568–1587), HistoryStep Cartographic Studio.",
+          "citation": "HistoryStep Archival Cartography Series (HUB-GIS-EEE-L3C).",
           "source_context": "Historical GIS map contrasting the predominantly Protestant south-east around London and the Channel ports with northern centres of the 1569 Northern Rebellion (Durham, Topcliffe, York) and Mary, Queen of Scots's staged southward transfers from Carlisle (1568) to her execution at Fotheringhay Castle (1587).",
           "context": "Geographical divide between Northern Catholic strongholds and the Protestant south-east (1568–1587).",
           "question_badge": "Cause & Consequence",
@@ -16207,7 +16207,7 @@ export default {
           "viewing_task": "Why must historians check the 1796 signature before using Loutherbourg’s canvas as evidence for the 1588 Battle of Gravelines?",
           "model_answer": "Painted 208 years later during the French Revolutionary Wars, Loutherbourg’s theatrical lighting dramatises Drake’s Calais fireships and sunlit English warships to boost Georgian morale against a new invasion threat.",
           "publish_at": "2027-02-28T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         },
         {
           "id": "hub_gallery_armada_portrait",
@@ -16221,7 +16221,7 @@ export default {
           "viewing_task": "Explain how the artist uses the two background windows and the globe to turn the defeat of the Spanish Armada into royal propaganda.",
           "model_answer": "The sunlit left window shows calm English victory while the stormy right window shows Spanish ships wrecked by gales, portraying God’s favour as Elizabeth’s hand rests on the Americas to claim global imperial power.",
           "publish_at": "2026-12-06T18:00:00Z",
-          "channel": "The History Revision Hub",
+          "channel": "HistoryStep",
           "block_index": 5,
           "moment": "After Block 5"
         }

@@ -845,7 +845,7 @@
       "title": "Source E: Reference Map — The 1066 Campaigns (Gate Fulford, Stamford Bridge & Hastings)",
       "caption": "Reference Map: Anglo-Saxon Earldoms, Hardrada’s Humber Landing, Stamford Bridge (25 Sept) & Hastings (14 Oct 1066).",
       "context": "No other eleventh-century European ruler had to defeat two major amphibious invasions at opposite ends of a kingdom inside three weeks.",
-      "provenance": "The History Revision Hub Cartographic Studio (Natural Earth 1:10m GIS vectors grounded in 1066 campaign chronology).",
+      "provenance": "HistoryStep Cartographic Studio (Natural Earth 1:10m GIS vectors grounded in 1066 campaign chronology).",
       "hinge_question": "Using Reference Map Source E, explain how geography magnified the military challenge facing King Harold in autumn 1066.",
       "discussion_ideas": [
         "Reference Map Source E shows England stretched across 375 miles of marching roads between Yorkshire and Sussex, forcing Harold to march 185 miles north to Stamford Bridge and 190 miles back south within three weeks while two separate seas exposed opposite coasts."
@@ -983,7 +983,7 @@
       "title": "Source E: Reference Map — Submission, Marcher Earldoms & Rebellions (1066–75)",
       "caption": "Reference Map: Berkhamsted (1066), Marcher Earldoms, Exeter (1068), Harrying of the North (1069–70), Ely (1070–71) & 1075 Revolt.",
       "context": "By paying off the Danes on the Humber while holding shire castles elsewhere, William broke the 1069 encirclement.",
-      "provenance": "The History Revision Hub Cartographic Studio (Natural Earth 1:10m GIS vectors).",
+      "provenance": "HistoryStep Cartographic Studio (Natural Earth 1:10m GIS vectors).",
       "hinge_question": "Using Reference Map Source E, explain why the autumn 1069 crisis posed a far greater geographical danger than Exeter in 1068.",
       "discussion_ideas": [
         "Reference Map Source E shows that whereas Exeter in early 1068 was an isolated south-western city, autumn 1069 combined King Sweyn’s Danish fleet in the Humber and Edgar Aethling from Scotland at York with simultaneous risings along the Welsh Marches and south-west."
@@ -1121,7 +1121,7 @@
       "title": "Source E: Reference Map — Castles, Reformed Cathedrals, Forest & Domesday (1066–88)",
       "caption": "Reference Map: White Tower, Lanfranc’s Cathedrals, New Forest (1079), Domesday Survey (1085–86) & Odo’s 1088 Defeat.",
       "context": "Gloucester (Dec 1085), Salisbury (Aug 1086), and Winchester (Treasury) formed the southern administrative triangle of Domesday.",
-      "provenance": "The History Revision Hub Cartographic Studio (Natural Earth 1:10m GIS vectors).",
+      "provenance": "HistoryStep Cartographic Studio (Natural Earth 1:10m GIS vectors).",
       "hinge_question": "Using Reference Map Source E, explain why lands north of the River Tees were omitted from Domesday Book in 1086.",
       "discussion_ideas": [
         "Reference Map Source E highlights Durham and Northumberland north of the Tees: Durham stood under the Prince-Bishop’s autonomous tax liberty, while remote Northumberland remained sparsely controlled frontier territory not yet divided into normal geld-paying shires."
@@ -2777,7 +2777,7 @@
       "title": "Reference Map: Chosin Reservoir, the Yalu River & the Winter Retreat (1950–1951)",
       "caption": "Reference map showing Korea’s mountain terrain between the Yalu River, Chosin Reservoir, Pyongyang and Seoul.",
       "context": "East of Chosin, US Marines relied on one icy mountain track in bitter cold.",
-      "provenance": "The History Revision Hub GIS Atlas using Natural Earth coasts and 1950–1951 campaign fronts.",
+      "provenance": "HistoryStep GIS Atlas using Natural Earth coasts and 1950–1951 campaign fronts.",
       "hinge_question": "How does studying this reference map help explain why Chinese forces overwhelmed UN troops at the Chosin Reservoir in November 1950?",
       "discussion_ideas": [
         "The map shows how far north the Chosin Reservoir lay inside steep mountains close to Manchuria and far from Pusan supply bases. With east and west columns split across ridges, Chinese troops pouring across the Yalu trapped them swiftly."
@@ -2892,7 +2892,7 @@
       "title": "Reference Map: Dien Bien Phu, the 17th Parallel & Early Supply Corridors (1954–1960)",
       "caption": "Map showing Dien Bien Phu, Hanoi, the 17th parallel DMZ, the Ho Chi Minh Trail through Laos and Cambodia, and Saigon.",
       "context": "Because Laos and Cambodia were neutral under Geneva, southern troops could not easily patrol mountain trails along the border.",
-      "provenance": "The History Revision Hub GIS Atlas using Natural Earth borders and 1954 Geneva lines.",
+      "provenance": "HistoryStep GIS Atlas using Natural Earth borders and 1954 Geneva lines.",
       "hinge_question": "How useful is Source E to an historian studying why fighting resumed in South Vietnam despite the 17th parallel border?",
       "discussion_ideas": [
         "Source E highlights how short the 17th parallel line was beside Vietnam’s long jungle border with Laos and Cambodia. That terrain let Hanoi open the Ho Chi Minh Trail around the DMZ from 1959 to supply southern rebels."
@@ -3099,7 +3099,7 @@
       "title": "Reference Map: Cambodia, Laos, Linebacker II & the Endgame in Indochina (1969–1975)",
       "caption": "Map showing 1969–1970 Cambodia zones, 1971 Laos incursions along the Trail, 1972 Linebacker II raids, and 1975 collapse.",
       "context": "From 1969 to 1972, Nixon tried to hold South Vietnam across three nations while halving US troops yearly.",
-      "provenance": "The History Revision Hub GIS Atlas using Natural Earth coastlines and 1969–1975 campaign records.",
+      "provenance": "HistoryStep GIS Atlas using Natural Earth coastlines and 1969–1975 campaign records.",
       "hinge_question": "How useful is Source E for understanding why Nixon both widened the war geographically and still faced failure in Vietnamisation?",
       "discussion_ideas": [
         "Source E shows how the Ho Chi Minh Trail forced Nixon to hit both Laos and Cambodia even while withdrawing US troops from Vietnam. Yet tracing Hanoi’s 1975 advance to Saigon proves those border raids only delayed defeat once US air cover ended."
@@ -6573,7 +6573,7 @@
       "title": "Northern European Merchant Cog Trading Vessel",
       "caption": "Single-masted clinker-built cargo cog carrying heavy bales of Cotswold wool and Gascon wine barrels across Channel and North Sea ports.",
       "context": "",
-      "provenance": "Archival Maritime Illustration (The History Revision Hub Verified Archive).",
+      "provenance": "Archival Maritime Illustration (HistoryStep Verified Archive).",
       "hinge_question": "How does Source D help explain why English ports and merchants backed overseas war?",
       "discussion_ideas": [],
       "expectedMedium": "Archival Visual Evidence",
@@ -12627,7 +12627,7 @@
       "title": "Source D: Reference Map — Migrant Settlement, London Docks & Radical Clubs in Whitechapel (c1870–c1900)",
       "caption": "Whitechapel Historic Environment Street Map (c1870–c1900), showing how the London Docks, Brick Lane Jewish settlement, Berner Street Socialist Club, and Dorset Street lodging houses compressed into one square mile.",
       "context": "Elizabeth Stride’s body was discovered on 30 September 1888 in Dutfield’s Yard right beside the Berner Street International Working Men’s Educational Club.",
-      "provenance": "The History Revision Hub Mercator GIS Street Map compiled from official London Borough GIS boundaries and historic 1888–94 Whitechapel street alignments.",
+      "provenance": "HistoryStep Mercator GIS Street Map compiled from official London Borough GIS boundaries and historic 1888–94 Whitechapel street alignments.",
       "hinge_question": "Why did Home Secretaries care far more about Berner Street’s radical club than about a provincial factory town?",
       "discussion_ideas": [
         "Within roughly one square mile, casual Irish and English dockers, 30,000 Eastern European Jewish refugees around Brick Lane, 8,500 doss-house beds off Commercial Street, and Berner Street socialist/anarchist meetings sat cheek-by-jowl—meaning any rumour could trigger instant street crowds."
@@ -13915,7 +13915,7 @@
       "title": "Source C: Map of Northern Catholic Strongholds and Mary, Queen of Scots’s Captivity Sites (1568–1587)",
       "caption": "Historical GIS map contrasting the shaded Protestant-dominated south-east (London, Dover, Portsmouth) with Northern Catholic strongholds of the 1569 Rising (Durham, Topcliffe, York) and Mary, Queen of Scots’s southward captivity transfers from Carlisle (1568) through Bolton, Sheffield, Tutbury, and Chartley to Fotheringhay Castle (1587).",
       "context": "Geographical divide between Northern Catholic strongholds and the Protestant south-east (1568–1587).",
-      "provenance": "Deterministic Natural Earth 1:10m GIS reconstruction map of Elizabethan England (1568–1587), The History Revision Hub Cartographic Studio.",
+      "provenance": "Deterministic Natural Earth 1:10m GIS reconstruction map of Elizabethan England (1568–1587), HistoryStep Cartographic Studio.",
       "hinge_question": "What does the geographical distribution of Catholic recusancy indicate about the Crown's struggle to enforce Protestantism in northern England?",
       "discussion_ideas": [
         "Holding Mary in northern castles such as Carlisle placed her close to Scotland and Catholic-sympathising northern earls who rose in 1569, whereas transferring her deeper into the Midlands and finally to Fotheringhay isolated her from northern rescue networks."
@@ -16044,7 +16044,7 @@
       "title": "Source E (Chronological Diagram): The Causal Chain of the July Crisis (28 June – 4 August 1914)",
       "caption": "Analytical flowchart tracing the rapid domino collapse of European peace: from the Sarajevo assassination through the Blank Cheque, Austrian ultimatum, Russian mobilisation, and Schlieffen Plan to general European war.",
       "context": "Within thirty-seven days of the shots fired in Sarajevo, five of the world's greatest empires were at war. The July Crisis demonstrated how interlocking alliances, rigid military mobilisation timetables, and diplomatic miscalculations triggered a rapid, unstoppable chain reaction.",
-      "provenance": "Department of Curriculum Development, The History Revision Hub / Archival Reconstruction (2026).",
+      "provenance": "Department of Curriculum Development, HistoryStep / Archival Reconstruction (2026).",
       "hinge_question": "At which point in the July Crisis did the outbreak of general European war become inevitable?",
       "discussion_ideas": [
         "The flowchart demonstrates that each nation's action automatically triggered the next alliance commitment—from Austrian vengeance and German backing to Russian mobilisation and the German invasion of Belgium—creating an uncontrollable chain reaction."
@@ -16274,7 +16274,7 @@
       "title": "Source E (Archival Artifact): Ministry of Food Child's Ration Book, Weymouth Rural (October 1918)",
       "caption": "Front cover of an original Ministry of Food Child's Ration Book (A), issued by the Weymouth Rural Food Office on 28 October 1918 to Gwendoline M. E. Bourne.",
       "context": "Following German unrestricted submarine warfare in 1917, Britain was reduced to just six weeks of grain supplies. To prevent starvation and end panic buying, Lord Rhondda’s Ministry of Food introduced national rationing books in early 1918, covering meat, sugar, butter, and tea.",
-      "provenance": "The History Revision Hub Archive / Ministry of Food, Form N.1 (Nov 1918).",
+      "provenance": "HistoryStep Archive / Ministry of Food, Form N.1 (Nov 1918).",
       "hinge_question": "Why was universal rationing with ration books accepted by the British public, whereas food shortages in Germany led to revolution and starvation in 1918?",
       "discussion_ideas": [
         "The artifact reveals that the government instituted strict bureaucratic control over food distribution down to individual children, ensuring equal access to essentials and preventing hoarding."
@@ -16435,7 +16435,7 @@
       "title": "Source E: Reference Map — England, the 1525 Amicable Grant & Wolsey’s Europe",
       "caption": "Reference Map: England, Suffolk’s 1525 Amicable Grant resistance, and the European battlegrounds that drove Wolsey’s tax demands (Hub Cartographic IP / Natural Earth).",
       "context": "Foreign war was the single biggest driver of domestic taxation throughout Henry VIII’s early reign.",
-      "provenance": "The History Revision Hub Cartographic Studio, Era 1 GIS Atlas (Natural Earth 1:10m vectors, 1509–29).",
+      "provenance": "HistoryStep Cartographic Studio, Era 1 GIS Atlas (Natural Earth 1:10m vectors, 1509–29).",
       "hinge_question": "How does Source E illustrate the direct link between European events at Pavia and domestic unrest in Suffolk in 1525?",
       "discussion_ideas": [
         "Source E shows how Charles V’s victory at Pavia in northern Italy (Pin 3) tempted Henry to invade France immediately, forcing Wolsey to demand the unparliamentary Amicable Grant that triggered resistance in cloth-making Suffolk (Pin 1)."
@@ -16460,7 +16460,7 @@
       "title": "Source A: Reference Map — England Between France & the Holy Roman Empire (1509–29)",
       "caption": "Reference Map: Tudor England’s strategic dilemma between Valois France and Emperor Charles V’s Habsburg territories (Hub Cartographic IP / Natural Earth).",
       "context": "Charles V commanded roughly ten times England’s population plus New World silver and Antwerp banking credit.",
-      "provenance": "The History Revision Hub Cartographic Studio, Era 1 GIS Atlas (1509–29).",
+      "provenance": "HistoryStep Cartographic Studio, Era 1 GIS Atlas (1509–29).",
       "hinge_question": "What strategic reality shown on Source A explains why England struggled to dictate events in the 1520s?",
       "discussion_ideas": [
         "Source A shows that once Charles V united Spain, the Netherlands, and the Holy Roman Empire around France, the decisive battlegrounds shifted south to northern Italy (Pavia and Rome), far beyond English naval reach or financial muscle."
@@ -16554,7 +16554,7 @@
       "title": "Source B: Reference Map — Westminster, Dunstable, Canterbury & the Break with Rome",
       "caption": "Reference Map: Key power centres of Cromwell’s Reformation Parliament at Westminster, Cranmer’s Canterbury see, and state trials at the Tower (Hub Cartographic IP / Natural Earth).",
       "context": "Five days after annulling Catherine’s marriage on 23 May 1533, Cranmer declared Henry’s secret marriage to Anne Boleyn valid.",
-      "provenance": "The History Revision Hub Cartographic Studio, Era 2 GIS Atlas (1529–40).",
+      "provenance": "HistoryStep Cartographic Studio, Era 2 GIS Atlas (1529–40).",
       "hinge_question": "Why did Archbishop Cranmer hold the May 1533 annulment court quietly at Dunstable Priory rather than in central London (Pin 1 on Source B)?",
       "discussion_ideas": [
         "Holding court at Dunstable—just miles from Catherine’s residence at Ampthill yet far from pro-Catherine London crowds—let Cranmer declare Catherine ‘contumacious’ when she refused to attend and issue a swift annulment without street riots."
@@ -16671,7 +16671,7 @@
       "title": "Source D: Reference Map — The Duchy of Cleves, Calais, Rochester & Westminster (1539–40)",
       "caption": "Reference Map: Following the Break with Rome, Cromwell’s 1539–40 Duchy of Cleves alliance across the North Sea, English Calais, Rochester, and Tower Hill (Hub Cartographic IP / Natural Earth).",
       "context": "Calais elected two MPs to Westminster and was governed by Henry’s uncle Arthur Plantagenet, Lord Lisle, whose conservative household clashed fiercely with Cromwell’s evangelical protégés.",
-      "provenance": "The History Revision Hub Cartographic Studio, Era 2 GIS Atlas (1529–40).",
+      "provenance": "HistoryStep Cartographic Studio, Era 2 GIS Atlas (1529–40).",
       "hinge_question": "Using Source D, explain why both Cleves (Pin 4) and English Calais mattered in Cromwell’s 1540 downfall.",
       "discussion_ideas": [
         "Source D shows Cleves sat directly behind Charles V’s Netherlands—making sense during the 1538–39 invasion scare—yet once Charles and Francis quarrelled again in 1540, Norfolk used reports of radical Protestants sheltered in English Calais to brand Cromwell a heretic."
@@ -16811,7 +16811,7 @@
       "title": "Source A: Reference Map — Dissolved Monasteries & the 1536 Lincolnshire & Yorkshire Uprisings",
       "caption": "Reference Map: Geographic spread of the October–December 1536 Lincolnshire and Yorkshire uprisings, Doncaster parley line, and major dissolved monasteries (Hub Cartographic IP / Natural Earth).",
       "context": "Notice also on Source A that every county south of the Trent and Wash stayed loyal to the Crown—confining rebellion strictly to Lincolnshire and the North.",
-      "provenance": "The History Revision Hub Cartographic Studio, Era 3 GIS Atlas (1535–40).",
+      "provenance": "HistoryStep Cartographic Studio, Era 3 GIS Atlas (1535–40).",
       "hinge_question": "Using Source A, explain why Robert Aske halting at Doncaster on the River Don (Pin 3) rather than marching south toward London was a fatal strategic mistake.",
       "discussion_ideas": [
         "Source A shows that at Doncaster in late October 1536 Aske’s 30,000+ northern host held an open road toward the Midlands while Norfolk had barely 8,000 men; halting at the River Don to negotiate gave Henry and Norfolk crucial winter weeks to divide and disarm the Pilgrims."
@@ -24423,7 +24423,7 @@
       "locationType": "Lesson Sources Drawer",
       "letter": "D",
       "title": "Source D: Reference Map — Medieval & Early Modern Migration Routes (c800–c1700)",
-      "caption": "Reference Map: Scandinavian Danelaw, Norman and Rouen links, Lincoln, Norwich, and London’s Steelyard (The History Revision Hub / Natural Earth Public Domain).",
+      "caption": "Reference Map: Scandinavian Danelaw, Norman and Rouen links, Lincoln, Norwich, and London’s Steelyard (HistoryStep / Natural Earth Public Domain).",
       "context": "Before paved roads, water transport via the Thames, Humber, Ouse, and Wash was far cheaper and safer than overland carts.",
       "provenance": "Cartographic Reference Map compiled from Natural Earth 1:10m vectors mapping medieval and early modern migration corridors into England.",
       "hinge_question": "Using Source D and your own knowledge, why did east-coast and Thames ports dominate medieval European trader settlement?",
@@ -24448,7 +24448,7 @@
       "locationType": "Lesson Sources Drawer",
       "letter": "A",
       "title": "Source A: Reference Map — Medieval Settlement Zones & Urban Centres",
-      "caption": "Reference Map: The Danelaw, York, Lincoln, Norwich, and London’s Steelyard (The History Revision Hub / Natural Earth Public Domain).",
+      "caption": "Reference Map: The Danelaw, York, Lincoln, Norwich, and London’s Steelyard (HistoryStep / Natural Earth Public Domain).",
       "context": "Even within towns, royal charters often concentrated foreign merchants along specific streets such as Lombard Street or Thames-side wharves.",
       "provenance": "Cartographic Reference Map showing medieval Scandinavian Danelaw boundaries alongside urban Jewish, Flemish, Lombard, and Hanseatic hubs.",
       "hinge_question": "How does Source A illustrate the contrast between regional rural impact and targeted urban impact in medieval England?",
@@ -24728,7 +24728,7 @@
       "title": "Reference Map: Industrial Britain, Imperial Shipping Lanes & Migrant Settlement Hubs (c1700–c1900)",
       "caption": "Reference Map: Major migrant entry ports, northern industrial mill cities, and maritime dockland settlements (c1700–c1900).",
       "context": "Coal, cotton, iron, and Atlantic shipping shifted Britain’s economic gravity northward and westward after 1750.",
-      "provenance": "The History Revision Hub Cartographic Studio (WGS84 / Natural Earth vectors mapped to 1851–1901 Census & Port Records).",
+      "provenance": "HistoryStep Cartographic Studio (WGS84 / Natural Earth vectors mapped to 1851–1901 Census & Port Records).",
       "hinge_question": "How does Reference Map A show a shift in migrant settlement compared with medieval and early modern England?",
       "discussion_ideas": [
         "Whereas medieval and early modern migrants clustered heavily in London and south-eastern cloth towns like Norwich, Sandwich, and Canterbury, Reference Map A shows industrial jobs and steam shipping pulling nineteenth-century migrants to western and northern powerhouses including Liverpool, Manchester, Bradford, Glasgow, and Cardiff."
@@ -24845,7 +24845,7 @@
       "title": "Reference Map: Liverpool’s Irish Sea, Atlantic & Imperial Maritime Network (c1700–c1900)",
       "caption": "Reference Map: Liverpool’s geographical position facing Dublin and the Atlantic Ocean while linked inland by canal and rail to Manchester and Yorkshire.",
       "context": "The world’s first inter-city passenger railway opened between Liverpool and Manchester in September 1830.",
-      "provenance": "The History Revision Hub Cartographic Studio (WGS84 / Natural Earth vectors).",
+      "provenance": "HistoryStep Cartographic Studio (WGS84 / Natural Earth vectors).",
       "hinge_question": "Use Reference Map D to explain why geography made Liverpool Britain’s premier nineteenth-century migration hub.",
       "discussion_ideas": [
         "Liverpool sits directly opposite Dublin on the Irish Sea with deep tidal access to the Atlantic Ocean, while the Bridgewater Canal and 1830 Liverpool & Manchester Railway linked its docks straight to northern England’s industrial heartland."
@@ -24962,7 +24962,7 @@
       "title": "Reference Map: Global Commonwealth, Wartime & European Migration to Modern Britain (c1900–present)",
       "caption": "Reference Map: Global Commonwealth links (Caribbean, India/Pakistan/Bangladesh, Kenya/Uganda) alongside wartime and post-2004 European flows into Britain.",
       "context": "By the 2021 Census, around one in six residents of England and Wales had been born outside the UK.",
-      "provenance": "The History Revision Hub Cartographic Studio (WGS84 / Natural Earth vectors).",
+      "provenance": "HistoryStep Cartographic Studio (WGS84 / Natural Earth vectors).",
       "hinge_question": "How does Reference Map E illustrate change in both origin countries and UK settlement destinations between 1948 and 2015?",
       "discussion_ideas": [
         "Between 1948 and the 1970s migration drew heavily on former colonies in the Caribbean, South Asia, and East Africa into London, Birmingham, Leicester, Bristol, and northern mill cities; after 2004 EU enlargement, Eastern European workers settled across rural East Anglian and Lincolnshire market towns too."
@@ -25238,7 +25238,7 @@
       "title": "Reference Map: Street-Level Historic Environment Plan of Notting Hill (W11 / W10, c1948–c1970)",
       "caption": "Reference Map: Street-level plan of Notting Hill (c1948–c1970) showing how housing slums, vibrant Caribbean hubs, fascist offices, and 1958–59 flashpoints sat within one square mile.",
       "context": "Notice how Princedale Road (White Defence League HQ), Ladbroke Road (Police Station), and Golborne/Southam Street all sit within walking distance.",
-      "provenance": "The History Revision Hub Cartographic Studio (WGS84 street plan plotting key 1948–70 Notting Hill sites).",
+      "provenance": "HistoryStep Cartographic Studio (WGS84 street plan plotting key 1948–70 Notting Hill sites).",
       "hinge_question": "Using Reference Map E, explain how street geography shaped the August–September 1958 Notting Hill Riots.",
       "discussion_ideas": [
         "Latimer Road and Bramley Road lay along the western boundary bordering predominantly white Shepherd’s Bush/Hammersmith, where Teddy Boy gangs entered W11—whereas Blenheim Crescent and All Saints Road lay at the dense residential core where Caribbean neighbours could rally rapidly to defend homes."

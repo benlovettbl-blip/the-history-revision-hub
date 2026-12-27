@@ -11744,7 +11744,7 @@ export default {
           "viewing_task": "How do the contrasting reactions of the figures around the table reveal mixed attitudes toward 18th-century scientific progress?",
           "model_answer": "While the boys stare in fascination and a man calmly times the vacuum experiment, the young girls recoil in distress, showing that Enlightenment science inspired both excitement and moral unease.",
           "publish_at": "2026-12-10T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ],
       "prologue": "Around 1500, cheap printed books and curious scholars began loosening the Church’s long grip on medical books. Yet questioning ancient Greek authors in London’s new scientific clubs still took decades to help ordinary sickbeds."
@@ -44199,7 +44199,7 @@ export default {
           "viewing_task": "What does Sargent’s contrast between the line of blindfolded casualties and the tiny background football match suggest about the Western Front?",
           "model_answer": "Placing an ordinary football game behind a line of mustard-gas casualties highlights how mass suffering had become a routine, almost unnoticed part of daily life behind the front lines.",
           "publish_at": "2026-12-13T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         },
         {
           "type": "youtube",

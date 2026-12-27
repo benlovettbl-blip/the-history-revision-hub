@@ -36,7 +36,7 @@ With sidebars and source boxes removed, page real estate is dedicated entirely t
 ## 3. Reprographic Architecture Models (Multiples of 4 Pages / A3 Saddle-Stitch)
 
 ### Model A: 8-Page Master Classroom Textbook (2 Folded A3 Sheets)
-- **Page 1: Master Front Cover** — Top Masthead (`THE HISTORY REVISION HUB • KEY STAGE 3 DISCIPLINARY CLASSROOM TEXTBOOK`), Date Pill, Main Title (`Cinzel` 900), Hero Artwork Plate (`80mm` height) with archival caption, Canonical Unit Narrative Synopsis (`src/unit_synopses.js` in `Playfair Display` italic), and clean Scheme of Learning Directory (zero technical jargon like `A3 Saddle-Stitch Reader`).
+- **Page 1: Master Front Cover** — Top Masthead (`HISTORYSTEP • KEY STAGE 3 DISCIPLINARY CLASSROOM TEXTBOOK`), Date Pill, Main Title (`Cinzel` 900), Hero Artwork Plate (`80mm` height) with archival caption, Canonical Unit Narrative Synopsis (`src/unit_synopses.js` in `Playfair Display` italic), and clean Scheme of Learning Directory (zero technical jargon like `A3 Saddle-Stitch Reader`).
 - **Page 2: Master Chronological Milestone Spine** — 12 decisive milestones & causal dominoes arranged along a vertical chronology spine with circular nodes, date boxes, and titles.
 - **Pages 3–7: Five Canonical Enquiries (1 Full Page per Enquiry)** — Running header, Enquiry banner (`ENQUIRY 0X`, title in `Cinzel`, `Key Enquiry Question` badge), 2-Column justified narrative prose (`[X.1]`–`[X.5]`).
 - **Page 8: Master Knowledge Retrieval Quiz Back Cover (25 Questions)** — 5 Enquiry Quiz Cards (5 questions each, Qs 1–25) in `9.5pt` Lora. Zero answers printed.

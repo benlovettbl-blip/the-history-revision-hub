@@ -214,9 +214,12 @@ async function runAudit() {
   const assetLinks = JSON.parse(fs.readFileSync(assetLinksPath, 'utf8'));
   check(
     Array.isArray(assetLinks) &&
-      assetLinks[0]?.relation?.includes('delegate_permission/common.handle_all_urls') &&
-      assetLinks[0]?.target?.package_name === 'uk.co.historyrevisionhub.app',
-    `assetlinks.json valid for package uk.co.historyrevisionhub.app`,
+      assetLinks.some(
+        (entry) =>
+          entry?.relation?.includes('delegate_permission/common.handle_all_urls') &&
+          entry?.target?.package_name === 'uk.co.historystep.app',
+      ),
+    `assetlinks.json valid for package uk.co.historystep.app`,
     `assetlinks.json invalid schema`,
   );
 

@@ -13,7 +13,7 @@ window.unitData = {
   "year_group": "Years 10–11",
   "exam_board": "AQA GCSE (9–1) History (8145/1B/B)",
   "specification_file": "aqa_8145_conflict_interwar.json",
-  "non_endorsement_notice": "AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by The History Revision Hub — not endorsed by AQA.",
+  "non_endorsement_notice": "AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by HistoryStep — not endorsed by AQA.",
   "desc": "From the Paris Peace Conference, Treaty of Versailles, and League of Nations to Locarno, Manchuria, Abyssinia, Rearmament, Anschluss, Munich Appeasement, the Nazi-Soviet Pact, and the outbreak of the Second World War.",
   "icon": "fa-globe-europe",
   "color": "#1e3a8a",
@@ -3471,7 +3471,7 @@ window.unitData = {
           "viewing_task": "What message was Sir William Orpen sending by painting the Big Three and German delegates so small at the bottom of the Hall of Mirrors?",
           "model_answer": "Dwarfing the politicians beneath Louis XIV’s grand mirrors expressed Orpen’s cynicism that self-important diplomats were far smaller than the vast sacrifice of ordinary soldiers in the First World War.",
           "publish_at": "2026-12-27T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ],
       "prologue": "By summer 1919, months of tense talks in Paris had produced a strict peace treaty for a beaten nation. Shut out of the bargaining, Berlin’s envoys had to sign at once or face fresh invasion.",

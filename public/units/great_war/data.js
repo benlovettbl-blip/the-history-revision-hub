@@ -1625,7 +1625,7 @@ export default {
           "viewing_task": "Why did Anton von Werner repaint Bismarck in a white uniform in 1885, and what does the Versailles setting reveal about Franco-German rivalry?",
           "model_answer": "Dressing Bismarck in white made him the visual architect of German unification rather than the Kaiser, while staging the proclamation inside Versailles deliberately humiliated France and fuelled revanchist tension before 1914.",
           "publish_at": "2026-12-31T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ],
       "workbook_recto": {
@@ -8540,7 +8540,7 @@ export default {
               "image": "/units/great_war/assets/july_crisis.svg",
               "src": "/units/great_war/assets/july_crisis.svg",
               "caption": "Analytical flowchart tracing the rapid domino collapse of European peace: from the Sarajevo assassination through the Blank Cheque, Austrian ultimatum, Russian mobilisation, and Schlieffen Plan to general European war.",
-              "citation": "Department of Curriculum Development, The History Revision Hub / Archival Reconstruction (2026).",
+              "citation": "Department of Curriculum Development, HistoryStep / Archival Reconstruction (2026).",
               "context": "Within thirty-seven days of the shots fired in Sarajevo, five of the world's greatest empires were at war. The July Crisis demonstrated how interlocking alliances, rigid military mobilisation timetables, and diplomatic miscalculations triggered a rapid, unstoppable chain reaction.",
               "question_badge": "Source Inference",
               "question": "How does this flowchart demonstrate the domino effect that transformed a regional Balkan crisis into a world war?",
@@ -9231,7 +9231,7 @@ export default {
           "image": "/units/great_war/assets/july_crisis.svg",
           "src": "/units/great_war/assets/july_crisis.svg",
           "caption": "Analytical flowchart tracing the rapid domino collapse of European peace: from the Sarajevo assassination through the Blank Cheque, Austrian ultimatum, Russian mobilisation, and Schlieffen Plan to general European war.",
-          "citation": "Department of Curriculum Development, The History Revision Hub / Archival Reconstruction (2026).",
+          "citation": "Department of Curriculum Development, HistoryStep / Archival Reconstruction (2026).",
           "context": "Within thirty-seven days of the shots fired in Sarajevo, five of the world's greatest empires were at war. The July Crisis demonstrated how interlocking alliances, rigid military mobilisation timetables, and diplomatic miscalculations triggered a rapid, unstoppable chain reaction.",
           "question_badge": "Source Inference",
           "question": "How does this flowchart demonstrate the domino effect that transformed a regional Balkan crisis into a world war?",
@@ -10756,7 +10756,7 @@ export default {
       "is_primary": false,
       "is_adapted": false,
       "book_title": "Outside Schiller’s Delicatessen: Chauffeur Lojka’s Wrong Turn in Sarajevo (28 June 1914)",
-      "author": "The History Revision Hub · Historical Story (28 June 1914)",
+      "author": "HistoryStep · Historical Story (28 June 1914)",
       "provenance_note": "Original true micro-history reconstructing the verified minute-by-minute events of 28 June 1914 in Sarajevo from Austro-Hungarian trial and police records.",
       "author_context": "By 1914, south-eastern Europe was nicknamed the \"Balkan Powder Keg\" as Slavic nationalism clashed with Austria-Hungary. On 28 June 1914 in Sarajevo, a failed bomb attack, a botched route change, and one wrong turn placed history’s deadliest spark at a teenager’s feet.",
       "cover_image": "/images/great_war/gw1_l5_b0_franz_ferdinand_sarajevo_car_1914.jpg",

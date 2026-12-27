@@ -14,7 +14,7 @@ export default {
   "year_group": "Years 10–11",
   "exam_board": "AQA GCSE (9–1) History (8145/1B/A)",
   "specification_file": "aqa_8145_conflict_ww1.json",
-  "non_endorsement_notice": "AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by The History Revision Hub — not endorsed by AQA.",
+  "non_endorsement_notice": "AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by HistoryStep — not endorsed by AQA.",
   "desc": "From the Alliance System, Dreadnought naval race, Moroccan & Balkan Crises, and Sarajevo to the Schlieffen Plan, trench warfare, Verdun, Somme, Passchendaele, Gallipoli, the War at Sea, US entry, Spring Offensive, Hundred Days, and the Armistice.",
   "icon": "fa-shield-alt",
   "color": "#7f1d1d",

@@ -201,7 +201,7 @@
         {
           "letter": "E",
           "title": "Source E: Reference Map — England, the 1525 Amicable Grant & Wolsey’s Europe",
-          "provenance": "The History Revision Hub Cartographic Studio, Era 1 GIS Atlas (Natural Earth 1:10m vectors, 1509–29).",
+          "provenance": "HistoryStep Cartographic Studio, Era 1 GIS Atlas (Natural Earth 1:10m vectors, 1509–29).",
           "summary": "Reference Map: England, Suffolk’s 1525 Amicable Grant resistance, and the European battlegrounds that drove Wolsey’s tax demands (Hub Cartographic IP / Natural Earth)."
         }
       ],
@@ -291,7 +291,7 @@
         {
           "letter": "A",
           "title": "Source A: Reference Map — England Between France & the Holy Roman Empire (1509–29)",
-          "provenance": "The History Revision Hub Cartographic Studio, Era 1 GIS Atlas (1509–29).",
+          "provenance": "HistoryStep Cartographic Studio, Era 1 GIS Atlas (1509–29).",
           "summary": "Reference Map: Tudor England’s strategic dilemma between Valois France and Emperor Charles V’s Habsburg territories (Hub Cartographic IP / Natural Earth)."
         },
         {
@@ -525,7 +525,7 @@
         {
           "letter": "B",
           "title": "Source B: Reference Map — Westminster, Dunstable, Canterbury & the Break with Rome",
-          "provenance": "The History Revision Hub Cartographic Studio, Era 2 GIS Atlas (1529–40).",
+          "provenance": "HistoryStep Cartographic Studio, Era 2 GIS Atlas (1529–40).",
           "summary": "Reference Map: Key power centres of Cromwell’s Reformation Parliament at Westminster, Cranmer’s Canterbury see, and state trials at the Tower (Hub Cartographic IP / Natural Earth)."
         },
         {
@@ -879,7 +879,7 @@
         {
           "letter": "D",
           "title": "Source D: Reference Map — The Duchy of Cleves, Calais, Rochester & Westminster (1539–40)",
-          "provenance": "The History Revision Hub Cartographic Studio, Era 2 GIS Atlas (1529–40).",
+          "provenance": "HistoryStep Cartographic Studio, Era 2 GIS Atlas (1529–40).",
           "summary": "Reference Map: Following the Break with Rome, Cromwell’s 1539–40 Duchy of Cleves alliance across the North Sea, English Calais, Rochester, and Tower Hill (Hub Cartographic IP / Natural Earth)."
         },
         {
@@ -1316,7 +1316,7 @@
         {
           "letter": "A",
           "title": "Source A: Reference Map — Dissolved Monasteries & the 1536 Lincolnshire & Yorkshire Uprisings",
-          "provenance": "The History Revision Hub Cartographic Studio, Era 3 GIS Atlas (1535–40).",
+          "provenance": "HistoryStep Cartographic Studio, Era 3 GIS Atlas (1535–40).",
           "summary": "Reference Map: Geographic spread of the October–December 1536 Lincolnshire and Yorkshire uprisings, Doncaster parley line, and major dissolved monasteries (Hub Cartographic IP / Natural Earth)."
         },
         {

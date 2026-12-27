@@ -13,7 +13,7 @@ window.unitData = {
   "year_group": "Years 10–11",
   "exam_board": "AQA GCSE (9–1) History (8145/1A/D)",
   "specification_file": "aqa_8145_america_opportunity.json",
-  "non_endorsement_notice": "AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by The History Revision Hub — not endorsed by AQA.",
+  "non_endorsement_notice": "AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by HistoryStep — not endorsed by AQA.",
   "desc": "Boom, Bust, and Civil Rights: How far did opportunity and equality expand in America (1920–1973)?",
   "icon": "fa-landmark",
   "color": "#1e3a8a",

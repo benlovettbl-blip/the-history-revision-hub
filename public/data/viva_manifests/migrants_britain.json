@@ -197,7 +197,7 @@
           "letter": "D",
           "title": "Source D: Reference Map — Medieval & Early Modern Migration Routes (c800–c1700)",
           "provenance": "Cartographic Reference Map compiled from Natural Earth 1:10m vectors mapping medieval and early modern migration…",
-          "summary": "Reference Map: Scandinavian Danelaw, Norman and Rouen links, Lincoln, Norwich, and London’s Steelyard (The History Revision Hub / Natural Earth Public Domain)."
+          "summary": "Reference Map: Scandinavian Danelaw, Norman and Rouen links, Lincoln, Norwich, and London’s Steelyard (HistoryStep / Natural Earth Public Domain)."
         },
         {
           "letter": "E",
@@ -294,7 +294,7 @@
           "letter": "A",
           "title": "Source A: Reference Map — Medieval Settlement Zones & Urban Centres",
           "provenance": "Cartographic Reference Map showing medieval Scandinavian Danelaw boundaries alongside urban Jewish, Flemish, Lombard,…",
-          "summary": "Reference Map: The Danelaw, York, Lincoln, Norwich, and London’s Steelyard (The History Revision Hub / Natural Earth Public Domain)."
+          "summary": "Reference Map: The Danelaw, York, Lincoln, Norwich, and London’s Steelyard (HistoryStep / Natural Earth Public Domain)."
         },
         {
           "letter": "B",
@@ -983,7 +983,7 @@
         {
           "letter": "A",
           "title": "Reference Map: Industrial Britain, Imperial Shipping Lanes & Migrant Settlement Hubs (c1700–c1900)",
-          "provenance": "The History Revision Hub Cartographic Studio (WGS84 / Natural Earth vectors mapped to 1851–1901 Census & Port Records).",
+          "provenance": "HistoryStep Cartographic Studio (WGS84 / Natural Earth vectors mapped to 1851–1901 Census & Port Records).",
           "summary": "Reference Map: Major migrant entry ports, northern industrial mill cities, and maritime dockland settlements (c1700–c1900)."
         },
         {
@@ -1231,7 +1231,7 @@
         {
           "letter": "D",
           "title": "Reference Map: Liverpool’s Irish Sea, Atlantic & Imperial Maritime Network (c1700–c1900)",
-          "provenance": "The History Revision Hub Cartographic Studio (WGS84 / Natural Earth vectors).",
+          "provenance": "HistoryStep Cartographic Studio (WGS84 / Natural Earth vectors).",
           "summary": "Reference Map: Liverpool’s geographical position facing Dublin and the Atlantic Ocean while linked inland by canal and rail to Manchester and Yorkshire."
         },
         {
@@ -1466,7 +1466,7 @@
         {
           "letter": "E",
           "title": "Reference Map: Global Commonwealth, Wartime & European Migration to Modern Britain (c1900–present)",
-          "provenance": "The History Revision Hub Cartographic Studio (WGS84 / Natural Earth vectors).",
+          "provenance": "HistoryStep Cartographic Studio (WGS84 / Natural Earth vectors).",
           "summary": "Reference Map: Global Commonwealth links (Caribbean, India/Pakistan/Bangladesh, Kenya/Uganda) alongside wartime and post-2004 European flows into Britain."
         }
       ],
@@ -2165,7 +2165,7 @@
         {
           "letter": "E",
           "title": "Reference Map: Street-Level Historic Environment Plan of Notting Hill (W11 / W10, c1948–c1970)",
-          "provenance": "The History Revision Hub Cartographic Studio (WGS84 street plan plotting key 1948–70 Notting Hill sites).",
+          "provenance": "HistoryStep Cartographic Studio (WGS84 street plan plotting key 1948–70 Notting Hill sites).",
           "summary": "Reference Map: Street-level plan of Notting Hill (c1948–c1970) showing how housing slums, vibrant Caribbean hubs, fascist offices, and 1958–59 flashpoints sat within one square mile."
         }
       ],

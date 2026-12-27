@@ -1,9 +1,9 @@
 ---
 name: Historical Chronicle Engine
-description: Official evidence-grounded pedagogical, epistemic-boundary, UK statutory impartiality, Hybrid Archive, GCSE Paper 2 transfer, and BDA (2023) accessibility standard for Interactive Dual-Perspective Historical Graphic Novels and Narrative Chronicles on The History Revision Hub.
+description: Official evidence-grounded pedagogical, epistemic-boundary, UK statutory impartiality, Hybrid Archive, GCSE Paper 2 transfer, and BDA (2023) accessibility standard for Interactive Dual-Perspective Historical Graphic Novels and Narrative Chronicles on HistoryStep.
 ---
 
-# The History Revision Hub — Official Historical Chronicle Engine (`SKILL.md` v1 Gold Standard)
+# HistoryStep — Official Historical Chronicle Engine (`SKILL.md` v1 Gold Standard)
 
 Use this standard whenever authoring, upgrading, or auditing any **Interactive Dual-Perspective Historical Graphic Novel / Narrative Chronicle** (such as `src/arcade/games/cme_courtyard/*` and any future episodic historical graphic-novel chronicles). **Do NOT apply escape-room mechanics** (`escape-room-engine/SKILL.md` timers, padlocks, hidden-object pixel-hunts, or XP/badges) to this genre.
 

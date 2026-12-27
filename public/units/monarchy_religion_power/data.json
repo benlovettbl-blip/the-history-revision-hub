@@ -2012,7 +2012,7 @@
           "viewing_task": "How does Cranach use Luther’s clothing, hair, and plain turquoise background to communicate Protestant ideas in 1529?",
           "model_answer": "Replacing monastic robes and papal gold with a black university doctor’s gown and full hair rejects Catholic hierarchy, while the flat turquoise backdrop let Cranach’s workshop mass-produce recognisable portraits fast.",
           "publish_at": "2027-02-14T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         },
         {
           "id": "hub_gallery_holbein_ambassadors",
@@ -2025,7 +2025,7 @@
           "teacher_guidance": "Two-voice Hub Original painting tour of Hans Holbein the Younger’s The Ambassadors (1533), unpacking the snapped lute string, half-hidden crucifix, and anamorphic skull during Henry VIII’s Break with Rome.",
           "viewing_task": "Identify two hidden objects in Holbein’s portrait and explain how each reflects the religious tension of 1533 Tudor England.",
           "model_answer": "The snapped lute string symbolises discord between Catholics and Protestants, while the half-hidden silver crucifix behind the curtain hints at the fragile place of the old faith as Henry VIII broke with Rome.",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ],
       "disciplinary_focus": "causation",
@@ -5626,7 +5626,7 @@
           "viewing_task": "Why must historians check the 1796 signature before using Loutherbourg’s canvas as evidence for the 1588 Battle of Gravelines?",
           "model_answer": "Painted 208 years later during the French Revolutionary Wars, Loutherbourg’s theatrical lighting dramatises Drake’s Calais fireships and sunlit English warships to boost Georgian morale against a new invasion threat.",
           "publish_at": "2027-02-28T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         },
         {
           "id": "hub_gallery_armada_portrait",
@@ -5640,7 +5640,7 @@
           "viewing_task": "Explain how the artist uses the two background windows and the globe to turn the defeat of the Spanish Armada into royal propaganda.",
           "model_answer": "The sunlit left window shows calm English victory while the stormy right window shows Spanish ships wrecked by gales, portraying God’s favour as Elizabeth’s hand rests on the Americas to claim global imperial power.",
           "publish_at": "2026-12-06T18:00:00Z",
-          "channel": "The History Revision Hub",
+          "channel": "HistoryStep",
           "block_index": 5,
           "moment": "After Block 5"
         }
@@ -7442,7 +7442,7 @@
           "viewing_task": "Why did the 1649 engraver depict two separate moments of Charles I’s execution in a single scene?",
           "model_answer": "Packing both the strike at the block and the raising of the severed head into one image dramatised the shock of regicide for European readers who struggled to believe a reigning monarch had been put on trial and executed.",
           "publish_at": "2026-12-20T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ],
       "disciplinary_focus": "interpretations",
@@ -9184,7 +9184,7 @@
           "viewing_task": "Why is the royal crown held back on a cushion in the foreground, and what conditions did William and Mary have to accept?",
           "model_answer": "Holding back the crown symbolises that monarchy was now conditional on Parliament’s terms: no monarch could suspend laws, raise taxes, or maintain an army without Parliamentary consent.",
           "publish_at": "2027-01-17T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ],
       "disciplinary_focus": "evidence",
@@ -9472,7 +9472,7 @@
       "is_primary": false,
       "is_adapted": false,
       "book_title": "Smuggled Bibles & Stripped Abbeys: Tyndale, Cromwell, and the Pilgrimage of Grace",
-      "author": "The History Revision Hub · Grounded in Tudor State Papers & Foxe’s Acts (1526–1536)",
+      "author": "HistoryStep · Grounded in Tudor State Papers & Foxe’s Acts (1526–1536)",
       "provenance_note": "Original narrative micro-history grounded in William Tyndale’s 1526 Antwerp printing records, Tudor State Papers (TNA SP 1), and Robert Aske’s 1536 Pilgrimage of Grace testimony.",
       "author_context": "Between 1526 and 1540, England’s religious world was turned upside down. Exiled scholar William Tyndale smuggled forbidden English New Testaments across the Channel, King Henry VIII broke with Rome to secure his divorce and royal supremacy, and Chief Minister Thomas Cromwell dissolved over 800 monasteries—sparking Yorkshire lawyer Robert Aske’s 30,000-strong Pilgrimage of Grace.",
       "cover_image": "/images/thomas_cromwell.jpg",
@@ -9575,7 +9575,7 @@
       "is_primary": false,
       "is_adapted": false,
       "book_title": "Windows into Men’s Souls: Elizabeth I’s Middle Way & Hidden Priest-Holes",
-      "author": "The History Revision Hub · Grounded in Francis Bacon (1592) & John Gerard’s Autobiography",
+      "author": "HistoryStep · Grounded in Francis Bacon (1592) & John Gerard’s Autobiography",
       "provenance_note": "Original narrative micro-history grounded in the 1559 Acts of Supremacy and Uniformity, Sir Francis Bacon’s 1592 commentary, and Jesuit accounts of carpenter Nicholas Owen.",
       "author_context": "Inheriting a bitterly divided kingdom in November 1558 after Mary I’s Catholic burnings, twenty-five-year-old Elizabeth I crafted a Protestant 'Middle Way' (Via Media) demanding outward Sunday attendance rather than inquisitions. Yet after Pope Pius V excommunicated her in 1570, England’s religious truce gave way to Puritan criticism and secret Catholic priest-holes.",
       "cover_image": "/images/elizabeth_procession_1601.jpg",

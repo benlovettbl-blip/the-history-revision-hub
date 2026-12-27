@@ -5,9 +5,10 @@
     ],
     "target": {
       "namespace": "android_app",
-      "package_name": "uk.co.historyrevisionhub.app",
+      "package_name": "uk.co.historystep.app",
       "sha256_cert_fingerprints": [
-        "CD:25:12:89:7A:44:85:22:9B:FC:3C:77:D2:6E:0B:5A:1E:11:81:21:3F:70:61:17:BD:B4:7D:27:39:EE:D1:6C"
+        "26:9D:6E:D2:AA:94:D7:59:D2:58:39:A0:F7:FF:25:10:54:91:9E:B8:03:CD:96:8D:4A:CB:11:62:03:91:65:0F",
+        "AE:79:43:A3:46:68:00:51:8E:72:23:27:69:0C:62:AE:44:08:D1:43:F0:07:C5:55:3D:2F:56:07:E3:1F:DF:B4"
       ]
     }
   }

@@ -3,7 +3,7 @@
 ## Departmental Curriculum Rationale & Disciplinary Blueprint
 **Level:** Key Stage 3 (Year 7)  
 **Time Allocation:** Term 1 & 2 (8 Core Double-Page Enquiries + Synoptic Capstone Synthesis)  
-**Publisher Imprint:** The History Revision Hub • Student Curriculum Edition  
+**Publisher Imprint:** HistoryStep • Student Curriculum Edition  
 **Department Branding:** The History Department (Commercial School-Neutral Standard)  
 
 ---
@@ -176,7 +176,7 @@ To ensure balanced classroom parity between top-down political state actors and 
 ---
 
 ## Pedagogical Priming & Quality Gates
-1. **Strict School Anonymity:** 0 instances of prohibited school identifiers; use "The History Revision Hub • Student Curriculum Edition" or "The History Department".
+1. **Strict School Anonymity:** 0 instances of prohibited school identifiers; use "HistoryStep • Student Curriculum Edition" or "The History Department".
 2. **Pedagogical Recall Isolation:** All 5 Do Now questions on every verso page strictly test recall from *prior* lessons or prior Key Stage 2/3 knowledge, never from the current lesson.
 3. **Dynamic Ruled Lines:** All extended writing pages enforce client-side `data-auto-lines="true"` measurement in Puppeteer to guarantee 0px overflow and zero underflow dead space.
 4. **Authentic Primary Evidence:** 100% authentic archival records and primary paintings/frescoes; zero AI imagery.

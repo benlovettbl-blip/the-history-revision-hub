@@ -53,7 +53,7 @@ export const KS2_STONE_AGE_MILESTONES = [
     title: 'Rising Seas Drown Doggerland — Britain Becomes an Island!',
     image: '/units/ks2_stone_to_iron_age/assets/prehistoric_britain_doggerland_map_ks2.png',
     imageCaption: 'Map showing the sunken land bridge of Doggerland beneath today’s North Sea alongside key prehistoric sites.',
-    provenance: 'The History Revision Hub Cartography Studio (Natural Earth 50m)',
+    provenance: 'HistoryStep Cartography Studio (Natural Earth 50m)',
     refTextbook: 'p. 3 • Lesson 1',
     textbookUrl: '/units/ks2_stone_to_iron_age/textbook.html#page-3',
     worksheetUrl: '/units/ks2_stone_to_iron_age/worksheets/lesson_01_ice_age_doggerland_worksheet.html',

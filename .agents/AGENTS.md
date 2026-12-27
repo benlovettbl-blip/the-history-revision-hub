@@ -1,4 +1,4 @@
-# The History Revision Hub — Master Workspace Rules (`AGENTS.md`)
+# HistoryStep — Master Workspace Rules (`AGENTS.md`)
 
 > Keep `< 20 KB` so 100% loads every turn; runbooks live in `.agents/skills/*/SKILL.md`.
 

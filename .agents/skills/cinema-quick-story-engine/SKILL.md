@@ -1,6 +1,6 @@
 ---
 name: Cinema Quick Story Engine
-description: Canonical publishing, 10-beat pacing, BBC Radio 4 narration, lesson-orienting b0 openers, commercial zero-portrait provenance, top-level 60s Quick Check, and multi-beat visual verification standard for authoring or upgrading Cinema Quick Stories across all GCSE and KS3 units on The History Revision Hub.
+description: Canonical publishing, 10-beat pacing, BBC Radio 4 narration, lesson-orienting b0 openers, commercial zero-portrait provenance, top-level 60s Quick Check, and multi-beat visual verification standard for authoring or upgrading Cinema Quick Stories across all GCSE and KS3 units on HistoryStep.
 ---
 
 # Cinema Quick Story Engine (`SKILL.md`)

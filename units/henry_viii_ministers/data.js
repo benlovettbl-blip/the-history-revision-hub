@@ -2153,8 +2153,8 @@ window.unitData = {
           "letter": "D",
           "title": "Source D: Reference Map — England, the 1525 Amicable Grant & Wolsey’s Europe",
           "type": "visual",
-          "provenance": "The History Revision Hub Cartographic Studio, Era 1 GIS Atlas (Natural Earth 1:10m vectors, 1509–29).",
-          "citation": "The History Revision Hub Cartographic Studio, Era 1 GIS Atlas (Natural Earth 1:10m vectors, 1509–29).",
+          "provenance": "HistoryStep Cartographic Studio, Era 1 GIS Atlas (Natural Earth 1:10m vectors, 1509–29).",
+          "citation": "HistoryStep Cartographic Studio, Era 1 GIS Atlas (Natural Earth 1:10m vectors, 1509–29).",
           "question_badge": "Cross-Referencing",
           "question_type": "Cross-Referencing",
           "question": "How does Source D illustrate the direct link between European events at Pavia and domestic unrest in Suffolk in 1525?",
@@ -3446,8 +3446,8 @@ window.unitData = {
           "letter": "A",
           "title": "Source A: Reference Map — England Between France & the Holy Roman Empire (1509–29)",
           "type": "visual",
-          "provenance": "The History Revision Hub Cartographic Studio, Era 1 GIS Atlas (1509–29).",
-          "citation": "The History Revision Hub Cartographic Studio, Era 1 GIS Atlas (1509–29).",
+          "provenance": "HistoryStep Cartographic Studio, Era 1 GIS Atlas (1509–29).",
+          "citation": "HistoryStep Cartographic Studio, Era 1 GIS Atlas (1509–29).",
           "question_badge": "Geographic Analysis",
           "question_type": "Geographic Analysis",
           "question": "What strategic reality shown on Source A explains why England struggled to dictate events in the 1520s?",
@@ -6493,8 +6493,8 @@ window.unitData = {
           "letter": "C",
           "title": "Source C: Reference Map — Westminster, Dunstable, Canterbury & the Break with Rome",
           "type": "visual",
-          "provenance": "The History Revision Hub Cartographic Studio, Era 2 GIS Atlas (1529–40).",
-          "citation": "The History Revision Hub Cartographic Studio, Era 2 GIS Atlas (1529–40).",
+          "provenance": "HistoryStep Cartographic Studio, Era 2 GIS Atlas (1529–40).",
+          "citation": "HistoryStep Cartographic Studio, Era 2 GIS Atlas (1529–40).",
           "question_badge": "Geographic Context",
           "question_type": "Geographic Context",
           "question": "Why did Archbishop Cranmer hold the May 1533 annulment court quietly at Dunstable Priory rather than in central London (Pin 1 on Source C)?",
@@ -8842,7 +8842,7 @@ window.unitData = {
           "viewing_task": "Why did Henry VIII’s workshop paint the long-dead Jane Seymour beside him in 1545 instead of his living wife Catherine Parr?",
           "model_answer": "Jane Seymour was the mother of Henry’s only legitimate son, Prince Edward, so placing her at the centre reinforced Edward’s undisputed right to inherit the Tudor throne.",
           "publish_at": "2027-01-28T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ],
       "prologue": "By early 1536, England stood free of papal control, yet the Tudor throne still lacked a living son. At a tense court packed with circling rivals, cooling royal favour placed the proud queen in deadly peril.",
@@ -10545,8 +10545,8 @@ window.unitData = {
           "letter": "A",
           "title": "Source A: Reference Map — The Duchy of Cleves, Calais, Rochester & Westminster (1539–40)",
           "type": "visual",
-          "provenance": "The History Revision Hub Cartographic Studio, Era 2 GIS Atlas (1529–40).",
-          "citation": "The History Revision Hub Cartographic Studio, Era 2 GIS Atlas (1529–40).",
+          "provenance": "HistoryStep Cartographic Studio, Era 2 GIS Atlas (1529–40).",
+          "citation": "HistoryStep Cartographic Studio, Era 2 GIS Atlas (1529–40).",
           "question_badge": "Strategic Analysis",
           "question_type": "Strategic Analysis",
           "question": "Using Source A, explain why both Cleves (Pin 4) and English Calais mattered in Cromwell’s 1540 downfall.",
@@ -13206,7 +13206,7 @@ window.unitData = {
           "viewing_task": "How does Cranach use Luther’s clothing, hair, and plain turquoise background to communicate Protestant ideas in 1529?",
           "model_answer": "Replacing monastic robes and papal gold with a black university doctor’s gown and full hair rejects Catholic hierarchy, while the flat turquoise backdrop let Cranach’s workshop mass-produce recognisable portraits fast.",
           "publish_at": "2027-02-14T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         },
         {
           "id": "hub_gallery_holbein_ambassadors",
@@ -13219,7 +13219,7 @@ window.unitData = {
           "teacher_guidance": "Two-voice Hub Original painting tour of Hans Holbein the Younger’s The Ambassadors (1533), unpacking the snapped lute string, half-hidden crucifix, and anamorphic skull during Henry VIII’s Break with Rome.",
           "viewing_task": "Identify two hidden objects in Holbein’s portrait and explain how each reflects the religious tension of 1533 Tudor England.",
           "model_answer": "The snapped lute string symbolises discord between Catholics and Protestants, while the half-hidden silver crucifix behind the curtain hints at the fragile place of the old faith as Henry VIII broke with Rome.",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ],
       "prologue": "Across England in 1521, parish altars, shrines, and Latin prayers bound every subject firmly to the Pope. Yet within a dozen years, a pious king would break that ancient bond while keeping the heart of his old faith.",
@@ -14591,7 +14591,7 @@ window.unitData = {
           "viewing_task": "How does Cranach use Luther’s clothing, hair, and plain turquoise background to communicate Protestant ideas in 1529?",
           "model_answer": "Replacing monastic robes and papal gold with a black university doctor’s gown and full hair rejects Catholic hierarchy, while the flat turquoise backdrop let Cranach’s workshop mass-produce recognisable portraits fast.",
           "publish_at": "2027-02-14T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ],
       "prologue": "By 1534, strict laws and sworn oaths ordered every subject to accept the king as head of the Church. Most people obeyed in fear, yet stubborn voices of conscience and clashes over English worship soon tested royal power.",
@@ -16392,8 +16392,8 @@ window.unitData = {
           "letter": "D",
           "title": "Source D: Reference Map — Dissolved Monasteries & the 1536 Lincolnshire & Yorkshire Uprisings",
           "type": "visual",
-          "provenance": "The History Revision Hub Cartographic Studio, Era 3 GIS Atlas (1535–40).",
-          "citation": "The History Revision Hub Cartographic Studio, Era 3 GIS Atlas (1535–40).",
+          "provenance": "HistoryStep Cartographic Studio, Era 3 GIS Atlas (1535–40).",
+          "citation": "HistoryStep Cartographic Studio, Era 3 GIS Atlas (1535–40).",
           "question_badge": "Strategic Geography",
           "question_type": "Strategic Geography",
           "question": "Using Source D, explain why Robert Aske halting at Doncaster on the River Don (Pin 3) rather than marching south toward London was a fatal strategic mistake.",

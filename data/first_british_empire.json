@@ -2372,7 +2372,7 @@
           "viewing_task": "How does Benjamin West’s 1795 painting disguise the true power balance behind the 1765 Grant of the Diwani in Bengal?",
           "model_answer": "By staging the handover inside an imaginary grand Mughal palace rather than Clive’s military tent, West made the East India Company’s forced tax takeover look like a peaceful, voluntary gift.",
           "publish_at": "2027-01-07T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ]
     },
@@ -4385,7 +4385,7 @@
           "viewing_task": "Why was a plain technical diagram of the Brookes more persuasive to British MPs and the public than a dramatic painting?",
           "model_answer": "Its exact Royal Navy measurements — showing 16 inches per adult man and revealing 609 people had been crammed aboard before the 1788 cap of 454 — stripped away slave-traders’ excuses with undeniable proof.",
           "publish_at": "2027-01-31T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ]
     },
@@ -8357,7 +8357,7 @@
           "viewing_task": "Identify two deliberate inaccuracies in Paul Revere’s 1770 print and explain how each served Patriot propaganda against British rule.",
           "model_answer": "Revere turned a chaotic snowball-and-club riot into an orderly British firing squad under a fake \"Butcher’s Hall\" sign to inflame colonial outrage and unite the Thirteen Colonies against Westminster.",
           "publish_at": "2027-01-03T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ]
     },
@@ -10257,7 +10257,7 @@
           "viewing_task": "Identify two historical myths exposed in Trumbull’s 1819 painting and explain whose voices are missing from the room.",
           "model_answer": "The painting shows the 28 June draft handover rather than a single 4 July signing and invents captured British flags on the wall, while excluding women, Indigenous nations, and enslaved African Americans.",
           "publish_at": "2027-02-07T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ],
       "disciplinary_focus": "similarity_difference"
@@ -11723,7 +11723,7 @@
           "viewing_task": "Why was a plain technical diagram of the Brookes more persuasive to British MPs and the public than a dramatic painting?",
           "model_answer": "Its exact Royal Navy measurements — showing 16 inches per adult man and revealing 609 people had been crammed aboard before the 1788 cap of 454 — stripped away slave-traders’ excuses with undeniable proof.",
           "publish_at": "2027-01-31T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ]
     },
@@ -13550,7 +13550,7 @@
       "is_primary": false,
       "is_adapted": false,
       "book_title": "The Velvet Coach & The Red Silk Tent: Sir Thomas Roe (1616) and Clive’s Diwani (1765)",
-      "author": "The History Revision Hub · Grounded in Sir Thomas Roe’s Journal (BL Add MS 6115) & Clive’s 1765 Dispatches",
+      "author": "HistoryStep · Grounded in Sir Thomas Roe’s Journal (BL Add MS 6115) & Clive’s 1765 Dispatches",
       "provenance_note": "Original narrative micro-history grounded in Ambassador Sir Thomas Roe’s 1616 Ajmer court journal and Robert Clive’s August–September 1765 Allahabad Treaty records.",
       "author_context": "When English ships first reached India after 1600, the Mughal Empire produced roughly a quarter of the world’s goods and dwarfed Stuart England in wealth. Tracing the arc from Sir Thomas Roe’s humble gift at Emperor Jahangir’s court in 1616 to Robert Clive’s seizure of Bengal’s taxes in 1765 reveals how a London trading company turned itself into a territorial empire.",
       "cover_image": "/images/upgraded/ks3-early/fbe_l1_b1_sir_thomas_roe_mierevelt.jpg",
@@ -13756,7 +13756,7 @@
       "is_primary": false,
       "is_adapted": false,
       "book_title": "Sound of the Abeng: Queen Nanny, Mountain Camouflage & The 1739 Maroon Peace Treaty",
-      "author": "The History Revision Hub · Grounded in Colonial Office CO 137/23 & Bryan Edwards (1796)",
+      "author": "HistoryStep · Grounded in Colonial Office CO 137/23 & Bryan Edwards (1796)",
       "provenance_note": "Original narrative micro-history grounded in the 1739–1740 Jamaican Maroon Peace Treaties (TNA CO 137/23), Bryan Edwards’s 1796 military account, and Windward Maroon heritage records.",
       "author_context": "Enslaved Africans in Jamaica never accepted sugar-plantation bondage passively. Escaping into the razor-sharp limestone Cockpits and mist-covered Blue Mountains, Windward leader Queen Nanny and Leeward commander Captain Cudjoe waged such brilliant guerrilla warfare between 1728 and 1739 that the British Empire had to beg for peace.",
       "cover_image": "/images/ks3_fbe/fbe_gr2_jamaica_map_seller_1672.jpg",

@@ -1,9 +1,9 @@
 ---
 name: History Escape Room Engine
-description: Official v4 evidence-grounded pedagogical, ethical, accessibility, audio, visual-source puzzle, self-debrief, and branding standard for all History Escape Rooms across KS2, KS3, and GCSE on The History Revision Hub.
+description: Official v4 evidence-grounded pedagogical, ethical, accessibility, audio, visual-source puzzle, self-debrief, and branding standard for all History Escape Rooms across KS2, KS3, and GCSE on HistoryStep.
 ---
 
-# The History Revision Hub — Official History Escape Room Engine (`SKILL.md` v4 Gold Standard)
+# HistoryStep — Official History Escape Room Engine (`SKILL.md` v4 Gold Standard)
 
 Use this standard whenever authoring, upgrading, or auditing any **History Escape Room** or **Showcase Simulation** (`src/interactive_labs/*_escape.js`, `domesday_stubitone.js`, `ww2_homefront.js`, `elizabeth_mary_escape.js`, `american_west_gold_rush.js`, `ks2_*_lab.js`, and all future unit Escape Rooms).
 
@@ -92,7 +92,7 @@ Any escape room shared across Key Stages (such as `elizabeth_mary_escape.js` mou
    - **Hide Timer / Extra Time:** Removes clock pressure cleanly.
 2. **Live Selectable HTML Sources + Read Aloud + Glossary:** Never trap primary-source text inside parchment PNG/JPEG images. Render every primary source as live HTML paired with `renderSourceReadAloudButtonHTML` (`speakEscapeSourceText` with Studio MP3 or `en-GB` `speechSynthesis` fallback) and `renderGlossaryTermHTML` inline tap/hover definitions for archaic/Tier-3 terms.
 3. **Unified Hub Branding & Clean `100vh` Cover (`escape_room_brand.js` / `.css`):**
-   - Import and render `renderEscapeBrandBarHTML({ eraTag, locksCracked, totalLocks, extraBadge, timerHTML, a11yControlsHTML })` and `renderEscapeCoverSealHTML('THE HISTORY REVISION HUB • OFFICIAL ESCAPE ROOM')`.
+   - Import and render `renderEscapeBrandBarHTML({ eraTag, locksCracked, totalLocks, extraBadge, timerHTML, a11yControlsHTML })` and `renderEscapeCoverSealHTML('HISTORYSTEP • OFFICIAL ESCAPE ROOM')`.
    - Keep covers inside one `100vh` viewport: ONE museum-grade archival plate (`object-fit: contain`), crisp title + 2-sentence plain-English hook, two CTAs (`WATCH VOICED CINEMATIC OPENING` + `Skip Opening Credits → Act 1`), and bottom Escape Trail Strip.
    - **100% Institutional Neutrality:** Zero school names or legacy domains (`node scripts/verify_sanitization.cjs` = 0).
 4. **Full-Bleed Voiced Archive Cinema (`renderAtmosphericCinemaHTML` + `createEscapeCinemaVoicePlayer`):** Support voiced 2–4 scene openings and 2–3 scene historical endings before launching the Automated Self-Debrief; call `stopAllEscapeCinemaVoices()` / `stopEscapeReadAloud()` cleanly on exit.

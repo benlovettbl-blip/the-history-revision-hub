@@ -187,5 +187,5 @@
 
   <!-- Reprographic Bottom Footer -->
   <line x1="40" y1="1120" x2="810" y2="1120" stroke="#cbd5e1" stroke-width="0.8"/>
-  <text x="425" y="1142" font-family="'Inter', sans-serif" font-size="10" font-weight="bold" fill="#64748b" text-anchor="middle" letter-spacing="1">THE HISTORY REVISION HUB • GCSE HISTORICAL EVIDENCE ARCHIVE • KS4 CONFLICT IN THE MIDDLE EAST</text>
+  <text x="425" y="1142" font-family="'Inter', sans-serif" font-size="10" font-weight="bold" fill="#64748b" text-anchor="middle" letter-spacing="1">HISTORYSTEP • GCSE HISTORICAL EVIDENCE ARCHIVE • KS4 CONFLICT IN THE MIDDLE EAST</text>
 </svg>

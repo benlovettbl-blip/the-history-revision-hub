@@ -2409,7 +2409,7 @@ export default {
           "viewing_task": "Why was lifting his helmet a turning point at the Battle of Hastings, and why did Bishop Odo ensure this moment was stitched into the tapestry?",
           "model_answer": "Lifting his helmet proved to panicking Norman troops that William was still alive and rallied their counter-attack; Odo included it to glorify William’s leadership and his own role beside the Duke.",
           "publish_at": "2026-12-17T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ],
       "disciplinary_focus": "causation",
@@ -7876,7 +7876,7 @@ export default {
           "viewing_task": "What physical clues on the 1215 parchment show that Magna Carta was drafted in haste, and who did its \"free man\" clause originally protect?",
           "model_answer": "The cramped, gapless Latin text and a forgotten clause squeezed beneath the bottom margin reveal a rushed emergency deal, originally written to protect rebel barons rather than unfree English villeins.",
           "publish_at": "2027-01-14T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ],
       "disciplinary_focus": "interpretations",
@@ -10062,7 +10062,7 @@ export default {
       "is_primary": false,
       "is_adapted": false,
       "book_title": "Lifting the Iron Helmet: Duke William & the Feigned Retreat at Hastings",
-      "author": "The History Revision Hub (Grounded in the Bayeux Tapestry & William of Poitiers)",
+      "author": "HistoryStep (Grounded in the Bayeux Tapestry & William of Poitiers)",
       "provenance_note": "True historical micro-story reconstructed from Scenes 52–55 of the Bayeux Tapestry and Norman chaplain William of Poitiers’s c. 1071 chronicle.",
       "author_context": "On Saturday 14 October 1066, King Harold Godwinson’s tired Anglo-Saxon army locked shields atop steep Senlac Hill near Hastings. For hours Duke William’s Norman charges bounced off the English shield-wall—until a moment of battlefield panic inspired a deadly cavalry trap.",
       "cover_image": "/images/ks3_med7/med7_l1_b3_bayeux_norman_cavalry_shield_wall.jpg",
@@ -10165,7 +10165,7 @@ export default {
       "is_primary": false,
       "is_adapted": false,
       "book_title": "\"Not One Ox, Nor One Pig Left Out!\": King William’s Great Domesday Survey",
-      "author": "The History Revision Hub (Grounded in the Anglo-Saxon Chronicle 1085 & Domesday Book)",
+      "author": "HistoryStep (Grounded in the Anglo-Saxon Chronicle 1085 & Domesday Book)",
       "provenance_note": "True historical micro-story combining the 1085 Peterborough Anglo-Saxon Chronicle entry with the 1086 Domesday Book returns.",
       "author_context": "After crushing rebellions with timber castles and the brutal Harrying of the North (1069–1070), King William spent Christmas 1085 at Gloucester ordering a giant survey of England. Within months, royal commissioners counted every manor, watermill, plough, and pig across the realm.",
       "cover_image": "/images/ks3_med7/med7_l2_b3_domesday_chest_national_archives.jpg",
@@ -10371,7 +10371,7 @@ export default {
       "is_primary": false,
       "is_adapted": false,
       "book_title": "Cornered in the Water-Meadow: King John & Magna Carta at Runnymede",
-      "author": "The History Revision Hub (Grounded in Roger of Wendover & Magna Carta 1215)",
+      "author": "HistoryStep (Grounded in Roger of Wendover & Magna Carta 1215)",
       "provenance_note": "True historical micro-story combining St Albans chronicler Roger of Wendover’s account with Clause 39 of the 1215 Great Charter.",
       "author_context": "After losing Normandy to France, quarrelling with the Pope, and demanding heavy scutage taxes eleven times, King John lost London to rebel barons in May 1215. Cornered beside the Thames at Runnymede on 15 June 1215, John had to authorise the Great Seal on Magna Carta.",
       "cover_image": "/images/ks3_med7/med7_l4_b3_king_john_magna_carta_runnymede_1215.jpg",

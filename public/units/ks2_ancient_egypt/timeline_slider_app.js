@@ -13,7 +13,7 @@ export const KS2_EGYPT_MILESTONES = [
     "title": "Nile Flood Villages, Shadufs & Early River Cradles",
     "image": "/units/ks2_ancient_egypt/assets/ancient_egypt_nile_map_ks2.png",
     "imageCaption": "Map of Ancient Egypt showing Upper Egypt in the south, Lower Egypt’s Delta in the north, and desert cliffs.",
-    "provenance": "The History Revision Hub Cartography Studio (Natural Earth 50m)",
+    "provenance": "HistoryStep Cartography Studio (Natural Earth 50m)",
     "refTextbook": "pp. 2–3 • Lesson 1",
     "textbookUrl": "/units/ks2_ancient_egypt/textbook.html#page-2",
     "worksheetUrl": "/units/ks2_ancient_egypt/worksheets/lesson_01_nile_cradles_worksheet.html",

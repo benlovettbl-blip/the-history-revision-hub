@@ -7770,7 +7770,7 @@ window.unitData = {
           "viewing_task": "How does Cranach use Luther’s clothing, hair, and plain turquoise background to communicate Protestant ideas in 1529?",
           "model_answer": "Replacing monastic robes and papal gold with a black university doctor’s gown and full hair rejects Catholic hierarchy, while the flat turquoise backdrop let Cranach’s workshop mass-produce recognisable portraits fast.",
           "publish_at": "2027-02-14T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ],
       "prologue": "As the sixteenth century dawned, English parishes still followed the Pope in Rome as their ancestors had for ages. When royal politics tore that old faith apart, ordinary subjects faced a deadly choice between crown loyalty and true belief.",
@@ -16197,7 +16197,7 @@ window.unitData = {
           "viewing_task": "How does Hogarth use the contrast between the distant church steeple and the pawnbroker S. Gripe to argue for legal reform in 1751?",
           "model_answer": "The thriving pawnbroker profiting from ruined craftsmen beneath an untouched church steeple argues that cheap gin was destroying social order and required urgent Parliamentary regulation.",
           "publish_at": "2026-12-24T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "HistoryStep"
         }
       ],
       "prologue": "By the 1740s, packed London lanes swarmed with thieves while ageing town watchmen failed to guard dark streets. Yet hiring trained officers scared Britons who feared state spies, forcing leaders to prove steady patrols kept folk free.",
@@ -18025,7 +18025,7 @@ window.unitData = {
           "letter": "B",
           "title": "Source B: Modern Forensic DNA Electrophoresis Bench and Micropipette",
           "provenance": "Contemporary forensic genetics laboratory bench with gel electrophoresis tank, power supply, and micropipette used in DNA profiling since Sir Alec Jeffreys’s 1984 breakthrough.",
-          "citation": "The History Revision Hub Digital Archive (CC BY-SA 4.0 laboratory photograph).",
+          "citation": "HistoryStep Digital Archive (CC BY-SA 4.0 laboratory photograph).",
           "question_badge": "Science & Crime",
           "question_type": "Science & Crime",
           "question": "Looking at the precision micropipette and gel electrophoresis tank on this forensic bench, why did molecular DNA profiling become vital once modern transport made crime far more mobile and anonymous?",
@@ -25354,8 +25354,8 @@ window.unitData = {
           "id": "cp_lesson_5_2_source_e",
           "letter": "E",
           "title": "Source E: Reference Map — Migrant Settlement, London Docks & Radical Clubs in Whitechapel (c1870–c1900)",
-          "provenance": "The History Revision Hub Mercator GIS Street Map compiled from official London Borough GIS boundaries and historic 1888–94 Whitechapel street alignments.",
-          "citation": "The History Revision Hub Cartography Studio (Hub IP / Open Government Licence v3.0).",
+          "provenance": "HistoryStep Mercator GIS Street Map compiled from official London Borough GIS boundaries and historic 1888–94 Whitechapel street alignments.",
+          "citation": "HistoryStep Cartography Studio (Hub IP / Open Government Licence v3.0).",
           "question_badge": "Spatial Cross-Referencing",
           "question_type": "Spatial Cross-Referencing",
           "question": "Using Reference Map Source E, explain why proximity between the London Docks, Brick Lane, and Berner Street heightened policing anxieties.",

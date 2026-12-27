@@ -13,7 +13,7 @@ export const KS2_BAGHDAD_MILESTONES = [
     "title": "Caliph al-Mansur Builds the Round City of Baghdad",
     "image": "/units/ks2_early_islamic_baghdad/assets/baghdad_round_city_silk_road_map_ks2.png",
     "imageCaption": "Map of the Round City of Baghdad on the River Tigris and its overland Silk Road and sea trade routes.",
-    "provenance": "The History Revision Hub Cartography Studio (Natural Earth 50m)",
+    "provenance": "HistoryStep Cartography Studio (Natural Earth 50m)",
     "refTextbook": "pp. 2–3 • Lesson 1",
     "textbookUrl": "/units/ks2_early_islamic_baghdad/textbook.html#page-3",
     "worksheetUrl": "/units/ks2_early_islamic_baghdad/worksheets/lesson_01_round_city_baghdad_worksheet.html",

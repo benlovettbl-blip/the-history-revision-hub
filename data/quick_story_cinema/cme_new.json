@@ -359,7 +359,7 @@
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Mandate Pressures",
-          "sourceMeta": "The History Revision Hub Original Curriculum Cartography • 2026 (Curriculum Cartography / Diagram)",
+          "sourceMeta": "HistoryStep Original Curriculum Cartography • 2026 (Curriculum Cartography / Diagram)",
           "midSourceTag": "Cairo Conference 1921",
           "midSourceMeta": "Gertrude Bell Archive, Newcastle University • 20 March 1921",
           "isPullBack": false,
@@ -945,7 +945,7 @@
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
           "sourceTag": "Why Britain Quit",
-          "sourceMeta": "The History Revision Hub Original Curriculum Cartography • 2026 (Historical Map: 29 November 1947)",
+          "sourceMeta": "HistoryStep Original Curriculum Cartography • 2026 (Historical Map: 29 November 1947)",
           "isPullBack": false,
           "ttsText": "Put the ruined King David Hotel beside wanted posters and the 1947 U-N partition map. <short pause> Armed sabotage in Jerusalem, British debt at home, and global shame forced London to fix its final exit for the fourteenth of May 1948."
         },
@@ -1340,7 +1340,7 @@
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "The 1949 Green Line",
-          "sourceMeta": "The History Revision Hub Original Curriculum Cartography • 2026 (Curriculum Cartography / Diagram)",
+          "sourceMeta": "HistoryStep Original Curriculum Cartography • 2026 (Curriculum Cartography / Diagram)",
           "midSourceTag": "Arab Legion in Jerusalem",
           "midSourceMeta": "Sir John Bagot Glubb / Wikimedia Commons • 1948",
           "isPullBack": false,
@@ -1937,7 +1937,7 @@
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
           "sourceTag": "Three Canal Pivots",
-          "sourceMeta": "The History Revision Hub Original Curriculum Cartography • 2026 (Historical Map: October–November 1956)",
+          "sourceMeta": "HistoryStep Original Curriculum Cartography • 2026 (Historical Map: October–November 1956)",
           "isPullBack": false
         },
         {
@@ -2384,7 +2384,7 @@
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
           "sourceTag": "Pressure on Cairo",
-          "sourceMeta": "The History Revision Hub Original IP (Natural Earth Public Domain GIS Base) • 2026 (Cartographic Vector Publication)",
+          "sourceMeta": "HistoryStep Original IP (Natural Earth Public Domain GIS Base) • 2026 (Cartographic Vector Publication)",
           "isPullBack": false,
           "ttsText": "Across every border front, cautious leaders lost control of events. <short pause> Jordan and Syria mocked Naas-er for hiding behind U-N peacekeepers while borders burned. Arab rivals dared Cairo to prove its courage before May 1967."
         },
@@ -3839,7 +3839,7 @@
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
           "sourceTag": "Moved to Lebanon",
-          "sourceMeta": "The History Revision Hub Original IP (Natural Earth Public Domain GIS Base) • 2026 (Cartographic Vector Publication)",
+          "sourceMeta": "HistoryStep Original IP (Natural Earth Public Domain GIS Base) • 2026 (Cartographic Vector Publication)",
           "isPullBack": false,
           "ttsText": "Trace the Palestinian shift north from Ah-mahn to Beirut. <short pause> Driven out of Jordan by 1971, A-ra-fat’s fighters rebuilt their base inside weak Lebanon, sparking another decade of deadly cross-border raids."
         },
@@ -4826,7 +4826,7 @@
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Boycott & Assassination",
-          "sourceMeta": "The History Revision Hub Original IP (Natural Earth Public Domain GIS Base) • 2026 (Cartographic Vector Publication)",
+          "sourceMeta": "HistoryStep Original IP (Natural Earth Public Domain GIS Base) • 2026 (Cartographic Vector Publication)",
           "isPullBack": false,
           "ttsText": "Angry at a separate peace leaving Palestinians out, Arab states suspended Egypt and moved League offices to Tunis. <short pause> Israel’s 1980 Jerusalem Law froze self-rule talks. On the sixth of October 1981, Islamist soldiers shot Sa-dat dead at a parade."
         },
@@ -5372,7 +5372,7 @@
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
           "sourceTag": "From UN Stage to Beirut",
-          "sourceMeta": "The History Revision Hub Original Educational Cartography • 2026 (Historical Map: March 1978)",
+          "sourceMeta": "HistoryStep Original Educational Cartography • 2026 (Historical Map: March 1978)",
           "isPullBack": false,
           "ttsText": "Compare A-ra-fat’s U-N speech with Ariel Sharon overlooking Beirut and the 1983 Ka-han Report. <short pause> Fa-tah-land sparked invasion, and Beirut’s siege sent the P-L-O to Tunis. Yet Sab-rah and Sha-tee-la scarred Israel abroad and forged Hez-bol-lah."
         },
