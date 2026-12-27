@@ -2462,6 +2462,7 @@ async function renderRegister() {
     'medieval_world_connected',
     'ks3_migration_britain',
     'pre_1066_britain',
+    'medieval_lives_and_wars',
     'stuarts_civil_war',
     'ks3_local_history_detective',
     'age_of_revolutions',

@@ -501,7 +501,7 @@
       "keyPoints": [
         "Stage 1 (May–6 Aug 1588): Invasion Plans & Channel Fights — 7-Mile Spanish Crescent Herded Past the Solent",
         "Stage 2 (7–8 Aug 1588): Eight Fireships at Calais — Midnight Panic Broke Spain’s Defensive Formation",
-        "Stage 3 (8 Aug 1588): The Battle of Gravelines — English Bronze Culverins Fired 3x Faster",
+        "Stage 3 (8 Aug 1588): The Battle of Gravelines — English long-range bronze cannons Fired 3x Faster",
         "Stage 4 (Aug–Sept 1588): Gales & Irish Shipwrecks — 25+ Ships Wrecked; Barely 67 of 130 Returned",
         "Stage 5 (18 Aug 1588): Tilbury Speech & Pride — “God Blew and They Were Scattered” Royal Medal",
         "⚡ Outcome (Aug 1588): Protestant Sea Power Secured — 1588 English Victory Secured Protestant Sea Power"
@@ -22351,6 +22351,143 @@
         "Stage 4 (AD 1053–1065): Westminster & Rural Wealth — Westminster & Rural Wealth",
         "Stage 5 (5 Jan 1066): Eve of 1066 — Eve of 1066",
         "Outcome (January 1066): Threshold of Hastings — Threshold of Hastings"
+      ]
+    }
+  ],
+  "medieval_lives_and_wars": [
+    {
+      "unit": "medieval_lives_and_wars",
+      "lessonId": "l1_parish_faith_calendars",
+      "slug": "medieval_lives_and_wars_l01_visual_story_sheet",
+      "title": "Parish Faith, Calendars & Lived Belief (c. 1150–1485)",
+      "topic": "Enquiry 1: Parish Faith, Calendars & Lived Belief (c. 1150–1485)",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "audio": "/audio/visual_sheets/medieval_lives_and_wars/l01_cinema.mp3?v=b43e9ae0",
+      "durationSec": 115.8,
+      "stepNum": 1,
+      "stepTotal": 5,
+      "lessonIndex": 0,
+      "ktBadge": "KS3 • Enquiry 1",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/medieval_lives_and_wars/mlw_l1_src_a_doom_salisbury.jpg",
+      "interactiveUrl": "/units/medieval_lives_and_wars/visual_sheets/lesson_01_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (15th Century): Doom Warnings Overhead — Doom Warnings Overhead",
+        "Stage 2 (Year Round): Holy Days Set Time — Holy Days Set Time",
+        "Stage 3 (Winter Feasts): Glass & Soft Light — Glass & Soft Light",
+        "Stage 4 (Whitsun): Ales & Shared Care — Ales & Shared Care",
+        "Stage 5 (Late Medieval): Wit Beneath the Seats — Wit Beneath the Seats",
+        "Outcome (c. 1150–1485): A Colourful Village Home — A Colourful Village Home"
+      ]
+    },
+    {
+      "unit": "medieval_lives_and_wars",
+      "lessonId": "l2_medieval_women_agency",
+      "slug": "medieval_lives_and_wars_l02_visual_story_sheet",
+      "title": "Medieval Women: Agency, Power & Voice (c. 1150–1450)",
+      "topic": "Enquiry 2: Medieval Women: Agency, Power & Voice (c. 1150–1450)",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "audio": "/audio/visual_sheets/medieval_lives_and_wars/l02_cinema.mp3?v=b7a85957",
+      "durationSec": 111.9,
+      "stepNum": 2,
+      "stepTotal": 5,
+      "lessonIndex": 1,
+      "ktBadge": "KS3 • Enquiry 2",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/medieval_lives_and_wars/mlw_l2_plate_eleanor_effigy.jpg",
+      "interactiveUrl": "/units/medieval_lives_and_wars/visual_sheets/lesson_02_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1152–1204): Eleanor’s Two Realms — Eleanor’s Two Realms",
+        "Stage 2 (c. 1185): A Royal Prayer Book — A Royal Prayer Book",
+        "Stage 3 (c. 1436–1438): Margery’s Lost Book — Margery’s Lost Book",
+        "Stage 4 (c. 1310–1450): Who Painted Art Keeps — Who Painted Art Keeps",
+        "Stage 5 (Early 1400s): Women Who Wrote — Women Who Wrote",
+        "Outcome (c. 1150–1450): Agency Across Ranks — Agency Across Ranks"
+      ]
+    },
+    {
+      "unit": "medieval_lives_and_wars",
+      "lessonId": "l3_four_nations_wales_scotland",
+      "slug": "medieval_lives_and_wars_l03_visual_story_sheet",
+      "title": "Four Nations: Edward I, Wales & Scotland (1277–1406)",
+      "topic": "Enquiry 3: Four Nations: Edward I, Wales & Scotland (1277–1406)",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "audio": "/audio/visual_sheets/medieval_lives_and_wars/l03_cinema.mp3?v=f228dbe4",
+      "durationSec": 118.8,
+      "stepNum": 3,
+      "stepTotal": 5,
+      "lessonIndex": 2,
+      "ktBadge": "KS3 • Enquiry 3",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/medieval_lives_and_wars/mlw_l3_plate_bannockburn.jpg",
+      "interactiveUrl": "/units/medieval_lives_and_wars/visual_sheets/lesson_03_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (c. 1250): Laws of Hywel Dda — Laws of Hywel Dda",
+        "Stage 2 (1277–1284): River Supply Castle — River Supply Castle",
+        "Stage 3 (1283+): Imperial Eagle Tower — Imperial Eagle Tower",
+        "Stage 4 (June 1314): Bannockburn Spears — Bannockburn Spears",
+        "Stage 5 (6 April 1320): Seals for Freedom — Seals for Freedom",
+        "Outcome (1277–1406): Two Opposite Fates — Two Opposite Fates"
+      ]
+    },
+    {
+      "unit": "medieval_lives_and_wars",
+      "lessonId": "l4_hundred_years_war_joan",
+      "slug": "medieval_lives_and_wars_l04_visual_story_sheet",
+      "title": "Hundred Years’ War, Agincourt & Joan of Arc (1337–1453)",
+      "topic": "Enquiry 4: The Hundred Years’ War, Agincourt & Joan of Arc (1337–1453)",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "audio": "/audio/visual_sheets/medieval_lives_and_wars/l04_cinema.mp3?v=a6b29c43",
+      "durationSec": 119.7,
+      "stepNum": 4,
+      "stepTotal": 5,
+      "lessonIndex": 3,
+      "ktBadge": "KS3 • Enquiry 4",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/medieval_lives_and_wars/mlw_l4_plate_agincourt_ms.jpg",
+      "interactiveUrl": "/units/medieval_lives_and_wars/visual_sheets/lesson_04_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (25 Oct 1415): Agincourt in the Mud — Agincourt in the Mud",
+        "Stage 2 (Post-1415): The Victory Carol — The Victory Carol",
+        "Stage 3 (May 1429): 1429 Court Sketch — 1429 Court Sketch",
+        "Stage 4 (After 1456): Heroine in Plate — Heroine in Plate",
+        "Stage 5 (1337–1453): Map of the Turning War — Map of the Turning War",
+        "Outcome (By 1453): Myth vs Planning — Myth vs Planning"
+      ]
+    },
+    {
+      "unit": "medieval_lives_and_wars",
+      "lessonId": "l5_wars_of_roses_bosworth",
+      "slug": "medieval_lives_and_wars_l05_visual_story_sheet",
+      "title": "Wars of the Roses & Bosworth 1485 (1453–1485)",
+      "topic": "Enquiry 5: The Wars of the Roses & Bosworth 1485 (1453–1485)",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "audio": "/audio/visual_sheets/medieval_lives_and_wars/l05_cinema.mp3?v=dee83d37",
+      "durationSec": 123.3,
+      "stepNum": 5,
+      "stepTotal": 5,
+      "lessonIndex": 4,
+      "ktBadge": "KS3 • Enquiry 5",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/medieval_lives_and_wars/mlw_l5_src_b_richard_iii.jpg",
+      "interactiveUrl": "/units/medieval_lives_and_wars/visual_sheets/lesson_05_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1461): Snowy Towton Field — Snowy Towton Field",
+        "Stage 2 (c. 1471): Victors Painted Fast — Victors Painted Fast",
+        "Stage 3 (c. 1513): Tudor Panel Portrait — Tudor Panel Portrait",
+        "Stage 4 (2005–2009): Bosworth Farm Soil — Bosworth Farm Soil",
+        "Stage 5 (2012–2015): Greyfriars & Tomb — Greyfriars & Tomb",
+        "Outcome (1485–1517): Uniting Both Roses — Uniting Both Roses"
       ]
     }
   ]

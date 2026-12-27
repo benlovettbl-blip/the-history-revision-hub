@@ -43,6 +43,7 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "ks3_migration_britain",
   "maos_china",
   "medieval_england",
+  "medieval_lives_and_wars",
   "medieval_world_connected",
   "migrants_britain",
   "monarchy_religion_power",
@@ -1465,5 +1466,25 @@ export const CATCH_THE_AI_LESSON_MAP = {
   "pre_1066_britain::4": {
     "id": "pre1066_emma_and_1066_prize",
     "label": "Evidence Audit: Was Queen Emma’s Book Unbiased — and Did Kings Rule England With Empty Pockets?"
+  },
+  "medieval_lives_and_wars::0": {
+    "id": "mlw_parish_faith_and_women",
+    "label": "Evidence Audit: Was Medieval Life Only Fear and Obedience — With Women Silent?"
+  },
+  "medieval_lives_and_wars::1": {
+    "id": "mlw_parish_faith_and_women",
+    "label": "Evidence Audit: Was Medieval Life Only Fear and Obedience — With Women Silent?"
+  },
+  "medieval_lives_and_wars::2": {
+    "id": "mlw_four_nations_and_hyw",
+    "label": "Evidence Audit: Did Kings Alone Win Castles, Bannockburn, and Agincourt?"
+  },
+  "medieval_lives_and_wars::3": {
+    "id": "mlw_four_nations_and_hyw",
+    "label": "Evidence Audit: Did Kings Alone Win Castles, Bannockburn, and Agincourt?"
+  },
+  "medieval_lives_and_wars::4": {
+    "id": "mlw_richard_iii_and_bosworth",
+    "label": "Evidence Audit: Did Bosworth 1485 End Medieval England Overnight — And Was Richard III a Monster?"
   }
 };

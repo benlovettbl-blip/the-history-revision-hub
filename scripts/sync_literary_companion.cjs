@@ -42,6 +42,7 @@ const KS2_KS3_UNITS = [
   'pre_1066_britain',
   'water_and_sanitation',
   'medieval_england',
+  'medieval_lives_and_wars',
   'ks3_migration_britain',
   'medieval_world_connected',
   'monarchy_religion_power',

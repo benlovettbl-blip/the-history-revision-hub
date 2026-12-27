@@ -44,6 +44,7 @@ export const KS2_KS3_GUIDED_READING_UNITS = [
   'ks2_ww2',
   'pre_1066_britain',
   'medieval_england',
+  'medieval_lives_and_wars',
   'ks3_migration_britain',
   'medieval_world_connected',
   'monarchy_religion_power',

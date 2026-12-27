@@ -1,0 +1,252 @@
+{
+  "unitId": "medieval_lives_and_wars",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Medieval Lives, Faith, Women & Divided Kingdoms (1100–1485)",
+  "eyebrow": "KEY STAGE 3 HISTORY • YEAR 7 MEDIEVAL LIVES & WARS • 18 MILESTONES",
+  "beatLabels": {
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Leads To →"
+  },
+  "streamFilters": [],
+  "eras": [
+    {
+      "id": "era_1",
+      "code": "E1",
+      "badge": "E1 • c. 1150–1485",
+      "pillLabel": "Parish Faith",
+      "title": "Enquiry 1: Parish Faith & Calendars",
+      "color": "#0f766e",
+      "accent": "#14b8a6",
+      "softBg": "#f0fdfa",
+      "softBorder": "#99f6e4"
+    },
+    {
+      "id": "era_2",
+      "code": "E2",
+      "badge": "E2 • c. 1150–1450",
+      "pillLabel": "Medieval Women",
+      "title": "Enquiry 2: Women, Agency & Voice",
+      "color": "#b45309",
+      "accent": "#f59e0b",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "era_3",
+      "code": "E3",
+      "badge": "E3 • 1277–1406",
+      "pillLabel": "Four Nations",
+      "title": "Enquiry 3: Wales & Scotland",
+      "color": "#6d28d9",
+      "accent": "#8b5cf6",
+      "softBg": "#f5f3ff",
+      "softBorder": "#ddd6fe"
+    },
+    {
+      "id": "era_4",
+      "code": "E4",
+      "badge": "E4 • 1337–1453",
+      "pillLabel": "Hundred Years",
+      "title": "Enquiry 4: Agincourt & Joan",
+      "color": "#991b1b",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "era_5",
+      "code": "E5",
+      "badge": "E5 • 1453–1517",
+      "pillLabel": "Bosworth 1485",
+      "title": "Enquiry 5: Wars of the Roses",
+      "color": "#1d4ed8",
+      "accent": "#3b82f6",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "m1",
+      "eraId": "era_1",
+      "date": "c. 1150+",
+      "year": 1150,
+      "title": "Parish Guilds & Rest Days",
+      "summary": "Sundays and saints’ days give villagers roughly eighty rest days alongside farm work.",
+      "beat": "catalyst",
+      "lessonIndex": 0
+    },
+    {
+      "id": "m2",
+      "eraId": "era_2",
+      "date": "1173–1189",
+      "year": 1173,
+      "title": "Eleanor Imprisoned, Then Regent",
+      "summary": "Eleanor of Aquitaine backs revolt, survives prison, and governs England for Richard I.",
+      "beat": "turningPoint",
+      "lessonIndex": 1
+    },
+    {
+      "id": "m3",
+      "eraId": "era_2",
+      "date": "c. 1185",
+      "year": 1185,
+      "title": "Psalter of Eleanor of Aquitaine",
+      "summary": "Royal painted prayer book links noble female faith directly with literacy and rank.",
+      "beat": "catalyst",
+      "lessonIndex": 1
+    },
+    {
+      "id": "m4",
+      "eraId": "era_3",
+      "date": "c. 1250",
+      "year": 1250,
+      "title": "Cyfraith Hywel (Peniarth MS 28)",
+      "summary": "Pocket Welsh law manuscript records organised native justice across Wales.",
+      "beat": "catalyst",
+      "lessonIndex": 2
+    },
+    {
+      "id": "m5",
+      "eraId": "era_3",
+      "date": "Dec 1282",
+      "year": 1282,
+      "title": "Llywelyn Killed at Cilmeri",
+      "summary": "Death of Gwynedd’s last native prince opens Edward I’s conquest of northern Wales.",
+      "beat": "turningPoint",
+      "lessonIndex": 2
+    },
+    {
+      "id": "m6",
+      "eraId": "era_3",
+      "date": "1284",
+      "year": 1284,
+      "title": "Statute of Rhuddlan & Iron Ring",
+      "summary": "English sheriffs and sea-linked stone castles lock down conquered Gwynedd.",
+      "beat": "impact",
+      "lessonIndex": 2
+    },
+    {
+      "id": "m7",
+      "eraId": "era_3",
+      "date": "Jun 1314",
+      "year": 1314,
+      "title": "Battle of Bannockburn",
+      "summary": "Robert the Bruce’s schiltron spear rings break Edward II’s cavalry on boggy ground.",
+      "beat": "turningPoint",
+      "lessonIndex": 2
+    },
+    {
+      "id": "m8",
+      "eraId": "era_3",
+      "date": "Apr 1320",
+      "year": 1320,
+      "title": "Declaration of Arbroath",
+      "summary": "Scottish barons write to Pope John XXII defending freedom and sovereignty.",
+      "beat": "impact",
+      "lessonIndex": 2
+    },
+    {
+      "id": "m9",
+      "eraId": "era_4",
+      "date": "1337",
+      "year": 1337,
+      "title": "Hundred Years’ War Begins",
+      "summary": "Rival royal claims open over a century of cross-Channel campaigns and taxes.",
+      "beat": "catalyst",
+      "lessonIndex": 3
+    },
+    {
+      "id": "m10",
+      "eraId": "era_3",
+      "date": "Mar 1406",
+      "year": 1406,
+      "title": "Glyndŵr’s Pennal Letter",
+      "summary": "Owain Glyndŵr writes to France planning an independent Welsh Church and two universities.",
+      "beat": "impact",
+      "lessonIndex": 2
+    },
+    {
+      "id": "m11",
+      "eraId": "era_4",
+      "date": "Oct 1415",
+      "year": 1415,
+      "title": "Agincourt & Muster Rolls",
+      "summary": "Sixpence-a-day archers and neat clerk logistics defeat French knights in wet mud.",
+      "beat": "turningPoint",
+      "lessonIndex": 3
+    },
+    {
+      "id": "m12",
+      "eraId": "era_1",
+      "date": "c. 1420–1450",
+      "year": 1425,
+      "title": "Nottingham Alabasters & Doom Murals",
+      "summary": "Painted panels, stained glass, and church-ales fill lively English parish interiors.",
+      "beat": "impact",
+      "lessonIndex": 0
+    },
+    {
+      "id": "m13",
+      "eraId": "era_4",
+      "date": "May 1429",
+      "year": 1429,
+      "title": "Joan of Arc Lifts Orléans",
+      "summary": "Seventeen-year-old peasant rallies French morale and crowns Charles VII at Reims.",
+      "beat": "turningPoint",
+      "lessonIndex": 3
+    },
+    {
+      "id": "m14",
+      "eraId": "era_4",
+      "date": "May 1431",
+      "year": 1431,
+      "title": "Joan Tried & Burned at Rouen",
+      "summary": "Judges condemn her for heresy; victorious France clears her name in 1456.",
+      "beat": "impact",
+      "lessonIndex": 3
+    },
+    {
+      "id": "m15",
+      "eraId": "era_2",
+      "date": "c. 1436–1449",
+      "year": 1448,
+      "title": "Margery’s Book & Paston Letter",
+      "summary": "Urban mystic dictates first English autobiography; Margaret orders crossbows and almonds.",
+      "beat": "turningPoint",
+      "lessonIndex": 1
+    },
+    {
+      "id": "m16",
+      "eraId": "era_4",
+      "date": "1453",
+      "year": 1453,
+      "title": "Castillon Cannons End War",
+      "summary": "French bronze artillery ends English Gascony, pushing war debt straight home.",
+      "beat": "impact",
+      "lessonIndex": 3
+    },
+    {
+      "id": "m17",
+      "eraId": "era_5",
+      "date": "Mar 1461",
+      "year": 1461,
+      "title": "Bloody Battle of Towton",
+      "summary": "Henry VI’s collapse sparks brutal Wars of the Roses clashes across Yorkshire.",
+      "beat": "catalyst",
+      "lessonIndex": 4
+    },
+    {
+      "id": "m18",
+      "eraId": "era_5",
+      "date": "1485–1517",
+      "year": 1485,
+      "title": "Bosworth & Tudor Stability",
+      "summary": "Henry VII beats Richard III, promotes the Tudor Rose, and prepares Henry VIII’s throne.",
+      "beat": "turningPoint",
+      "lessonIndex": 4
+    }
+  ]
+}

@@ -249,6 +249,7 @@ const UNIT_TIMESCALE_META = {
   interwar_ww2: { study_type: 'ks3_enquiry', start: 1919, end: 1945, span: 26 },
   maos_china: { study_type: 'depth', start: 1945, end: 1976, span: 31 },
   medieval_england: { study_type: 'ks3_enquiry', start: 1066, end: 1485, span: 419 },
+  medieval_lives_and_wars: { study_type: 'ks3_enquiry', start: 1100, end: 1485, span: 385 },
   pre_1066_britain: { study_type: 'ks3_enquiry', start: -400, end: 1066, span: 1466 },
   ks3_migration_britain: { study_type: 'ks3_enquiry', start: 43, end: 1905, span: 1862 },
   medieval_world_connected: { study_type: 'ks3_enquiry', start: 900, end: 1500, span: 600 },

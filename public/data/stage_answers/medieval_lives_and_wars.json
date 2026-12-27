@@ -1,0 +1,866 @@
+{
+  "unit_id": "medieval_lives_and_wars",
+  "plain_english_verified": true,
+  "lessons": {
+    "l1_parish_faith_calendars": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Latin services",
+            "bullet": "Most parish services ran in Latin, so churches painted bold Doom scenes above the arch."
+          },
+          {
+            "hint": "Salisbury Doom",
+            "bullet": "Salisbury’s mural placed kings and villagers together on the Hell side to warn everyone."
+          },
+          {
+            "hint": "Purgatory belief",
+            "bullet": "Purgatory belief taught that prayers on Earth could help ease a soul’s suffering."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Latin services pushed churches to paint bold Heaven and Hell warnings overhead."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Doom Paintings & Purgatory mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "87ffb03069",
+        "prose_fp": "51e3cbac",
+        "question_hash": "b156d4623c"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Bells set time",
+            "bullet": "Parish bells and church feasts set daily time long before clocks reached cottages."
+          },
+          {
+            "hint": "Eighty rest days",
+            "bullet": "Sundays and saints’ days gave villagers roughly eighty rest days outside harvest crunch."
+          },
+          {
+            "hint": "York lancet glass",
+            "bullet": "Tall lancet windows like York’s Five Sisters filled stone churches with soft seasonal light."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Bells, stained glass, and roughly eighty rest days timed each village year."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Holy Days & Church Light mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "97bc77041f",
+        "prose_fp": "5d756016",
+        "question_hash": "de716cb134"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Churchwardens",
+            "bullet": "Villagers elected two churchwardens yearly to track money, hold keys, and mend roofs."
+          },
+          {
+            "hint": "Whitsun church-ales",
+            "bullet": "Whitsun church-ales turned parish fundraising into lively feasts with brewed ale and games."
+          },
+          {
+            "hint": "Local guilds",
+            "bullet": "Local guilds bought wax candles and cared for sick or grieving village neighbours."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Neighbours elected churchwardens and brewed church-ales to fund repairs."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Churchwardens & Ales mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "49266dfb04",
+        "prose_fp": "4a21c939",
+        "question_hash": "665b761809"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Painted alabasters",
+            "bullet": "Painted alabaster panels from Nottingham showed medieval churches glowed with rich colour."
+          },
+          {
+            "hint": "Swan misericords",
+            "bullet": "Carved oak swan misericords tucked witty everyday craft beneath choir seats."
+          },
+          {
+            "hint": "Pilgrim shrines",
+            "bullet": "Pilgrims walked dusty roads to Canterbury or Walsingham hoping for healing and blessing."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Painted alabasters, witty misericords, and pilgrimages filled daily belief."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Colour, Craft & Shrines mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "ac65e273e8",
+        "prose_fp": "4f83d20a",
+        "question_hash": "75aa290f0a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "More than fear",
+            "bullet": "Fear of Hell mattered, yet village churches were far more than grim machines of terror."
+          },
+          {
+            "hint": "Village budgets",
+            "bullet": "Parish accounts prove ordinary people shaped their own bright centre of rest and care."
+          },
+          {
+            "hint": "Balanced clues",
+            "bullet": "Visual clues and local budgets together reveal warm faith mixed with sharp warning."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Pairing murals with parish records shows warning mixed with community care."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Fear Beside Belonging mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "710dd53feb",
+        "prose_fp": "15d556b9",
+        "question_hash": "6f718816d7"
+      }
+    ],
+    "l2_medieval_women_agency": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Aquitaine lands",
+            "bullet": "Eleanor inherited rich lands in southern France and wedded kings of France then England."
+          },
+          {
+            "hint": "Regent at 67",
+            "bullet": "Even after prison following the 1173 revolt, she served as regent for Richard I at sixty-seven."
+          },
+          {
+            "hint": "Fontevraud book",
+            "bullet": "Fontevraud’s painted tomb shows her calmly reading an open book beside Henry II."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Eleanor governed Aquitaine and acted as Richard I’s regent from London."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Eleanor’s Royal Power mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "a8ede96b79",
+        "prose_fp": "d2f3d132",
+        "question_hash": "a2df60cf1b"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "King’s Lynn brewer",
+            "bullet": "Margery Kempe brewed ale in King’s Lynn and bore fourteen children before her pilgrimages."
+          },
+          {
+            "hint": "Archbishop reply",
+            "bullet": "Accused by York’s archbishop, she insisted she used everyday good talk rather than pulpits."
+          },
+          {
+            "hint": "First autobiography",
+            "bullet": "Unable to read or write, she hired a scribe to dictate England’s earliest autobiography."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Margery debated churchmen and dictated England’s earliest autobiography."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Margery Kempe’s Voice mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "a1fa981f31",
+        "prose_fp": "e32dfac8",
+        "question_hash": "1ac146da10"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Gresham 1448 feud",
+            "bullet": "During a 1448 land feud, Margaret Paston held Gresham Manor while John worked in London."
+          },
+          {
+            "hint": "Crossbow ceiling",
+            "bullet": "She asked for crossbows and short poleaxes because low ceilings blocked tall longbows."
+          },
+          {
+            "hint": "Almonds and cloth",
+            "bullet": "In the same letter she ordered almonds, sugar, and warm woollen gowns for her children."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Margaret ordered crossbows and almonds while holding Gresham Manor alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Margaret Paston’s Manor mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "13364707f7",
+        "prose_fp": "5ce8bf0a",
+        "question_hash": "105cdf9fbb"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Everyday work",
+            "bullet": "Working wives brewed, spun wool, traded cheese, and helped harvest crops in every shire."
+          },
+          {
+            "hint": "Christine de Pizan",
+            "bullet": "Authors like Christine de Pizan earned a living writing books defending women’s worth."
+          },
+          {
+            "hint": "Archive survival",
+            "bullet": "Castles and abbeys kept elite letters safe, hiding many ordinary women’s spoken lives."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Working women filled towns, though castles preserved elite ink far better."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Ordinary Work & Survival mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "02da843483",
+        "prose_fp": "ab143861",
+        "question_hash": "3c03324f25"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Different ranks",
+            "bullet": "Eleanor, Margery, and Margaret held very different kinds of power across courts, streets, and manor halls."
+          },
+          {
+            "hint": "Male legal limits",
+            "bullet": "None overturned a society where husbands and kings held formal control."
+          },
+          {
+            "hint": "Shared bold agency",
+            "bullet": "Yet all three pushed back with faith, letters, or courage rather than rare royal luck."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Across ranks, women pushed back against male laws using faith, wit, and letters."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Comparing Female Agency mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "fb787e1756",
+        "prose_fp": "db6877ab",
+        "question_hash": "90767759cd"
+      }
+    ],
+    "l3_four_nations_wales_scotland": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Cyfraith Hywel",
+            "bullet": "Before 1282, Wales practised its own organised law code called Cyfraith Hywel."
+          },
+          {
+            "hint": "Cilmeri 1282",
+            "bullet": "Prince Llywelyn ap Gruffudd died at Cilmeri in December 1282 defending Gwynedd."
+          },
+          {
+            "hint": "Welsh divisions",
+            "bullet": "Rival Welsh lords split loyalties, leaving northern Wales exposed against England."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Wales held Cyfraith Hywel, yet divisions hurt after Llywelyn died in 1282."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Welsh Law & Cilmeri 1282 mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "31432ef343",
+        "prose_fp": "0e6e992a",
+        "question_hash": "3425ac8b1c"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Statute of Rhuddlan",
+            "bullet": "Edward I’s 1284 Statute of Rhuddlan imposed English sheriffs and criminal laws on Wales."
+          },
+          {
+            "hint": "Iron Ring castles",
+            "bullet": "Sea-linked castles at Conwy, Caernarfon, Harlech, and Rhuddlan formed a costly Iron Ring."
+          },
+          {
+            "hint": "Sea supply",
+            "bullet": "Supply ships reached stone gates directly, helping England lock down northern Wales."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "English sheriffs and sea-supplied stone castles locked northern Wales tight."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Statute & Iron Ring Castles mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "dd9eb56399",
+        "prose_fp": "ba226308",
+        "question_hash": "c7e490dd76"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "United Scotland",
+            "bullet": "Scotland stood as one united kingdom further north, stretching English supply roads thin."
+          },
+          {
+            "hint": "Bruce’s schiltrons",
+            "bullet": "At Bannockburn in June 1314, Robert the Bruce used tight schiltron spear rings."
+          },
+          {
+            "hint": "Bannockburn mud",
+            "bullet": "Boggy ground and disciplined spears broke King Edward II’s heavy charging cavalry."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "United Scottish schiltrons broke Edward II’s cavalry on boggy ground."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Bruce & Bannockburn 1314 mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "69d9539463",
+        "prose_fp": "a6da9dd2",
+        "question_hash": "1004e817ad"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Arbroath 1320",
+            "bullet": "In 1320, Scottish barons sealed the Declaration of Arbroath appealing straight to the Pope."
+          },
+          {
+            "hint": "Pennal 1406",
+            "bullet": "In 1406, Owain Glyndŵr’s Pennal Letter sought France’s help for a Welsh Church and two universities."
+          },
+          {
+            "hint": "Ink and allies",
+            "bullet": "Written diplomacy kept national sovereignty alive far beyond single battle days."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Letters to popes and France voiced lasting Welsh and Scottish sovereignty."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Arbroath 1320 & Pennal 1406 mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "9ae15140cc",
+        "prose_fp": "0b75c363",
+        "question_hash": "b00f900f0b"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Why Wales fell",
+            "bullet": "Divided princes and close sea-supplied castles explain why English kings held northern Wales."
+          },
+          {
+            "hint": "Why Scotland held",
+            "bullet": "One united crown, distance, wet terrain, schiltrons, and French allies saved Scotland."
+          },
+          {
+            "hint": "Four Nations view",
+            "bullet": "A Four Nations lens treats each realm as proud and distinct rather than mere rebellion."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Distance, unity, terrain, tactics, and French ties together saved Scotland."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Weighing Causes of Freedom mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "c814984060",
+        "prose_fp": "87cfc5a3",
+        "question_hash": "a8e8c33e5c"
+      }
+    ],
+    "l4_hundred_years_war_joan": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1415 muster rolls",
+            "bullet": "In 1415, English clerks logged paid archers and arrows on muster rolls at Southampton."
+          },
+          {
+            "hint": "Longbowmen pay",
+            "bullet": "Sixpence-a-day longbowmen stood behind wooden stakes in soaking Agincourt mud."
+          },
+          {
+            "hint": "Logistics won",
+            "bullet": "Careful royal logistics and ordinary foot soldiers decided a fight famed as royal glory."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Clerks, fixed wages, and longbowmen won Agincourt in wet mud."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Muster Rolls & Archers 1415 mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "9af5969a2e",
+        "prose_fp": "ebda9204",
+        "question_hash": "ab05cb28f2"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Agincourt Carol",
+            "bullet": "The Agincourt Carol praised God and Henry V while leaving wages and mud out."
+          },
+          {
+            "hint": "Treaty of Troyes",
+            "bullet": "By 1420, the Treaty of Troyes briefly promised Henry the French royal crown."
+          },
+          {
+            "hint": "Paris hunger",
+            "bullet": "Paris diaries reveal steep bread prices and starvation crushing ordinary French townsfolk."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Carols praised Henry V while taxes and hunger hurt townsfolk."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Victory Songs & War Cost mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "32678114de",
+        "prose_fp": "2450cfdf",
+        "question_hash": "1d6c057e05"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Joan at 17",
+            "bullet": "Seventeen-year-old peasant Joan of Arc rode into war claiming God sent her to save France."
+          },
+          {
+            "hint": "Orléans May 1429",
+            "bullet": "Wearing male armour, she helped lift the English siege of Orléans in May 1429."
+          },
+          {
+            "hint": "Reims crown",
+            "bullet": "Two months later, Charles VII was crowned at Reims, turning morale back to France."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Joan rallied French morale at Orléans and crowned Charles VII."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Joan of Arc & Orléans 1429 mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "dab9d94210",
+        "prose_fp": "e2d699a8",
+        "question_hash": "8d6fd23327"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Rouen 1431 trial",
+            "bullet": "At Rouen in 1431, judges burned Joan for heresy over male dress and direct divine claims."
+          },
+          {
+            "hint": "French artillery",
+            "bullet": "Reformed French taxes funded permanent bronze cannons that smashed old stone walls."
+          },
+          {
+            "hint": "Castillon 1453",
+            "bullet": "French artillery crushed England’s last army in Gascony at Castillon in 1453."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Rouen made Joan a symbol while cannons won Castillon in 1453."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Rouen Trial & Cannons 1453 mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "b8a2280b63",
+        "prose_fp": "5487bfd9",
+        "question_hash": "971cdd4727"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Short vs long term",
+            "bullet": "Judged on short-term glory, Agincourt looked huge, yet significance measures lasting change."
+          },
+          {
+            "hint": "New war tools",
+            "bullet": "Ordinary archers and clerks proved kings leaned on paid planning, not chivalry alone."
+          },
+          {
+            "hint": "Home debt crisis",
+            "bullet": "Joan revived French unity while bronze cannons won 1453, sending war debt home to the 1450s."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "War debt and lost lands sparked England’s turmoil in the 1450s."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Significance Past 1453 mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "cf4b58f5e6",
+        "prose_fp": "4d6f3a4f",
+        "question_hash": "2545c48e62"
+      }
+    ],
+    "l5_wars_of_roses_bosworth": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "One plain rule",
+            "bullet": "Peace depended on one plain rule: a capable adult king holding baronial trust."
+          },
+          {
+            "hint": "1453 collapse",
+            "bullet": "Defeat in France in 1453 and Henry VI’s mental collapse opened rival noble warfare."
+          },
+          {
+            "hint": "Towton and 1483",
+            "bullet": "Snowy losses at Towton in 1461 and the 1483 princes’ crisis deepened royal instability."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Henry VI’s collapse after 1453 opened brutal noble clashes like Towton."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Weak Rule & Towton 1461 mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "abfe1a83ae",
+        "prose_fp": "0383f1aa",
+        "question_hash": "dd8d72d208"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Bosworth 1485",
+            "bullet": "Henry Tudor beat Richard III at Bosworth on 22 August 1485 with late Stanley backing."
+          },
+          {
+            "hint": "Thomas More view",
+            "bullet": "Tudor writer Thomas More painted Richard as a crooked usurper with a withered arm."
+          },
+          {
+            "hint": "Why Tudors told it",
+            "bullet": "Hostile hindsight helped Henry VII appear as England’s lawful rescuer from tyranny."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Victorious Tudor writers painted Richard as a twisted, evil usurper."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Tudor Tale of Richard III mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "443186c8d6",
+        "prose_fp": "fb774e88",
+        "question_hash": "2262277765"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "2005–2009 sweep",
+            "bullet": "Glenn Foard’s 2005 to 2009 survey swept Bosworth fields step by step with detectors."
+          },
+          {
+            "hint": "Shot and boar pin",
+            "bullet": "Thirty-four cannon shot and a silver-gilt boar badge turned up at Fenn Lane marshland."
+          },
+          {
+            "hint": "Fenn Lane shift",
+            "bullet": "Real metal moved the battlefield roughly two miles southwest from Ambion Hill."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Cannon shot and a boar badge relocated Bosworth two miles to Fenn Lane."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Bosworth Metal-Detector Dig mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "780a190406",
+        "prose_fp": "eaa865b1",
+        "question_hash": "aee6682bf0"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "2012 bone science",
+            "bullet": "The 2012 Leicester dig found Richard’s bones under Greyfriars with scoliosis yet normal arms."
+          },
+          {
+            "hint": "Village continuity",
+            "bullet": "Villages stayed medieval in daily faith and farming straight past 23 August 1485."
+          },
+          {
+            "hint": "1485–1517 bridge",
+            "bullet": "Henry VII wed Elizabeth of York, boosted the Tudor Rose, and rebuilt calm crown cash to 1517."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Bone tests refined myth while Henry VII quietly restored Tudor stability."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Leicester Dig & 1485–1517 mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "1469ed220b",
+        "prose_fp": "686bb6fd",
+        "question_hash": "16c54e645c"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Motive and sources",
+            "bullet": "Tudor books and modern digs disagree because they use different motives and evidence piles."
+          },
+          {
+            "hint": "Limits of digs",
+            "bullet": "Archaeology corrected maps and arm myths, though it cannot solve private 1483 motives."
+          },
+          {
+            "hint": "Bridge to Tudors",
+            "bullet": "Henry VII’s careful rule between 1485 and 1517 handed Henry VIII a stable, wealthy throne."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Different sources and motives split Tudor tales from modern archaeology."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Weighing Both Views mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "7b07955623",
+        "prose_fp": "81a8c3d2",
+        "question_hash": "436b9cd3fb"
+      }
+    ]
+  }
+}

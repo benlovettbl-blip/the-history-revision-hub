@@ -1,0 +1,487 @@
+[
+  {
+    "lesson_index": 0,
+    "lesson_id": "l1_parish_faith_calendars",
+    "lesson_label": "Enquiry 1",
+    "short_tab_title": "1. The Church-Ale",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · English Parish (15th Century)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "The Ale That Built the Tower",
+    "author": "HistoryStep · Grounded in English Churchwardens’ Accounts",
+    "provenance_note": "Original factual micro-history grounded in surviving late-medieval English parish churchwardens’ accounts (such as Ashburton, Bodmin, and Suffolk parish books).",
+    "author_context": "Many people imagine medieval churches run solely by distant bishops. Surviving parish notebooks show ordinary neighbours brewed ale, tallied pennies, and chose how to mend their own bells and roofs.",
+    "cover_image": "/images/medieval_lives_and_wars/mlw_l1_plate_feast_luttrell.jpg",
+    "cover_caption": "A medieval banquet table from the Luttrell Psalter, echoing the lively shared feasts held across English parishes.",
+    "vocabVault": [
+      {
+        "term": "Whitsun",
+        "pronunciation": "WIT-sun",
+        "def": "A warm late-spring church holiday seven weeks after Easter, popular for feasts."
+      },
+      {
+        "term": "Churchwarden",
+        "pronunciation": "CHURCH-wor-dun",
+        "def": "An ordinary villager elected each year to care for parish coins and repairs."
+      },
+      {
+        "term": "Rood screen",
+        "pronunciation": "ROOD skreen",
+        "def": "A brightly painted wooden screen separating the village nave from the altar."
+      },
+      {
+        "term": "Shilling",
+        "pronunciation": "SHIL-ing",
+        "def": "A silver money unit worth twelve pennies in medieval England."
+      }
+    ],
+    "extract": "Warm May sun slanted across the churchyard grass as neighbours hauled heavy wooden barrels past the stone porch. Nobody had sent gold from a royal palace or a bishop’s hall. That morning, the village was paying for its own church roof the lively medieval way: by throwing a Whitsun church-ale.\n\nTwo parish wives had brewed fresh ale from donated malt and barley grain. Tables groaned with loaves, roasted meat, and bright ribbons sold to laughing crowds. Children chased games between headstones while musicians played pipes beside the low wall.\n\nWhen dusk fell, two elected churchwardens counted every single penny by candlelight. Careful quill lines entered the church book in plain, tidy sums. Twenty-six shillings raised from the ale went straight into oak ladders, lead sheeting, and bright red paint for the wooden rood screen.\n\nFar overhead, painted Doom flames still warned neighbours to guard their souls from sin. Yet down beside the ale barrels, faith felt like shared music, warm bread, and neighbourly pride. Ordinary villagers did not just obey their parish church. Year after year, they built it, painted it, and kept its bells ringing with their own hands.",
+    "parent_discussion": [
+      {
+        "question": "Who raised the money for church repairs in this story?",
+        "answer": "Ordinary village neighbours raised it themselves through brewed ale, donated grain, and local games."
+      },
+      {
+        "question": "How does a church-ale change the stereotype of medieval peasants being silent and miserable?",
+        "answer": "It shows neighbours enjoying music, laughter, and real control over their local community building."
+      },
+      {
+        "question": "Why are tiny parish account books useful beside grand royal chronicles?",
+        "answer": "Chronicles record kings and battles, while parish books catch everyday teamwork, women’s brewing work, and local pride."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "At which late-spring holiday did parishes often hold a church-ale?",
+        "options": [
+          "Midwinter Eve",
+          "Whitsun holiday",
+          "Late October",
+          "Early January"
+        ],
+        "correctIndex": 1,
+        "feedback": "Whitsun fell in warm late spring, making it ideal for outdoor village feasts and fundraising."
+      },
+      {
+        "question": "Who counted the pennies in the parish book by candlelight?",
+        "options": [
+          "Royal tax judges",
+          "French merchants",
+          "Two churchwardens",
+          "Armed local lords"
+        ],
+        "correctIndex": 2,
+        "feedback": "Elected villagers called churchwardens tracked every penny raised and spent on repairs."
+      },
+      {
+        "question": "What did twenty-six shillings from the ale help pay for?",
+        "options": [
+          "Swords and armour",
+          "Oak ladders and paint",
+          "Horses for the king",
+          "New manor walls"
+        ],
+        "correctIndex": 1,
+        "feedback": "Parish cash funded practical repairs such as ladders, lead roofs, bells, and painted screens."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "What is a church-ale, and what does it prove about ordinary medieval villagers?",
+      "answer": "A parish feast raising money for roofs and bells, proving ordinary villagers actively ran and funded their local church."
+    },
+    "studio_audio": "/audio/reading/medieval_lives_and_wars/r0.mp3",
+    "studio_voice_label": "Studio Male Historian · Storied History",
+    "audio_file": "/audio/reading/medieval_lives_and_wars/r0.mp3"
+  },
+  {
+    "lesson_index": 1,
+    "lesson_id": "l2_medieval_women_agency",
+    "lesson_label": "Enquiry 2",
+    "short_tab_title": "2. Crossbows & Almonds",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "adapted_primary",
+    "source_type": "intimate_eyewitness",
+    "source_type_label": "Eyewitness Letter · Norfolk (c. 1448–1449)",
+    "is_primary": true,
+    "is_adapted": true,
+    "book_title": "Crossbows, Poleaxes and a Pound of Almonds",
+    "author": "Margaret Paston (Letter to John Paston I, lightly modernised)",
+    "provenance_note": "Lightly modernised from the surviving 15th-century Paston Letter held at the British Library (Add MS 34888), sent from Norfolk to London while Lord Moleyns disputed Gresham Manor.",
+    "author_context": "When rival armed men threatened her family’s Norfolk house in 1448, Margaret Paston wrote briskly to her husband away in London — switching without pause from siege weapons to winter shopping.",
+    "cover_image": "/images/medieval_lives_and_wars/mlw_l2_src_a_eleanor_charter.jpg",
+    "cover_caption": "A medieval noblewoman in prayer from a 12th-century royal psalter — paired here with Margaret Paston’s bold 15th-century household letter.",
+    "vocabVault": [
+      {
+        "term": "Windlass",
+        "pronunciation": "WIND-lus",
+        "def": "A winding crank used to pull back a heavy crossbow string tight."
+      },
+      {
+        "term": "Quarrels",
+        "pronunciation": "KWOR-ulz",
+        "def": "Short, thick wooden bolts with iron points fired from a crossbow."
+      },
+      {
+        "term": "Poleaxe",
+        "pronunciation": "POHL-aks",
+        "def": "A short wooden staff topped with an axe blade for close indoor defence."
+      },
+      {
+        "term": "Frieze",
+        "pronunciation": "FREEZ",
+        "def": "A sturdy, warm, coarse woollen cloth used for making everyday gowns."
+      }
+    ],
+    "extract": "Right worshipful husband, I send you my greetings. Please buy some crossbows, with windlasses to bend them and quarrels to shoot. Your houses here stand so low that no man can shoot out with a longbow. No matter how great our need, a tall bow will strike the timber beams.\n\nPlease also get two or three short poleaxes to keep indoors. Find as many padded coats of armour as you can. Neighbours warn that Lord Moleyns’s men still plan trouble around Gresham. I mean to guard our doors safely while you chase our legal case in London.\n\nNext, please buy one pound of almonds and one pound of sugar for the kitchen. Bring back warm frieze cloth too. I will sew new winter gowns for your children before the frost arrives. A single yard of broad black cloth will make a hood for myself.\n\nNext week, our clerk will write again with fresh news from Norfolk. Keep well in London and watch out for robbers along the road. Please hurry those weapons home before dark nights settle over Gresham. Written in haste, your faithful wife, Margaret Paston.",
+    "parent_discussion": [
+      {
+        "question": "Why did Margaret ask for crossbows rather than longbows?",
+        "answer": "Because the ceilings inside her Norfolk manor were too low for tall men to draw longbows indoors."
+      },
+      {
+        "question": "What makes the sudden jump from poleaxes to almonds and children’s gowns feel so human?",
+        "answer": "She was protecting her home from armed raiders while still planning meals and warm winter clothes for her children."
+      },
+      {
+        "question": "Does using a clerk to write her letter make Margaret any less in charge?",
+        "answer": "No — every tactical detail and shopping order clearly came from her own calm judgement."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Why were tall longbows useless inside Margaret’s house?",
+        "options": [
+          "The arrows stayed locked",
+          "The ceilings stood too low",
+          "Longbows rusted in rain",
+          "The yard lacked wooden posts"
+        ],
+        "correctIndex": 1,
+        "feedback": "Margaret carefully explained the low house walls blocked shooting longbows indoors."
+      },
+      {
+        "question": "Which two kitchen treats did Margaret ask John to buy?",
+        "options": [
+          "Honey and dried figs",
+          "Pepper and sweet wine",
+          "Almonds and white sugar",
+          "Salt pork and fresh plums"
+        ],
+        "correctIndex": 2,
+        "feedback": "She ordered one pound of almonds and one pound of sugar in the very same letter."
+      },
+      {
+        "question": "What did Margaret plan to sew from the frieze cloth?",
+        "options": [
+          "New flags for the roof",
+          "Warm gowns for the children",
+          "Sacks for heavy crossbow bolts",
+          "Blankets for horses outside"
+        ],
+        "correctIndex": 1,
+        "feedback": "She looked after her children’s warm winter gowns alongside manor defence."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "What two sides of medieval gentry life collide inside Margaret Paston’s 1448 letter?",
+      "answer": "Practical armed manor defence (crossbows, poleaxes) right alongside everyday household care (almonds, sugar, children’s gowns)."
+    },
+    "studio_audio": "/audio/reading/medieval_lives_and_wars/r1.mp3",
+    "studio_voice_label": "Studio Male Historian · Archival Reading",
+    "audio_file": "/audio/reading/medieval_lives_and_wars/r1.mp3"
+  },
+  {
+    "lesson_index": 2,
+    "lesson_id": "l3_four_nations_wales_scotland",
+    "lesson_label": "Enquiry 3",
+    "short_tab_title": "3. Freedom Is Noble",
+    "literary_mode": "verbatim_literature",
+    "provenance_tier": "verbatim_literature",
+    "source_type": "verbatim_literature",
+    "source_type_label": "Classic Scots Verse · c. 1375 (Public Domain)",
+    "is_primary": true,
+    "is_adapted": false,
+    "book_title": "Freedom Is a Noble Thing",
+    "author": "John Barbour (The Bruce, Book I, c. 1375)",
+    "provenance_note": "Public-domain Older Scots epic verse composed by Archdeacon John Barbour of Aberdeen roughly sixty years after Bannockburn, celebrating Scottish independence.",
+    "author_context": "Writing in Scotland after the hard Wars of Independence, John Barbour sang out why freedom mattered above comfort or gold. Read the bold Older Scots lines slowly aloud to catch their steady heartbeat.",
+    "cover_image": "/images/medieval_lives_and_wars/mlw_l3_plate_bannockburn.jpg",
+    "cover_caption": "A 15th-century Scottish chronicle drawing of knights and foot soldiers fighting below Stirling Castle at Bannockburn (1314).",
+    "vocabVault": [
+      {
+        "term": "Solace",
+        "pronunciation": "SOL-us",
+        "def": "Comfort, joy, or peace of mind during hard times."
+      },
+      {
+        "term": "Thirlage",
+        "pronunciation": "THUR-lij",
+        "def": "Older Scots word for bondage, being forced under another’s rule."
+      },
+      {
+        "term": "Wretch",
+        "pronunciation": "RECH",
+        "def": "A miserable or broken person without liberty or hope."
+      },
+      {
+        "term": "Free heart",
+        "pronunciation": "FREE hart",
+        "def": "A spirit that chooses courage and independence over fear."
+      }
+    ],
+    "extract": "<div class=\"reading-stanza\">A! Fredome is a noble thing!<br>Fredome mays man to haiff liking;<br>Fredome all solace to man giffis:<br>He levys at es that frely levys!</div>\n\n<div class=\"reading-stanza\">A noble hart may haiff nane es,<br>Na ellys nocht that may him ples,<br>Gyff fredome failyhe; for fre liking<br>Is yharnyt our all othir thing.</div>\n\n<div class=\"reading-stanza\">Na he that ay has levyt fre,<br>May nocht knaw weill the propyrte,<br>The angyr, na the wrechyt dome,<br>That is couplyt to foule thyrldome.</div>\n\nJohn Barbour wrote these ringing Older Scots lines in 1375. Sixty years had passed since Robert the Bruce broke English cavalry at Bannockburn on boggy ground. Scottish listeners also remembered the bold 1320 Declaration of Arbroath sent across Europe to the Pope. In plain English, Barbour says freedom brings true joy and ease. Someone who always lived free cannot picture the bitter pain of losing liberty. Read aloud beside warm hall fires across Scotland, these short rhyming couplets carried real pride. They reminded noble families and ordinary farmers alike that independence outranked comfort, fine clothes, or heavy bags of royal silver.",
+    "parent_discussion": [
+      {
+        "question": "Which words in the Older Scots lines sound almost identical to modern English?",
+        "answer": "Words like “fredome”, “noble thing”, “solace”, “hart”, “angyr”, and “frely levys” come straight through when spoken aloud."
+      },
+      {
+        "question": "Why does Barbour say a person who always lived free struggles to imagine bondage?",
+        "answer": "You only truly feel the pain and anger of losing freedom once another power takes away your right to choose."
+      },
+      {
+        "question": "How do Barbour’s 1375 lines echo the 1320 Declaration of Arbroath?",
+        "answer": "Both treat Scottish freedom as priceless — far more important than riches, comfort, or easy peace under English rule."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "What does Barbour call freedom in the very first line?",
+        "options": [
+          "A risky winter bet",
+          "A noble thing",
+          "A costly golden ring",
+          "A quiet abbey prayer"
+        ],
+        "correctIndex": 1,
+        "feedback": "His famous opening line cries: “A! Fredome is a noble thing!”"
+      },
+      {
+        "question": "Who wrote the long Scottish poem The Bruce around 1375?",
+        "options": [
+          "John Barbour of Aberdeen",
+          "Thomas More of London",
+          "Geoffrey Chaucer of Kent",
+          "King Edward I of England"
+        ],
+        "correctIndex": 0,
+        "feedback": "Archdeacon John Barbour penned The Bruce roughly sixty years after Bannockburn."
+      },
+      {
+        "question": "What does the Older Scots word “thyrldome” mean?",
+        "options": [
+          "Winning a royal horse",
+          "Bondage under another’s rule",
+          "Sailing home past storms",
+          "Building tall stone spires"
+        ],
+        "correctIndex": 1,
+        "feedback": "Thirlage or thyrldome meant living in unfree subjection rather than independence."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Which poem celebrated Scottish freedom sixty years after Bannockburn, and how does it sound?",
+      "answer": "John Barbour’s The Bruce (c. 1375), using bold Older Scots couplets to argue freedom beats riches or easy rule."
+    },
+    "studio_audio": "/audio/reading/medieval_lives_and_wars/r2.mp3",
+    "studio_voice_label": "Studio Male Historian · Classic Literature",
+    "audio_file": "/audio/reading/medieval_lives_and_wars/r2.mp3"
+  },
+  {
+    "lesson_index": 3,
+    "lesson_id": "l4_hundred_years_war_joan",
+    "lesson_label": "Enquiry 4",
+    "short_tab_title": "4. Joan’s Bold Letter",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "adapted_primary",
+    "source_type": "intimate_eyewitness",
+    "source_type_label": "Dictated Letter · France (March 1429)",
+    "is_primary": true,
+    "is_adapted": true,
+    "book_title": "Return Home to Your Own Country",
+    "author": "Joan of Arc (Letter to the King of England, March 1429)",
+    "provenance_note": "Lightly modernised from the surviving French chancery text recorded during Joan of Arc’s 1431 trial record (originally dictated before the relief of Orléans).",
+    "author_context": "At just seventeen years old, peasant-born Joan of Arc could not sign her own name yet dictated a fearless letter straight to England’s king and battlefield captains outside Orléans.",
+    "cover_image": "/images/medieval_lives_and_wars/mlw_l4_src_e_joan_armour.jpg",
+    "cover_caption": "Late 15th-century French miniature depicting Joan of Arc in steel plate armour carrying her painted banner.",
+    "vocabVault": [
+      {
+        "term": "The Maid",
+        "pronunciation": "thuh MAYD",
+        "def": "Joan of Arc’s own name for herself (La Pucelle), signalling purity and youth."
+      },
+      {
+        "term": "Orléans",
+        "pronunciation": "or-lay-ON",
+        "def": "A vital walled French city on the River Loire besieged by English troops in 1429."
+      },
+      {
+        "term": "Chancery",
+        "pronunciation": "CHAN-suh-ree",
+        "def": "The royal writing office keeping official copies of letters and orders."
+      },
+      {
+        "term": "Herald",
+        "pronunciation": "HER-uld",
+        "def": "A sworn messenger carrying formal letters between rival armies."
+      }
+    ],
+    "extract": "King of England, and you Duke of Bedford, answer to the King of Heaven. Give back to the Maid the keys of all good French towns you took. God sent me here to claim them for France.\n\nI am ready to make peace if you act fairly. Give up France and pay for what you ruined during these long wars. And you archers and soldiers standing before Orléans, go home now. Leave swiftly for your own country, for God’s sake.\n\nIf you refuse, expect news of the Maid very soon. You will face great sorrow if you stay beside these walls. I command these armies today. Wherever I meet your troops in France, I will drive them straight out.\n\nTwo years later, English-backed judges read these fierce words back in 1431 at Rouen. They used her bold letter to accuse her of defying nobles, soldiers, and Church priests. Yet in spring 1429, a single royal herald carrying that short page stunned proud English captains from Normandy all the way back to London. She had offered peace, then warned of defeat without blinking.",
+    "parent_discussion": [
+      {
+        "question": "Notice Joan offers peace before warning of war — why include both?",
+        "answer": "She follows Christian wartime rules by offering a peaceful exit first, yet signals total confidence if England stays."
+      },
+      {
+        "question": "Who else does Joan speak directly to besides the king and Duke of Bedford?",
+        "answer": "She speaks straight to ordinary archers and foot soldiers waiting outside Orléans’s walls."
+      },
+      {
+        "question": "Why did judges read this exact letter against her at Rouen in 1431?",
+        "answer": "A teenage peasant calling herself commander of armies challenged both royal pride and Church authority."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Which besieged French city does Joan mention in her 1429 letter?",
+        "options": [
+          "Orléans on the Loire",
+          "Southampton by the sea",
+          "York beside northern hills",
+          "Stirling near wet bogs"
+        ],
+        "correctIndex": 0,
+        "feedback": "Joan warned English troops camped outside Orléans to return home immediately."
+      },
+      {
+        "question": "What does Joan tell the English king to hand back first?",
+        "options": [
+          "Ten silver crown seals",
+          "The keys of French towns",
+          "All tall yew longbows",
+          "Royal wine barrels"
+        ],
+        "correctIndex": 1,
+        "feedback": "She demanded the keys of every captured French town before offering peace."
+      },
+      {
+        "question": "Where were Joan’s bold words read back aloud as evidence in 1431?",
+        "options": [
+          "Inside London’s Tower",
+          "At her Rouen trial",
+          "Beside Agincourt’s wood",
+          "On Paris’s market square"
+        ],
+        "correctIndex": 1,
+        "feedback": "Judges at Rouen cited her letter to argue she defied royal and Church order."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Who did Joan of Arc address in March 1429 besides England’s king, and why did it shock nobles?",
+      "answer": "She spoke directly to ordinary archers before Orléans and called herself commander — overturning normal rank and gender rules."
+    },
+    "studio_audio": "/audio/reading/medieval_lives_and_wars/r3.mp3",
+    "studio_voice_label": "Studio Male Historian · Archival Reading",
+    "audio_file": "/audio/reading/medieval_lives_and_wars/r3.mp3"
+  },
+  {
+    "lesson_index": 4,
+    "lesson_id": "l5_wars_of_roses_bosworth",
+    "lesson_label": "Enquiry 5",
+    "short_tab_title": "5. Finding Real Bosworth",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Leicestershire (2009)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "Two Miles From the Wrong Hill",
+    "author": "HistoryStep · Grounded in the 2005–2009 Bosworth Survey",
+    "provenance_note": "Original factual micro-history grounded in Dr Glenn Foard’s Battlefields Trust / Heritage Lottery Bosworth survey (2005–2009) and the 1486 Croyland Chronicle.",
+    "author_context": "For five hundred years, tourists climbed Ambion Hill believing Richard III fell right there. Then patient detectorists sweeping mud two miles away rewrote every history book.",
+    "cover_image": "/images/medieval_lives_and_wars/mlw_l5_banner.jpg",
+    "cover_caption": "Open Leicestershire ploughland near Bosworth where archaeologists uncovered cannon shot and Richard III’s boar emblem.",
+    "vocabVault": [
+      {
+        "term": "Round shot",
+        "pronunciation": "ROWND shot",
+        "def": "Solid lead or iron cannonballs fired across late medieval battlefields."
+      },
+      {
+        "term": "Silver-gilt",
+        "pronunciation": "SIL-ver gilt",
+        "def": "Solid silver coated thinly in bright gold, worn by rich knights."
+      },
+      {
+        "term": "Survey",
+        "pronunciation": "SUR-vay",
+        "def": "Carefully scanning ground step by step to log every buried clue."
+      },
+      {
+        "term": "Marsh",
+        "pronunciation": "MARSH",
+        "def": "Soft, waterlogged flat ground capable of trapping heavy warhorses."
+      }
+    ],
+    "extract": "Wind rattled across cold ploughed fields in Leicestershire as volunteers walked shoulder to shoulder in straight lines. Each time a metal detector beeped, nobody dug wild holes for treasure. Instead, the team logged the exact map spot, tagged the grey soil, and kept walking.\n\nFor months, traditional Ambion Hill gave up almost nothing from 1485. Historians felt puzzled. Had old Victorian guidebooks pointed tourists to the wrong hill for over a century?\n\nThen the beeps turned steady two miles away beside flat ground at Fenn Lane. Up came small grey lead balls — thirty-four medieval round shot, the largest scatter ever found from a European battle of that age. Soon after, in 2009, one detector beeped sharply near old drained marshland. Brushed clean of mud, a palm-small silver-gilt white boar gleamed back at the sky.\n\nOnly a trusted knight riding close to King Richard III wore a boar badge coated in gold. That single pin could never solve who murdered the princes in the Tower. Yet together with iron shot, it pulled five hundred years of maps sideways — proving even famous stories wait quietly beneath our boots for sharper clues.",
+    "parent_discussion": [
+      {
+        "question": "Why did volunteers log the exact map spot of every beep instead of just collecting shiny metal?",
+        "answer": "Patterns of where shot and badges clustered together proved where lines stood and where fighting happened."
+      },
+      {
+        "question": "Why did silver-gilt matter more than a cheap lead pin?",
+        "answer": "Only a wealthy knight fighting right near Richard III would wear a gold-coated household badge."
+      },
+      {
+        "question": "What mystery does the white boar badge still leave unanswered?",
+        "answer": "It relocates the battlefield, yet cannot reveal who killed the princes in the Tower two years earlier."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "How far from Ambion Hill did archaeologists find the real Bosworth clues?",
+        "options": [
+          "About two miles away",
+          "Directly under the car park",
+          "Ten yards from the sign",
+          "Fifty miles north in York"
+        ],
+        "correctIndex": 0,
+        "feedback": "Fenn Lane lay roughly two miles southwest of the traditional hilltop monument."
+      },
+      {
+        "question": "How many medieval cannon round shot did the survey uncover?",
+        "options": [
+          "Four small stone balls",
+          "Thirty-four round shot",
+          "Two hundred iron darts",
+          "Zero gunpowder finds"
+        ],
+        "correctIndex": 1,
+        "feedback": "Thirty-four round shot marked the biggest medieval scatter recorded in Europe."
+      },
+      {
+        "question": "Which animal appeared on the tiny silver-gilt livery badge found in 2009?",
+        "options": [
+          "A red dragon",
+          "A white swan",
+          "A white boar",
+          "A golden lion"
+        ],
+        "correctIndex": 2,
+        "feedback": "The white boar was Richard III’s personal household emblem."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "What did the 2009 Bosworth white boar badge prove — and what could it NOT prove?",
+      "answer": "It proved a high-ranking knight near Richard fought at Fenn Lane two miles from Ambion Hill; it could not prove who killed the princes."
+    },
+    "studio_audio": "/audio/reading/medieval_lives_and_wars/r4.mp3",
+    "studio_voice_label": "Studio Male Historian · Storied History",
+    "audio_file": "/audio/reading/medieval_lives_and_wars/r4.mp3"
+  }
+]

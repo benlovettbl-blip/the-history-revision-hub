@@ -1,0 +1,1991 @@
+{
+  "unitId": "medieval_lives_and_wars",
+  "version": 1,
+  "lessons": [
+    {
+      "lessonId": "l1_parish_faith_calendars",
+      "num": "01",
+      "shortTitle": "Parish Faith & Calendars",
+      "label": "Parish Faith, Calendars & Lived Belief (c. 1150–1485)",
+      "takeaway": "Doom murals warned of judgement, yet feast calendars, church-ales, bright glass, and local charity made the parish church a shared village home.",
+      "cover": {
+        "title": "Beyond Fear of Hell: Inside a Medieval Parish",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How far did the parish church shape everyday medieval life beyond warnings of judgement and flames?",
+        "hookSub": "Salisbury Doom mural, eighty yearly rest days, churchwardens, Whitsun church-ales, and oak misericords.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Holy Trinity Church nave, Blythburgh, Suffolk (CC BY-SA)",
+        "image": "/images/medieval_lives_and_wars/mlw_l1_banner.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Painted Arch Warnings",
+          "date": "15th Century",
+          "top": {
+            "kicker": "LATIN SERVICES",
+            "title": "Few Understood Latin",
+            "sub": "Wall art taught **sin and salvation** without needing **books**",
+            "tone": "red"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "PURGATORY BELIEF",
+            "title": "Prayers Shortened Pain",
+            "sub": "Living neighbours prayed for **dead souls** on **Earth**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Time & Rest Days",
+          "date": "Year Round",
+          "kicker": "NO WRISTWATCH",
+          "num": "80 Rest Days",
+          "sub": "Bells and **saints’ days** shaped work and rest beyond harvest",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · FARM SEASONS",
+              "title": "Calendar Books",
+              "sub": "Tracked **ploughing, sowing, and feasts** month by month",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · WINTER LIGHT",
+              "title": "Tall Lancet Glass",
+              "sub": "York’s **Five Sisters** brightened cold **grey stones**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Parish Self-Help",
+          "date": "Whitsun",
+          "kicker": "LOCAL FUNDING",
+          "num": "2 Wardens",
+          "sub": "Villagers picked **two churchwardens** each year to guard **keys and coins**",
+          "tone": "blue",
+          "bullets": [
+            "Guilds bought **wax candles** for dead neighbours",
+            "**Church-ales** turned fundraising into a **feast**",
+            "Books tracked **roof lead, bells, and painted roods**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Bright Colour vs Bare Stone",
+          "date": "Craft & Travel",
+          "top": {
+            "kicker": "MODERN MYTH",
+            "num": "Grey Stone",
+            "sub": "People imagine **dark, silent, bare** medieval churches",
+            "tone": "red"
+          },
+          "pill": "REALITY",
+          "bottom": {
+            "kicker": "MEDIEVAL PARISH",
+            "title": "Paint, Humour & Roads",
+            "sub": "**Ochre, gold, carved swans**, and **pilgrimage shrines**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "Everyday Wills",
+          "date": "Late Medieval",
+          "top": {
+            "kicker": "HUMBLE BEQUESTS",
+            "title": "A Cow or Four Pence",
+            "sub": "Ordinary villagers left gifts for **altar candles**",
+            "tone": "gold"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "NEIGHBOURLY CARE",
+            "title": "Mending Muddy Roads",
+            "sub": "Faith paired **prayer** with **practical local help**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Parish Clues",
+          "date": "c. 1150–1485",
+          "rows": [
+            {
+              "kicker": "1 · WARNING",
+              "title": "Salisbury Doom Mural",
+              "sub": "Flames and **saved souls** painted **above the arch**",
+              "tone": "red"
+            },
+            {
+              "kicker": "2 · COMMUNITY",
+              "title": "Church-Ales & Guilds",
+              "sub": "**Feasts, bells, and roofs** paid for by **villagers**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · WONDER",
+              "title": "Glass & Swan Carvings",
+              "sub": "**Bright colour and wit** hidden across **choir seats**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Fear & Belonging Together",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "FEAR",
+              "title": "Real Judgement",
+              "body": "**Doom murals** warned rich and poor alike of **sin and hellfire**."
+            },
+            {
+              "kicker": "COMMUNITY",
+              "title": "Built by Villagers",
+              "body": "**Churchwardens, guilds, and ales** funded shared local care."
+            },
+            {
+              "kicker": "CHANGE",
+              "title": "Before the Tudors",
+              "body": "Colourful stone halls thrived long before **Reformation changes**."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Roughly how many rest days did Sundays and saints’ days give villagers each year?",
+          "opts": [
+            "About eighty days",
+            "About twelve days",
+            "About two hundred days"
+          ],
+          "ans": 0,
+          "fb": "Outside busy harvest weeks, Sundays and saints’ days brought roughly eighty rest days every year."
+        },
+        {
+          "q": "What did villagers do at a Whitsun church-ale?",
+          "opts": [
+            "Paid royal taxes to sheriffs",
+            "Sold home-brewed ale and bread to repair the church",
+            "Voted on new laws for Parliament"
+          ],
+          "ans": 1,
+          "fb": "Church-ales turned fundraising into lively village feasts that funded roofs, bells, and painted screens."
+        },
+        {
+          "q": "What were carved oak misericords hidden underneath?",
+          "opts": [
+            "High altar tables",
+            "Churchyard stone crosses",
+            "Folding wooden choir seats"
+          ],
+          "ans": 2,
+          "fb": "Woodcarvers tucked swans, foxes, and everyday jokes under folding choir seats."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l1_banner.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 8.68,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "England, 1150 to 1485. How far did the village parish church shape daily life beyond simple fear of Hell?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Salisbury Doom Mural",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l1_src_a_doom_salisbury.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 8.68,
+          "durSec": 12.96,
+          "isPullBack": false,
+          "scale": 1.54,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Services ran in Latin, which few farmers understood. Painters covered church arches with bold Doom murals instead. Demons dragged rich and poor toward flames, warning souls about purgatory."
+        },
+        {
+          "id": "b2",
+          "label": "3. Eighty Rest Days",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l1_src_b_sarum_calendar.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 21.64,
+          "durSec": 11.88,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Yet bells and saints’ days also built rhythm into hard farming years. Apart from harvest rushes, Sundays and feast days gave ordinary families roughly eighty rest days every year."
+        },
+        {
+          "id": "b3",
+          "label": "4. Light Through Tall Glass",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l1_plate_stained_glass.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 33.52,
+          "durSec": 12.62,
+          "isPullBack": false,
+          "scale": 1.5,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Churches were never bare grey stone. Towering lancets like York’s Five Sisters poured cool daylight across winter stone. Other walls glowed in rich ochre, crimson, and painted gold."
+        },
+        {
+          "id": "b4",
+          "label": "5. Ales & Churchwardens",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l1_plate_feast_luttrell.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 46.14,
+          "durSec": 12.11,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Neighbours did not wait for bishops to repair roofs. Two elected churchwardens guarded keys and tallied coins. At Whitsun, lively church-ales sold home-brewed ale to mend bells."
+        },
+        {
+          "id": "b5",
+          "label": "6. Hidden Humour in Oak",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l1_src_e_misericord.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 58.25,
+          "durSec": 11.94,
+          "isPullBack": false,
+          "scale": 1.52,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Craft carried warmth and wit. Beneath folding wooden choir seats, English carvers hid plump swans, foxes, and playful farm scenes. Ordinary worship left real room for humour."
+        },
+        {
+          "id": "b6",
+          "label": "7. Shrines & Humbler Wills",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/medieval_lives_and_wars/museum/mlw_mus_nottingham_alabaster.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 70.19,
+          "durSec": 12.39,
+          "isPullBack": false,
+          "scale": 1.44,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Parishes bought carved Nottingham altar panels and walked miles on pilgrimage to shrines like Canterbury or Walsingham. Humble wills even left cows or pennies to mend muddy roads."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Clues Together",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l1_src_a_doom_salisbury.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 82.59,
+          "durSec": 9.93,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Hold judgement beside feast days and carved oak swans. Calling medieval belief pure terror misses half the community that villagers built with their own hands.",
+          "compareImages": [
+            {
+              "label": "Salisbury Doom Mural",
+              "src": "/images/medieval_lives_and_wars/mlw_l1_src_a_doom_salisbury.jpg"
+            },
+            {
+              "label": "Luttrell Feast Scene",
+              "src": "/images/medieval_lives_and_wars/mlw_l1_plate_feast_luttrell.jpg"
+            },
+            {
+              "label": "Oak Swan Misericord",
+              "src": "/images/medieval_lives_and_wars/mlw_l1_src_e_misericord.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l1_banner.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 8,
+          "graphicPart": null,
+          "startSec": 92.52,
+          "durSec": 12,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Doom murals brought real warning. Yet churchwardens, guilds, and bright colour turned local stone churches into shared village homes filled with rest, art, and hope."
+        },
+        {
+          "id": "b9",
+          "label": "10. Next: Medieval Women",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l1_banner.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 9,
+          "graphicPart": null,
+          "startSec": 104.52,
+          "durSec": 11.31,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Men ran pulpits and royal courts, yet women stood right inside guilds and manors. Next, meet a queen, a mystic, and a mother ordering crossbows."
+        }
+      ],
+      "audio": "/audio/visual_sheets/medieval_lives_and_wars/l01_cinema.mp3?v=b43e9ae0",
+      "durationSec": 115.8
+    },
+    {
+      "lessonId": "l2_medieval_women_agency",
+      "num": "02",
+      "shortTitle": "Medieval Women’s Agency",
+      "label": "Medieval Women: Agency, Power & Voice (c. 1150–1450)",
+      "takeaway": "Eleanor of Aquitaine, Margery Kempe, and Margaret Paston held different ranks, yet each claimed real agency inside a male-dominated society.",
+      "cover": {
+        "title": "Three Ranks, Real Power: Medieval Women",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How similarly did Eleanor of Aquitaine, Margery Kempe, and Margaret Paston exercise power in a man’s world?",
+        "hookSub": "Royal regency at sixty-seven, England’s first autobiography, crossbows and almonds at Gresham, and ordinary brewers.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Fontevraud Abbey aerial view, France (CC BY-SA)",
+        "image": "/images/medieval_lives_and_wars/mlw_l2_banner.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_actions",
+          "badge": "Eleanor of Aquitaine",
+          "date": "1173–1189",
+          "kicker": "QUEEN & REGENT",
+          "num": "Age 67",
+          "sub": "Ruled England for **Richard I** after years locked in a castle",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · LAND BY BIRTH",
+              "title": "Southern France",
+              "sub": "Twice a queen beside **France and England**",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · ACTIVE REGENT",
+              "title": "Signed Orders",
+              "sub": "Raised **taxes**, freed prisoners, kept **princes calm**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Margery Kempe",
+          "date": "c. 1373–1438",
+          "top": {
+            "kicker": "KING’S LYNN BREWER",
+            "title": "Fourteen Children & Travel",
+            "sub": "Walked on **pilgrimage** to **Rome and Jerusalem**",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "SPOKEN AUTOBIOGRAPHY",
+            "title": "Hired a Scribe",
+            "sub": "Answered **York’s archbishop** and shaped England’s **first memoir**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Margaret Paston",
+          "date": "1448",
+          "kicker": "GRESHAM MANOR",
+          "num": "One Letter",
+          "sub": "Guarded a **Norfolk house and children** while her husband chased **law papers**",
+          "tone": "red",
+          "bullets": [
+            "Ordered **crossbows** for low manor windows",
+            "Asked for **poleaxes and padded coats**",
+            "Added **almonds, sugar, and winter cloth**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Who Survives in Writing?",
+          "date": "Archives",
+          "top": {
+            "kicker": "CASTLES & CHESTS",
+            "num": "Loudest",
+            "sub": "**Queens and gentry** saved parchment inside **vaults**",
+            "tone": "gold"
+          },
+          "pill": "SILENCE GAP",
+          "bottom": {
+            "kicker": "VILLAGE WOMEN",
+            "title": "Brewed, Spun & Sold",
+            "sub": "Ordinary workers left **far fewer written sheets**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "Scholars & Scribes",
+          "date": "15th Century",
+          "top": {
+            "kicker": "CHRISTINE DE PIZAN",
+            "title": "Paid Female Author",
+            "sub": "Published books defending **women’s worth**",
+            "tone": "gold"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "SHARED LIMITS",
+            "title": "Men Held Formal Law",
+            "sub": "Women pushed back through **faith, letters, and courage**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Ranks Compared",
+          "date": "c. 1150–1450",
+          "rows": [
+            {
+              "kicker": "1 · ROYAL COURT",
+              "title": "Eleanor of Aquitaine",
+              "sub": "Used **birth lands, taxes, and regency**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · BUSY TOWN",
+              "title": "Margery Kempe",
+              "sub": "Used **faith, pilgrimage, and spoken voice**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · GENTRY MANOR",
+              "title": "Margaret Paston",
+              "sub": "Used **letters, weapons, and law**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Power Wore Many Disguises",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "DIFFERENCE",
+              "title": "Different Tools",
+              "body": "Each woman acted inside **royal, spiritual, or manor** ranks."
+            },
+            {
+              "kicker": "SIMILARITY",
+              "title": "Shared Determination",
+              "body": "All three used **voice, law, and skill** against **male control**."
+            },
+            {
+              "kicker": "SOURCE GAP",
+              "title": "Missing Peasants",
+              "body": "Archival paper preserved **wealthy wives** far more than **labourers**."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "How old was Eleanor of Aquitaine when she governed England as regent for Richard I?",
+          "opts": [
+            "Twenty-four",
+            "Sixty-seven",
+            "Forty-two"
+          ],
+          "ans": 1,
+          "fb": "After years imprisoned by Henry II, Eleanor stepped free at age sixty-seven to rule while Richard I went on crusade."
+        },
+        {
+          "q": "How did Margery Kempe produce England’s earliest surviving autobiography?",
+          "opts": [
+            "She carved it onto wooden doors",
+            "She wrote it in Latin at Oxford",
+            "She dictated her life story to a hired scribe"
+          ],
+          "ans": 2,
+          "fb": "Margery could not write herself, so she dictated The Book of Margery Kempe to a scribe."
+        },
+        {
+          "q": "Why did Margaret Paston ask for crossbows instead of longbows in 1448?",
+          "opts": [
+            "Her manor houses were too low for shooting longbows out",
+            "Longbows had been banned across Norfolk",
+            "She wanted crossbows solely for deer hunting"
+          ],
+          "ans": 0,
+          "fb": "Margaret warned John Paston that the house walls were so low no defender could draw a tall longbow inside."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l2_banner.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 9.69,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "1150 to 1450. How similarly did Eleanor of Aquitaine, Margery Kempe, and Margaret Paston claim real power in a man’s world?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Eleanor’s Tomb & Lands",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l2_plate_eleanor_effigy.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 9.69,
+          "durSec": 11.73,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "Stone carvers laid Eleanor of Aquitaine calmly reading a book, not holding a needle. Born rich in southern France, she shaped royal politics across six decades and two kingdoms."
+        },
+        {
+          "id": "b2",
+          "label": "3. Regent at Sixty-Seven",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l2_src_a_eleanor_charter.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 21.42,
+          "durSec": 11.06,
+          "isPullBack": false,
+          "scale": 1.5,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Even after Henry II locked her up for backing her sons’ revolt in 1173, Eleanor bounced back. At sixty-seven she rode as regent, raising taxes and freeing prisoners."
+        },
+        {
+          "id": "b3",
+          "label": "4. Margery’s Spoken Book",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l2_src_e_margery_ms.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 32.48,
+          "durSec": 12.43,
+          "isPullBack": false,
+          "scale": 1.52,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Townswoman Margery Kempe wore no crown. She brewed ale, raised fourteen children, travelled to Rome and Jerusalem, faced York’s archbishop, and hired a scribe for England’s earliest autobiography."
+        },
+        {
+          "id": "b4",
+          "label": "5. Margaret’s Crossbow Letter",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/medieval_lives_and_wars/museum/mlw_mus_book_of_hours.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 44.91,
+          "durSec": 11.25,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "In 1448, armed men threatened the Paston manor in Norfolk. Margaret Paston wrote calmly to her husband asking for crossbows, poleaxes, almonds, sugar, and woollen children’s cloth."
+        },
+        {
+          "id": "b5",
+          "label": "6. Who Appears in Manuscripts?",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l2_src_d_queen_mary_feast.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 56.16,
+          "durSec": 13.01,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 38,
+          "subtitle": "Painted feast pages spotlight wealthy ladies dressed in fine cloth. Ordinary peasant wives brewed ale, spun wool, traded cheese, and harvested wheat — yet left far fewer surviving letters."
+        },
+        {
+          "id": "b6",
+          "label": "7. Christine de Pizan’s Pen",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l2_plate_scribes_women.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 69.17,
+          "durSec": 10.64,
+          "isPullBack": false,
+          "scale": 1.5,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 54,
+          "subtitle": "French scholar Christine de Pizan even earned a living publishing books on women’s worth. Paper saved in vaults makes elite women louder, yet real agency reached every street."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Voices Together",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l2_plate_eleanor_effigy.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 79.81,
+          "durSec": 9.89,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "A queen signed decrees, a mystic debated bishops, and a scholar sold books. Their tools differed sharply, yet none waited silently for men to decide.",
+          "compareImages": [
+            {
+              "label": "Eleanor’s Effigy",
+              "src": "/images/medieval_lives_and_wars/mlw_l2_plate_eleanor_effigy.jpg"
+            },
+            {
+              "label": "Margery Kempe MS",
+              "src": "/images/medieval_lives_and_wars/mlw_l2_src_e_margery_ms.jpg"
+            },
+            {
+              "label": "Christine de Pizan",
+              "src": "/images/medieval_lives_and_wars/mlw_l2_plate_scribes_women.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l2_banner.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 8,
+          "graphicPart": null,
+          "startSec": 89.7,
+          "durSec": 10.33,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "None overturned a society where kings and husbands held formal control. Still, comparing three ranks proves female power stretched across courts, towns, and manor halls."
+        },
+        {
+          "id": "b9",
+          "label": "10. Next: Four Nations",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l2_banner.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 9,
+          "graphicPart": null,
+          "startSec": 100.03,
+          "durSec": 11.83,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "While families held manors, kings fought hard to reshape Britain’s borders. Next, why did England’s armies conquer Wales yet fail to hold Scotland?"
+        }
+      ],
+      "audio": "/audio/visual_sheets/medieval_lives_and_wars/l02_cinema.mp3?v=b7a85957",
+      "durationSec": 111.9
+    },
+    {
+      "lessonId": "l3_four_nations_wales_scotland",
+      "num": "03",
+      "shortTitle": "Wales & Scotland (1277–1406)",
+      "label": "Four Nations: Edward I, Wales & Scotland (1277–1406)",
+      "takeaway": "Closer borders, divided Welsh princes, English law, and sea-supplied stone castles locked down Wales, while a united crown, terrain, and schiltrons kept Scotland independent.",
+      "cover": {
+        "title": "Why Did Wales Fall While Scotland Stayed Free?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did England’s kings conquer Wales yet fail to keep control of Scotland between 1277 and 1406?",
+        "hookSub": "Cyfraith Hywel, Cilmeri 1282, the Iron Ring of castles, Bannockburn 1314, Arbroath 1320, and Glyndŵr’s Pennal Letter.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Harlech Castle overlooking Tremadog Bay, North Wales (CC BY-SA)",
+        "image": "/images/medieval_lives_and_wars/mlw_l3_banner.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Wales Before Conquest",
+          "date": "1282",
+          "top": {
+            "kicker": "CYFRAITH HYWEL",
+            "title": "Proud Native Law",
+            "sub": "Welsh families relied on **compensation and fairness**",
+            "tone": "gold"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "CILMERI, DEC 1282",
+            "title": "Llywelyn Killed",
+            "sub": "Rival Welsh lords split loyalties before **Edward I struck**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Locking Down Wales",
+          "date": "1284",
+          "kicker": "STATUTE OF RHUDDLAN",
+          "num": "Iron Ring",
+          "sub": "Stone castles plus **English sheriffs and shires** swept North Wales",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · SEA SUPPLY",
+              "title": "Coastal Castles",
+              "sub": "**Conwy, Caernarfon, Harlech** fed straight by ships",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · ROYAL LAW",
+              "title": "English Courts",
+              "sub": "Replaced **Welsh criminal law** across new shires",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Bannockburn Victory",
+          "date": "June 1314",
+          "kicker": "ROBERT THE BRUCE",
+          "num": "Schiltron",
+          "sub": "Disciplined **Scottish spear circles** broke **heavy cavalry** on boggy ground",
+          "tone": "blue",
+          "bullets": [
+            "Scotland stood as **one united crown**",
+            "**Long supply roads** strained English armies",
+            "Wet streams trapped **Edward II’s knights**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Ink & National Pride",
+          "date": "1320 vs 1406",
+          "top": {
+            "kicker": "SCOTLAND • 1320",
+            "num": "Arbroath",
+            "sub": "Vowed **never to yield** while **a hundred lived**",
+            "tone": "blue"
+          },
+          "pill": "SOVEREIGNTY",
+          "bottom": {
+            "kicker": "WALES • 1406",
+            "title": "Pennal Letter",
+            "sub": "**Owain Glyndŵr** dreamed of **two Welsh universities**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "Geography Decides",
+          "date": "Four Nations",
+          "top": {
+            "kicker": "WALES",
+            "title": "Close & Divided",
+            "sub": "Short English reach plus **coastal ship supply**",
+            "tone": "red"
+          },
+          "connector": "≠",
+          "bottom": {
+            "kicker": "SCOTLAND",
+            "title": "Distant & United",
+            "sub": "One king, **northern hills**, and **French allies**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Key Turning Points",
+          "date": "1282–1406",
+          "rows": [
+            {
+              "kicker": "1 · WALES 1284",
+              "title": "Castles & Shires",
+              "sub": "**Sea-fed walls** enforced **English law**",
+              "tone": "red"
+            },
+            {
+              "kicker": "2 · SCOTLAND 1314",
+              "title": "Bannockburn Spears",
+              "sub": "**Bruce’s schiltrons** broke **English knights**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · DOCUMENTS",
+              "title": "Arbroath & Pennal",
+              "sub": "Both realms defended **freedom in ink**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "No Single Cause Alone",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "UNITY",
+              "title": "One Crown vs Split Lords",
+              "body": "United **Scotland** held stronger than **divided Welsh princes**."
+            },
+            {
+              "kicker": "GEOGRAPHY",
+              "title": "Supply & Castles",
+              "body": "Ships fed **Wales’s Iron Ring**, while **Scottish roads** stretched thin."
+            },
+            {
+              "kicker": "IDENTITY",
+              "title": "Pride Endured",
+              "body": "**Arbroath** and **Glyndŵr** prove both nations kept sharp pride."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What was Cyfraith Hywel?",
+          "opts": [
+            "A tax on Scottish wool",
+            "A native Welsh law system built on compensation",
+            "Edward I’s ring of coastal castles"
+          ],
+          "ans": 1,
+          "fb": "Before Edward I’s conquest, Welsh families lived under Cyfraith Hywel, their own respected law code."
+        },
+        {
+          "q": "What Scottish tactic stopped Edward II’s heavy horses at Bannockburn in 1314?",
+          "opts": [
+            "Dense spear circles called schiltrons",
+            "Coastal bronze cannon batteries",
+            "Welsh longbows fired from towers"
+          ],
+          "ans": 0,
+          "fb": "Robert the Bruce drilled Scottish troops into tight spear circles called schiltrons on wet ground."
+        },
+        {
+          "q": "What did Owain Glyndŵr request inside his 1406 Pennal Letter to France?",
+          "opts": [
+            "Control over London’s Tower",
+            "Ships to conquer Normandy",
+            "An independent Welsh Church and two Welsh universities"
+          ],
+          "ans": 2,
+          "fb": "Glyndŵr asked France for backing to build an independent Welsh Church and two universities."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l3_banner.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 8.62,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Four Nations, 1277 to 1406. Why did England’s kings conquer Wales yet fail to keep control of Scotland?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Cyfraith Hywel & 1282",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l3_src_a_cyfraith_hywel.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 8.62,
+          "durSec": 15.27,
+          "isPullBack": false,
+          "scale": 1.5,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 44,
+          "subtitle": "Wales was never an empty borderland. Families lived under Cyfraith Hywel, native law balancing compensation and fairness. When English troops killed Prince Llywelyn in December 1282, rival Welsh lords stood divided."
+        },
+        {
+          "id": "b2",
+          "label": "3. The Iron Ring of Castles",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l3_plate_caernarfon.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 23.89,
+          "durSec": 12.2,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Edward I backed conquest with stone. Masons raised an Iron Ring of castles at Conwy, Caernarfon, Harlech, and Rhuddlan. Supply ships sailed right into sea gates beneath towering walls."
+        },
+        {
+          "id": "b3",
+          "label": "4. Statute of Rhuddlan",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l3_src_e_rhuddlan.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 36.09,
+          "durSec": 12.03,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "In 1284, the Statute of Rhuddlan replaced Welsh criminal law with English sheriffs, courts, and shires. Heavy walls plus royal cash drained taxes yet locked down northern Wales."
+        },
+        {
+          "id": "b4",
+          "label": "5. Bannockburn, June 1314",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l3_plate_bannockburn.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 48.12,
+          "durSec": 14.17,
+          "isPullBack": false,
+          "scale": 1.5,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Scotland fought as one united crown behind distant northern hills. At Bannockburn in June 1314, Robert the Bruce’s tight spear circles called schiltrons broke Edward II’s knights on boggy streams."
+        },
+        {
+          "id": "b5",
+          "label": "6. Arbroath’s Ink Defiance",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l3_src_d_arbroath_1320.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 62.29,
+          "durSec": 11.15,
+          "isPullBack": false,
+          "scale": 1.52,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Scottish nobles guarded independence with ink as well as spears. Sealing the Declaration of Arbroath in 1320, they vowed never to yield to English rule while one hundred remained alive."
+        },
+        {
+          "id": "b6",
+          "label": "7. Glyndŵr’s Dream, 1406",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/medieval_lives_and_wars/museum/mlw_mus_glyndwr_seal.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 73.44,
+          "durSec": 11.11,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Welsh pride never vanished. In 1406, rebel prince Owain Glyndŵr sent his Pennal Letter to France, imagining an independent Welsh Church and two Welsh universities."
+        },
+        {
+          "id": "b7",
+          "label": "8. Castles vs Spears vs Ink",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l3_src_a_cyfraith_hywel.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 84.55,
+          "durSec": 10.8,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Put all three side by side: sea-fed Welsh castles, Scottish spear circles, and sealed ink letters. Geography, unity, and leadership explain two opposite fates.",
+          "compareImages": [
+            {
+              "label": "Caernarfon Castle",
+              "src": "/images/medieval_lives_and_wars/mlw_l3_plate_caernarfon.jpg"
+            },
+            {
+              "label": "Bannockburn Drawing",
+              "src": "/images/medieval_lives_and_wars/mlw_l3_plate_bannockburn.jpg"
+            },
+            {
+              "label": "Arbroath 1320",
+              "src": "/images/medieval_lives_and_wars/mlw_l3_src_d_arbroath_1320.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l3_banner.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 8,
+          "graphicPart": null,
+          "startSec": 95.35,
+          "durSec": 11.41,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Closer borders, divided princes, and coastal castles helped lock down Wales. One united crown, longer roads, smart tactics, and French allies kept Scotland independent."
+        },
+        {
+          "id": "b9",
+          "label": "10. Next: Hundred Years’ War",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l3_banner.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 9,
+          "graphicPart": null,
+          "startSec": 106.76,
+          "durSec": 11.98,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "French allies helped Scotland stay free — and across the Channel lay England’s fiercest medieval conflict. Next, Agincourt mud, paid archers, and Joan of Arc."
+        }
+      ],
+      "audio": "/audio/visual_sheets/medieval_lives_and_wars/l03_cinema.mp3?v=f228dbe4",
+      "durationSec": 118.8
+    },
+    {
+      "lessonId": "l4_hundred_years_war_joan",
+      "num": "04",
+      "shortTitle": "Agincourt & Joan of Arc",
+      "label": "The Hundred Years’ War, Agincourt & Joan of Arc (1337–1453)",
+      "takeaway": "Ordinary archers and clerks powered Agincourt, Joan of Arc revived French unity in 1429, and bronze cannons forced England out by 1453.",
+      "cover": {
+        "title": "Who Really Decided the Hundred Years’ War?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How significant were ordinary archers, siege logistics, and Joan of Arc in deciding the Hundred Years’ War?",
+        "hookSub": "Muster rolls, sixpence-a-day archers, the Agincourt Carol, Orléans 1429, Joan’s Rouen trial, and Castillon cannons.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Morning of the Battle of Agincourt (Sir John Gilbert, 1883, Public Domain)",
+        "image": "/images/medieval_lives_and_wars/mlw_l4_banner.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_actions",
+          "badge": "Logistics Won First",
+          "date": "Oct 1415",
+          "kicker": "SOUTHAMPTON TO AGINCOURT",
+          "num": "6d a Day",
+          "sub": "Paid clerks and **longbow archers** stood behind **Henry V’s victory**",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · PAPER PLANNING",
+              "title": "Muster Rolls",
+              "sub": "Counted **flour, ships, horseshoes, and steel arrows**",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · PLOUGHED MUD",
+              "title": "Wooden Stakes",
+              "sub": "Ordinary foot soldiers stopped **heavy French knights**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Glory vs Suffering",
+          "date": "1415–1420",
+          "top": {
+            "kicker": "LONDON SONGS",
+            "num": "Troyes 1420",
+            "sub": "**Agincourt Carol** thanked God; treaty named **Henry heir**",
+            "tone": "gold"
+          },
+          "pill": "HIDDEN COST",
+          "bottom": {
+            "kicker": "TOWNS & FARMS",
+            "title": "Taxes & Starvation",
+            "sub": "Sieges starved **French cities** while **English taxes climbed**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "Joan Turns the Tide",
+          "date": "1429",
+          "top": {
+            "kicker": "MAY 1429",
+            "title": "Orléans Siege Lifted",
+            "sub": "Seventeen-year-old **Joan** led fresh **French faith**",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "JULY 1429",
+            "title": "Crowned at Reims",
+            "sub": "**Charles VII** rode through enemy land to his **throne**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Trial & Bronze Artillery",
+          "date": "1431–1453",
+          "kicker": "NEW WARFARE",
+          "num": "Castillon 1453",
+          "sub": "Permanent paid units and **bronze cannons** pushed **England out of Gascony**",
+          "tone": "red",
+          "bullets": [
+            "Joan burned for **heresy at Rouen** in **1431**",
+            "**French tax reforms** funded standing armies",
+            "Cannon fire weakened **old stone castles**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "War Debt Rolls Home",
+          "date": "1450s",
+          "top": {
+            "kicker": "DEFEAT IN FRANCE",
+            "title": "Lost Lands & Cash",
+            "sub": "Years of war **debt and failure** angered nobles",
+            "tone": "red"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "CRISIS IN LONDON",
+            "title": "Civil Turmoil Ahead",
+            "sub": "Set the fuse for **England’s Wars of the Roses**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Forces Deciding 1453",
+          "date": "1337–1453",
+          "rows": [
+            {
+              "kicker": "1 · LOGISTICS",
+              "title": "Clerks & Archers",
+              "sub": "**Paid planning** beat noble bravery alone",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · BELIEF",
+              "title": "Joan of Arc",
+              "sub": "Turned the tide at **Orléans and Reims (1429)**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · GUNPOWDER",
+              "title": "Bronze Artillery",
+              "sub": "Smashed the last English army at **Castillon (1453)**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Significance Beyond Glory",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "SHORT-TERM",
+              "title": "Agincourt Fame",
+              "body": "**1415** looked unbeatable, yet relied on **paid clerks and archers**."
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Joan Revived France",
+              "body": "**Orléans and Reims (1429)** broke English momentum for good."
+            },
+            {
+              "kicker": "LASTING CHANGE",
+              "title": "Cannons & Civil War",
+              "body": "**1453 defeat** and **war debt** sparked England’s **1450s crisis**."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What did English clerks record inside 1415 muster rolls at Southampton?",
+          "opts": [
+            "Rules for London trade guilds",
+            "Every paid knight and archer plus supplies",
+            "Letters between Joan of Arc and Charles VII"
+          ],
+          "ans": 1,
+          "fb": "Muster rolls tracked every paid knight, archer, arrow bundle, ship, and supply sailing to France."
+        },
+        {
+          "q": "Which two moments in 1429 made Joan of Arc the war’s turning point?",
+          "opts": [
+            "Signing the Treaty of Troyes and capturing Calais",
+            "Building Harlech Castle and sinking French ships",
+            "Lifting the siege of Orléans and crowning Charles VII at Reims"
+          ],
+          "ans": 2,
+          "fb": "In May and July 1429, Joan helped lift Orléans and marched Charles VII to Reims to be crowned."
+        },
+        {
+          "q": "Which weapon helped French forces crush the last English army in Gascony in 1453?",
+          "opts": [
+            "Bronze artillery cannons",
+            "Spear circles called schiltrons",
+            "Wooden battering rams only"
+          ],
+          "ans": 0,
+          "fb": "Reformed French taxes funded permanent units packed with bronze cannons at Castillon in 1453."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l4_banner.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 9.44,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "The Hundred Years’ War, 1337 to 1453. How significant were paid archers, logistics, and Joan of Arc in deciding the end?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Clerks & Paid Archers",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/medieval_lives_and_wars/museum/mlw_mus_bodkin_arrowhead.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 9.44,
+          "durSec": 14.14,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "No medieval army crossed the sea on bravery alone. Clerks packed flour, ships, horseshoes, and steel-tipped arrows. At Agincourt, sixpence-a-day archers loosed swarms behind sharpened stakes."
+        },
+        {
+          "id": "b2",
+          "label": "3. Mud at Agincourt",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l4_plate_agincourt_ms.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 23.58,
+          "durSec": 11.91,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Heavy French knights rode into wet ploughed mud on 25 October 1415. Paper planning and ordinary foot soldiers won a battle long remembered solely as Henry V’s personal triumph."
+        },
+        {
+          "id": "b3",
+          "label": "4. Victory Song vs Siege Misery",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l4_src_b_agincourt_carol.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 35.49,
+          "durSec": 13.29,
+          "isPullBack": false,
+          "scale": 1.5,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "London cheered with the Agincourt Carol, and the 1420 Treaty of Troyes named Henry heir to France. Yet taxes drained English farms while French towns starved inside bitter sieges."
+        },
+        {
+          "id": "b4",
+          "label": "5. Joan Lifts Orléans, 1429",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l4_src_e_joan_armour.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 48.78,
+          "durSec": 10.15,
+          "isPullBack": false,
+          "scale": 1.5,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Then seventeen-year-old Joan of Arc rode out wearing male armour. In May 1429 she helped lift the siege of Orléans. Two months later Charles VII was crowned at Reims."
+        },
+        {
+          "id": "b5",
+          "label": "6. Rouen Trial, 1431",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l4_src_d_joan_of_arc.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 58.93,
+          "durSec": 13.29,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Captured in 1430, Joan faced heresy charges at Rouen for wearing men’s clothes and claiming direct speech with God. Burned in 1431 at nineteen, she became a lasting French symbol."
+        },
+        {
+          "id": "b6",
+          "label": "7. Castillon Cannons, 1453",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l3_banner.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 72.22,
+          "durSec": 13.49,
+          "isPullBack": false,
+          "scale": 1.44,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Gunpowder reshaped medieval war. Permanent French units packed bronze artillery funded by new royal taxes. At Castillon in 1453, cannons smashed England’s last Gascon army and weakened old castle warfare."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Factors Weighed",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/medieval_lives_and_wars/museum/mlw_mus_bodkin_arrowhead.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 85.71,
+          "durSec": 12.24,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Measure change across decades: clerks and archers drove Agincourt, Joan restored French unity in 1429, and bronze cannons forced England home in 1453.",
+          "compareImages": [
+            {
+              "label": "Agincourt Mud",
+              "src": "/images/medieval_lives_and_wars/mlw_l4_plate_agincourt_ms.jpg"
+            },
+            {
+              "label": "Agincourt Carol",
+              "src": "/images/medieval_lives_and_wars/mlw_l4_src_b_agincourt_carol.jpg"
+            },
+            {
+              "label": "Joan of Arc",
+              "src": "/images/medieval_lives_and_wars/mlw_l4_src_e_joan_armour.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l4_banner.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 8,
+          "graphicPart": null,
+          "startSec": 97.96,
+          "durSec": 9.87,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Victory songs hid steep human prices. By 1453, decades of lost lands and mounting war debt rolled straight home into London’s political crisis."
+        },
+        {
+          "id": "b9",
+          "label": "10. Next: Wars of the Roses",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l4_banner.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 9,
+          "graphicPart": null,
+          "startSec": 107.83,
+          "durSec": 11.85,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Defeat abroad plus a collapsing king broke medieval peace at home. Next, metal detectors, a Leicester car park, and the fight over Richard III."
+        }
+      ],
+      "audio": "/audio/visual_sheets/medieval_lives_and_wars/l04_cinema.mp3?v=a6b29c43",
+      "durationSec": 119.7
+    },
+    {
+      "lessonId": "l5_wars_of_roses_bosworth",
+      "num": "05",
+      "shortTitle": "Richard III & Bosworth",
+      "label": "The Wars of the Roses & Bosworth 1485 (1453–1485)",
+      "takeaway": "Tudor writers painted Richard III as a monster, yet Bosworth metal-detector finds and the 2012 Leicester dig test propaganda and trace a gradual bridge to 1517.",
+      "cover": {
+        "title": "Richard III, Tudor Myths & Bosworth 1485",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why do historians disagree about Richard III — and how far did Bosworth 1485 end medieval England?",
+        "hookSub": "Weak kingship after 1453, Towton 1461, Thomas More, Glenn Foard’s boar badge, Leicester 2012, and the Tudor bridge.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Bosworth Battlefield ploughland, Leicestershire (CC BY-SA)",
+        "image": "/images/medieval_lives_and_wars/mlw_l5_banner.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "One Rule Broken",
+          "date": "1453–1461",
+          "top": {
+            "kicker": "1453 COLLAPSE",
+            "title": "Weak Royal Rule",
+            "sub": "Defeat in France met **Henry VI’s mental breakdown**",
+            "tone": "red"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "WARS OF THE ROSES",
+            "title": "Towton & 1483",
+            "sub": "Rival nobles fought; **two princes vanished** in the Tower",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Two Views of Richard III",
+          "date": "1513 vs 2012",
+          "top": {
+            "kicker": "TRADITIONAL TUDOR VIEW",
+            "num": "More c. 1513",
+            "sub": "Claimed **withered arm** and **cruel usurper** crimes",
+            "tone": "red"
+          },
+          "pill": "TEST CLUES",
+          "bottom": {
+            "kicker": "MODERN ARCHAEOLOGY",
+            "title": "Scoliosis, No Monster",
+            "sub": "**Curved spine** confirmed, yet **normal arms** found",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Metal Detectors Move a Hill",
+          "date": "2005–2009",
+          "kicker": "FENN LANE MARSH",
+          "num": "2 Miles Off",
+          "sub": "**Glenn Foard’s team** pulled real iron shot far from **Ambion Hill**",
+          "tone": "gold",
+          "bullets": [
+            "Found a **silver-gilt white boar badge**",
+            "Proved a **knight loyal to Richard** died charging",
+            "Overturned centuries of **old guidebook maps**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "1485–1517 Bridge",
+          "date": "23 Aug 1485",
+          "kicker": "CHANGE & CONTINUITY",
+          "num": "Tudor Rose",
+          "sub": "Villages stayed **medieval**, yet royal power **grew stronger**",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · CONTINUITY",
+              "title": "Daily Village Life",
+              "sub": "Parishes prayed and **ploughed on 23 August**",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · NEW POWER",
+              "title": "Henry VII’s Throne",
+              "sub": "Curbed **private armies** and saved **royal cash**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Why Stories Keep Changing",
+          "date": "Method",
+          "top": {
+            "kicker": "TUDOR PROPAGANDA",
+            "title": "Winners Wrote Loudest",
+            "sub": "Darkening Richard made **Henry VII look noble**",
+            "tone": "red"
+          },
+          "connector": "≠",
+          "bottom": {
+            "kicker": "FRESH EVIDENCE",
+            "title": "Chronicles, Shot & Bone",
+            "sub": "**1486 Croyland notes** beside **2009–2012 digs**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Pieces of Proof",
+          "date": "1461–2012",
+          "rows": [
+            {
+              "kicker": "1 · CIVIL WAR",
+              "title": "Towton & Barnet",
+              "sub": "Costly battles when **royal trust failed**",
+              "tone": "red"
+            },
+            {
+              "kicker": "2 · 2005–2009 DIG",
+              "title": "White Boar Badge",
+              "sub": "Moved **Bosworth two miles** to Fenn Lane",
+              "tone": "gold"
+            },
+            {
+              "kicker": "3 · 2012 DIG",
+              "title": "Leicester Skeleton",
+              "sub": "Proved **scoliosis** — zero **withered arm**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Tudor Bridge, Not Overnight End",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "TRADITIONAL",
+              "title": "Tudor Bias",
+              "body": "**Thomas More** made **Richard** dark to justify **Henry Tudor**."
+            },
+            {
+              "kicker": "MODERN",
+              "title": "Evidence Updated",
+              "body": "**Iron shot and bones** show a **ruthless king**, not a monster."
+            },
+            {
+              "kicker": "BRIDGE",
+              "title": "1485 → 1517",
+              "body": "Stronger, richer **Tudor kingship** set the stage for **Henry VIII**."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did Tudor writers like Thomas More describe Richard III so harshly?",
+          "opts": [
+            "They worked directly from the 2012 Leicester bone report",
+            "They never knew who won the Battle of Bosworth",
+            "Painting Richard as a monster made Henry Tudor look like a rescuer"
+          ],
+          "ans": 2,
+          "fb": "Tudor propaganda blackened Richard III so Henry VII’s takeover appeared noble and justified."
+        },
+        {
+          "q": "What did Glenn Foard’s 2005–2009 metal-detector survey prove about Bosworth?",
+          "opts": [
+            "Fighting took place in Fenn Lane marshland two miles from Ambion Hill",
+            "No cannon shot was ever fired at Bosworth",
+            "Richard III escaped across the sea to France"
+          ],
+          "ans": 0,
+          "fb": "Iron shot and a silver-gilt white boar badge turned up two miles away from the traditional tourist hill."
+        },
+        {
+          "q": "What did archaeologists find on Richard III’s skeleton in 2012?",
+          "opts": [
+            "A withered arm and no head wounds",
+            "Curved spine scoliosis and fatal skull wounds, with normal arms",
+            "Only iron armour and no bones"
+          ],
+          "ans": 1,
+          "fb": "Bone analysis confirmed scoliosis curving his spine, fatal battle wounds, and zero withered arm."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l5_banner.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 10.57,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Wars of the Roses, 1453 to 1485. Why do historians disagree about Richard III — and did Bosworth truly end medieval England?"
+        },
+        {
+          "id": "b1",
+          "label": "2. One Rule Broken",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l5_plate_towton.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 10.57,
+          "durSec": 13.68,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Skip giant family trees. Peace needed one strong adult king holding noble trust. When 1453 defeat met Henry VI’s mental collapse, rival nobles clashed through snowy Towton in 1461."
+        },
+        {
+          "id": "b2",
+          "label": "3. Armed Nobles Fight",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l5_src_a_croyland.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 24.25,
+          "durSec": 12.69,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Ordinary villages feared passing armies across bloody battles like Barnet. Later, Edward IV’s death in 1483 left two young princes inside the Tower — and uncle Richard claimed the throne."
+        },
+        {
+          "id": "b3",
+          "label": "4. White Boar Moves a Hill",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/museum/mlw_mus_bosworth_boar.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 36.94,
+          "durSec": 11.66,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "From 2005 to 2009, Glenn Foard swept Bosworth fields with metal detectors. Iron shot and a silver-gilt boar badge turned up in marshland two miles from the old hill."
+        },
+        {
+          "id": "b4",
+          "label": "5. Leicester Dig, 2012",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l5_src_d_richard_tomb.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 48.6,
+          "durSec": 11.39,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Winners write loudest. Thomas More claimed Richard had a withered arm. Yet the 2012 Leicester dig proved real spine scoliosis and fatal skull wounds, with zero withered arm."
+        },
+        {
+          "id": "b5",
+          "label": "6. Henry VII’s Tudor Rose",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l5_plate_tudor_rose.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 60,
+          "durSec": 12.04,
+          "isPullBack": false,
+          "scale": 1.5,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "On 22 August 1485, Henry Tudor beat Richard III once the Stanley family switched sides. Henry married Elizabeth of York, boosted the Tudor Rose, and curbed private noble armies."
+        },
+        {
+          "id": "b6",
+          "label": "7. Medieval Habits Continued",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/medieval_lives_and_wars/museum/mlw_mus_middleham_jewel.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 72.04,
+          "durSec": 14.55,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Did medieval life vanish overnight on 23 August? No. Villages still prayed in painted parish churches and ploughed summer fields. What changed slowly was a richer, steadier royal treasury."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Clues Weighed",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l5_plate_towton.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 86.59,
+          "durSec": 10.05,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Put civil war chronicles beside Leicester bones and the Tudor Rose. Tudor politics built a monster, while modern digging shows a ruthless king inside brutal times.",
+          "compareImages": [
+            {
+              "label": "Battle of Barnet",
+              "src": "/images/medieval_lives_and_wars/mlw_l5_src_a_croyland.jpg"
+            },
+            {
+              "label": "Richard III Tomb",
+              "src": "/images/medieval_lives_and_wars/mlw_l5_src_d_richard_tomb.jpg"
+            },
+            {
+              "label": "Tudor Rose Emblem",
+              "src": "/images/medieval_lives_and_wars/mlw_l5_plate_tudor_rose.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l5_banner.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 8,
+          "graphicPart": null,
+          "startSec": 96.64,
+          "durSec": 14.49,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Historians disagree because Tudor books chased political propaganda, whereas modern scholars test 1486 notes against cannon shot and bone. Bosworth started a calm Tudor bridge, not an instant revolution."
+        },
+        {
+          "id": "b9",
+          "label": "10. Bridge to Henry VIII",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/medieval_lives_and_wars/mlw_l5_banner.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 9,
+          "graphicPart": null,
+          "startSec": 111.12,
+          "durSec": 12.12,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "By 1517, Henry VII handed a wealthy, steady throne to his son. Next in Year 8, watch Henry VIII turn straight toward England’s break with Rome."
+        }
+      ],
+      "audio": "/audio/visual_sheets/medieval_lives_and_wars/l05_cinema.mp3?v=dee83d37",
+      "durationSec": 123.3
+    }
+  ]
+}

@@ -1278,6 +1278,68 @@ const SOW_KS123 = {
       }
     ]
   },
+  "medieval_lives_and_wars": {
+    "unitId": "medieval_lives_and_wars",
+    "yearGroup": "Year 7",
+    "keyStage": "KS3",
+    "title": "Medieval Lives, Faith, Women & Divided Kingdoms (1100–1485)",
+    "subtitle": "Closing Ofsted’s Missing 15th Century — Parish Faith, Medieval Women, Four Nations, Agincourt & Joan of Arc, and Bosworth 1485",
+    "overarchingEnquiry": "How did ordinary faith, bold women, Four Nations conflicts, and disputed wars shape medieval Britain between 1100 and 1485?",
+    "textbookPdf": "/pdfs/medieval_lives_and_wars_textbook.pdf",
+    "workbookPdf": "/pdfs/medieval_lives_and_wars_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "Parish Faith, Calendars & Lived Belief (c. 1150–1485)",
+        "enquiryQuestion": "How far did the parish church shape everyday medieval life beyond fear of Hell?",
+        "disciplinaryFocus": "evidence",
+        "sources": "Salisbury Doom Painting; Très Riches Heures (August); Churchwardens’ Accounts; Rural Parish Will; Swan Misericord",
+        "keyFigure": "Village Churchwardens & Parish Guilds",
+        "figureRole": "Ordinary Community Organisers",
+        "vocabulary": ["Parish", "Doom Painting", "Purgatory", "Churchwarden", "Church-Ale"]
+      },
+      {
+        "num": 2,
+        "title": "Medieval Women: Agency, Power & Voice (c. 1150–1450)",
+        "enquiryQuestion": "How similar were the ways Eleanor of Aquitaine, Margery Kempe, and Margaret Paston exercised power in a man’s world?",
+        "disciplinaryFocus": "similarity_difference",
+        "sources": "Psalter of Eleanor (c. 1185); Book of Margery Kempe; Margaret Paston Letter (1448); Queen Mary’s Psalter; BL Add MS 61823",
+        "keyFigure": "Eleanor of Aquitaine, Margery Kempe & Margaret Paston",
+        "figureRole": "Royal, Urban & Gentry Women",
+        "vocabulary": ["Agency", "Regent", "Gentry", "Scribe", "Autobiography"]
+      },
+      {
+        "num": 3,
+        "title": "Four Nations: Edward I, Wales & Scotland (1277–1406)",
+        "enquiryQuestion": "Why did England’s kings conquer Wales yet fail to keep control of Scotland?",
+        "disciplinaryFocus": "causation",
+        "sources": "Cyfraith Hywel (Peniarth MS 28); Statute of Rhuddlan (1284); Rhuddlan Castle; Declaration of Arbroath (1320); Pennal Letter (1406)",
+        "keyFigure": "Llywelyn ap Gruffudd, Robert the Bruce & Owain Glyndŵr",
+        "figureRole": "Welsh & Scottish Leaders",
+        "vocabulary": ["Four Nations", "Cyfraith Hywel", "Iron Ring", "Schiltron", "Sovereignty"]
+      },
+      {
+        "num": 4,
+        "title": "The Hundred Years’ War, Agincourt & Joan of Arc (1337–1453)",
+        "enquiryQuestion": "How significant were ordinary archers, siege logistics, and Joan of Arc in deciding the Hundred Years’ War?",
+        "disciplinaryFocus": "significance",
+        "sources": "1415 Muster Roll Summary; Agincourt Carol MS O.3.58; Bourgeois of Paris Diary; 1429 Joan Sketch & Letter; Joan Miniature",
+        "keyFigure": "King Henry V & Joan of Arc",
+        "figureRole": "Logistics Ruler & French Turning Point",
+        "vocabulary": ["Muster Roll", "Longbow", "Logistics", "Artillery", "Turning Point"]
+      },
+      {
+        "num": 5,
+        "title": "The Wars of the Roses & Bosworth 1485 (1453–1485)",
+        "enquiryQuestion": "Why do historians disagree about Richard III — and how far did Bosworth 1485 end medieval England?",
+        "disciplinaryFocus": "interpretations",
+        "sources": "Ghent MS Barnet & Croyland (1486); Richard III Panel & Thomas More (c. 1513); Bosworth Survey (2005–09); Leicester Tomb (2015); Henry VII Portrait (1505)",
+        "keyFigure": "King Richard III & King Henry VII",
+        "figureRole": "Last Plantagenet & First Tudor",
+        "vocabulary": ["Wars of the Roses", "Usurper", "Propaganda", "Livery Badge", "Scoliosis"]
+      }
+    ]
+  },
   "ks3_migration_britain": {
     "unitId": "ks3_migration_britain",
     "yearGroup": "Year 7",

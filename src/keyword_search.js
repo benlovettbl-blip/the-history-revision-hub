@@ -205,6 +205,7 @@ function getYearStageBadge(unitId) {
     [
       'water_and_sanitation',
       'medieval_england',
+      'medieval_lives_and_wars',
       'pre_1066_britain',
   'ks3_migration_britain',
       'medieval_world_connected',

@@ -30,6 +30,7 @@ const ACCENTS = {
   // Key Stage 3
   pre_1066_britain: '#7c2d12',
   medieval_england: '#7f1d1d',
+  medieval_lives_and_wars: '#7f1d1d',
   monarchy_religion_power: '#5b21b6',
   water_and_sanitation: '#075985',
   first_british_empire: '#7c2d12',

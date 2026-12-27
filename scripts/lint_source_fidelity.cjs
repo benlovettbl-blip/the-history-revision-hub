@@ -7,6 +7,7 @@ const ALL_UNITS = [
   'british_america',
   'ks2_ww2',
   'medieval_england',
+  'medieval_lives_and_wars',
   'pre_1066_britain',
   'monarchy_religion_power',
   'water_and_sanitation',

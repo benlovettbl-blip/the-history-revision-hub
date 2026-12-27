@@ -1,0 +1,156 @@
+{
+  "unitId": "medieval_lives_and_wars",
+  "voiceKey": "male_historian",
+  "blocks": {
+    "l1_parish_faith_calendars_b1": {
+      "hash": "112c1bec4534b709",
+      "bytes": 146637,
+      "words": 77,
+      "updatedAt": "2026-12-27T19:20:49.435Z"
+    },
+    "l1_parish_faith_calendars_b2": {
+      "hash": "e48df937b16ac7e0",
+      "bytes": 139533,
+      "words": 77,
+      "updatedAt": "2026-12-27T19:20:49.731Z"
+    },
+    "l1_parish_faith_calendars_b3": {
+      "hash": "e2a9860f178143c8",
+      "bytes": 148365,
+      "words": 82,
+      "updatedAt": "2026-12-27T19:20:50.043Z"
+    },
+    "l1_parish_faith_calendars_b4": {
+      "hash": "42943e7cfd8ffff8",
+      "bytes": 151053,
+      "words": 77,
+      "updatedAt": "2026-12-27T19:20:50.355Z"
+    },
+    "l1_parish_faith_calendars_b5": {
+      "hash": "872257b1e836311d",
+      "bytes": 151245,
+      "words": 78,
+      "updatedAt": "2026-12-27T19:20:50.665Z"
+    },
+    "l2_medieval_women_agency_b1": {
+      "hash": "de8bad28488a10c2",
+      "bytes": 153549,
+      "words": 88,
+      "updatedAt": "2026-12-27T19:20:50.978Z"
+    },
+    "l2_medieval_women_agency_b2": {
+      "hash": "3f67187fb576c78b",
+      "bytes": 159021,
+      "words": 85,
+      "updatedAt": "2026-12-27T19:20:51.304Z"
+    },
+    "l2_medieval_women_agency_b3": {
+      "hash": "b882a70f9214193c",
+      "bytes": 140589,
+      "words": 87,
+      "updatedAt": "2026-12-27T19:20:51.608Z"
+    },
+    "l2_medieval_women_agency_b4": {
+      "hash": "9d4baaae3168498f",
+      "bytes": 159117,
+      "words": 85,
+      "updatedAt": "2026-12-27T19:20:51.992Z"
+    },
+    "l2_medieval_women_agency_b5": {
+      "hash": "27674c6ce303360d",
+      "bytes": 182637,
+      "words": 88,
+      "updatedAt": "2026-12-27T19:20:52.405Z"
+    },
+    "l3_four_nations_wales_scotland_b1": {
+      "hash": "a3255ca3dcf22111",
+      "bytes": 153069,
+      "words": 83,
+      "updatedAt": "2026-12-27T19:20:52.774Z"
+    },
+    "l3_four_nations_wales_scotland_b2": {
+      "hash": "2c8828e7635dcbf0",
+      "bytes": 165261,
+      "words": 81,
+      "updatedAt": "2026-12-27T19:20:53.313Z"
+    },
+    "l3_four_nations_wales_scotland_b3": {
+      "hash": "c4421469572d02ef",
+      "bytes": 173997,
+      "words": 84,
+      "updatedAt": "2026-12-27T19:20:53.712Z"
+    },
+    "l3_four_nations_wales_scotland_b4": {
+      "hash": "0bfcad3f70f8d218",
+      "bytes": 150669,
+      "words": 83,
+      "updatedAt": "2026-12-27T19:20:54.107Z"
+    },
+    "l3_four_nations_wales_scotland_b5": {
+      "hash": "671e7928b4d1c944",
+      "bytes": 165933,
+      "words": 78,
+      "updatedAt": "2026-12-27T19:20:54.524Z"
+    },
+    "l4_hundred_years_war_joan_b1": {
+      "hash": "6ff265c0f1d58df5",
+      "bytes": 171213,
+      "words": 84,
+      "updatedAt": "2026-12-27T19:20:58.656Z"
+    },
+    "l4_hundred_years_war_joan_b2": {
+      "hash": "c7d62f7b14c9882b",
+      "bytes": 164397,
+      "words": 87,
+      "updatedAt": "2026-12-27T19:20:58.976Z"
+    },
+    "l4_hundred_years_war_joan_b3": {
+      "hash": "8c287257d3004b4e",
+      "bytes": 154701,
+      "words": 86,
+      "updatedAt": "2026-12-27T19:20:59.290Z"
+    },
+    "l4_hundred_years_war_joan_b4": {
+      "hash": "883669310a4753b6",
+      "bytes": 172941,
+      "words": 86,
+      "updatedAt": "2026-12-27T19:20:59.626Z"
+    },
+    "l4_hundred_years_war_joan_b5": {
+      "hash": "cd65ae57656107e7",
+      "bytes": 157293,
+      "words": 71,
+      "updatedAt": "2026-12-27T19:20:59.943Z"
+    },
+    "l5_wars_of_roses_bosworth_b1": {
+      "hash": "5c9139d53aabc2b7",
+      "bytes": 175533,
+      "words": 93,
+      "updatedAt": "2026-12-27T19:21:00.295Z"
+    },
+    "l5_wars_of_roses_bosworth_b2": {
+      "hash": "9684caa975e62b68",
+      "bytes": 167085,
+      "words": 86,
+      "updatedAt": "2026-12-27T19:21:00.624Z"
+    },
+    "l5_wars_of_roses_bosworth_b3": {
+      "hash": "89a306e796283ed2",
+      "bytes": 158829,
+      "words": 83,
+      "updatedAt": "2026-12-27T19:21:00.938Z"
+    },
+    "l5_wars_of_roses_bosworth_b4": {
+      "hash": "45dea40f6d933b98",
+      "bytes": 195597,
+      "words": 98,
+      "updatedAt": "2026-12-27T19:21:01.311Z"
+    },
+    "l5_wars_of_roses_bosworth_b5": {
+      "hash": "7e2941e3523677d5",
+      "bytes": 191949,
+      "words": 87,
+      "updatedAt": "2026-12-27T19:21:01.684Z"
+    }
+  }
+}

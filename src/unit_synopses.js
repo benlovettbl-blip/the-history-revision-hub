@@ -263,6 +263,18 @@ export const unitSynopses = {
       'Emma, Godwin & Prize of 1066 (1002–Jan 1066)',
     ],
   },
+  medieval_lives_and_wars: {
+    period: '1100–1485',
+    synopsis:
+      'Close the “missing 15th century” (1381–1485) with five non-overlapping Year 7 enquiries: medieval parish faith and church-ales, Eleanor of Aquitaine, Margery Kempe and Margaret Paston, Wales and Scotland (Cyfraith Hywel, Bannockburn, Arbroath, Glyndŵr), Agincourt muster rolls and Joan of Arc, and Bosworth 1485 archaeology versus Tudor propaganda.',
+    tags: [
+      'Parish Faith & Calendars (c. 1150–1485)',
+      'Women: Agency, Power & Voice (c. 1150–1450)',
+      'Four Nations: Wales & Scotland (1277–1406)',
+      'Agincourt & Joan of Arc (1337–1453)',
+      'Wars of the Roses & Bosworth (1453–1485)',
+    ],
+  },
   medieval_world_connected: {
     period: 'c. 900 – 1500',
     synopsis:

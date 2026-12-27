@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-27T16:26:46.971Z",
+  "updatedAt": "2026-12-27T19:45:42.180Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -7123,18 +7123,18 @@
       "uploadedAt": "2026-12-14T10:25:48.864Z"
     },
     "audio/lessons/eee/lesson_1_2_b3.mp3": {
-      "sha256": "77e7315e1ec56b0463d76e45e10b5d4f639612f1fbbb7d71fa3eda61725b73e2",
-      "md5": "aca266c9ac1d4612eda150835d05f472",
-      "bytes": 197324,
-      "mtimeMs": 1797243671721,
-      "uploadedAt": "2026-12-14T10:25:48.833Z"
+      "sha256": "cc646f8b9a4541490ff2069447debc34c1a24e1775fd230a55d46a962ddd1ecc",
+      "md5": "56f0d1d715eab5ff74cb7fee6305e213",
+      "bytes": 190029,
+      "mtimeMs": 1798400570038,
+      "uploadedAt": "2026-12-27T19:45:42.179Z"
     },
     "audio/lessons/eee/lesson_1_2_b1.mp3": {
-      "sha256": "2cfc796a961b0ce309ca3172cc5e33b9f7dc812c03ade3f0b059c67ce5f11b46",
-      "md5": "bdfc37ba0477873bafe3ffab6e2d7fa9",
-      "bytes": 219308,
-      "mtimeMs": 1797243667536,
-      "uploadedAt": "2026-12-14T10:25:48.913Z"
+      "sha256": "fdb8cc414ee0508bfa83c1e1a5e1edcd9a57a7bea8e673e750628b7a0114f1bc",
+      "md5": "3b8ce7067ebbfba492a689ebe681da27",
+      "bytes": 230637,
+      "mtimeMs": 1798400569309,
+      "uploadedAt": "2026-12-27T19:45:42.079Z"
     },
     "audio/lessons/eee/lesson_1_2_b2.mp3": {
       "sha256": "83f345ad99dbf7b2cb38de77179d7410829b8b973c6bfd7aeb54864148bc90e2",
@@ -7165,11 +7165,11 @@
       "uploadedAt": "2026-12-14T10:25:48.805Z"
     },
     "audio/lessons/eee/lesson_1_1_b5.mp3": {
-      "sha256": "f68f1547ad58e21838ab5f832787ce072ba26c363f54f4027e5bd059e4804183",
-      "md5": "5bf4ba77e98912b5615314e2fb9b7951",
-      "bytes": 214604,
-      "mtimeMs": 1797243663967,
-      "uploadedAt": "2026-12-14T10:25:48.759Z"
+      "sha256": "5964c386941efbc277e00ee5639564dea70e46eef26f2a49f69e2e99388ba096",
+      "md5": "0b7759c4e23aece8bfe8022f2189b4bb",
+      "bytes": 224109,
+      "mtimeMs": 1798400568514,
+      "uploadedAt": "2026-12-27T19:45:42.113Z"
     },
     "audio/lessons/eee/lesson_1_2_b5.mp3": {
       "sha256": "c2f3cf19032a07339c2cf560a581dcc2bd3e219adfea0aa623a5898175f20e26",
@@ -7207,11 +7207,11 @@
       "uploadedAt": "2026-12-14T10:25:48.974Z"
     },
     "audio/lessons/eee/lesson_1_2_b4.mp3": {
-      "sha256": "3117b31363d1223ce4bec18dbe4451e2a953f6eb5e3e15e6d9756d1bfbf85cdf",
-      "md5": "e501e6e3de4f5327d30e549134c4d1e6",
-      "bytes": 209324,
-      "mtimeMs": 1797243674935,
-      "uploadedAt": "2026-12-14T10:25:48.844Z"
+      "sha256": "89f09aa36704c4ff832b9748896d85479e74dfa5239c17b1c02a17ff6bc2bbe3",
+      "md5": "f66072b9c6001f0d3265be83e3bd0d69",
+      "bytes": 203181,
+      "mtimeMs": 1798400570838,
+      "uploadedAt": "2026-12-27T19:45:42.145Z"
     },
     "audio/lessons/eee/lesson_1_4_b1.mp3": {
       "sha256": "34e24b1b0a8c82b69a8c46a8ccd16b66c846e8caa94eea9e18eff5c9a1cbceb5",
@@ -7221,11 +7221,11 @@
       "uploadedAt": "2026-12-14T10:25:48.860Z"
     },
     "audio/lessons/eee/lesson_1_3_b2.mp3": {
-      "sha256": "39ce49b24f422a358f9f96067b1d532b861abe668825fca8c1682d9959f76c6f",
-      "md5": "0ecdecd53c82c8829698a6c7b80639a5",
-      "bytes": 228717,
-      "mtimeMs": 1798037531741,
-      "uploadedAt": "2026-12-23T14:52:44.381Z"
+      "sha256": "4022dcc9367d186e73d843e8316bde6a8d081f47fd7c42ddda0e9dd9ef1d5ebe",
+      "md5": "d569ef54aa2c2f28c1292c4299a1e51e",
+      "bytes": 234957,
+      "mtimeMs": 1798400571705,
+      "uploadedAt": "2026-12-27T19:45:42.122Z"
     },
     "audio/lessons/eee/lesson_1_4_b4.mp3": {
       "sha256": "8fee1ab4a025604b96db03ef7285908a1288713646ee20d2e4555092ec563ebb",
@@ -7263,11 +7263,11 @@
       "uploadedAt": "2026-12-14T10:25:49.340Z"
     },
     "audio/lessons/eee/lesson_2_1_b2.mp3": {
-      "sha256": "219195c673e7549b7c425f445549b6116a412284079cc567e2bb863ebfd5a488",
-      "md5": "2bb35511a39985c71c02049c4038f6f4",
-      "bytes": 224204,
-      "mtimeMs": 1797243694970,
-      "uploadedAt": "2026-12-14T10:25:49.024Z"
+      "sha256": "1bde6d26d152c7742fc45292602a7c11cc02784f90745e38a63ea83c86e74af6",
+      "md5": "3407c729f413103f0804eb95719cbba5",
+      "bytes": 224781,
+      "mtimeMs": 1798400572500,
+      "uploadedAt": "2026-12-27T19:45:42.169Z"
     },
     "audio/lessons/eee/lesson_2_1_b4.mp3": {
       "sha256": "50c54fd6f5fbb2b8c91cda332010e8f603de8248d95acbfdd80241472cd6051c",
@@ -7298,11 +7298,11 @@
       "uploadedAt": "2026-12-27T16:26:46.442Z"
     },
     "audio/lessons/eee/lesson_2_1_b5.mp3": {
-      "sha256": "4b30bc63694389e942b2da7a15b769b3b706549fe1124379a1f81c60c23205b7",
-      "md5": "8f06ee112c842a8635e61487bdd482ff",
-      "bytes": 234285,
-      "mtimeMs": 1798037539572,
-      "uploadedAt": "2026-12-23T14:52:44.308Z"
+      "sha256": "d4c38653a966ff24c395de2e93b3a03d28cdc24af56a484a74180f83614e26eb",
+      "md5": "1e3a308b3436680f114b620aea2bae07",
+      "bytes": 236397,
+      "mtimeMs": 1798400573339,
+      "uploadedAt": "2026-12-27T19:45:42.084Z"
     },
     "audio/lessons/eee/lesson_2_1_prologue.mp3": {
       "sha256": "b8aea0944b44cf6d3bef8dd1c99c091c4086cf8da3ebfffdeb55c70505c03b8c",
@@ -7361,11 +7361,11 @@
       "uploadedAt": "2026-12-14T10:25:49.218Z"
     },
     "audio/lessons/eee/lesson_2_4_b3.mp3": {
-      "sha256": "399a57b3e0a8e11b3d82dc1321e3af4dfa55f55e6fe4f63efcd80fb44857e87d",
-      "md5": "91acf4e4b78c5a568f2d4eb0d1d2e7c3",
-      "bytes": 215276,
-      "mtimeMs": 1797243637609,
-      "uploadedAt": "2026-12-14T10:25:49.320Z"
+      "sha256": "14c8e9025d5ad43f9eba706c2dbd2243702d013fb451cc162c7fd04652db5fc7",
+      "md5": "30d10829f8d1485e461ce9a52eb5f9e7",
+      "bytes": 220269,
+      "mtimeMs": 1798400574100,
+      "uploadedAt": "2026-12-27T19:45:42.136Z"
     },
     "audio/lessons/eee/lesson_2_4_b1.mp3": {
       "sha256": "1a7da89071b05ba288d7bab79952c492dff3992eccc78670a97342b5953debfe",
@@ -7522,18 +7522,18 @@
       "uploadedAt": "2026-12-14T10:25:49.489Z"
     },
     "audio/lessons/eee/lesson_3_3_b2.mp3": {
-      "sha256": "ce58fe22e5de2717b779fc17b62e2202e348fb3d9aa96f2d395132c377e0e52b",
-      "md5": "bc5c8cfa5201dba0fd7248757a08182c",
-      "bytes": 208844,
-      "mtimeMs": 1797243743270,
-      "uploadedAt": "2026-12-14T10:25:49.474Z"
+      "sha256": "13b16abd0cf5468ed56fecbd701579f41caff5c3be8b5529acbb914edae4841f",
+      "md5": "35b9407af9d86b55f0d08a6b3556fbc0",
+      "bytes": 207789,
+      "mtimeMs": 1798400574796,
+      "uploadedAt": "2026-12-27T19:45:42.121Z"
     },
     "audio/lessons/eee/timings.json": {
-      "sha256": "4834707ca665837ccd4c0d0ae21c6b15dee54c815e509ecb7df7d8c6e6b4539d",
-      "md5": "adecb703b147eb2ac6617f41581e6cc4",
-      "bytes": 21931,
-      "mtimeMs": 1798388781469,
-      "uploadedAt": "2026-12-27T16:26:46.478Z"
+      "sha256": "b5e026aceb23bb8254664991471278bb27763d31620d538a3eb923e62a985b1e",
+      "md5": "ebc2495a7e823965c6c0f44667c9d47b",
+      "bytes": 21937,
+      "mtimeMs": 1798400716470,
+      "uploadedAt": "2026-12-27T19:45:42.146Z"
     },
     "audio/lessons/eee/lesson_3_4_b5.mp3": {
       "sha256": "ef6769f31927cb0d6c4b39a8ecc42b3308dab0ad3bf5ff1c99af7eb207853b33",
@@ -27549,11 +27549,11 @@
       "uploadedAt": "2026-12-27T16:26:46.825Z"
     },
     "audio/sources/eee/timings.json": {
-      "sha256": "d80a4e8418d8f16b3752ea02f448818790de2372bd2773a52df2b67a75c8365f",
-      "md5": "73c61f9bded6ee358949b974320975d0",
+      "sha256": "4f07582552d4369db04d5b7fc6b6e166163488094d3d9a6609129209a3ebd62b",
+      "md5": "0ee42c212d61603e293ddcf657bf4487",
       "bytes": 5603,
-      "mtimeMs": 1798388784111,
-      "uploadedAt": "2026-12-27T16:26:46.971Z"
+      "mtimeMs": 1798400721063,
+      "uploadedAt": "2026-12-27T19:45:42.078Z"
     },
     "audio/sources/eee/lesson_3_3_sE.mp3": {
       "sha256": "e8ad87749a766f000ce68f9130cedbe6181054ad820a2649fc782ad265b0ae44",
@@ -39960,11 +39960,11 @@
       "uploadedAt": "2026-12-14T10:25:49.850Z"
     },
     "audio/visual_sheets/eee/l05_s2.mp3": {
-      "sha256": "241feec756041c2de9db2f02eeeb00a6ed9b1cd58f877d9db226253f75de9ba1",
-      "md5": "237f276d2ed78eafbddcdde1f4363c59",
-      "bytes": 92588,
-      "mtimeMs": 1795123929965,
-      "uploadedAt": "2026-11-30T09:24:22.003Z"
+      "sha256": "5a84ce23fceb0065aaf4673b03377c215e7211cd02b20d79d06e0405f062bd31",
+      "md5": "1e982ebefb892136790114929b64b01b",
+      "bytes": 92205,
+      "mtimeMs": 1798400565694,
+      "uploadedAt": "2026-12-27T19:45:42.155Z"
     },
     "audio/visual_sheets/eee/l05_s5.mp3": {
       "sha256": "23006947a505c30546d9e8d24a7e2fd89c9f6210e8944dada7719d9112aaddf4",
@@ -40107,11 +40107,11 @@
       "uploadedAt": "2026-11-30T09:24:22.137Z"
     },
     "audio/visual_sheets/eee/l08_s3.mp3": {
-      "sha256": "ac1a70c7e68e460531f25c360cf862200ce05f56caef21fe4a8d2e5e6c51e990",
-      "md5": "37fb14d2c1b16e5b7c04751ffb0d562d",
-      "bytes": 93452,
-      "mtimeMs": 1795123886298,
-      "uploadedAt": "2026-11-30T09:24:22.145Z"
+      "sha256": "f7457f60c4c4401996b5ceee74687729feaf4a7c9caf3885d21adcea6cf451ae",
+      "md5": "8c2cb078d52994d3386a1371280a95cb",
+      "bytes": 95565,
+      "mtimeMs": 1798400566652,
+      "uploadedAt": "2026-12-27T19:45:42.102Z"
     },
     "audio/visual_sheets/eee/l09_s3.mp3": {
       "sha256": "5d8c1568232185540e91487e4eb2ae22feb6ec71b7b731eb51dfbf48a0be0a3c",
@@ -40226,11 +40226,11 @@
       "uploadedAt": "2026-11-30T09:24:22.239Z"
     },
     "audio/visual_sheets/eee/l11_s2.mp3": {
-      "sha256": "2964e2eb4f5de90d7a6c9b060ba602c61092a25297f4c35fe82408fd39fde824",
-      "md5": "834ee147868ce371e93b76a0765da981",
-      "bytes": 87692,
-      "mtimeMs": 1795123969703,
-      "uploadedAt": "2026-11-30T09:24:22.248Z"
+      "sha256": "5072443957c36404eb459f4be2abb298265d16566050a7406ecad18b7fc60153",
+      "md5": "5bcdc4ccbcaf25546813b0336179a038",
+      "bytes": 87405,
+      "mtimeMs": 1798400567553,
+      "uploadedAt": "2026-12-27T19:45:42.105Z"
     },
     "audio/visual_sheets/eee/l10_s6.mp3": {
       "sha256": "506ffb3c614be4184485662a9e3ab9d5a69d2e8bc0b7ae7f92d3a0721cbb7540",
@@ -199119,11 +199119,11 @@
       "uploadedAt": "2026-12-27T16:26:46.540Z"
     },
     "audio/sources/eee/lesson_1_2_sD.mp3": {
-      "sha256": "71067c1f1d0bc571ee73e890eaec712fbe70b9a1cbac3e1d4f6aec4c9992e78c",
-      "md5": "a0005ac47cf46443e348ee85978c5b2d",
-      "bytes": 107277,
-      "mtimeMs": 1798388771827,
-      "uploadedAt": "2026-12-27T16:26:46.631Z"
+      "sha256": "cff22f89cec095b5817c996e4884b4eaa03668ad878112fc03eae65a4eb0f9bc",
+      "md5": "5fc60f2f28157f7f7daa3cbcec3cccea",
+      "bytes": 108429,
+      "mtimeMs": 1798400714990,
+      "uploadedAt": "2026-12-27T19:45:42.112Z"
     },
     "audio/sources/eee/lesson_2_2_sD.mp3": {
       "sha256": "240cc382f258705af9c588905a2c901875907289a337e01a772c486f7ee4a255",
@@ -283166,6 +283166,349 @@
       "bytes": 177357,
       "mtimeMs": 1798382339453,
       "uploadedAt": "2026-12-27T14:42:41.205Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l1_parish_faith_calendars_b1.mp3": {
+      "sha256": "3b5d8fc7e1503df37d0d656f8c9477146eabda577af3f7b8cf6633d56b00b063",
+      "md5": "43a7ac0eb73bdbdd05b8c8bff2b268e1",
+      "bytes": 146637,
+      "mtimeMs": 1798399249417,
+      "uploadedAt": "2026-12-27T19:23:10.189Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l1_parish_faith_calendars_b4.mp3": {
+      "sha256": "9ecc4758c26528956ec2d16adb498134b6cc109124c33cd8d1b2c97806f14f92",
+      "md5": "57fbfd9289ccbd7112fbd3fbd0fa20ef",
+      "bytes": 151053,
+      "mtimeMs": 1798399250340,
+      "uploadedAt": "2026-12-27T19:23:10.191Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l2_medieval_women_agency_b5.mp3": {
+      "sha256": "0ca6b2c1e47e2fdcb3e7e7d1d0b182f2e534fddf0f221cd871d14f977673d0d2",
+      "md5": "44111e491566346d3fc9e52f1663ec11",
+      "bytes": 182637,
+      "mtimeMs": 1798399252390,
+      "uploadedAt": "2026-12-27T19:23:10.210Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l1_parish_faith_calendars_b5.mp3": {
+      "sha256": "8a7ec301a040e2fa6eec620cde6a028766c2eaf98adcf9259a17eaddf694c7f9",
+      "md5": "dbddb0e7be7cfd0070ef5cee0d7a5d9c",
+      "bytes": 151245,
+      "mtimeMs": 1798399250646,
+      "uploadedAt": "2026-12-27T19:23:10.212Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l1_parish_faith_calendars_b2.mp3": {
+      "sha256": "cc07e70622df03073c8da3ce349584d1b5d3150f1de0d1c630674a516f1524f3",
+      "md5": "57d25c79ba7a9ff426a0aaae0485ecb4",
+      "bytes": 139533,
+      "mtimeMs": 1798399249722,
+      "uploadedAt": "2026-12-27T19:23:10.219Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l1_parish_faith_calendars_b3.mp3": {
+      "sha256": "60bcc4e676932b0563d1fee2a2fc07a88b53a2901ea2b9680877602e4145f3b3",
+      "md5": "ed74206bd71e1ac862bce861d805305b",
+      "bytes": 148365,
+      "mtimeMs": 1798399250031,
+      "uploadedAt": "2026-12-27T19:23:10.222Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l3_four_nations_wales_scotland_b3.mp3": {
+      "sha256": "b6af204a95d2995ffaf2e585d3b0178cbbd058d63ff6edb0870237f7d6984e2c",
+      "md5": "8b7e3361b08f92f21e9bf73a169a9a2d",
+      "bytes": 173997,
+      "mtimeMs": 1798399253703,
+      "uploadedAt": "2026-12-27T19:23:10.228Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l3_four_nations_wales_scotland_b2.mp3": {
+      "sha256": "8a64210647f0052a7aa0aeba1a03fb98d4c2ec38d5feec72961029d721fb6cc6",
+      "md5": "4a471ed311410e4fd1807a5bc91826c2",
+      "bytes": 165261,
+      "mtimeMs": 1798399253301,
+      "uploadedAt": "2026-12-27T19:23:10.230Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l3_four_nations_wales_scotland_b4.mp3": {
+      "sha256": "4947d0c3ff752be589eb4bdd71df40cdece5f7e5778ab6c02621afda882d579b",
+      "md5": "231b7c4bfe2401a3d1670d0205602c88",
+      "bytes": 150669,
+      "mtimeMs": 1798399254093,
+      "uploadedAt": "2026-12-27T19:23:10.237Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l3_four_nations_wales_scotland_b1.mp3": {
+      "sha256": "1e3828d5b4819133653836ea46dcdb79bf725a0936981f2db617c6f12b8fe774",
+      "md5": "5ce8a771c5499636c18e0f05c914188a",
+      "bytes": 153069,
+      "mtimeMs": 1798399252765,
+      "uploadedAt": "2026-12-27T19:23:10.243Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l2_medieval_women_agency_b1.mp3": {
+      "sha256": "9c82cc4155b045a4b1b892bc969b80ab2225421510fe9f1245b026da44b4a85f",
+      "md5": "b501cf2b63bcbab072e2bfe587f4ebde",
+      "bytes": 153549,
+      "mtimeMs": 1798399250966,
+      "uploadedAt": "2026-12-27T19:23:10.246Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l4_hundred_years_war_joan_b1.mp3": {
+      "sha256": "15e71947804fea81a7ec344b44b4c2ea46878e22bb477a6eb97b2333643c44a7",
+      "md5": "488464ea58d689f3591d0d9f49a87ca1",
+      "bytes": 171213,
+      "mtimeMs": 1798399258648,
+      "uploadedAt": "2026-12-27T19:23:10.254Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l2_medieval_women_agency_b3.mp3": {
+      "sha256": "fb9f34be5ceef41d4b1b0a91c02e7ec6fabe55f20d7e9c03e0d27239eb7189b8",
+      "md5": "2005c5b653609efcd012722e712c1d7f",
+      "bytes": 140589,
+      "mtimeMs": 1798399251599,
+      "uploadedAt": "2026-12-27T19:23:10.255Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l3_four_nations_wales_scotland_b5.mp3": {
+      "sha256": "25e9bf305a1525b446fa9ce1d31519d7a5b270ff41a4798544c8314c71fb48a8",
+      "md5": "93be3e9fda7c7aa70868a77cf94eedd5",
+      "bytes": 165933,
+      "mtimeMs": 1798399254513,
+      "uploadedAt": "2026-12-27T19:23:10.297Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l2_medieval_women_agency_b2.mp3": {
+      "sha256": "d848e783e4b06aa0042f5f806eb07a0ac5cd65377eab38d46140e72c4b51075f",
+      "md5": "12bd8dcc99773234362454b4a33ac27f",
+      "bytes": 159021,
+      "mtimeMs": 1798399251294,
+      "uploadedAt": "2026-12-27T19:23:10.308Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l2_medieval_women_agency_b4.mp3": {
+      "sha256": "e774f0288fec5d463fc8372c38364f762817236896b911f9796fbda38421eb70",
+      "md5": "e9cde93ad840eb0d28dabf9b87d7e8ea",
+      "bytes": 159117,
+      "mtimeMs": 1798399251982,
+      "uploadedAt": "2026-12-27T19:23:10.327Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l4_hundred_years_war_joan_b3.mp3": {
+      "sha256": "b9f203e7869b2514ca9f6e6c03dfdb3496dc3cdff57370a3e2d552095403dab8",
+      "md5": "851bc9e301b215043fb5e7695d3cfa12",
+      "bytes": 154701,
+      "mtimeMs": 1798399259279,
+      "uploadedAt": "2026-12-27T19:23:10.327Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l4_hundred_years_war_joan_b5.mp3": {
+      "sha256": "8b5c796603086382a9e5793d5f2026a39bc36901b9b28724e922d3fdc4781987",
+      "md5": "32c1a372783a07ea42ec1aa037ec2f54",
+      "bytes": 157293,
+      "mtimeMs": 1798399259922,
+      "uploadedAt": "2026-12-27T19:23:10.348Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l4_hundred_years_war_joan_b2.mp3": {
+      "sha256": "da6d390d12a004d3bd136e9806e6206bd2eb3da931cb4d894eaa83cd7152cf39",
+      "md5": "df10c77d530662ddbf68754ffc848e4c",
+      "bytes": 164397,
+      "mtimeMs": 1798399258962,
+      "uploadedAt": "2026-12-27T19:23:10.364Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l5_wars_of_roses_bosworth_b2.mp3": {
+      "sha256": "10e26a70c7cc988901a90b262a1f372499ecb6a4b6fb946af4385e3ddcb207d7",
+      "md5": "6976cc523048a9d0b78b41c1c4908c8a",
+      "bytes": 167085,
+      "mtimeMs": 1798399260616,
+      "uploadedAt": "2026-12-27T19:23:10.375Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l4_hundred_years_war_joan_b4.mp3": {
+      "sha256": "fb337e72c93d0c0ceb55076d7fdebb391f660f7f97a0b94aa0eae1ad30accc7b",
+      "md5": "7a16319aa44ea2f2d384cc10f02e089e",
+      "bytes": 172941,
+      "mtimeMs": 1798399259616,
+      "uploadedAt": "2026-12-27T19:23:10.379Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l5_wars_of_roses_bosworth_b5.mp3": {
+      "sha256": "3c79329a49f8ce2a650219ba81846cb22b5387d9bf7ceacc87118e1013db0901",
+      "md5": "3111c82c7afcd1739700ba3d1ac2e88c",
+      "bytes": 191949,
+      "mtimeMs": 1798399261672,
+      "uploadedAt": "2026-12-27T19:23:10.385Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l5_wars_of_roses_bosworth_b1.mp3": {
+      "sha256": "2d0936edd9493fdc547873f1085781602bc26c06f30b751dcd0786484799911f",
+      "md5": "c663d5d8419f6b204ad53a5c1912bb8a",
+      "bytes": 175533,
+      "mtimeMs": 1798399260284,
+      "uploadedAt": "2026-12-27T19:23:10.390Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l5_wars_of_roses_bosworth_b3.mp3": {
+      "sha256": "993a927ae8dc43be0629b9f146a79f7442dc7abed7e36ebf580d5a53839a8e16",
+      "md5": "d68d170d3200c3a5242f5ca2207a6369",
+      "bytes": 158829,
+      "mtimeMs": 1798399260929,
+      "uploadedAt": "2026-12-27T19:23:10.415Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/timings.json": {
+      "sha256": "69767a3fc4c9b9d55f7eb2011b0ecb06954e0d405bd8ee653039fba3a2b57d69",
+      "md5": "b3b6d7a7b701a79a716d28d5b7a8b2b5",
+      "bytes": 8975,
+      "mtimeMs": 1798399263741,
+      "uploadedAt": "2026-12-27T19:23:10.420Z"
+    },
+    "audio/lessons/medieval_lives_and_wars/l5_wars_of_roses_bosworth_b4.mp3": {
+      "sha256": "7864ce3f83caf0d57882e8f1376b3f44d988134a94f45b7bcb63830acaeac934",
+      "md5": "e20a2f980eddfe4fb27cd82ce18dc07e",
+      "bytes": 195597,
+      "mtimeMs": 1798399261292,
+      "uploadedAt": "2026-12-27T19:23:10.464Z"
+    },
+    "audio/reading/medieval_lives_and_wars/r0.mp3": {
+      "sha256": "96c455181e41804cd634bcb4f2ebd6f5e2f805f96310a42945296fa4ff7696b0",
+      "md5": "97dcdfc051468ff8b2404aa10256ba40",
+      "bytes": 319917,
+      "mtimeMs": 1798399380213,
+      "uploadedAt": "2026-12-27T19:23:11.045Z"
+    },
+    "audio/reading/medieval_lives_and_wars/r4.mp3": {
+      "sha256": "4868ac8b46a0d02f5c470157fe58dc8c9714b3c2b67e79a0555420ea1a218240",
+      "md5": "eeaeb6b70f88f6240410ea324941a4ee",
+      "bytes": 301773,
+      "mtimeMs": 1798399377741,
+      "uploadedAt": "2026-12-27T19:23:11.062Z"
+    },
+    "audio/reading/medieval_lives_and_wars/timings.json": {
+      "sha256": "496420e80c25c067eaabcdab6e1ca8482483e7141c008fa448ebbbd4c8aaad77",
+      "md5": "317fec082a23f48948cf68a9ce153271",
+      "bytes": 3428,
+      "mtimeMs": 1798399381330,
+      "uploadedAt": "2026-12-27T19:23:11.081Z"
+    },
+    "audio/reading/medieval_lives_and_wars/r3.mp3": {
+      "sha256": "6921c630237dff444ea7bcb4b4e1f95a48e7924a690abe63e46b100d01d32f3e",
+      "md5": "6a8bf1e90c1bbc4f029602e21b68f1f4",
+      "bytes": 287661,
+      "mtimeMs": 1798399379428,
+      "uploadedAt": "2026-12-27T19:23:11.083Z"
+    },
+    "audio/reading/medieval_lives_and_wars/r1.mp3": {
+      "sha256": "7a57aeab9dd4fdc0f0bdd8f98bcc6359759a73f5fd6c7e01d60e7e28e96cff44",
+      "md5": "b91413af21ea295f5b7aa5c8f9ca1a1d",
+      "bytes": 291885,
+      "mtimeMs": 1798399380723,
+      "uploadedAt": "2026-12-27T19:23:11.117Z"
+    },
+    "audio/reading/medieval_lives_and_wars/r2.mp3": {
+      "sha256": "c9f45c09e1a5f112875501b0008a347c96925231114b094eb9c54ab270b169eb",
+      "md5": "d3cfcb33f2a9ead391613ee2d75d621f",
+      "bytes": 310221,
+      "mtimeMs": 1798399378942,
+      "uploadedAt": "2026-12-27T19:23:11.178Z"
+    },
+    "audio/visual_sheets/medieval_lives_and_wars/l03_cinema.mp3": {
+      "sha256": "adfa6d0ff8022f689dcee742a35ebd4574a2a5a694850c5242f6747827505432",
+      "md5": "5763db01bd9a46d4f0a9a84f4eb824e4",
+      "bytes": 1425933,
+      "mtimeMs": 1798399527708,
+      "uploadedAt": "2026-12-27T19:27:19.720Z"
+    },
+    "audio/visual_sheets/medieval_lives_and_wars/l01_cinema.mp3": {
+      "sha256": "f4359a52f52268ab8f02072c882ef982a0eadb987e8aec71c6e745907f0976fe",
+      "md5": "06516450aa04859f8a05fafe742804fe",
+      "bytes": 1390797,
+      "mtimeMs": 1798399519756,
+      "uploadedAt": "2026-12-27T19:27:19.720Z"
+    },
+    "audio/visual_sheets/medieval_lives_and_wars/l04_cinema.mp3": {
+      "sha256": "0aa1585afcf0b4396af937478eb74fced6e5c4111e6e7c875b5b8f58b607b15e",
+      "md5": "ceee64615248dc3c3281531e9cf0b616",
+      "bytes": 1437165,
+      "mtimeMs": 1798399531846,
+      "uploadedAt": "2026-12-27T19:27:19.729Z"
+    },
+    "audio/visual_sheets/medieval_lives_and_wars/l02_cinema.mp3": {
+      "sha256": "d21fbcb8d623032fc7b1b348941c8abc3753daa590257908dbdf058cbb291688",
+      "md5": "1a2bfc024c94fb3635959aa3610cc03d",
+      "bytes": 1343277,
+      "mtimeMs": 1798399523722,
+      "uploadedAt": "2026-12-27T19:27:19.747Z"
+    },
+    "audio/visual_sheets/medieval_lives_and_wars/l05_cinema.mp3": {
+      "sha256": "771689554938e1f9b57e20fb687abe9a163fec516f3b2399931c4d93bc8ee14a",
+      "md5": "575cad2f06820037919bccecf25ba9d1",
+      "bytes": 1480077,
+      "mtimeMs": 1798399536262,
+      "uploadedAt": "2026-12-27T19:27:19.800Z"
+    },
+    "audio/source_tours/mlw_l1_banner.mp3": {
+      "sha256": "afd0c6460f6cb71fb97b344fdf3ec5da6b92747414b7372575dc7804b1b6d541",
+      "md5": "e531c05fd2fbc02ce08ed940e3c6aade",
+      "bytes": 232653,
+      "mtimeMs": 1798399622744,
+      "uploadedAt": "2026-12-27T19:31:06.635Z"
+    },
+    "audio/source_tours/mlw_l4_banner.mp3": {
+      "sha256": "7e5b6eeee2140f00264e35a4490bdcf338f10664822e079a48314ed1efbc0a45",
+      "md5": "2a30bb2a88d50120039ce5ba2709110b",
+      "bytes": 246909,
+      "mtimeMs": 1798399629342,
+      "uploadedAt": "2026-12-27T19:31:06.643Z"
+    },
+    "audio/source_tours/mlw_l2_src_e.mp3": {
+      "sha256": "5807ef5b9792c3848e3c81548053fb9bec4e60ebd6fe946b0e7333bd05ce5d73",
+      "md5": "9eb089c7584fa9b7c862fe0807083fc4",
+      "bytes": 244605,
+      "mtimeMs": 1798399623790,
+      "uploadedAt": "2026-12-27T19:31:06.647Z"
+    },
+    "audio/source_tours/mlw_l4_src_b.mp3": {
+      "sha256": "c1ac672dc9007b49109926e833d1712a2cdf672036d18d8296e5ea1ca1c76011",
+      "md5": "1f4b26a54f0838f655ea3c8fc0b31c8d",
+      "bytes": 212349,
+      "mtimeMs": 1798399627481,
+      "uploadedAt": "2026-12-27T19:31:06.649Z"
+    },
+    "audio/source_tours/mlw_l5_src_b.mp3": {
+      "sha256": "810f430d8cc17df0674c74591874e3a6bbf62a30349d7c7c6ac71391b61d770b",
+      "md5": "128c94c380239fa43177c0103083861b",
+      "bytes": 229773,
+      "mtimeMs": 1798399628859,
+      "uploadedAt": "2026-12-27T19:31:06.670Z"
+    },
+    "audio/source_tours/mlw_l1_src_a.mp3": {
+      "sha256": "96f7336632ab72b5ca6dfccbed4ab41312b099ed0929a90e39dff7b90a868662",
+      "md5": "4d12a206d5835d7c4620f55fc02ea508",
+      "bytes": 226893,
+      "mtimeMs": 1798399623108,
+      "uploadedAt": "2026-12-27T19:31:06.678Z"
+    },
+    "audio/source_tours/mlw_l2_banner.mp3": {
+      "sha256": "7e569bdb2df79d7d3b317229996173cc13fc76dbea55d53ec4a01a236ff79170",
+      "md5": "6729425343dc4a704e94b7e2611fa0fa",
+      "bytes": 232077,
+      "mtimeMs": 1798399623461,
+      "uploadedAt": "2026-12-27T19:31:06.682Z"
+    },
+    "audio/source_tours/mlw_l5_banner.mp3": {
+      "sha256": "b365612b5dd88565dabb57f6123c5f408657cc56ef80121ec757dd8cd5cdf57a",
+      "md5": "d24b6bd027ddc5e0a01e8a8667481587",
+      "bytes": 205869,
+      "mtimeMs": 1798399627982,
+      "uploadedAt": "2026-12-27T19:31:06.691Z"
+    },
+    "audio/source_tours/mlw_l3_src_d.mp3": {
+      "sha256": "018939c03b7daad15ae84b0f31384931b4482832684f7555a29bb98a1fb66a0b",
+      "md5": "8b414433a0fd135d7ed7487e902b873c",
+      "bytes": 246477,
+      "mtimeMs": 1798399624064,
+      "uploadedAt": "2026-12-27T19:31:06.718Z"
+    },
+    "audio/source_tours/mlw_l3_banner.mp3": {
+      "sha256": "729e83d28bf004334fd5322f9e86be4879312e9dd3d195924981ce3c675fd5c8",
+      "md5": "6d4468557587685c57ba7ca858c49ee8",
+      "bytes": 210477,
+      "mtimeMs": 1798399622391,
+      "uploadedAt": "2026-12-27T19:31:06.719Z"
+    },
+    "audio/source_tours/mlw_unit_cover_score.mp3": {
+      "sha256": "d80877357ed867073bc32ebf1911054572a742ace38b93f85c854a5ad9991cfe",
+      "md5": "ef2e2cb86f3c7cf41372010408851270",
+      "bytes": 809423,
+      "mtimeMs": 1798399856936,
+      "uploadedAt": "2026-12-27T19:31:06.869Z"
+    },
+    "audio/source_tours/mlw_unit_cover_voice.mp3": {
+      "sha256": "21456d5e415b92f51115833c87ff147f9301a1638d429e2308702b01d98e6b16",
+      "md5": "f386ec507a4e83e4404de348cc63ae04",
+      "bytes": 539565,
+      "mtimeMs": 1798399814087,
+      "uploadedAt": "2026-12-27T19:31:06.869Z"
     }
   }
 }

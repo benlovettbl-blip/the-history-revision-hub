@@ -82,6 +82,7 @@ const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'pre_1066_britain', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Before 1066: Thinking Like a Historian & Early Britain (c. 400 BC – Jan 1066)' },
   { unitId: 'water_and_sanitation', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Water & Sanitation Through Time (1250–Present)' },
   { unitId: 'medieval_england', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Medieval England (1066–1485)' },
+  { unitId: 'medieval_lives_and_wars', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Medieval Lives, Faith, Women & Divided Kingdoms (1100–1485)' },
   { unitId: 'ks3_migration_britain', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Migration to Britain Through Time (c. AD 43–1905)' },
   { unitId: 'medieval_world_connected', phase: 'KS3', cohort: 'Year 7/8', displayTitle: 'The Medieval World Connected (c. 900–1500)' },
   { unitId: 'monarchy_religion_power', phase: 'KS3', cohort: 'Year 8', displayTitle: 'Crown, Church & Parliament (1517–1689)' },

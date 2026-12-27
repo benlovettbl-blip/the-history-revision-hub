@@ -1,0 +1,139 @@
+{
+  "unit_id": "medieval_lives_and_wars",
+  "title": "Medieval Lives, Faith, Women & Divided Kingdoms (1100–1485)",
+  "year_group": "Year 7",
+  "overview": "Closes Ofsted’s “missing 15th century” (1381–1485) with five tight, non-overlapping Year 7 enquiries: medieval parish lived faith, women across three social ranks, non-Anglocentric Four Nations conflict (Wales & Scotland), ordinary archers & Joan of Arc in the Hundred Years’ War, and live archaeology vs Tudor myths at Bosworth 1485.",
+  "safeguarding_and_impartiality": "Balanced multi-perspective framing throughout: ordinary village parishioners, three ranks of medieval women plus Joan of Arc, Welsh and Scottish sovereignty voices (Cyfraith Hywel, Arbroath, Pennal 1406), French civilian suffering alongside English carols, and careful evidence-led balance on Richard III.",
+  "lessons": [
+    {
+      "lesson_number": 1,
+      "id": "l1_parish_faith_calendars",
+      "title": "Enquiry 1: Parish Faith, Calendars & Lived Belief (c. 1150–1485)",
+      "enquiry": "How far did the parish church shape everyday medieval life beyond fear of Hell?",
+      "disciplinary_focus": "evidence",
+      "primer": "Moves Year 7 past Crown-vs-Church clashes (Medieval England L3 Becket) into lived parish history and material belief. Pupils use material and visual clues to test the cliché of pure gloom, discovering parishes powered by churchwardens, church-ales, colour, and shared charity.",
+      "objectives": [
+        {
+          "objective": "Read visual and material evidence (Doom mural, calendar, misericord) alongside parish text records.",
+          "primer": "Use the Centrepiece Source Halo on Salisbury’s Doom mural first.",
+          "question": "What can a carved seat or ale receipt prove that a sermon hides?"
+        },
+        {
+          "objective": "Explain how the church calendar balanced hard farm work with festivals and rest.",
+          "primer": "Contrast Source B’s noble patronage with village harvest reality.",
+          "question": "Why were saints’ days vital before clocks or weekends?"
+        },
+        {
+          "objective": "Reach a balanced evidential verdict on fear versus belonging in medieval parish faith.",
+          "primer": "Weigh Source A directly against Sources C–E.",
+          "question": "Why is fear alone an incomplete answer?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A explores Blocks 1–4 with Salisbury Doom (Source A) Centrepiece Source Halo and calendar Source B. Lesson B examines Sources C–E, runs the 60s Partner Talk debate, and writes the 2-paragraph Evidential Enquiry answer."
+    },
+    {
+      "lesson_number": 2,
+      "id": "l2_medieval_women_agency",
+      "title": "Enquiry 2: Medieval Women: Agency, Power & Voice (c. 1150–1450)",
+      "enquiry": "How similar were the ways Eleanor of Aquitaine, Margery Kempe, and Margaret Paston exercised power in a man’s world?",
+      "disciplinary_focus": "similarity_difference",
+      "primer": "Avoids both “passive victim” and “exceptional queen only” traps by pairing three distinct social ranks: royal Eleanor, urban/spiritual Margery Kempe, and gentry estate-manager Margaret Paston. Also teaches archive survival and dictation via scribes as key Year 7 evidence skills.",
+      "objectives": [
+        {
+          "objective": "Compare similarities and differences in how women exercised power across three ranks.",
+          "primer": "Populate the 3-column comparison matrix.",
+          "question": "What tool did both Margery and Margaret share despite different ranks?"
+        },
+        {
+          "objective": "Explain why dictation through scribes still preserves authentic female agency.",
+          "primer": "Use Sources B, C, and E together.",
+          "question": "Does needing a scribe erase a woman’s own ideas?"
+        },
+        {
+          "objective": "Account for why working-class medieval women appear less often in surviving records.",
+          "primer": "Link Source D’s wealthy feast art to castle/abbey storage.",
+          "question": "Whose letters were most likely to survive five hundred years?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Blocks 1–4 with Sources A–C. Lesson B inspects Sources D–E, completes the 9-box Comparison Matrix, runs Partner Talk, and writes the 2-paragraph Similarity & Difference response."
+    },
+    {
+      "lesson_number": 3,
+      "id": "l3_four_nations_wales_scotland",
+      "title": "Enquiry 3: Four Nations: Edward I, Wales & Scotland (1277–1406)",
+      "enquiry": "Why did England’s kings conquer Wales yet fail to keep control of Scotland?",
+      "disciplinary_focus": "causation",
+      "primer": "Replaces Anglocentric “Hammer of the Scots” storytelling with a balanced Four Nations enquiry. Wales and Scotland stand as distinct sovereign societies defending real laws (Cyfraith Hywel, Arbroath, Pennal 1406), never mere rebel interruptions.",
+      "objectives": [
+        {
+          "objective": "Compare Welsh and Scottish laws, geography, and unity before English invasion.",
+          "primer": "Start from Peniarth MS 28 (Source A) and the map.",
+          "question": "Why was Scotland harder to ring with sea castles than Wales?"
+        },
+        {
+          "objective": "Explain multiple linked causes explaining opposite outcomes in 1284 and 1314.",
+          "primer": "Build the Chronological Causal Web linking Cilmeri, Iron Ring, Bannockburn, and Arbroath.",
+          "question": "Which single link breaks the chain if removed?"
+        },
+        {
+          "objective": "Recognise written sovereignty claims (Arbroath 1320, Pennal 1406) as nation-building tools.",
+          "primer": "Pair Sources D and E.",
+          "question": "Why write to a Pope or French king instead of fighting alone?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Blocks 1–3 and Sources A–C. Lesson B inspects Sources D–E, completes the Chronological Causal Web, runs the 60s ranking talk, and writes the 2-paragraph Causation answer."
+    },
+    {
+      "lesson_number": 4,
+      "id": "l4_hundred_years_war_joan",
+      "title": "Enquiry 4: The Hundred Years’ War, Agincourt & Joan of Arc (1337–1453)",
+      "enquiry": "How significant were ordinary archers, siege logistics, and Joan of Arc in deciding the Hundred Years’ War?",
+      "disciplinary_focus": "significance",
+      "primer": "Follows Historical Association Agincourt600 guidance (Anne Curry): shifts focus from heroic kings to paid administration, ordinary archers, civilian suffering, gunpowder artillery, and Joan of Arc’s decisive turning point — weaving women organically across enquiries rather than isolating them in L2.",
+      "objectives": [
+        {
+          "objective": "Explain why muster rolls and logistics matter as much as famous kings at Agincourt.",
+          "primer": "Contrast Source A (pay roll) with Source B (Agincourt Carol).",
+          "question": "Why did the carol omit paid clerks and mud?"
+        },
+        {
+          "objective": "Weigh short-term glory (1415) against long-term turning points (1429, 1453).",
+          "primer": "Plot the 5 pins on the blank outline Channel map and fill the Significance Matrix.",
+          "question": "Did Agincourt or Orléans change the war’s final winner more?"
+        },
+        {
+          "objective": "Link France’s 1453 victory and England’s war debt directly into Enquiry 5.",
+          "primer": "Close with the final ripple band.",
+          "question": "What happens to a kingdom whose soldiers return home defeated and unpaid?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Blocks 1–3 with Sources A–C. Lesson B explores Sources D–E, maps the blank outline Channel significance matrix, runs Partner Talk, and writes the 2-paragraph Significance response."
+    },
+    {
+      "lesson_number": 5,
+      "id": "l5_wars_of_roses_bosworth",
+      "title": "Enquiry 5: The Wars of the Roses & Bosworth 1485 (1453–1485)",
+      "enquiry": "Why do historians disagree about Richard III — and how far did Bosworth 1485 end medieval England?",
+      "disciplinary_focus": "interpretations",
+      "primer": "Follows Ofsted 2023 guidance: cuts tangled Plantagenet family trees to ONE structural rule (capable adult king holding noble trust) and pivots into a gripping Interpretations enquiry contrasting Tudor propaganda (More) against live archaeology (Foard 2009, Leicester 2012). Closes with a clean 1485–1517 handoff to Year 8 Monarchy, Religion & Power L1.",
+      "objectives": [
+        {
+          "objective": "Explain why weak royal leadership after 1453 opened civil war without memorising endless battles.",
+          "primer": "Use Towton (1461) and 1483 solely as anchors.",
+          "question": "Why did barons fight once Henry VI could not lead?"
+        },
+        {
+          "objective": "Audit differences between the Traditional Tudor View and the Modern Archaeological View.",
+          "primer": "Complete the Historian Extract Audit grid pairing Sources B, C, and D.",
+          "question": "Why do historians disagree when looking at the same king?"
+        },
+        {
+          "objective": "Evaluate continuity and change across 1485–1517 into the Tudor unit.",
+          "primer": "Link Source E (Henry VII) back to L1 parish life and forward to 1517.",
+          "question": "Did a village ploughman wake up in a totally new world on 23 August 1485?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A explores Blocks 1–4 and Sources A–C. Lesson B inspects Sources D–E, completes the Historian Extract Audit, runs Partner Talk, and writes the 2-paragraph Interpretations verdict."
+    }
+  ]
+}

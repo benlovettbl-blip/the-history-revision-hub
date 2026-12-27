@@ -94,6 +94,7 @@ export const UNITS_WITH_SOURCE_TOURS = new Set([
   'stuarts_civil_war',
   'ks3_local_history_detective',
   'pre_1066_britain',
+  'medieval_lives_and_wars',
   'ks3_migration_britain',
   'masterpiece_gallery',
 ]);
@@ -130,6 +131,7 @@ export const UNITS_WITH_OVERTURES = new Set([
   'stuarts_civil_war',
   'ks3_local_history_detective',
   'pre_1066_britain',
+  'medieval_lives_and_wars',
   'ks3_migration_britain',
   'cie_20c_core',
   'cie_germany',

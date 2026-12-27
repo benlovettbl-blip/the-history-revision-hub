@@ -26,6 +26,7 @@ const CORE_V2_UNITS = [
   'ks3_local_history_detective',
   'pre_1066_britain',
   'medieval_england',
+  'medieval_lives_and_wars',
   'medieval_world_connected',
   'monarchy_religion_power',
   'post_war_britain',

@@ -38,6 +38,7 @@ import { KS2_WW2_CURATED } from './ks2_ww2.js';
 import { KS3_LOCAL_HISTORY_DETECTIVE_CURATED } from './ks3_local_history_detective.js';
 import { MAOS_CHINA_CURATED } from './maos_china.js';
 import { MEDIEVAL_ENGLAND_CURATED } from './medieval_england.js';
+import { MEDIEVAL_LIVES_AND_WARS_CURATED } from './medieval_lives_and_wars.js';
 import { MEDIEVAL_WORLD_CONNECTED_CURATED } from './medieval_world_connected.js';
 import { MIGRANTS_BRITAIN_CURATED } from './migrants_britain.js';
 import { MONARCHY_RELIGION_POWER_CURATED } from './monarchy_religion_power.js';
@@ -93,6 +94,7 @@ export const ALL_UNIT_CURATED = {
   ...KS3_LOCAL_HISTORY_DETECTIVE_CURATED,
   ...MAOS_CHINA_CURATED,
   ...MEDIEVAL_ENGLAND_CURATED,
+  ...MEDIEVAL_LIVES_AND_WARS_CURATED,
   ...MEDIEVAL_WORLD_CONNECTED_CURATED,
   ...MIGRANTS_BRITAIN_CURATED,
   ...MONARCHY_RELIGION_POWER_CURATED,

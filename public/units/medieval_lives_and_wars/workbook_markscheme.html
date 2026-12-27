@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Copy — Medieval Lives, Faith, Women &amp; Divided Kingdoms (1100–1485)</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+    * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
+    .p1-cover-wrap { --p1-s: 1; display: flex; flex-direction: column; }
+    .p1-cover-wrap .banner { background: linear-gradient(135deg, #7f1d1d 0%, #0f172a 100%); color: #ffffff; padding: calc(14px * var(--p1-s)) calc(18px * var(--p1-s)); border-radius: 9px; margin-bottom: calc(10px * var(--p1-s)); }
+    .p1-cover-wrap .banner-eyebrow { font-size: calc(8.0pt * var(--p1-s)); text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800; }
+    .p1-cover-wrap .banner h1 { margin: calc(4px * var(--p1-s)) 0 calc(3px * var(--p1-s)) 0; font-size: calc(15.2pt * var(--p1-s)); line-height: 1.22; }
+    .p1-cover-wrap .banner-sub { font-size: calc(9.2pt * var(--p1-s)); color: #f8fafc; line-height: 1.34; }
+    .overview-map-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .overview-intro { font-size: calc(9.1pt * var(--p1-s)); line-height: 1.38; color: #334155; margin-bottom: calc(7px * var(--p1-s)); }
+    .p1-progression-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(6px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill-row { margin-bottom: calc(4px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .spec-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .q-title { font-size: calc(11.0pt * var(--p1-s)); }
+    .p1-cover-wrap .cf-compact-box { font-size: calc(8.4pt * var(--p1-s)); line-height: 1.32; padding: calc(5px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .level-table { font-size: calc(8.8pt * var(--p1-s)); line-height: 1.32; }
+    .p1-cover-wrap .level-table th, .p1-cover-wrap .level-table td { padding: calc(3.6px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .p1-footer { margin-top: calc(4px * var(--p1-s)); padding-top: calc(5px * var(--p1-s)); border-top: 1px solid #cbd5e1; font-size: calc(7.8pt * var(--p1-s)); color: #64748b; text-align: center; line-height: 1.3; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 4px; }
+    .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 3px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 6px; margin-top: 6px; }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.79rem; font-weight: 800; color: #7f1d1d; text-transform: uppercase; margin-bottom: 2px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #fef2f2; color: #7f1d1d; border: 1px solid #fecaca; padding: 1px 6px; border-radius: 4px; font-size: 0.70rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.4pt; color: #0f172a; margin-bottom: 4px; line-height: 1.32; }
+    .step1-caption { font-size: 0.75rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 2px 0 2px 0; break-after: avoid; page-break-after: avoid; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.36; margin-bottom: 5px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7f1d1d; border-radius: 5px; padding: 5px 8px; margin-bottom: 4px; font-size: 9.0pt; line-height: 1.34; break-inside: avoid; page-break-inside: avoid; }
+    .recto-q-answer:last-child { margin-bottom: 0; }
+    .recto-q-head { margin-bottom: 2px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-prompt { color: #475569; font-weight: 600; }
+    .recto-q-body { color: #1e293b; }
+    .key-ans-tag { display: inline-block; background: #fef2f2; color: #7f1d1d; border: 1px solid #fecaca; font-size: 0.68rem; font-weight: 800; padding: 0 5px; border-radius: 3px; margin-right: 5px; text-transform: uppercase; letter-spacing: 0.02em; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 5px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.34; margin-top: 6px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #7f1d1d; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #7f1d1d; border-radius: 5px; padding: 5px 8px; margin: 0 0 5px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #7f1d1d; margin-bottom: 2px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.38; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 9.0pt; line-height: 1.32; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 3.5px 6px; text-align: left; vertical-align: top; }
+    .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
+    .print-btn { background: #7f1d1d; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0; background: #ffffff; max-width: none; }
+      .p1-cover-wrap { page-break-after: avoid; break-after: avoid; }
+      .enquiry-card { break-before: page; page-break-before: always; border: none; padding: 0; margin: 0; border-radius: 0; }
+      .overview-map-card, .p1-progression-card { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap, .step1-caption { break-after: avoid; page-break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+    <a href="/?unit=medieval_lives_and_wars&view=lessons" style="color: #7f1d1d; text-decoration: none; font-weight: 700; font-size: 0.9rem;">&larr; Back to Medieval Lives, Faith, Women &amp; Divided Kingdoms (1100–1485) Hub</a>
+    <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
+  </div>
+  
+    <div class="p1-cover-wrap">
+      <div class="banner">
+        <div class="banner-eyebrow">
+          HistoryStep &bull; Page-Matched Year 7 Teacher Copy &amp; Tiered WAGOLLs
+        </div>
+        <h1>
+          Medieval Lives, Faith, Women &amp; Divided Kingdoms (1100–1485) — Pupil Workbook Teacher Copy
+        </h1>
+        <div class="banner-sub">
+          Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
+        </div>
+      </div>
+
+      <div class="q-card overview-map-card">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Whole-Unit At-a-Glance Map</span>
+          <span class="spec-pill">Year 7 &bull; 5 Enquiries</span>
+        </div>
+        <div class="overview-intro">
+          <strong>How to Use This Teacher Copy:</strong> Each enquiry starts on a clean page and matches the printed pupil workbook spread numbers, giving you <strong>bolded 2-second scan anchors</strong> across the 5-Stage Crib, Right-Page Answer Key, and multi-paragraph Top-Band WAGOLL.
+        </div>
+        <table class="level-table" style="margin-top: 0;">
+          <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+          <tbody>
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 1: Parish Faith, Calendars &amp; Lived Belief (c. 1150–1485)</td>
+          <td>Most <strong>parish</strong> services ran in Latin, so churches painted bold Doom scenes above the arch.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 2: Medieval Women: Agency, Power &amp; Voice (c. 1150–1450)</td>
+          <td>Eleanor inherited rich lands in southern France and wedded kings of France then England.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 3: Four Nations: Edward I, Wales &amp; Scotland (1277–1406)</td>
+          <td>Before 1282, Wales practised its own organised law code called <strong>Cyfraith Hywel</strong>.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 4: The Hundred Years’ War, Agincourt &amp; Joan of Arc (1337–1453)</td>
+          <td>In 1415, English clerks logged paid archers and arrows on muster rolls at Southampton.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 5: The Wars of the Roses &amp; Bosworth 1485 (1453–1485)</td>
+          <td>Peace depended on one plain rule: a capable adult king holding baronial trust.</td>
+        </tr></tbody>
+        </table>
+      </div>
+
+      <div class="q-card p1-progression-card" style="border-color: #0284c7;">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #0284c7;">KS3 5-Band Progression &amp; Marking Key</span>
+          <span class="spec-pill">Back Cover &amp; Live Marking Reference</span>
+        </div>
+        <div class="q-title" style="margin-bottom: calc(5px * var(--p1-s, 1));">5-Band Progression Descriptors &amp; Centrefold Map</div>
+        
+        <table class="level-table">
+          <thead><tr><th style="width: 19%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+            <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+            <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured analytical paragraphs with accurate evidence.</td></tr>
+            <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+            <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p1-footer">
+        HistoryStep &bull; Medieval Lives, Faith, Women &amp; Divided Kingdoms (1100–1485) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
+      </div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 2–3</span>
+        <span class="spec-pill">Enquiry 1 of 5 &bull; Year 7</span>
+      </div>
+      <div class="q-title">Enquiry 1: Parish Faith, Calendars &amp; Lived Belief (c. 1150–1485)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> How far did the parish church shape everyday medieval life beyond fear of Hell?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 2 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did churches paint Doom scenes above the stone arch?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Most <strong>parish</strong> services ran in Latin, so churches painted bold Doom scenes above the arch.</li><li>Salisbury’s mural placed kings and villagers together on the Hell side to warn everyone.</li><li><strong>Purgatory</strong> belief taught that prayers on Earth could help ease a soul’s suffering.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did the church calendar shape work and rest across the year?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Parish</strong> bells and church feasts set daily time long before clocks reached cottages.</li><li>Sundays and saints’ days gave villagers roughly eighty rest days outside harvest crunch.</li><li>Tall lancet windows like York’s Five Sisters filled stone churches with soft seasonal light.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did ordinary villagers pay for roofs, bells, and candles?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Villagers elected two churchwardens yearly to track money, hold keys, and mend roofs.</li><li>Whitsun church-ales turned <strong>parish</strong> fundraising into lively feasts with brewed ale and games.</li><li>Local guilds bought wax candles and cared for sick or grieving village neighbours.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did medieval churches feel bright and lively rather than grey?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Painted alabaster panels from Nottingham showed medieval churches glowed with rich colour.</li><li>Carved oak swan misericords tucked witty everyday craft beneath choir seats.</li><li>Pilgrims walked dusty roads to Canterbury or Walsingham hoping for healing and blessing.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What do visual and parish clues show beyond simple fear of Hell?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Fear of Hell mattered, yet village churches were far more than grim machines of terror.</li><li><strong>Parish</strong> accounts prove ordinary people shaped their own bright centre of rest and care.</li><li>Visual clues and local budgets together reveal warm faith mixed with sharp warning.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Page 3 &bull; Right-Page Enquiry Task Guide &bull; Inspect Salisbury’s Doom Painting</span>
+        <span class="tariff-chip">SOURCE HALO • MATERIAL &amp; VISUAL EVIDENCE</span>
+      </div>
+      
+      <div class="stem-line">Inspect Salisbury’s Doom Painting</div>
+      <div class="clue-box" style="margin-bottom: 6px;">
+        <strong>Centrepiece Source:</strong> 
+        <ul style="margin: 4px 0 0 0; padding-left: 18px;"><li><strong>:</strong> </li><li><strong>:</strong> </li><li><strong>:</strong> </li><li><strong>:</strong> </li></ul>
+      </div>
+      
+      
+      
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 12–13 &bull; Using Evidence • Parish Faith Beyond Fear</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">How far did the parish church shape everyday medieval life beyond fear of Hell?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Visual evidence such as Salisbury’s Doom painting shows that warning about sin certainly shaped medieval faith. Because church services were spoken in Latin, bright murals painted above the chancel arch taught non-readers about Heaven and Hell, placing both kings and ordinary villagers on the side facing judgement. Belief in purgatory also mattered deeply, encouraging families to pray for dead relatives.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>However, parish accounts, calendars, and surviving objects reveal that the church shaped daily life far beyond fear. Bells and saints’ days marked time and gave villagers roughly eighty rest days each year outside harvest crunch. Churchwardens’ records and Whitsun church-ales prove neighbours worked together to mend bells, paint screens, and buy guild candles, while witty oak misericords and stained glass brought beauty and humour inside. Taken together, these clues show medieval parish churches acted as both spiritual warning posts and the busy, colourful heart of village life.</p>
+      </div>
+        </div>
+        
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> What can a carved seat or ale receipt prove that a sermon hides?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 4–5</span>
+        <span class="spec-pill">Enquiry 2 of 5 &bull; Year 7</span>
+      </div>
+      <div class="q-title">Enquiry 2: Medieval Women: Agency, Power &amp; Voice (c. 1150–1450)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> How similar were the ways Eleanor of Aquitaine, Margery Kempe, and Margaret Paston exercised power in a man’s world?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 4 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Eleanor of Aquitaine stay powerful into her late sixties?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Eleanor inherited rich lands in southern France and wedded kings of France then England.</li><li>Even after prison following the 1173 revolt, she served as <strong>regent</strong> for Richard I at sixty-seven.</li><li>Fontevraud’s painted tomb shows her calmly reading an open book beside Henry II.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Margery Kempe challenge bishops without writing a word herself?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Margery Kempe brewed ale in King’s Lynn and bore fourteen children before her pilgrimages.</li><li>Accused by York’s archbishop, she insisted she used everyday good talk rather than pulpits.</li><li>Unable to read or write, she hired a <strong>scribe</strong> to dictate England’s earliest <strong>autobiography</strong>.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What does Margaret Paston’s 1448 letter show about gentry wives?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>During a 1448 land feud, Margaret Paston held Gresham <strong>Manor</strong> while John worked in London.</li><li>She asked for crossbows and short poleaxes because low ceilings blocked tall longbows.</li><li>In the same letter she ordered almonds, sugar, and warm woollen gowns for her children.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why do royal and gentry women survive more clearly in written records?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Working wives brewed, spun wool, traded cheese, and helped harvest crops in every shire.</li><li>Authors like Christine de Pizan earned a living writing books defending women’s worth.</li><li>Castles and abbeys kept elite letters safe, hiding many ordinary women’s spoken lives.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What linked all three women despite their very different social ranks?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Eleanor, Margery, and Margaret held very different kinds of power across courts, streets, and <strong>manor</strong> halls.</li><li>None overturned a society where husbands and kings held formal control.</li><li>Yet all three pushed back with faith, letters, or courage rather than rare royal luck.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Page 5 &bull; Right-Page Enquiry Task Guide &bull; Eleanor, Margery &amp; Margaret Side by Side</span>
+        <span class="tariff-chip">COMPARISON MATRIX • THREE SOCIAL RANKS</span>
+      </div>
+      
+      <div class="stem-line">Fill in all nine boxes, then explain how their power differed — and what linked them all.</div>
+      <table class="level-table"><thead><tr><th>Eleanor (Royal)</th><th>Margery (Urban)</th><th>Margaret (Gentry)</th></tr></thead><tbody><tr><td style="font-weight: 700;">Main type of power?</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
+<tr><td style="font-weight: 700;">Biggest barrier faced?</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
+<tr><td style="font-weight: 700;">How do we hear her?</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr></tbody></table>
+      
+      
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 12–13 &bull; Comparing Power • Medieval Women Across Three Ranks</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">How similar were the ways Eleanor of Aquitaine, Margery Kempe, and Margaret Paston exercised power in a man’s world?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Across royal, urban, and gentry life, these three women exercised very different kinds of power. Eleanor of Aquitaine held direct crown authority as Duchess of Aquitaine and later regent for Richard I, raising taxes and steering castles across two realms. By contrast, Margery Kempe held no land or noble title, claiming influence through pilgrimage, mystical visions, and bold public answers before York’s archbishop. Meanwhile, Margaret Paston commanded gentry estate defence and household budgets at Gresham, ordering crossbows, poleaxes, almonds, and children’s cloth in one letter.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Yet strong similarities linked all three women inside a society where men still ran official courts and titles. Both Margery and Margaret depended on hired scribes to turn their spoken orders and life stories into lasting ink, while Eleanor used fine royal books and seals to stamp her authority. None could escape male legal limits completely, but every one of them showed sharp agency through courage, wit, faith, and determined action rather than passive silence.</p>
+      </div>
+        </div>
+        
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> What tool did both Margery and Margaret share despite different ranks?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 6–7</span>
+        <span class="spec-pill">Enquiry 3 of 5 &bull; Year 7</span>
+      </div>
+      <div class="q-title">Enquiry 3: Four Nations: Edward I, Wales &amp; Scotland (1277–1406)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> Why did England’s kings conquer Wales yet fail to keep control of Scotland?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 6 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Welsh divisions make Gwynedd harder to defend in 1282?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Before 1282, Wales practised its own organised law code called <strong>Cyfraith Hywel</strong>.</li><li>Prince Llywelyn ap Gruffudd died at Cilmeri in <strong>December 1282</strong> defending Gwynedd.</li><li>Rival Welsh lords split loyalties, leaving northern Wales exposed against England.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did castles and law help Edward I lock down northern Wales?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Edward I’s 1284 <strong>Statute of Rhuddlan</strong> imposed English sheriffs and criminal laws on Wales.</li><li>Sea-linked castles at Conwy, Caernarfon, Harlech, and Rhuddlan formed a costly <strong>Iron Ring</strong>.</li><li>Supply ships reached stone gates directly, helping England lock down northern Wales.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did terrain and schiltrons defeat Edward II at Bannockburn?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Scotland stood as one united kingdom further north, stretching English supply roads thin.</li><li>At Bannockburn in <strong>June 1314</strong>, Robert the Bruce used tight <strong>schiltron</strong> spear rings.</li><li>Boggy ground and disciplined spears broke King Edward II’s heavy charging cavalry.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did written letters express Welsh and Scottish independence?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In 1320, Scottish barons sealed the Declaration of Arbroath appealing straight to the Pope.</li><li>In 1406, Owain Glyndŵr’s Pennal Letter sought France’s help for a Welsh Church and two universities.</li><li>Written diplomacy kept national <strong>sovereignty</strong> alive far beyond single battle days.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Wales fall under English rule while Scotland stayed free?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Divided princes and close sea-supplied castles explain why English kings held northern Wales.</li><li>One united crown, distance, wet terrain, schiltrons, and French allies saved Scotland.</li><li>A <strong>Four Nations</strong> lens treats each realm as proud and distinct rather than mere rebellion.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Page 7 &bull; Right-Page Enquiry Task Guide &bull; How Wales Fell &amp; Scotland Stayed Free</span>
+        <span class="tariff-chip">CAUSAL WEB • FOUR NATIONS (1277–1406)</span>
+      </div>
+      
+      <div class="stem-line">How Wales Fell &amp; Scotland Stayed Free</div>
+      <table class="level-table" style="margin-bottom: 6px;"><thead><tr><th>Chronological Band</th><th>Key Turning-Point Focus</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">Turning Point 1</td><td>[object Object]</td></tr>
+<tr><td style="width: 34%; font-weight: 800;">Turning Point 2</td><td>[object Object]</td></tr>
+<tr><td style="width: 34%; font-weight: 800;">Turning Point 3</td><td>[object Object]</td></tr>
+<tr><td style="width: 34%; font-weight: 800;">Turning Point 4</td><td>[object Object]</td></tr></tbody></table>
+      
+      
+      
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 12–13 &bull; Explaining Causes • Wales vs Scotland</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Why did England’s kings conquer Wales yet fail to keep control of Scotland?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>England’s kings succeeded in conquering Wales largely because local divisions weakened resistance right beside England’s border. Although Welsh communities shared proud laws under Cyfraith Hywel, rival princes split loyalties before Llywelyn ap Gruffudd died at Cilmeri in 1282. Edward I then locked northern Wales down using both English law under the Statute of Rhuddlan (1284) and his costly Iron Ring of sea-supplied stone castles such as Conwy, Caernarfon, and Rhuddlan.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>In contrast, Scotland resisted English control far more effectively because geography, unity, and battlefield skill worked together. Scotland already operated as one united kingdom far further north, stretching English supply roads dangerously thin. At Bannockburn in 1314, Robert the Bruce used tight schiltron spear rings on wet ground to break Edward II’s heavy horses, while the 1320 Declaration of Arbroath and French ties backed Scottish sovereignty across Europe. Geography and political unity mattered most, making Edward’s castle policy impossible to repeat across all of Scotland.</p>
+      </div>
+        </div>
+        
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why was Scotland harder to ring with sea castles than Wales?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 8–9</span>
+        <span class="spec-pill">Enquiry 4 of 5 &bull; Year 7</span>
+      </div>
+      <div class="q-title">Enquiry 4: The Hundred Years’ War, Agincourt &amp; Joan of Arc (1337–1453)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> How significant were ordinary archers, siege logistics, and Joan of Arc in deciding the Hundred Years’ War?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 8 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did written plans and ordinary archers help win Agincourt?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In 1415, English clerks logged paid archers and arrows on muster rolls at Southampton.</li><li>Sixpence-a-day longbowmen stood behind wooden stakes in soaking Agincourt mud.</li><li>Careful royal <strong>logistics</strong> and ordinary foot soldiers decided a fight famed as royal glory.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What did English victory songs hide about ordinary wartime lives?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>The Agincourt Carol praised God and Henry V while leaving wages and mud out.</li><li>By 1420, the Treaty of Troyes briefly promised Henry the French royal crown.</li><li>Paris diaries reveal steep bread prices and starvation crushing ordinary French townsfolk.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why was Joan of Arc lifting Orléans in 1429 a turning point?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Seventeen-year-old peasant Joan of Arc rode into war claiming God sent her to save France.</li><li>Wearing male armour, she helped lift the English siege of Orléans in <strong>May 1429</strong>.</li><li>Two months later, Charles VII was crowned at Reims, turning morale back to France.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Joan’s trial and French cannons shape the war’s ending?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>At Rouen in 1431, judges burned Joan for <strong>heresy</strong> over male dress and direct divine claims.</li><li>Reformed French taxes funded permanent bronze cannons that smashed old stone walls.</li><li>French <strong>artillery</strong> crushed England’s last army in Gascony at Castillon in 1453.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did 1453 defeat ripple straight into crisis back inside England?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Judged on short-term glory, Agincourt looked huge, yet significance measures lasting change.</li><li>Ordinary archers and clerks proved kings leaned on paid planning, not chivalry alone.</li><li>Joan revived French unity while bronze cannons won 1453, sending war debt home to the 1450s.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Page 9 &bull; Right-Page Enquiry Task Guide &bull; Map &amp; Measure the Hundred Years’ War</span>
+        <span class="tariff-chip">GEO-SIGNIFICANCE LAB • 1337–1453</span>
+      </div>
+      
+      <div class="stem-line">After pinning the 5 sites, score each shift’s impact in the 3 columns below.</div>
+      <table class="level-table"><thead><tr><th>Analytical Focus</th><th>Regional &amp; Evidence Proof Focus</th></tr></thead><tbody><tr><td style="width: 26%; font-weight: 800;"></td><td></td></tr>
+<tr><td style="width: 26%; font-weight: 800;"></td><td></td></tr>
+<tr><td style="width: 26%; font-weight: 800;"></td><td></td></tr></tbody></table>
+      
+      
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 12–13 &bull; Weighing Significance • Agincourt, Logistics &amp; Joan</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">How significant were ordinary archers, siege logistics, and Joan of Arc in deciding the Hundred Years’ War?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>In the short term, ordinary archers and careful logistics were hugely significant in delivering England’s dramatic win at Agincourt in 1415. Although songs like the Agincourt Carol thanked God and King Henry V alone, surviving muster rolls prove paid clerks organised ships, food, and sixpence-a-day longbowmen who stopped French knights cold in wet mud. That planning briefly pushed England close to ruling northern France after 1420.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>In the long term, however, Joan of Arc and new siege cannons decided who actually won the war. By lifting Orléans and leading Charles VII to Reims in 1429, Joan sparked the decisive turning point that restored French morale — and condemning her for heresy at Rouen in 1431 only strengthened her legend. Soon after, paid French artillery smashed stone castles and ended English rule at Castillon in 1453. Those lost lands and crushing war debts rolled straight back across the Channel, fuelling the crisis that ignited England’s Wars of the Roses.</p>
+      </div>
+        </div>
+        
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why did the carol omit paid clerks and mud?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 10–11</span>
+        <span class="spec-pill">Enquiry 5 of 5 &bull; Year 7</span>
+      </div>
+      <div class="q-title">Enquiry 5: The Wars of the Roses &amp; Bosworth 1485 (1453–1485)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> Why do historians disagree about Richard III — and how far did Bosworth 1485 end medieval England?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 10 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Henry VI’s collapse after 1453 spark civil war among nobles?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Peace depended on one plain rule: a capable adult king holding baronial trust.</li><li>Defeat in France in 1453 and Henry VI’s mental collapse opened rival noble warfare.</li><li>Snowy losses at Towton in 1461 and the 1483 princes’ crisis deepened royal instability.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Tudor writers like Thomas More paint Richard III as a monster?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Henry Tudor beat Richard III at Bosworth on <strong>22 August 1485</strong> with late Stanley backing.</li><li>Tudor writer Thomas More painted Richard as a crooked <strong>usurper</strong> with a withered arm.</li><li>Hostile hindsight helped Henry VII appear as England’s lawful rescuer from tyranny.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 2005–2009 survey change where historians put Bosworth?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Glenn Foard’s <strong>2005</strong> to <strong>2009</strong> survey swept Bosworth fields step by step with detectors.</li><li>Thirty-four cannon shot and a silver-gilt boar badge turned up at Fenn Lane marshland.</li><li>Real metal moved the battlefield roughly two miles southwest from Ambion Hill.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What changed after 1485 — and what stayed medieval for villagers?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>2012</strong> Leicester dig found Richard’s bones under Greyfriars with <strong>scoliosis</strong> yet normal arms.</li><li>Villages stayed medieval in daily faith and farming straight past <strong>23 August 1485</strong>.</li><li>Henry VII wed Elizabeth of York, boosted the <strong>Tudor Rose</strong>, and rebuilt calm crown cash to <strong>1517</strong>.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why do Tudor books and modern digs judge Richard III so differently?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Tudor books and modern digs disagree because they use different motives and evidence piles.</li><li><strong>Archaeology</strong> corrected maps and arm myths, though it cannot solve private 1483 motives.</li><li>Henry VII’s careful rule between 1485 and <strong>1517</strong> handed Henry VIII a stable, wealthy throne.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Page 11 &bull; Right-Page Enquiry Task Guide &bull; Tudor Propaganda vs Modern Archaeology</span>
+        <span class="tariff-chip">HISTORIAN AUDIT • 1453–1485</span>
+      </div>
+      
+      <div class="stem-line">Tudor Propaganda vs Modern Archaeology</div>
+      <table class="level-table"><thead><tr><th>Historical Interpretation</th><th>Audit Passage (Claim, Tone &amp; Omissions)</th></tr></thead><tbody><tr><td style="width: 30%; font-weight: 700;">Traditional Tudor View (Thomas More, c. 1513)<div style="font-weight: 600; color: #475569; margin-top: 2px;"></div></td><td>Painted Richard III as a wicked usurper with a crooked back and withered arm, praising Henry VII’s win as a clean break from chaos.</td></tr>
+<tr><td style="width: 30%; font-weight: 700;">Modern View (Foard 2009 &amp; Leicester 2012)<div style="font-weight: 600; color: #475569; margin-top: 2px;"></div></td><td>Uses 34 cannon shot, a white boar badge at Fenn Lane, and Richard’s real bones to test Tudor myths alongside the 1486 Croyland Chronicle.</td></tr></tbody></table>
+      
+      
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 12–13 &bull; Weighing Interpretations • Richard III &amp; 1485</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Why do historians disagree about Richard III — and how far did Bosworth 1485 end medieval England?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Historians disagree sharply about Richard III because the Traditional Tudor View and the Modern View draw on very different evidence and motives. Writing under the winning Tudor dynasty, Thomas More used hostile stories and political propaganda to describe Richard as a cruel usurper with a withered arm and crooked back, making Henry VII appear a rightful rescuer. In contrast, modern archaeologists corrected guidebooks using cannon shot and a silver-gilt boar badge found two miles from Ambion Hill, while the 2012 Leicester dig proved Richard had scoliosis yet normal arms — revealing a tough medieval king shaped by violent times rather than a cartoon monster.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Bosworth in 1485 also changed England less instantly than Tudor stories claimed. Ordinary village parishes, calendars, women’s work, and Four Nations tensions carried straight on across the morning of 23 August. Yet Henry VII did mark a lasting shift between 1485 and 1509 by marrying Elizabeth of York, displaying the Tudor Rose, curbing private noble armies, and saving royal cash — creating the calm, secure throne Henry VIII inherited by 1517.</p>
+      </div>
+        </div>
+        
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why did barons fight once Henry VI could not lead?</div>
+    </div>
+  <script>
+    window.__autoFitPage1 = function () {
+      var wrap = document.querySelector('.p1-cover-wrap');
+      if (!wrap) return { p1Scale: 1, p1Height: 0 };
+      var chosen = 0.74;
+      for (var s = 1.18; s >= 0.74; s -= 0.015) {
+        wrap.style.setProperty('--p1-s', s.toFixed(3));
+        var h = wrap.getBoundingClientRect().height;
+        if (h <= 1010) {
+          chosen = s;
+          break;
+        }
+      }
+      wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+      var finalH = Math.round(wrap.getBoundingClientRect().height);
+      wrap.dataset.p1Scale = chosen.toFixed(3);
+      wrap.dataset.p1Height = String(finalH);
+      return { p1Scale: Number(chosen.toFixed(3)), p1Height: finalH };
+    };
+    window.addEventListener('beforeprint', window.__autoFitPage1);
+  </script>
+</body>
+</html>

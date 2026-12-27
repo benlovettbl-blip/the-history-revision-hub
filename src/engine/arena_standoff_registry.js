@@ -34,6 +34,7 @@ import { USA_STANDOFFS } from './arena_standoffs/usa.js';
 import { EDEXCEL_MEDICINE_STANDOFFS } from './arena_standoffs/edexcel_medicine.js';
 import { CRIME_PUNISHMENT_STANDOFFS } from './arena_standoffs/crime_punishment.js';
 import { MEDIEVAL_ENGLAND_STANDOFFS } from './arena_standoffs/medieval_england.js';
+import { MEDIEVAL_LIVES_AND_WARS_STANDOFFS } from './arena_standoffs/medieval_lives_and_wars.js';
 import { MONARCHY_RELIGION_POWER_STANDOFFS } from './arena_standoffs/monarchy_religion_power.js';
 import { STUARTS_CIVIL_WAR_STANDOFFS } from './arena_standoffs/stuarts_civil_war.js';
 import { KS3_LOCAL_HISTORY_DETECTIVE_STANDOFFS } from './arena_standoffs/ks3_local_history_detective.js';
@@ -111,6 +112,7 @@ export const ARENA_STANDOFF_REGISTRY = {
   edexcel_medicine: EDEXCEL_MEDICINE_STANDOFFS,
   crime_punishment: CRIME_PUNISHMENT_STANDOFFS,
   medieval_england: MEDIEVAL_ENGLAND_STANDOFFS,
+  medieval_lives_and_wars: MEDIEVAL_LIVES_AND_WARS_STANDOFFS,
   monarchy_religion_power: MONARCHY_RELIGION_POWER_STANDOFFS,
   stuarts_civil_war: STUARTS_CIVIL_WAR_STANDOFFS,
   ks3_local_history_detective: KS3_LOCAL_HISTORY_DETECTIVE_STANDOFFS,

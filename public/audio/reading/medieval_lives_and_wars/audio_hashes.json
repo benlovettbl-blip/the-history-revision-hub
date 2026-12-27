@@ -1,0 +1,45 @@
+{
+  "unitId": "medieval_lives_and_wars",
+  "clips": {
+    "r4": {
+      "hash": "138fa2184d3d5e41dda83008",
+      "bytes": 301773,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Storied History",
+      "words": 189,
+      "updatedAt": "2026-12-27T19:22:57.757Z"
+    },
+    "r2": {
+      "hash": "62bc08196205a73a1877012e",
+      "bytes": 310221,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Classic Literature",
+      "words": 177,
+      "updatedAt": "2026-12-27T19:22:58.959Z"
+    },
+    "r3": {
+      "hash": "beae0521bb3dfa3d2960bfb0",
+      "bytes": 287661,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Archival Reading",
+      "words": 182,
+      "updatedAt": "2026-12-27T19:22:59.440Z"
+    },
+    "r0": {
+      "hash": "f94e3db97218c4d861088887",
+      "bytes": 319917,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Storied History",
+      "words": 190,
+      "updatedAt": "2026-12-27T19:23:00.227Z"
+    },
+    "r1": {
+      "hash": "7ebbef638b4ecabe362c4bfd",
+      "bytes": 291885,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Archival Reading",
+      "words": 187,
+      "updatedAt": "2026-12-27T19:23:00.733Z"
+    }
+  }
+}

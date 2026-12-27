@@ -1,0 +1,295 @@
+{
+  "unitId": "medieval_lives_and_wars",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "KS3",
+  "paperType": "KS3",
+  "paperLabel": "Key Stage 3 History",
+  "courseTitle": "Medieval Lives, Faith, Women & Divided Kingdoms (1100–1485)",
+  "examDateBoundary": "1100–1485",
+  "disclaimer": "HistoryStep — Key Stage 3 Year 7 Knowledge & Revision Mind Map.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Medieval Lives & Wars",
+    "subLabel": "KS3 Year 7",
+    "dateChip": "1100–1485",
+    "gloss": "Faith, women’s agency, Four Nations conflict, Agincourt & Joan of Arc, and Bosworth archaeology.",
+    "children": [
+      {
+        "id": "mlw_e1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#0f766e",
+        "label": "Parish Faith",
+        "dateChip": "1150–1485",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Doom",
+        "gloss": "How far did the parish church shape everyday medieval life beyond fear of Hell?",
+        "children": [
+          {
+            "id": "mlw_e1_s1",
+            "tier": 2,
+            "label": "Doom Paintings & Purgatory",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "gloss": "Why did churches paint Doom scenes above the stone arch?"
+          },
+          {
+            "id": "mlw_e1_s2",
+            "tier": 2,
+            "label": "Holy Days & Church Light",
+            "lessonIndex": 0,
+            "stageIndex": 1,
+            "gloss": "How did the church calendar shape work and rest across the year?"
+          },
+          {
+            "id": "mlw_e1_s3",
+            "tier": 2,
+            "label": "Churchwardens & Ales",
+            "lessonIndex": 0,
+            "stageIndex": 2,
+            "gloss": "How did ordinary villagers pay for roofs, bells, and candles?"
+          },
+          {
+            "id": "mlw_e1_s4",
+            "tier": 2,
+            "label": "Colour, Craft & Shrines",
+            "lessonIndex": 0,
+            "stageIndex": 3,
+            "gloss": "Why did medieval churches feel bright and lively rather than grey?"
+          },
+          {
+            "id": "mlw_e1_s5",
+            "tier": 2,
+            "label": "Fear Beside Belonging",
+            "lessonIndex": 0,
+            "stageIndex": 4,
+            "gloss": "What do visual and parish clues show beyond simple fear of Hell?"
+          }
+        ]
+      },
+      {
+        "id": "mlw_e2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "left",
+        "color": "#b45309",
+        "label": "Medieval Women",
+        "dateChip": "1150–1450",
+        "lessonIndex": 1,
+        "stageIndex": 0,
+        "searchTerm": "Paston",
+        "gloss": "How similar were the ways Eleanor of Aquitaine, Margery Kempe, and Margaret Paston exercised power in a man’s world?",
+        "children": [
+          {
+            "id": "mlw_e2_s1",
+            "tier": 2,
+            "label": "Eleanor’s Royal Power",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "gloss": "How did Eleanor of Aquitaine stay powerful into her late sixties?"
+          },
+          {
+            "id": "mlw_e2_s2",
+            "tier": 2,
+            "label": "Margery Kempe’s Voice",
+            "lessonIndex": 1,
+            "stageIndex": 1,
+            "gloss": "How did Margery Kempe challenge bishops without writing a word herself?"
+          },
+          {
+            "id": "mlw_e2_s3",
+            "tier": 2,
+            "label": "Margaret Paston’s Manor",
+            "lessonIndex": 1,
+            "stageIndex": 2,
+            "gloss": "What does Margaret Paston’s 1448 letter show about gentry wives?"
+          },
+          {
+            "id": "mlw_e2_s4",
+            "tier": 2,
+            "label": "Ordinary Work & Survival",
+            "lessonIndex": 1,
+            "stageIndex": 3,
+            "gloss": "Why do royal and gentry women survive more clearly in written records?"
+          },
+          {
+            "id": "mlw_e2_s5",
+            "tier": 2,
+            "label": "Comparing Female Agency",
+            "lessonIndex": 1,
+            "stageIndex": 4,
+            "gloss": "What linked all three women despite their very different social ranks?"
+          }
+        ]
+      },
+      {
+        "id": "mlw_e3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#6d28d9",
+        "label": "Four Nations",
+        "dateChip": "1277–1406",
+        "lessonIndex": 2,
+        "stageIndex": 0,
+        "searchTerm": "Bannockburn",
+        "gloss": "Why did England’s kings conquer Wales yet fail to keep control of Scotland?",
+        "children": [
+          {
+            "id": "mlw_e3_s1",
+            "tier": 2,
+            "label": "Welsh Law & Cilmeri 1282",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "gloss": "Why did Welsh divisions make Gwynedd harder to defend in 1282?"
+          },
+          {
+            "id": "mlw_e3_s2",
+            "tier": 2,
+            "label": "Statute & Iron Ring Castles",
+            "lessonIndex": 2,
+            "stageIndex": 1,
+            "gloss": "How did castles and law help Edward I lock down northern Wales?"
+          },
+          {
+            "id": "mlw_e3_s3",
+            "tier": 2,
+            "label": "Bruce & Bannockburn 1314",
+            "lessonIndex": 2,
+            "stageIndex": 2,
+            "gloss": "How did terrain and schiltrons defeat Edward II at Bannockburn?"
+          },
+          {
+            "id": "mlw_e3_s4",
+            "tier": 2,
+            "label": "Arbroath 1320 & Pennal 1406",
+            "lessonIndex": 2,
+            "stageIndex": 3,
+            "gloss": "How did written letters express Welsh and Scottish independence?"
+          },
+          {
+            "id": "mlw_e3_s5",
+            "tier": 2,
+            "label": "Weighing Causes of Freedom",
+            "lessonIndex": 2,
+            "stageIndex": 4,
+            "gloss": "Why did Wales fall under English rule while Scotland stayed free?"
+          }
+        ]
+      },
+      {
+        "id": "mlw_e4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#991b1b",
+        "label": "Agincourt & Joan",
+        "dateChip": "1337–1453",
+        "lessonIndex": 3,
+        "stageIndex": 0,
+        "searchTerm": "Joan",
+        "gloss": "How significant were ordinary archers, siege logistics, and Joan of Arc in deciding the Hundred Years’ War?",
+        "children": [
+          {
+            "id": "mlw_e4_s1",
+            "tier": 2,
+            "label": "Muster Rolls & Archers 1415",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "gloss": "How did written plans and ordinary archers help win Agincourt?"
+          },
+          {
+            "id": "mlw_e4_s2",
+            "tier": 2,
+            "label": "Victory Songs & War Cost",
+            "lessonIndex": 3,
+            "stageIndex": 1,
+            "gloss": "What did English victory songs hide about ordinary wartime lives?"
+          },
+          {
+            "id": "mlw_e4_s3",
+            "tier": 2,
+            "label": "Joan of Arc & Orléans 1429",
+            "lessonIndex": 3,
+            "stageIndex": 2,
+            "gloss": "Why was Joan of Arc lifting Orléans in 1429 a turning point?"
+          },
+          {
+            "id": "mlw_e4_s4",
+            "tier": 2,
+            "label": "Rouen Trial & Cannons 1453",
+            "lessonIndex": 3,
+            "stageIndex": 3,
+            "gloss": "How did Joan’s trial and French cannons shape the war’s ending?"
+          },
+          {
+            "id": "mlw_e4_s5",
+            "tier": 2,
+            "label": "Significance Past 1453",
+            "lessonIndex": 3,
+            "stageIndex": 4,
+            "gloss": "Why did 1453 defeat ripple straight into crisis back inside England?"
+          }
+        ]
+      },
+      {
+        "id": "mlw_e5",
+        "keyTopicNumber": 5,
+        "tier": 1,
+        "side": "right",
+        "color": "#1d4ed8",
+        "label": "Bosworth 1485",
+        "dateChip": "1453–1485",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "Bosworth",
+        "gloss": "Why do historians disagree about Richard III — and how far did Bosworth 1485 end medieval England?",
+        "children": [
+          {
+            "id": "mlw_e5_s1",
+            "tier": 2,
+            "label": "Weak Rule & Towton 1461",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "gloss": "Why did Henry VI’s collapse after 1453 spark civil war among nobles?"
+          },
+          {
+            "id": "mlw_e5_s2",
+            "tier": 2,
+            "label": "Tudor Tale of Richard III",
+            "lessonIndex": 4,
+            "stageIndex": 1,
+            "gloss": "Why did Tudor writers like Thomas More paint Richard III as a monster?"
+          },
+          {
+            "id": "mlw_e5_s3",
+            "tier": 2,
+            "label": "Bosworth Metal-Detector Dig",
+            "lessonIndex": 4,
+            "stageIndex": 2,
+            "gloss": "How did the 2005–2009 survey change where historians put Bosworth?"
+          },
+          {
+            "id": "mlw_e5_s4",
+            "tier": 2,
+            "label": "Leicester Dig & 1485–1517",
+            "lessonIndex": 4,
+            "stageIndex": 3,
+            "gloss": "What changed after 1485 — and what stayed medieval for villagers?"
+          },
+          {
+            "id": "mlw_e5_s5",
+            "tier": 2,
+            "label": "Weighing Both Views",
+            "lessonIndex": 4,
+            "stageIndex": 4,
+            "gloss": "Why do Tudor books and modern digs judge Richard III so differently?"
+          }
+        ]
+      }
+    ]
+  }
+}

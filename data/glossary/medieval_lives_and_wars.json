@@ -1,0 +1,215 @@
+{
+  "unit_id": "medieval_lives_and_wars",
+  "terms": [
+    {
+      "term": "Parish",
+      "definition": "A local village or town district served by one church and priest.",
+      "lesson": 1,
+      "pronunciation": "PAR-ish"
+    },
+    {
+      "term": "Doom Painting",
+      "definition": "A huge Last Judgement wall painting showing Heaven and Hell above the arch.",
+      "lesson": 1,
+      "pronunciation": "DOOM PAYN-ting"
+    },
+    {
+      "term": "Purgatory",
+      "definition": "A place in Catholic belief where souls paid for sins before reaching Heaven.",
+      "lesson": 1,
+      "pronunciation": "PUR-guh-tor-ee"
+    },
+    {
+      "term": "Churchwarden",
+      "definition": "An ordinary villager chosen each year to manage parish money and repairs.",
+      "lesson": 1,
+      "pronunciation": "CHURCH-wor-dun"
+    },
+    {
+      "term": "Church-Ale",
+      "definition": "A lively parish feast where neighbours bought ale to fund church building.",
+      "lesson": 1,
+      "pronunciation": "CHURCH-ayl"
+    },
+    {
+      "term": "Guild",
+      "definition": "A local group that raised money for lights, prayers, and sick neighbours.",
+      "lesson": 1,
+      "pronunciation": "GILD"
+    },
+    {
+      "term": "Pilgrimage",
+      "definition": "A sacred journey to a shrine hoping for healing, blessing, or forgiveness.",
+      "lesson": 1,
+      "pronunciation": "PIL-grim-ij"
+    },
+    {
+      "term": "Agency",
+      "definition": "The ability to make choices and take real action despite strict limits.",
+      "lesson": 2,
+      "pronunciation": "AY-jun-see"
+    },
+    {
+      "term": "Regent",
+      "definition": "A trusted ruler who governs a kingdom while the king is absent or young.",
+      "lesson": 2,
+      "pronunciation": "REE-junt"
+    },
+    {
+      "term": "Gentry",
+      "definition": "Landowning families ranked below great lords yet above ordinary peasants.",
+      "lesson": 2,
+      "pronunciation": "JEN-tree"
+    },
+    {
+      "term": "Scribe",
+      "definition": "A trained writer paid to copy letters, accounts, or dictated life stories.",
+      "lesson": 2,
+      "pronunciation": "SKRYB"
+    },
+    {
+      "term": "Mystic",
+      "definition": "A believer claiming direct visions or personal conversations with God.",
+      "lesson": 2,
+      "pronunciation": "MIS-tik"
+    },
+    {
+      "term": "Autobiography",
+      "definition": "A life story written or dictated by the person who lived through it.",
+      "lesson": 2,
+      "pronunciation": "aw-toh-by-OG-ruh-fee"
+    },
+    {
+      "term": "Manor",
+      "definition": "A landed country estate run with its own house, farms, and local court.",
+      "lesson": 2,
+      "pronunciation": "MAN-er"
+    },
+    {
+      "term": "Four Nations",
+      "definition": "Studying England, Wales, Scotland, and Ireland as distinct interacting realms.",
+      "lesson": 3,
+      "pronunciation": "FOR NAY-shunz"
+    },
+    {
+      "term": "Cyfraith Hywel",
+      "definition": "Traditional Welsh law codes named after King Hywel Dda, shaping Welsh identity.",
+      "lesson": 3,
+      "pronunciation": "KUV-ryth HUH-wel"
+    },
+    {
+      "term": "Statute of Rhuddlan",
+      "definition": "Edward I’s 1284 law imposing English counties and criminal law on Wales.",
+      "lesson": 3,
+      "pronunciation": "STAT-yoot uv RUD-lun"
+    },
+    {
+      "term": "Iron Ring",
+      "definition": "Edward I’s costly chain of stone castles locking down northern Wales.",
+      "lesson": 3,
+      "pronunciation": "EYE-urn RING"
+    },
+    {
+      "term": "Schiltron",
+      "definition": "A tight Scottish ring of long spears built to halt charging cavalry.",
+      "lesson": 3,
+      "pronunciation": "SHIL-tron"
+    },
+    {
+      "term": "Sovereignty",
+      "definition": "A nation’s independent right to govern itself without foreign rulers.",
+      "lesson": 3,
+      "pronunciation": "SOV-run-tee"
+    },
+    {
+      "term": "University",
+      "definition": "A higher school training scholars in law, faith, and writing.",
+      "lesson": 3,
+      "pronunciation": "yoo-nih-VER-sih-tee"
+    },
+    {
+      "term": "Hundred Years’ War",
+      "definition": "A long chain of wars between England and France lasting from 1337 to 1453.",
+      "lesson": 4,
+      "pronunciation": "HUN-dred YEERZ WOR"
+    },
+    {
+      "term": "Muster Roll",
+      "definition": "An official list naming paid soldiers, weapons, and wages before battle.",
+      "lesson": 4,
+      "pronunciation": "MUS-ter ROHL"
+    },
+    {
+      "term": "Longbow",
+      "definition": "A tall yew bow firing heavy arrows quickly across long battlefield distances.",
+      "lesson": 4,
+      "pronunciation": "LONG-boh"
+    },
+    {
+      "term": "Logistics",
+      "definition": "The careful planning of food, wages, ships, and arrows for an army.",
+      "lesson": 4,
+      "pronunciation": "luh-JIS-tiks"
+    },
+    {
+      "term": "Artillery",
+      "definition": "Early gunpowder cannons used to smash thick stone castle walls.",
+      "lesson": 4,
+      "pronunciation": "ar-TIL-uh-ree"
+    },
+    {
+      "term": "Turning Point",
+      "definition": "A key moment where events change direction sharply and lastingly.",
+      "lesson": 4,
+      "pronunciation": "TUR-ning POYNT"
+    },
+    {
+      "term": "Heresy",
+      "definition": "Holding religious ideas that Church judges declared dangerously wrong.",
+      "lesson": 4,
+      "pronunciation": "HER-uh-see"
+    },
+    {
+      "term": "Wars of the Roses",
+      "definition": "Power struggles between rival Lancaster and York nobles from 1455 to 1487.",
+      "lesson": 5,
+      "pronunciation": "WORZ uv thuh ROH-ziz"
+    },
+    {
+      "term": "Usurper",
+      "definition": "A ruler who seizes a throne by force rather than clear birthright.",
+      "lesson": 5,
+      "pronunciation": "yoo-ZUR-per"
+    },
+    {
+      "term": "Propaganda",
+      "definition": "Stories or images crafted to shape opinions and back one side’s rule.",
+      "lesson": 5,
+      "pronunciation": "prop-uh-GAN-duh"
+    },
+    {
+      "term": "Livery Badge",
+      "definition": "A metal pin showing a lord’s emblem, worn by loyal followers in war.",
+      "lesson": 5,
+      "pronunciation": "LIV-uh-ree BAJ"
+    },
+    {
+      "term": "Scoliosis",
+      "definition": "A curved spine condition found in Richard III’s excavated skeleton.",
+      "lesson": 5,
+      "pronunciation": "skoh-lee-OH-sis"
+    },
+    {
+      "term": "Tudor Rose",
+      "definition": "A red-and-white emblem uniting York and Lancaster under Henry VII.",
+      "lesson": 5,
+      "pronunciation": "TYOO-der ROHZ"
+    },
+    {
+      "term": "Archaeology",
+      "definition": "Studying buried objects, battlefields, and bones to test past stories.",
+      "lesson": 5,
+      "pronunciation": "ar-kee-OL-uh-jee"
+    }
+  ]
+}

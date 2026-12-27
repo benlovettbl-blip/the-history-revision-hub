@@ -150,6 +150,11 @@ export const UNIT_TITLE_REGISTRY = {
     shortTitle: 'Before 1066',
     stage: 'ks3',
   },
+  medieval_lives_and_wars: {
+    title: 'Medieval Lives, Faith, Women & Divided Kingdoms (1100–1485)',
+    shortTitle: 'Medieval Lives & Wars',
+    stage: 'ks3',
+  },
   first_british_empire: {
     title: 'The First British Empire: Slavery, Resistance & Abolition (1600–1838)',
     shortTitle: 'First British Empire & Abolition',

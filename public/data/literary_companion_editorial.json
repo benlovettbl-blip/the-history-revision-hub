@@ -2068,5 +2068,68 @@
     "coverPullQuote": "“Check who wrote first, check why they wrote, and even a famous wet chair tells a smarter truth.”",
     "coverPullAttribution": "Before 1066 · Year 7 Anthology",
     "coverHook": "Stolen Roman cloaks, mead-hall riddles, Alfred’s golden pointer, Cnut’s wet chair, and Queen Emma’s painted book."
+  },
+  "medieval_lives_and_wars": {
+    "tone": "ks3",
+    "eraSceneSetter": "Raise a Whitsun church-ale beside the village porch, read Margaret Paston ordering crossbows and almonds in one breath, chant John Barbour’s fiery Scots lines on freedom, hear seventeen-year-old Joan warn England’s king before Orléans, and sweep mud two miles from Ambion Hill to uncover the real Battle of Bosworth.",
+    "coverHighlights": [
+      "Villagers brewing Whitsun ale to mend their own church bells and rood",
+      "Margaret Paston ordering poleaxes, sugar, and children’s gowns in 1448",
+      "John Barbour singing out Older Scots verse on freedom after Bannockburn",
+      "A tiny silver-gilt boar shifting Bosworth two miles off the guidebook hill"
+    ],
+    "stories": [
+      {
+        "teaser": "No royal gold arrives — so village neighbours throw a lively Whitsun feast to fund ladders, bells, and paint.",
+        "printCredit": "English Churchwardens’ Accounts · 15th C.",
+        "sceneLead": "Long before bishops checked roofs, ordinary parishioners ran their own keys, pennies, and feasts.",
+        "sparkSummary": "Everyday parish books prove medieval churches stood as loved community halls, not just grim Latin spaces.",
+        "coverQuote": "Year after year, they kept its bells ringing with **their own hands**.",
+        "coverSpeaker": "English Parish · 15th Century"
+      },
+      {
+        "teaser": "With armed rivals watching Gresham Manor, Margaret sends brisk orders for crossbows — plus almonds and sugar.",
+        "printCredit": "Margaret Paston · BL Add MS 34888 (1448)",
+        "sceneLead": "Low house ceilings made tall longbows useless inside — so Margaret demanded crossbows straight from London.",
+        "sparkSummary": "One private letter captures gentry women managing defence, law, and family warmth together.",
+        "coverQuote": "Your houses here are built **so low** no man may shoot a longbow.",
+        "coverSpeaker": "Margaret Paston · 1448"
+      },
+      {
+        "teaser": "Sixty years after Bannockburn, Archdeacon John Barbour sings out why freedom outranks comfort or gold.",
+        "printCredit": "John Barbour · The Bruce (c. 1375)",
+        "sceneLead": "Read the Older Scots couplets aloud to hear the proud rhythm echoing Arbroath’s vow.",
+        "sparkSummary": "Public-domain verse turns Scottish independence from a battle date into a living identity.",
+        "coverQuote": "A! Fredome is a **noble thing**!",
+        "coverSpeaker": "John Barbour · c. 1375"
+      },
+      {
+        "teaser": "Seventeen-year-old Joan cannot sign her name yet dictates a fearless warning straight to England’s king.",
+        "printCredit": "Joan of Arc · Trial Record Copy (1429)",
+        "sceneLead": "Addressing both proud captains and ordinary archers before Orléans, Joan offered peace — or defeat.",
+        "sparkSummary": "One dictated letter shows peasant and female agency flipping a century-long war.",
+        "coverQuote": "Go away into **your own country**, for God’s sake.",
+        "coverSpeaker": "Joan of Arc · March 1429"
+      },
+      {
+        "teaser": "Ambion Hill stayed quiet for detectorists — until cannon shot and a boar pin gleamed two miles away.",
+        "printCredit": "Bosworth Field Survey · 2005–2009",
+        "sceneLead": "Logging every mud find carefully pulled five centuries of battlefield maps sideways.",
+        "sparkSummary": "Real archaeology tests Tudor tales — while proving what objects still cannot solve.",
+        "coverQuote": "Even famous stories wait beneath our boots for **sharper clues**.",
+        "coverSpeaker": "Bosworth Survey · 2009"
+      }
+    ],
+    "coverStyle": "poster_crimson",
+    "coverFocalPos": "50% 42%",
+    "coverHighlightPages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "coverPullQuote": "“Parish ales, sharp letters, bold Scots verse, and buried shot — medieval England was far livelier than dark myths claim.”",
+    "coverPullAttribution": "Medieval Lives & Wars · Year 7 Anthology",
+    "coverHook": "Whitsun church-ales, Margaret Paston’s crossbows, Scots freedom verse, Joan’s 1429 warning, and the real Bosworth."
   }
 }

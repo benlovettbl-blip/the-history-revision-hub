@@ -461,6 +461,7 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   // KS3 & KS2 Units
   pre_1066_britain: 'female_historian',
   medieval_england: 'female_historian',
+  medieval_lives_and_wars: 'male_historian',
   monarchy_religion_power: 'male_historian',
   first_british_empire: 'female_historian',
   water_and_sanitation: 'male_historian',

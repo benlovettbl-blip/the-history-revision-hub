@@ -1,0 +1,308 @@
+{
+  "unitId": "medieval_lives_and_wars",
+  "version": 1,
+  "lessons": {
+    "l1_parish_faith_calendars": {
+      "archetype": "centrepiece_source_halo",
+      "hotspots": [
+        {
+          "num": 1,
+          "xPct": 50,
+          "yPct": 16,
+          "label": "Christ on the rainbow",
+          "stageRef": "[1.1–1.2]",
+          "hint": "Check [1.1–1.2]: Why place the judge high above everyone in the nave?",
+          "check": "Non-reading villagers could see straight away that God judged every life."
+        },
+        {
+          "num": 2,
+          "xPct": 24,
+          "yPct": 30,
+          "label": "Golden towers of Heaven",
+          "stageRef": "[1.2]",
+          "hint": "Look at the left side: who welcomes saved souls?",
+          "check": "Angels lead humble and faithful souls upward into bright golden towers."
+        },
+        {
+          "num": 3,
+          "xPct": 79,
+          "yPct": 34,
+          "label": "Kings & villagers judged",
+          "stageRef": "[1.2]",
+          "hint": "Look closely on the right: are only poor sinners painted there?",
+          "check": "Crowned kings and rich bishops stand beside villagers — wealth could not buy escape."
+        },
+        {
+          "num": 4,
+          "xPct": 52,
+          "yPct": 76,
+          "label": "Glowing stained glass",
+          "stageRef": "[1.4]",
+          "hint": "Check [1.4]: Did churches feel dark and grey inside?",
+          "check": "Bright glass windows and painted wood filled churches with light and colour."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "bottomSource",
+          "stageRef": "[1.5–1.10]",
+          "hint": "Pair Source A’s warning mural with church-ales, rest days, and misericords.",
+          "check": "Fear of sin existed, yet parishes thrived on feasts, roughly eighty rest days, charity, and local pride."
+        }
+      ]
+    },
+    "l2_medieval_women_agency": {
+      "archetype": "regime_comparison_matrix",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[2.1–2.2]",
+          "hint": "Check [2.1–2.2]: What title did Eleanor hold for Richard I?",
+          "check": "Direct crown power over Aquitaine and acting as regent for Richard I."
+        },
+        "r0_c2": {
+          "stageRef": "[2.3–2.4]",
+          "hint": "Check [2.3–2.4]: What bold claim did Margery make in public?",
+          "check": "Spiritual authority, pilgrimage journeys, and speaking aloud about God."
+        },
+        "r0_c3": {
+          "stageRef": "[2.5–2.6]",
+          "hint": "Check [2.5–2.6]: What did Margaret run while John worked in London?",
+          "check": "Gentry estate defence, household budgets, and local legal orders."
+        },
+        "r1_c1": {
+          "stageRef": "[2.1]",
+          "hint": "What happened after the 1173 revolt?",
+          "check": "Henry II imprisoned Eleanor for years before Richard freed her."
+        },
+        "r1_c2": {
+          "stageRef": "[2.3–2.4]",
+          "hint": "Who questioned Margery in York?",
+          "check": "Critics mocked her tears and York’s archbishop accused her of illegal preaching."
+        },
+        "r1_c3": {
+          "stageRef": "[2.5]",
+          "hint": "Who threatened Gresham Manor in 1448?",
+          "check": "Armed rival men tried to seize the house during a gentry land feud."
+        },
+        "r2_c1": {
+          "stageRef": "[2.2]",
+          "hint": "Check Source A and Fontevraud tomb.",
+          "check": "Her painted royal psalter, seals, charters, and Fontevraud book effigy."
+        },
+        "r2_c2": {
+          "stageRef": "[2.4]",
+          "hint": "How did an illiterate woman preserve her story?",
+          "check": "She dictated England’s earliest autobiography to a paid scribe (found 1934)."
+        },
+        "r2_c3": {
+          "stageRef": "[2.6]",
+          "hint": "What survived inside family chests?",
+          "check": "Paston letters blending weapon orders with almonds, sugar, and woollen gowns."
+        }
+      },
+      "prompts": [
+        {
+          "id": "synthesis",
+          "stageRef": "[2.9–2.10]",
+          "hint": "Contrast royal crown vs urban faith vs gentry manor — then name one shared link.",
+          "check": "Rank changed each woman’s tools, yet all three pushed back against male laws using wit, faith, and written words."
+        }
+      ]
+    },
+    "l3_four_nations_wales_scotland": {
+      "archetype": "chronological_causal_web",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[3.1–3.2]",
+          "hint": "Check [3.1–3.2]: What weakened Wales by December 1282?",
+          "check": "Divided Welsh lords left Gwynedd exposed when Llywelyn died at Cilmeri."
+        },
+        {
+          "index": 1,
+          "stageRef": "[3.3–3.4]",
+          "hint": "Check [3.3–3.4]: Name the law and castle ring after 1284.",
+          "check": "Statute of Rhuddlan replaced criminal law while sea castles locked down Wales."
+        },
+        {
+          "index": 2,
+          "stageRef": "[3.5–3.6]",
+          "hint": "Check [3.5–3.6]: How did Scotland beat Edward II in June 1314?",
+          "check": "Robert the Bruce used tight schiltron spear rings on wet ground at Bannockburn."
+        },
+        {
+          "index": 3,
+          "stageRef": "[3.7–3.8]",
+          "hint": "Check [3.7–3.8]: Name both sovereignty letters (1320 and 1406).",
+          "check": "Arbroath appealed to the Pope; Glyndŵr’s Pennal Letter sought France and two universities."
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "Opened Welsh conquest"
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "Drained English cash"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "label": "Backed lasting nationhood"
+        }
+      ],
+      "prompts": [
+        {
+          "id": "verdictPrompt",
+          "stageRef": "[3.9–3.10]",
+          "hint": "Weigh sea castles and Welsh division against Scottish unity and distance.",
+          "check": "Distance, one united Scottish crown, Bannockburn tactics, and French allies stopped England repeating its Welsh conquest."
+        }
+      ]
+    },
+    "l4_hundred_years_war_joan": {
+      "archetype": "d3_geo_significance_matrix",
+      "map": {
+        "viewBox": "0 0 680 265",
+        "pins": [
+          {
+            "id": "southampton",
+            "num": 1,
+            "x": 306,
+            "y": 52,
+            "label": "Southampton Embarkation",
+            "group": "primary",
+            "stageRef": "[4.1]",
+            "hint": "Check [4.1]: What paperwork left this port in 1415?",
+            "check": "Muster rolls recorded paid archers, ships, flour, and sheaves of arrows.",
+            "mapLabel": "Southampton",
+            "labelPos": "left"
+          },
+          {
+            "id": "agincourt",
+            "num": 2,
+            "x": 375,
+            "y": 66,
+            "label": "Agincourt Field (1415)",
+            "group": "primary",
+            "stageRef": "[4.2]",
+            "hint": "Check [4.2]: What stopped French knights here?",
+            "check": "Paid archers firing longbows behind stakes across soaking wet ploughed mud.",
+            "mapLabel": "Agincourt",
+            "labelPos": "right"
+          },
+          {
+            "id": "rouen",
+            "num": 3,
+            "x": 354,
+            "y": 97,
+            "label": "Rouen Trial (1431)",
+            "group": "secondary",
+            "stageRef": "[4.7]",
+            "hint": "Check [4.7]: Why was Joan condemned here?",
+            "check": "Judges charged her with heresy over male armour and direct divine claims.",
+            "mapLabel": "Rouen",
+            "labelPos": "left"
+          },
+          {
+            "id": "orleans",
+            "num": 4,
+            "x": 370,
+            "y": 142,
+            "label": "Orléans Relief (1429)",
+            "group": "primary",
+            "stageRef": "[4.5–4.6]",
+            "hint": "Check [4.5]: Why was May 1429 a turning point?",
+            "check": "Joan lifted the siege and restored French morale before Reims coronation.",
+            "mapLabel": "Orléans",
+            "labelPos": "right"
+          },
+          {
+            "id": "castillon",
+            "num": 5,
+            "x": 330,
+            "y": 228,
+            "label": "Castillon Cannons (1453)",
+            "group": "secondary",
+            "stageRef": "[4.8]",
+            "hint": "Check [4.8]: Which weapon ended English Gascony?",
+            "check": "French gunpowder artillery smashed English armies, ending the war in 1453.",
+            "mapLabel": "Castillon",
+            "labelPos": "right"
+          }
+        ]
+      },
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[4.1–4.2]",
+          "hint": "How immediate was Agincourt’s impact?",
+          "check": "Staggering short-term win leading to the 1420 Treaty of Troyes."
+        },
+        "r0_c2": {
+          "stageRef": "[4.1, 4.4]",
+          "hint": "Whose lives changed in 1415?",
+          "check": "Paid archers gained glory while French towns faced taxes and hunger."
+        },
+        "r0_c3": {
+          "stageRef": "[4.9–4.10]",
+          "hint": "Did England keep France long-term?",
+          "check": "No — victory proved fragile once French unity and artillery grew."
+        }
+      },
+      "prompts": [
+        {
+          "id": "synthesis",
+          "stageRef": "[4.9–4.10]",
+          "hint": "Weigh 1415 glory vs 1429–1453 outcome and England’s home crisis.",
+          "check": "Archers won 1415, yet Joan and French cannons decided 1453 and pushed war debt home into England’s civil war."
+        }
+      ]
+    },
+    "l5_wars_of_roses_bosworth": {
+      "archetype": "historian_extract_audit",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[5.3–5.4]",
+          "hint": "Check [5.3–5.4]: Which sources backed Thomas More’s dark view?",
+          "check": "Hostile Tudor gossip and political histories written after Henry VII won."
+        },
+        "r0_c2": {
+          "stageRef": "[5.5–5.8]",
+          "hint": "Check [5.5–5.8]: Name two modern digs plus one 1486 chronicle.",
+          "check": "34 cannon shot, Fenn Lane boar badge, 2012 Leicester bones, and Croyland Chronicle."
+        },
+        "r1_c1": {
+          "stageRef": "[5.4]",
+          "hint": "What did Tudor writers leave out?",
+          "check": "Normal arms confirmed in 2012 and genuine northern loyalty shown on tombs."
+        },
+        "r1_c2": {
+          "stageRef": "[5.7]",
+          "hint": "What can bones and boar badges NOT settle?",
+          "check": "They cannot prove private motives or who killed the princes inside the Tower."
+        },
+        "r2_c1": {
+          "stageRef": "[5.4]",
+          "hint": "Why did Tudor authors want Richard to look monstrous?",
+          "check": "Making Richard evil justified Henry Tudor seizing the throne by force."
+        },
+        "r2_c2": {
+          "stageRef": "[5.9–5.10]",
+          "hint": "Sum up why scholars judge 1485 more carefully today.",
+          "check": "New finds test old legends while parish continuity balances Henry VII’s strong crown."
+        }
+      },
+      "prompts": [
+        {
+          "id": "closingQuestion",
+          "stageRef": "[5.9–5.10]",
+          "hint": "Link 1485–1517 straight ahead into Year 8.",
+          "check": "Daily parish life stayed medieval, while Henry VII rebuilt stability and wealth for Henry VIII."
+        }
+      ]
+    }
+  }
+}

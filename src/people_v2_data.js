@@ -1905,6 +1905,48 @@ export const CURATED_COMPARE_PAIRS = {
         'Cnut ruled England, Denmark, and Norway together; Queen Emma linked rival courts through marriage and commissioned her own Latin book.',
     },
   ],
+  medieval_lives_and_wars: [
+    {
+      label: 'Eleanor vs Margery Kempe',
+      badge: 'Two Ranks of Agency',
+      a: 'Eleanor of Aquitaine',
+      b: 'Margery Kempe',
+      takeaway:
+        'Eleanor wielded direct crown power as Duchess and regent; townswoman Margery debated bishops aloud and dictated England’s earliest autobiography.',
+    },
+    {
+      label: 'Margery Kempe vs Margaret Paston',
+      badge: 'Faith vs Manor Defence',
+      a: 'Margery Kempe',
+      b: 'Margaret Paston',
+      takeaway:
+        'Both women relied on hired scribes to turn spoken words into lasting ink — Margery fighting church critics, Margaret defending Gresham Manor.',
+    },
+    {
+      label: 'Llywelyn vs Robert the Bruce',
+      badge: 'Four Nations Fates',
+      a: 'Llywelyn ap Gruffudd',
+      b: 'Robert the Bruce',
+      takeaway:
+        'Llywelyn faced divided Welsh lords close to Edward I’s sea castles; Bruce led one united Scotland using schiltrons at Bannockburn (1314).',
+    },
+    {
+      label: 'Henry V vs Joan of Arc',
+      badge: 'Warfare Turning Points',
+      a: 'King Henry V',
+      b: 'Joan of Arc',
+      takeaway:
+        'Henry V won Agincourt through paid archers and muster rolls (1415); peasant-born Joan turned morale around at Orléans (1429).',
+    },
+    {
+      label: 'Richard III vs Henry VII',
+      badge: 'Bosworth & Memory',
+      a: 'King Richard III',
+      b: 'King Henry VII',
+      takeaway:
+        'Tudor writers blackened Richard to praise Henry Tudor; modern digs refine Richard’s image while confirming Henry VII built calm Tudor stability.',
+    },
+  ],
   ks3_migration_britain: [
     {
       label: 'Regina vs John Blanke',

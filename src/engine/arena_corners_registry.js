@@ -33,6 +33,7 @@ import { USA_CORNERS } from './arena_corners/usa.js';
 import { EDEXCEL_MEDICINE_CORNERS } from './arena_corners/edexcel_medicine.js';
 import { CRIME_PUNISHMENT_CORNERS } from './arena_corners/crime_punishment.js';
 import { MEDIEVAL_ENGLAND_CORNERS } from './arena_corners/medieval_england.js';
+import { MEDIEVAL_LIVES_AND_WARS_CORNERS } from './arena_corners/medieval_lives_and_wars.js';
 import { MONARCHY_RELIGION_POWER_CORNERS } from './arena_corners/monarchy_religion_power.js';
 import { STUARTS_CIVIL_WAR_CORNERS } from './arena_corners/stuarts_civil_war.js';
 import { KS3_LOCAL_HISTORY_DETECTIVE_CORNERS } from './arena_corners/ks3_local_history_detective.js';
@@ -110,6 +111,7 @@ export const ARENA_CORNERS_REGISTRY = {
   edexcel_medicine: EDEXCEL_MEDICINE_CORNERS,
   crime_punishment: CRIME_PUNISHMENT_CORNERS,
   medieval_england: MEDIEVAL_ENGLAND_CORNERS,
+  medieval_lives_and_wars: MEDIEVAL_LIVES_AND_WARS_CORNERS,
   monarchy_religion_power: MONARCHY_RELIGION_POWER_CORNERS,
   stuarts_civil_war: STUARTS_CIVIL_WAR_CORNERS,
   ks3_local_history_detective: KS3_LOCAL_HISTORY_DETECTIVE_CORNERS,

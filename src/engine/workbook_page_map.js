@@ -6668,6 +6668,88 @@ export const WORKBOOK_PAGE_MAP = {
       "lessonIndex": 4
     }
   },
+  "medieval_lives_and_wars": {
+    "l1_parish_faith_calendars": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "notesPages": "p. 2",
+      "taskPage": 3,
+      "writingPage": 12,
+      "taskSpread": "pp. 2–3",
+      "booklet": "Pupil Workbook (16p)",
+      "lessonPageCount": 2,
+      "unitPageCount": 16,
+      "lessonPdf": "/pdfs/medieval_lives_and_wars/medieval_lives_and_wars_lesson_01_workbook.pdf",
+      "unitPdf": "/pdfs/medieval_lives_and_wars_pupil_workbook.pdf",
+      "unitId": "medieval_lives_and_wars",
+      "lessonIndex": 0
+    },
+    "l2_medieval_women_agency": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "notesPages": "p. 4",
+      "taskPage": 5,
+      "writingPage": 12,
+      "taskSpread": "pp. 4–5",
+      "booklet": "Pupil Workbook (16p)",
+      "lessonPageCount": 2,
+      "unitPageCount": 16,
+      "lessonPdf": "/pdfs/medieval_lives_and_wars/medieval_lives_and_wars_lesson_02_workbook.pdf",
+      "unitPdf": "/pdfs/medieval_lives_and_wars_pupil_workbook.pdf",
+      "unitId": "medieval_lives_and_wars",
+      "lessonIndex": 1
+    },
+    "l3_four_nations_wales_scotland": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "notesPages": "p. 6",
+      "taskPage": 7,
+      "writingPage": 12,
+      "taskSpread": "pp. 6–7",
+      "booklet": "Pupil Workbook (16p)",
+      "lessonPageCount": 2,
+      "unitPageCount": 16,
+      "lessonPdf": "/pdfs/medieval_lives_and_wars/medieval_lives_and_wars_lesson_03_workbook.pdf",
+      "unitPdf": "/pdfs/medieval_lives_and_wars_pupil_workbook.pdf",
+      "unitId": "medieval_lives_and_wars",
+      "lessonIndex": 2
+    },
+    "l4_hundred_years_war_joan": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "notesPages": "p. 8",
+      "taskPage": 9,
+      "writingPage": 12,
+      "taskSpread": "pp. 8–9",
+      "booklet": "Pupil Workbook (16p)",
+      "lessonPageCount": 2,
+      "unitPageCount": 16,
+      "lessonPdf": "/pdfs/medieval_lives_and_wars/medieval_lives_and_wars_lesson_04_workbook.pdf",
+      "unitPdf": "/pdfs/medieval_lives_and_wars_pupil_workbook.pdf",
+      "unitId": "medieval_lives_and_wars",
+      "lessonIndex": 3
+    },
+    "l5_wars_of_roses_bosworth": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "notesPages": "p. 10",
+      "taskPage": 11,
+      "writingPage": 12,
+      "taskSpread": "pp. 10–11",
+      "booklet": "Pupil Workbook (16p)",
+      "lessonPageCount": 2,
+      "unitPageCount": 16,
+      "lessonPdf": "/pdfs/medieval_lives_and_wars/medieval_lives_and_wars_lesson_05_workbook.pdf",
+      "unitPdf": "/pdfs/medieval_lives_and_wars_pupil_workbook.pdf",
+      "unitId": "medieval_lives_and_wars",
+      "lessonIndex": 4
+    }
+  },
   "russia_soviet_union": {
     "lesson_1_1": {
       "page": 4,

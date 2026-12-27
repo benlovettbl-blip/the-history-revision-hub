@@ -1,0 +1,694 @@
+{
+  "unitId": "medieval_lives_and_wars",
+  "version": 1,
+  "tours": {
+    "mlw_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (1:07)",
+      "matchSourceIds": [
+        "medieval_lives_and_wars_unit_cover"
+      ],
+      "title": "Medieval Lives, Faith, Women & Divided Kingdoms",
+      "eyebrow": "KS3 YEAR 7 • 1100 – 1485",
+      "image": "/images/medieval_lives_and_wars/mlw_cover_hero.jpg",
+      "audio": "/audio/source_tours/mlw_unit_cover_voice.mp3",
+      "audioHash": "21456d5e415b",
+      "scoreAudio": "/audio/source_tours/mlw_unit_cover_score.mp3",
+      "scoreHash": "d80877357ed8",
+      "credit": "Archival plates & museum collections: Conwy Castle, Holy Trinity Blythburgh, Salisbury Doom Painting, Fontevraud Abbey, Harlech Castle, Declaration of Arbroath, Agincourt (Sir John Gilbert), Joan of Arc Miniature, White Boar Pendant & Bosworth Field (Public Domain / CC BY-SA)",
+      "durationSec": 67.4,
+      "openingTitle": {
+        "eyebrow": "KS3 HISTORY • YEAR 7",
+        "title": "Medieval Lives, Faith & Wars",
+        "subtitle": "What happened between the Black Death and the Tudors?"
+      },
+      "closingTitle": {
+        "eyebrow": "PARISHES, WOMEN, FOUR NATIONS & BOSWORTH",
+        "title": "1485: a stronger Tudor crown rises over medieval soil.",
+        "tagline": "Five Enquiries • Filling the Missing 15th Century • 1100–1485"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Enquiry 1: What really ended the Middle Ages — stone castles, Joan of Arc, Bosworth Field, or did ordinary village life simply carry on?",
+        "tip": "Pick one clue you just glimpsed — a painted Doom arch, a royal abbey, the Declaration of Arbroath, a longbow, or a white boar badge — and tell your partner why.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and see whether Bosworth 1485 still looks like a sudden break.",
+        "museumCta": {
+          "unitId": "medieval_lives_and_wars",
+          "label": "Bonus: Unit Museum"
+        },
+        "enquiries": [
+          {
+            "index": 0,
+            "num": "1",
+            "title": "Parish Faith, Calendars & Lived Belief"
+          },
+          {
+            "index": 1,
+            "num": "2",
+            "title": "Medieval Women: Agency, Power & Voice"
+          },
+          {
+            "index": 2,
+            "num": "3",
+            "title": "Four Nations: Edward I, Wales & Scotland"
+          },
+          {
+            "index": 3,
+            "num": "4",
+            "title": "Hundred Years’ War, Agincourt & Joan of Arc"
+          },
+          {
+            "index": 4,
+            "num": "5",
+            "title": "Wars of the Roses & Bosworth 1485"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Missing Century",
+          "eraBadge": "1100–1485",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/medieval_lives_and_wars/mlw_l1_banner.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 48%",
+          "startScale": 1.18,
+          "startSec": 0,
+          "speechStartSec": 2.1,
+          "speechEndSec": 11.17,
+          "durSec": 11.17,
+          "isPullBack": false,
+          "scale": 1.04,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Schoolbooks often jump straight from 1381 to Henry VIII — skipping a century alive with colour and courage."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fear & Village Joy",
+          "eraBadge": "PARISH FAITH",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/medieval_lives_and_wars/mlw_l1_src_a_doom_salisbury.jpg",
+          "compareImages": [
+            {
+              "image": "/images/medieval_lives_and_wars/mlw_l1_src_a_doom_salisbury.jpg",
+              "label": "Doom Mural",
+              "objectPosition": "50% 42%"
+            },
+            {
+              "image": "/images/medieval_lives_and_wars/mlw_l1_src_e_misericord.jpg",
+              "label": "Oak Swan",
+              "objectPosition": "50% 50%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 44%",
+          "startSec": 11.25,
+          "speechStartSec": 11.31,
+          "speechEndSec": 20.78,
+          "durSec": 9.53,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Overhead, painted devils warned of judgement. Below, church-ales, candles, and carved jokes made parish life hum."
+        },
+        {
+          "id": "b3",
+          "label": "3. Women Claiming Voice",
+          "eraBadge": "c. 1150–1450",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/medieval_lives_and_wars/mlw_l2_banner.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 48%",
+          "startScale": 1.16,
+          "startSec": 20.78,
+          "speechStartSec": 20.92,
+          "speechEndSec": 29.14,
+          "durSec": 8.36,
+          "isPullBack": false,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "A queen ruled at sixty-seven, a townswoman argued with bishops, and a Norfolk mother ordered crossbows and almonds."
+        },
+        {
+          "id": "b4",
+          "label": "4. Four Nations Divided",
+          "eraBadge": "1277–1406",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/medieval_lives_and_wars/mlw_l3_banner.jpg",
+          "compareImages": [
+            {
+              "image": "/images/medieval_lives_and_wars/mlw_l3_banner.jpg",
+              "label": "Harlech Castle",
+              "objectPosition": "50% 46%"
+            },
+            {
+              "image": "/images/medieval_lives_and_wars/mlw_l3_src_d_arbroath_1320.jpg",
+              "label": "Arbroath 1320",
+              "objectPosition": "50% 50%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 46%",
+          "startSec": 29.22,
+          "speechStartSec": 29.28,
+          "speechEndSec": 38.87,
+          "durSec": 9.65,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Sea-supplied castles locked down northern Wales, yet Scottish spears and wax-sealed ink defied England’s kings."
+        },
+        {
+          "id": "b5",
+          "label": "5. Mud, Bows & Joan",
+          "eraBadge": "1337–1453",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/medieval_lives_and_wars/mlw_l4_banner.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.16,
+          "objectPosition": "50% 46%",
+          "startScale": 1.14,
+          "startSec": 38.87,
+          "speechStartSec": 39.01,
+          "speechEndSec": 45.36,
+          "durSec": 6.49,
+          "isPullBack": false,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Across France, paid archers won Agincourt in wet mud, before Joan of Arc and bronze cannons reversed everything."
+        },
+        {
+          "id": "b6",
+          "label": "6. Testing Tudor Myths",
+          "eraBadge": "1453–1485",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/medieval_lives_and_wars/museum/mlw_mus_bosworth_boar.jpg",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.18,
+          "objectPosition": "50% 48%",
+          "startScale": 1.14,
+          "startSec": 45.36,
+          "speechStartSec": 45.52,
+          "speechEndSec": 53.85,
+          "durSec": 8.49,
+          "isPullBack": false,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Metal detectors moved Bosworth two miles, and bones beneath a car park challenged Tudor tales of Richard the Third."
+        },
+        {
+          "id": "b7",
+          "label": "7. Bridge to the Tudors",
+          "eraBadge": "1485–1517",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/medieval_lives_and_wars/mlw_cover_hero.jpg",
+          "pauseAfterSec": 0.2,
+          "objectPosition": "50% 45%",
+          "startSec": 53.85,
+          "speechStartSec": 54.03,
+          "speechEndSec": 63.96,
+          "durSec": 10.11,
+          "isPullBack": true,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Villages stayed medieval, yet a stronger crown waited. Five enquiries carry you straight from 1100 to the Tudors."
+        }
+      ]
+    },
+    "mlw_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "watchQuestion": "Step beneath these tall timber beams and sunlit windows: what clues suggest this village church served as more than a grim house of fear?",
+      "matchSourceIds": [
+        "medieval_lives_and_wars_l1_parish_faith_calendars_banner"
+      ],
+      "title": "Holy Trinity Church Nave — Blythburgh, Suffolk",
+      "eyebrow": "MEDIEVAL PARISH CHURCH • SUFFOLK",
+      "image": "/images/medieval_lives_and_wars/mlw_l1_banner.jpg",
+      "audio": "/audio/source_tours/mlw_l1_banner.mp3",
+      "audioHash": "708f251dfe3b7e75",
+      "credit": "Wikimedia Commons contributor • Holy Trinity Church, Blythburgh (CC BY-SA)",
+      "durationSec": 38.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bright Stone Arcade",
+          "startSec": 0,
+          "scale": 1.5,
+          "originX": 38,
+          "originY": 44,
+          "subtitle": "Tall clear windows flood pale limestone pillars with Suffolk daylight — nothing about this wide wooden hall feels like a gloomy dungeon built solely to scare farmers."
+        },
+        {
+          "id": "b2",
+          "label": "2. Carved Timber Roof",
+          "startSec": 13,
+          "scale": 1.52,
+          "originX": 52,
+          "originY": 24,
+          "subtitle": "Glance high above the wooden pews: local wool wealth paid carpenters to raise an entire timber ceiling across the nave, funded coin by coin by villagers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Painted Colour Lost",
+          "startSec": 25.5,
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Today those whitewashed arches look calm and plain — yet centuries ago, scarlet paint, glowing candles, and busy village feasts packed every foot of this floor."
+        }
+      ]
+    },
+    "mlw_l1_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "mlw_l1_src_a"
+      ],
+      "matchImageSubstrings": [
+        "mlw_l1_src_a_doom_salisbury.jpg"
+      ],
+      "title": "Doom Wall Painting — St Thomas’s Church, Salisbury",
+      "eyebrow": "WALL PAINTING • 15TH CENTURY",
+      "image": "/images/medieval_lives_and_wars/mlw_l1_src_a_doom_salisbury.jpg",
+      "audio": "/audio/source_tours/mlw_l1_src_a.mp3",
+      "audioHash": "e9269eed6c75edb6",
+      "credit": "Wikimedia Commons • Doom Painting, Salisbury (Public Domain)",
+      "durationSec": 37.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Christ on the Rainbow",
+          "startSec": 0,
+          "scale": 1.62,
+          "originX": 50,
+          "originY": 28,
+          "subtitle": "Right at the crown of the painted arch, Christ sits poised above a glowing rainbow while white-robed saints watch Judgement unfold across the plaster below."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rich & Poor Pulled Down",
+          "startSec": 12,
+          "scale": 1.58,
+          "originX": 68,
+          "originY": 58,
+          "subtitle": "Slide across to the right flank: horned devils haul chained figures toward roaring jaws, mixing kings and bishops beside ordinary villagers to prove status cannot save sin."
+        },
+        {
+          "id": "b3",
+          "label": "3. Warning, Not the Whole Story",
+          "startSec": 25,
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Every farmer leaving Mass walked straight beneath that fierce warning — which makes the joyful church-ales happening just outside its oak door even more striking."
+        }
+      ]
+    },
+    "mlw_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "watchQuestion": "Why would a queen who ruled both France and England choose a quiet stone abbey governed by women as her final resting place?",
+      "matchSourceIds": [
+        "medieval_lives_and_wars_l2_medieval_women_agency_banner"
+      ],
+      "title": "Fontevraud Abbey — Royal Sanctuary in France",
+      "eyebrow": "ROYAL ABBEY • ANJOU, FRANCE",
+      "image": "/images/medieval_lives_and_wars/mlw_l2_banner.jpg",
+      "audio": "/audio/source_tours/mlw_l2_banner.mp3",
+      "audioHash": "eed5371295ceb283",
+      "credit": "Wikimedia Commons contributor • Fontevraud Abbey aerial view (CC BY-SA)",
+      "durationSec": 38.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sweeping Cloister Walls",
+          "startSec": 0,
+          "scale": 1.48,
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "High white limestone roofs wrap neatly around sunlit green cloisters — a protected stone city built to shield royal wealth, prayer, and learning far from battlefields."
+        },
+        {
+          "id": "b2",
+          "label": "2. Women in Command",
+          "startSec": 12.6,
+          "scale": 1.54,
+          "originX": 36,
+          "originY": 42,
+          "subtitle": "Unusually for medieval Europe, an abbess held supreme authority here over both monks and nuns alike, echoing the fierce independence Eleanor of Aquitaine guarded all her life."
+        },
+        {
+          "id": "b3",
+          "label": "3. Across Three Ranks",
+          "startSec": 25.8,
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Yet royal abbeys held only one slice of female power; far across the Channel, townswomen and manor wives carved voice inside busy streets and letters."
+        }
+      ]
+    },
+    "mlw_l2_src_e": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "mlw_l2_src_e"
+      ],
+      "matchImageSubstrings": [
+        "mlw_l2_src_e_margery_ms.jpg"
+      ],
+      "title": "The Book of Margery Kempe — Surviving Manuscript Folio",
+      "eyebrow": "AUTOBIOGRAPHY • c. 1436–1438",
+      "image": "/images/medieval_lives_and_wars/mlw_l2_src_e_margery_ms.jpg",
+      "audio": "/audio/source_tours/mlw_l2_src_e.mp3",
+      "audioHash": "ace73e07a43856bf",
+      "credit": "Wikimedia Commons • BL Add MS 61823 (Public Domain)",
+      "durationSec": 40.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Red-Rubric Opening Lines",
+          "startSec": 0,
+          "scale": 1.62,
+          "originX": 48,
+          "originY": 32,
+          "subtitle": "Neat brown iron-gall ink crowds tightly down cream parchment while scarlet ink highlights key openings — a clerk painstakingly shaping a woman’s spoken memory into book form."
+        },
+        {
+          "id": "b2",
+          "label": "2. Margin Annotations",
+          "startSec": 14,
+          "scale": 1.58,
+          "originX": 74,
+          "originY": 56,
+          "subtitle": "Notice faint later jottings tucked beside the wide margins: generations of monks read her bold arguments aloud, underlining lines about tears, travel, and spiritual courage."
+        },
+        {
+          "id": "b3",
+          "label": "3. One Sole Copy",
+          "startSec": 27,
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Only one handwritten copy survived five centuries in a private house — proving how easily ordinary women’s voices can slip past history when ink disappears."
+        }
+      ]
+    },
+    "mlw_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "Perched on sheer volcanic rock facing the open sea, why did castles like Harlech make conquering Wales so much easier than holding Scotland?",
+      "matchSourceIds": [
+        "medieval_lives_and_wars_l3_four_nations_wales_scotland_banner"
+      ],
+      "title": "Harlech Castle — Edward I’s Sea-Fed Fortress in North Wales",
+      "eyebrow": "IRON RING FORTRESS • WALES",
+      "image": "/images/medieval_lives_and_wars/mlw_l3_banner.jpg",
+      "audio": "/audio/source_tours/mlw_l3_banner.mp3",
+      "audioHash": "ec327952cf565522",
+      "credit": "Wikimedia Commons contributor • Harlech Castle, Gwynedd (CC BY-SA)",
+      "durationSec": 35,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sheer Rock & Curtain Walls",
+          "startSec": 0,
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Round grey towers grow straight from jagged Welsh cliff stone — attackers hauling ladders up that slope stood totally exposed long before touching iron gates."
+        },
+        {
+          "id": "b2",
+          "label": "2. Once Fed by the Tide",
+          "startSec": 11.4,
+          "scale": 1.48,
+          "originX": 26,
+          "originY": 62,
+          "subtitle": "Centuries ago the sea reached close beneath this bluff, allowing English supply ships to unload flour, arrows, and reinforcements straight past surrounding Welsh hills."
+        },
+        {
+          "id": "b3",
+          "label": "3. Now Test Scotland",
+          "startSec": 22.4,
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Edward could lock down Wales by coast and cash — yet far to the north waited a united kingdom whose terrain turned English reach against itself."
+        }
+      ]
+    },
+    "mlw_l3_src_d": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "mlw_l3_src_d"
+      ],
+      "matchImageSubstrings": [
+        "mlw_l3_src_d_arbroath_1320.jpg"
+      ],
+      "title": "The Declaration of Arbroath — 6 April 1320",
+      "eyebrow": "STATE LETTER • SCOTLAND, 1320",
+      "image": "/images/medieval_lives_and_wars/mlw_l3_src_d_arbroath_1320.jpg",
+      "audio": "/audio/source_tours/mlw_l3_src_d.mp3",
+      "audioHash": "2c75ea8f3001e68b",
+      "credit": "Wikimedia Commons • National Records of Scotland (Public Domain)",
+      "durationSec": 41,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Worn Latin Parchment",
+          "startSec": 0,
+          "scale": 1.58,
+          "originX": 48,
+          "originY": 38,
+          "subtitle": "Water stains and creased folds scar this sheepskin letter drafted for the Pope — yet those steady black lines carry the defiant vow never to bow while a hundred Scots live."
+        },
+        {
+          "id": "b2",
+          "label": "2. Row of Hanging Wax Seals",
+          "startSec": 15.4,
+          "scale": 1.66,
+          "originX": 50,
+          "originY": 80,
+          "subtitle": "Count the knotted parchment cords dangling along the bottom edge: dozens of Scottish nobles stamped personal red and green wax seals to prove this was no lone king’s plea."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ink Backing Spears",
+          "startSec": 29.9,
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Six years after Bannockburn broke cavalry in the mud, sealed ink turned battlefield survival into a clear European claim of nationhood."
+        }
+      ]
+    },
+    "mlw_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:41)",
+      "watchQuestion": "This dramatic painting puts mounted knights and flying flags dead centre — who else had to toil in rain and mud before Henry V could fight here?",
+      "matchSourceIds": [
+        "medieval_lives_and_wars_l4_hundred_years_war_joan_banner"
+      ],
+      "title": "Morning of the Battle of Agincourt — Sir John Gilbert (1883)",
+      "eyebrow": "BATTLE PAINTING • 1883 INTERPRETATION",
+      "image": "/images/medieval_lives_and_wars/mlw_l4_banner.jpg",
+      "audio": "/audio/source_tours/mlw_l4_banner.mp3",
+      "audioHash": "2eab350d84caa0db",
+      "credit": "Wikimedia Commons • Sir John Gilbert, Morning of Agincourt (Public Domain)",
+      "durationSec": 41.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dawn Banner & Horses",
+          "startSec": 0,
+          "scale": 1.5,
+          "originX": 66,
+          "originY": 44,
+          "subtitle": "Painted more than four centuries after 1415, gleaming red heralds and rearing horses steal the frame, casting Agincourt purely as royal glory in shining steel."
+        },
+        {
+          "id": "b2",
+          "label": "2. Forest of Longbowmen",
+          "startSec": 12.6,
+          "scale": 1.54,
+          "originX": 30,
+          "originY": 52,
+          "subtitle": "Yet drift left into the cold mist: towering rows of upright yew bows and timber spears remind us thousands of ordinary men stood soaked beside those famous knights."
+        },
+        {
+          "id": "b3",
+          "label": "3. Behind the Painting",
+          "startSec": 26.8,
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Every romantic battle scene hides clerks counting flour and sixpence pay rolls — plus a teenage girl soon waiting across France to flip the war upside down."
+        }
+      ]
+    },
+    "mlw_l4_src_b": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "mlw_l4_src_b"
+      ],
+      "matchImageSubstrings": [
+        "mlw_l4_src_b_agincourt_carol.jpg"
+      ],
+      "title": "The Agincourt Carol — Musical Scroll Manuscript",
+      "eyebrow": "VICTORY SONG • c. 1415",
+      "image": "/images/medieval_lives_and_wars/mlw_l4_src_b_agincourt_carol.jpg",
+      "audio": "/audio/source_tours/mlw_l4_src_b.mp3",
+      "audioHash": "b7c68a9641865bc8",
+      "credit": "Wikimedia Commons • Trinity College Cambridge O.3.58 (Public Domain)",
+      "durationSec": 35.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Square Musical Notes",
+          "startSec": 0,
+          "scale": 1.62,
+          "originX": 52,
+          "originY": 36,
+          "subtitle": "Black diamond-shaped notes march across red ink staves — built for choirs chanting a catchy Latin chorus thanking God alone for crushing French power."
+        },
+        {
+          "id": "b2",
+          "label": "2. English Verses Beneath",
+          "startSec": 12.2,
+          "scale": 1.58,
+          "originX": 48,
+          "originY": 62,
+          "subtitle": "Read the English stanzas tucked underneath: verses celebrate Henry V marching home unhurt while passing silently over starvation, mud, and steep war taxes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Song as Propaganda",
+          "startSec": 23.9,
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Songs travelled faster than parchment decrees — turning a desperate gamble in wet fields into an unforgettable legend inside London streets."
+        }
+      ]
+    },
+    "mlw_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "Underneath quiet farm hedges like these, how can buried scraps of lead and metal overturn five hundred years of confident Tudor history books?",
+      "matchSourceIds": [
+        "medieval_lives_and_wars_l5_wars_of_roses_bosworth_banner"
+      ],
+      "title": "Bosworth Battlefield Ploughland — Leicestershire",
+      "eyebrow": "BATTLEFIELD SITE • LEICESTERSHIRE",
+      "image": "/images/medieval_lives_and_wars/mlw_l5_banner.jpg",
+      "audio": "/audio/source_tours/mlw_l5_banner.mp3",
+      "audioHash": "f427027b14db4b03",
+      "credit": "Wikimedia Commons contributor • Bosworth Field, Leicestershire (CC BY-SA)",
+      "durationSec": 34.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Flat Open Furrows",
+          "startSec": 0,
+          "scale": 1.48,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "Freshly ploughed brown clay looks utterly peaceful beneath autumn hedges, hiding almost no stone ruin or proud monument marking the clash that crowned Henry Tudor."
+        },
+        {
+          "id": "b2",
+          "label": "2. Distant Hedgerow Horizon",
+          "startSec": 11.6,
+          "scale": 1.46,
+          "originX": 44,
+          "originY": 38,
+          "subtitle": "For centuries, guidebooks pointed tourists up the wrong ridge miles away — until systematic metal-detector teams walked every damp furrow looking for dropped iron shot."
+        },
+        {
+          "id": "b3",
+          "label": "3. Test Every Story",
+          "startSec": 23.3,
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When earth disagrees with winners’ books, historians have to rethink both the landscape and the dark villain tale pinned onto Richard III."
+        }
+      ]
+    },
+    "mlw_l5_src_b": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "mlw_l5_src_b"
+      ],
+      "matchImageSubstrings": [
+        "mlw_l5_src_b_richard_iii.jpg"
+      ],
+      "title": "Richard III Panel Portrait — Early 16th Century",
+      "eyebrow": "TUDOR PANEL • EARLY 16TH C.",
+      "image": "/images/medieval_lives_and_wars/mlw_l5_src_b_richard_iii.jpg",
+      "audio": "/audio/source_tours/mlw_l5_src_b.mp3",
+      "audioHash": "607c1f0f675b99a0",
+      "credit": "Wikimedia Commons • Early 16th-century English panel (Public Domain)",
+      "durationSec": 38.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Watchful Eyes & Latin Title",
+          "startSec": 0,
+          "scale": 1.58,
+          "originX": 50,
+          "originY": 30,
+          "subtitle": "Gold Gothic letters announce King Richard the Third above tight lips and wary dark eyes — painted years after Bosworth, when Henry VII’s family already held London."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hands Twisting a Ring",
+          "startSec": 13,
+          "scale": 1.66,
+          "originX": 50,
+          "originY": 72,
+          "subtitle": "Notice fingers nervously tightening around a jewelled ring on his right hand — Tudor artists subtly hinted at tension without showing the withered arm Thomas More later claimed."
+        },
+        {
+          "id": "b3",
+          "label": "3. Compare Paint With Bone",
+          "startSec": 26.5,
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Even his slightly raised right shoulder contradicts More’s words blaming the left — showing why Tudor propaganda must always sit beside real archaeology."
+        }
+      ]
+    }
+  }
+}

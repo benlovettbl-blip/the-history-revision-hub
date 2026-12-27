@@ -1,0 +1,165 @@
+{
+  "unitId": "medieval_lives_and_wars",
+  "id": "mlw_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "medieval_lives_and_wars_unit_cover"
+  ],
+  "title": "Medieval Lives, Faith, Women & Divided Kingdoms",
+  "eyebrow": "KS3 YEAR 7 • 1100 – 1485",
+  "image": "/images/medieval_lives_and_wars/mlw_cover_hero.jpg",
+  "credit": "Archival plates & museum collections: Conwy Castle, Holy Trinity Blythburgh, Salisbury Doom Painting, Fontevraud Abbey, Harlech Castle, Declaration of Arbroath, Agincourt (Sir John Gilbert), Joan of Arc Miniature, White Boar Pendant & Bosworth Field (Public Domain / CC BY-SA)",
+  "coldOpenSec": 2.1,
+  "actSwellSec": 0.85,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.4,
+  "openingTitle": {
+    "eyebrow": "KS3 HISTORY • YEAR 7",
+    "title": "Medieval Lives, Faith & Wars",
+    "subtitle": "What happened between the Black Death and the Tudors?"
+  },
+  "closingTitle": {
+    "eyebrow": "PARISHES, WOMEN, FOUR NATIONS & BOSWORTH",
+    "title": "1485: a stronger Tudor crown rises over medieval soil.",
+    "tagline": "Five Enquiries • Filling the Missing 15th Century • 1100–1485"
+  },
+  "scorePrompt": "Create a 90-second strictly instrumental BBC documentary trailer score for an atmospheric Year 7 history series on late medieval Britain and France (1100–1485). Strictly NO vocals, NO singing, NO humming, NO choir. Three-act arc: Act 1 warm acoustic lute, wooden flute and soft low drone at 76 BPM; Act 2 crisp medieval frame drum and urgent bowed strings rising to 98 BPM; Act 3 drops cleanly to quiet resonant harp and strings ending on an open fifth. Mixed softly in the mid-range for crystal-clear voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Enquiry 1: What really ended the Middle Ages — stone castles, Joan of Arc, Bosworth Field, or did ordinary village life simply carry on?",
+    "tip": "Pick one clue you just glimpsed — a painted Doom arch, a royal abbey, the Declaration of Arbroath, a longbow, or a white boar badge — and tell your partner why.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and see whether Bosworth 1485 still looks like a sudden break.",
+    "museumCta": {
+      "unitId": "medieval_lives_and_wars",
+      "label": "Bonus: Unit Museum"
+    },
+    "enquiries": [
+      { "index": 0, "num": "1", "title": "Parish Faith, Calendars & Lived Belief" },
+      { "index": 1, "num": "2", "title": "Medieval Women: Agency, Power & Voice" },
+      { "index": 2, "num": "3", "title": "Four Nations: Edward I, Wales & Scotland" },
+      { "index": 3, "num": "4", "title": "Hundred Years’ War, Agincourt & Joan of Arc" },
+      { "index": 4, "num": "5", "title": "Wars of the Roses & Bosworth 1485" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. The Missing Century",
+      "eraBadge": "1100–1485",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "warm, intriguing British male documentary narrator opening a vivid journey through late medieval life",
+      "image": "/images/medieval_lives_and_wars/mlw_l1_banner.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.18,
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 48,
+      "pauseAfterSec": 0.14,
+      "text": "Schoolbooks often jump straight from 1381 to Henry VIII — skipping a century alive with colour and courage."
+    },
+    {
+      "id": "b2",
+      "label": "2. Fear & Village Joy",
+      "eraBadge": "PARISH FAITH",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, luminous British female historian balancing painted warnings against joyful village life",
+      "image": "/images/medieval_lives_and_wars/mlw_l1_src_a_doom_salisbury.jpg",
+      "objectPosition": "50% 44%",
+      "compareImages": [
+        { "image": "/images/medieval_lives_and_wars/mlw_l1_src_a_doom_salisbury.jpg", "label": "Doom Mural", "objectPosition": "50% 42%" },
+        { "image": "/images/medieval_lives_and_wars/mlw_l1_src_e_misericord.jpg", "label": "Oak Swan", "objectPosition": "50% 50%" }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Overhead, painted devils warned of judgement. Below, church-ales, candles, and carved jokes made parish life hum."
+    },
+    {
+      "id": "b3",
+      "label": "3. Women Claiming Voice",
+      "eraBadge": "c. 1150–1450",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, appreciative British male narrator introducing three fearless medieval women",
+      "image": "/images/medieval_lives_and_wars/mlw_l2_banner.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.16,
+      "scale": 1.02,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.14,
+      "text": "A queen ruled at sixty-seven, a townswoman argued with bishops, and a Norfolk mother ordered crossbows and almonds."
+    },
+    {
+      "id": "b4",
+      "label": "4. Four Nations Divided",
+      "eraBadge": "1277–1406",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "firm, resonant British female historian contrasting Welsh stone conquest and Scottish defiance",
+      "image": "/images/medieval_lives_and_wars/mlw_l3_banner.jpg",
+      "objectPosition": "50% 46%",
+      "compareImages": [
+        { "image": "/images/medieval_lives_and_wars/mlw_l3_banner.jpg", "label": "Harlech Castle", "objectPosition": "50% 46%" },
+        { "image": "/images/medieval_lives_and_wars/mlw_l3_src_d_arbroath_1320.jpg", "label": "Arbroath 1320", "objectPosition": "50% 50%" }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Sea-supplied castles locked down northern Wales, yet Scottish spears and wax-sealed ink defied England’s kings."
+    },
+    {
+      "id": "b5",
+      "label": "5. Mud, Bows & Joan",
+      "eraBadge": "1337–1453",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "brisk, dramatic British male historian driving momentum across the Channel",
+      "image": "/images/medieval_lives_and_wars/mlw_l4_banner.jpg",
+      "objectPosition": "50% 46%",
+      "startScale": 1.14,
+      "scale": 1.02,
+      "originX": 50,
+      "originY": 46,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.16,
+      "text": "Across France, paid archers won Agincourt in wet mud, before Joan of Arc and bronze cannons reversed everything."
+    },
+    {
+      "id": "b6",
+      "label": "6. Testing Tudor Myths",
+      "eraBadge": "1453–1485",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "forensic, poised British female narrator bringing archaeology onto the battlefield",
+      "image": "/images/medieval_lives_and_wars/museum/mlw_mus_bosworth_boar.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.14,
+      "scale": 1.02,
+      "originX": 50,
+      "originY": 48,
+      "scoreDrop": true,
+      "pauseAfterSec": 0.18,
+      "text": "Metal detectors moved Bosworth two miles, and bones beneath a car park challenged Tudor tales of Richard the Third."
+    },
+    {
+      "id": "b7",
+      "label": "7. Bridge to the Tudors",
+      "eraBadge": "1485–1517",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "calm, resonant British male narrator landing cleanly on the doorstep of the Tudor era",
+      "image": "/images/medieval_lives_and_wars/mlw_cover_hero.jpg",
+      "objectPosition": "50% 45%",
+      "scale": 1.02,
+      "originX": 50,
+      "originY": 45,
+      "isPullBack": true,
+      "pauseAfterSec": 0.2,
+      "text": "Villages stayed medieval, yet a stronger crown waited. Five enquiries carry you straight from 1100 to the Tudors."
+    }
+  ]
+}

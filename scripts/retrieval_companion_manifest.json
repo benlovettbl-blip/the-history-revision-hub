@@ -1241,6 +1241,27 @@
       "minQuestionPt": 10,
       "minAnswerPt": 9.8
     },
+    "medieval_lives_and_wars": {
+      "unit": "medieval_lives_and_wars",
+      "variant": "main",
+      "stage": "ks3",
+      "title": "Medieval Lives, Faith, Women & Divided Kingdoms",
+      "pdf": "pdfs/medieval_lives_and_wars_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/medieval_lives_and_wars_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/medieval_lives_and_wars/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/medieval_lives_and_wars/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
+      "lessons": 5,
+      "questions": 58,
+      "throwbacks": 8,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
     "medieval_world_connected": {
       "unit": "medieval_world_connected",
       "variant": "main",
@@ -1730,5 +1751,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-27T15:29:34.426Z"
+  "generatedAt": "2026-12-27T19:23:59.593Z"
 }

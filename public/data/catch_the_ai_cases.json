@@ -87,7 +87,7 @@
         "desc": "Assumes elite or official records tell the whole story and leaves out missing voices."
       }
     },
-    "totalCases": 173
+    "totalCases": 176
   },
   "cases": [
     {
@@ -12660,6 +12660,227 @@
           ],
           "historianNote": "Beyond the Archive! Coins, writs, and praise books reflect kings, queens, and monks — leaving ordinary farm workers largely voiceless.",
           "correctedSentence": "Royal records reveal powerful rulers and wealthy networks, leaving the thoughts and complaints of ordinary rural workers unrecorded."
+        }
+      ]
+    },
+    {
+      "id": "mlw_parish_faith_and_women",
+      "unitId": "medieval_lives_and_wars",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Medieval Lives, Faith, Women & Divided Kingdoms",
+      "lessonIndex": 0,
+      "lessonId": "l1_parish_faith_calendars",
+      "lessonLabel": "Enquiries 1 & 2: Parish Faith & Medieval Women",
+      "title": "Was Medieval Life Only Fear and Obedience — With Women Silent?",
+      "examLink": "KS3 Enquiry: Evidence & Women’s Agency Across Three Ranks",
+      "missingVoicesPrompt": "Latin sermons and castle chests survive loudest, so historians check wills, oak misericords, Margery Kempe’s dictated book, and Margaret Paston’s letters for everyday voices.",
+      "sourceUids": [
+        "medieval_lives_and_wars::0::A",
+        "medieval_lives_and_wars::0::C",
+        "medieval_lives_and_wars::0::E",
+        "medieval_lives_and_wars::1::B",
+        "medieval_lives_and_wars::1::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Above the church arch, Salisbury’s Doom mural painted flames and demons pulling rich and poor alike downwards, warning worshippers about sin and judgement.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "medieval_lives_and_wars::0::A"
+          ],
+          "historianNote": "Supported! Source A shows the painted judgement arch warning all ranks alike."
+        },
+        {
+          "id": "s2",
+          "text": "Because Doom paintings showed Hell above the arch, medieval parishes felt purely grey, silent, and terrified with zero festivals or humour.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "medieval_lives_and_wars::0::C",
+            "medieval_lives_and_wars::0::E"
+          ],
+          "historianNote": "Overstated! Parish books record Whitsun church-ales, and carved oak misericords hid playful swans and foxes.",
+          "correctedSentence": "Doom murals delivered stark warnings, yet church-ales, bright glass, and carved choir seats show parish life mixed warning with community joy."
+        },
+        {
+          "id": "s3",
+          "text": "Margaret Paston sat quietly inside her Norfolk manor in 1448 and waited passively for royal bishops to defend her family home.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "medieval_lives_and_wars::1::C"
+          ],
+          "historianNote": "Contradicted! Her 1448 letter directly ordered crossbows, poleaxes, almonds, sugar, and woollen cloth.",
+          "correctedSentence": "In 1448, Margaret Paston wrote directly to John asking for crossbows, poleaxes, almonds, sugar, and winter cloth to defend the manor and family."
+        },
+        {
+          "id": "s4",
+          "text": "Surviving medieval family letters capture the voices of every ordinary village brewer and peasant mother equally clearly.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "medieval_lives_and_wars::1::B",
+            "medieval_lives_and_wars::1::C"
+          ],
+          "historianNote": "Missing Voices! Castles and gentry chests saved parchment, while illiterate peasant women left far fewer written notes unless spoken through scribes.",
+          "correctedSentence": "Gentry chests preserved families like the Pastons far better than village cottages, leaving ordinary peasant mothers quieter in written archives."
+        }
+      ]
+    },
+    {
+      "id": "mlw_four_nations_and_hyw",
+      "unitId": "medieval_lives_and_wars",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Medieval Lives, Faith, Women & Divided Kingdoms",
+      "lessonIndex": 2,
+      "lessonId": "l3_four_nations_wales_scotland",
+      "lessonLabel": "Enquiries 3 & 4: Four Nations & Hundred Years’ War",
+      "title": "Did Kings Alone Win Castles, Bannockburn, and Agincourt?",
+      "examLink": "KS3 Enquiry: Causation & Significance Beyond Royal Fame",
+      "missingVoicesPrompt": "Victory carols and royal statues spotlight kings like Edward I and Henry V, hiding paid masons, sixpence archers, Welsh princes, Scottish spears, and starving siege civilians.",
+      "sourceUids": [
+        "medieval_lives_and_wars::2::A",
+        "medieval_lives_and_wars::2::D",
+        "medieval_lives_and_wars::3::A",
+        "medieval_lives_and_wars::3::B",
+        "medieval_lives_and_wars::3::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Before Edward I’s conquest, Welsh families lived under Cyfraith Hywel, their own native law system balancing compensation and fairness.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "medieval_lives_and_wars::2::A"
+          ],
+          "historianNote": "Supported! Cyfraith Hywel (Peniarth MS 28) proves Wales held a distinct, respected legal tradition."
+        },
+        {
+          "id": "s2",
+          "text": "Edward I conquered Scotland permanently in 1284 using the same sea-supplied Iron Ring of castles that locked down northern Wales.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "medieval_lives_and_wars::2::D"
+          ],
+          "historianNote": "Contradicted! The 1284 Statute of Rhuddlan applied to Wales; Scotland defeated Edward II at Bannockburn (1314) and sealed Arbroath (1320).",
+          "correctedSentence": "Edward I imposed English shires and sea-supplied castles on Wales in 1284, whereas Scotland stayed independent after Bannockburn (1314) and Arbroath (1320)."
+        },
+        {
+          "id": "s3",
+          "text": "The Agincourt Carol proves that Henry V’s personal bravery alone defeated France with zero help from clerks, taxes, or paid archers.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "medieval_lives_and_wars::3::A",
+            "medieval_lives_and_wars::3::B"
+          ],
+          "historianNote": "Overstated! The carol is celebratory wartime music; 1415 muster rolls prove victory depended on paid planning and sixpence-a-day archers.",
+          "correctedSentence": "While the Agincourt Carol praised royal glory, 1415 muster rolls show clerks, logistics, and paid English and Welsh archers powered the victory."
+        },
+        {
+          "id": "s4",
+          "text": "Victory songs written in London reveal what starving ordinary families inside besieged French towns actually endured.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "medieval_lives_and_wars::3::B",
+            "medieval_lives_and_wars::3::C"
+          ],
+          "historianNote": "Missing Voices! London songs celebrate glory, whereas Paris civilian diaries describe soaring bread prices and harsh winter misery.",
+          "correctedSentence": "London victory songs hid heavy civilian costs; Paris diaries give us a clearer view of hunger and fear during long sieges."
+        }
+      ]
+    },
+    {
+      "id": "mlw_richard_iii_and_bosworth",
+      "unitId": "medieval_lives_and_wars",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Medieval Lives, Faith, Women & Divided Kingdoms",
+      "lessonIndex": 4,
+      "lessonId": "l5_wars_of_roses_bosworth",
+      "lessonLabel": "Enquiry 5: Richard III, Archaeology & the 1485 Bridge",
+      "title": "Did Bosworth 1485 End Medieval England Overnight — And Was Richard III a Monster?",
+      "examLink": "KS3 Enquiry: Testing Tudor Propaganda Against Archaeology",
+      "missingVoicesPrompt": "Winning Tudor writers shaped the loudest stories after 1485, leaving ordinary villagers and physical battlefield finds needing modern archaeology to be heard.",
+      "sourceUids": [
+        "medieval_lives_and_wars::4::B",
+        "medieval_lives_and_wars::4::C",
+        "medieval_lives_and_wars::4::D",
+        "medieval_lives_and_wars::4::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "From 2005 to 2009, Glenn Foard’s metal-detector survey found iron shot and a silver-gilt white boar livery badge two miles from Ambion Hill.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "medieval_lives_and_wars::4::C"
+          ],
+          "historianNote": "Supported! Finds in Fenn Lane marshland moved historians’ map of the Bosworth battlefield."
+        },
+        {
+          "id": "s2",
+          "text": "The 2012 Leicester skeleton confirmed Thomas More’s claim that Richard III fought with a withered left arm.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "medieval_lives_and_wars::4::B",
+            "medieval_lives_and_wars::4::D"
+          ],
+          "historianNote": "Contradicted! Bone tests confirmed real spine scoliosis and fatal skull wounds — yet zero withered arm.",
+          "correctedSentence": "The 2012 Leicester dig confirmed scoliosis curving Richard’s spine and fatal skull wounds, while finding normal arms with no withered limb."
+        },
+        {
+          "id": "s3",
+          "text": "On the morning of 23 August 1485, every English villager abandoned parish prayers and instantly began living inside modern Tudor England.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "medieval_lives_and_wars::4::E"
+          ],
+          "historianNote": "Overstated! Daily farming and parish belief continued; what grew stronger between 1485 and 1517 was royal wealth and control.",
+          "correctedSentence": "Everyday medieval habits carried straight past Bosworth; Henry VII gradually built a steadier, richer crown leading toward Henry VIII by 1517."
+        },
+        {
+          "id": "s4",
+          "text": "Thomas More’s Tudor book gives us an impartial, eyewitness verdict written from inside Richard III’s own council chamber.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "medieval_lives_and_wars::4::B",
+            "medieval_lives_and_wars::4::C"
+          ],
+          "historianNote": "Missing Context! More wrote around 1513 under winning Tudor kings — darkening Richard helped make Henry VII look like England’s rescuer.",
+          "correctedSentence": "Thomas More wrote under Tudor rulers decades after Bosworth, so historians weigh his harsh claims against 1486 notes and archaeological proof."
         }
       ]
     }

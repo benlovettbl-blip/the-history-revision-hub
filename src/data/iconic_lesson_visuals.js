@@ -605,6 +605,29 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
 
+  medieval_lives_and_wars: {
+    l1_parish_faith_calendars: {
+      cardImage: "/images/medieval_lives_and_wars/mlw_l1_banner.jpg",
+      cardPosition: "center 45%",
+    },
+    l2_medieval_women_agency: {
+      cardImage: "/images/medieval_lives_and_wars/mlw_l2_banner.jpg",
+      cardPosition: "center 42%",
+    },
+    l3_four_nations_wales_scotland: {
+      cardImage: "/images/medieval_lives_and_wars/mlw_l3_banner.jpg",
+      cardPosition: "center 35%",
+    },
+    l4_hundred_years_war_joan: {
+      cardImage: "/images/medieval_lives_and_wars/mlw_l4_banner.jpg",
+      cardPosition: "center 35%",
+    },
+    l5_wars_of_roses_bosworth: {
+      cardImage: "/images/medieval_lives_and_wars/mlw_l5_banner.jpg",
+      cardPosition: "center 55%",
+    },
+  },
+
   ks3_migration_britain: {
     l1_roman_anglo_saxon_viking: {
       cardImage: "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg",

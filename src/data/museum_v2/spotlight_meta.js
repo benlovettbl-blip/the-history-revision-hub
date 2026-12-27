@@ -454,6 +454,24 @@ export const MUSEUM_SPOTLIGHT_META = {
   "pre1066_02": {
     "hook": "How did an expensive table pot meant for Indian pepper end up buried under a Suffolk farm?"
   },
+  "mlw_01": {
+    "hook": "Why did a quiet Midlands town carve bright painted altar panels exported across medieval Europe?"
+  },
+  "mlw_02": {
+    "hook": "Why was a small personal prayer book the most common treasured object passed from mothers to daughters?"
+  },
+  "mlw_03": {
+    "hook": "Why is a Welsh rebel leader’s 1406 dream of two universities still kept inside a French archive today?"
+  },
+  "mlw_04": {
+    "hook": "How could a cheap, slender nail of hammered iron change battles dominated by costly steel knights?"
+  },
+  "mlw_05": {
+    "hook": "Why would a proud Derbyshire knight have Richard III’s tiny boar badge carved onto his tomb forever?"
+  },
+  "mlw_06": {
+    "hook": "How can one palm-sized gold pendant connect parish faith, women’s lives, distant trade, and Richard III?"
+  },
   "ks2ww2_01": {
     "hook": "One folded card handed to every door in Britain in September 1939."
   },

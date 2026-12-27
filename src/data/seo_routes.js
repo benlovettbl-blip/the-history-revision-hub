@@ -733,6 +733,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.85',
   },
   {
+    unitId: 'medieval_lives_and_wars',
+    slug: 'ks3-medieval-lives-and-wars',
+    aliases: ['medieval-lives-and-wars', 'wars-of-the-roses-ks3'],
+    keyStage: 'Key Stage 3',
+    examBoard: 'UK National Curriculum Key Stage 3 History',
+    heading: 'Medieval Lives, Faith, Women & Divided Kingdoms (1100–1485)',
+    seoTitle:
+      'Medieval Lives & Wars (1100–1485) | KS3 Year 7 Faith, Women, Four Nations & Bosworth | HistoryStep',
+    metaDescription:
+      'Year 7 KS3 History closing Ofsted’s missing 15th century: parish calendars and church-ales, Eleanor of Aquitaine, Margery Kempe and Margaret Paston, Wales and Scotland (Cyfraith Hywel, Bannockburn, Arbroath, Glyndŵr), Agincourt and Joan of Arc, and Bosworth 1485 archaeology.',
+    priority: '0.85',
+  },
+  {
     unitId: 'medieval_world_connected',
     slug: 'medieval-world-connected-baghdad-silk-roads-crusades-mali-900-1500',
     aliases: ['ks3-medieval-world', 'mansa-musa-mali-silk-roads'],
