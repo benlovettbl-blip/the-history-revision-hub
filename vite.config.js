@@ -1557,7 +1557,6 @@ function selectivePublicCopyPlugin() {
           if (!keepPdfs && childRel === 'pdfs') continue;
           if (childRel === 'database.json') continue;
           if (childRel === 'pdfs/master_provenance_copyright_register.pdf') continue;
-          if (childRel === 'chess_tournament.html') continue;
           if (childRel === 'audit_gallery.html') continue;
           if (childRel === 'kt5_visual_audit_gallery.html') continue;
           if (childRel === 'visual_audit_gallery.html') continue;
@@ -1831,16 +1830,6 @@ export default defineConfig({
               name: 'arena-standoffs',
               test: /src[\\/]engine[\\/](arena_standoffs|workbook_timeline_data)/,
               priority: 65,
-            },
-            {
-              name: 'chess-play-data',
-              test: /src[\\/]chess_(?:play|data|bots_and_review)\.js/,
-              priority: 53,
-            },
-            {
-              name: 'chess-core',
-              test: /src[\\/]chess_zone\.js/,
-              priority: 50,
             },
             {
               name: 'era-atlases-labs',

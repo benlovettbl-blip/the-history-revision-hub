@@ -1130,8 +1130,6 @@ for (const route of SEO_UNIT_ROUTES) {
 }
 
 const UNLISTED_PATH_MAP = new Map([
-  ['chess', 'chess'],
-  ['chess-club', 'chess'],
   ['competitions', 'competitions'],
   ['awards', 'competitions'],
   ['young-historians', 'competitions'],
@@ -1142,7 +1140,7 @@ const UNLISTED_PATH_MAP = new Map([
 ]);
 
 /**
- * Resolves unlisted direct bookmark / QR pathnames (e.g. "/chess" or "/competitions")
+ * Resolves unlisted direct bookmark / QR pathnames (e.g. "/competitions")
  * to their SPA view name, keeping them off public navigation & search indexes.
  */
 export function resolveUnlistedPathname(pathname) {

@@ -92,7 +92,7 @@ function buildDefaultConfig(slug = 'default') {
       gamesHubEnabled: true,
       allowedGames: null,
       escapeRoomsEnabled: true,
-      chessClubEnabled: true,
+      chessClubEnabled: false,
       rankingsBannerEnabled: false,
       vivaEnabled: false,
       localHistoryPacks: [],
@@ -111,7 +111,7 @@ function buildDefaultConfig(slug = 'default') {
     gamesHubEnabled: true,
     allowedGames: null,
     escapeRoomsEnabled: true,
-    chessClubEnabled: true,
+    chessClubEnabled: false,
     rankingsBannerEnabled: false,
     vivaEnabled: false,
     localHistoryPacks: cleanSlug === 'default' ? ['solent_hampshire'] : [],
@@ -140,7 +140,7 @@ function sanitizeClientConfig(raw, slug) {
       ? raw.allowedGames.filter((g) => VALID_GAME_ID_SET.has(g))
       : null,
     escapeRoomsEnabled: raw.escapeRoomsEnabled !== false,
-    chessClubEnabled: raw.chessClubEnabled !== false,
+    chessClubEnabled: false,
     rankingsBannerEnabled: false,
     vivaEnabled: false,
     localHistoryPacks: Array.isArray(raw.localHistoryPacks)
@@ -391,10 +391,8 @@ export function isEscapeRoomsEnabledForSchool({ ignoreStaffOverride = false } = 
   return cfg ? cfg.escapeRoomsEnabled !== false : true;
 }
 
-export function isChessClubEnabledForSchool({ ignoreStaffOverride = false } = {}) {
-  if (!ignoreStaffOverride && isStaffShowAllOverride()) return true;
-  const cfg = getActiveSchoolConfig();
-  return cfg ? cfg.chessClubEnabled !== false : true;
+export function isChessClubEnabledForSchool() {
+  return false;
 }
 
 export function isVivaEnabledForSchool() {
@@ -512,7 +510,6 @@ export function applySchoolBrandingAndNavGuards() {
 
   const gamesOn = isGamesHubEnabledForSchool();
   const escapeOn = isEscapeRoomsEnabledForSchool();
-  const chessOn = isChessClubEnabledForSchool();
 
   const toggleEl = (id, show) => {
     const el = document.getElementById(id);
@@ -536,7 +533,6 @@ export function applySchoolBrandingAndNavGuards() {
   toggleEl('nav-global-research-labs', escapeOn);
   toggleEl('nav-unit-escape-rooms', escapeOn);
   toggleEl('nav-unit-research-labs', escapeOn);
-  toggleEl('nav-chess', chessOn);
 
   const navArcade = document.getElementById('nav-arcade');
   if (navArcade && !gamesOn) {
@@ -710,7 +706,7 @@ export async function saveSchoolConfig(slug, patch) {
       next.allowedGames = patch.allowedGames ? [...patch.allowedGames] : null;
     }
     if (typeof patch?.escapeRoomsEnabled === 'boolean') next.escapeRoomsEnabled = patch.escapeRoomsEnabled;
-    if (typeof patch?.chessClubEnabled === 'boolean') next.chessClubEnabled = patch.chessClubEnabled;
+    next.chessClubEnabled = false;
     if (Array.isArray(patch?.localHistoryPacks)) {
       next.localHistoryPacks = Array.from(
         new Set(

@@ -117,12 +117,6 @@ const STATIC_MAPPINGS = [
     dest: 'Ypres 1914-1918 Teacher Companion.pdf',
     category: 'Fieldwork',
   },
-  {
-    folder: path.join('03_Fieldwork_Trips_and_Enrichment', 'Chess_Club'),
-    src: 'chess_board_qr_stands.pdf',
-    dest: 'The History Portal Chess Board QR Table Stands.pdf',
-    category: 'Enrichment',
-  },
 
   // Primary Source Packs in KS3
   {

@@ -172,6 +172,8 @@ if (apiCfg && !apiCfg.includes('vivaEnabled: false')) {
 
 const retiredPaths = [
   'functions/api/chess_sync.js',
+  'src/chess_zone.js',
+  'public/chess_tournament.html',
   'functions/api/coach_feedback.js',
   'functions/api/viva_token.js',
   'functions/api/examiner_calibration_bank.js',

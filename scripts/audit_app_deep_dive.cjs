@@ -63,8 +63,7 @@ async function runDeepDiveAudit() {
     { name: 'profile', url: `${BASE_URL}/?view=profile` },
     { name: 'competitions', url: `${BASE_URL}/?view=competitions` },
     { name: 'timeline', url: `${BASE_URL}/?view=timeline&unit=edexcel_medicine` },
-    { name: 'masterpiece', url: `${BASE_URL}/?view=masterpiece` },
-    { name: 'chess', url: `${BASE_URL}/?view=chess` }
+    { name: 'masterpiece', url: `${BASE_URL}/?view=masterpiece` }
   ];
 
   const viewResults = [];

@@ -7,8 +7,8 @@
  * 1. Unauthenticated school_config mutations and forged `digest:` headers return 403.
  * 2. Staff verify_staff returns 200 for valid passkeys and never leaks raw digests.
  * 3. staff_auth.js & school_config.js never emit `digest:` headers or store passkeys in localStorage.
- * 4. Retired callsign, rankings, and online chess sync modules remain absent, and chess_zone.js
- *    has zero /api/chess_sync calls, zero `?role=teacher` bypass, and zero localStorage persistence.
+ * 4. Retired callsign, rankings, online chess sync, and chess club modules (chess_zone.js, chess_play.js)
+ *    remain absent from the repository.
  */
 
 import assert from 'node:assert/strict';
@@ -116,6 +116,9 @@ function runStaticSourceGuardrails() {
 
   const retiredFiles = [
     'functions/api/chess_sync.js',
+    'src/chess_zone.js',
+    'src/chess_play.js',
+    'public/chess_tournament.html',
     'src/engine/school_rankings.js',
     'src/data/historical_callsigns.js',
     'src/live_war_room.js',
@@ -142,21 +145,6 @@ function runStaticSourceGuardrails() {
     !/(`digest:\$\{|['"]digest:['"]\s*\+)/.test(schoolCfgClientSrc),
     'src/engine/school_config.js must NEVER emit `digest:` auth headers',
   );
-
-  // C. chess_zone.js: zero server sync, zero `?role=teacher` bypass, zero localStorage student persistence
-  const chessZoneSrc = read('src/chess_zone.js');
-  assert.ok(
-    !/params\.get\(\s*['"]role['"]\s*\)\s*===\s*['"]teacher['"]/.test(chessZoneSrc),
-    'src/chess_zone.js must NEVER grant teacher role via unauthenticated ?role=teacher URL param',
-  );
-  assert.ok(
-    !/\/api\/chess_sync/.test(chessZoneSrc),
-    'src/chess_zone.js must NEVER call /api/chess_sync',
-  );
-  assert.ok(
-    !chessZoneSrc.includes('localStorage'),
-    'src/chess_zone.js must NEVER persist chess club sessions or names to localStorage',
-  );
 }
 
 async function main() {
@@ -167,8 +155,7 @@ async function main() {
   console.log('====================================================');
   console.log('✅ school_config rejects unauthenticated requests, wrong passkeys, and forged digest: headers (403)');
   console.log('✅ rankingsBannerEnabled permanently locked false; verify_staff never exposes raw digest');
-  console.log('✅ Retired callsigns, school rankings, live rooms, and chess_sync confirmed absent');
-  console.log('✅ chess_zone.js verified 100% zero-server & zero-localStorage');
+  console.log('✅ Retired callsigns, school rankings, live rooms, chess_sync, chess_zone.js, and chess_play.js confirmed absent');
 }
 
 main().catch((err) => {

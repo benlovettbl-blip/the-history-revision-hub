@@ -1220,7 +1220,6 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
     // Hide Secondary/GCSE enrichment banners, sidebar items, non-Primary unit links, and exam-board footer in locked Primary portal mode
     [
       'nav-competitions',
-      'nav-chess',
       'app-global-footer',
       'sidebar-units-header',
       'sidebar-unit-links',
@@ -1260,7 +1259,6 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
     }
     [
       'nav-competitions',
-      'nav-chess',
       'app-global-footer',
       'sidebar-units-header',
       'sidebar-unit-links',

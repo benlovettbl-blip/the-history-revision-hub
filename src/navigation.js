@@ -30,7 +30,6 @@ import {
   isUnitAllowedForSchool,
   isGamesHubEnabledForSchool,
   isEscapeRoomsEnabledForSchool,
-  isChessClubEnabledForSchool,
   applySchoolBrandingAndNavGuards,
 } from './engine/school_config.js';
 import { getCanonicalUnitTitle, getSidebarUnitTitle, UNIT_TITLE_REGISTRY } from './data/unit_titles.js';
@@ -239,7 +238,6 @@ export function syncKs2PortalState(unitId = null, unitData = null, viewName = nu
     activeView === 'curriculum' ||
     activeView === 'department-portal' ||
     activeView === 'competitions' ||
-    activeView === 'chess' ||
     activeView === 'library' ||
     activeView === 'masterpiece' ||
     activeView === 'research-labs' ||
@@ -1281,7 +1279,6 @@ export function updateBreadcrumbs(customTrail = null) {
     else if (viewName === 'homework-studio') currentSectionLabel = 'Homework Studio & Diary';
     else if (viewName === 'cover-studio') currentSectionLabel = 'Cover Studio';
     else if (viewName === 'competitions') currentSectionLabel = 'Competitions & Awards';
-    else if (viewName === 'chess') currentSectionLabel = 'Chess Club';
     else if (viewName === 'decisions') currentSectionLabel = 'Decisions Game';
     else if (viewName === 'taboo') currentSectionLabel = 'Taboo Recall';
     else if (viewName === 'individuals') {
@@ -1765,7 +1762,6 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       'homework-studio',
       'cover-studio',
       'competitions',
-      'chess',
       'masterpiece',
       'gallery',
       'step-into',
@@ -1819,7 +1815,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   ) {
     viewName = 'dashboard';
     param = null;
-  } else if (viewName === 'chess' && !isChessClubEnabledForSchool()) {
+  } else if (viewName === 'chess') {
     viewName = 'dashboard';
     param = null;
   }
@@ -1929,7 +1925,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         m.style.display = 'none';
       }
     });
-    // Keep the initial loading curtain up while an async view (e.g. Chess Club) replaces the SEO shell;
+    // Keep the initial loading curtain up while an async view (e.g. Department Portal) replaces the SEO shell;
     // main.js lifts #page-curtain on the next paint frame right after await switchView() finishes.
     if (!document.querySelector('#main-content .seo-prerender-directory')) {
       document.getElementById('page-curtain')?.classList.add('hidden');
@@ -2340,7 +2336,6 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     viewName === 'homework-studio' ||
     viewName === 'cover-studio' ||
     viewName === 'competitions' ||
-    viewName === 'chess' ||
     viewName === 'masterpiece' ||
     viewName === 'gallery' ||
     viewName === 'library' ||
@@ -2391,7 +2386,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
 
     const isKs2NavMode = isKs2PortalSession() || hasOnlyKs2PinnedUnits();
     const hideRestrictedGlobalForKs2 = !isStaffModeActive() && isKs2NavMode;
-    ['nav-global-research-labs', 'nav-chess', 'nav-schools'].forEach((navId) => {
+    ['nav-global-research-labs', 'nav-schools'].forEach((navId) => {
       const navEl = document.getElementById(navId);
       if (!navEl) return;
       if (hideRestrictedGlobalForKs2) {
@@ -2456,8 +2451,6 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
                 ? 'nav-global-museum'
                 : viewName === 'competitions'
                 ? 'nav-competitions'
-                : viewName === 'chess'
-                  ? 'nav-global-games-hub'
                   : 'nav-dashboard';
 
     const activeGlobalEl = document.getElementById(activeGlobalId);
@@ -2672,9 +2665,6 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   } else if (viewName === 'competitions') {
     const { renderCompetitionsView } = await import('./competitions_zone.js');
     renderCompetitionsView();
-  } else if (viewName === 'chess') {
-    const { renderChessHubView } = await import('./chess_zone.js');
-    renderChessHubView();
   } else if (viewName === 'museum') {
     const cleanMuseumUnit =
       typeof param === 'string'

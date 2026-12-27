@@ -1,7 +1,7 @@
 /**
  * Staff "School Controls" Modal
  * Allows each school's Staff Key (or the Platform Owner) to toggle visible courses,
- * enable/disable the Games Hub, individual games, Escape Rooms, Chess Club,
+ * enable/disable the Games Hub, individual games, Escape Rooms,
  * Term Challenge banner, and Pupil Access Code.
  */
 
@@ -337,10 +337,6 @@ export async function openSchoolControlsModal() {
             <label style="display:flex;align-items:center;gap:9px;padding:9px 11px;border:1.5px solid #cbd5e1;border-radius:9px;cursor:pointer;font-size:0.84rem;font-weight:700;background:#f8fafc;">
               <input type="checkbox" id="hh-sc-escape-rooms" ${cfg.escapeRoomsEnabled !== false ? 'checked' : ''} style="width:17px;height:17px;accent-color:#2563eb;" />
               <span>🔐 History Escape Rooms</span>
-            </label>
-            <label style="display:flex;align-items:center;gap:9px;padding:9px 11px;border:1.5px solid #cbd5e1;border-radius:9px;cursor:pointer;font-size:0.84rem;font-weight:700;background:#f8fafc;">
-              <input type="checkbox" id="hh-sc-chess-club" ${cfg.chessClubEnabled !== false ? 'checked' : ''} style="width:17px;height:17px;accent-color:#2563eb;" />
-              <span>♟️ Chess Club</span>
             </label>
           </div>
 
@@ -693,7 +689,6 @@ export async function openSchoolControlsModal() {
         gamesHubEnabled: Boolean(overlay.querySelector('#hh-sc-games-hub')?.checked),
         allowedGames,
         escapeRoomsEnabled: Boolean(overlay.querySelector('#hh-sc-escape-rooms')?.checked),
-        chessClubEnabled: Boolean(overlay.querySelector('#hh-sc-chess-club')?.checked),
         localHistoryPacks,
         requireAccessCode: Boolean(overlay.querySelector('#hh-sc-require-code')?.checked),
       };

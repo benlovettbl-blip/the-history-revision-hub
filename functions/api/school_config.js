@@ -228,7 +228,7 @@ function buildDefaultConfig(slug) {
       gamesHubEnabled: true,
       allowedGames: null,
       escapeRoomsEnabled: true,
-      chessClubEnabled: true,
+      chessClubEnabled: false,
       rankingsBannerEnabled: false,
       vivaEnabled: false,
       localHistoryPacks: [],
@@ -247,7 +247,7 @@ function buildDefaultConfig(slug) {
     gamesHubEnabled: true,
     allowedGames: null,
     escapeRoomsEnabled: true,
-    chessClubEnabled: true,
+    chessClubEnabled: false,
     rankingsBannerEnabled: false,
     vivaEnabled: false,
     // Main site ('default') enables Solent & South Hampshire until switched off in School Controls;
@@ -275,7 +275,7 @@ function normalizeRecord(raw, slug) {
       ? raw.allowedGames.filter((id) => VALID_ARCADE_GAME_IDS.has(id))
       : null,
     escapeRoomsEnabled: raw.escapeRoomsEnabled !== false,
-    chessClubEnabled: raw.chessClubEnabled !== false,
+    chessClubEnabled: false,
     rankingsBannerEnabled: false,
     vivaEnabled: false,
     localHistoryPacks: Array.isArray(raw.localHistoryPacks)
@@ -307,7 +307,7 @@ export function toPublicConfig(record) {
     gamesHubEnabled: record.gamesHubEnabled !== false,
     allowedGames: Array.isArray(record.allowedGames) ? [...record.allowedGames] : null,
     escapeRoomsEnabled: record.escapeRoomsEnabled !== false,
-    chessClubEnabled: record.chessClubEnabled !== false,
+    chessClubEnabled: false,
     rankingsBannerEnabled: false,
     vivaEnabled: false,
     localHistoryPacks: Array.isArray(record.localHistoryPacks)
@@ -424,9 +424,7 @@ async function applyConfigPatch(kv, currentRecord, patch, role) {
   if (typeof patch.escapeRoomsEnabled === 'boolean') {
     next.escapeRoomsEnabled = patch.escapeRoomsEnabled;
   }
-  if (typeof patch.chessClubEnabled === 'boolean') {
-    next.chessClubEnabled = patch.chessClubEnabled;
-  }
+  next.chessClubEnabled = false;
   next.rankingsBannerEnabled = false;
   next.vivaEnabled = false;
   if (Array.isArray(patch.localHistoryPacks)) {
@@ -654,8 +652,7 @@ export async function handleSchoolConfigRequest(request, env) {
         allowedGames: body?.allowedGames !== undefined ? body.allowedGames : null,
         escapeRoomsEnabled:
           body?.escapeRoomsEnabled !== undefined ? Boolean(body.escapeRoomsEnabled) : true,
-        chessClubEnabled:
-          body?.chessClubEnabled !== undefined ? Boolean(body.chessClubEnabled) : true,
+        chessClubEnabled: false,
         rankingsBannerEnabled: false,
         localHistoryPacks: Array.isArray(body?.localHistoryPacks) ? body.localHistoryPacks : [],
         ...(body?.staffKey ? { newStaffKey: body.staffKey } : {}),

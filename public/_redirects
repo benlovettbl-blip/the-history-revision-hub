@@ -74,10 +74,10 @@
 /pdfs/med_mastery_pack_FULL.pdf                                                     https://media.historystep.co.uk/pdfs/edexcel_medicine_mastery_pack_FULL.pdf 301
 /pdfs/*                                                                               https://media.historystep.co.uk/pdfs/:splat 301
 
-# Unlisted Club & Co-Curricular Vanity Routes (Direct Bookmark / QR Access)
-/chess                          /?view=chess                   200
-/chess/                         /?view=chess                   200
-/chess-club                     /?view=chess                   200
+# Legacy retired routes — redirect old bookmarks/QR codes to homepage
+/chess                          /                              301
+/chess/                         /                              301
+/chess-club                     /                              301
 /competitions                   /?view=competitions            200
 /competitions/                  /?view=competitions            200
 /awards                         /?view=competitions            200

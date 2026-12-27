@@ -305,12 +305,6 @@
           var unitParam = (params.get('unit') || '').toLowerCase();
           var viewParam = (params.get('view') || '').toLowerCase();
           var pathLower = (window.location.pathname || '').toLowerCase().replace(/\/+$/, '');
-          if (viewParam === 'chess' || pathLower === '/chess' || pathLower === '/chess-club') {
-            var curtainIcon = document.querySelector('#page-curtain .curtain-logo');
-            var curtainText = document.querySelector('#page-curtain .curtain-text');
-            if (curtainIcon) curtainIcon.className = 'fa-solid fa-chess-knight curtain-logo';
-            if (curtainText) curtainText.textContent = 'Loading Chess Club...';
-          }
           if (viewParam !== 'dashboard' && unitParam.indexOf('ks2_') === 0) {
             document.body.classList.add('ks2-mode-active');
           }

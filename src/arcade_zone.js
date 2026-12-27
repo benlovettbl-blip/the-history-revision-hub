@@ -28,7 +28,6 @@ import {
   isGamesHubEnabledForSchool,
   isArcadeGameAllowedForSchool,
   isEscapeRoomsEnabledForSchool,
-  isChessClubEnabledForSchool,
 } from './engine/school_config.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { isKs1ActiveContext, isKs1UnitId } from './utils/ks1_mode.js';
@@ -1297,20 +1296,6 @@ export async function renderArcadeView(options = {}) {
         })
         .join('');
 
-    const chessClubSectionHtml =
-      !isKs2Context && isChessClubEnabledForSchool()
-        ? `
-        <aside aria-label="Extra-Curricular Strategy Corner" style="margin-top: 22px; padding: 10px 14px; border: 1px solid #e2e8f0; border-radius: 10px; background: #f8fafc; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
-          <span style="font-size: 0.82rem; color: #64748b; font-weight: 600;">
-            <i class="fa-solid fa-chess-knight" aria-hidden="true" style="margin-right: 6px;"></i>Extra-Curricular &middot; Solo Chess &amp; Physical Club Room
-          </span>
-          <button type="button" class="gh-chess-club-launch" style="padding: 5px 12px; border: 1px solid #cbd5e1; border-radius: 7px; background: #ffffff; color: #334155; font-size: 0.78rem; font-weight: 700; cursor: pointer;">
-            Open Chess
-          </button>
-        </aside>
-      `
-        : '';
-
     const hasAnyCoreOrSiege = Boolean(lexiconFlagshipHtml || siegeFlagshipHtml || coreGames.length > 0);
     viewport.innerHTML = `
       ${
@@ -1338,18 +1323,10 @@ export async function renderArcadeView(options = {}) {
             ? `<div class="gh-empty-notice">All individual Games Hub activities are currently paused for your school.</div>`
             : ''
       }
-      ${chessClubSectionHtml}
     `;
 
     viewport.querySelectorAll('.gh-card-launch').forEach((btn) => {
       btn.addEventListener('click', () => {
-        if (btn.classList.contains('gh-chess-club-launch')) {
-          arcadeAudio.move();
-          if (typeof window.switchView === 'function') {
-            window.switchView('chess');
-          }
-          return;
-        }
         currentGameId = btn.dataset.launch;
         arcadeAudio.move();
         syncArcadeUrl();

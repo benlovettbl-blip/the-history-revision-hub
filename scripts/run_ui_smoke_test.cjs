@@ -110,13 +110,13 @@ function startServer() {
     await new Promise((r) => setTimeout(r, 1500));
     console.log('✓ Department portal loaded dynamically.');
 
-    // 4. Switch to Chess Hub (Lazy loaded)
-    console.log('\n[4/5] Testing Navigation to Chess Hub (Lazy Route)...');
+    // 4. Switch to Games Hub
+    console.log('\n[4/5] Testing Navigation to Games Hub...');
     await page.evaluate(async () => {
-      if (window.switchView) await window.switchView('chess');
+      if (window.switchView) await window.switchView('arcade');
     });
     await new Promise((r) => setTimeout(r, 1500));
-    console.log('✓ Chess hub loaded dynamically.');
+    console.log('✓ Games Hub loaded without errors.');
 
     // 5. Switch back to Dashboard
     console.log('\n[5/5] Testing Navigation back to Dashboard...');
