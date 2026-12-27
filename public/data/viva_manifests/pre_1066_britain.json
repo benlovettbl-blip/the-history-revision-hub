@@ -171,15 +171,15 @@
         },
         {
           "letter": "D",
-          "title": "Source D (Gold Coin): King Offa’s Imitation Gold Dinar (c. AD 774)",
-          "provenance": "British Museum, London • c. AD 774 (weight 4.28g gold)",
-          "summary": "Struck in Mercia under King Offa (AD 757–796), this gold coin closely copies a dinar minted in Baghdad in AD 773 to 774 by Abbasid Caliph al-Mansur. The engraver kept the Arabic lines around the edge, adding “OFFA REX” upside down across the middle."
+          "title": "Source D (Inscribed Cross-Shaft): The Pillar of Eliseg, Powys (Early 9th Century)",
+          "provenance": "Near Valle Crucis Abbey, Llangollen, Wales • Erected early 9th century",
+          "summary": "Raised near Llangollen in Wales by King Cyngen of Powys, this tall carved stone shaft remembers his great-grandfather Eliseg, who pushed back Mercian power. Its weathered Latin words once traced Welsh royal roots back past Rome to early British leaders."
         },
         {
           "letter": "E",
-          "title": "Source E (Inscribed Cross-Shaft): The Pillar of Eliseg, Powys (Early 9th Century)",
-          "provenance": "Near Valle Crucis Abbey, Llangollen, Wales • Erected early 9th century",
-          "summary": "Raised near Llangollen in Wales by King Cyngen of Powys, this tall carved stone shaft remembers his great-grandfather Eliseg, who pushed back Mercian power. Its weathered Latin words once traced Welsh royal roots back past Rome to early British leaders."
+          "title": "Source E (Gold Coin): King Offa’s Imitation Gold Dinar (c. AD 774)",
+          "provenance": "British Museum, London • c. AD 774 (weight 4.28g gold)",
+          "summary": "Struck in Mercia under King Offa (AD 757–796), this gold coin closely copies a dinar minted in Baghdad in AD 773 to 774 by Abbasid Caliph al-Mansur. The engraver kept the Arabic lines around the edge, adding “OFFA REX” upside down across the middle."
         }
       ],
       "vocab": [
@@ -265,21 +265,21 @@
         },
         {
           "letter": "C",
-          "title": "Source C (Tax & Wall List): The Burghal Hidage (Early 10th Century)",
-          "provenance": "Adapted from the Burghal Hidage (early 10th-century administrative survey)",
-          "summary": "“For the defence and keeping of a wall, one man shall go from every hide of land, and four men to every pole of wall. To Wareham belong 1,600 hides; to Winchester belong 2,400 hides.”"
-        },
-        {
-          "letter": "D",
-          "title": "Source D (Rival Chronicles): The Mercian Register on Æthelflæd (AD 913–918)",
+          "title": "Source C (Rival Chronicles): The Mercian Register on Æthelflæd (AD 913–918)",
           "provenance": "Adapted from Anglo-Saxon Chronicle MSS B & C (Mercian Register)",
           "summary": "“913: By God’s help, Æthelflæd, Lady of the Mercians, went with all the Mercians to Tamworth and built the fortress there, and before August that at Stafford. 918: In the early part of this year, the people of Leicester submitted peacefully to her.”"
         },
         {
-          "letter": "E",
-          "title": "Source E (Charter & Rival Reports): Æthelstan’s 931 Charter & Brunanburh (937)",
+          "letter": "D",
+          "title": "Source D (Charter & Rival Reports): Æthelstan’s 931 Charter & Brunanburh (937)",
           "provenance": "Charter S416 (931, Public Domain photo) • ASC Brunanburh poem & Annals of Ulster (937)",
           "summary": "Royal Charter S416 (AD 931) names Æthelstan “King of the English” alongside witnessing Welsh princes and earls. Six years later, an English praise poem celebrated his victory at Brunanburh: “Never yet in this island was a greater slaughter.” Yet Ireland’s…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Tax & Wall List): The Burghal Hidage (Early 10th Century)",
+          "provenance": "Adapted from the Burghal Hidage (early 10th-century administrative survey)",
+          "summary": "“For the defence and keeping of a wall, one man shall go from every hide of land, and four men to every pole of wall. To Wareham belong 1,600 hides; to Winchester belong 2,400 hides.”"
         }
       ],
       "vocab": [
@@ -329,7 +329,7 @@
           "step": 2,
           "title": "AD 991–1016: Danegeld and Wulfstan’s Fear",
           "question": "Why did Archbishop Wulfstan write his grim 1014 sermon?",
-          "digest": "Renewed Viking fleets shattered decades of calm. Under weak leadership, England paid huge silver ransoms called Danegeld to buy short truces that never lasted. In AD 1014, Archbishop Wulfstan warned listeners: “This…"
+          "digest": "Renewed Viking fleets shattered decades of calm. Under weak leadership, England paid huge silver ransoms called Danegeld to buy short truces that never lasted. In AD 1014, Archbishop Wulfstan preached that nothing had…"
         },
         {
           "step": 3,
@@ -423,7 +423,7 @@
           "step": 1,
           "title": "c. 1002–1065: Shires, Silver, and Stone Wealth",
           "question": "How did kings control money and orders across each shire?",
-          "digest": "England glittered with organised wealth. Farming villages fed busy markets, stone churches like Earl’s Barton rose across parishes, and roughly seventy towns hosted a licensed silver mint . Every few years, kings…"
+          "digest": "England glittered with organised wealth. Farming villages fed busy markets, stone churches like Earls Barton rose across parishes, and roughly seventy towns hosted a licensed silver mint . Every few years, kings…"
         },
         {
           "step": 2,
@@ -471,15 +471,15 @@
         },
         {
           "letter": "D",
-          "title": "Source D (Manuscript Art): Ploughing Scene, Cotton Tiberius Calendar (c. AD 1050)",
-          "provenance": "British Library, Cotton MS Tiberius B.v • c. AD 1050 (Public Domain)",
-          "summary": "From an Anglo-Saxon calendar drawn around AD 1050, three farm workers drive four oxen pulling a wheeled wooden plough across dark English soil. Behind all royal writs and gold crowns stood millions of working hours growing grain, wool, and food."
+          "title": "Source D (Queen’s Book): Life of King Edward (Vita Ædwardi, c. AD 1065–1067)",
+          "provenance": "Adapted summary of Vita Ædwardi Regis (commissioned by Queen Edith, c. 1065–67)",
+          "summary": "Paid for by Edward’s wife, Queen Edith, this biography praises Edward as a gentle saintly king and Earl Godwin’s sons as loyal shields of England — yet warns darkly of sorrow looming as Edward lay dying with no child to wear the crown."
         },
         {
           "letter": "E",
-          "title": "Source E (Queen’s Book): Life of King Edward (Vita Ædwardi, c. AD 1065–1067)",
-          "provenance": "Adapted summary of Vita Ædwardi Regis (commissioned by Queen Edith, c. 1065–67)",
-          "summary": "Paid for by Edward’s wife, Queen Edith, this biography praises Edward as a gentle saintly king and Earl Godwin’s sons as loyal shields of England — yet warns darkly of sorrow looming as Edward lay dying with no child to wear the crown."
+          "title": "Source E (Manuscript Art): Ploughing Scene, Cotton Tiberius Calendar (c. AD 1050)",
+          "provenance": "British Library, Cotton MS Tiberius B.v • c. AD 1050 (Public Domain)",
+          "summary": "From an Anglo-Saxon calendar drawn around AD 1050, three farm workers drive four oxen pulling a wheeled wooden plough across dark English soil. Behind all royal writs and gold crowns stood millions of working hours growing grain, wool, and food."
         }
       ],
       "vocab": [
