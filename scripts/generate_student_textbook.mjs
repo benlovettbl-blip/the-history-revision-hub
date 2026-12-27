@@ -1802,7 +1802,7 @@ async function renderSynopticPages() {
   return [p70, p71];
 }
 
-function renderProvenanceAndHubAndBackCover(hubQr, schoolsQr) {
+function renderProvenanceAndHubAndBackCover(hubQr, schoolsQr, lookInsideUris) {
   const c78 = runningChrome(78, '<b>Answers &amp; Provenance</b>', 'Atlas Answers &amp; Credits');
   const allAssets = [...USED_ASSETS.values()];
   const half = Math.ceil(allAssets.length / 2);
@@ -1875,43 +1875,71 @@ function renderProvenanceAndHubAndBackCover(hubQr, schoolsQr) {
 
   const p80 = `
   <section class="page verso back-cover-page" data-page="80" data-kind="back-cover">
-    <div class="bc-top-rule"></div>
-    <div class="bc-body">
+    <div class="bc-top-band">
       <div class="bc-brand">HISTORY<span>STEP</span></div>
-      <div class="bc-eyebrow">Standard Editorial Colour &middot; Student Textbook</div>
-      <h2 class="bc-title">${esc(CFG.title)}<br><span>${esc(CFG.years)}</span></h2>
-      <p class="bc-lead">A calm, trade-standard GCSE textbook built on an unboxed editorial grid. Every stage, Q1&ndash;Q5 check, primary source question, and Grade 8&ndash;9 model answer mirrors the HistoryStep website word-for-word.</p>
-      <div class="bc-kts">
-        <div class="bc-kt"><strong>Key Topic 1</strong><span>Queen, Government &amp; Religion, 1558&ndash;69</span></div>
-        <div class="bc-kt"><strong>Key Topic 2</strong><span>Challenges at Home &amp; Abroad, 1569&ndash;88</span></div>
-        <div class="bc-kt"><strong>Key Topic 3</strong><span>Society &amp; Age of Exploration,<br>1558&ndash;88</span></div>
-      </div>
-      <div class="bc-bullets">
-        <div>&#10003; 12 enquiry chapters synced 1-to-1 with Q1&ndash;Q5 &amp; Studio Audio</div>
-        <div>&#10003; 60s Cinema Quick Stories, Guided Source Tours &amp; 5-Ring Mind Maps</div>
-        <div>&#10003; Open Visual Concept Breakdowns across 7 analytical diagrams</div>
-        <div>&#10003; Curated Primary Sources (Source Q1 &amp; Q2) + digital archive QRs</div>
-        <div>&#10003; 3 engraved Real-DEM Atlas spreads &amp; 15-date Timeline Highway</div>
-        <div>&#10003; Paper 2B Workshops, Who&rsquo;s Who, Glossary &amp; 6-page Answer Key</div>
-      </div>
-      <div class="bc-complete-set">
-        <div class="bcs-kicker">Complete the Set</div>
-        <div class="bcs-grid">
-          <div><strong>1-Min Blurt Revision Book</strong><span>92p A4 KDP paperback + 2 unseen mocks</span></div>
-          <div><strong>Pupil Workbooks</strong><span>Synced classroom writing booklets</span></div>
-          <div><strong>Whole-Department Orders</strong><span>historystep.co.uk/schools</span></div>
+      <div class="bc-pill">For Edexcel GCSE (9&ndash;1) &middot; Paper 2B</div>
+    </div>
+    <div class="bc-inner">
+      <div class="bc-zone-1">
+        <div class="bc-eyebrow">GCSE History Student Textbook &middot; 2025/26+ Exams</div>
+        <h2 class="bc-hook">Clear stories. Sharp exam craft.<br><span>Complete answers included.</span></h2>
+        <p class="bc-sub">All 12 Edexcel Paper 2B (1HI0/B4) topics in one calm, full-colour 80-page textbook &mdash; built for lessons, home study, and top-band essays.</p>
+        <div class="bc-kt-pills">
+          <div class="bc-kp bc-kp-1"><b>KT 1 &middot; 1558&ndash;69</b><span>Queen, Government &amp; Religion</span></div>
+          <div class="bc-kp bc-kp-2"><b>KT 2 &middot; 1569&ndash;88</b><span>Plots, Spain &amp; the Armada</span></div>
+          <div class="bc-kp bc-kp-3"><b>KT 3 &middot; 1558&ndash;88</b><span>Society &amp; Age of Exploration</span></div>
         </div>
       </div>
-      <div class="bc-meta-strip">
-        <div><strong>Specification</strong><span>Edexcel ${esc(CFG.specCode)} (Paper 2B)</span></div>
-        <div><strong>Window</strong><span>Strictly 1558&ndash;1588</span></div>
-        <div><strong>Edition</strong><span>80-Page Editorial Colour</span></div>
-        <div><strong>Rights</strong><span>100% PD / CC0 / Hub IP</span></div>
+
+      <div class="bc-zone-2">
+        <div class="bc-sec-lbl">Look Inside This Full-Colour Edition</div>
+        <div class="bc-peek-grid">
+          <figure class="bc-peek">
+            <img src="${lookInsideUris.chapter}" alt="Sample chapter page with Q1–Q5 checks" />
+            <figcaption><strong>Clear Story + Q1&ndash;Q5 Checks</strong><span>5 stages, key terms &amp; Why It Matters</span></figcaption>
+          </figure>
+          <figure class="bc-peek">
+            <img src="${lookInsideUris.atlas}" alt="Sample full-colour engraved Spanish Armada atlas" />
+            <figcaption><strong>3 Full-Colour Engraved Atlases</strong><span>Real-DEM maps with exam tips</span></figcaption>
+          </figure>
+          <figure class="bc-peek">
+            <img src="${lookInsideUris.workshop}" alt="Sample margin-annotated Exam Workshop page" />
+            <figcaption><strong>Annotated Grade 8&ndash;9 Models</strong><span>Margin notes + exercise-book tasks</span></figcaption>
+          </figure>
+        </div>
       </div>
-    </div>
-    <div class="bc-footer">
-      <div><strong>historystep.co.uk</strong> &middot; contact@historystep.co.uk</div>
-      <div class="bc-disc">Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History; not endorsed by or affiliated with Pearson Education Ltd or Edexcel. Cover plate: <em>Armada Portrait</em> (c. 1588), Woburn Abbey version, Public Domain.</div>
+
+      <div class="bc-zone-3">
+        <div class="bc-benefits">
+          <div class="bc-ben bc-ben-1">
+            <h3>Complete Answers Included</h3>
+            <p>Every Q1&ndash;Q5, Source Q1/Q2, Map question &amp; Fast Recall answered at the back, plus a 20-figure Who&rsquo;s Who &amp; 70-term Glossary.</p>
+          </div>
+          <div class="bc-ben bc-ben-2">
+            <h3>Free Studio Audio &amp; Digital Hub</h3>
+            <p>Zero apps or logins. Scan any chapter QR for British-voiced narration, 60s Cinema recaps, extra sources, 5-Ring Mind Maps &amp; quizzes.</p>
+          </div>
+          <div class="bc-ben bc-ben-3">
+            <h3>Built for 2025/26+ Edexcel Exams</h3>
+            <p>Updated split Q1(a)/(b) (2+2m), 12m &amp; 16m workshops, strictly inside 1558&ndash;1588 &mdash; zero 1601 Poor Law traps.</p>
+          </div>
+        </div>
+        <div class="bc-series-bar">
+          <strong>Also in this series:</strong> 1-Min Knowledge &amp; Blurt Revision Book (92p KDP) &middot; Synced Pupil Workbooks &middot; School Class Sets at <b>historystep.co.uk/schools</b>
+        </div>
+      </div>
+
+      <div class="bc-zone-4">
+        <div class="bc-qr-card">
+          <div class="bc-qr">${hubQr}</div>
+          <div>
+            <div class="bc-qr-kicker">Try It Free &middot; Zero Logins</div>
+            <strong>Scan to Hear Free Chapter Audio</strong>
+            <span>Point your phone camera here for British Studio narration, Cinema recaps, extra sources &amp; quizzes at <b>historystep.co.uk</b>.</span>
+          </div>
+        </div>
+        <p class="bc-disc">Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History, Option B4 (${esc(CFG.specCode)}); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. Cover: <em>Armada Portrait</em> (c. 1588), Public Domain. All 38 plates are verified Public Domain, CC0, or original HistoryStep Hub IP &mdash; zero AI artwork. Reusable classroom edition: pupils write in exercise books.</p>
+      </div>
     </div>
   </section>`;
 
@@ -1999,7 +2027,7 @@ function renderKdpEndpaperPage(hubQrSvg) {
   </section>`;
 }
 
-function buildKdpWrapCoverHtml({ coverUri, hubQrSvg, totalPages = 80 }) {
+function buildKdpWrapCoverHtml({ coverUri, hubQrSvg, lookInsideUris, totalPages = 80 }) {
   const TRIM_W_IN = 8.27;
   const TRIM_H_IN = 11.69;
   const BLEED_IN = 0.125;
@@ -2070,60 +2098,64 @@ html, body {
 .bk-pill { font-size: 8.2pt; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #F8E6BD; border: 0.35mm solid #C89B4D; padding: 1.5mm 3.5mm; }
 .bk-body {
   flex: 1; display: flex; flex-direction: column; justify-content: space-between;
-  padding: 9mm 14mm ${(bleedMm + 9).toFixed(3)}mm ${(bleedMm + 14).toFixed(3)}mm;
+  padding: 8mm 14mm ${(bleedMm + 9).toFixed(3)}mm ${(bleedMm + 14).toFixed(3)}mm;
 }
-.bk-eyebrow { font-size: 8.2pt; font-weight: 800; letter-spacing: 0.13em; text-transform: uppercase; color: var(--tudor); margin-bottom: 2.2mm; }
-.bk-title { font-family: 'Cinzel', serif; font-size: 27pt; font-weight: 900; line-height: 1.08; color: var(--navy); margin-bottom: 3.5mm; }
-.bk-title span { color: var(--gold); }
-.bk-lead { font-family: 'Lora', serif; font-size: 10.9pt; line-height: 1.52; color: #2B3647; margin-bottom: 6mm; }
-.bk-kts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-bottom: 6mm; }
-.bk-kt { border-top: 0.9mm solid var(--navy); padding-top: 2.6mm; }
-.bk-kt strong { display: block; font-size: 7.7pt; font-weight: 800; text-transform: uppercase; color: var(--tudor); margin-bottom: 1mm; letter-spacing: 0.04em; }
-.bk-kt span { font-family: 'Lora', serif; font-size: 9.6pt; font-weight: 700; color: var(--navy); line-height: 1.3; }
-.bk-sec-lbl { font-size: 7.8pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.09em; color: var(--navy); margin-bottom: 2.4mm; }
-.bk-bullets {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 6mm;
-  font-size: 8.6pt; line-height: 1.38; color: #1E293B;
-  padding: 4.5mm 0; border-top: 0.35mm solid #D6CEBE; border-bottom: 0.35mm solid #D6CEBE;
-  margin-bottom: 5.5mm;
+.bk-zone-1 { margin-bottom: 2.6mm; }
+.bk-zone-2 { margin-bottom: 1.5mm; }
+.bk-eyebrow { font-size: 7.7pt; font-weight: 800; letter-spacing: 0.13em; text-transform: uppercase; color: var(--tudor); margin-bottom: 1.8mm; }
+.bk-hook { font-family: 'Cinzel', serif; font-size: 21.5pt; font-weight: 900; line-height: 1.12; color: var(--navy); margin-bottom: 2.6mm; }
+.bk-hook span { color: var(--gold); }
+.bk-sub { font-family: 'Lora', serif; font-size: 9.8pt; line-height: 1.44; color: #2B3647; margin-bottom: 4.2mm; }
+.bk-kt-pills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3.4mm; }
+.bk-kp { background: #FFFFFF; border-top: 0.9mm solid var(--navy); border-bottom: 0.25mm solid #D6CEBE; padding: 2.4mm 3mm; }
+.bk-kp-2 { border-top-color: var(--tudor); }
+.bk-kp-3 { border-top-color: var(--gold); }
+.bk-kp b { display: block; font-size: 7.1pt; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: var(--tudor); margin-bottom: 0.6mm; }
+.bk-kp span { display: block; font-size: 7.8pt; font-weight: 700; color: var(--navy); line-height: 1.24; }
+.bk-sec-lbl { font-size: 7.6pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.11em; color: var(--tudor); margin-bottom: 2.4mm; }
+.bk-peek-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4.8mm; }
+.bk-peek { margin: 0; }
+.bk-peek img {
+  width: 100%; height: auto; display: block; background: #FFFFFF;
+  border: 0.3mm solid #C5BBA8; box-shadow: 0 2mm 4.5mm rgba(20,35,60,0.16);
 }
-.bk-set {
-  background: #FFFFFF; border-top: 0.8mm solid var(--gold); border-bottom: 0.3mm solid #D6CEBE;
-  padding: 3.8mm 4.5mm; margin-bottom: 5.5mm;
+.bk-peek figcaption { margin-top: 2mm; text-align: center; }
+.bk-peek figcaption strong { display: block; font-size: 7.9pt; font-weight: 800; color: var(--navy); line-height: 1.22; }
+.bk-peek figcaption span { display: block; font-size: 6.9pt; color: #526071; line-height: 1.24; margin-top: 0.4mm; }
+.bk-benefits { display: flex; flex-direction: column; gap: 2.6mm; margin-bottom: 3.4mm; }
+.bk-ben {
+  background: #FFFFFF; border-left: 1.4mm solid var(--navy); border-bottom: 0.25mm solid #D6CEBE;
+  padding: 2.7mm 4mm;
 }
-.bk-set-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
-.bk-set-grid strong { display: block; font-size: 8.1pt; color: var(--navy); margin-bottom: 0.6mm; }
-.bk-set-grid span { font-size: 7.4pt; line-height: 1.3; color: #475569; display: block; }
-.bk-meta-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin-bottom: 6mm; }
-.bk-meta-strip strong { display: block; font-size: 7.2pt; text-transform: uppercase; color: var(--tudor); margin-bottom: 0.6mm; }
-.bk-meta-strip span { font-size: 8.4pt; font-weight: 700; color: var(--navy); }
+.bk-ben-2 { border-left-color: var(--tudor); }
+.bk-ben-3 { border-left-color: var(--gold); }
+.bk-ben h3 { font-family: 'Cinzel', serif; font-size: 9.8pt; font-weight: 800; color: var(--navy); margin-bottom: 0.6mm; }
+.bk-ben p { font-size: 8.1pt; line-height: 1.34; color: #334155; }
+.bk-series-bar {
+  background: #EFEADF; border-top: 0.45mm solid var(--gold); border-bottom: 0.25mm solid #D6CEBE;
+  padding: 2.1mm 3.4mm; font-size: 7.25pt; line-height: 1.34; color: #2B3647; text-align: center;
+}
+.bk-series-bar strong, .bk-series-bar b { color: var(--navy); }
 .bk-bottom {
   display: flex; justify-content: space-between; align-items: flex-end; gap: 5mm;
-  margin-top: auto;
 }
-.bk-left-bot { flex: 1; display: flex; flex-direction: column; gap: 3.2mm; }
+.bk-left-bot { flex: 1; display: flex; flex-direction: column; gap: 2.4mm; }
 .bk-qr-card {
   display: flex; align-items: center; gap: 3.5mm;
-  background: #FFFFFF; border: 0.35mm solid #CFC5B2; border-left: 1.3mm solid var(--navy);
-  padding: 2.8mm 3.5mm;
+  background: #FFFFFF; border: 0.3mm solid #CFC5B2; border-left: 1.3mm solid var(--navy);
+  padding: 2.6mm 3.4mm;
 }
-.bk-qr { width: 20mm; height: 20mm; flex-shrink: 0; }
+.bk-qr { width: 19mm; height: 19mm; flex-shrink: 0; }
 .bk-qr svg { width: 100%; height: 100%; display: block; }
-.bk-qr-kicker { font-size: 6.7pt; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: var(--tudor); margin-bottom: 0.6mm; }
-.bk-qr-txt b { display: block; font-size: 8.4pt; color: var(--navy); margin-bottom: 0.6mm; }
-.bk-qr-txt span { font-size: 7.2pt; line-height: 1.3; color: #334155; display: block; }
-.bk-disclaim { font-size: 6.5pt; line-height: 1.35; color: #475569; }
+.bk-qr-kicker { font-size: 6.4pt; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tudor); margin-bottom: 0.5mm; }
+.bk-qr-txt b { display: block; font-size: 8.4pt; color: var(--navy); margin-bottom: 0.5mm; }
+.bk-qr-txt span { font-size: 7.0pt; line-height: 1.3; color: #334155; display: block; }
+.bk-disclaim { font-size: 6.2pt; line-height: 1.32; color: #475569; }
 .bk-barcode-col {
-  display: flex; flex-direction: column; align-items: flex-end; gap: 1.8mm;
+  display: flex; flex-direction: column; align-items: flex-end;
   flex-shrink: 0;
   margin-right: -6mm; /* right edge sits 8mm from spine fold (>= 6.35mm KDP min!) */
 }
-.bk-archive-stamp {
-  width: 56mm; background: #FFFFFF; border: 0.3mm solid var(--navy); border-left: 1mm solid var(--gold);
-  padding: 1.4mm 2.2mm;
-}
-.bk-as-ref { font-size: 5.9pt; font-weight: 800; letter-spacing: 0.07em; color: var(--navy); text-transform: uppercase; line-height: 1.2; }
-.bk-as-note { font-size: 5.7pt; font-weight: 700; color: #9E7630; line-height: 1.25; margin-top: 0.4mm; }
 .kdp-barcode-reserve { width: 56mm; height: 34mm; background: #FFFFFF; flex-shrink: 0; }
 
 /* ============ SPINE PANEL (UNLETTERED FOR 80p STANDARD COLOR) ============ */
@@ -2187,56 +2219,68 @@ html, body {
         <div class="bk-pill">For Edexcel GCSE (9&ndash;1) &middot; Paper 2B</div>
       </div>
       <div class="bk-body">
-        <div>
-          <div class="bk-eyebrow">Standard Editorial Colour &middot; 80-Page Student Textbook</div>
-          <h2 class="bk-title">${esc(CFG.title)}<br><span>${esc(CFG.years)}</span></h2>
-          <p class="bk-lead">A calm, trade-standard GCSE textbook built on an unboxed editorial grid. Every stage, Q1&ndash;Q5 check, primary source question, and Grade 8&ndash;9 model answer mirrors the HistoryStep website word-for-word &mdash; designed for reusable classroom sets and focused home study.</p>
-          <div class="bk-kts">
-            <div class="bk-kt"><strong>Key Topic 1</strong><span>Queen, Government &amp; Religion, 1558&ndash;69</span></div>
-            <div class="bk-kt"><strong>Key Topic 2</strong><span>Challenges at Home &amp; Abroad, 1569&ndash;88</span></div>
-            <div class="bk-kt"><strong>Key Topic 3</strong><span>Society &amp; Age of Exploration,<br>1558&ndash;88</span></div>
-          </div>
-          <div class="bk-sec-lbl">Inside This Complete Edition</div>
-          <div class="bk-bullets">
-            <div>&#10003; 12 enquiry chapters synced 1-to-1 with Q1&ndash;Q5 &amp; Studio Audio</div>
-            <div>&#10003; 60s Cinema Quick Stories, Source Tours &amp; 5-Ring Mind Maps</div>
-            <div>&#10003; 7 unboxed Visual Concept Breakdown diagram styles</div>
-            <div>&#10003; Curated Primary Sources (Source Q1 &amp; Q2) + digital archive QRs</div>
-            <div>&#10003; 3 engraved Real-DEM Atlas spreads &amp; 15-date Timeline</div>
-            <div>&#10003; Paper 2B Workshops, Who&rsquo;s Who, Glossary &amp; 6-page Key</div>
-          </div>
-          <div class="bk-set">
-            <div class="bk-sec-lbl" style="color:var(--tudor); margin-bottom:2mm;">Complete the HistoryStep Set</div>
-            <div class="bk-set-grid">
-              <div><strong>1-Min Blurt Book</strong><span>92p A4 KDP paperback + 2 unseen mocks</span></div>
-              <div><strong>Pupil Workbooks</strong><span>Synced classroom writing spreads</span></div>
-              <div><strong>For Schools</strong><span>Class sets at historystep.co.uk/schools</span></div>
-            </div>
-          </div>
-          <div class="bk-meta-strip">
-            <div><strong>Specification</strong><span>Edexcel ${esc(CFG.specCode)}</span></div>
-            <div><strong>Window</strong><span>Strictly 1558&ndash;1588</span></div>
-            <div><strong>Format</strong><span>80p Colour &middot; A4</span></div>
-            <div><strong>Rights</strong><span>100% PD / CC0 / Hub IP</span></div>
+        <div class="bk-zone-1">
+          <div class="bk-eyebrow">GCSE History Student Textbook &middot; 2025/26+ Exams</div>
+          <h2 class="bk-hook">Clear stories. Sharp exam craft.<br><span>Complete answers included.</span></h2>
+          <p class="bk-sub">All 12 Edexcel Paper 2B (1HI0/B4) topics in one calm, full-colour 80-page textbook &mdash; built for lessons, home study, and top-band essays.</p>
+          <div class="bk-kt-pills">
+            <div class="bk-kp"><b>KT 1 &middot; 1558&ndash;69</b><span>Queen, Government &amp; Religion</span></div>
+            <div class="bk-kp bk-kp-2"><b>KT 2 &middot; 1569&ndash;88</b><span>Plots, Spain &amp; the Armada</span></div>
+            <div class="bk-kp bk-kp-3"><b>KT 3 &middot; 1558&ndash;88</b><span>Society &amp; Age of Exploration</span></div>
           </div>
         </div>
+
+        <div class="bk-zone-2">
+          <div class="bk-sec-lbl">Look Inside This Full-Colour Edition</div>
+          <div class="bk-peek-grid">
+            <figure class="bk-peek">
+              <img src="${lookInsideUris.chapter}" alt="Sample chapter page with Q1–Q5 checks" />
+              <figcaption><strong>Clear Story + Q1&ndash;Q5 Checks</strong><span>5 stages, key terms &amp; Why It Matters</span></figcaption>
+            </figure>
+            <figure class="bk-peek">
+              <img src="${lookInsideUris.atlas}" alt="Sample full-colour engraved Spanish Armada atlas" />
+              <figcaption><strong>3 Full-Colour Engraved Atlases</strong><span>Real-DEM maps with exam tips</span></figcaption>
+            </figure>
+            <figure class="bk-peek">
+              <img src="${lookInsideUris.workshop}" alt="Sample margin-annotated Exam Workshop page" />
+              <figcaption><strong>Annotated Grade 8&ndash;9 Models</strong><span>Margin notes + exercise-book tasks</span></figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="bk-zone-3">
+          <div class="bk-benefits">
+            <div class="bk-ben">
+              <h3>Complete Answers Included</h3>
+              <p>Every Q1&ndash;Q5, Source Q1/Q2, Map question &amp; Fast Recall answered at the back, plus a 20-figure Who&rsquo;s Who &amp; 70-term Glossary.</p>
+            </div>
+            <div class="bk-ben bk-ben-2">
+              <h3>Free Studio Audio &amp; Digital Hub</h3>
+              <p>Zero apps or logins. Scan any chapter QR for British-voiced narration, 60s Cinema recaps, extra sources, 5-Ring Mind Maps &amp; quizzes.</p>
+            </div>
+            <div class="bk-ben bk-ben-3">
+              <h3>Built for 2025/26+ Edexcel Exams</h3>
+              <p>Updated split Q1(a)/(b) (2+2m), 12m &amp; 16m workshops, strictly inside 1558&ndash;1588 &mdash; zero 1601 Poor Law traps.</p>
+            </div>
+          </div>
+          <div class="bk-series-bar">
+            <strong>Also in this series:</strong> 1-Min Knowledge &amp; Blurt Revision Book (92p KDP) &middot; Synced Pupil Workbooks &middot; School Class Sets at <b>historystep.co.uk/schools</b>
+          </div>
+        </div>
+
         <div class="bk-bottom">
           <div class="bk-left-bot">
             <div class="bk-qr-card">
               <div class="bk-qr">${hubQrSvg}</div>
               <div class="bk-qr-txt">
                 <div class="bk-qr-kicker">Try It Free &middot; Zero Logins</div>
-                <b>Scan for Studio Audio &amp; Interactive Maps</b>
-                <span>Visit <strong>historystep.co.uk/?unit=${ARGS.unit}</strong> for audio narration, Cinema recaps, extra sources &amp; quizzes.</span>
+                <b>Scan to Hear Free Chapter Audio</b>
+                <span>British narration, Cinema recaps, extra sources &amp; quizzes at <strong>historystep.co.uk</strong>.</span>
               </div>
             </div>
-            <div class="bk-disclaim">Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History, Option B4 (${esc(CFG.specCode)}); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. Cover plate: <em>Elizabeth I, the Armada Portrait</em> (c. 1588), Woburn Abbey version, Public Domain. Printed on reusable classroom stock &mdash; pupils write in exercise books.</div>
+            <div class="bk-disclaim">Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History, Option B4 (${esc(CFG.specCode)}); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. Cover: <em>Armada Portrait</em> (c. 1588), Public Domain. All 38 plates verified PD, CC0, or Hub IP &mdash; zero AI artwork. Reusable classroom edition.</div>
           </div>
           <div class="bk-barcode-col">
-            <div class="bk-archive-stamp">
-              <div class="bk-as-ref">CATALOGUE REF: HS-TB-B4-1558</div>
-              <div class="bk-as-note">100% REAL MUSEUM ARCHIVES &middot; ZERO AI ARTWORK.</div>
-            </div>
             <div class="kdp-barcode-reserve" aria-label="KDP barcode reserve zone"></div>
           </div>
         </div>
@@ -2842,30 +2886,51 @@ body {
 .cover-footer-left b { color: #F8E6BD; font-size: 12.2px; letter-spacing: 0.06em; }
 .cover-footer-badge { font-family: 'Inter', sans-serif; font-size: 13.2px; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: #14233C; background: #F8E6BD; padding: 8px 17px; }
 
-.back-cover-page { background: var(--ivory); padding: 38px 54px 34px; justify-content: space-between; }
-.bc-top-rule { height: 6px; background: linear-gradient(90deg, var(--navy) 0%, var(--tudor) 58%, var(--gold) 100%); margin-bottom: 22px; }
-.bc-body { flex: 1; display: flex; flex-direction: column; justify-content: center; }
-.bc-brand { font-family: 'Cinzel', serif; font-size: 20px; font-weight: 900; letter-spacing: 0.14em; color: var(--navy); margin-bottom: 18px; }
-.bc-brand span { color: var(--tudor); }
-.bc-eyebrow { font-family: 'Inter', sans-serif; font-size: 10.8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.14em; color: var(--tudor); margin-bottom: 8px; }
-.bc-title { font-family: 'Cinzel', serif; font-size: 38px; font-weight: 900; color: var(--navy); line-height: 1.1; margin-bottom: 14px; }
-.bc-title span { color: var(--gold); }
-.bc-lead { font-family: 'Lora', serif; font-size: 15.0px; line-height: 1.54; color: #2B3647; max-width: 615px; margin-bottom: 22px; }
-.bc-kts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 20px; }
-.bc-kt { border-top: 3px solid var(--navy); padding: 10px 0 0; }
-.bc-kt strong { display: block; font-family: 'Inter', sans-serif; font-size: 10.4px; font-weight: 800; text-transform: uppercase; color: var(--tudor); margin-bottom: 4px; }
-.bc-kt span { font-family: 'Lora', serif; font-size: 13.1px; font-weight: 700; color: var(--navy); line-height: 1.32; }
-.bc-bullets { display: grid; grid-template-columns: 1fr 1fr; gap: 9px 24px; font-family: 'Inter', sans-serif; font-size: 11.2px; line-height: 1.42; color: #1E293B; padding: 15px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin-bottom: 20px; }
-.bc-complete-set { background: #FFFFFF; border-top: 2.5px solid var(--gold); border-bottom: 0.75px solid var(--rule); padding: 13px 16px; margin-bottom: 20px; }
-.bcs-kicker { font-family: 'Inter', sans-serif; font-size: 9.8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; color: var(--tudor); margin-bottom: 7px; }
-.bcs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; font-family: 'Inter', sans-serif; }
-.bcs-grid strong { display: block; font-size: 11.2px; color: var(--navy); margin-bottom: 2px; }
-.bcs-grid span { font-size: 10.2px; color: var(--muted); line-height: 1.32; }
-.bc-meta-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-.bc-meta-strip strong { display: block; font-family: 'Inter', sans-serif; font-size: 9.8px; text-transform: uppercase; color: var(--tudor); margin-bottom: 2px; }
-.bc-meta-strip span { font-family: 'Inter', sans-serif; font-size: 11.1px; font-weight: 700; color: var(--navy); }
-.bc-footer { border-top: 2px solid var(--navy); padding-top: 13px; display: flex; justify-content: space-between; align-items: flex-end; gap: 22px; font-family: 'Inter', sans-serif; font-size: 10.6px; color: var(--navy); }
-.bc-disc { font-size: 9.6px; line-height: 1.4; color: var(--muted); max-width: 440px; text-align: right; }
+.back-cover-page { background: var(--ivory); padding: 0; justify-content: flex-start; }
+.bc-top-band {
+  background: var(--navy); color: #FFFFFF; height: 79px; padding: 0 52px;
+  display: flex; align-items: center; justify-content: space-between;
+  border-bottom: 5.5px solid var(--gold); flex: 0 0 auto;
+}
+.bc-brand { font-family: 'Cinzel', serif; font-size: 21px; font-weight: 900; letter-spacing: 0.14em; color: #FFFFFF; }
+.bc-brand span { color: #E2BE78; }
+.bc-pill { font-family: 'Inter', sans-serif; font-size: 10.6px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #F8E6BD; border: 1.2px solid #C89B4D; padding: 5px 13px; }
+.bc-inner { flex: 1; padding: 24px 52px 26px; display: flex; flex-direction: column; justify-content: space-between; }
+.bc-zone-1 { margin-bottom: 12px; }
+.bc-zone-2 { margin-bottom: 8px; }
+.bc-eyebrow { font-family: 'Inter', sans-serif; font-size: 10.4px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.13em; color: var(--tudor); margin-bottom: 7px; }
+.bc-hook { font-family: 'Cinzel', serif; font-size: 28.5px; font-weight: 900; color: var(--navy); line-height: 1.13; margin-bottom: 10px; }
+.bc-hook span { color: var(--gold); }
+.bc-sub { font-family: 'Lora', serif; font-size: 13.4px; line-height: 1.44; color: #2B3647; max-width: 660px; margin-bottom: 12px; }
+.bc-kt-pills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
+.bc-kp { background: #FFFFFF; border-top: 3.5px solid var(--navy); border-bottom: 1px solid var(--rule); padding: 9px 11px; }
+.bc-kp-2 { border-top-color: var(--tudor); }
+.bc-kp-3 { border-top-color: var(--gold); }
+.bc-kp b { display: block; font-family: 'Inter', sans-serif; font-size: 9.6px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--tudor); margin-bottom: 2px; }
+.bc-kp span { display: block; font-family: 'Inter', sans-serif; font-size: 10.6px; font-weight: 700; color: var(--navy); line-height: 1.26; }
+.bc-sec-lbl { font-family: 'Inter', sans-serif; font-size: 10.2px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.11em; color: var(--tudor); margin-bottom: 9px; }
+.bc-peek-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.bc-peek { margin: 0; }
+.bc-peek img { width: 100%; height: auto; display: block; background: #FFFFFF; border: 1px solid #C5BBA8; box-shadow: 0 7px 18px rgba(20,35,60,0.16); }
+.bc-peek figcaption { margin-top: 8px; text-align: center; font-family: 'Inter', sans-serif; }
+.bc-peek figcaption strong { display: block; font-size: 10.8px; font-weight: 800; color: var(--navy); line-height: 1.24; }
+.bc-peek figcaption span { display: block; font-size: 9.5px; color: var(--muted); line-height: 1.26; margin-top: 1px; }
+.bc-benefits { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }
+.bc-ben { background: #FFFFFF; border-left: 5px solid var(--navy); border-bottom: 1px solid var(--rule); padding: 8px 15px; }
+.bc-ben-2 { border-left-color: var(--tudor); }
+.bc-ben-3 { border-left-color: var(--gold); }
+.bc-ben h3 { font-family: 'Cinzel', serif; font-size: 13.4px; font-weight: 800; color: var(--navy); margin-bottom: 2px; }
+.bc-ben p { font-family: 'Inter', sans-serif; font-size: 10.9px; line-height: 1.38; color: #334155; }
+.bc-series-bar { background: #EFEADF; border-top: 2px solid var(--gold); border-bottom: 1px solid var(--rule); padding: 8px 13px; font-family: 'Inter', sans-serif; font-size: 10.0px; line-height: 1.36; color: #2B3647; text-align: center; }
+.bc-series-bar strong, .bc-series-bar b { color: var(--navy); }
+.bc-zone-4 { display: flex; flex-direction: column; gap: 10px; }
+.bc-qr-card { display: grid; grid-template-columns: 74px 1fr; gap: 14px; align-items: center; background: #FFFFFF; border: 1px solid #CFC5B2; border-left: 5px solid var(--navy); padding: 10px 14px; }
+.bc-qr { width: 72px; height: 72px; }
+.bc-qr svg { width: 100%; height: 100%; display: block; }
+.bc-qr-kicker { font-family: 'Inter', sans-serif; font-size: 8.8px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tudor); margin-bottom: 2px; }
+.bc-qr-card strong { display: block; font-family: 'Inter', sans-serif; font-size: 11.8px; color: var(--navy); margin-bottom: 2px; }
+.bc-qr-card span { display: block; font-family: 'Inter', sans-serif; font-size: 10.0px; line-height: 1.36; color: #334155; }
+.bc-disc { font-family: 'Inter', sans-serif; font-size: 8.8px; line-height: 1.36; color: #475569; text-align: left; }
 
 /* ============ FRONT MATTER (UNBOXED EDITORIAL) ============ */
 .fm-stack { display: flex; flex-direction: column; gap: 18px; }
@@ -3292,13 +3357,29 @@ async function main() {
       akPages.push(bestAk);
     }
 
+    // Capture 3 crisp miniature "Look Inside" page snapshots for the back cover (p.14, p.27, p.17)
+    const captureLookInsideUri = async (pgHtml) => {
+      await mPage.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
+      await mPage.setContent(wrapDocument(pgHtml), { waitUntil: 'load' });
+      await mPage.evaluate(() => document.fonts.ready);
+      const el = await mPage.$('.page');
+      const pngBuf = await el.screenshot({ type: 'png' });
+      const jpgBuf = await sharp(pngBuf).resize({ width: 640 }).jpeg({ quality: 90 }).toBuffer();
+      return `data:image/jpeg;base64,${jpgBuf.toString('base64')}`;
+    };
+    const lookInsideUris = {
+      chapter: await captureLookInsideUri(chapterPagesByNum.get(2)[0]),
+      atlas: await captureLookInsideUri(ktSpread2[1]),
+      workshop: await captureLookInsideUri(chapterPagesByNum.get(2)[3]),
+    };
+
     await mPage.close();
 
     // Render Who's Who, Glossary, Synoptic BEFORE Provenance so every portrait registers on p.78!
     const wwPages = renderWhosWhoPages();
     const glPages = renderGlossaryPages();
     const synPages = await renderSynopticPages();
-    const tailPages = renderProvenanceAndHubAndBackCover(hubQr, schoolsQr);
+    const tailPages = renderProvenanceAndHubAndBackCover(hubQr, schoolsQr, lookInsideUris);
 
     const allPages = [
       ...frontPages, // 1–7
@@ -3508,7 +3589,7 @@ async function main() {
 
     fs.mkdirSync(path.dirname(ARGS.out), { recursive: true });
     await page.pdf({
-      path: ARGS.out, format: 'A4', printBackground: true, preferCSSPageSize: true,
+      path: ARGS.out, format: 'A4', printBackground: true, preferCSSPageSize: true, timeout: 120000,
       margin: { top: '0mm', right: '0mm', bottom: '0mm', left: '0mm' },
     });
     const buf = fs.readFileSync(ARGS.out);
@@ -3584,7 +3665,7 @@ async function main() {
       const kdpIntFile = 'HistoryStep-EEE-Student-Textbook-KDP-Interior-80p.pdf';
       const kdpIntPath = path.join(ARGS.kdpDir, kdpIntFile);
       const intBuf = await intPage.pdf({
-        format: 'A4', printBackground: true, preferCSSPageSize: true,
+        format: 'A4', printBackground: true, preferCSSPageSize: true, timeout: 120000,
         margin: { top: '0mm', right: '0mm', bottom: '0mm', left: '0mm' },
       });
       fs.writeFileSync(kdpIntPath, intBuf);
@@ -3604,7 +3685,7 @@ async function main() {
       await intPage.close();
 
       // 2) KDP Full-Bleed Wraparound Cover PDF (80p Standard Color white paper)
-      const wrap = buildKdpWrapCoverHtml({ coverUri, hubQrSvg: kdpHubQr, totalPages: 80 });
+      const wrap = buildKdpWrapCoverHtml({ coverUri, hubQrSvg: kdpHubQr, lookInsideUris, totalPages: 80 });
       const dims = wrap.dimensions;
       const cPage = await browser.newPage();
       await cPage.setViewport({
@@ -3665,6 +3746,7 @@ async function main() {
         height: `${dims.coverHIn}in`,
         printBackground: true,
         preferCSSPageSize: true,
+        timeout: 120000,
         margin: { top: '0in', right: '0in', bottom: '0in', left: '0in' },
       });
       fs.writeFileSync(kdpCovPath, covBuf);

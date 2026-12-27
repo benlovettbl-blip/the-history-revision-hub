@@ -31,7 +31,12 @@ description: Canonical "True Book" Oxford/Hodder unboxed editorial colour GCSE S
    - **3-Pillar USP Strip** (between years and hero plate, legible even at 1.5" mobile Amazon thumbnail scale): `FREE STUDIO AUDIO` · `QUIZZES & EXTRA SOURCES` · `FULL ANSWERS INCLUDED`.
    - Hero Artwork: Edge-to-edge inside a clean `2px` gold frame at exact **natural aspect ratio (`width: 100%; height: auto;`)** — **zero dark pillarbox bars**.
    - Bottom Value Strip: Accent footer with `STUDENT TEXTBOOK · WITH COMPLETE ANSWERS` + chapter/atlas/workshop count (left) and bold cream-gold **`HISTORYSTEP.CO.UK`** badge (right).
-2. **Mirrored Book Margins & Asymmetric 2-Column Reading Grid:**
+2. **4-Zone "Look Inside" Back Cover (`p. 80` & KDP Wrap Left Panel — Option A Conversion Standard):**
+   - **Zone 1:** Benefit hook headline (*"Clear stories. Sharp exam craft. Complete answers included."*) + 2-line plain-English summary + 3 single-line Key Topic pills (no repeated cover title).
+   - **Zone 2:** 3 dynamically captured miniature full-colour interior page snapshots (`p.14` chapter, `p.27` colour atlas, `p.17` annotated workshop) resized via `sharp` to crisp `640px` JPEG data URIs.
+   - **Zone 3:** 3 stacked bold plain-English benefit rows (zero publisher jargon like *"unboxed grid"* or *"PD/CC0/Hub IP"*) + slim 1-line series/schools cross-sell bar.
+   - **Zone 4:** Left `Scan to Hear Free Chapter Audio` QR card + compact independent Edexcel / PD disclaimer; Right pure empty `#FFFFFF` `56 × 34 mm` KDP barcode reserve (no catalogue stamp clutter above barcode).
+3. **Mirrored Book Margins & Asymmetric 2-Column Reading Grid:**
    - A4 Portrait (`794×1123px`), `@page { margin: 0 }`.
    - Mirrored binding gutters: Verso (`30px 54px 24px 42px`), Recto (`30px 42px 24px 54px`) → `698px` content width.
    - Asymmetric book grid: **`446px` main reading column + `26px` gutter + `226px` outer margin column**.
