@@ -36,6 +36,7 @@ import { CRIME_PUNISHMENT_STANDOFFS } from './arena_standoffs/crime_punishment.j
 import { MEDIEVAL_ENGLAND_STANDOFFS } from './arena_standoffs/medieval_england.js';
 import { MONARCHY_RELIGION_POWER_STANDOFFS } from './arena_standoffs/monarchy_religion_power.js';
 import { STUARTS_CIVIL_WAR_STANDOFFS } from './arena_standoffs/stuarts_civil_war.js';
+import { KS3_LOCAL_HISTORY_DETECTIVE_STANDOFFS } from './arena_standoffs/ks3_local_history_detective.js';
 import { KS3_MIGRATION_BRITAIN_STANDOFFS } from './arena_standoffs/ks3_migration_britain.js';
 import { INDUSTRIALISATION_AND_EMPIRE_STANDOFFS } from './arena_standoffs/industrialisation_and_empire.js';
 import { GREAT_WAR_STANDOFFS } from './arena_standoffs/great_war.js';
@@ -111,6 +112,7 @@ export const ARENA_STANDOFF_REGISTRY = {
   medieval_england: MEDIEVAL_ENGLAND_STANDOFFS,
   monarchy_religion_power: MONARCHY_RELIGION_POWER_STANDOFFS,
   stuarts_civil_war: STUARTS_CIVIL_WAR_STANDOFFS,
+  ks3_local_history_detective: KS3_LOCAL_HISTORY_DETECTIVE_STANDOFFS,
   ks3_migration_britain: KS3_MIGRATION_BRITAIN_STANDOFFS,
   industrialisation_and_empire: INDUSTRIALISATION_AND_EMPIRE_STANDOFFS,
   great_war: GREAT_WAR_STANDOFFS,

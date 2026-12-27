@@ -2462,6 +2462,7 @@ async function renderRegister() {
     'medieval_world_connected',
     'ks3_migration_britain',
     'stuarts_civil_war',
+    'ks3_local_history_detective',
     'age_of_revolutions',
     'us_civil_rights',
     'step_into_ypres',

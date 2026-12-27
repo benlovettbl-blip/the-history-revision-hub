@@ -14,14 +14,14 @@ import { SCHOOLS_TEACHER_GUIDE_SAMPLES } from './data/schools_teacher_guide_samp
 import { resolvePdfUrl, resolveVideoUrl } from './engine/assets.js';
 
 const VERIFIED_STATS = {
-  lessons: 802,
-  pdfs: 2550,
+  lessons: 807,
+  pdfs: 2563,
   audioTracks: 40029,
-  sourceTours: 2440,
+  sourceTours: 2451,
   museumCloseLooks: 324,
-  libraryStories: 173,
+  libraryStories: 190,
   plateTabs: 156,
-  registeredSources: 9565,
+  registeredSources: 9752,
   verifiedAssets: 4733,
   keyPeopleUnits: 67,
   stepIntoTrips: 4,

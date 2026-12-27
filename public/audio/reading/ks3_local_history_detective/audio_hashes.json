@@ -1,0 +1,45 @@
+{
+  "unitId": "ks3_local_history_detective",
+  "clips": {
+    "r0": {
+      "hash": "5aae5e3538e2e906646f4541",
+      "bytes": 370413,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Storied History",
+      "words": 208,
+      "updatedAt": "2026-12-27T02:47:50.948Z"
+    },
+    "r1": {
+      "hash": "86266f565c81aad4f59e41c1",
+      "bytes": 358605,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Archival Reading",
+      "words": 201,
+      "updatedAt": "2026-12-27T02:47:51.592Z"
+    },
+    "r4": {
+      "hash": "ef496afe8f8f8ae1d31d9ccd",
+      "bytes": 382509,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Storied History",
+      "words": 221,
+      "updatedAt": "2026-12-27T02:47:55.305Z"
+    },
+    "r2": {
+      "hash": "9dc92dd09d9dd40548aeb8de",
+      "bytes": 361869,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Storied History",
+      "words": 213,
+      "updatedAt": "2026-12-27T02:47:56.609Z"
+    },
+    "r3": {
+      "hash": "f671ce85fd2c3b67ff7f21bd",
+      "bytes": 377709,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Storied History",
+      "words": 207,
+      "updatedAt": "2026-12-27T02:47:57.173Z"
+    }
+  }
+}

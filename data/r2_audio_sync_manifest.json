@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-27T01:53:57.010Z",
+  "updatedAt": "2026-12-27T02:51:33.650Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -281962,6 +281962,566 @@
       "bytes": 1743309,
       "mtimeMs": 1798336386191,
       "uploadedAt": "2026-12-27T01:53:57.010Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l2_dundee_adopt_a_house_b3.mp3": {
+      "sha256": "21b01b3d6cc6df5897920f3b66e2d08850eeccf62f0da6af09cc34e1cd816ed9",
+      "md5": "205094476de398c65dfea5f8d03a227d",
+      "bytes": 130317,
+      "mtimeMs": 1798339408124,
+      "uploadedAt": "2026-12-27T02:51:32.739Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l1_milton_keynes_map_regression_b4.mp3": {
+      "sha256": "4dec0dd0c18f8917e3beeec084e8625d6620ea41fa065c6eaf34cd4a66f3b341",
+      "md5": "c4aabb65a913a8fc66c871269d0ad1e1",
+      "bytes": 146637,
+      "mtimeMs": 1798339406007,
+      "uploadedAt": "2026-12-27T02:51:32.742Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l2_dundee_adopt_a_house_b1.mp3": {
+      "sha256": "3e7d630fab1154399e4ddf0a3ef1e29a545f0e01e48cadd27b0530190c7969b1",
+      "md5": "b3c317420a9e7577ca1acb8f30ff0aee",
+      "bytes": 143565,
+      "mtimeMs": 1798339407140,
+      "uploadedAt": "2026-12-27T02:51:32.768Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l2_dundee_adopt_a_house_b5.mp3": {
+      "sha256": "ce4907927d457a09dd24e81609e4064b246a4561cb19b8f19b133ae6d8c00646",
+      "md5": "484f67fdc8e14dc59a0cb2b1d39554c3",
+      "bytes": 155757,
+      "mtimeMs": 1798339408908,
+      "uploadedAt": "2026-12-27T02:51:32.773Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l2_dundee_adopt_a_house_prologue.mp3": {
+      "sha256": "e7f2b38fc22c6f8b5af4abb173db3c5483410be87f9916ef70cb28f798454ac2",
+      "md5": "d946fde511d99a703e122486c00231e9",
+      "bytes": 78573,
+      "mtimeMs": 1798339535540,
+      "uploadedAt": "2026-12-27T02:51:32.776Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l3_belfast_total_war_b3.mp3": {
+      "sha256": "e17fe21c1a17075582e257023710ab5e080c991ff086a7bfc161266615224609",
+      "md5": "eb7fbb069a1042ecd723a0cbbf08eb03",
+      "bytes": 142989,
+      "mtimeMs": 1798339410140,
+      "uploadedAt": "2026-12-27T02:51:32.779Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l1_milton_keynes_map_regression_b1.mp3": {
+      "sha256": "b415ad9f0445f59f3a34460eb207d696bd8c6fc485b88e4683ecd458bef1608f",
+      "md5": "c41d2a1ce70ef44e5c39e407aed353ba",
+      "bytes": 146637,
+      "mtimeMs": 1798339404251,
+      "uploadedAt": "2026-12-27T02:51:32.790Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l2_dundee_adopt_a_house_b2.mp3": {
+      "sha256": "af2afcdd461133239ee6edbc34ca5c2f201ca9a0951a1473b408a165df3821d8",
+      "md5": "08ffb30248444febc450f74bc322e485",
+      "bytes": 164397,
+      "mtimeMs": 1798339407717,
+      "uploadedAt": "2026-12-27T02:51:32.793Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l3_belfast_total_war_b1.mp3": {
+      "sha256": "5253ca1ef4f8bd112d6a6f811e7a99a259096c6482b544a13d51531af2e8ea9b",
+      "md5": "ea5626cb39ff6331ffcd706e346de644",
+      "bytes": 158925,
+      "mtimeMs": 1798339409320,
+      "uploadedAt": "2026-12-27T02:51:32.795Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l1_milton_keynes_map_regression_prologue.mp3": {
+      "sha256": "540634a0d16436ad324a9aee2d1af7be903dcc4c1080d9737742f119d232d1c8",
+      "md5": "cc036eef8aca6b0a6a2ebab2ff527825",
+      "bytes": 74637,
+      "mtimeMs": 1798339534530,
+      "uploadedAt": "2026-12-27T02:51:32.798Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l1_milton_keynes_map_regression_b2.mp3": {
+      "sha256": "cebde35afd80bc79dd2ea53584140389c5030c92c69b35dbaace7e10026a38c1",
+      "md5": "fafdc849227bb968ed4866d684dcb6b7",
+      "bytes": 167469,
+      "mtimeMs": 1798339404829,
+      "uploadedAt": "2026-12-27T02:51:32.801Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l3_belfast_total_war_b2.mp3": {
+      "sha256": "9729e83a03244aa33b02d507079f98c346c2ab59b525948c3928270b7f15d695",
+      "md5": "5c790a1c4f0005a141cb42b5ee72f157",
+      "bytes": 160269,
+      "mtimeMs": 1798339409713,
+      "uploadedAt": "2026-12-27T02:51:32.820Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l3_belfast_total_war_b4.mp3": {
+      "sha256": "3bdd25ce8db2a65ddddf8602e491edc0240d651ea1e8669e8d4fd9ce04a8e53f",
+      "md5": "c0a0f48517da8e38f4802a0593bcd4e1",
+      "bytes": 148269,
+      "mtimeMs": 1798339410535,
+      "uploadedAt": "2026-12-27T02:51:32.823Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l1_milton_keynes_map_regression_b5.mp3": {
+      "sha256": "55927bc395cf42c5af590717ca2bf73b11b906e959503594eb6a7d3b3e95ee85",
+      "md5": "ca2f24bd01d324783bf0bd2b00507fe2",
+      "bytes": 187149,
+      "mtimeMs": 1798339406653,
+      "uploadedAt": "2026-12-27T02:51:32.836Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l2_dundee_adopt_a_house_b4.mp3": {
+      "sha256": "8315e4ab60805dde67ce16f13e482a4bc14b30ca4ac5dfde4f3b74f386d838fa",
+      "md5": "36b8bc47a5cbd7e5bd1b545af194bf22",
+      "bytes": 135981,
+      "mtimeMs": 1798339408498,
+      "uploadedAt": "2026-12-27T02:51:32.842Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l3_belfast_total_war_prologue.mp3": {
+      "sha256": "56e0314ad17aed37d848d3467648cd27b4068b070266201082145229399d2281",
+      "md5": "474fe237d7c9624572b8a09beec5b6e6",
+      "bytes": 87021,
+      "mtimeMs": 1798339544292,
+      "uploadedAt": "2026-12-27T02:51:32.873Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l4_cardiff_butetown_oral_history_b2.mp3": {
+      "sha256": "32c7ed9f7a50cbe1f02641ccd2fa81c225fc0eb485f79b50e400de75a6fbc991",
+      "md5": "3dac7bbe830ea9ece830ef7eb78c99d0",
+      "bytes": 145773,
+      "mtimeMs": 1798339395750,
+      "uploadedAt": "2026-12-27T02:51:32.908Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l4_cardiff_butetown_oral_history_b5.mp3": {
+      "sha256": "12203defd8792fbf376a381cba55e0b25946100fb6552753aabc917b8bbf76c2",
+      "md5": "1a5399049d8801195eac3ee61f5d0a11",
+      "bytes": 153261,
+      "mtimeMs": 1798339397002,
+      "uploadedAt": "2026-12-27T02:51:32.922Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l3_belfast_total_war_b5.mp3": {
+      "sha256": "f9e601e11b7369598e839f9b5143c8e681822efacfa2f133b8cd873d6d112ea9",
+      "md5": "1550e95f2c09bfeff35a2c46f5821146",
+      "bytes": 170349,
+      "mtimeMs": 1798339410953,
+      "uploadedAt": "2026-12-27T02:51:32.925Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l4_cardiff_butetown_oral_history_b3.mp3": {
+      "sha256": "89fe6a860d59c8496aea633528ac1b605d424eed64b86dab78f83e0041be6359",
+      "md5": "99fb895b55811a34d26d949eb1e9d142",
+      "bytes": 140781,
+      "mtimeMs": 1798339396153,
+      "uploadedAt": "2026-12-27T02:51:32.927Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l1_milton_keynes_map_regression_b3.mp3": {
+      "sha256": "2b50e4a2fa5b9460a38a6a8edf725ed7bf3197eb3a06fa0d0638a25bd756cfef",
+      "md5": "bbf6cd3b6a72a15c45d6d85bd2514981",
+      "bytes": 173613,
+      "mtimeMs": 1798339405523,
+      "uploadedAt": "2026-12-27T02:51:32.930Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l4_cardiff_butetown_oral_history_prologue.mp3": {
+      "sha256": "482dc94f6655c228d957437d10d57c669cc268dbf394f58be9c7bf599ae69969",
+      "md5": "88596df8091b07d35c5871720301dfc4",
+      "bytes": 81453,
+      "mtimeMs": 1798339545293,
+      "uploadedAt": "2026-12-27T02:51:32.932Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l5_bristol_edinburgh_public_memory_b2.mp3": {
+      "sha256": "59851bfd007949bba74518a4cdc42ba9fafbf23db71eaca3c01710fa6dc47cd9",
+      "md5": "03a38fb9c186f6fa44eaa0aee684c5da",
+      "bytes": 126477,
+      "mtimeMs": 1798339397861,
+      "uploadedAt": "2026-12-27T02:51:32.935Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l5_bristol_edinburgh_public_memory_b1.mp3": {
+      "sha256": "fcf7a6d4241f338c5df43438082d282c0c2fa73dab637b99bb55544c9c7a5226",
+      "md5": "3ed0149aee4a1faa9ed814b2cf2b3381",
+      "bytes": 133389,
+      "mtimeMs": 1798339397502,
+      "uploadedAt": "2026-12-27T02:51:32.942Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l5_bristol_edinburgh_public_memory_b3.mp3": {
+      "sha256": "54fbd5bed8678c1c4b334f3ab71a906e684f604332f1ed89e2c7e4ae832afb4d",
+      "md5": "2800c070191495d08569f81e879378ea",
+      "bytes": 140205,
+      "mtimeMs": 1798339398265,
+      "uploadedAt": "2026-12-27T02:51:32.947Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l5_bristol_edinburgh_public_memory_b4.mp3": {
+      "sha256": "9ade53ae9907e5580d1f33550b8955b9f9a198c03324aec0dbf5a59b4868d503",
+      "md5": "e1c179decef598c746cbcb04d7b38e8d",
+      "bytes": 146733,
+      "mtimeMs": 1798339398653,
+      "uploadedAt": "2026-12-27T02:51:32.958Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l4_cardiff_butetown_oral_history_b4.mp3": {
+      "sha256": "9e023b54fd4505b8e0af350e8505e3399e4d16deb266fe80ddb875b1fcb0ea4c",
+      "md5": "e44c37c7366141457f10a5042c46beac",
+      "bytes": 142797,
+      "mtimeMs": 1798339396542,
+      "uploadedAt": "2026-12-27T02:51:32.961Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l5_bristol_edinburgh_public_memory_prologue.mp3": {
+      "sha256": "b13e3bf8b31291a73abcd512ed7816ce3ec96dd9275b7f7907bc6cf72cc84562",
+      "md5": "4393593117867e4b0cae709a844b646d",
+      "bytes": 113133,
+      "mtimeMs": 1798339541848,
+      "uploadedAt": "2026-12-27T02:51:32.963Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l4_cardiff_butetown_oral_history_b1.mp3": {
+      "sha256": "0a65c5f0714257ec4e536e7f28f8d1b3275389bb860f875ff19b873138094fde",
+      "md5": "2f1c84222aa10cda71b4753300dba4dd",
+      "bytes": 140397,
+      "mtimeMs": 1798339395355,
+      "uploadedAt": "2026-12-27T02:51:32.965Z"
+    },
+    "audio/lessons/ks3_local_history_detective/l5_bristol_edinburgh_public_memory_b5.mp3": {
+      "sha256": "5fa277e840ad00eca4ce950745c497303ce59ea90a4b96233813a905ecbe2a55",
+      "md5": "ec13d8dba9e8064fb1bc57a8633d654f",
+      "bytes": 138477,
+      "mtimeMs": 1798339399032,
+      "uploadedAt": "2026-12-27T02:51:32.969Z"
+    },
+    "audio/lessons/ks3_local_history_detective/timings.json": {
+      "sha256": "d354a2da943958ebb56b3c226b308c89e21a04bfa39028faa93dd517cb4a1e2d",
+      "md5": "1bebee04d4274f51d294b61430a48295",
+      "bytes": 10056,
+      "mtimeMs": 1798339546486,
+      "uploadedAt": "2026-12-27T02:51:32.974Z"
+    },
+    "audio/reading/ks3_local_history_detective/r1.mp3": {
+      "sha256": "c5f84f39579a5cae352315469da139eb68ae4bffc041fa8db3fe75b3d27d5d12",
+      "md5": "e9b4547bbaaac5f4772c66aad5852e2e",
+      "bytes": 358605,
+      "mtimeMs": 1798339671568,
+      "uploadedAt": "2026-12-27T02:51:33.037Z"
+    },
+    "audio/source_tours/lhd_l2_banner.mp3": {
+      "sha256": "83c4a9c7b8ac7e94ba074d2b1ea74fadeb995eeafa32f6239d4f1775f22e79e3",
+      "md5": "a292ea3c33326ebc4de27aeb20f30cec",
+      "bytes": 193485,
+      "mtimeMs": 1798339659113,
+      "uploadedAt": "2026-12-27T02:51:33.071Z"
+    },
+    "audio/reading/ks3_local_history_detective/r0.mp3": {
+      "sha256": "e17ab913473c0f326e7e960a65b2fea659db3f77490cd079f55e50d1e0e1b566",
+      "md5": "654772075f22d581300a618add0d7c44",
+      "bytes": 370413,
+      "mtimeMs": 1798339670938,
+      "uploadedAt": "2026-12-27T02:51:33.076Z"
+    },
+    "audio/reading/ks3_local_history_detective/r2.mp3": {
+      "sha256": "3a452396ac2080fecbd7617926f39c875b9502ed62bb52f35515528ea35fc46b",
+      "md5": "c6456d0e5f4de20adff061f18a951f8c",
+      "bytes": 361869,
+      "mtimeMs": 1798339676591,
+      "uploadedAt": "2026-12-27T02:51:33.077Z"
+    },
+    "audio/reading/ks3_local_history_detective/r4.mp3": {
+      "sha256": "5613eb15f67d28858665effa5a21df33267f619b6e193040f414da02896c9366",
+      "md5": "d4942ea7d5b360fd950fe090230da6a0",
+      "bytes": 382509,
+      "mtimeMs": 1798339675293,
+      "uploadedAt": "2026-12-27T02:51:33.085Z"
+    },
+    "audio/source_tours/lhd_l4_banner.mp3": {
+      "sha256": "fdc2a30d136ad1e9074bf66bda30f9ec3131c48ca572e866156147699ee53203",
+      "md5": "66f51444a2c2bd53fcaf67ac67562635",
+      "bytes": 184413,
+      "mtimeMs": 1798339664087,
+      "uploadedAt": "2026-12-27T02:51:33.087Z"
+    },
+    "audio/source_tours/lhd_l5_src_a.mp3": {
+      "sha256": "7e5a7577cbf7731e2243ee4fcafa04fc678bd37a85f7dea4a5ec6eae8512b9f6",
+      "md5": "6da15be82cbdd5cde74cd477c7c8949a",
+      "bytes": 216093,
+      "mtimeMs": 1798339667221,
+      "uploadedAt": "2026-12-27T02:51:33.091Z"
+    },
+    "audio/reading/ks3_local_history_detective/r3.mp3": {
+      "sha256": "9383834042ab275e8b2d49812206768b57b381e3f9afcf1d9f2d524011c2afa4",
+      "md5": "de3d0c40a98489e31f6b891a4cdc73d0",
+      "bytes": 377709,
+      "mtimeMs": 1798339677161,
+      "uploadedAt": "2026-12-27T02:51:33.092Z"
+    },
+    "audio/reading/ks3_local_history_detective/timings.json": {
+      "sha256": "56dad366814a1070def7e58227a912ae67f1c45e85946a10c1eaab0483d1d8e7",
+      "md5": "05b500ee8991e17770c7dfe9bbf50505",
+      "bytes": 3109,
+      "mtimeMs": 1798339677783,
+      "uploadedAt": "2026-12-27T02:51:33.103Z"
+    },
+    "audio/source_tours/lhd_l3_src_b.mp3": {
+      "sha256": "ab5c3d4d411d6fff977e33af5bd058b9659bf5f0ae3f0268351f1c6244333839",
+      "md5": "5cc780165b95eb3d93b73c2a60b36793",
+      "bytes": 202413,
+      "mtimeMs": 1798339661049,
+      "uploadedAt": "2026-12-27T02:51:33.104Z"
+    },
+    "audio/source_tours/lhd_l4_src_a.mp3": {
+      "sha256": "ab55b790c4d4129f17c24e2b91804c5d66f8a69e84712cd1c61506a9f4b2ec8d",
+      "md5": "3b0b91f9adf3eb17dc3a89d9b544e0a7",
+      "bytes": 188589,
+      "mtimeMs": 1798339666631,
+      "uploadedAt": "2026-12-27T02:51:33.108Z"
+    },
+    "audio/source_tours/lhd_l2_src_a.mp3": {
+      "sha256": "3bce693c094a3a1d7e5f0231cbf7ea8fc31b70024edaf6ba8e17c0ecaca85138",
+      "md5": "d9b70960866183dd57cebc043d430f08",
+      "bytes": 207741,
+      "mtimeMs": 1798339661300,
+      "uploadedAt": "2026-12-27T02:51:33.115Z"
+    },
+    "audio/source_tours/lhd_l5_banner.mp3": {
+      "sha256": "1e893fbd2cd386fd70639d2c128cae26c6be207390580f958b99a74bccf07568",
+      "md5": "794b0e3d20e40013e0ad77f724e0a267",
+      "bytes": 188733,
+      "mtimeMs": 1798339667874,
+      "uploadedAt": "2026-12-27T02:51:33.117Z"
+    },
+    "audio/source_tours/lhd_l1_src_a.mp3": {
+      "sha256": "d4ac2b3135dcb6f70b82dcb04da0f22a7c29d664c7cd0bff8ed10b7fb8076bff",
+      "md5": "3f1dfead0d8c91af7d240c57f22a5073",
+      "bytes": 202845,
+      "mtimeMs": 1798339660679,
+      "uploadedAt": "2026-12-27T02:51:33.129Z"
+    },
+    "audio/source_tours/lhd_l1_banner.mp3": {
+      "sha256": "cfd7278f30196af5d08ddecf2d0d9d199301756a9dcbe2dc84b34d537419852a",
+      "md5": "d1e9894f5ca8f6a8977a248bec55e0fb",
+      "bytes": 196509,
+      "mtimeMs": 1798339661555,
+      "uploadedAt": "2026-12-27T02:51:33.166Z"
+    },
+    "audio/sources/ks3_local_history_detective/l1_milton_keynes_map_regression_sB.mp3": {
+      "sha256": "b645f1cae7562ebb9889a5da9b9b3acf8aef6226d35ed0e820e0892604cef2c6",
+      "md5": "fa1eaa05f4445ae21f523be649cfb41a",
+      "bytes": 56493,
+      "mtimeMs": 1798339538537,
+      "uploadedAt": "2026-12-27T02:51:33.192Z"
+    },
+    "audio/source_tours/lhd_l3_banner.mp3": {
+      "sha256": "fbd5fe3325b4717926729b26d6bb693c55881b79366409e09781b483e6fd1183",
+      "md5": "dc69b5484d0e4be784c410f290733044",
+      "bytes": 196797,
+      "mtimeMs": 1798339660421,
+      "uploadedAt": "2026-12-27T02:51:33.209Z"
+    },
+    "audio/sources/ks3_local_history_detective/l2_dundee_adopt_a_house_sA.mp3": {
+      "sha256": "3deb17d21c93a5fd5246cf589093eee39664a14dede091a2bd0685762fdad269",
+      "md5": "fb720e0ce8f19cb293681120b66a075d",
+      "bytes": 107853,
+      "mtimeMs": 1798339535843,
+      "uploadedAt": "2026-12-27T02:51:33.220Z"
+    },
+    "audio/sources/ks3_local_history_detective/l1_milton_keynes_map_regression_sA.mp3": {
+      "sha256": "41af1c5c41cb339055507af07343cb939e823d3ad7e513226d8e237fe2d3e13c",
+      "md5": "56c92d81f49e30944ae6b583855a3277",
+      "bytes": 73677,
+      "mtimeMs": 1798339534780,
+      "uploadedAt": "2026-12-27T02:51:33.222Z"
+    },
+    "audio/source_tours/lhd_unit_cover_voice.mp3": {
+      "sha256": "fa616a21f03b8de27f9b32761448c5156934cc61e0fc324a282fd1490d0ada9f",
+      "md5": "dd2abfa0afa7fe591521286848f9616b",
+      "bytes": 814317,
+      "mtimeMs": 1798339860915,
+      "uploadedAt": "2026-12-27T02:51:33.224Z"
+    },
+    "audio/sources/ks3_local_history_detective/l3_belfast_total_war_sA.mp3": {
+      "sha256": "455a1765110829523294d0121a0443f4cad9cd73009c40d07aad97482d6a9de8",
+      "md5": "240eaf3678e004b8ffc4a3bc252f18a3",
+      "bytes": 102669,
+      "mtimeMs": 1798339544578,
+      "uploadedAt": "2026-12-27T02:51:33.237Z"
+    },
+    "audio/sources/ks3_local_history_detective/l1_milton_keynes_map_regression_sE.mp3": {
+      "sha256": "0565131fe9ea03f96b3a3a649f06e725990e58911c0ba552095e2354906ffa6c",
+      "md5": "41ed20852d360755cc415e069503d8fb",
+      "bytes": 64749,
+      "mtimeMs": 1798339535267,
+      "uploadedAt": "2026-12-27T02:51:33.240Z"
+    },
+    "audio/sources/ks3_local_history_detective/l2_dundee_adopt_a_house_sC.mp3": {
+      "sha256": "16f750b33e6f9d0542037068f04cd7c04ce221588f50d03ea68795a2247c608f",
+      "md5": "c0319f4b28cb898272704ac84bfd4a5b",
+      "bytes": 122445,
+      "mtimeMs": 1798339536176,
+      "uploadedAt": "2026-12-27T02:51:33.248Z"
+    },
+    "audio/sources/ks3_local_history_detective/l2_dundee_adopt_a_house_sB.mp3": {
+      "sha256": "ce0e30fd40ad2261075ed85183bf557ede870185d288a87d3394c7f142177216",
+      "md5": "a3e843ae241202adb9b4607b5a93534c",
+      "bytes": 66477,
+      "mtimeMs": 1798339539067,
+      "uploadedAt": "2026-12-27T02:51:33.249Z"
+    },
+    "audio/sources/ks3_local_history_detective/l1_milton_keynes_map_regression_sC.mp3": {
+      "sha256": "ff52fa1e3bf74d2fa8d410561f8d69cf4a54ba61920b1a4d498acf6c57dc5ddb",
+      "md5": "70451d929a762767daa254aab29dbb4b",
+      "bytes": 67341,
+      "mtimeMs": 1798339535017,
+      "uploadedAt": "2026-12-27T02:51:33.251Z"
+    },
+    "audio/sources/ks3_local_history_detective/l2_dundee_adopt_a_house_sD.mp3": {
+      "sha256": "621ad4260d937683ea0586aa17f20b58ba1269fb79fb0db651476a6ef31ea7cf",
+      "md5": "ec199f79d47bf8a90fe84931a5b6aa4f",
+      "bytes": 79629,
+      "mtimeMs": 1798339539335,
+      "uploadedAt": "2026-12-27T02:51:33.256Z"
+    },
+    "audio/sources/ks3_local_history_detective/l1_milton_keynes_map_regression_sD.mp3": {
+      "sha256": "d6b9ca6063452814d73bc08f36ed7415ceec750b3e04400099619aabfaf0625f",
+      "md5": "45909039aa0da894f99fccc621c5944a",
+      "bytes": 88941,
+      "mtimeMs": 1798339538802,
+      "uploadedAt": "2026-12-27T02:51:33.259Z"
+    },
+    "audio/sources/ks3_local_history_detective/l2_dundee_adopt_a_house_sE.mp3": {
+      "sha256": "a418dd1b552c511385dee8adf951e9289168280582751818a85060b391ab80cd",
+      "md5": "972481268c5848ad36acf8f37c1e37e1",
+      "bytes": 82317,
+      "mtimeMs": 1798339536449,
+      "uploadedAt": "2026-12-27T02:51:33.261Z"
+    },
+    "audio/source_tours/lhd_unit_cover_score.mp3": {
+      "sha256": "a6f93bbee5d023e792d14866194b312d6967ddabafa1357f4ea6b1852c57dc8f",
+      "md5": "d27dd1ce6786adc03117cf9425615583",
+      "bytes": 1221635,
+      "mtimeMs": 1798339885410,
+      "uploadedAt": "2026-12-27T02:51:33.267Z"
+    },
+    "audio/sources/ks3_local_history_detective/l3_belfast_total_war_sB.mp3": {
+      "sha256": "b41eee0684c800d07354bdf68ee60a448ba8030de30916a13b17606afe6b444b",
+      "md5": "34a84b3764378446578807042bfcd69f",
+      "bytes": 88941,
+      "mtimeMs": 1798339539613,
+      "uploadedAt": "2026-12-27T02:51:33.273Z"
+    },
+    "audio/sources/ks3_local_history_detective/l3_belfast_total_war_sC.mp3": {
+      "sha256": "792e842a55c1e36a077271fc4e33fcfc18064e2e09ea2d006464c8967a5ad408",
+      "md5": "7a8da89951378429f3436e3097f54163",
+      "bytes": 112077,
+      "mtimeMs": 1798339544862,
+      "uploadedAt": "2026-12-27T02:51:33.317Z"
+    },
+    "audio/sources/ks3_local_history_detective/l3_belfast_total_war_sD.mp3": {
+      "sha256": "f97a0135f505735835304613630499c81e9e13126a24f71a535dfaee39e4b330",
+      "md5": "68074661490d97d3e74ee6527227d718",
+      "bytes": 85773,
+      "mtimeMs": 1798339539895,
+      "uploadedAt": "2026-12-27T02:51:33.336Z"
+    },
+    "audio/sources/ks3_local_history_detective/l4_cardiff_butetown_oral_history_sD.mp3": {
+      "sha256": "a8d4db14433e83dbcc6f2906a839aefb47ea51a907d49438893ef97e2d613c41",
+      "md5": "4e902b5df0f9f66ccf78f484da392f2f",
+      "bytes": 81357,
+      "mtimeMs": 1798339540495,
+      "uploadedAt": "2026-12-27T02:51:33.344Z"
+    },
+    "audio/sources/ks3_local_history_detective/l3_belfast_total_war_sE.mp3": {
+      "sha256": "1e83a0bdfeba3fd57e78848ab5748ab496b7ec7b0374af5cde0ed5c17a766a16",
+      "md5": "045cf0824ec7481d2d8d767052b6227c",
+      "bytes": 32109,
+      "mtimeMs": 1798339545045,
+      "uploadedAt": "2026-12-27T02:51:33.351Z"
+    },
+    "audio/sources/ks3_local_history_detective/l4_cardiff_butetown_oral_history_sA.mp3": {
+      "sha256": "f665c4f9e96c998c00e6a8b489b511d1da59fac8d3cbfb3aad56b7a7e31ef51b",
+      "md5": "cc22fb67a58cf9938821bcb96d7d268d",
+      "bytes": 71949,
+      "mtimeMs": 1798339545524,
+      "uploadedAt": "2026-12-27T02:51:33.351Z"
+    },
+    "audio/sources/ks3_local_history_detective/l4_cardiff_butetown_oral_history_sB.mp3": {
+      "sha256": "9b40ab604cde1c7b2e7289fa0c1c53eff88edbc1ed649a29f781752177dde8f7",
+      "md5": "51f54eddf6156898e6feb4c90400431b",
+      "bytes": 81933,
+      "mtimeMs": 1798339540168,
+      "uploadedAt": "2026-12-27T02:51:33.356Z"
+    },
+    "audio/sources/ks3_local_history_detective/l5_bristol_edinburgh_public_memory_sA.mp3": {
+      "sha256": "829f8a8301dba4d9093ba80a02bd0c92f4a6d24537933da5da5fca0fcdb325f8",
+      "md5": "369c3464f3d75143478e898d8e08777a",
+      "bytes": 57933,
+      "mtimeMs": 1798339542118,
+      "uploadedAt": "2026-12-27T02:51:33.368Z"
+    },
+    "audio/sources/ks3_local_history_detective/l5_bristol_edinburgh_public_memory_sB.mp3": {
+      "sha256": "d1caaa8486600f390cfb8dca6b1fe83b45f2ecdef8695fa26f2490d359a338f3",
+      "md5": "eeba85816ce196e50edbff406cad8ee0",
+      "bytes": 69261,
+      "mtimeMs": 1798339542435,
+      "uploadedAt": "2026-12-27T02:51:33.372Z"
+    },
+    "audio/sources/ks3_local_history_detective/l4_cardiff_butetown_oral_history_sE.mp3": {
+      "sha256": "53722142aa316d70ce225bf57eb5d740281b5132b4345d2f2f1d096dd486efa4",
+      "md5": "3ae0cbde00d5591bbbc9882f597cf811",
+      "bytes": 48237,
+      "mtimeMs": 1798339545984,
+      "uploadedAt": "2026-12-27T02:51:33.383Z"
+    },
+    "audio/sources/ks3_local_history_detective/l5_bristol_edinburgh_public_memory_sD.mp3": {
+      "sha256": "add93c968d5e54287fa2d72b7d42b0a7f474bb41054bec1117f9282178b7341c",
+      "md5": "f1e9f450feb9ed2f7d740f215dd95774",
+      "bytes": 157677,
+      "mtimeMs": 1798339537427,
+      "uploadedAt": "2026-12-27T02:51:33.399Z"
+    },
+    "audio/sources/ks3_local_history_detective/l5_bristol_edinburgh_public_memory_sE.mp3": {
+      "sha256": "6fe014e72e6fa696f634c3d111f93962452d63709db22cf1dfab31283bb2af79",
+      "md5": "86f789832463729043c26b209a077a9e",
+      "bytes": 80493,
+      "mtimeMs": 1798339543154,
+      "uploadedAt": "2026-12-27T02:51:33.410Z"
+    },
+    "audio/sources/ks3_local_history_detective/timings.json": {
+      "sha256": "5b3813ac92005b51f880417651271432cdb025783654db5a46717da9b7e13bd4",
+      "md5": "b5447df9440fcd53b737fd9b91507c0e",
+      "bytes": 4305,
+      "mtimeMs": 1798339548834,
+      "uploadedAt": "2026-12-27T02:51:33.413Z"
+    },
+    "audio/sources/ks3_local_history_detective/l5_bristol_edinburgh_public_memory_sC.mp3": {
+      "sha256": "dfa7b71402b34b341b9cda3ba5519ed2b393c9d6ec4e4e7f3ac90fe8fbcb926d",
+      "md5": "8f4975ff310a95d17a6e39afe4e7f772",
+      "bytes": 84909,
+      "mtimeMs": 1798339542855,
+      "uploadedAt": "2026-12-27T02:51:33.422Z"
+    },
+    "audio/visual_sheets/ks3_local_history_detective/l01_cinema.mp3": {
+      "sha256": "c82941d62fe9419c050c467d13f4aec5e6dc5c49420258fc438e78807114c74d",
+      "md5": "dab031d41401ec604c77af1d7ed5ceed",
+      "bytes": 1294893,
+      "mtimeMs": 1798339738457,
+      "uploadedAt": "2026-12-27T02:51:33.465Z"
+    },
+    "audio/sources/ks3_local_history_detective/l4_cardiff_butetown_oral_history_sC.mp3": {
+      "sha256": "cb2aae8a47e3160a95946900af482be71626be8cf85a364dbc739fdf5d0b7f06",
+      "md5": "547b6350551fa84b12c101ed76503dcc",
+      "bytes": 75693,
+      "mtimeMs": 1798339545765,
+      "uploadedAt": "2026-12-27T02:51:33.486Z"
+    },
+    "audio/visual_sheets/ks3_local_history_detective/l02_cinema.mp3": {
+      "sha256": "267bdc7edac622c96127ba1dae0ee4fcaed0c0bccdc910e0047008788b60d6de",
+      "md5": "ddef719f2055c66ff663381b87cce6ba",
+      "bytes": 1262637,
+      "mtimeMs": 1798339742527,
+      "uploadedAt": "2026-12-27T02:51:33.521Z"
+    },
+    "audio/visual_sheets/ks3_local_history_detective/l04_cinema.mp3": {
+      "sha256": "c18a53f459e0b3f9f32b4c85e19dbccafa3493546d990152d79c51bbf0a2a900",
+      "md5": "bcf9391865664b51b9edf9436efa6232",
+      "bytes": 1268685,
+      "mtimeMs": 1798339751257,
+      "uploadedAt": "2026-12-27T02:51:33.542Z"
+    },
+    "audio/visual_sheets/ks3_local_history_detective/l03_cinema.mp3": {
+      "sha256": "8f6afddc254696ccf00fa5322e98c3a0ad435debe97f21e4f5630bfdbdb7c098",
+      "md5": "c150d543d872c2d7a2a5f04795e40314",
+      "bytes": 1307853,
+      "mtimeMs": 1798339746669,
+      "uploadedAt": "2026-12-27T02:51:33.559Z"
+    },
+    "audio/visual_sheets/ks3_local_history_detective/l05_cinema.mp3": {
+      "sha256": "1a404f89702e764c91f0f649e15f014400bcb885fcfb4ca17ae85e7c2c5a3960",
+      "md5": "78a2eee5564011a0035863872f530ee8",
+      "bytes": 1222893,
+      "mtimeMs": 1798339755801,
+      "uploadedAt": "2026-12-27T02:51:33.650Z"
     }
   }
 }

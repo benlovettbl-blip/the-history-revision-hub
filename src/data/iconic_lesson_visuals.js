@@ -636,6 +636,29 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
 
+  ks3_local_history_detective: {
+    l1_milton_keynes_map_regression: {
+      cardImage: "/images/ks3_local_history_detective/lhd_l1_bradwell_abbey.jpg",
+      cardPosition: "center 42%",
+    },
+    l2_dundee_adopt_a_house: {
+      cardImage: "/images/ks3_local_history_detective/lhd_l2_dundee_lochee.jpg",
+      cardPosition: "center 45%",
+    },
+    l3_belfast_total_war: {
+      cardImage: "/images/ks3_local_history_detective/lhd_l3_belfast_cavehill.jpg",
+      cardPosition: "center 42%",
+    },
+    l4_cardiff_butetown_oral_history: {
+      cardImage: "/images/ks3_local_history_detective/lhd_l4_cardiff_pierhead_docks.jpg",
+      cardPosition: "center 35%",
+    },
+    l5_bristol_edinburgh_public_memory: {
+      cardImage: "/images/ks3_local_history_detective/lhd_l5_colston_plinth_empty.jpg",
+      cardPosition: "center 42%",
+    },
+  },
+
   first_british_empire: {
     lesson_1: {
       cardImage: "/images/ks3_fbe/fbe_l1_card_clive_mir_jafar_plassey_hayman.jpg",

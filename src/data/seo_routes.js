@@ -707,6 +707,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.85',
   },
   {
+    unitId: 'ks3_local_history_detective',
+    slug: 'ks3-local-history-detective',
+    aliases: ['local-history-detective-ks3', 'ks3-local-history-toolkit'],
+    keyStage: 'Key Stage 3',
+    examBoard: 'UK National Curriculum Key Stage 3 History',
+    heading: 'Local History Detective Toolkit: Landscapes, Archives & Public Memory',
+    seoTitle:
+      'KS3 Local History Detective Toolkit | Maps, Census, Oral History & Monuments | HistoryStep',
+    metaDescription:
+      'Modular Years 7–9 KS3 local history toolkit using five real UK regional exemplars — Milton Keynes, Dundee, Belfast, Cardiff’s Butetown, and Bristol alongside Edinburgh — paired with zero-server ?town=/?school= customisation and free five-minute UK archive tools.',
+    priority: '0.85',
+  },
+  {
     unitId: 'medieval_world_connected',
     slug: 'medieval-world-connected-baghdad-silk-roads-crusades-mali-900-1500',
     aliases: ['ks3-medieval-world', 'mansa-musa-mali-silk-roads'],

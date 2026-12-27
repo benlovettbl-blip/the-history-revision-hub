@@ -39,6 +39,7 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "igcse_edexcel_ww1",
   "industrialisation_and_empire",
   "interwar_ww2",
+  "ks3_local_history_detective",
   "ks3_migration_britain",
   "maos_china",
   "medieval_england",
@@ -1423,5 +1424,25 @@ export const CATCH_THE_AI_LESSON_MAP = {
   "ks3_migration_britain::4": {
     "id": "kmb_famine_1905_welcome_debate",
     "label": "Evidence Audit: Did the 1905 Aliens Act Slam Britain’s Door Completely Shut?"
+  },
+  "ks3_local_history_detective::0": {
+    "id": "lhd_mk_dundee_archives",
+    "label": "Evidence Audit: Did 1967 Erase Milton Keynes’s Past — and Did Dundee’s Census Tell Everything?"
+  },
+  "ks3_local_history_detective::1": {
+    "id": "lhd_mk_dundee_archives",
+    "label": "Evidence Audit: Did 1967 Erase Milton Keynes’s Past — and Did Dundee’s Census Tell Everything?"
+  },
+  "ks3_local_history_detective::3": {
+    "id": "lhd_belfast_butetown_voices",
+    "label": "Evidence Audit: Did Official Files Capture Total War and Tiger Bay Completely?"
+  },
+  "ks3_local_history_detective::2": {
+    "id": "lhd_belfast_butetown_voices",
+    "label": "Evidence Audit: Did Official Files Capture Total War and Tiger Bay Completely?"
+  },
+  "ks3_local_history_detective::4": {
+    "id": "lhd_plinths_public_memory",
+    "label": "Evidence Audit: Did Britain’s Cities Agree on One Single Solution for Contested Statues?"
   }
 };

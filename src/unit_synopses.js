@@ -239,6 +239,18 @@ export const unitSynopses = {
       'Restoration, Plague, Great Fire & 1689 Bill of Rights',
     ],
   },
+  ks3_local_history_detective: {
+    period: 'AD 43 – Present',
+    synopsis:
+      'Five real UK regional exemplars — Milton Keynes, Dundee, Belfast, Cardiff’s Tiger Bay, and Bristol alongside Edinburgh — equip Years 7–9 pupils with transferable map-regression, census-linkage, war-memorial, oral-history, and public-memory methods applicable to any British postcode in five minutes using free public archives and a zero-server ?town=/?school= customiser.',
+    tags: [
+      'Map Regression & Palimpsest (Milton Keynes)',
+      'Adopt a House & School Logbooks (Dundee)',
+      'War Memorials & 1941 Blitz (Belfast)',
+      'Critical Oral History & Clearance (Cardiff)',
+      'Contested Public Memory (Bristol & Edinburgh)',
+    ],
+  },
   medieval_world_connected: {
     period: 'c. 900 – 1500',
     synopsis:
@@ -1119,6 +1131,8 @@ export const UNIT_HOME_HOOKS = {
     'Journey from Roman frontier soldiers on Hadrian’s Wall and Viking Jorvik through medieval Jewish and Flemish England, Black Tudors, Huguenot silk weavers, Equiano, Sancho, South Asian Ayahs and Lascars, Irish Famine arrivals, East End Jewish refuge, and the 1905 Aliens Act.',
   stuarts_civil_war:
     'Explore Stuart Britain and Ireland from the 1603 Union of the Crowns and Gunpowder Plot through Scottish, Irish, and English rebellions, Levellers and Diggers, the 1645–1647 witchcraft trials, Cromwell’s rule, the Plague and Great Fire, and the 1689 Bill of Rights.',
+  ks3_local_history_detective:
+    'Investigate five real UK regional exemplars — Milton Keynes, Dundee, Belfast, Cardiff’s Butetown, and Bristol alongside Edinburgh — to master map regression, census record linkage, war memorials, critical oral history, and contested public memory on your own town’s doorstep.',
   medieval_world_connected:
     'Journey from Abbasid Baghdad, Fatimid Cairo, and Umayyad Córdoba across monsoon Indian Ocean sea lanes and Mongol highways to Mansa Musa’s Mali, Great Zimbabwe, and Benin—testing chronicles against manuscripts, coins, and maps to see why Western Europe sat on the outer edge before 1500.',
   age_of_revolutions:

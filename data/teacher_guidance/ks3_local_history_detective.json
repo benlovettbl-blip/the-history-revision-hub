@@ -1,0 +1,134 @@
+{
+  "unit_id": "ks3_local_history_detective",
+  "title": "Local History Detective Toolkit: Landscapes, Archives & Public Memory",
+  "year_group": "Modular KS3 (Years 7–9)",
+  "overview": "A modular 5-enquiry KS3 local history toolkit combining five real UK regional exemplars (England, Scotland, Northern Ireland, Wales, plus an Edinburgh contrast) with a zero-server ?town= / ?school= customiser and free 5-minute postcode archive workbenches.",
+  "safeguarding_and_impartiality": "Strictly follow three rules: (1) Adopt a House uses ONLY teacher pre-selected pre-1921 public/historic addresses (never current pupil homes); (2) Oral History follows Oral History Society informed consent; (3) Enquiry 5 maintains strict UK Education Act 1996 s.406/407 impartiality — all sides condemn transatlantic slavery while fairly comparing Museum Relocation vs Retain & Explain.",
+  "lessons": [
+    {
+      "lesson_number": 1,
+      "id": "l1_milton_keynes_map_regression",
+      "title": "Enquiry 1: Peeling Back the Map — Landscapes & the \"Anywhere\" Principle",
+      "enquiry": "How far did modern planning transform Milton Keynes’s earlier landscape, and what continuity survived beneath?",
+      "primer": "Enquiry 1 equips Modular KS3 pupils to demolish the “nothing happened here” myth using W. G. Hoskins’s palimpsest concept and map regression across Milton Keynes, Wolverton, and Bradwell Abbey. Emphasise the Anywhere Principle: pupils immediately apply the exact same NLS Side-by-Side technique to their own postcode.",
+      "objectives": [
+        {
+          "objective": "Perform map regression backwards from a modern British town street to Victorian OS, Tithe, and medieval layers.",
+          "primer": "Use 1881–1886 OS Sheet 009 (Source A) to trace pre-1967 railways, settlements, and abbey land.",
+          "question": "What vanished and what survived between 1886 and 1967?"
+        },
+        {
+          "objective": "Explain the concept of a landscape palimpsest using Watling Street and Bradwell Abbey.",
+          "primer": "Link Hoskins’s 1955 statement (Source E) with the roadside milestone photograph (Source B).",
+          "question": "Why does a straight modern road sometimes prove ancient Roman planning?"
+        },
+        {
+          "objective": "Evaluate change versus continuity in a post-war planned town.",
+          "primer": "Balance dramatic 1967 housing and road transformation against surviving villages and modern heritage.",
+          "question": "How far did 1967 planning erase Milton Keynes’s past?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 1 reads Blocks 1–5 with Map Regression Source A–E; Lesson 2 runs the Living Graph Thinking Lab, Partner Talk, [Your Town] NLS Side-by-Side check, and 3-box extended analytical writing."
+    },
+    {
+      "lesson_number": 2,
+      "id": "l2_dundee_adopt_a_house",
+      "title": "Enquiry 2: Behind the Front Door — \"Adopt a House\", Censuses & School Logbooks",
+      "enquiry": "What can Victorian census returns and school logbooks in Dundee reveal about working families — and what do they hide?",
+      "primer": "Enquiry 2 introduces the secondary “Adopt a House” technique and Helen Southwood’s school-archive methodology (TH 193) via Dundee’s Lochee district. Pupils practise record linkage while learning to treat blank census columns and inspector bias as historical evidence.",
+      "objectives": [
+        {
+          "objective": "Test national Victorian stereotypes against local 1901 census patterns in Lochee.",
+          "primer": "Show how Dundee’s female jute-mill workforce overturned the single male-breadwinner claim.",
+          "question": "Why is checking regional census data vital before generalising about Britain?"
+        },
+        {
+          "objective": "Identify archival silences inside official census and school records.",
+          "primer": "Examine Source A’s blank wife-occupation boxes and Source D’s School Board viewpoint.",
+          "question": "What types of work and emotion disappear from official Victorian forms?"
+        },
+        {
+          "objective": "Apply ethical “Adopt a House” record linkage safely to historic pre-1921 addresses.",
+          "primer": "Teacher pre-selects 3–4 rich historic addresses (never current pupil homes).",
+          "question": "What extra clue appears when you pair a census return with a school logbook?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 1 reads Blocks 1–5 with Sources A–E; Lesson 2 completes the Paired Archival Margin Audit, Partner Talk, [Your Town] FreeCEN/School Logbook workbench, and 3-box Evidence essay."
+    },
+    {
+      "lesson_number": 3,
+      "id": "l3_belfast_total_war",
+      "title": "Enquiry 3: Names in Stone, Streets in Flames — Total War on Belfast’s Doorstep",
+      "enquiry": "What were the most far-reaching consequences of the two World Wars for Belfast’s streets, shipyards, and families?",
+      "primer": "Enquiry 3 trains pupils in triangulating Total War consequences across Belfast: free 1911 Irish Census streets, 1914–1918 memorials (36th Ulster & 10th/16th Irish Divisions), Easter Tuesday 1941 Blitz rubble (IWM H9464), nightly “ditchers”, and Dublin’s cross-border fire crews. Handle casualties solemnly.",
+      "objectives": [
+        {
+          "objective": "Trace immediate and longer-term consequences of both World Wars on Belfast streets and shipyards.",
+          "primer": "Use the 3-ring Shockwave Audit to move from 1916/1941 loss to displacement, industry halt, and rebuilding.",
+          "question": "Which wartime consequence lasted longest for ordinary families?"
+        },
+        {
+          "objective": "Link physical war memorials and CWGC records back to local household addresses.",
+          "primer": "Model reading Source A (repeated surnames) and Source B (equal bronze plaque).",
+          "question": "Why does linking a carved name back to one street change how we remember war?"
+        },
+        {
+          "objective": "Compare military frontline commemoration with civilian home-front Blitz evidence.",
+          "primer": "Pair IWM H9464 rubble clearance with “ditchers” and Éamon de Valera’s statement.",
+          "question": "How did the 1941 Blitz differ from 1914–1918 for Belfast families?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 1 reads Blocks 1–5 with Sources A–E; Lesson 2 runs the 3-Ring Shockwave Audit, Partner Talk, [Your Town] IWM/CWGC/BBC People’s War workbench, and 3-box Consequence essay."
+    },
+    {
+      "lesson_number": 4,
+      "id": "l4_cardiff_butetown_oral_history",
+      "title": "Enquiry 4: Memory Versus Minutes — Critical Oral History in Cardiff’s Tiger Bay",
+      "enquiry": "How differently did official council records and residents’ oral histories portray Butetown’s Tiger Bay and its 1960s demolition?",
+      "primer": "Enquiry 4 teaches critical oral history methodology (Alessandro Portelli + Oral History Society ethics) through Cardiff’s Butetown / Tiger Bay redevelopment. Pupils compare official municipal slum-clearance records against grassroots resident memories saved by Dr Glenn Jordan and the Butetown History & Arts Centre.",
+      "objectives": [
+        {
+          "objective": "Compare official council perspectives with residents’ oral histories of Butetown.",
+          "primer": "Use the Paradox Comparison Matrix to weigh housing conditions alongside social belonging.",
+          "question": "Why did planners and residents describe the exact same street so differently?"
+        },
+        {
+          "objective": "Apply Alessandro Portelli’s principle of subjectivity and cross-checking.",
+          "primer": "Contrast Source E with Sources B and C so pupils neither blindly trust nor dismiss memory.",
+          "question": "What does a memory reveal that a council minute leaves out?"
+        },
+        {
+          "objective": "Design ethical, open-ended oral history questions for a local resident.",
+          "primer": "Follow OHS guidelines: informed consent, open non-leading questions, and archival verification.",
+          "question": "Which written records would verify a local interviewee’s memory?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 1 reads Blocks 1–5 with Sources A–E; Lesson 2 fills the Official vs Memory Comparison Matrix, Partner Talk, [Your Town] OHS Interview Kit, and 3-box Similarity & Difference essay."
+    },
+    {
+      "lesson_number": 5,
+      "id": "l5_bristol_edinburgh_public_memory",
+      "title": "Enquiry 5: Who Owns the Plinth? Statues, Street Names & Contested Public Memory",
+      "enquiry": "Why do historians and local communities disagree so sharply about what should happen to contested monuments?",
+      "primer": "Enquiry 5 concludes the toolkit with strict UK statutory impartiality (Education Act 1996 s.406/407). Both sides unequivocally condemn transatlantic slavery while pupils weigh genuine heritage interpretations: Museum Relocation (Bristol M Shed / 2022 Commission) vs Retain & Explain (Historic England / Edinburgh’s Melville Monument debate).",
+      "objectives": [
+        {
+          "objective": "Distinguish between evidence-based history and civic public memory.",
+          "primer": "Use Colston’s 1895 plinth wording (Source C / Layer 2) to show how monuments reveal their builders’ values.",
+          "question": "What does a statue tell us about the era that paid for it?"
+        },
+        {
+          "objective": "Compare two major heritage interpretations impartially: Museum Relocation vs Retain & Explain.",
+          "primer": "Balance Source C (We Are Bristol Commission 2022) against Sources D & E (Historic England + Edinburgh debate).",
+          "question": "Why can well-informed people still reach different conclusions?"
+        },
+        {
+          "objective": "Draft a balanced 60-word interpretive plaque proposal for a local site.",
+          "primer": "Use NHLE / Missing Pieces Project to spot under-represented heritage in the pupil’s own town.",
+          "question": "What makes an explanatory plaque historically fair rather than a slogan?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 1 reads Blocks 1–5 with Sources A–E; Lesson 2 completes the Historian/Public-Memory Extract Audit, Partner Talk, [Your Town] NHLE/Missing Pieces audit, and 3-box Interpretations essay."
+    }
+  ]
+}

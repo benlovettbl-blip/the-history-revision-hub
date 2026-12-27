@@ -35,6 +35,7 @@ import { KS2_ROMANS_CURATED } from './ks2_romans.js';
 import { KS2_STONE_TO_IRON_AGE_CURATED } from './ks2_stone_to_iron_age.js';
 import { KS2_VICTORIAN_BRITAIN_CURATED } from './ks2_victorian_britain.js';
 import { KS2_WW2_CURATED } from './ks2_ww2.js';
+import { KS3_LOCAL_HISTORY_DETECTIVE_CURATED } from './ks3_local_history_detective.js';
 import { MAOS_CHINA_CURATED } from './maos_china.js';
 import { MEDIEVAL_ENGLAND_CURATED } from './medieval_england.js';
 import { MEDIEVAL_WORLD_CONNECTED_CURATED } from './medieval_world_connected.js';
@@ -88,6 +89,7 @@ export const ALL_UNIT_CURATED = {
   ...KS2_STONE_TO_IRON_AGE_CURATED,
   ...KS2_VICTORIAN_BRITAIN_CURATED,
   ...KS2_WW2_CURATED,
+  ...KS3_LOCAL_HISTORY_DETECTIVE_CURATED,
   ...MAOS_CHINA_CURATED,
   ...MEDIEVAL_ENGLAND_CURATED,
   ...MEDIEVAL_WORLD_CONNECTED_CURATED,

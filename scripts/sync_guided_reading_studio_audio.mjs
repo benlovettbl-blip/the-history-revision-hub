@@ -47,6 +47,7 @@ export const KS2_KS3_GUIDED_READING_UNITS = [
   'medieval_world_connected',
   'monarchy_religion_power',
   'stuarts_civil_war',
+  'ks3_local_history_detective',
   'water_and_sanitation',
   'first_british_empire',
   'industrialisation_and_empire',

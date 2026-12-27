@@ -1942,5 +1942,68 @@
     "coverPullQuote": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he.”",
     "coverPullAttribution": "Thomas Rainsborough · Putney, 1647",
     "coverHook": "Gunpowder lanterns, flying stools, Putney votes, a brave vicar, Milton’s silence, and London burning."
+  },
+  "ks3_local_history_detective": {
+    "tone": "ks3",
+    "eraSceneSetter": "Walk muddy footpaths beneath Milton Keynes’s roundabouts, listen for the six o’clock jute whistle in Dundee’s Lochee, ride dark blackout roads north with thirteen fire engines toward burning Belfast, sit beside cassette tapes and shoeboxes in Cardiff’s Tiger Bay, and step between a museum gallery in Bristol and a tall stone column in Edinburgh.",
+    "coverHighlights": [
+      "Medieval abbey walls hiding beside a brand-new 1967 grid city",
+      "A weekly school logbook explaining tired half-timers beneath Cox’s Stack",
+      "Thirteen fire engines racing north through blackout roads in April 1941",
+      "Two UK cities choosing opposite ways to face contested monuments"
+    ],
+    "stories": [
+      {
+        "teaser": "Step off a concrete roundabout in Milton Keynes and medieval abbey stone pokes straight through the park.",
+        "printCredit": "Planning Records & W. G. Hoskins · 1967",
+        "sceneLead": "Outsiders assumed the new city began on blank fields—yet older roads, canals, and villages still lay underneath.",
+        "sparkSummary": "Map regression peels back 1967 roads to uncover Victorian rails, canals, 1840s tithes, and Roman Watling Street.",
+        "coverQuote": "No town ever begins on a truly **blank page**.",
+        "coverSpeaker": "Milton Keynes · 1967"
+      },
+      {
+        "teaser": "A tidy 1901 census line hides a sleepy Tuesday morning until you open the school logbook beside it.",
+        "printCredit": "Dundee Mill & School Records · 1890s–1901",
+        "sceneLead": "Beneath Cox’s Stack in Lochee, young half-timers split each weekday between roaring looms and slate desks.",
+        "sparkSummary": "Pairing census columns with headteachers’ weekly logbooks exposes the daily cost of industrial boom.",
+        "coverQuote": "Children carried **lint on their cuffs** and tired backs into arithmetic.",
+        "coverSpeaker": "Lochee, Dundee · 1901"
+      },
+      {
+        "teaser": "On Easter Tuesday 1941, thirteen red fire engines roll north across a wartime border into burning Belfast.",
+        "printCredit": "Belfast Blitz Records · April 1941",
+        "sceneLead": "With water mains shattered and skies lit red, volunteer crews drove north through pitch-black roads.",
+        "sparkSummary": "Neutral crews answering an urgent call reveal human solidarity beside the devastation of total war.",
+        "coverQuote": "Thirteen fire appliances pulled out into **pitch-black country roads**.",
+        "coverSpeaker": "Dublin to Belfast · 15 April 1941"
+      },
+      {
+        "teaser": "Over mugs of tea and battered shoeboxes, Tiger Bay elders record what city council files left out.",
+        "printCredit": "Butetown History & Arts Centre · 1988",
+        "sceneLead": "Council minutes logged damp walls in Loudoun Square—yet almost never recorded the warmth of its streets.",
+        "sparkSummary": "Cross-checking official plans beside kitchen-table tapes shows both physical repair and lost belonging.",
+        "coverQuote": "Torn brick rows broke friendships that **no tower block** easily replaced.",
+        "coverSpeaker": "Butetown, Cardiff · 1988"
+      },
+      {
+        "teaser": "Bristol moves bronze onto a gallery floor while Edinburgh keeps stone standing with a sharper plaque.",
+        "printCredit": "Bristol & Edinburgh Records · 1895–2023",
+        "sceneLead": "Two UK cities studied the same painful slave-trade links and rejected slavery in sharply different ways.",
+        "sparkSummary": "History tests proof carefully; public memory decides what shared streets ought to honour or explain.",
+        "coverQuote": "One moved bronze into a gallery while the other left **stone on the skyline**.",
+        "coverSpeaker": "Bristol & Edinburgh · 2020–2023"
+      }
+    ],
+    "coverStyle": "atlas_teal",
+    "coverFocalPos": "50% 44%",
+    "coverHighlightPages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "coverPullQuote": "“Walk a single muddy footpath beside the new grid and older centuries poke straight through the grass.”",
+    "coverPullAttribution": "Local History Detective Toolkit · Four Nations",
+    "coverHook": "Hidden abbey walls, tired mill half-timers, thirteen night-time fire engines, Tiger Bay tapes, and two contested plinths."
   }
 }

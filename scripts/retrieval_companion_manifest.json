@@ -1154,6 +1154,27 @@
       "minQuestionPt": 10.6,
       "minAnswerPt": 10.6
     },
+    "ks3_local_history_detective": {
+      "unit": "ks3_local_history_detective",
+      "variant": "main",
+      "stage": "ks3",
+      "title": "Local History Detective Toolkit: Landscapes, Archives & Public Memory",
+      "pdf": "pdfs/ks3_local_history_detective_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ks3_local_history_detective_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/ks3_local_history_detective/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/ks3_local_history_detective/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
+      "lessons": 5,
+      "questions": 58,
+      "throwbacks": 8,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
     "ks3_migration_britain": {
       "unit": "ks3_migration_britain",
       "variant": "main",
@@ -1688,5 +1709,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-26T21:36:58.070Z"
+  "generatedAt": "2026-12-27T02:42:51.954Z"
 }

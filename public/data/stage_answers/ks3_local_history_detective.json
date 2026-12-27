@@ -1,0 +1,866 @@
+{
+  "unit_id": "ks3_local_history_detective",
+  "plain_english_verified": true,
+  "lessons": {
+    "l1_milton_keynes_map_regression": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "In January 1967, the government designated nearly 22,000 acres in Buckinghamshire for Milton Keynes."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Wide boulevards and roundabouts made outsiders assume the new city lacked a past."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "W. G. Hoskins warned that landscapes only look blank when people stop looking closely at the ground."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "1967 planning looked brand new, yet older layers waited underneath."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "The Grid-City Myth mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "13ecda0847",
+        "prose_fp": "d98d9f86",
+        "question_hash": "e9ec9e2c74"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Working backwards through maps reveals Wolverton Railway Works built in 1838 beside red-brick workers’ rows."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "The cast-iron Iron Trunk Aqueduct of 1811 carried canal boats above the River Great Ouse."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Victorian 1880s town maps prove heavy transport crossed these fields a century before 1967."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "1811 canal aqueducts and 1838 rail works already crossed the valley."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Iron Canals and Railway Works mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "960fda9f70",
+        "prose_fp": "919d6a47",
+        "question_hash": "ba94bf15d9"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Detailed 1840s tithe maps named hedges, orchards, and tenants so churches could collect cash instead of grain."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Thirteen older villages and hamlets, including Bletchley and Loughton, sat inside the later city border."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Norman scribes listed Milton, Bradwell, and Wolverton inside the 1086 Domesday Book."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "1840s tithe maps and 1086 Domesday preserved thirteen older parishes."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Tithe Maps and Thirteen Villages mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "c4a7c7661b",
+        "prose_fp": "96eb5c3e",
+        "question_hash": "2d2a1ff0f8"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Roman Watling Street, laid after AD 43, still slices diagonally across Milton Keynes as the A5."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Coaching towns such as Stony Stratford grew along that ancient straight road."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Hoskins compared England’s landscape to a palimpsest where older ink still shows beneath modern tarmac."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Watling Street, now the A5, showed Roman lines surviving under modern tarmac."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Roman Roads and the Palimpsest mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "3dcfa263f2",
+        "prose_fp": "66e74588",
+        "question_hash": "4ea15f531e"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Planners preserved Bradwell Abbey’s medieval chapel and grounds inside parkland wrapped by new grid roads."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Milton Keynes now protects both ancient barns and the 1978 Concrete Cows on its heritage register."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Even a young planned city mixes rapid surface transformation with real layered continuity."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Bradwell Abbey and 1978 art prove even young towns hold layered heritage."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Continuity and Modern Heritage mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "7346632a99",
+        "prose_fp": "6c496d07",
+        "question_hash": "3428458203"
+      }
+    ],
+    "l2_dundee_adopt_a_house": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Dundee earned the nickname Juteopolis as steam mills spun Bengal plant fibre into sacks and rope."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Camperdown Works in Lochee employed roughly 5,000 people beneath Cox’s Stack."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Unlike heavy coal towns, Dundee relied largely on women and girls as its main wage-earners."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Dundee’s jute mills depended largely on women and girls for factory shifts."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Juteopolis and Camperdown Works mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "770ecd3e7a",
+        "prose_fp": "de4b7859",
+        "question_hash": "66311a31e9"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Tracking one pre-1921 front door across ten-year censuses lets historians see real working families."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Irish migrants from Donegal, Monaghan, and Tyrone helped earn Lochee the nickname Little Tipperary."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Many 1901 census returns show women heading households, overturning the single male-breadwinner myth."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "1901 census pages exposed Irish roots and female-headed households."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Adopting a House in Little Tipperary mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "4f972cd7ce",
+        "prose_fp": "ec90d5c6",
+        "question_hash": "15338448c1"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Enumerators knocked on just one Sunday night every decade, missing travelling sailors and seasonal workers."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Unpaid housework, cleaning, laundry, and childcare were routinely left blank beside occupation."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Blank lines create an archival silence that careless readers mistake for doing no work."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "One-night snapshots and blank job lines left unpaid labour invisible."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "What Census Columns Hide mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "210af35995",
+        "prose_fp": "95b89962",
+        "question_hash": "d217531ffb"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Scotland’s 1872 Education Act introduced weekly headteacher logbooks checked by school inspectors."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Dundee logbooks capture exhausted half-timers splitting each weekday between mill shifts and lessons."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Inspectors often blamed wilful truancy even when families desperately needed a child’s weekly shillings."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Weekly diaries captured exhausted half-timers alongside inspector bias."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Inside Dundee School Logbooks mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "9dfb408076",
+        "prose_fp": "f700e813",
+        "question_hash": "7bcac0c378"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Linking Lochee census rows to Dundee headteacher logbooks turns dry ink into one child’s real week."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "The census catches migration and women earners while logbooks record epidemics and school pressure."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Questioning both sources together exposes blank columns and official perspective bias."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Cross-checking Lochee schedules and logbooks reveals fuller family lives."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Linking Two Archives, Testing Silences mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "7bf8364722",
+        "prose_fp": "46d31085",
+        "question_hash": "c28d072dd6"
+      }
+    ],
+    "l3_belfast_total_war": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Free 1911 Irish census forms capture crowded Belfast terraces packed with linen and Harland and Wolff workers."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Unionist and nationalist politics divided the city deeply over Irish Home Rule."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "On those doorstep sheets, neighbours shared hard factory shifts and growing pre-war tension."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "1911 census streets pulsed with linen and Harland & Wolff workers."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "A Bustling Shipyard City mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "ab44df33bb",
+        "prose_fp": "6f7f9b8f",
+        "question_hash": "029f5ce64e"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Thousands volunteered for the 36th Ulster Division and the 10th and 16th Irish Divisions."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Heavy losses on 1 July 1916 at the Somme emptied terraced doorways across Belfast."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Because fallen soldiers were buried abroad under equal stone headstones, towns raised local stone memorials."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "1916 Somme losses abroad sparked local stone memorials and equal plaques."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Empty Doors and Carved Stone mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "4b9ff63cfb",
+        "prose_fp": "37b7183e",
+        "question_hash": "0093012baf"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Twenty-three years after 1918, German bombers struck Belfast’s shipyards and packed northern terraces."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Weak anti-aircraft defences and too few shelters left civilians badly exposed on Easter Tuesday 1941."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "More than 700 civilians died that night and over half of Belfast’s housing stock suffered damage."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "April 1941 raids killed over 700 civilians and damaged half the city."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Easter Tuesday Strikes Home mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "a7e9511200",
+        "prose_fp": "d08ca53e",
+        "question_hash": "aa809cb548"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Residents nicknamed ditchers walked out nightly to sleep beneath Cavehill hedges and farm barns."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Neutral Ireland sent thirteen fire crews north from Dublin, Drogheda, and Dundalk to fight the flames."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "May fire raids slowed full warship production at Harland and Wolff until late autumn 1941."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Families slept under Cavehill while thirteen Irish fire crews rushed north."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Ditchers and Cross-Border Aid mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "a6ddc21bf7",
+        "prose_fp": "7a20e4d7",
+        "question_hash": "777f85c6ad"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "The First World War took young soldiers overseas, leaving carved stone tablets and bronze plaques at home."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "The Second World War brought bombs directly onto Belfast’s own roofs, forcing mass nightly flight."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Linking Harland and Wolff slipways, memorials, and CWGC records exposes grief, displacement, and cross-border aid."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Memorials, shipyards, and archives together reveal total war’s full toll."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Reading Two Wars on One Street mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "8e6948485d",
+        "prose_fp": "2b66af8e",
+        "question_hash": "2500200067"
+      }
+    ],
+    "l4_cardiff_butetown_oral_history": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Welsh steam coal turned Cardiff’s Bute Docks into a global port from the 1880s onward."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Behind the Pierhead Building, Butetown housed families from more than fifty nations around Loudoun Square."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Outside press painted Tiger Bay as rough, whereas residents remembered a tight-knit, welcoming home."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Coal ships built a diverse community around Loudoun Square."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Cardiff Docks and Fifty-Seven Nations mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "a67a77eeac",
+        "prose_fp": "c48dd156",
+        "question_hash": "f075c9551d"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "During the 1960s, Cardiff City Council pursued national slum-clearance rebuilding programmes."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Official minutes accurately noted damp walls, outside toilets, ageing pipes, and crowded rooms."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Tidy technical planning files rarely recorded how demolition would affect everyday neighbourhood trust."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "1960s planners logged dampness and outside toilets as urgent defects."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Official Minutes and Slum Clearance mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "c80cf0cf84",
+        "prose_fp": "7bb57ec2",
+        "question_hash": "42309d58d5"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Bulldozers flattened Loudoun Square’s Victorian terraces, boarding houses, and independent corner shops."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "New concrete flats gave families indoor plumbing, modern heating, and dry roofs."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Scattering lifelong neighbours broke informal childcare and shared street support networks."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Demolition added indoor plumbing yet scattered longtime neighbours."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Bulldozing Loudoun Square mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "7cfdde8b75",
+        "prose_fp": "d0ca8aae",
+        "question_hash": "69a0e96541"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "In 1988, Dr Glenn Jordan joined Butetown volunteers to save family photographs and taped life stories."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Weekly community classes grew into the Butetown History and Arts Centre archive."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Alessandro Portelli argued that subjective memory reveals feelings and meaning even if exact years blur."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "1988 oral history tapes captured dockside life ignored by officials."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Saving Voices Before They Vanished mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "9d5b73c038",
+        "prose_fp": "689c03af",
+        "question_hash": "e3a88e4a99"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Council reports proved real housing defects while framing demolition as neat technical progress."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "BHAC oral histories preserved community warmth and grief, though memory sometimes softened leaky roofs."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Cross-checking Loudoun Square’s minutes beside the tape archive gives fuller, fairer local history."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Cross-checking minutes and tapes balances facts with lived experience."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Memory Beside Official Records mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "ce2cf69c43",
+        "prose_fp": "0b91e427",
+        "question_hash": "3f9ddec634"
+      }
+    ],
+    "l5_bristol_edinburgh_public_memory": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "In 1895, Victorian Bristol citizens raised a bronze statue honouring merchant Edward Colston."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Its plinth praised civic charity funded long before while omitting his Royal African Company role."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Public monuments reveal more about the values of the generation that built them than the whole past."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "1895 plinth celebrated philanthropy while hiding Royal African Company links."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Bronze Honour and Hidden Cargo mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "b613d4f7aa",
+        "prose_fp": "528ede73",
+        "question_hash": "0aa4a28cd6"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Campaigners spent decades pressing Bristol to add wording explaining Colston’s link to transatlantic slavery."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "A 2018 draft plaque stalled after heated arguments over how blunt its wording should be."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "On 7 June 2020, demonstrators pulled the statue down into Bristol Harbour, sparking a nationwide debate."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Years of stalled plaque talks boiled over on 7 June 2020."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Stalled Plaques and June 7 mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "117def2183",
+        "prose_fp": "1f0a27e1",
+        "question_hash": "039e10ebd3"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Bristol formed the independent We Are Bristol History Commission, collecting nearly 14,000 public responses."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "In February 2022, 80 percent of Bristol respondents backed displaying the statue indoors inside M Shed."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Keeping June 2020 protest paint preserved both the 1895 monument and the modern protest as evidence."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "80% of Bristol respondents backed honest context inside M Shed museum."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Bristol’s Museum Relocation Choice mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "e67e30a118",
+        "prose_fp": "9773f248",
+        "question_hash": "39f0ff8603"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Historic England backed retain and explain, leaving listed stonework in place with added context plaques."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Edinburgh debated Henry Dundas’s 1827 Melville Monument and his 1792 gradual abolition amendment."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Historians including Tom Devine, Angela McCarthy, and Stephen Mullen warned against oversimplified plaque slogans."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Keep-and-explain plaques faced heated debate over Henry Dundas’s motives."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Edinburgh’s Retain-and-Explain Row mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "741ee89ec8",
+        "prose_fp": "dd3080f8",
+        "question_hash": "0f9afaa632"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Both cities condemned transatlantic slavery yet disagreed on whether pedestals honour figures unfairly."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "History tests archival evidence carefully, whereas public memory decides whom a city visibly honours."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Bristol’s M Shed, Edinburgh’s St Andrew Square pillar, and Missing Pieces invite evidence-led local choices."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Careful evidence must guide whether sites keep, explain, move, or add plaques."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "History Versus Public Memory mattered in this enquiry because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "194dd2c110",
+        "prose_fp": "83ab4c1c",
+        "question_hash": "ceb8aa2d3d"
+      }
+    ]
+  }
+}

@@ -24,6 +24,7 @@ const ACCENTS = {
   ks2_kingdom_of_benin: '#9a3412',
   ks2_victorian_britain: '#4c1d95',
   ks2_local_history_detective: '#334155',
+  ks3_local_history_detective: '#0369a1',
   ks2_stone_to_iron_age: '#57534e',
   ks2_anglo_saxons_vikings: '#1e3a8a',
   // Key Stage 3
@@ -73,6 +74,7 @@ const KS3_UNITS = new Set([
   'great_war_part2',
   'interwar_ww2',
   'ks3_migration_britain',
+  'ks3_local_history_detective',
   'stuarts_civil_war',
   'medieval_world_connected',
   'the_shoah',

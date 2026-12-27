@@ -92,6 +92,7 @@ export const UNITS_WITH_SOURCE_TOURS = new Set([
   'maos_china',
   'age_of_revolutions',
   'stuarts_civil_war',
+  'ks3_local_history_detective',
   'ks3_migration_britain',
   'masterpiece_gallery',
 ]);
@@ -126,6 +127,7 @@ export const UNITS_WITH_OVERTURES = new Set([
   'aqa_power_people',
   'aqa_migration_empires',
   'stuarts_civil_war',
+  'ks3_local_history_detective',
   'ks3_migration_britain',
   'cie_20c_core',
   'cie_germany',

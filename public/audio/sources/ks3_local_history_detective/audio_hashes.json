@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "clips": {
+    "l1_milton_keynes_map_regression_sA": {
+      "hash": "1217308a24c3834d",
+      "bytes": 73677,
+      "voiceKey": "male_historian",
+      "badge": "Ordnance Survey Six-Inch Map",
+      "updatedAt": "2026-12-27T02:45:34.791Z"
+    },
+    "l1_milton_keynes_map_regression_sC": {
+      "hash": "b6d5d8b987dea49a",
+      "bytes": 67341,
+      "voiceKey": "male_historian",
+      "badge": "Concrete Cows Sculpture at Centr…",
+      "updatedAt": "2026-12-27T02:45:35.026Z"
+    },
+    "l1_milton_keynes_map_regression_sE": {
+      "hash": "da934881a6a6b1cf",
+      "bytes": 64749,
+      "voiceKey": "male_historian",
+      "badge": "W. G. Hoskins (1955)",
+      "updatedAt": "2026-12-27T02:45:35.285Z"
+    },
+    "l2_dundee_adopt_a_house_sA": {
+      "hash": "755ee828b566e539",
+      "bytes": 107853,
+      "voiceKey": "male_historian",
+      "badge": "Handwritten Victorian Census Enu…",
+      "updatedAt": "2026-12-27T02:45:35.859Z"
+    },
+    "l2_dundee_adopt_a_house_sC": {
+      "hash": "c4e8cbdb60c8bfdc",
+      "bytes": 122445,
+      "voiceKey": "male_historian",
+      "badge": "Typical Lochee Tenement Househol…",
+      "updatedAt": "2026-12-27T02:45:36.188Z"
+    },
+    "l2_dundee_adopt_a_house_sE": {
+      "hash": "fb4da65edc42f475",
+      "bytes": 82317,
+      "voiceKey": "male_historian",
+      "badge": "Jute Mill Working Day Descriptio…",
+      "updatedAt": "2026-12-27T02:45:36.460Z"
+    },
+    "l5_bristol_edinburgh_public_memory_sD": {
+      "hash": "641f347e14cb4899",
+      "bytes": 157677,
+      "voiceKey": "female_historian",
+      "badge": "Historic England “Retain and Exp…",
+      "updatedAt": "2026-12-27T02:45:37.445Z"
+    },
+    "l1_milton_keynes_map_regression_sB": {
+      "hash": "b58ac8b2c8a1bc52",
+      "bytes": 56493,
+      "voiceKey": "female_historian",
+      "badge": "Stone Milestone on Watling Stree…",
+      "updatedAt": "2026-12-27T02:45:38.546Z"
+    },
+    "l1_milton_keynes_map_regression_sD": {
+      "hash": "4136b1ee98a18444",
+      "bytes": 88941,
+      "voiceKey": "female_historian",
+      "badge": "Translated Domesday Book Entry f…",
+      "updatedAt": "2026-12-27T02:45:38.814Z"
+    },
+    "l2_dundee_adopt_a_house_sB": {
+      "hash": "12029911eca69256",
+      "bytes": 66477,
+      "voiceKey": "female_historian",
+      "badge": "Verdant Works Jute Mill Courtyar…",
+      "updatedAt": "2026-12-27T02:45:39.078Z"
+    },
+    "l2_dundee_adopt_a_house_sD": {
+      "hash": "7e7d8c9bffb6c3c6",
+      "bytes": 79629,
+      "voiceKey": "female_historian",
+      "badge": "Summary of Dundee School Board H…",
+      "updatedAt": "2026-12-27T02:45:39.346Z"
+    },
+    "l3_belfast_total_war_sB": {
+      "hash": "68220b2b5bc4c3d1",
+      "bytes": 88941,
+      "voiceKey": "female_historian",
+      "badge": "First World War Bronze Memorial…",
+      "updatedAt": "2026-12-27T02:45:39.627Z"
+    },
+    "l3_belfast_total_war_sD": {
+      "hash": "203975073a17619d",
+      "bytes": 85773,
+      "voiceKey": "female_historian",
+      "badge": "Wartime Account of Belfast “Ditc…",
+      "updatedAt": "2026-12-27T02:45:39.908Z"
+    },
+    "l4_cardiff_butetown_oral_history_sB": {
+      "hash": "d01a17dd45cfa531",
+      "bytes": 81933,
+      "voiceKey": "female_historian",
+      "badge": "Typical 1960s Official Slum-Clea…",
+      "updatedAt": "2026-12-27T02:45:40.180Z"
+    },
+    "l4_cardiff_butetown_oral_history_sD": {
+      "hash": "ee0fe3ba09a6b569",
+      "bytes": 81357,
+      "voiceKey": "female_historian",
+      "badge": "Dr Glenn Jordan on Founding the…",
+      "updatedAt": "2026-12-27T02:45:40.512Z"
+    },
+    "l5_bristol_edinburgh_public_memory_sA": {
+      "hash": "34a313bb96e430f6",
+      "bytes": 57933,
+      "voiceKey": "male_historian",
+      "badge": "Edward Colston Statue Displayed…",
+      "updatedAt": "2026-12-27T02:45:42.127Z"
+    },
+    "l5_bristol_edinburgh_public_memory_sB": {
+      "hash": "ed1c10508897e988",
+      "bytes": 69261,
+      "voiceKey": "male_historian",
+      "badge": "Portrait of Henry Dundas",
+      "updatedAt": "2026-12-27T02:45:42.445Z"
+    },
+    "l5_bristol_edinburgh_public_memory_sC": {
+      "hash": "da437cc628b7d655",
+      "bytes": 84909,
+      "voiceKey": "male_historian",
+      "badge": "We Are Bristol History Commissio…",
+      "updatedAt": "2026-12-27T02:45:42.869Z"
+    },
+    "l5_bristol_edinburgh_public_memory_sE": {
+      "hash": "3d1a00d0c98eddd7",
+      "bytes": 80493,
+      "voiceKey": "male_historian",
+      "badge": "Historians’ Caution on Presentis…",
+      "updatedAt": "2026-12-27T02:45:43.168Z"
+    },
+    "l3_belfast_total_war_sA": {
+      "hash": "03a6f5cb381be6d3",
+      "bytes": 102669,
+      "voiceKey": "male_historian",
+      "badge": "Parish Church 1914",
+      "updatedAt": "2026-12-27T02:45:44.587Z"
+    },
+    "l3_belfast_total_war_sC": {
+      "hash": "fb892557c28a8e06",
+      "bytes": 112077,
+      "voiceKey": "male_historian",
+      "badge": "Belfast Blitz Casualty & Housing…",
+      "updatedAt": "2026-12-27T02:45:44.871Z"
+    },
+    "l3_belfast_total_war_sE": {
+      "hash": "81832755317c7e02",
+      "bytes": 32109,
+      "voiceKey": "male_historian",
+      "badge": "Éamon de Valera on Sending Fire…",
+      "updatedAt": "2026-12-27T02:45:45.054Z"
+    },
+    "l4_cardiff_butetown_oral_history_sA": {
+      "hash": "078a2e5d07cccfcd",
+      "bytes": 71949,
+      "voiceKey": "male_historian",
+      "badge": "Uher 4000 Report Portable Field…",
+      "updatedAt": "2026-12-27T02:45:45.534Z"
+    },
+    "l4_cardiff_butetown_oral_history_sC": {
+      "hash": "99383e6c87ad1adc",
+      "bytes": 75693,
+      "voiceKey": "male_historian",
+      "badge": "Butetown Resident Memories of Ol…",
+      "updatedAt": "2026-12-27T02:45:45.776Z"
+    },
+    "l4_cardiff_butetown_oral_history_sE": {
+      "hash": "fdfe25953b2dcd6b",
+      "bytes": 48237,
+      "voiceKey": "male_historian",
+      "badge": "Alessandro Portelli (1991)",
+      "updatedAt": "2026-12-27T02:45:45.995Z"
+    }
+  }
+}

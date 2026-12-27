@@ -1,0 +1,155 @@
+{
+  "unit_id": "ks3_local_history_detective",
+  "terms": [
+    {
+      "term": "Antiquarianism",
+      "definition": "Collecting old local facts or curiosities for their own sake without asking a wider historical question.",
+      "lesson": 1,
+      "pronunciation": "an-tih-KWAIR-ee-un-iz-um"
+    },
+    {
+      "term": "Palimpsest",
+      "definition": "A reused page where older writing still shows beneath new ink — used for layered historic landscapes.",
+      "lesson": 1,
+      "pronunciation": "PAL-imp-sest"
+    },
+    {
+      "term": "Map Regression",
+      "definition": "Working backwards from a modern map through older OS, tithe, and estate maps to uncover past layers.",
+      "lesson": 1,
+      "pronunciation": "map ree-GRESH-un"
+    },
+    {
+      "term": "Tithe Map",
+      "definition": "Detailed 1840s parish map recording field names, owners, and tenants to convert church tithes into cash.",
+      "lesson": 1,
+      "pronunciation": "TYTH map"
+    },
+    {
+      "term": "Ordnance Survey",
+      "definition": "Britain’s national mapping agency, founded in 1791, famous for accurate late-Victorian parish plans.",
+      "lesson": 1,
+      "pronunciation": "ORD-nuns SER-vay"
+    },
+    {
+      "term": "New Town",
+      "definition": "A planned British town designated after 1946 to relieve overcrowding; Milton Keynes began in 1967.",
+      "lesson": 1,
+      "pronunciation": "nyoo TOWN"
+    },
+    {
+      "term": "Census Schedule",
+      "definition": "Official ten-year household sheet recording name, age, job, relationship, and birthplace on one night.",
+      "lesson": 2,
+      "pronunciation": "SEN-sus SHED-yool"
+    },
+    {
+      "term": "Enumerator",
+      "definition": "Local official paid to deliver, collect, and copy household census returns into parish books.",
+      "lesson": 2,
+      "pronunciation": "ee-NYOO-mer-ay-ter"
+    },
+    {
+      "term": "Record Linkage",
+      "definition": "Matching the same person or street address across two separate archives, such as a census and logbook.",
+      "lesson": 2,
+      "pronunciation": "REK-ord LINK-ij"
+    },
+    {
+      "term": "Half-Timer",
+      "definition": "A Victorian child splitting each weekday between factory mill shifts and compulsory school lessons.",
+      "lesson": 2,
+      "pronunciation": "HAHF-ty-mer"
+    },
+    {
+      "term": "School Logbook",
+      "definition": "Weekly diary kept by a headteacher recording attendance, illnesses, inspector visits, and exemptions.",
+      "lesson": 2,
+      "pronunciation": "SKOOL LOG-book"
+    },
+    {
+      "term": "Archival Silence",
+      "definition": "Important details omitted by official records, such as unpaid housework or private working-class fear.",
+      "lesson": 2,
+      "pronunciation": "ar-KY-vul SY-luns"
+    },
+    {
+      "term": "Total War",
+      "definition": "Conflict mobilising entire economies and targeting civilian towns as well as armies at the front.",
+      "lesson": 3,
+      "pronunciation": "TOH-tul WOR"
+    },
+    {
+      "term": "Ditchers",
+      "definition": "Belfast residents who left the city nightly during the 1941 Blitz to sleep in fields, ditches, and barns.",
+      "lesson": 3,
+      "pronunciation": "DICH-erz"
+    },
+    {
+      "term": "War Memorial",
+      "definition": "Stone tablet, cross, or hall built by a community after war to name local residents who died serving.",
+      "lesson": 3,
+      "pronunciation": "WOR muh-MOR-ee-ul"
+    },
+    {
+      "term": "CWGC",
+      "definition": "Commonwealth War Graves Commission — maintains uniform stone headstones for over 1.7 million war dead.",
+      "lesson": 3,
+      "pronunciation": "see-dub-ul-yoo-jee-SEE"
+    },
+    {
+      "term": "Oral History",
+      "definition": "Recording spoken memories of living witnesses and cross-checking them against written archives.",
+      "lesson": 4,
+      "pronunciation": "OR-ul HIS-tuh-ree"
+    },
+    {
+      "term": "Subjectivity",
+      "definition": "Personal feelings, memories, and viewpoint shaping how a witness recalls and tells past events.",
+      "lesson": 4,
+      "pronunciation": "sub-jek-TIV-ih-tee"
+    },
+    {
+      "term": "Cross-Checking",
+      "definition": "Comparing spoken memories with maps, censuses, press reports, and minutes to spot agreement and gaps.",
+      "lesson": 4,
+      "pronunciation": "KROS-chek-ing"
+    },
+    {
+      "term": "Slum Clearance",
+      "definition": "Post-war council demolitions replacing damp Victorian terraces with modern estates and tower blocks.",
+      "lesson": 4,
+      "pronunciation": "slum KLEER-uns"
+    },
+    {
+      "term": "Public Memory",
+      "definition": "How later generations choose to honour, debate, or forget parts of the past in public space.",
+      "lesson": 5,
+      "pronunciation": "PUB-lik MEM-uh-ree"
+    },
+    {
+      "term": "Contested Heritage",
+      "definition": "Monuments, buildings, or street names linked to painful pasts over which communities strongly disagree.",
+      "lesson": 5,
+      "pronunciation": "kun-TES-tid HEH-rih-tij"
+    },
+    {
+      "term": "Retain and Explain",
+      "definition": "Heritage policy keeping listed monuments standing while adding plaques giving balanced context.",
+      "lesson": 5,
+      "pronunciation": "ree-TAYN and ik-SPLAYN"
+    },
+    {
+      "term": "Listed Building",
+      "definition": "Structure officially protected by Historic England, Cadw, HES, or NI Heritage for historic significance.",
+      "lesson": 5,
+      "pronunciation": "LIS-tid BIL-ding"
+    },
+    {
+      "term": "Missing Pieces Project",
+      "definition": "Historic England project inviting communities to add overlooked photos and stories to listed sites.",
+      "lesson": 5,
+      "pronunciation": "MIS-ing PEE-siz"
+    }
+  ]
+}

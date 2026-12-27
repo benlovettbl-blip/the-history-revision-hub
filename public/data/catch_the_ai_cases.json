@@ -12218,6 +12218,226 @@
           "correctedSentence": "Magistrates’ letters, Acts of Parliament, and Commons debates record official voices, leaving ordinary Irish famine arrivals and poor tailors unrecorded without community writing like Israel Zangwill’s."
         }
       ]
+    },
+    {
+      "id": "lhd_mk_dundee_archives",
+      "unitId": "ks3_local_history_detective",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Local History Detective",
+      "lessonIndex": 0,
+      "lessonId": "l1_milton_keynes_map_regression",
+      "lessonLabel": "Enquiries 1 & 2: Milton Keynes Maps & Dundee Census Silences",
+      "title": "Did 1967 Erase Milton Keynes’s Past — and Did Dundee’s Census Tell Everything?",
+      "examLink": "KS3 Enquiry: Map Regression, Census Limits & Pairing Archives",
+      "missingVoicesPrompt": "Victorian OS maps, Domesday entries, and 1901 census lines capture landholders and official trades—making school logbooks essential to hear exhausted half-timers.",
+      "sourceUids": [
+        "ks3_local_history_detective::0::A",
+        "ks3_local_history_detective::0::D",
+        "ks3_local_history_detective::1::C",
+        "ks3_local_history_detective::1::D",
+        "ks3_local_history_detective::1::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The 1881–1886 Ordnance Survey map marks Stony Stratford, Old Wolverton, Wolverton Carriage Works, and Bradwell Abbey decades before the 1967 grid.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks3_local_history_detective::0::A"
+          ],
+          "historianNote": "Supported! Source A (L1) names Stony Stratford, Old Wolverton, Wolverton Carriage Works, New Bradwell, and Bradwell Abbey on the 1881–1886 sheet."
+        },
+        {
+          "id": "s2",
+          "text": "According to the 1086 Domesday Book entry for Bradwell, zero villagers or smallholders farmed ploughs there before 1967.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks3_local_history_detective::0::D"
+          ],
+          "historianNote": "Contradicted! Source D (L1) records 4 villagers with 4 smallholders holding 2 ploughs alongside 1 lordship plough in 1086 Bradwell.",
+          "correctedSentence": "The 1086 Domesday entry proves Bradwell was an active medieval farming manor with 4 villagers, 4 smallholders, and 3 ploughs."
+        },
+        {
+          "id": "s3",
+          "text": "Because the 1901 Lochee census summary names a widow, daughter, and son in two rooms, it tells us the exact exhaustion and daily mill hours children felt.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "ks3_local_history_detective::1::C",
+            "ks3_local_history_detective::1::D",
+            "ks3_local_history_detective::1::E"
+          ],
+          "historianNote": "Overstated! The census summary (Source C, L2) lists rooms, ages, and titles only—it takes school board notes (Source D) and mill descriptions (Source E) to expose fatigue and six-to-six hours.",
+          "correctedSentence": "The 1901 census summary reveals household structure and Irish birthplaces, while school board notes and mill descriptions expose fatigue and six-to-six hours."
+        },
+        {
+          "id": "s4",
+          "text": "Official Domesday entries, Ordnance Survey sheets, and Dundee School Board reports let us read the personal diaries of half-timer children themselves.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "ks3_local_history_detective::0::D",
+            "ks3_local_history_detective::1::D"
+          ],
+          "historianNote": "Beyond the Archive! Domesday, OS maps, and school board summaries represent royal scribes, surveyors, and officials—not direct diaries written by half-timer children.",
+          "correctedSentence": "Official surveys and school board reports preserve adult administrative records while leaving half-timer children’s own personal diaries unrecorded."
+        }
+      ]
+    },
+    {
+      "id": "lhd_belfast_butetown_voices",
+      "unitId": "ks3_local_history_detective",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Local History Detective",
+      "lessonIndex": 3,
+      "lessonId": "l4_cardiff_butetown_oral_history",
+      "lessonLabel": "Enquiries 3 & 4: Belfast Blitz & Butetown Oral History",
+      "title": "Did Official Files Capture Total War and Tiger Bay Completely?",
+      "examLink": "KS3 Enquiry: Cross-Checking Official Records With Lived Memory",
+      "missingVoicesPrompt": "Official casualty counts and slum-clearance reports track numbers and damp walls—making ditcher accounts and Butetown tapes essential to hear lived experience.",
+      "sourceUids": [
+        "ks3_local_history_detective::2::C",
+        "ks3_local_history_detective::2::D",
+        "ks3_local_history_detective::2::E",
+        "ks3_local_history_detective::3::B",
+        "ks3_local_history_detective::3::C",
+        "ks3_local_history_detective::3::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "On Easter Tuesday (15–16 April 1941), roughly 200 bombers attacked Belfast and over 700 civilians died—the highest single-night Blitz toll outside London.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks3_local_history_detective::2::C"
+          ],
+          "historianNote": "Supported! Source C (L3) records roughly 200 bombers and over 700 civilian deaths on Easter Tuesday 1941."
+        },
+        {
+          "id": "s2",
+          "text": "Éamon de Valera refused to send any fire brigades north to Belfast in April 1941, insisting neutral Ireland could offer no help.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks3_local_history_detective::2::E"
+          ],
+          "historianNote": "Contradicted! Source E (L3) quotes Éamon de Valera explaining they could not stand by without offering whatever help they could give.",
+          "correctedSentence": "Éamon de Valera sent help north during April 1941, saying Ireland could not stand by without offering aid."
+        },
+        {
+          "id": "s3",
+          "text": "Because 1960s slum-clearance summaries highlight dampness and outside sanitation, Loudoun Square residents had zero unlocked doors or close friendships.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "ks3_local_history_detective::3::B",
+            "ks3_local_history_detective::3::C"
+          ],
+          "historianNote": "Overstated! Source B (L4) describes physical dampness and sanitation, whereas resident memories (Source C, L4) stress close doorsteps and looking out for children.",
+          "correctedSentence": "Official reports identified real dampness and outside sanitation, yet resident memories show strong neighbourhood trust and close ties around Loudoun Square."
+        },
+        {
+          "id": "s4",
+          "text": "Alessandro Portelli argues oral history guarantees exact dates and removes every difference between memory and council reports.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "ks3_local_history_detective::3::E"
+          ],
+          "historianNote": "Beyond the Source! Source E (L4) notes oral sources reveal what people wanted, believed, and now think they did—meaning they complement rather than guarantee exact paper dates.",
+          "correctedSentence": "Portelli explains that oral sources reveal meaning, belief, and memory, so detectives cross-check them alongside dated official records."
+        }
+      ]
+    },
+    {
+      "id": "lhd_plinths_public_memory",
+      "unitId": "ks3_local_history_detective",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Local History Detective",
+      "lessonIndex": 4,
+      "lessonId": "l5_bristol_edinburgh_public_memory",
+      "lessonLabel": "Enquiry 5: Bristol & Edinburgh Contested Monuments",
+      "title": "Did Britain’s Cities Agree on One Single Solution for Contested Statues?",
+      "examLink": "KS3 Enquiry: History vs Public Memory & Impartial Interpretation",
+      "missingVoicesPrompt": "Official heritage guidance and consultation percentages show major trends—while keeping plaque debates and historians’ cautions clearly separated.",
+      "sourceUids": [
+        "ks3_local_history_detective::4::A",
+        "ks3_local_history_detective::4::C",
+        "ks3_local_history_detective::4::D",
+        "ks3_local_history_detective::4::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In Bristol’s consultation, 80 percent of respondents out of nearly 14,000 replies backed keeping the statue preserved inside a city museum with full context.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks3_local_history_detective::4::C"
+          ],
+          "historianNote": "Supported! Source C (L5) states 80 percent of nearly 14,000 Bristol respondents wanted the statue preserved and displayed inside a museum with context."
+        },
+        {
+          "id": "s2",
+          "text": "Museum staff scrubbed every streak of June 2020 red and blue paint off Edward Colston’s statue before laying it horizontally inside M Shed.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks3_local_history_detective::4::A"
+          ],
+          "historianNote": "Contradicted! Source A (L5) explains the bronze statue retains streaks of red and blue protest paint from June 2020 rather than being scrubbed clean.",
+          "correctedSentence": "Inside M Shed, the Edward Colston statue lies horizontally with June 2020 red and blue protest paint deliberately left visible."
+        },
+        {
+          "id": "s3",
+          "text": "Historic England’s ‘retain and explain’ approach required cities to remove every historic statue from public squares immediately.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "ks3_local_history_detective::4::D"
+          ],
+          "historianNote": "Overstated! Source D (L5) defines ‘retain and explain’ as keeping historic monuments standing rather than removing them, while adding accurate explanatory plaques.",
+          "correctedSentence": "Historic England’s ‘retain and explain’ principle favours keeping monuments in place while adding clear, accurate explanatory plaques."
+        },
+        {
+          "id": "s4",
+          "text": "Summary plaque debates show both campaigners and historians agree effortlessly on every single word carved in bronze.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "ks3_local_history_detective::4::E"
+          ],
+          "historianNote": "Beyond the Evidence! Source E (L5) stresses tension between moral verdicts and historians’ caution over checking parliamentary motives before carving accusations.",
+          "correctedSentence": "Plaque debates reflect ongoing tension between campaigners’ moral clarity and historians’ insistence on checking primary evidence before wording accusations."
+        }
+      ]
     }
   ]
 }

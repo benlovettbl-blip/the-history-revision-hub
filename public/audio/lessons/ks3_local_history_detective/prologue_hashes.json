@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "clips": {
+    "l1_milton_keynes_map_regression_prologue": {
+      "hash": "1f263f7abfa1c298",
+      "bytes": 74637,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-27T02:45:34.541Z"
+    },
+    "l2_dundee_adopt_a_house_prologue": {
+      "hash": "2be55b87060de9d3",
+      "bytes": 78573,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-27T02:45:35.552Z"
+    },
+    "l5_bristol_edinburgh_public_memory_prologue": {
+      "hash": "cce81e3815213ed2",
+      "bytes": 113133,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-27T02:45:41.860Z"
+    },
+    "l3_belfast_total_war_prologue": {
+      "hash": "8eabe867e1ccd472",
+      "bytes": 87021,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-27T02:45:44.307Z"
+    },
+    "l4_cardiff_butetown_oral_history_prologue": {
+      "hash": "f8eca9d5e4846950",
+      "bytes": 81453,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-27T02:45:45.304Z"
+    }
+  }
+}

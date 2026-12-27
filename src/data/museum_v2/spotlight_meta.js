@@ -418,6 +418,24 @@ export const MUSEUM_SPOTLIGHT_META = {
   "ba_06": {
     "hook": "One fragile folded pass meant the difference between re-enslavement and freedom in 1783."
   },
+  "lhd_01": {
+    "hook": "How a 14th-century pilgrimage chapel survived at the heart of a brand-new 1967 grid city."
+  },
+  "lhd_02": {
+    "hook": "Two hundred years before the new city, iron canals carried heavy cargo straight over this valley."
+  },
+  "lhd_03": {
+    "hook": "Why would a Dundee factory spend a fortune decorating a coal chimney like an Italian bell tower?"
+  },
+  "lhd_04": {
+    "hook": "Every bronze circle arrived in a cardboard folder—quiet proof of how one war reached every street."
+  },
+  "lhd_05": {
+    "hook": "How a battery-powered box saved community voices missing from city council minutes."
+  },
+  "lhd_06": {
+    "hook": "Why did Bristol display this statue lying flat inside a museum with its paint marks untouched?"
+  },
   "ks2ww2_01": {
     "hook": "One folded card handed to every door in Britain in September 1939."
   },

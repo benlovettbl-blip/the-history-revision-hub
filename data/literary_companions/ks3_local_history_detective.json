@@ -1,0 +1,487 @@
+[
+  {
+    "lesson_index": 0,
+    "lesson_id": "l1_milton_keynes_map_regression",
+    "lesson_label": "Enquiry 1",
+    "short_tab_title": "1. Beneath the Grid",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Milton Keynes (1967)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "Hedge-Banks Beneath the Roundabouts: Walking North Buckinghamshire",
+    "author": "HistoryStep · Grounded in Planning Records & W. G. Hoskins",
+    "provenance_note": "Original narrative grounded in the 1967 Milton Keynes designation, Bradwell Abbey conservation records, and W. G. Hoskins’s landscape history method.",
+    "author_context": "When British ministers designated a brand-new city in north Buckinghamshire in January 1967, outsiders pictured empty fields. On the ground, older roads, canals, and medieval stone already filled the valley.",
+    "cover_image": "/images/ks3_local_history_detective/lhd_l1_bradwell_abbey.jpg",
+    "cover_caption": "St Mary’s medieval chapel at Bradwell Abbey, preserved inside Milton Keynes parkland.",
+    "vocabVault": [
+      {
+        "term": "Palimpsest",
+        "pronunciation": "PAL-imp-sest",
+        "def": "A landscape where older roads, fields, and buildings still show beneath newer layers."
+      },
+      {
+        "term": "Tithe map",
+        "pronunciation": "TYTH map",
+        "def": "An 1840s parish map drawn to record every hedge, field, and farm owner."
+      },
+      {
+        "term": "Aqueduct",
+        "pronunciation": "AK-wih-dukt",
+        "def": "A bridge built to carry a canal safely across a river valley."
+      },
+      {
+        "term": "Designated",
+        "pronunciation": "DEZ-ig-nay-tid",
+        "def": "Officially marked out by government order for a new town."
+      }
+    ],
+    "extract": "In January 1967, planners spread wide paper maps across quiet Buckinghamshire farm tables. Government orders had just designated nearly 22,000 acres for a new city called Milton Keynes. Visitors glancing from a car window saw flat grass, young trees, and fresh concrete roundabouts.\n\nYet local landscape readers trained in W. G. Hoskins’s outdoor detective method knew better. Walk a single muddy footpath beside the new grid and older centuries poke straight through the grass. Just beyond the playing fields stands Bradwell Abbey’s limestone chapel, built by medieval monks hundreds of years before any planner lifted a ruler.\n\nPeel back another layer and straight rows of Victorian brick appear at Wolverton. Steam trains stopped halfway between London and Birmingham after 1838, and an iron canal aqueduct from 1811 still carried water over the river valley. Even older parish hedges survived on 1840s tithe maps, while Roman Watling Street sliced cleanly across the entire district as the modern A5.\n\nRather than scraping the valley bare, the 1967 planners wrapped parks and footpaths around thirteen older villages and abbey fishponds. No town ever begins on a truly blank page. Even Britain’s newest grid city carries a quiet palimpsest of muddy boots, canal iron, and limestone walls beneath its smooth grey roads.",
+    "parent_discussion": [
+      {
+        "question": "Why did visitors in 1967 wrongly think Milton Keynes sat on an empty page?",
+        "answer": "From a car window they noticed fresh grass and concrete roundabouts instead of the older villages, hedges, and chapels tucked inside the parks."
+      },
+      {
+        "question": "Name two transport layers older than the 1967 city mentioned in the story.",
+        "answer": "Roman Watling Street (now the A5), the 1811 iron canal aqueduct, and the 1838 railway at Wolverton."
+      },
+      {
+        "question": "How can someone use this same detective habit on their own home street?",
+        "answer": "By looking for old boundary walls, unusually straight roads, Victorian brick terraces, or green lanes that predate modern housing."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "How many acres were designated for Milton Keynes in January 1967?",
+        "options": [
+          "Nearly 2,200 acres",
+          "Nearly 22,000 acres",
+          "Nearly 100,000 acres",
+          "Nearly 500 acres"
+        ],
+        "correctIndex": 1,
+        "feedback": "Government orders set aside nearly 22,000 acres of north Buckinghamshire in January 1967."
+      },
+      {
+        "question": "Which medieval site did planners keep inside public parkland?",
+        "options": [
+          "Wolverton Sheds",
+          "Watling Tollhouse",
+          "Bradwell Abbey",
+          "Camperdown Works"
+        ],
+        "correctIndex": 2,
+        "feedback": "Bradwell Abbey’s limestone chapel and fishponds survived at the heart of the new town."
+      },
+      {
+        "question": "What modern road follows the line of Roman Watling Street?",
+        "options": [
+          "The A5",
+          "The M4",
+          "The A1",
+          "The B500"
+        ],
+        "correctIndex": 0,
+        "feedback": "Watling Street still crosses Milton Keynes today as the modern A5 road."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "What does calling a landscape a palimpsest mean?",
+      "answer": "Older roads, fields, and buildings still show through beneath newer layers."
+    },
+    "studio_audio": "/audio/reading/ks3_local_history_detective/r0.mp3",
+    "studio_voice_label": "Studio Male Historian · Storied History",
+    "audio_file": "/audio/reading/ks3_local_history_detective/r0.mp3"
+  },
+  {
+    "lesson_index": 1,
+    "lesson_id": "l2_dundee_adopt_a_house",
+    "lesson_label": "Enquiry 2",
+    "short_tab_title": "2. Whistle & Logbook",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "adapted_primary",
+    "source_type": "intimate_eyewitness",
+    "source_type_label": "Adapted Archive Voice · Dundee (1890s–1901)",
+    "is_primary": false,
+    "is_adapted": true,
+    "book_title": "Six O’Clock Below Cox’s Stack: A Mill Day and a School Desk",
+    "author": "HistoryStep · Adapted from 1890s Dundee Mill & School Records",
+    "provenance_note": "Composite classroom adaptation grounded strictly in Scottish 1872 Education Act logbook practices, Camperdown Works records, and 1901 Dundee census categories.",
+    "author_context": "Before 1900, thousands of Dundee children were ‘half-timers’. They spent half the day beside roaring jute looms beneath Cox’s Stack and the other half trying to stay awake at wooden school desks.",
+    "cover_image": "/images/ks3_local_history_detective/lhd_l2_coxs_stack.jpg",
+    "cover_caption": "Cox’s Stack rising 86 metres above Lochee at Camperdown Works, Dundee.",
+    "vocabVault": [
+      {
+        "term": "Half-timer",
+        "pronunciation": "HAHF-ty-muh",
+        "def": "A child who split each weekday between factory shifts and school lessons."
+      },
+      {
+        "term": "Jute",
+        "pronunciation": "JOOT",
+        "def": "A rough plant fibre shipped from Bengal to Dundee to weave sacks and carpet backing."
+      },
+      {
+        "term": "Logbook",
+        "pronunciation": "LOG-book",
+        "def": "A weekly diary a headteacher kept for government school inspectors."
+      },
+      {
+        "term": "Census",
+        "pronunciation": "SEN-sus",
+        "def": "An official count of every household taken on one Sunday night every ten years."
+      }
+    ],
+    "extract": "In the dark before dawn, the steam whistle echoed down Lochee’s wet stone closes. Overhead stood Cox’s Stack, a huge red-and-blue brick chimney rising above Camperdown Works. Inside the weaving sheds, raw jute shipped up the River Tay from Bengal filled the air with warm oil and flying brown dust.\n\nA census clerk knocking on one Sunday night in 1901 wrote neat ink lines in a heavy book: street name, room count, birthplace, and job. Many neighbours carried Irish surnames, drawn east by steady work at the looms. Yet one Sunday sheet could never catch a sleepy Tuesday morning after a double bell.\n\nThat missing half lived inside the parish school logbook. After Scotland’s 1872 school law, inspectors read each headteacher’s weekly entry with care. One winter week after another, masters scribbled plain complaints about half-timers nodding off over slate pencils. Children who twisted coarse fibre before breakfast carried lint on their cuffs and tired backs into arithmetic.\n\nRead alone, the census makes Lochee look tidy and still. Read alone, the chimney looks like pure brick pride. Only when you slide the headteacher’s weekly logbook beside the 1901 census line do both halves of one child’s day finally come into focus.",
+    "parent_discussion": [
+      {
+        "question": "Where did the raw jute woven inside Dundee’s mills come from?",
+        "answer": "It was shipped up the River Tay from Bengal to feed Dundee’s steam-powered mills."
+      },
+      {
+        "question": "Why does the story say one Sunday census sheet missed half of a child’s life?",
+        "answer": "The census only recorded a household on one single Sunday night every ten years, not tired weekday mornings at work and school."
+      },
+      {
+        "question": "Which second record helped fill in what the neat census columns left out?",
+        "answer": "The headteacher’s weekly parish school logbook, kept for inspectors after Scotland’s 1872 school law."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "What famous Dundee chimney towered above Lochee’s Camperdown Works?",
+        "options": [
+          "Pierhead Tower",
+          "Watling Stack",
+          "Cox’s Stack",
+          "Cavehill Chimney"
+        ],
+        "correctIndex": 2,
+        "feedback": "Cox’s Stack vented steam boilers at Cox Brothers’ Camperdown Works in Lochee."
+      },
+      {
+        "question": "Which Scottish law required headteachers to keep inspected weekly logbooks?",
+        "options": [
+          "The 1872 school law",
+          "The 1901 census rule",
+          "The 1811 canal order",
+          "The 1967 town act"
+        ],
+        "correctIndex": 0,
+        "feedback": "Scotland’s 1872 Education Act required parish schools to maintain weekly logbooks for inspectors."
+      },
+      {
+        "question": "What was a ‘half-timer’ in Victorian Dundee?",
+        "options": [
+          "A Sunday census clerk",
+          "A child splitting days between mill work and school",
+          "A sailor unloading Bengal ships",
+          "A night watchman at the gates"
+        ],
+        "correctIndex": 1,
+        "feedback": "Half-timers worked inside jute mills for half the day and sat in school lessons for the other half."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why is pairing a 1901 census sheet with a school logbook stronger than reading either alone?",
+      "answer": "The census shows who lived in each house, while the logbook reveals tired half-timers and daily absences."
+    },
+    "studio_audio": "/audio/reading/ks3_local_history_detective/r1.mp3",
+    "studio_voice_label": "Studio Male Historian · Archival Reading",
+    "audio_file": "/audio/reading/ks3_local_history_detective/r1.mp3"
+  },
+  {
+    "lesson_index": 2,
+    "lesson_id": "l3_belfast_total_war",
+    "lesson_label": "Enquiry 3",
+    "short_tab_title": "3. Thirteen Engines North",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Belfast (April 1941)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "Easter Tuesday: Thirteen Fire Engines on the Dark Road North",
+    "author": "HistoryStep · Grounded in Belfast Blitz & Cross-Border Records",
+    "provenance_note": "Original factual narrative grounded in Easter Tuesday (15–16 April 1941) Belfast Blitz records and the dispatch of thirteen fire appliances from neutral Ireland.",
+    "author_context": "When German bombers struck Belfast on Easter Tuesday, 15 April 1941, the city had too few guns, shelters, and fire pumps. Before sunrise, help drove north across a wartime border.",
+    "cover_image": "/images/ks3_local_history_detective/lhd_l3_belfast_blitz.jpg",
+    "cover_caption": "Rescuers and local teams clearing bomb-damaged streets after the Belfast Blitz, 1941.",
+    "vocabVault": [
+      {
+        "term": "Blackout",
+        "pronunciation": "BLAK-owt",
+        "def": "Switching off or covering outdoor lights at night so enemy aircraft could not spot towns."
+      },
+      {
+        "term": "Neutral",
+        "pronunciation": "NEW-trul",
+        "def": "Staying officially out of a war and not fighting for either side."
+      },
+      {
+        "term": "Ditchers",
+        "pronunciation": "DICH-uz",
+        "def": "The Belfast nickname for families who walked onto hills each dusk to sleep away from air raids."
+      },
+      {
+        "term": "Appliance",
+        "pronunciation": "uh-PLY-uns",
+        "def": "A fire brigade term for a fire engine equipped with hoses, pumps, and ladders."
+      }
+    ],
+    "extract": "Late on Easter Tuesday, 15 April 1941, orange flames lit up the low clouds over Belfast. German bombers had caught the shipyard city badly under-defended, with broken water mains and jammed telephone lines. Far to the south in Dublin, officers watched the northern sky glow red and heard the urgent call for help.\n\nIndependent Ireland was neutral in the Second World War. Sending crews north carried real risk. Even so, volunteer firefighters climbed onto heavy red engines in Dublin, Dún Laoghaire, Dundalk, and Drogheda. Thirteen fire appliances pulled out into pitch-black country roads with dimmed headlamps so enemy spotters could not track their convoy.\n\nThe crews crossed the border through the dark and drove straight toward falling masonry and blistering heat. In narrow brick streets around north Belfast, they dragged canvas hoses across shattered glass, pumped muddy water wherever mains survived, and worked beside exhausted local wardens until morning smoke thinned.\n\nIn the nights that followed, thousands of frightened families—nicknamed ditchers—walked up Cavehill and Divis Mountain before dusk with wool blankets tucked under their arms. Years later, people still argued about wartime politics. Yet on one terrible April night, thirteen engines on a dark northern road left a story of ordinary courage that neither border nor silence could erase.",
+    "parent_discussion": [
+      {
+        "question": "Why did sending fire engines north from Dublin carry real risk in April 1941?",
+        "answer": "Independent Ireland was officially neutral in the war, so crossing into a city under heavy bombing exposed volunteer crews directly to danger."
+      },
+      {
+        "question": "Why were Belfast’s nightly hill walkers called ‘ditchers’?",
+        "answer": "After the April raid, thousands walked up Cavehill and Divis Mountain at dusk to sleep outside the city under hedges, barns, and sheds."
+      },
+      {
+        "question": "What does the fire-engine convoy add to a study of Belfast that shipyard figures alone miss?",
+        "answer": "It shows how ordinary people and neighbours responded with practical solidarity during total war."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "How many fire appliances drove north from neutral Ireland in April 1941?",
+        "options": [
+          "Three",
+          "Seven",
+          "Thirteen",
+          "Thirty"
+        ],
+        "correctIndex": 2,
+        "feedback": "Thirteen fire engines travelled north from Dublin, Dún Laoghaire, Dundalk, and Drogheda."
+      },
+      {
+        "question": "Why did the convoy drive with dimmed headlamps on country roads?",
+        "options": [
+          "To save petrol for hoses",
+          "So enemy aircraft could not spot the engines",
+          "Because the bulbs were broken in snow",
+          "To hide from local dock police"
+        ],
+        "correctIndex": 1,
+        "feedback": "Blackout rules dimmed headlamps so bombers overhead could not trace the convoy."
+      },
+      {
+        "question": "Which two hills above Belfast sheltered nightly ‘ditchers’ after the raid?",
+        "options": [
+          "Cavehill and Divis Mountain",
+          "Dundee Law and Arthur’s Seat",
+          "Ben Nevis and Snowdon",
+          "Brandon Hill and Mendip"
+        ],
+        "correctIndex": 0,
+        "feedback": "Families climbed Cavehill and Divis Mountain each evening with blankets to escape further raids."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "On which date did the worst Easter Tuesday air raid strike Belfast?",
+      "answer": "15 April 1941 (overnight into 16 April 1941)."
+    },
+    "studio_audio": "/audio/reading/ks3_local_history_detective/r2.mp3",
+    "studio_voice_label": "Studio Male Historian · Storied History",
+    "audio_file": "/audio/reading/ks3_local_history_detective/r2.mp3"
+  },
+  {
+    "lesson_index": 3,
+    "lesson_id": "l4_cardiff_butetown_oral_history",
+    "lesson_label": "Enquiry 4",
+    "short_tab_title": "4. Tapes on the Table",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Cardiff (1988)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "Shoeboxes and Cassette Tapes: Saving Tiger Bay’s Voices",
+    "author": "HistoryStep · Grounded in Butetown History & Arts Centre Records",
+    "provenance_note": "Original factual narrative grounded in the 1988 founding of the Butetown History and Arts Centre by Dr Glenn Jordan and Cardiff dockland elders.",
+    "author_context": "When Cardiff cleared Loudoun Square in the 1960s, official minutes recorded damp plaster and new concrete flats. Almost no council file wrote down what residents felt as old streets disappeared.",
+    "cover_image": "/images/ks3_local_history_detective/lhd_l4_oral_history_recorder.jpg",
+    "cover_caption": "A portable reel-to-reel recorder of the kind used by oral historians in community rooms.",
+    "vocabVault": [
+      {
+        "term": "Oral history",
+        "pronunciation": "OR-ul HIS-tuh-ree",
+        "def": "Recorded interviews capturing people’s lived memories in their own spoken words."
+      },
+      {
+        "term": "Slum clearance",
+        "pronunciation": "slum KLEER-uns",
+        "def": "Council schemes demolishing old crowded streets to build new flats with modern plumbing."
+      },
+      {
+        "term": "Cross-check",
+        "pronunciation": "KROS-chek",
+        "def": "Testing one type of evidence against another to spot gaps, bias, or slips."
+      },
+      {
+        "term": "Maritime",
+        "pronunciation": "MA-rih-tyme",
+        "def": "Connected with ships, docks, sailors, and sea trade."
+      }
+    ],
+    "extract": "In 1988, a small table inside a Cardiff dockland room held mugs of tea, battered shoeboxes of snapshots, and a clicking tape recorder. Dr Glenn Jordan had arrived expecting quick library research. Instead, he saw how thinly official city records remembered Butetown, known around the world’s harbours as Tiger Bay.\n\nFrom the 1880s onward, Welsh steam coal drew sailors from dozens of nations to Bute Docks. Yemeni, Somali, Caribbean, Greek, and Welsh families shared narrow brick streets, corner cafés, and crowded boarding houses around Loudoun Square. When council planners demolished those terraces in the 1960s, reports praised new indoor baths and dry concrete flats.\n\nInside the 1988 oral history classes, elders filled the blank margins of those dry minutes. One neighbour opened a faded print of children playing on clean front steps; another described the warm buzz of five languages spilling out of shop doors. People did not pretend the old damp bricks had been perfect—yet tearing down whole rows broke friendships that no tower block easily replaced.\n\nThose taped voices became the Butetown History and Arts Centre. Neither source wins alone. Council files prove physical dampness and housing repair; recorded kitchen-table stories prove warmth, belonging, and grief that official ink quietly left outside the folder.",
+    "parent_discussion": [
+      {
+        "question": "Why did Dr Glenn Jordan start recording elders in Butetown in 1988?",
+        "answer": "Because official city records left out almost everything about Tiger Bay residents’ own memories and daily community life."
+      },
+      {
+        "question": "What real improvement did Cardiff’s 1960s council flats actually bring?",
+        "answer": "Indoor baths, dry concrete walls, and better plumbing than the damp old brick terraces."
+      },
+      {
+        "question": "Why does the story say neither council files nor taped memories ‘wins alone’?",
+        "answer": "Each answers a different question: paper files prove building conditions, while oral history captures belonging, diversity, and loss."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Which historic dockland square was cleared in Cardiff during the 1960s?",
+        "options": [
+          "St Andrew Square",
+          "Loudoun Square",
+          "Trafalgar Square",
+          "Albert Square"
+        ],
+        "correctIndex": 1,
+        "feedback": "Cardiff’s 1960s clearance demolished Loudoun Square’s brick rows and replaced them with flats."
+      },
+      {
+        "question": "Which product originally brought ships from across the world to Bute Docks?",
+        "options": [
+          "Raw jute",
+          "Welsh steam coal",
+          "Timber logs",
+          "Cotton thread"
+        ],
+        "correctIndex": 1,
+        "feedback": "From the 1880s, ships sailed from Bute Docks carrying Welsh steam coal worldwide."
+      },
+      {
+        "question": "What community archive grew out of the 1988 weekly oral history classes?",
+        "options": [
+          "M Shed Bristol",
+          "Camperdown Archive",
+          "Butetown History and Arts Centre",
+          "Bradwell Priory Trust"
+        ],
+        "correctIndex": 2,
+        "feedback": "Those weekly classes built the Butetown History and Arts Centre collection of tapes and photos."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Give one strength of council minutes and one strength of oral history when studying Loudoun Square.",
+      "answer": "Council minutes prove damp conditions and building plans; oral history captures warmth, languages, and community loss."
+    },
+    "studio_audio": "/audio/reading/ks3_local_history_detective/r3.mp3",
+    "studio_voice_label": "Studio Male Historian · Storied History",
+    "audio_file": "/audio/reading/ks3_local_history_detective/r3.mp3"
+  },
+  {
+    "lesson_index": 4,
+    "lesson_id": "l5_bristol_edinburgh_public_memory",
+    "lesson_label": "Enquiry 5",
+    "short_tab_title": "5. Two Cities, Two Plinths",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Bristol & Edinburgh (1895–2023)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "Two Cities, Two Plinths: A Gallery Floor and a City Square",
+    "author": "HistoryStep · Grounded in Bristol & Edinburgh Public Consultation Records",
+    "provenance_note": "Original balanced narrative grounded in Bristol’s 2021–2022 History Commission survey and Edinburgh’s St Andrew Square Melville Monument plaque decision.",
+    "author_context": "When two UK cities faced public rows over eighteenth-century statues linked to the slave trade, both rejected slavery—yet chose strikingly different ways to deal with stone and bronze.",
+    "cover_image": "/images/ks3_local_history_detective/lhd_l5_melville_monument.jpg",
+    "cover_caption": "The Melville Monument rising above St Andrew Square in Edinburgh’s New Town.",
+    "vocabVault": [
+      {
+        "term": "Plinth",
+        "pronunciation": "PLINTH",
+        "def": "The heavy stone base built to lift a statue high above a street or square."
+      },
+      {
+        "term": "Public memory",
+        "pronunciation": "PUB-lik MEM-uh-ree",
+        "def": "How communities choose to remember, honour, or explain the past in shared streets."
+      },
+      {
+        "term": "Retain and explain",
+        "pronunciation": "rih-TAYN and eks-PLAYN",
+        "def": "Keeping a historic monument standing outdoors while adding clearer factual plaques."
+      },
+      {
+        "term": "Consultation",
+        "pronunciation": "kon-sul-TAY-shun",
+        "def": "Asking local people for their views in writing before making a public decision."
+      }
+    ],
+    "extract": "Walk into Bristol’s M Shed museum and you meet a bronze figure lying flat on wooden supports. Paint marks from June 2020 stay untouched across its coat. Raised in 1895 to honour Edward Colston, the statue once stood high above the city praising charity while hiding his central role in the slave trade. After protesters pulled it into the harbour, Bristol’s History Commission asked the public what should happen next and collected nearly 14,000 replies. The verdict moved the statue indoors, where placards and maps turn honour into open debate.\n\nThree hundred miles north, Edinburgh faced a matching dilemma inside St Andrew Square. A soaring stone column honours Henry Dundas, a powerful minister whose 1792 wording delayed the abolition of the British slave trade. Some citizens urged taking the monument down or renaming the square. Others supported retain and explain, warning that removing old stone hides how past generations once thought.\n\nIn the end, Edinburgh kept the column standing outdoors and added a sharper explanatory plaque at eye level. Two cities studied the same painful history and both rejected slavery. Yet one moved bronze into a gallery while the other left stone on the skyline. That contrast marks the line between history and public memory: proof settles what happened, while living citizens still argue over what shared streets ought to teach.",
+    "parent_discussion": [
+      {
+        "question": "Why did Bristol leave the paint marks on Edward Colston’s statue inside M Shed?",
+        "answer": "Leaving the statue as recovered preserves both the 1895 monument and the 2020 protest debate as part of the story."
+      },
+      {
+        "question": "What did ‘retain and explain’ mean in Edinburgh’s St Andrew Square?",
+        "answer": "It meant keeping the Melville Monument standing outside while adding a clearer factual plaque about Henry Dundas."
+      },
+      {
+        "question": "In your own words, what is the difference between history and public memory?",
+        "answer": "History tests evidence carefully to establish what happened; public memory decides what communities honour or explain on their streets today."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Roughly how many replies did Bristol’s History Commission receive in its consultation?",
+        "options": [
+          "About 1,400",
+          "Nearly 14,000",
+          "Nearly 140,000",
+          "Exactly 400"
+        ],
+        "correctIndex": 1,
+        "feedback": "Bristol’s public consultation collected nearly 14,000 responses on the statue’s future."
+      },
+      {
+        "question": "Where is Edward Colston’s 1895 statue displayed following the consultation?",
+        "options": [
+          "Back on its tall street plinth",
+          "Inside M Shed museum lying horizontally",
+          "At Edinburgh’s St Andrew Square",
+          "Inside Cardiff’s Pierhead Building"
+        ],
+        "correctIndex": 1,
+        "feedback": "Bristol placed the weathered statue horizontally indoors at M Shed museum with historical context."
+      },
+      {
+        "question": "Which Scottish minister is commemorated by the column in St Andrew Square?",
+        "options": [
+          "W. G. Hoskins",
+          "Henry Dundas",
+          "Edward Colston",
+          "Robert Stephenson"
+        ],
+        "correctIndex": 1,
+        "feedback": "The Melville Monument in Edinburgh honours Henry Dundas, whose 1792 amendment delayed abolition."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "How did Bristol’s and Edinburgh’s monument choices differ?",
+      "answer": "Bristol moved Colston’s statue inside M Shed museum; Edinburgh kept Dundas’s column standing with an updated plaque."
+    },
+    "studio_audio": "/audio/reading/ks3_local_history_detective/r4.mp3",
+    "studio_voice_label": "Studio Male Historian · Storied History",
+    "audio_file": "/audio/reading/ks3_local_history_detective/r4.mp3"
+  }
+]

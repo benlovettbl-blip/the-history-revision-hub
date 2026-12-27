@@ -1,0 +1,792 @@
+{
+  "unitId": "ks3_local_history_detective",
+  "version": 1,
+  "tours": {
+    "lhd_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (1:42)",
+      "matchSourceIds": [
+        "ks3_local_history_detective_unit_cover"
+      ],
+      "title": "Local History Detective Toolkit — Across Four Nations",
+      "eyebrow": "KS3 MODULAR ENQUIRY • AD 43 – PRESENT",
+      "image": "/images/ks3_local_history_detective/lhd_cover_hero.jpg",
+      "audio": "/audio/source_tours/lhd_unit_cover_voice.mp3",
+      "audioHash": "fa616a21f03b",
+      "scoreAudio": "/audio/source_tours/lhd_unit_cover_score.mp3",
+      "scoreHash": "a6f93bbee5d0",
+      "credit": "Archival plates & heritage sites: Pontcysyllte Aqueduct, Bradwell Abbey, Ordnance Survey (1881–1886), Watling Street Milestone, Cox’s Stack Dundee, 1881 Census (TNA), Imperial War Museums (H9464), WW1 Bronze Plaque, Pierhead Building Cardiff, Uher 4000 Recorder, Bristol M Shed & Melville Monument Edinburgh",
+      "durationSec": 101.7,
+      "openingTitle": {
+        "eyebrow": "KS3 HISTORY • FOUR NATIONS",
+        "title": "Local History Detective Toolkit",
+        "subtitle": "How can ordinary streets test the biggest stories in British and Irish history?"
+      },
+      "closingTitle": {
+        "eyebrow": "LANDSCAPES, ARCHIVES & PUBLIC MEMORY",
+        "title": "What secret layers sit beneath your own postcode?",
+        "tagline": "Five Enquiries • Four Nations • You Investigate"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open the first map: Which clue do you trust most when investigating a town — old maps, official census books, spoken memories, or public monuments?",
+        "tip": "Choose one clue you just glimpsed and give your partner a 60-second reason before we test all five across the Four Nations.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and see how your detective method shifted.",
+        "museumCta": {
+          "unitId": "ks3_local_history_detective",
+          "label": "Bonus: Unit Museum"
+        },
+        "enquiries": [
+          {
+            "index": 0,
+            "num": "1",
+            "title": "Milton Keynes: Peeling Back the Map"
+          },
+          {
+            "index": 1,
+            "num": "2",
+            "title": "Dundee: Adopt a House & School Logbooks"
+          },
+          {
+            "index": 2,
+            "num": "3",
+            "title": "Belfast: Names in Stone & April 1941"
+          },
+          {
+            "index": 3,
+            "num": "4",
+            "title": "Cardiff: Oral History in Tiger Bay"
+          },
+          {
+            "index": 4,
+            "num": "5",
+            "title": "Bristol & Edinburgh: Contested Public Memory"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Grid Illusion",
+          "eraBadge": "MILTON KEYNES • 1967",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ks3_local_history_detective/lhd_l1_mk_grid.jpg",
+          "pauseAfterSec": 0.12,
+          "objectPosition": "50% 48%",
+          "startScale": 1.18,
+          "startSec": 0,
+          "speechStartSec": 2.2,
+          "speechEndSec": 11.7,
+          "durSec": 11.7,
+          "isPullBack": false,
+          "scale": 1.04,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "People think new towns have no history. Peel back Milton Keynes’s tarmac and two thousand years reappear."
+        },
+        {
+          "id": "b2",
+          "label": "2. Old Lines Below",
+          "eraBadge": "AD 43–1886",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/ks3_local_history_detective/lhd_l1_bradwell_abbey.jpg",
+          "compareImages": [
+            {
+              "image": "/images/ks3_local_history_detective/lhd_l1_bradwell_abbey.jpg",
+              "label": "Bradwell Abbey",
+              "objectPosition": "48% 45%"
+            },
+            {
+              "image": "/images/ks3_local_history_detective/lhd_l1_wolverton_map.jpg",
+              "label": "1880s OS Map",
+              "objectPosition": "50% 50%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "46% 46%",
+          "startSec": 11.76,
+          "speechStartSec": 11.82,
+          "speechEndSec": 19.87,
+          "durSec": 8.11,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Medieval chapel walls sit inside modern parks beside Victorian rail lines and Roman Watling Street."
+        },
+        {
+          "id": "b3",
+          "label": "3. Dundee’s Brick Stack",
+          "eraBadge": "DUNDEE • 1866",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ks3_local_history_detective/lhd_l2_coxs_stack.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 38%",
+          "startScale": 1.16,
+          "startSec": 19.87,
+          "speechStartSec": 20.01,
+          "speechEndSec": 26.73,
+          "durSec": 6.86,
+          "isPullBack": false,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 38,
+          "subtitle": "North in Dundee, Cox’s Stack celebrates jute wealth shipped from Bengal up the River Tay."
+        },
+        {
+          "id": "b4",
+          "label": "4. Census & Silences",
+          "eraBadge": "1872–1901",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/ks3_local_history_detective/lhd_l2_census_schedule.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 44%",
+          "startScale": 1.15,
+          "startSec": 26.81,
+          "speechStartSec": 26.87,
+          "speechEndSec": 35.66,
+          "durSec": 8.85,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Open one pre-1921 census sheet beside a school logbook and tired half-timer children step off the page."
+        },
+        {
+          "id": "b5",
+          "label": "5. Names in Bronze",
+          "eraBadge": "BELFAST • 1914–1919",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ks3_local_history_detective/lhd_l3_bronze_plaque.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.25,
+          "objectPosition": "50% 50%",
+          "startScale": 1.14,
+          "startSec": 35.66,
+          "speechStartSec": 35.8,
+          "speechEndSec": 44.54,
+          "durSec": 8.88,
+          "isPullBack": false,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Across Belfast, parish tablets and plain bronze plaques carried First World War grief straight to ordinary doors."
+        },
+        {
+          "id": "b6",
+          "label": "6. Easter Tuesday 1941",
+          "eraBadge": "BELFAST BLITZ • 1941",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/ks3_local_history_detective/lhd_l3_belfast_blitz.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.22,
+          "objectPosition": "52% 54%",
+          "startScale": 1.12,
+          "startSec": 44.73,
+          "speechStartSec": 44.79,
+          "speechEndSec": 54.75,
+          "durSec": 10.02,
+          "isPullBack": false,
+          "scale": 1.02,
+          "originX": 52,
+          "originY": 54,
+          "subtitle": "Twenty-three years later, bombers struck brick streets directly while thirteen fire engines drove north from neutral Ireland."
+        },
+        {
+          "id": "b7",
+          "label": "7. Coal & Tiger Bay",
+          "eraBadge": "CARDIFF • 1880s–1950s",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ks3_local_history_detective/lhd_l4_cardiff_pierhead_docks.jpg",
+          "compareImages": [
+            {
+              "image": "/images/ks3_local_history_detective/lhd_l4_cardiff_pierhead_docks.jpg",
+              "label": "Pierhead Docks",
+              "objectPosition": "48% 48%"
+            },
+            {
+              "image": "/images/ks3_local_history_detective/lhd_l4_oral_history_recorder.jpg",
+              "label": "Field Tape Recorder",
+              "objectPosition": "50% 48%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.16,
+          "objectPosition": "46% 48%",
+          "startSec": 54.91,
+          "speechStartSec": 54.97,
+          "speechEndSec": 63.37,
+          "durSec": 8.46,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Behind Cardiff’s coal docks, Tiger Bay elders used tape recorders to save memories council minutes left blank."
+        },
+        {
+          "id": "b8",
+          "label": "8. Checking Memory",
+          "eraBadge": "ORAL HISTORY • 1988",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/ks3_local_history_detective/lhd_l4_sepia_street_photo.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.16,
+          "objectPosition": "50% 52%",
+          "startScale": 1.12,
+          "startSec": 63.37,
+          "speechStartSec": 63.53,
+          "speechEndSec": 71.98,
+          "durSec": 8.61,
+          "isPullBack": false,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Paper files lock damp plaster and dates; recorded voices preserve warmth, pride, and broken friendships."
+        },
+        {
+          "id": "b9",
+          "label": "9. Empty Plinth Debate",
+          "eraBadge": "BRISTOL & EDINBURGH",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ks3_local_history_detective/lhd_l5_colston_mshed.jpg",
+          "compareImages": [
+            {
+              "image": "/images/ks3_local_history_detective/lhd_l5_colston_mshed.jpg",
+              "label": "Bristol M Shed",
+              "objectPosition": "50% 50%"
+            },
+            {
+              "image": "/images/ks3_local_history_detective/lhd_l5_melville_monument.jpg",
+              "label": "St Andrew Square",
+              "objectPosition": "50% 40%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.2,
+          "objectPosition": "50% 50%",
+          "startSec": 72.08,
+          "speechStartSec": 72.14,
+          "speechEndSec": 79.14,
+          "durSec": 7.06,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Bristol moved bronze into a museum. Edinburgh kept stone outdoors beside a sharper historical plaque."
+        },
+        {
+          "id": "b10",
+          "label": "10. History vs Memory",
+          "eraBadge": "PUBLIC MEMORY",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/ks3_local_history_detective/lhd_l5_colston_plinth_empty.jpg",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.22,
+          "objectPosition": "48% 52%",
+          "startScale": 1.08,
+          "startSec": 79.14,
+          "speechStartSec": 79.34,
+          "speechEndSec": 89.97,
+          "durSec": 10.83,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 48,
+          "originY": 52,
+          "subtitle": "History tests primary proof carefully. Public memory decides what shared streets ought to honour or explain."
+        },
+        {
+          "id": "b11",
+          "label": "11. Your Own Postcode",
+          "eraBadge": "ANYWHERE PRINCIPLE",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ks3_local_history_detective/lhd_cover_hero.jpg",
+          "pauseAfterSec": 0.2,
+          "objectPosition": "50% 48%",
+          "startSec": 89.97,
+          "speechStartSec": 90.19,
+          "speechEndSec": 98.31,
+          "durSec": 8.34,
+          "isPullBack": true,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Five methods, four nations, one toolkit. Which clue sits closest to your own front door?"
+        }
+      ]
+    },
+    "lhd_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "watchQuestion": "Why would planners designing a car-age grid city leave this small stone chapel and low garden wall right beside modern footpaths?",
+      "matchSourceIds": [
+        "ks3_local_history_detective_l1_milton_keynes_map_regression_banner"
+      ],
+      "title": "St Mary’s Chapel, Bradwell Abbey — Medieval Stone Inside a New Town",
+      "eyebrow": "HERITAGE SITE • MILTON KEYNES",
+      "image": "/images/ks3_local_history_detective/lhd_l1_bradwell_abbey.jpg",
+      "audio": "/audio/source_tours/lhd_l1_banner.mp3",
+      "audioHash": "9ab5338fe491c89a",
+      "credit": "Wikimedia Commons contributor • St Mary’s Chapel, Bradwell Abbey (CC BY-SA 3.0)",
+      "durationSec": 32.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pointed Limestone Arch",
+          "startSec": 0,
+          "scale": 1.65,
+          "originX": 44,
+          "originY": 44,
+          "subtitle": "Notice the crisp pointed doorway and pale limestone masonry; fourteenth-century builders cut these stones for medieval pilgrims, not modern commuters."
+        },
+        {
+          "id": "b2",
+          "label": "2. Low Boundary Wall",
+          "startSec": 10.5,
+          "scale": 1.48,
+          "originX": 30,
+          "originY": 72,
+          "subtitle": "A weathered dry-stone wall still separates old priory ground from public turf, proving older parish boundaries refuse to vanish completely."
+        },
+        {
+          "id": "b3",
+          "label": "3. Green Park Buffer",
+          "startSec": 21,
+          "scale": 1.12,
+          "originX": 62,
+          "originY": 48,
+          "subtitle": "Wide leafy parkland wraps softly around the gable roof; planners chose to absorb older landmarks rather than flatten the whole valley."
+        }
+      ]
+    },
+    "lhd_l1_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "lhd_l1_src_a"
+      ],
+      "matchImageSubstrings": [
+        "lhd_l1_wolverton_map.jpg"
+      ],
+      "title": "Ordnance Survey Six-Inch Map — Wolverton & Canal Corridor (1881–1886)",
+      "eyebrow": "HISTORIC MAP • ORDNANCE SURVEY, 1881–1886",
+      "image": "/images/ks3_local_history_detective/lhd_l1_wolverton_map.jpg",
+      "audio": "/audio/source_tours/lhd_l1_src_a.mp3",
+      "audioHash": "4011718bed0325bf",
+      "credit": "Ordnance Survey • Buckinghamshire Sheet 009, 1881–1886 (Public Domain)",
+      "durationSec": 33.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Straight Railway Lines",
+          "startSec": 0,
+          "scale": 1.72,
+          "originX": 54,
+          "originY": 52,
+          "subtitle": "Follow the sharp black embankments slicing across curved fields; Victorian railway tracks impose ruler-straight geometry over irregular parish meadows."
+        },
+        {
+          "id": "b2",
+          "label": "2. Twisting Canal Path",
+          "startSec": 10,
+          "scale": 1.62,
+          "originX": 34,
+          "originY": 42,
+          "subtitle": "Beside the iron rail corridor, a softer curving canal hugs the river contour so heavy coal barges stayed level across the valley."
+        },
+        {
+          "id": "b3",
+          "label": "3. Packed Grid Rows",
+          "startSec": 21.5,
+          "scale": 1.55,
+          "originX": 68,
+          "originY": 38,
+          "subtitle": "Tight parallel blocks cluster straight beside the workshops, turning open Buckinghamshire farmland into a company railway town eighty years before Milton Keynes."
+        }
+      ]
+    },
+    "lhd_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:32)",
+      "watchQuestion": "Spot the tall solitary brick chimney rising beside modern blocks of flats — what vanished workplace once filled the streets around its base?",
+      "matchSourceIds": [
+        "ks3_local_history_detective_l2_dundee_adopt_a_house_banner"
+      ],
+      "title": "Lochee Viewed From Dundee Law — Chimney Beside New Flats",
+      "eyebrow": "URBAN LANDSCAPE • DUNDEE",
+      "image": "/images/ks3_local_history_detective/lhd_l2_dundee_lochee.jpg",
+      "audio": "/audio/source_tours/lhd_l2_banner.mp3",
+      "audioHash": "f81f20f001c39fcb",
+      "credit": "Geograph contributor • Lochee from Dundee Law (CC BY-SA 2.0)",
+      "durationSec": 32.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Solitary Brick Needle",
+          "startSec": 0,
+          "scale": 1.82,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Rising cleanly above every rooftop stands Cox’s Stack, the surviving brick chimney of a giant Victorian jute complex employing thousands."
+        },
+        {
+          "id": "b2",
+          "label": "2. Surrounding Streets",
+          "startSec": 10.5,
+          "scale": 1.46,
+          "originX": 60,
+          "originY": 58,
+          "subtitle": "Later flats and older grey tenements crowd around that hillside footprint, where Irish migrant families settled close to early morning whistles."
+        },
+        {
+          "id": "b3",
+          "label": "3. Horizon to the River",
+          "startSec": 21.5,
+          "scale": 1.08,
+          "originX": 48,
+          "originY": 34,
+          "subtitle": "Looking outward from Dundee Law links raw Bengal fibre, crowded homes, and global shipping into one single local view."
+        }
+      ]
+    },
+    "lhd_l2_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "lhd_l2_src_a"
+      ],
+      "matchImageSubstrings": [
+        "lhd_l2_census_schedule.jpg"
+      ],
+      "title": "Victorian Census Enumerator’s Page — Reading Ink & Silences (1881)",
+      "eyebrow": "ARCHIVAL LEDGER • THE NATIONAL ARCHIVES, 1881",
+      "image": "/images/ks3_local_history_detective/lhd_l2_census_schedule.jpg",
+      "audio": "/audio/source_tours/lhd_l2_src_a.mp3",
+      "audioHash": "098e4db5adc3571f",
+      "credit": "The National Archives (UK) • 1881 Census Enumerator Page (Public Domain)",
+      "durationSec": 34.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Printed Column Headers",
+          "startSec": 0,
+          "scale": 1.75,
+          "originX": 48,
+          "originY": 16,
+          "subtitle": "Start along the rigid printed boxes at the top; clerks only collected answers the government cared to ask, leaving daily feelings completely blank."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cursive Ink Entries",
+          "startSec": 12.4,
+          "scale": 1.68,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "Handwritten lines pack whole households onto narrow strips, turning named adults and children into neat age, birthplace, and trade statistics."
+        },
+        {
+          "id": "b3",
+          "label": "3. Margin Check Marks",
+          "startSec": 23.1,
+          "scale": 1.52,
+          "originX": 26,
+          "originY": 64,
+          "subtitle": "Tiny ticks and crossed lines show later clerks tallying totals; one Sunday snapshot looks crisp, yet never reveals weekday exhaustion."
+        }
+      ]
+    },
+    "lhd_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:33)",
+      "watchQuestion": "When air raids struck Belfast in April 1941, why did thousands of ordinary families carry blankets toward high dark ground like this ridge every dusk?",
+      "matchSourceIds": [
+        "ks3_local_history_detective_l3_belfast_total_war_banner"
+      ],
+      "title": "Cavehill From the Tow Path — Belfast’s Shelter Above the City",
+      "eyebrow": "HISTORIC PAINTING • HUGH FRAZER, 19th CENTURY",
+      "image": "/images/ks3_local_history_detective/lhd_l3_belfast_cavehill.jpg",
+      "audio": "/audio/source_tours/lhd_l3_banner.mp3",
+      "audioHash": "81ed5b6213e96246",
+      "credit": "Hugh Frazer (1795–1865) • Cavehill from the Tow Path (Public Domain)",
+      "durationSec": 32.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Basalt Ridge Profile",
+          "startSec": 0,
+          "scale": 1.52,
+          "originX": 52,
+          "originY": 32,
+          "subtitle": "Towering basalt cliffs frame Belfast’s skyline; calm in Victorian paint, this steep ridge turned into nightly shelter during spring 1941."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flat Valley Floor",
+          "startSec": 11,
+          "scale": 1.48,
+          "originX": 42,
+          "originY": 68,
+          "subtitle": "Down on the water’s edge below, shipyards and factories drew heavy raids while thin shelters left brick streets exposed."
+        },
+        {
+          "id": "b3",
+          "label": "3. Dusk Exodus",
+          "startSec": 21.5,
+          "scale": 1.08,
+          "originX": 56,
+          "originY": 48,
+          "subtitle": "Every evening after Easter Tuesday, families climbed above the smoke with blankets, earning the Belfast nickname ditchers until dawn."
+        }
+      ]
+    },
+    "lhd_l3_src_b": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:34)",
+      "matchSourceIds": [
+        "lhd_l3_src_b"
+      ],
+      "matchImageSubstrings": [
+        "lhd_l3_bronze_plaque.jpg"
+      ],
+      "title": "First World War Bronze Memorial Plaque — Equality Cast in Metal",
+      "eyebrow": "MEMORIAL ARTEFACT • POST-1918",
+      "image": "/images/ks3_local_history_detective/lhd_l3_bronze_plaque.jpg",
+      "audio": "/audio/source_tours/lhd_l3_src_b.mp3",
+      "audioHash": "2d9021e025755c80",
+      "credit": "Museum / Crown Copyright (pre-1976, Public Domain) • WW1 Bronze Memorial Plaque",
+      "durationSec": 33.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Raised Name Tablet",
+          "startSec": 0,
+          "scale": 1.72,
+          "originX": 68,
+          "originY": 50,
+          "subtitle": "Read the smooth rectangular tablet on the right: it holds a full name only, with neither military rank nor regiment carved anywhere."
+        },
+        {
+          "id": "b2",
+          "label": "2. Laurel & Britannia",
+          "startSec": 11.3,
+          "scale": 1.56,
+          "originX": 36,
+          "originY": 46,
+          "subtitle": "Britannia extends a quiet wreath beside a striding lion, turning industrial mass death into one solemn shared emblem for bereaved homes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Private Keepsake",
+          "startSec": 22.1,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Posted in simple cardboard folders after the armistice, over a million medallions treated shipyard riveters and senior officers alike in bronze."
+        }
+      ]
+    },
+    "lhd_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:31)",
+      "watchQuestion": "This ornate red-brick headquarters tracked millions of tons of Welsh coal — yet whose everyday neighbourhood stories sat out of sight right behind it?",
+      "matchSourceIds": [
+        "ks3_local_history_detective_l4_cardiff_butetown_oral_history_banner"
+      ],
+      "title": "Pierhead Building, Cardiff Docks — Coal Trade & Hidden Streets",
+      "eyebrow": "PORT LANDMARK • BUTETOWN, CARDIFF",
+      "image": "/images/ks3_local_history_detective/lhd_l4_cardiff_pierhead_docks.jpg",
+      "audio": "/audio/source_tours/lhd_l4_banner.mp3",
+      "audioHash": "23648d76ebeeb386",
+      "credit": "Wikimedia Commons contributor • Pierhead Building, Bute Docks, Cardiff Bay (CC BY-SA 4.0)",
+      "durationSec": 30.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Glazed Red Terracotta",
+          "startSec": 0,
+          "scale": 1.62,
+          "originX": 42,
+          "originY": 46,
+          "subtitle": "Glossy terracotta towers announced the wealth of the Bute Dock Company, which shipped Welsh steam coal across every major ocean."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clock & Civic Pride",
+          "startSec": 9.7,
+          "scale": 1.54,
+          "originX": 58,
+          "originY": 32,
+          "subtitle": "Shipping timetables ruled the dockside clock, while ledgers inside counted tons of coal rather than families living just beyond the quay."
+        },
+        {
+          "id": "b3",
+          "label": "3. Behind the Waterfront",
+          "startSec": 19.8,
+          "scale": 1.12,
+          "originX": 48,
+          "originY": 56,
+          "subtitle": "Behind this brick face lay Tiger Bay, where sailors from dozens of nations built lasting streets largely absent from official files."
+        }
+      ]
+    },
+    "lhd_l4_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "lhd_l4_src_a"
+      ],
+      "matchImageSubstrings": [
+        "lhd_l4_oral_history_recorder.jpg"
+      ],
+      "title": "Uher 4000 Portable Field Recorder — Taking History to Kitchen Tables",
+      "eyebrow": "AUDIO ARTEFACT • 1960s–1980s",
+      "image": "/images/ks3_local_history_detective/lhd_l4_oral_history_recorder.jpg",
+      "audio": "/audio/source_tours/lhd_l4_src_a.mp3",
+      "audioHash": "a2dbb777cca24c92",
+      "credit": "Wikimedia Commons contributor • Uher 4000 Report Portable Field Recorder (CC BY-SA 3.0)",
+      "durationSec": 31.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Twin Magnetic Reels",
+          "startSec": 0,
+          "scale": 1.68,
+          "originX": 46,
+          "originY": 34,
+          "subtitle": "Two spinning reels captured pauses, laughter, and regional accents that typed council minutes flattened straight out of the record."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mechanical Control Keys",
+          "startSec": 9.7,
+          "scale": 1.62,
+          "originX": 54,
+          "originY": 72,
+          "subtitle": "Rugged push keys meant community researchers could carry a battery-powered machine right onto kitchen tables rather than into formal archive halls."
+        },
+        {
+          "id": "b3",
+          "label": "3. Testing Memory Carefully",
+          "startSec": 20.4,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Spoken tape never replaces paper dates; putting both side by side exposes physical dampness alongside warmth and lost neighbourhood ties."
+        }
+      ]
+    },
+    "lhd_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:31)",
+      "watchQuestion": "When a statue leaves its stone base and the tower behind changes name, what stays visible on the street and what moves indoors?",
+      "matchSourceIds": [
+        "ks3_local_history_detective_l5_bristol_edinburgh_public_memory_banner"
+      ],
+      "title": "Empty Pedestal & Renamed Tower — Bristol’s Public-Memory Debate",
+      "eyebrow": "CONTEMPORARY STREETSCAPE • BRISTOL, 2023",
+      "image": "/images/ks3_local_history_detective/lhd_l5_colston_plinth_empty.jpg",
+      "audio": "/audio/source_tours/lhd_l5_banner.mp3",
+      "audioHash": "4c9b799eb9e4b58c",
+      "credit": "Wikimedia Commons contributor • Empty Colston Pedestal & Bristol Beacon (CC BY-SA 4.0)",
+      "durationSec": 31.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bare Stone Pedestal",
+          "startSec": 0,
+          "scale": 1.66,
+          "originX": 42,
+          "originY": 56,
+          "subtitle": "Carved reliefs still ring the empty 1895 plinth, reminding passers-by that cities once paid to praise wealth drawn partly from slavery."
+        },
+        {
+          "id": "b2",
+          "label": "2. Renamed Concert Tower",
+          "startSec": 10.6,
+          "scale": 1.56,
+          "originX": 66,
+          "originY": 28,
+          "subtitle": "Rising beyond the square, fresh lettering marks Bristol Beacon, showing street names and venues shifting alongside changing public judgements."
+        },
+        {
+          "id": "b3",
+          "label": "3. Open Street Question",
+          "startSec": 20.1,
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Unlike Edinburgh’s decision to retain and explain a tall column, Bristol kept this base empty while citizens debated what comes next."
+        }
+      ]
+    },
+    "lhd_l5_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "lhd_l5_src_a"
+      ],
+      "matchImageSubstrings": [
+        "lhd_l5_colston_mshed.jpg"
+      ],
+      "title": "Edward Colston Statue Inside M Shed — From Street Honour to Exhibit",
+      "eyebrow": "MUSEUM DISPLAY • M SHED, BRISTOL",
+      "image": "/images/ks3_local_history_detective/lhd_l5_colston_mshed.jpg",
+      "audio": "/audio/source_tours/lhd_l5_src_a.mp3",
+      "audioHash": "a0a0718368242fd1",
+      "credit": "Wikimedia Commons contributor • Edward Colston Statue Inside M Shed Museum (CC BY 2.0)",
+      "durationSec": 35.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Horizontal Wooden Cradle",
+          "startSec": 0,
+          "scale": 1.62,
+          "originX": 48,
+          "originY": 56,
+          "subtitle": "Lowering the bronze figure onto timber supports puts it at eye level, removing the high angle designed to command quiet admiration."
+        },
+        {
+          "id": "b2",
+          "label": "2. Unwashed Surface Marks",
+          "startSec": 12.1,
+          "scale": 1.58,
+          "originX": 64,
+          "originY": 44,
+          "subtitle": "Curators deliberately left protest paint across the metal coat so visitors read both 1895 commemoration and June 2020 challenge together."
+        },
+        {
+          "id": "b3",
+          "label": "3. Context on the Wall",
+          "startSec": 23.7,
+          "scale": 1.12,
+          "originX": 38,
+          "originY": 38,
+          "subtitle": "Following nearly 14,000 consultation replies, display panels surround the statue, marking the sharp divide between tested history and public memory."
+        }
+      ]
+    }
+  }
+}

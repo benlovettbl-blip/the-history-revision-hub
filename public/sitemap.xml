@@ -433,6 +433,12 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://historystep.co.uk/ks3-local-history-detective/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://historystep.co.uk/medieval-world-connected-baghdad-silk-roads-crusades-mali-900-1500/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
@@ -4543,6 +4549,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://historystep.co.uk/ks3-local-history-detective/enquiry-1-peeling-back-the-map-landscapes-and-the-anywhere-principle/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/ks3-local-history-detective/enquiry-2-behind-the-front-door-adopt-a-house-censuses-and-school-logbooks/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/ks3-local-history-detective/enquiry-3-names-in-stone-streets-in-flames-total-war-on-belfasts-doorstep/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/ks3-local-history-detective/enquiry-4-memory-versus-minutes-critical-oral-history-in-cardiffs-tiger/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/ks3-local-history-detective/enquiry-5-who-owns-the-plinth-statues-street-names-and-contested-public/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://historystep.co.uk/medieval-world-connected-baghdad-silk-roads-crusades-mali-900-1500/enquiry-1-baghdad-cairo-and-c-rdoba-c-900-1100/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
@@ -5864,6 +5900,36 @@
   </url>
   <url>
     <loc>https://historystep.co.uk/reading/one-entire-arch-of-fire/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/hedge-banks-beneath-the-roundabouts/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/six-oclock-below-coxs-stack/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/easter-tuesday/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/shoeboxes-and-cassette-tapes/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/two-cities-two-plinths/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>

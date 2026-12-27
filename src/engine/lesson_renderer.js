@@ -46,6 +46,12 @@ import {
 } from './ks2_workbook_station.js';
 import { renderKs3ThinkingLabWorkspaceHTML } from './ks3_thinking_lab_preview.js';
 import {
+  renderLocalityLensBarHtml,
+  renderLocalWorkbenchDrawerHtml,
+  applyLocalHistoryTokens,
+  bindLocalHistoryCustomiserEvents,
+} from './local_history_customiser.js';
+import {
   renderLessonExamPracticeHTML,
   initLessonExamPractice,
   registerUnifiedExamQuestion,
@@ -1476,6 +1482,8 @@ export function renderLesson(lesson) {
         ${bannerInspectHtml}
       </div>
     `;
+
+  html += renderLocalityLensBarHtml(unitId);
 
   const activeUnitData =
     (appStore && appStore.state && appStore.state.activeUnitData) ||
@@ -7825,6 +7833,7 @@ export function renderLesson(lesson) {
             </div>
             <div class="wb-strips-stack">
               ${lesson.workbook_recto ? renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, currentIndex, taskAnchor, isStaffModeActive()) : ''}
+              ${lesson.local_workbench ? renderLocalWorkbenchDrawerHtml(lesson) : ''}
         `;
 
         const renderSingleKs3TaskBody = (task, tIdx) => {
@@ -9469,6 +9478,10 @@ export function renderLesson(lesson) {
     }
     if (!isTrip && !isKs2) {
       hydrateLessonExtensionSlots(contentArea, unitId, currentIndex);
+    }
+    if (unitId === 'ks3_local_history_detective' || lesson.local_workbench) {
+      applyLocalHistoryTokens(contentArea);
+      bindLocalHistoryCustomiserEvents(contentArea);
     }
     initLaptopModeForLesson({
       container: document.getElementById('content-area') || document,

@@ -1,0 +1,216 @@
+{
+  "unitId": "ks3_local_history_detective",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Local History Detective Toolkit: Landscapes, Archives & Public Memory",
+  "eyebrow": "KEY STAGE 3 HISTORY • MODULAR LOCAL HISTORY TOOLKIT • 16 MILESTONES",
+  "beatLabels": {
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Leads To →"
+  },
+  "streamFilters": [],
+  "eras": [
+    {
+      "id": "era_1",
+      "code": "E1",
+      "badge": "E1 • AD 43–1967",
+      "pillLabel": "MK Landscapes",
+      "title": "Enquiry 1: Landscapes & Map Regression (Milton Keynes)",
+      "color": "#1d4ed8",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "era_2",
+      "code": "E2",
+      "badge": "E2 • 1833–1901",
+      "pillLabel": "Dundee Archives",
+      "title": "Enquiry 2: Censuses & School Logbooks (Dundee)",
+      "color": "#0f766e",
+      "accent": "#0d9488",
+      "softBg": "#f0fdfa",
+      "softBorder": "#99f6e4"
+    },
+    {
+      "id": "era_3",
+      "code": "E3",
+      "badge": "E3 • 1911–1945",
+      "pillLabel": "Belfast Total War",
+      "title": "Enquiry 3: Memorials & 1941 Blitz (Belfast)",
+      "color": "#b45309",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "era_4",
+      "code": "E4",
+      "badge": "E4 • 1880s–1991",
+      "pillLabel": "Cardiff Voices",
+      "title": "Enquiry 4: Oral History & Clearance (Butetown)",
+      "color": "#9f1239",
+      "accent": "#be123c",
+      "softBg": "#fff1f2",
+      "softBorder": "#fecdd3"
+    },
+    {
+      "id": "era_5",
+      "code": "E5",
+      "badge": "E5 • 1792–2023",
+      "pillLabel": "Public Memory",
+      "title": "Enquiry 5: Contested Monuments (Bristol & Edinburgh)",
+      "color": "#6d28d9",
+      "accent": "#7c3aed",
+      "softBg": "#f5f3ff",
+      "softBorder": "#ddd6fe"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "m1",
+      "eraId": "era_1",
+      "date": "AD 43+",
+      "year": 43,
+      "title": "Roman Watling Street",
+      "summary": "Straight military road cut across Britain — still runs through Milton Keynes as the A5.",
+      "lessonIndex": 0
+    },
+    {
+      "id": "m2",
+      "eraId": "era_1",
+      "date": "1086",
+      "year": 1086,
+      "title": "Domesday Survey",
+      "summary": "Norman scribes record Bradwell, Milton, and Wolverton ploughlands and mills.",
+      "lessonIndex": 0
+    },
+    {
+      "id": "m3",
+      "eraId": "era_1",
+      "date": "1155",
+      "year": 1155,
+      "title": "Bradwell Abbey Founded",
+      "summary": "Benedictine priory established; medieval chapel still sits inside modern Milton Keynes parkland.",
+      "lessonIndex": 0
+    },
+    {
+      "id": "m4",
+      "eraId": "era_1",
+      "date": "1811–1838",
+      "year": 1838,
+      "title": "Iron Trunk Aqueduct & Wolverton Works",
+      "summary": "Grand Union Canal iron trough (1811) and LNWR railway works (1838) transform rural fields.",
+      "lessonIndex": 0
+    },
+    {
+      "id": "m5",
+      "eraId": "era_1",
+      "date": "1967",
+      "year": 1967,
+      "title": "Milton Keynes Designated",
+      "summary": "New Town covers 22,000 acres, wrapping grid roads around thirteen existing villages.",
+      "lessonIndex": 0
+    },
+    {
+      "id": "m6",
+      "eraId": "era_2",
+      "date": "1866",
+      "year": 1866,
+      "title": "Cox’s Stack Completed in Lochee",
+      "summary": "282-foot brick chimney anchors Camperdown Works, Britain’s largest jute factory.",
+      "lessonIndex": 1
+    },
+    {
+      "id": "m7",
+      "eraId": "era_2",
+      "date": "1872",
+      "year": 1872,
+      "title": "Education (Scotland) Act",
+      "summary": "Compulsory schooling begins, generating weekly headteacher logbooks tracking half-timers.",
+      "lessonIndex": 1
+    },
+    {
+      "id": "m8",
+      "eraId": "era_2",
+      "date": "1901",
+      "year": 1901,
+      "title": "Lochee Census Night",
+      "summary": "Reveals Irish migrant families and female-headed jute households overturning national myths.",
+      "lessonIndex": 1
+    },
+    {
+      "id": "m9",
+      "eraId": "era_3",
+      "date": "1916",
+      "year": 1916,
+      "title": "Somme Street Casualties",
+      "summary": "Both 36th (Ulster) and 10th/16th (Irish) Divisions suffer heavy losses, inspiring local stone memorials.",
+      "lessonIndex": 2
+    },
+    {
+      "id": "m10",
+      "eraId": "era_3",
+      "date": "15–16 Apr 1941",
+      "year": 1941,
+      "title": "Easter Tuesday Belfast Blitz",
+      "summary": "Over 700 civilians killed, half of Belfast’s housing damaged, nightly “ditchers” flee to Cavehill, Dublin sends fire crews.",
+      "lessonIndex": 2
+    },
+    {
+      "id": "m11",
+      "eraId": "era_4",
+      "date": "1880s–1940s",
+      "year": 1940,
+      "title": "Global Tiger Bay Community",
+      "summary": "Over fifty nationalities share boarding houses and shops around Loudoun Square behind Cardiff Docks.",
+      "lessonIndex": 3
+    },
+    {
+      "id": "m12",
+      "eraId": "era_4",
+      "date": "1960s",
+      "year": 1962,
+      "title": "Loudoun Square Slum Clearance",
+      "summary": "Demolition replaces damp terraces with modern plumbing yet scatters lifelong neighbours.",
+      "lessonIndex": 3
+    },
+    {
+      "id": "m13",
+      "eraId": "era_4",
+      "date": "1988–1991",
+      "year": 1988,
+      "title": "BHAC Archive & Portelli’s Rule",
+      "summary": "Dr Glenn Jordan collects Tiger Bay tapes; Portelli shows memory’s subjectivity is valuable evidence.",
+      "lessonIndex": 3
+    },
+    {
+      "id": "m14",
+      "eraId": "era_5",
+      "date": "1827 & 1895",
+      "year": 1895,
+      "title": "Melville Column & Colston Statue",
+      "summary": "Monuments honour Henry Dundas (1827) and Edward Colston (1895) while omitting slavery-era debates.",
+      "lessonIndex": 4
+    },
+    {
+      "id": "m15",
+      "eraId": "era_5",
+      "date": "7 Jun 2020",
+      "year": 2020,
+      "title": "Bristol Toppling & National Row",
+      "summary": "Protesters topple Colston’s statue into the harbour after years of stalled plaque negotiations.",
+      "lessonIndex": 4
+    },
+    {
+      "id": "m16",
+      "eraId": "era_5",
+      "date": "2022–2023",
+      "year": 2022,
+      "title": "M Shed & Edinburgh Plaque Debate",
+      "summary": "80% of Bristol respondents back M Shed display; Edinburgh historians debate Dundas plaque wording.",
+      "lessonIndex": 4
+    }
+  ]
+}

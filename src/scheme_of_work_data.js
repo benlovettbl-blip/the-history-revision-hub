@@ -1330,6 +1330,66 @@ const SOW_KS123 = {
       }
     ]
   },
+  "ks3_local_history_detective": {
+    "unitId": "ks3_local_history_detective",
+    "yearGroup": "Modular KS3 (Years 7–9)",
+    "keyStage": "KS3",
+    "title": "Local History Detective Toolkit: Landscapes, Archives & Public Memory",
+    "subtitle": "Map Regression, Adopt a House & School Logbooks, War Memorials & 1941 Blitz, Critical Oral History & Contested Public Memory",
+    "overarchingEnquiry": "How can landscapes, archives, oral testimonies, and public monuments test national history on our own doorstep?",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "Peeling Back the Map: Landscapes & the Anywhere Principle",
+        "enquiryQuestion": "How far did modern planning transform Milton Keynes’s earlier landscape, and what continuity survived beneath?",
+        "disciplinaryFocus": "change_continuity",
+        "sources": "1881–1886 OS Sheet 009; Watling Street Milestone; 1978 Concrete Cows; 1086 Domesday Entry; W. G. Hoskins (1955)",
+        "keyFigure": "W. G. Hoskins",
+        "figureRole": "Pioneer of Landscape History",
+        "vocabulary": ["Palimpsest", "Map Regression", "New Town", "Tithe Map", "Ordnance Survey", "Domesday Book"]
+      },
+      {
+        "num": 2,
+        "title": "Behind the Front Door: Adopt a House, Censuses & School Logbooks",
+        "enquiryQuestion": "What can Victorian census returns and school logbooks in Dundee reveal about working families — and what do they hide?",
+        "disciplinaryFocus": "evidence",
+        "sources": "1881 Census Enumerator Page; Verdant Works Courtyard; Lochee 1901 Household Summary; Dundee School Board Report; Jute Mill Shift Description",
+        "keyFigure": "Helen Southwood",
+        "figureRole": "School Archives Educator",
+        "vocabulary": ["Census Schedule", "Enumerator", "Record Linkage", "Jute", "Half-Timer", "School Logbook", "Archival Silence"]
+      },
+      {
+        "num": 3,
+        "title": "Names in Stone, Streets in Flames: Total War on Belfast’s Doorstep",
+        "enquiryQuestion": "What were the most far-reaching consequences of the two World Wars for Belfast’s streets, shipyards, and families?",
+        "disciplinaryFocus": "consequence",
+        "sources": "Henham 1914–1918 Memorial Tablet; WW1 Bronze Plaque; Belfast Blitz 1941 Summary; Ditchers Account; Éamon de Valera Statement",
+        "keyFigure": "Sir Fabian Ware",
+        "figureRole": "Founder of the CWGC",
+        "vocabulary": ["War Memorial", "Total War", "Ditchers", "Harland and Wolff", "CWGC", "Easter Tuesday"]
+      },
+      {
+        "num": 4,
+        "title": "Memory Versus Minutes: Critical Oral History in Cardiff’s Tiger Bay",
+        "enquiryQuestion": "How differently did official council records and residents’ oral histories portray Butetown’s Tiger Bay and its 1960s demolition?",
+        "disciplinaryFocus": "similarity_difference",
+        "sources": "Uher 4000 Field Recorder; 1960s Council Clearance Summary; Butetown Resident Memories; BHAC 1988 Summary; Alessandro Portelli (1991)",
+        "keyFigure": "Dr Glenn Jordan & Alessandro Portelli",
+        "figureRole": "Community Archivist & Oral Historian",
+        "vocabulary": ["Oral History", "Slum Clearance", "Subjectivity", "Cross-Checking", "Butetown", "Loudoun Square", "Informed Consent"]
+      },
+      {
+        "num": 5,
+        "title": "Who Owns the Plinth? Statues, Street Names & Contested Public Memory",
+        "enquiryQuestion": "Why do historians and local communities disagree so sharply about what should happen to contested monuments?",
+        "disciplinaryFocus": "interpretations",
+        "sources": "Colston Statue in M Shed; Henry Dundas Portrait; We Are Bristol Commission (2022); Historic England Retain and Explain; Historians’ Presentism Caution",
+        "keyFigure": "Edward Colston & Sir Geoff Palmer",
+        "figureRole": "Historical Figure & Review Chair",
+        "vocabulary": ["Public Memory", "Commemoration", "Contested Heritage", "Retain and Explain", "Listed Building", "Plinth", "Presentism"]
+      }
+    ]
+  },
   "stuarts_civil_war": {
     "unitId": "stuarts_civil_war",
     "yearGroup": "Year 8",

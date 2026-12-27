@@ -140,6 +140,11 @@ export const UNIT_TITLE_REGISTRY = {
     shortTitle: 'Stuarts & Civil War',
     stage: 'ks3',
   },
+  ks3_local_history_detective: {
+    title: 'Local History Detective Toolkit: Landscapes, Archives & Public Memory',
+    shortTitle: 'Local History Detective',
+    stage: 'ks3',
+  },
   first_british_empire: {
     title: 'The First British Empire: Slavery, Resistance & Abolition (1600–1838)',
     shortTitle: 'First British Empire & Abolition',

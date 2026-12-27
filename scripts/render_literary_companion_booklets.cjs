@@ -583,6 +583,22 @@ const UNIT_ANTHOLOGY_CONFIG = {
     heroCaption: 'The Great Fire of London, 1666 (Dutch School, Museum of London, Public Domain).',
     expectedPages: 8,
   },
+  ks3_local_history_detective: {
+    stage: 'KS3',
+    unitWord: 'Enquiry',
+    stageLabel: 'Key Stage 3 · Local History Anthology',
+    cleanTitle: 'Local History Detective Toolkit',
+    dates: 'AD 43 – Present',
+    subtitle: 'Milton Keynes Fields, Dundee Mills, Belfast Fire Engines, Tiger Bay Tapes & Two Contested Plinths',
+    accent: '#0369a1',
+    accentDark: '#0c4a6e',
+    accentSoft: '#e0f2fe',
+    accentTint: '#f0f9ff',
+    heroBg: '#0f172a',
+    heroImage: '/images/ks3_local_history_detective/lhd_l1_bradwell_abbey.jpg',
+    heroCaption: 'St Mary’s Chapel at Bradwell Abbey, preserved inside Milton Keynes parkland (CC BY-SA 3.0).',
+    expectedPages: 8,
+  },
 };
 
 const ALL_UNIT_IDS = Object.keys(UNIT_ANTHOLOGY_CONFIG);

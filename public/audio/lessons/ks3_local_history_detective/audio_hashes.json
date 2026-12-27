@@ -1,0 +1,156 @@
+{
+  "unitId": "ks3_local_history_detective",
+  "voiceKey": "male_historian",
+  "blocks": {
+    "l4_cardiff_butetown_oral_history_b1": {
+      "hash": "3a2b605c9c88e199",
+      "bytes": 140397,
+      "words": 76,
+      "updatedAt": "2026-12-27T02:43:15.372Z"
+    },
+    "l4_cardiff_butetown_oral_history_b2": {
+      "hash": "2c7bd525370e47ed",
+      "bytes": 145773,
+      "words": 72,
+      "updatedAt": "2026-12-27T02:43:15.762Z"
+    },
+    "l4_cardiff_butetown_oral_history_b3": {
+      "hash": "41b753067519075e",
+      "bytes": 140781,
+      "words": 73,
+      "updatedAt": "2026-12-27T02:43:16.166Z"
+    },
+    "l4_cardiff_butetown_oral_history_b4": {
+      "hash": "c7d706951c06d5b1",
+      "bytes": 142797,
+      "words": 77,
+      "updatedAt": "2026-12-27T02:43:16.558Z"
+    },
+    "l4_cardiff_butetown_oral_history_b5": {
+      "hash": "bb62348f95b994b3",
+      "bytes": 153261,
+      "words": 76,
+      "updatedAt": "2026-12-27T02:43:17.023Z"
+    },
+    "l5_bristol_edinburgh_public_memory_b1": {
+      "hash": "932cb899ccd40e5c",
+      "bytes": 133389,
+      "words": 74,
+      "updatedAt": "2026-12-27T02:43:17.517Z"
+    },
+    "l5_bristol_edinburgh_public_memory_b2": {
+      "hash": "56ddbe671bf71473",
+      "bytes": 126477,
+      "words": 74,
+      "updatedAt": "2026-12-27T02:43:17.874Z"
+    },
+    "l5_bristol_edinburgh_public_memory_b3": {
+      "hash": "903c4f3ba631276d",
+      "bytes": 140205,
+      "words": 71,
+      "updatedAt": "2026-12-27T02:43:18.276Z"
+    },
+    "l5_bristol_edinburgh_public_memory_b4": {
+      "hash": "103511c829d0aca5",
+      "bytes": 146733,
+      "words": 75,
+      "updatedAt": "2026-12-27T02:43:18.664Z"
+    },
+    "l5_bristol_edinburgh_public_memory_b5": {
+      "hash": "58bc251c920546d6",
+      "bytes": 138477,
+      "words": 73,
+      "updatedAt": "2026-12-27T02:43:19.048Z"
+    },
+    "l1_milton_keynes_map_regression_b1": {
+      "hash": "051b93a9bb05b2b7",
+      "bytes": 146637,
+      "words": 76,
+      "updatedAt": "2026-12-27T02:43:24.264Z"
+    },
+    "l1_milton_keynes_map_regression_b2": {
+      "hash": "62800dd45339917f",
+      "bytes": 167469,
+      "words": 88,
+      "updatedAt": "2026-12-27T02:43:24.844Z"
+    },
+    "l1_milton_keynes_map_regression_b3": {
+      "hash": "5c47847dacbf052b",
+      "bytes": 173613,
+      "words": 84,
+      "updatedAt": "2026-12-27T02:43:25.535Z"
+    },
+    "l1_milton_keynes_map_regression_b4": {
+      "hash": "4185ba296d4819bd",
+      "bytes": 146637,
+      "words": 76,
+      "updatedAt": "2026-12-27T02:43:26.025Z"
+    },
+    "l1_milton_keynes_map_regression_b5": {
+      "hash": "ad186e5caf0c4aeb",
+      "bytes": 187149,
+      "words": 98,
+      "updatedAt": "2026-12-27T02:43:26.669Z"
+    },
+    "l2_dundee_adopt_a_house_b1": {
+      "hash": "e97f22f65c0fdee1",
+      "bytes": 143565,
+      "words": 75,
+      "updatedAt": "2026-12-27T02:43:27.152Z"
+    },
+    "l2_dundee_adopt_a_house_b2": {
+      "hash": "90523c7f9fe38246",
+      "bytes": 164397,
+      "words": 71,
+      "updatedAt": "2026-12-27T02:43:27.730Z"
+    },
+    "l2_dundee_adopt_a_house_b3": {
+      "hash": "def17498943f1675",
+      "bytes": 130317,
+      "words": 73,
+      "updatedAt": "2026-12-27T02:43:28.135Z"
+    },
+    "l2_dundee_adopt_a_house_b4": {
+      "hash": "2e9fbaafe078e50d",
+      "bytes": 135981,
+      "words": 72,
+      "updatedAt": "2026-12-27T02:43:28.517Z"
+    },
+    "l2_dundee_adopt_a_house_b5": {
+      "hash": "557e77c8231223fd",
+      "bytes": 155757,
+      "words": 78,
+      "updatedAt": "2026-12-27T02:43:28.920Z"
+    },
+    "l3_belfast_total_war_b1": {
+      "hash": "4c53a6fa3769f866",
+      "bytes": 158925,
+      "words": 75,
+      "updatedAt": "2026-12-27T02:43:29.332Z"
+    },
+    "l3_belfast_total_war_b2": {
+      "hash": "f9abb93ad3521fde",
+      "bytes": 160269,
+      "words": 79,
+      "updatedAt": "2026-12-27T02:43:29.730Z"
+    },
+    "l3_belfast_total_war_b3": {
+      "hash": "cacb1bca2e15cd1d",
+      "bytes": 142989,
+      "words": 77,
+      "updatedAt": "2026-12-27T02:43:30.151Z"
+    },
+    "l3_belfast_total_war_b4": {
+      "hash": "b94d9845b66b9d59",
+      "bytes": 148269,
+      "words": 83,
+      "updatedAt": "2026-12-27T02:43:30.547Z"
+    },
+    "l3_belfast_total_war_b5": {
+      "hash": "d4cf300bb260341a",
+      "bytes": 170349,
+      "words": 83,
+      "updatedAt": "2026-12-27T02:43:30.964Z"
+    }
+  }
+}

@@ -1890,6 +1890,33 @@ export const CURATED_COMPARE_PAIRS = {
     },
   ],
 
+  ks3_local_history_detective: [
+    {
+      label: 'W. G. Hoskins vs Alessandro Portelli',
+      badge: 'Reading Land vs Voice',
+      a: 'W. G. Hoskins',
+      b: 'Alessandro Portelli',
+      takeaway:
+        'Hoskins read physical hedges, roads, and fields as a layered palimpsest; Portelli read spoken memories for human meaning alongside archival cross-checking.',
+    },
+    {
+      label: 'Helen Southwood vs James Cox',
+      badge: 'Archives & Industry',
+      a: 'Helen Southwood',
+      b: 'James Cox & Camperdown Mill Workers',
+      takeaway:
+        'School archives and logbooks let pupils test official views against lived working-class reality — like female jute spinners in Dundee’s Lochee.',
+    },
+    {
+      label: 'Edward Colston vs Sir Geoff Palmer',
+      badge: 'Public Memory Debate',
+      a: 'Edward Colston',
+      b: 'Henry Dundas & Sir Geoff Palmer',
+      takeaway:
+        'Bristol’s M Shed relocation and Edinburgh’s Melville Monument plaque review show communities separating archival evidence from civic pedestal honour.',
+    },
+  ],
+
   stuarts_civil_war: [
     {
       label: 'James VI & I vs Jenny Geddes (Tradition)',

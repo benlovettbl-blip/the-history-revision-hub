@@ -45,6 +45,7 @@ const UNIT_META = {
   water_and_sanitation: { era: 'early_modern', sort: 280, shortTitle: 'Water & Health Through Time', year: 'KS3 · Y7', dates: 'c. 100 BC – 2000' },
   ks2_crime_and_punishment: { era: 'early_modern', sort: 290, shortTitle: 'Crime & Punishment', year: 'KS2 · Y4–6', dates: '1066 – Present' },
   ks2_local_history_detective: { era: 'early_modern', sort: 295, shortTitle: 'Local History Detective', year: 'KS2 · Y4–6', dates: 'Thematic' },
+  ks3_local_history_detective: { era: 'early_modern', sort: 296, shortTitle: 'Local History Toolkit', year: 'KS3 · Y7–9', dates: 'AD 43 – Present' },
   great_war: { era: 'modern', sort: 310, shortTitle: 'The Great War (1914–16)', year: 'KS3 · Y9', dates: '1914 – 1916' },
   great_war_part2: { era: 'modern', sort: 320, shortTitle: 'The Great War (1916–18)', year: 'KS3 · Y9', dates: '1916 – 1918' },
   interwar_ww2: { era: 'modern', sort: 330, shortTitle: 'Interwar & World War II', year: 'KS3 · Y9', dates: '1919 – 1945' },

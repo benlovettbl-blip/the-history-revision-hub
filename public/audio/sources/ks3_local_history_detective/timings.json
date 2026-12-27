@@ -1,0 +1,319 @@
+{
+  "l1_milton_keynes_map_regression_sA": {
+    "dur": 18.31,
+    "sentences": [
+      [
+        0.08,
+        18.02
+      ]
+    ]
+  },
+  "l1_milton_keynes_map_regression_sB": {
+    "dur": 14.02,
+    "sentences": [
+      [
+        0.08,
+        13.72
+      ]
+    ]
+  },
+  "l1_milton_keynes_map_regression_sC": {
+    "dur": 16.74,
+    "sentences": [
+      [
+        0.08,
+        16.44
+      ]
+    ]
+  },
+  "l1_milton_keynes_map_regression_sD": {
+    "dur": 22.14,
+    "sentences": [
+      [
+        0.08,
+        6.51
+      ],
+      [
+        7.17,
+        9.43
+      ],
+      [
+        10.25,
+        16.8
+      ],
+      [
+        17.49,
+        19.38
+      ],
+      [
+        19.96,
+        21.81
+      ]
+    ]
+  },
+  "l1_milton_keynes_map_regression_sE": {
+    "dur": 16.08,
+    "sentences": [
+      [
+        0.28,
+        8.27
+      ],
+      [
+        8.96,
+        15.76
+      ]
+    ]
+  },
+  "l2_dundee_adopt_a_house_sA": {
+    "dur": 26.87,
+    "sentences": [
+      [
+        0.08,
+        21.43
+      ],
+      [
+        22.23,
+        26.57
+      ]
+    ]
+  },
+  "l2_dundee_adopt_a_house_sB": {
+    "dur": 16.51,
+    "sentences": [
+      [
+        0.08,
+        16.22
+      ]
+    ]
+  },
+  "l2_dundee_adopt_a_house_sC": {
+    "dur": 30.51,
+    "sentences": [
+      [
+        0.08,
+        2.86
+      ],
+      [
+        3.39,
+        8.71
+      ],
+      [
+        9.14,
+        11.04
+      ],
+      [
+        11.4,
+        13.48
+      ],
+      [
+        14.08,
+        18.59
+      ],
+      [
+        19.12,
+        23.49
+      ],
+      [
+        24.15,
+        27.23
+      ],
+      [
+        27.84,
+        30.24
+      ]
+    ]
+  },
+  "l2_dundee_adopt_a_house_sD": {
+    "dur": 19.82,
+    "sentences": [
+      [
+        0.08,
+        9.17
+      ],
+      [
+        9.83,
+        19.34
+      ]
+    ]
+  },
+  "l2_dundee_adopt_a_house_sE": {
+    "dur": 20.48,
+    "sentences": [
+      [
+        0.08,
+        10.12
+      ],
+      [
+        10.81,
+        20.13
+      ]
+    ]
+  },
+  "l3_belfast_total_war_sA": {
+    "dur": 25.57,
+    "sentences": [
+      [
+        0.08,
+        16.46
+      ],
+      [
+        17.52,
+        25.23
+      ]
+    ]
+  },
+  "l3_belfast_total_war_sB": {
+    "dur": 22.14,
+    "sentences": [
+      [
+        0.08,
+        20.85
+      ]
+    ]
+  },
+  "l3_belfast_total_war_sC": {
+    "dur": 27.92,
+    "sentences": [
+      [
+        0.08,
+        9.2
+      ],
+      [
+        9.81,
+        16.1
+      ],
+      [
+        16.78,
+        27.61
+      ]
+    ]
+  },
+  "l3_belfast_total_war_sD": {
+    "dur": 21.34,
+    "sentences": [
+      [
+        0.08,
+        10.01
+      ],
+      [
+        11.12,
+        21
+      ]
+    ]
+  },
+  "l3_belfast_total_war_sE": {
+    "dur": 7.92,
+    "sentences": [
+      [
+        0.08,
+        7.6
+      ]
+    ]
+  },
+  "l4_cardiff_butetown_oral_history_sA": {
+    "dur": 17.89,
+    "sentences": [
+      [
+        0.08,
+        17.55
+      ]
+    ]
+  },
+  "l4_cardiff_butetown_oral_history_sB": {
+    "dur": 20.39,
+    "sentences": [
+      [
+        0.29,
+        10.2
+      ],
+      [
+        10.7,
+        20.04
+      ]
+    ]
+  },
+  "l4_cardiff_butetown_oral_history_sC": {
+    "dur": 18.82,
+    "sentences": [
+      [
+        0.08,
+        3.64
+      ],
+      [
+        4.48,
+        14.04
+      ],
+      [
+        14.98,
+        18.44
+      ]
+    ]
+  },
+  "l4_cardiff_butetown_oral_history_sD": {
+    "dur": 20.23,
+    "sentences": [
+      [
+        0.08,
+        19.93
+      ]
+    ]
+  },
+  "l4_cardiff_butetown_oral_history_sE": {
+    "dur": 11.95,
+    "sentences": [
+      [
+        0.08,
+        11.66
+      ]
+    ]
+  },
+  "l5_bristol_edinburgh_public_memory_sA": {
+    "dur": 14.38,
+    "sentences": [
+      [
+        0.08,
+        14.05
+      ]
+    ]
+  },
+  "l5_bristol_edinburgh_public_memory_sB": {
+    "dur": 17.21,
+    "sentences": [
+      [
+        0.28,
+        16.89
+      ]
+    ]
+  },
+  "l5_bristol_edinburgh_public_memory_sC": {
+    "dur": 21.13,
+    "sentences": [
+      [
+        0.08,
+        20.82
+      ]
+    ]
+  },
+  "l5_bristol_edinburgh_public_memory_sD": {
+    "dur": 39.31,
+    "sentences": [
+      [
+        0.27,
+        39
+      ]
+    ]
+  },
+  "l5_bristol_edinburgh_public_memory_sE": {
+    "dur": 20.03,
+    "sentences": [
+      [
+        0.27,
+        11.3
+      ],
+      [
+        11.84,
+        19.72
+      ]
+    ]
+  }
+}

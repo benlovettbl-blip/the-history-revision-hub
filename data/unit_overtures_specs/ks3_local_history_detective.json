@@ -1,0 +1,233 @@
+{
+  "unitId": "ks3_local_history_detective",
+  "id": "lhd_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "ks3_local_history_detective_unit_cover"
+  ],
+  "title": "Local History Detective Toolkit — Across Four Nations",
+  "eyebrow": "KS3 MODULAR ENQUIRY • AD 43 – PRESENT",
+  "image": "/images/ks3_local_history_detective/lhd_cover_hero.jpg",
+  "credit": "Archival plates & heritage sites: Pontcysyllte Aqueduct, Bradwell Abbey, Ordnance Survey (1881–1886), Watling Street Milestone, Cox’s Stack Dundee, 1881 Census (TNA), Imperial War Museums (H9464), WW1 Bronze Plaque, Pierhead Building Cardiff, Uher 4000 Recorder, Bristol M Shed & Melville Monument Edinburgh",
+  "coldOpenSec": 2.2,
+  "actSwellSec": 0.85,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.4,
+  "openingTitle": {
+    "eyebrow": "KS3 HISTORY • FOUR NATIONS",
+    "title": "Local History Detective Toolkit",
+    "subtitle": "How can ordinary streets test the biggest stories in British and Irish history?"
+  },
+  "closingTitle": {
+    "eyebrow": "LANDSCAPES, ARCHIVES & PUBLIC MEMORY",
+    "title": "What secret layers sit beneath your own postcode?",
+    "tagline": "Five Enquiries • Four Nations • You Investigate"
+  },
+  "scorePrompt": "Create a 96-second strictly instrumental BBC documentary trailer score for a modern UK local history investigation spanning England, Scotland, Northern Ireland, and Wales. Strictly NO vocals, NO singing, NO humming, NO choir. Three-act arc: Act 1 warm plucked harp and curious cello pulse at 76 BPM; Act 2 energetic acoustic chamber strings and crisp percussion rising to 96 BPM; Act 3 drops cleanly to solo piano and sustained strings resolving on a calm open fifth. Mixed softly in the mid-range for crystal-clear voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open the first map: Which clue do you trust most when investigating a town — old maps, official census books, spoken memories, or public monuments?",
+    "tip": "Choose one clue you just glimpsed and give your partner a 60-second reason before we test all five across the Four Nations.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and see how your detective method shifted.",
+    "museumCta": {
+      "unitId": "ks3_local_history_detective",
+      "label": "Bonus: Unit Museum"
+    },
+    "enquiries": [
+      { "index": 0, "num": "1", "title": "Milton Keynes: Peeling Back the Map" },
+      { "index": 1, "num": "2", "title": "Dundee: Adopt a House & School Logbooks" },
+      { "index": 2, "num": "3", "title": "Belfast: Names in Stone & April 1941" },
+      { "index": 3, "num": "4", "title": "Cardiff: Oral History in Tiger Bay" },
+      { "index": 4, "num": "5", "title": "Bristol & Edinburgh: Contested Public Memory" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. The Grid Illusion",
+      "eraBadge": "MILTON KEYNES • 1967",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "curious, unhurried British documentary narrator opening an investigation with warmth and clear projection",
+      "image": "/images/ks3_local_history_detective/lhd_l1_mk_grid.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.18,
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 48,
+      "pauseAfterSec": 0.12,
+      "text": "People think new towns have no history. Peel back Milton Keynes’s tarmac and two thousand years reappear."
+    },
+    {
+      "id": "b2",
+      "label": "2. Old Lines Below",
+      "eraBadge": "AD 43–1886",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, engaged British female curator leaning in with detective curiosity",
+      "image": "/images/ks3_local_history_detective/lhd_l1_bradwell_abbey.jpg",
+      "objectPosition": "46% 46%",
+      "compareImages": [
+        { "image": "/images/ks3_local_history_detective/lhd_l1_bradwell_abbey.jpg", "label": "Bradwell Abbey", "objectPosition": "48% 45%" },
+        { "image": "/images/ks3_local_history_detective/lhd_l1_wolverton_map.jpg", "label": "1880s OS Map", "objectPosition": "50% 50%" }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Medieval chapel walls sit inside modern parks beside Victorian rail lines and Roman Watling Street."
+    },
+    {
+      "id": "b3",
+      "label": "3. Dundee’s Brick Stack",
+      "eraBadge": "DUNDEE • 1866",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "vivid, grounded British documentary narrator widening into industrial Scotland",
+      "image": "/images/ks3_local_history_detective/lhd_l2_coxs_stack.jpg",
+      "objectPosition": "50% 38%",
+      "startScale": 1.16,
+      "scale": 1.02,
+      "originX": 50,
+      "originY": 38,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.14,
+      "text": "North in Dundee, Cox’s Stack celebrates jute wealth shipped from Bengal up the River Tay."
+    },
+    {
+      "id": "b4",
+      "label": "4. Census & Silences",
+      "eraBadge": "1872–1901",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, forensic British female curator highlighting archive gaps",
+      "image": "/images/ks3_local_history_detective/lhd_l2_census_schedule.jpg",
+      "objectPosition": "50% 44%",
+      "startScale": 1.15,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 44,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Open one pre-1921 census sheet beside a school logbook and tired half-timer children step off the page."
+    },
+    {
+      "id": "b5",
+      "label": "5. Names in Bronze",
+      "eraBadge": "BELFAST • 1914–1919",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "quiet, measured British documentary narrator speaking with grave respect",
+      "image": "/images/ks3_local_history_detective/lhd_l3_bronze_plaque.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.14,
+      "scale": 1.02,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.25,
+      "text": "Across Belfast, parish tablets and plain bronze plaques carried First World War grief straight to ordinary doors."
+    },
+    {
+      "id": "b6",
+      "label": "6. Easter Tuesday 1941",
+      "eraBadge": "BELFAST BLITZ • 1941",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "solemn, compassionate British female curator pacing carefully",
+      "image": "/images/ks3_local_history_detective/lhd_l3_belfast_blitz.jpg",
+      "objectPosition": "52% 54%",
+      "startScale": 1.12,
+      "scale": 1.02,
+      "originX": 52,
+      "originY": 54,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.22,
+      "text": "Twenty-three years later, bombers struck brick streets directly while thirteen fire engines drove north from neutral Ireland."
+    },
+    {
+      "id": "b7",
+      "label": "7. Coal & Tiger Bay",
+      "eraBadge": "CARDIFF • 1880s–1950s",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "warm, vibrant British documentary narrator evoking a bustling world port",
+      "image": "/images/ks3_local_history_detective/lhd_l4_cardiff_pierhead_docks.jpg",
+      "objectPosition": "46% 48%",
+      "compareImages": [
+        { "image": "/images/ks3_local_history_detective/lhd_l4_cardiff_pierhead_docks.jpg", "label": "Pierhead Docks", "objectPosition": "48% 48%" },
+        { "image": "/images/ks3_local_history_detective/lhd_l4_oral_history_recorder.jpg", "label": "Field Tape Recorder", "objectPosition": "50% 48%" }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.16,
+      "text": "Behind Cardiff’s coal docks, Tiger Bay elders used tape recorders to save memories council minutes left blank."
+    },
+    {
+      "id": "b8",
+      "label": "8. Checking Memory",
+      "eraBadge": "ORAL HISTORY • 1988",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "balanced, analytical British female curator weighing two forms of proof",
+      "image": "/images/ks3_local_history_detective/lhd_l4_sepia_street_photo.jpg",
+      "objectPosition": "50% 52%",
+      "startScale": 1.12,
+      "scale": 1.02,
+      "originX": 50,
+      "originY": 52,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.16,
+      "text": "Paper files lock damp plaster and dates; recorded voices preserve warmth, pride, and broken friendships."
+    },
+    {
+      "id": "b9",
+      "label": "9. Empty Plinth Debate",
+      "eraBadge": "BRISTOL & EDINBURGH",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "poised, impartial British documentary narrator outlining competing civic choices",
+      "image": "/images/ks3_local_history_detective/lhd_l5_colston_mshed.jpg",
+      "objectPosition": "50% 50%",
+      "compareImages": [
+        { "image": "/images/ks3_local_history_detective/lhd_l5_colston_mshed.jpg", "label": "Bristol M Shed", "objectPosition": "50% 50%" },
+        { "image": "/images/ks3_local_history_detective/lhd_l5_melville_monument.jpg", "label": "St Andrew Square", "objectPosition": "50% 40%" }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.2,
+      "text": "Bristol moved bronze into a museum. Edinburgh kept stone outdoors beside a sharper historical plaque."
+    },
+    {
+      "id": "b10",
+      "label": "10. History vs Memory",
+      "eraBadge": "PUBLIC MEMORY",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, reflective British female curator slowing the tempo over quiet solo piano",
+      "image": "/images/ks3_local_history_detective/lhd_l5_colston_plinth_empty.jpg",
+      "objectPosition": "48% 52%",
+      "startScale": 1.08,
+      "scale": 1.0,
+      "originX": 48,
+      "originY": 52,
+      "scoreDrop": true,
+      "pauseAfterSec": 0.22,
+      "text": "History tests primary proof carefully. Public memory decides what shared streets ought to honour or explain."
+    },
+    {
+      "id": "b11",
+      "label": "11. Your Own Postcode",
+      "eraBadge": "ANYWHERE PRINCIPLE",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "resonant, welcoming British documentary narrator landing the final open invitation",
+      "image": "/images/ks3_local_history_detective/lhd_cover_hero.jpg",
+      "objectPosition": "50% 48%",
+      "scale": 1.02,
+      "originX": 50,
+      "originY": 48,
+      "isPullBack": true,
+      "pauseAfterSec": 0.2,
+      "text": "Five methods, four nations, one toolkit. Which clue sits closest to your own front door?"
+    }
+  ]
+}

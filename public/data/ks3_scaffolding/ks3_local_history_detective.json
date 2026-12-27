@@ -1,0 +1,191 @@
+{
+  "unitId": "ks3_local_history_detective",
+  "version": 1,
+  "lessons": {
+    "l1_milton_keynes_map_regression": {
+      "archetype": "living_graph",
+      "points": [
+        {
+          "index": 0,
+          "stageRef": "[1.3]",
+          "hint": "Check [1.3]: Were 1086 villages sudden rebuilding or older settled farmland?",
+          "check": "Low transformation (2–3/10): Domesday recorded existing ploughlands, mills, and thirteen older parish settlements."
+        },
+        {
+          "index": 1,
+          "stageRef": "[1.4]",
+          "hint": "Check [1.4]: What local landmark arrived around 1155?",
+          "check": "Moderate local change (3–4/10): Bradwell Abbey added a Benedictine stone chapel and priory fishponds."
+        },
+        {
+          "index": 2,
+          "stageRef": "[1.2]",
+          "hint": "Check [1.2]: How did the 1811 canal aqueduct alter freight across the valley?",
+          "check": "Clear upward jump (5–6/10): Iron Trunk Aqueduct pushed heavy Grand Union Canal freight over the River Great Ouse."
+        },
+        {
+          "index": 3,
+          "stageRef": "[1.2]",
+          "hint": "Check [1.2]: What happened beside the London to Birmingham line in 1838?",
+          "check": "Sharp industrial rise (7–8/10): Wolverton Railway Works drew Victorian red-brick terraces and hundreds of engineers."
+        },
+        {
+          "index": 4,
+          "stageRef": "[1.1–1.5]",
+          "hint": "Check [1.1–1.5]: Did the 1967 grid wipe out everything before it?",
+          "check": "Peak surface change (9–10/10) across 22,000 acres — yet Bradwell Abbey, Watling Street, and Wolverton survived."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "bottomSource",
+          "stageRef": "[1.4–1.5]",
+          "hint": "Think about Hoskins’s palimpsest and one surviving clue on your map.",
+          "check": "New boulevards sit above Roman Watling Street (A5), medieval villages, and 1800s transport corridors."
+        }
+      ]
+    },
+    "l2_dundee_adopt_a_house": {
+      "archetype": "primary_extract_margin_audit",
+      "extracts": [
+        {
+          "index": 0,
+          "stageRef": "[2.2–2.3]",
+          "hint": "Look at who earns wages — and what daily tasks never appear.",
+          "check": "Reveals Irish birthplaces and female breadwinners; hides unpaid domestic cleaning, cooking, and private stress."
+        },
+        {
+          "index": 1,
+          "stageRef": "[2.4]",
+          "hint": "Listen to how the school board describes working-class parents.",
+          "check": "Catches tired half-timer children accurately, yet reflects inspectors’ impatience rather than families’ need for rent wages."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "synthesis",
+          "stageRef": "[2.5]",
+          "hint": "Why link BOTH books instead of trusting one?",
+          "check": "Linking Lochee census sheets with Dundee logbooks exposes each source’s blank columns and perspective bias."
+        }
+      ]
+    },
+    "l3_belfast_total_war": {
+      "archetype": "consequence_shockwave_audit",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[3.2–3.3]",
+          "hint": "Check [3.2–3.3]: Contrast 1 July 1916 with 15–16 April 1941.",
+          "check": "1916 took soldiers overseas (36th Ulster and 10th/16th Irish Divisions); Easter Tuesday 1941 killed over 700 civilians at home."
+        },
+        {
+          "index": 1,
+          "stageRef": "[3.4]",
+          "hint": "Check [3.4]: How did ordinary people and Dublin respond right after Easter Tuesday?",
+          "check": "Half the city became nightly ditchers on Cavehill; Harland & Wolff slowed; neutral Ireland sent thirteen fire crews north."
+        },
+        {
+          "index": 2,
+          "stageRef": "[3.2–3.5]",
+          "hint": "Check [3.2–3.5]: What lasting physical clues mark both wars today?",
+          "check": "Street war memorials, bronze next-of-kin plaques, uniform CWGC graves, and the Northern Ireland War Memorial."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "verdictPrompt",
+          "stageRef": "[3.5]",
+          "hint": "Compare short-term destruction with multi-generation memory.",
+          "check": "Destruction and displacement reshaped 1941 daily survival, while memorials preserve family loss across generations."
+        }
+      ]
+    },
+    "l4_cardiff_butetown_oral_history": {
+      "archetype": "paradox_comparison_matrix",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[4.2]",
+          "hint": "What physical defects did 1960s council reports cite?",
+          "check": "Damp Victorian walls, outside toilets, ageing drains, and overcrowded rooms."
+        },
+        "r0_c2": {
+          "stageRef": "[4.3]",
+          "hint": "How did residents describe those exact doorsteps?",
+          "check": "Unlocked doors, warm kitchens, shared stairs, and everyday safety among neighbours."
+        },
+        "r1_c1": {
+          "stageRef": "[4.1]",
+          "hint": "How did outside papers label Tiger Bay?",
+          "check": "Often stereotyped as rough, crowded, or dangerous."
+        },
+        "r1_c2": {
+          "stageRef": "[4.1]",
+          "hint": "How did Butetown’s 50+ nationalities see themselves?",
+          "check": "A proud global community of Somali, Yemeni, Caribbean, European, and Welsh families."
+        },
+        "r2_c1": {
+          "stageRef": "[4.2–4.3]",
+          "hint": "How did planners frame 1960s clearance?",
+          "check": "Clean modern progress bringing indoor bathrooms and dry concrete flats."
+        },
+        "r2_c2": {
+          "stageRef": "[4.3–4.4]",
+          "hint": "How did residents experience demolition?",
+          "check": "Being scattered across estates, breaking lifelong street bonds and informal childcare."
+        }
+      },
+      "prompts": [
+        {
+          "id": "synthesis",
+          "stageRef": "[4.5]",
+          "hint": "Apply Alessandro Portelli’s rule on subjectivity.",
+          "check": "Diverging accounts are evidence: minutes track pipes and hygiene while tapes preserve belonging and loss."
+        }
+      ]
+    },
+    "l5_bristol_edinburgh_public_memory": {
+      "archetype": "historian_extract_audit",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[5.1–5.3]",
+          "hint": "What problem did Bristol’s relocation tackle?",
+          "check": "Removing civic pedestal honour from a Royal African Company official while teaching 1895 and 2020 honestly."
+        },
+        "r0_c2": {
+          "stageRef": "[5.4]",
+          "hint": "What problem does retain and explain aim to solve?",
+          "check": "Preventing loss of listed architectural history and keeping changing social values visible on the street."
+        },
+        "r1_c1": {
+          "stageRef": "[5.3]",
+          "hint": "Check the February 2022 consultation figure.",
+          "check": "80 percent of Bristol respondents (from ~14,000 total responses) backed museum display at M Shed."
+        },
+        "r1_c2": {
+          "stageRef": "[5.4]",
+          "hint": "Who backed caution over plaque wording in Edinburgh?",
+          "check": "Historic England plus historians Tom Devine, Angela McCarthy, and Stephen Mullen warning against slogans."
+        },
+        "r2_c1": {
+          "stageRef": "[5.3–5.5]",
+          "hint": "What criticism can museum relocation face?",
+          "check": "Critics worry fewer passers-by see difficult history once moved inside, or debate empty plinths."
+        },
+        "r2_c2": {
+          "stageRef": "[5.4]",
+          "hint": "What criticism can retain and explain face?",
+          "check": "Critics say knee-high plaques rarely balance a towering column — and wording debates can stall for years."
+        }
+      },
+      "prompts": [
+        {
+          "id": "closingQuestion",
+          "stageRef": "[5.5]",
+          "hint": "Contrast evidence with honour.",
+          "check": "History tests primary evidence carefully; public memory chooses whom a community visibly honours."
+        }
+      ]
+    }
+  }
+}

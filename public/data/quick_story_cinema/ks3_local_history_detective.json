@@ -1,0 +1,1991 @@
+{
+  "unitId": "ks3_local_history_detective",
+  "version": 1,
+  "lessons": [
+    {
+      "lessonId": "l1_milton_keynes_map_regression",
+      "num": "01",
+      "shortTitle": "Peeling Back the Map",
+      "label": "Milton Keynes: Map Regression & Continuity (AD 43–1967)",
+      "takeaway": "Even Britain’s most famous planned grid city wraps around Roman Watling Street, thirteen older villages, Bradwell Abbey, an 1811 canal aqueduct, and 1838 railway terraces.",
+      "cover": {
+        "title": "How Much History Survived Beneath Milton Keynes?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How can a city built on wide 1967 roundabouts still hide two thousand years of older roads, canals, and abbey stone?",
+        "hookSub": "Map regression, Wolverton railway works, 1840s tithe maps, Watling Street, and Bradwell Abbey.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "St Mary’s medieval chapel at Bradwell Abbey inside Milton Keynes parkland (CC BY-SA 3.0)",
+        "image": "/images/ks3_local_history_detective/lhd_l1_bradwell_abbey.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "The 1967 Grid-City Myth",
+          "date": "Jan 1967",
+          "top": {
+            "kicker": "NEW TOWN DESIGNATION",
+            "title": "22,000 Acres Set Aside",
+            "sub": "Wide **grid roads** and parks planned across north **Buckinghamshire**",
+            "tone": "blue"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "MAP REGRESSION",
+            "title": "Work Backwards From Today",
+            "sub": "Peel off newer **tarmac** to expose **surviving layers** below",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Canals & Steam Railways",
+          "date": "1811–1838",
+          "top": {
+            "kicker": "IRON TRUNK AQUEDUCT",
+            "num": "1811",
+            "sub": "**Grand Union Canal** barges carried across the **Great Ouse** valley",
+            "tone": "gold"
+          },
+          "pill": "BEFORE 1967",
+          "bottom": {
+            "kicker": "WOLVERTON RAIL WORKS",
+            "title": "1838 Steam Company Town",
+            "sub": "Straight **brick terraces** built halfway between **London and Birmingham**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Tithe Maps & Villages",
+          "date": "1086–1840s",
+          "kicker": "PRE-INDUSTRIAL VALLEY",
+          "num": "13 Villages",
+          "sub": "Older **parishes** already dotted the **Domesday** and **tithe** landscape",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · 1840s TITHE MAPS",
+              "title": "Every Hedge Recorded",
+              "sub": "Churches turned **grain payments** into **cash**",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · 1086 DOMESDAY",
+              "title": "Ancient Parish Names",
+              "sub": "**Middleton** gave the new city its name",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "The Landscape Palimpsest",
+          "date": "AD 43–1955",
+          "kicker": "OLDEST SURVIVING LINE",
+          "num": "Watling St",
+          "sub": "**Roman road** still cuts cleanly across **Milton Keynes** as the **A5**",
+          "tone": "blue",
+          "bullets": [
+            "**Coaching inns** grew along the Roman road at **Stony Stratford**",
+            "Historian **W. G. Hoskins** compared fields to reused **parchment**",
+            "Even **modern suburbs** sit over older **tracks and walls**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Continuity Inside Parks",
+          "date": "1967–1978",
+          "top": {
+            "kicker": "MEDIEVAL MONASTIC SITE",
+            "num": "Bradwell",
+            "sub": "**St Mary’s chapel** and fishponds preserved inside **public parks**",
+            "tone": "gold"
+          },
+          "pill": "LAYERED",
+          "bottom": {
+            "kicker": "NEW TOWN HERITAGE",
+            "title": "1978 Concrete Cows",
+            "sub": "Modern **public art** now sits beside **ancient stone**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Detective Layers",
+          "date": "AD 43–1967",
+          "rows": [
+            {
+              "kicker": "1 · ANCIENT TRACK",
+              "title": "Roman Watling Street",
+              "sub": "Still followed directly by today’s **A5 road**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · STEAM CORRIDOR",
+              "title": "Canal & Wolverton Works",
+              "sub": "**1811** iron trough and **1838** railway rows",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · PLANNED CITY",
+              "title": "1967 Grid & Parks",
+              "sub": "Built around **thirteen villages** and **Bradwell Abbey**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "No Town Starts on a Blank Page",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "CHANGE",
+              "title": "Fast 1967 Rebuilding",
+              "body": "Wide **roundabouts and estates** reshaped **22,000 acres** rapidly."
+            },
+            {
+              "kicker": "CONTINUITY",
+              "title": "Protected Older Traces",
+              "body": "**Watling Street**, **Bradwell Abbey**, and **thirteen villages** endured."
+            },
+            {
+              "kicker": "METHOD",
+              "title": "Anywhere Principle",
+              "body": "**Map regression** unlocks **modern suburbs** as well as old cities."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "In which year was Milton Keynes designated as a new town?",
+          "opts": [
+            "1945",
+            "1967",
+            "1981"
+          ],
+          "ans": 1,
+          "fb": "In January 1967, the government set aside nearly 22,000 acres of north Buckinghamshire for Milton Keynes."
+        },
+        {
+          "q": "Which modern road follows the straight path of Roman Watling Street?",
+          "opts": [
+            "The A5",
+            "The M1",
+            "The A47"
+          ],
+          "ans": 0,
+          "fb": "Roman Watling Street laid out after AD 43 still crosses Milton Keynes as the modern A5."
+        },
+        {
+          "q": "What does calling a landscape a ‘palimpsest’ mean?",
+          "opts": [
+            "A map with zero roads",
+            "A railway timetable book",
+            "Older layers showing beneath new ones"
+          ],
+          "ans": 2,
+          "fb": "A palimpsest is reused parchment where earlier writing—or older hedges, lanes, and chapels—shows through beneath newer layers."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l1_bradwell_abbey.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 8.67,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "North Buckinghamshire, 1967. How far did a brand-new grid city erase older history, and what survived right beneath?"
+        },
+        {
+          "id": "b1",
+          "label": "2. The Grid-City Myth",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l1_mk_grid.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 8.67,
+          "durSec": 10.43,
+          "isPullBack": false,
+          "scale": 1.54,
+          "driftScale": 1.13,
+          "originX": 54,
+          "originY": 46,
+          "subtitle": "In January 1967, ministers set aside nearly 22,000 acres for Milton Keynes. Wide roads and roundabouts made outsiders think the valley began empty."
+        },
+        {
+          "id": "b2",
+          "label": "3. Canal & Steam Works",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l1_wolverton_aqueduct.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 19.1,
+          "durSec": 10.82,
+          "isPullBack": false,
+          "scale": 1.44,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 52,
+          "subtitle": "Working backwards breaks that myth fast. An iron canal aqueduct spanned the river in 1811. By 1838, Wolverton railway works brought straight rows of brick homes."
+        },
+        {
+          "id": "b3",
+          "label": "4. Reading Old Maps",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l1_wolverton_map.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 29.92,
+          "durSec": 11.58,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.14,
+          "originX": 58,
+          "originY": 44,
+          "subtitle": "Peeling past Victorian rails exposes open farmland on 1840s tithe maps. Thirteen older villages and hamlets, including Middleton, already sat in the 1086 Domesday Book."
+        },
+        {
+          "id": "b4",
+          "label": "5. Roman Road Line",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l1_stony_stratford_watling.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 41.5,
+          "durSec": 10.75,
+          "isPullBack": false,
+          "scale": 1.42,
+          "driftScale": 1.13,
+          "originX": 44,
+          "originY": 56,
+          "subtitle": "One straight line is older still. Roman engineers laid Watling Street after AD 43, and today’s busy A5 still follows its route through Stony Stratford."
+        },
+        {
+          "id": "b5",
+          "label": "6. The Palimpsest Rule",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_cover_hero.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 52.25,
+          "durSec": 10.98,
+          "isPullBack": false,
+          "scale": 1.38,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "Historian W. G. Hoskins called Britain’s landscape a palimpsest. Like scraped parchment reused many times, older hedges, lanes, and canals keep showing through newer paint."
+        },
+        {
+          "id": "b6",
+          "label": "7. Old & New Heritage",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l1_concrete_cows.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 63.22,
+          "durSec": 10.84,
+          "isPullBack": false,
+          "scale": 1.4,
+          "driftScale": 1.13,
+          "originX": 56,
+          "originY": 52,
+          "subtitle": "New town planners wrapped public parks around Bradwell Abbey’s medieval chapel and old farm tracks. Today, even 1978 Concrete Cows sit on Milton Keynes’s heritage register."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Layers Together",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l2_victorian_terraces.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 74.06,
+          "durSec": 11.51,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Put three eras side by side: Roman Watling Street, Georgian canal iron, and the 1967 grid. Each wave changed the valley without wiping the previous one out.",
+          "compareImages": [
+            {
+              "label": "Watling Street (A5)",
+              "src": "/images/ks3_local_history_detective/lhd_l1_stony_stratford_watling.jpg"
+            },
+            {
+              "label": "Iron Trunk Aqueduct (1811)",
+              "src": "/images/ks3_local_history_detective/lhd_l1_wolverton_aqueduct.jpg"
+            },
+            {
+              "label": "1967 New Town Grid",
+              "src": "/images/ks3_local_history_detective/lhd_l1_mk_grid.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l1_bradwell_abbey.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 8,
+          "graphicPart": null,
+          "startSec": 85.57,
+          "durSec": 11.98,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "So modern planning did transform Milton Keynes rapidly across 22,000 acres. Yet continuity survived inside parks, road alignments, and village names."
+        },
+        {
+          "id": "b9",
+          "label": "10. Anywhere Principle",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l1_bradwell_abbey.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 9,
+          "graphicPart": null,
+          "startSec": 97.55,
+          "durSec": 10.28,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Use map regression on your own street next. Peel back modern tarmac, and even the newest suburb starts whispering older stories."
+        }
+      ],
+      "audio": "/audio/visual_sheets/ks3_local_history_detective/l01_cinema.mp3?v=913403bf",
+      "durationSec": 107.9
+    },
+    {
+      "lessonId": "l2_dundee_adopt_a_house",
+      "num": "02",
+      "shortTitle": "Adopt a House in Dundee",
+      "label": "Dundee: Censuses, Logbooks & Silences (1866–1901)",
+      "takeaway": "Pairing Victorian census returns with Scottish school logbooks exposes Irish migrant life in Lochee and half-timer children omitted by tidy Sunday counts.",
+      "cover": {
+        "title": "What Do Dundee’s Archives Reveal — and Hide?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why does one tidy 1901 census line hide half of a working child’s weekday inside Dundee’s jute mills?",
+        "hookSub": "Cox’s Stack, Lochee, Irish migration, pre-1921 Adopt a House, and 1872 Scottish school logbooks.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Lochee viewed from Dundee Law showing Cox’s Stack (CC BY-SA 2.0)",
+        "image": "/images/ks3_local_history_detective/lhd_l2_dundee_lochee.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Dundee: Juteopolis",
+          "date": "1851–1901",
+          "top": {
+            "kicker": "GLOBAL FIBRE TRADE",
+            "title": "Raw Jute From Bengal",
+            "sub": "Shipped up the **River Tay** to steam mills in **Lochee**",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "CAMPERDOWN WORKS",
+            "title": "Cox’s Stack (1866)",
+            "sub": "**86-metre chimney** venting twenty-nine giant **steam boilers**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Adopt a House Method",
+          "date": "1881–1901",
+          "top": {
+            "kicker": "LITTLE TIPPERARY",
+            "num": "1901",
+            "sub": "**Irish migrant families** settled right beside **Camperdown Works**",
+            "tone": "gold"
+          },
+          "pill": "PRE-1921",
+          "bottom": {
+            "kicker": "ONE FRONT DOOR",
+            "title": "Track Across Decades",
+            "sub": "Follow changing **trades, ages, and birthplaces** safely pre-1921",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Census Blind Spots",
+          "date": "Sunday Night",
+          "kicker": "ONE SNAPSHOT",
+          "num": "10 Years",
+          "sub": "Clerks visited just **one Sunday night** each decade",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · MISSED PEOPLE",
+              "title": "Sailors & Movers",
+              "sub": "Absent workers and **rent-dodging** moves vanished",
+              "tone": "red"
+            },
+            {
+              "label": "2 · UNPAID LABOUR",
+              "title": "Home Care Invisible",
+              "sub": "Washing and childcare rarely counted as **jobs**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "School Logbooks",
+          "date": "After 1872",
+          "kicker": "WEEKLY INSPECTOR DIARY",
+          "num": "1872 Act",
+          "sub": "**Scottish headteachers** kept weekly notes for **school inspectors**",
+          "tone": "blue",
+          "bullets": [
+            "Recorded **half-timers** splitting days between looms and desks",
+            "Noted **winter illnesses**, frost closures, and empty benches",
+            "Caught **tiredness** completely absent from Sunday census ink"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Linking Two Archives",
+          "date": "1901",
+          "top": {
+            "kicker": "CENSUS COLUMN",
+            "num": "‘Spinner’",
+            "sub": "Lists **name, age, room count**, and birthplace in neat ink",
+            "tone": "blue"
+          },
+          "pill": "PAIRED",
+          "bottom": {
+            "kicker": "LOGBOOK ENTRY",
+            "title": "Sleepy Half-Timer",
+            "sub": "Explains **early shift fatigue** and missed **reading lessons**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Records Side by Side",
+          "date": "1866–1901",
+          "rows": [
+            {
+              "kicker": "1 · BRICK SCALE",
+              "title": "Cox’s Stack",
+              "sub": "Shows **mill owners’ wealth** over Lochee’s skyline",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · CENSUS SHEET",
+              "title": "1901 Household Count",
+              "sub": "Names **Irish roots**, ages, and official **paid work**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · SCHOOL LOGBOOK",
+              "title": "Weekly Classroom Record",
+              "sub": "Captures **half-timer fatigue** and **daily absences**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Pair Archives to Spot Silences",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "STRENGTH",
+              "title": "Named Families",
+              "body": "**Pre-1921 returns** anchor real **migrants and workers** to doors."
+            },
+            {
+              "kicker": "SILENCE",
+              "title": "Sunday Blind Spots",
+              "body": "Census ink missed **absent sailors**, **unpaid care**, and **fatigue**."
+            },
+            {
+              "kicker": "SOLUTION",
+              "title": "Cross-Check Records",
+              "body": "Adding **1872 school logbooks** completes **half-timer** lives."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Where did Dundee import raw jute fibre from?",
+          "opts": [
+            "Canada",
+            "Bengal",
+            "Norway"
+          ],
+          "ans": 1,
+          "fb": "Merchant ships carried raw jute plant fibre from Bengal up the River Tay to Dundee’s steam mills."
+        },
+        {
+          "q": "Why should Adopt a House projects use pre-1921 census returns?",
+          "opts": [
+            "To keep modern privacy safe",
+            "Houses did not exist before 1921",
+            "Clerks used red ink only"
+          ],
+          "ans": 0,
+          "fb": "England and Wales close census records for 100 years, so pre-1921 addresses protect living residents’ privacy."
+        },
+        {
+          "q": "What did Dundee headteacher logbooks reveal after Scotland’s 1872 law?",
+          "opts": [
+            "Daily ship coal prices",
+            "Exact mill profits",
+            "Half-timer absences and fatigue"
+          ],
+          "ans": 2,
+          "fb": "Weekly logbooks recorded tired half-timer children splitting weekdays between jute spinning and classroom desks."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l2_dundee_lochee.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 10.06,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Dundee, Scotland, 1901. What can census returns and school logbooks reveal about working families — and what do they quietly hide?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Juteopolis & Cox’s Stack",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l2_coxs_stack.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 10.06,
+          "durSec": 10.7,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 38,
+          "subtitle": "Raw jute sailed from Bengal up the River Tay to feed Dundee’s looms. Above Lochee stood Cox’s Stack, venting twenty-nine giant steam boilers at Camperdown Works."
+        },
+        {
+          "id": "b2",
+          "label": "3. Adopt a House",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l2_victorian_terraces.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 20.76,
+          "durSec": 11.98,
+          "isPullBack": false,
+          "scale": 1.42,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 54,
+          "subtitle": "Adopt a House tracks one pre-1921 doorway across consecutive counts. Around Lochee, Irish migrant families built a bustling neighbourhood locals nicknamed Little Tipperary."
+        },
+        {
+          "id": "b3",
+          "label": "4. Neat Columns, Hidden Gaps",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l2_census_schedule.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 32.74,
+          "durSec": 10.55,
+          "isPullBack": false,
+          "scale": 1.52,
+          "driftScale": 1.14,
+          "originX": 52,
+          "originY": 44,
+          "subtitle": "Clerks visited just one Sunday night every ten years. That frozen sheet missed sailors away at sea, shifting renters, and unpaid women’s care work inside homes."
+        },
+        {
+          "id": "b4",
+          "label": "5. Scottish School Logbooks",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l2_victorian_schoolroom.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 43.29,
+          "durSec": 11.96,
+          "isPullBack": false,
+          "scale": 1.44,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 52,
+          "subtitle": "After Scotland’s 1872 Education Act, inspectors checked weekly headteacher logbooks. Plain ink lines recorded frost closures, illness, and half-timers struggling to stay awake."
+        },
+        {
+          "id": "b5",
+          "label": "6. Inside the Mill Yard",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l2_verdant_works.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 55.25,
+          "durSec": 9.81,
+          "isPullBack": false,
+          "scale": 1.42,
+          "driftScale": 1.13,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "Half-timer children worked inside roaring spinning rooms for half the weekday. Then they sat at slate desks, carrying coarse brown lint on their cuffs."
+        },
+        {
+          "id": "b6",
+          "label": "7. Official Judgement",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l4_sepia_street_photo.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 65.06,
+          "durSec": 10.84,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.13,
+          "originX": 38,
+          "originY": 62,
+          "subtitle": "Notice how official phrasing carried bias too. Board notes sometimes blamed poor parents for asking for work exemptions, even when low mill wages forced families to apply."
+        },
+        {
+          "id": "b7",
+          "label": "8. Linking Evidence",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l2_coxs_stack.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 75.9,
+          "durSec": 10.84,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Bricks boast owner wealth, census lines list names, and logbooks expose weekday exhaustion. Only all three together reconstruct a family’s real week.",
+          "compareImages": [
+            {
+              "label": "Cox’s Stack (1866)",
+              "src": "/images/ks3_local_history_detective/lhd_l2_coxs_stack.jpg"
+            },
+            {
+              "label": "1881 Census Sheet",
+              "src": "/images/ks3_local_history_detective/lhd_l2_census_schedule.jpg"
+            },
+            {
+              "label": "Victorian Schoolroom",
+              "src": "/images/ks3_local_history_detective/lhd_l2_victorian_schoolroom.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l2_dundee_lochee.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 8,
+          "graphicPart": null,
+          "startSec": 86.74,
+          "durSec": 7.29,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Single archives always carry blind spots. A tidy Sunday count can never tell you what happened after the six o’clock Monday whistle blew."
+        },
+        {
+          "id": "b9",
+          "label": "10. Detective Lesson",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l2_dundee_lochee.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 9,
+          "graphicPart": null,
+          "startSec": 94.03,
+          "durSec": 11.11,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When adopting any pre-1921 street in Britain, always ask who was left off the page, and hunt for a second archive to answer back."
+        }
+      ],
+      "audio": "/audio/visual_sheets/ks3_local_history_detective/l02_cinema.mp3?v=58abcd13",
+      "durationSec": 105.2
+    },
+    {
+      "lessonId": "l3_belfast_total_war",
+      "num": "03",
+      "shortTitle": "Total War in Belfast",
+      "label": "Belfast: Two World Wars & Memory (1911–1945)",
+      "takeaway": "First World War loss took Belfast men overseas to the Somme, while Easter Tuesday 1941 brought air raids home, spawning nightly ditchers and cross-border fire aid.",
+      "cover": {
+        "title": "How Did Two World Wars Scar One City?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did total war reshape Belfast from 1914 enlistment streets to the Easter Tuesday air raid of April 1941?",
+        "hookSub": "Harland and Wolff, 1916 Somme loss, bronze plaques, April 1941 Blitz, ditchers, and Irish fire crews.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Cavehill from the Tow Path by Hugh Frazer (Public Domain)",
+        "image": "/images/ks3_local_history_detective/lhd_l3_belfast_cavehill.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Two Wars, One City",
+          "date": "1914–1945",
+          "top": {
+            "kicker": "1914–1918",
+            "title": "Loss Overseas",
+            "sub": "**36th (Ulster)** & **10th/16th (Irish)** Divisions sent abroad",
+            "tone": "blue"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "APRIL 1941",
+            "title": "Blitz Strikes Home",
+            "sub": "**Bombers** hit shipyards and **brick terraces** directly",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Memorials & Families",
+          "date": "1916–1919",
+          "top": {
+            "kicker": "1 JULY 1916",
+            "num": "Somme",
+            "sub": "Hundreds from **Belfast streets** killed on the **first day**",
+            "tone": "red"
+          },
+          "pill": "CARVED STONE",
+          "bottom": {
+            "kicker": "BRONZE PLAQUES",
+            "title": "Name Without Rank",
+            "sub": "Over **1.35 million** posted equally to **bereaved homes**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Easter Tuesday Raid",
+          "date": "15–16 Apr 1941",
+          "kicker": "UNDER-DEFENDED PORT",
+          "num": "April 1941",
+          "sub": "Few **guns or shelters** guarded Belfast’s **shipyards and homes**",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · INFRASTRUCTURE HIT",
+              "title": "Broken Water Mains",
+              "sub": "Firefighters ran dry with **jammed phone lines**",
+              "tone": "red"
+            },
+            {
+              "label": "2 · CROSS-BORDER AID",
+              "title": "13 Fire Engines North",
+              "sub": "Crews drove from **Dublin, Dún Laoghaire, Dundalk & Drogheda**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Nightly Ditchers",
+          "date": "Spring 1941",
+          "kicker": "HILLTOP REFUGE",
+          "num": "Cavehill",
+          "sub": "Half of Belfast walked **out at dusk** carrying blankets",
+          "tone": "blue",
+          "bullets": [
+            "Families climbed **Cavehill** and **Divis Mountain** nightly",
+            "Slept inside **hedges, barns**, and farm sheds until morning",
+            "Proof that **total war** turned civilians into the **front line**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Reading Street Memory",
+          "date": "1919–Present",
+          "top": {
+            "kicker": "CWGC GRAVES",
+            "num": "Overseas",
+            "sub": "Uniform **Portland stone** headstones far from Belfast",
+            "tone": "gold"
+          },
+          "pill": "PAIRED",
+          "bottom": {
+            "kicker": "LOCAL MEMORIALS",
+            "title": "Names on Your Street",
+            "sub": "Parish tablets anchor **global conflict** to **single doors**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Shockwave Rings",
+          "date": "1914–Present",
+          "rows": [
+            {
+              "kicker": "1 · IMMEDIATE SHOCK",
+              "title": "Somme & Easter Tuesday",
+              "sub": "Sudden deaths in **1916 trenches** and **1941 streets**",
+              "tone": "red"
+            },
+            {
+              "kicker": "2 · CITY DISRUPTION",
+              "title": "Ditchers & Irish Aid",
+              "sub": "**Hillside nights** and **13 engines** crossing the border",
+              "tone": "gold"
+            },
+            {
+              "kicker": "3 · LONG MEMORY",
+              "title": "Bronze & Stone Records",
+              "sub": "**CWGC**, parish tablets, and **family plaques** endure",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Two Wars, Two Kinds of Scars",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "1914–1918",
+              "title": "Far-Off Trenches",
+              "body": "Left **bronze plaques** and **stone tablets** on home streets."
+            },
+            {
+              "kicker": "1941 BLITZ",
+              "title": "Direct Home Front",
+              "body": "Shattered **brick terraces**, **shipyards**, and safe nights."
+            },
+            {
+              "kicker": "SOLIDARITY",
+              "title": "Cross-Border Courage",
+              "body": "**Thirteen Irish appliances** crossed a wartime **border**."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which nickname was given to Belfast families who slept on hills after the April 1941 raid?",
+          "opts": [
+            "Evacuees",
+            "Ditchers",
+            "Watchers"
+          ],
+          "ans": 1,
+          "fb": "Locals nicknamed the nightly walkers ‘ditchers’ as families climbed Cavehill and Divis Mountain with blankets."
+        },
+        {
+          "q": "How many fire appliances drove north from neutral Ireland during Easter Tuesday 1941?",
+          "opts": [
+            "Three",
+            "Nine",
+            "Thirteen"
+          ],
+          "ans": 2,
+          "fb": "Thirteen fire engines raced north from Dublin, Dún Laoghaire, Dundalk, and Drogheda into burning Belfast."
+        },
+        {
+          "q": "What detail was deliberately left off First World War bronze memorial plaques?",
+          "opts": [
+            "The fallen person’s name",
+            "Rank and regiment",
+            "The bronze wreath design"
+          ],
+          "ans": 1,
+          "fb": "Omitting rank and regiment ensured privates and officers were commemorated with equal dignity on each plaque."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l3_belfast_cavehill.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 9.41,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Belfast, 1914 to 1945. What were the most far-reaching consequences of two World Wars for its streets, shipyards, and families?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Divided Enlistment",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l3_ulster_somme.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 9.41,
+          "durSec": 10.97,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Before 1914, free Irish census sheets show crowded streets walking to Harland and Wolff. War emptied them into the 36th Ulster and 10th and 16th Irish Divisions."
+        },
+        {
+          "id": "b2",
+          "label": "3. Parish Tablets",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l3_war_memorial_names.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 20.38,
+          "durSec": 12.02,
+          "isPullBack": false,
+          "scale": 1.5,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 52,
+          "subtitle": "On the first day of the Somme in July 1916, hundreds of local men fell. Because overseas graves stayed far away, street tablets brought loss straight home."
+        },
+        {
+          "id": "b3",
+          "label": "4. Equality in Bronze",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l3_bronze_plaque.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 32.4,
+          "durSec": 10.57,
+          "isPullBack": false,
+          "scale": 1.44,
+          "driftScale": 1.13,
+          "originX": 56,
+          "originY": 48,
+          "subtitle": "After 1919, families received circular bronze plaques. No rank or regiment appeared on the metal, treating a shipyard riveter and a senior commander alike."
+        },
+        {
+          "id": "b4",
+          "label": "5. Easter Tuesday 1941",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l3_belfast_blitz.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 42.97,
+          "durSec": 13.5,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.14,
+          "originX": 54,
+          "originY": 56,
+          "subtitle": "Twenty-three years later, total war hit Belfast directly. On Easter Tuesday, 15 April 1941, bombers struck an under-defended city with shattered mains and jammed phones."
+        },
+        {
+          "id": "b5",
+          "label": "6. Thirteen Engines North",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l4_historic_harbour.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 56.47,
+          "durSec": 9.49,
+          "isPullBack": false,
+          "scale": 1.42,
+          "driftScale": 1.13,
+          "originX": 44,
+          "originY": 42,
+          "subtitle": "South of the border, Ireland stayed neutral. Even so, thirteen fire engines drove north through the blackout from Dublin, Dún Laoghaire, Dundalk, and Drogheda."
+        },
+        {
+          "id": "b6",
+          "label": "7. CWGC Stone Rows",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l3_cwgc_cemetery.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 65.96,
+          "durSec": 13.12,
+          "isPullBack": false,
+          "scale": 1.42,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 58,
+          "subtitle": "After April 1941, nightly ditchers climbed Cavehill with wool blankets. Reading local memorials beside uniform CWGC headstones connects both wars directly to ordinary addresses."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Ways Remembered",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_cover_hero.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 79.08,
+          "durSec": 10.06,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Stone tablets carry shared streets, bronze plaques enter private homes, and Blitz rubble marks war reaching kitchen doors. Each trace captures a distinct consequence.",
+          "compareImages": [
+            {
+              "label": "Parish Memorial Tablet",
+              "src": "/images/ks3_local_history_detective/lhd_l3_war_memorial_names.jpg"
+            },
+            {
+              "label": "WW1 Bronze Plaque",
+              "src": "/images/ks3_local_history_detective/lhd_l3_bronze_plaque.jpg"
+            },
+            {
+              "label": "Belfast Blitz (1941)",
+              "src": "/images/ks3_local_history_detective/lhd_l3_belfast_blitz.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l3_belfast_cavehill.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 8,
+          "graphicPart": null,
+          "startSec": 89.14,
+          "durSec": 8.77,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "The First World War took Belfast’s young men overseas; the Second World War brought fire straight back to the city’s own streets and families."
+        },
+        {
+          "id": "b9",
+          "label": "10. Local Memorial Clue",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l3_belfast_cavehill.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 9,
+          "graphicPart": null,
+          "startSec": 97.91,
+          "durSec": 11,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Every UK town holds names carved in stone. Pair a local memorial with census records, and global war becomes unmistakably human."
+        }
+      ],
+      "audio": "/audio/visual_sheets/ks3_local_history_detective/l03_cinema.mp3?v=8f58d0c6",
+      "durationSec": 108.9
+    },
+    {
+      "lessonId": "l4_cardiff_butetown_oral_history",
+      "num": "04",
+      "shortTitle": "Oral History in Tiger Bay",
+      "label": "Cardiff: Minutes vs Memory in Butetown (1880s–1988)",
+      "takeaway": "Council files proved damp bricks and new indoor plumbing in 1960s Loudoun Square, while 1988 oral history tapes saved Tiger Bay’s warmth, diversity, and loss.",
+      "cover": {
+        "title": "Memory Versus Minutes in Cardiff’s Tiger Bay",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How could council planners and local residents look at the exact same Cardiff streets and see two completely different worlds?",
+        "hookSub": "Bute Docks, fifty-seven nations, 1960s Loudoun Square clearance, and Glenn Jordan’s 1988 oral history tapes.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Pierhead Building at Bute Docks, Cardiff Bay (CC BY-SA 4.0)",
+        "image": "/images/ks3_local_history_detective/lhd_l4_cardiff_pierhead_docks.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Global Coal Port",
+          "date": "1880s–1950s",
+          "top": {
+            "kicker": "WELSH STEAM COAL",
+            "title": "Bute Docks World Trade",
+            "sub": "Ships sailed worldwide from behind the **Pierhead Building**",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "BUTETOWN / TIGER BAY",
+            "title": "Multicultural Streets",
+            "sub": "**Yemeni, Somali, Caribbean, Greek** & **Welsh** neighbours",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Two Views of 1960s Demolition",
+          "date": "1960s",
+          "top": {
+            "kicker": "COUNCIL MINUTES",
+            "num": "Decay",
+            "sub": "Logged **damp walls** and promised **indoor baths & warm flats**",
+            "tone": "blue"
+          },
+          "pill": "VS",
+          "bottom": {
+            "kicker": "RESIDENTS’ MEMORY",
+            "title": "Home & Belonging",
+            "sub": "Recalled **street warmth**, shops, and **broken friendships**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Saving Missing Voices",
+          "date": "1988",
+          "kicker": "COMMUNITY ARCHIVE",
+          "num": "BHAC",
+          "sub": "**Dr Glenn Jordan** started weekly **oral history** classes in Butetown",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · FIELD RECORDERS",
+              "title": "Kitchen-Table Tapes",
+              "sub": "Spoken memories saved outside **formal council halls**",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · SHOEBOX PHOTOS",
+              "title": "Private Street Albums",
+              "sub": "Ordinary **family snapshots** filled archive gaps",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Why Cross-Check Memory?",
+          "date": "Method",
+          "kicker": "CRITICAL ORAL HISTORY",
+          "num": "Test Both",
+          "sub": "Memories preserve **meaning** — paper files lock **dates & facts**",
+          "tone": "red",
+          "bullets": [
+            "**Nostalgia** can soften memory of damp, cold winter rooms",
+            "**Official files** erase warmth, accents, and everyday pride",
+            "Pairing **both** exposes what each archive **leaves silent**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Loudoun Square Transformed",
+          "date": "1960s",
+          "top": {
+            "kicker": "LOST BRICK ROWS",
+            "num": "Cleared",
+            "sub": "Terraces, **boarding houses**, and corner cafés pulled down",
+            "tone": "red"
+          },
+          "pill": "TRADEOFF",
+          "bottom": {
+            "kicker": "NEW FLATS",
+            "title": "Better Pipes, Thinner Ties",
+            "sub": "**Dry concrete rooms** arrived as old **neighbours scattered**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Evidence Angles",
+          "date": "1880s–1988",
+          "rows": [
+            {
+              "kicker": "1 · PORT LANDMARK",
+              "title": "Pierhead & Coal Ships",
+              "sub": "Built Cardiff’s **global port** behind the quays",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · COUNCIL FILES",
+              "title": "Housing Surveys",
+              "sub": "Accurate on **damp plaster**, dates, and **plumbing**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · BHAC TAPES",
+              "title": "Residents’ Voices",
+              "sub": "Essential on **belonging**, languages, and **1960s loss**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Neither Source Wins Alone",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "OFFICIAL TRUTH",
+              "title": "Physical Repair",
+              "body": "Council files proved **damp rooms** and **indoor bath** upgrades."
+            },
+            {
+              "kicker": "LIVED TRUTH",
+              "title": "Broken Community",
+              "body": "Tapes saved **Tiger Bay’s** warmth and **five-language** street life."
+            },
+            {
+              "kicker": "METHOD",
+              "title": "Cross-Check Always",
+              "body": "Test **spoken memory** directly against **written dates**."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which export drew global sailors to Cardiff’s Bute Docks from the 1880s?",
+          "opts": [
+            "Raw jute",
+            "Cotton cloth",
+            "Welsh steam coal"
+          ],
+          "ans": 2,
+          "fb": "Welsh steam coal sailed worldwide from Bute Docks, turning Butetown into a vibrant multicultural port."
+        },
+        {
+          "q": "What real improvement did Cardiff’s 1960s replacement flats bring?",
+          "opts": [
+            "Indoor baths and dry rooms",
+            "Private coal docks",
+            "Older brick boarding houses"
+          ],
+          "ans": 0,
+          "fb": "Council clearance aimed to swap damp brick rows for warm rooms, dry roofs, and indoor plumbing."
+        },
+        {
+          "q": "Why must historians cross-check oral history beside official minutes?",
+          "opts": [
+            "Minutes always tell the full emotional truth",
+            "Each reveals facts the other misses or softens",
+            "Tape recorders stop recording after 1960"
+          ],
+          "ans": 1,
+          "fb": "Paper files lock physical conditions and dates, while oral history captures belonging, pride, and loss."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l4_cardiff_pierhead_docks.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 10.23,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Cardiff’s Tiger Bay, 1960s. How differently did official council minutes and residents’ oral histories portray demolition around Loudoun Square?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Coal Port World",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l4_cardiff_docks.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 10.23,
+          "durSec": 11.26,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "From the 1880s, ships sailed from Bute Docks carrying Welsh steam coal worldwide. Behind the Pierhead Building thrived Butetown, nicknamed Tiger Bay by global crews."
+        },
+        {
+          "id": "b2",
+          "label": "3. Diverse Neighbours",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l4_sepia_street_photo.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 21.49,
+          "durSec": 10.03,
+          "isPullBack": false,
+          "scale": 1.42,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 54,
+          "subtitle": "Yemeni, Somali, Caribbean, Greek, and Welsh families shared narrow streets, cafés, and boarding houses. Yet official archives left most of their daily lives blank."
+        },
+        {
+          "id": "b3",
+          "label": "4. Slum-Clearance Goal",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l2_victorian_terraces.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 31.52,
+          "durSec": 12.21,
+          "isPullBack": false,
+          "scale": 1.44,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 50,
+          "subtitle": "In the 1960s, Cardiff City Council backed slum clearance. Reports measured damp walls and ageing drains, promising warm concrete flats and indoor baths instead."
+        },
+        {
+          "id": "b4",
+          "label": "5. Bulldozers Arrive",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l4_historic_harbour.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 43.73,
+          "durSec": 9.44,
+          "isPullBack": false,
+          "scale": 1.42,
+          "driftScale": 1.13,
+          "originX": 54,
+          "originY": 52,
+          "subtitle": "Cranes cleared Loudoun Square’s brick rows and corner shops. New roofs stayed dry, yet scattering long-time neighbours broke close friendships built across decades."
+        },
+        {
+          "id": "b5",
+          "label": "6. 1988 Oral History",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l4_oral_history_recorder.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 53.17,
+          "durSec": 11.08,
+          "isPullBack": false,
+          "scale": 1.5,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "In 1988, Dr Glenn Jordan started weekly oral history classes in Cardiff. Portable recorders captured elders’ spoken memories and shoeboxes of family photographs."
+        },
+        {
+          "id": "b6",
+          "label": "7. Testing Memory",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l5_blue_plaque.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 64.25,
+          "durSec": 9.92,
+          "isPullBack": false,
+          "scale": 1.38,
+          "driftScale": 1.13,
+          "originX": 58,
+          "originY": 66,
+          "subtitle": "Oral history still needs careful checking. Fondness can soften harsh dampness, while council paperwork flattens warmth, pride, and accents into dry numbers."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Clues Together",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l4_cardiff_docks.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 74.17,
+          "durSec": 10.88,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Global coal docks, crowded streets, and kitchen-table tapes tell one layered story. Neither official ink nor living memory gives the whole picture alone.",
+          "compareImages": [
+            {
+              "label": "Cardiff Coal Docks",
+              "src": "/images/ks3_local_history_detective/lhd_l4_cardiff_docks.jpg"
+            },
+            {
+              "label": "Vintage Street Photo",
+              "src": "/images/ks3_local_history_detective/lhd_l4_sepia_street_photo.jpg"
+            },
+            {
+              "label": "Field Tape Recorder",
+              "src": "/images/ks3_local_history_detective/lhd_l4_oral_history_recorder.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l4_cardiff_pierhead_docks.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 8,
+          "graphicPart": null,
+          "startSec": 85.05,
+          "durSec": 9.99,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Minutes proved physical dampness and building dates. The Butetown History and Arts Centre tapes preserved belonging, languages, and grief over lost streets."
+        },
+        {
+          "id": "b9",
+          "label": "10. Listening Lesson",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l4_cardiff_pierhead_docks.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 9,
+          "graphicPart": null,
+          "startSec": 95.04,
+          "durSec": 10.59,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Whenever you read an official report about a town, ask whose kitchen table went unrecorded — and listen to both kinds of evidence."
+        }
+      ],
+      "audio": "/audio/visual_sheets/ks3_local_history_detective/l04_cinema.mp3?v=dcba1a13",
+      "durationSec": 105.7
+    },
+    {
+      "lessonId": "l5_bristol_edinburgh_public_memory",
+      "num": "05",
+      "shortTitle": "Who Owns the Plinth?",
+      "label": "Bristol & Edinburgh: Contested Public Memory (1895–2023)",
+      "takeaway": "Both Bristol and Edinburgh rejected slavery yet split on stone: Bristol moved Colston’s statue into M Shed museum while Edinburgh kept Dundas’s column with a revised plaque.",
+      "cover": {
+        "title": "History Versus Public Memory on City Plinths",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did two UK cities facing slave-trade monuments choose sharply opposite solutions for bronze and stone?",
+        "hookSub": "Bristol’s 1895 Colston statue, M Shed consultation, and Edinburgh’s St Andrew Square plaque debate.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Empty Edward Colston pedestal with Bristol Beacon beyond (CC BY-SA 4.0)",
+        "image": "/images/ks3_local_history_detective/lhd_l5_colston_plinth_empty.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Two Monuments, One Question",
+          "date": "1895–2020",
+          "top": {
+            "kicker": "BRISTOL 1895",
+            "title": "Edward Colston Plinth",
+            "sub": "Praised charity while hiding **slave-trade wealth**",
+            "tone": "blue"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "7 JUNE 2020",
+            "title": "Statue Pulled Down",
+            "sub": "Follows **2018 stalled plaque** talks over wording",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Two UK Responses",
+          "date": "2020–2023",
+          "top": {
+            "kicker": "BRISTOL CHOICE",
+            "num": "M Shed",
+            "sub": "Moved **indoors horizontally** with **2020 paint intact**",
+            "tone": "gold"
+          },
+          "pill": "SPLIT",
+          "bottom": {
+            "kicker": "EDINBURGH CHOICE",
+            "title": "Retain & Explain",
+            "sub": "Kept **Melville column** outdoors with a **revised plaque**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Public Consultation",
+          "date": "2021–2022",
+          "kicker": "BRISTOL HISTORY COMMISSION",
+          "num": "14,000",
+          "sub": "Nearly **14,000 locals** replied to the city consultation",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · PRESERVED",
+              "title": "Not Melted or Hidden",
+              "sub": "Kept as a **museum object** for open **study**",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · CONTEXT ADDED",
+              "title": "Boards & Placards",
+              "sub": "Displays both **1895 praise** and **2020 protest**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Retain & Explain",
+          "date": "2020–2023",
+          "kicker": "ST ANDREW SQUARE",
+          "num": "Dundas",
+          "sub": "**Henry Dundas’s** 1792 wording **delayed abolition**",
+          "tone": "blue",
+          "bullets": [
+            "**Historic England** encouraged adding **clearer plaques**",
+            "Supporters argue **stone outdoors** tracks changing attitudes",
+            "Critics dispute **plaque phrasing** and tall pedestal honour"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "History vs Public Memory",
+          "date": "Core Idea",
+          "top": {
+            "kicker": "HISTORY",
+            "num": "Proof",
+            "sub": "Tests **primary evidence** carefully to explain what happened",
+            "tone": "blue"
+          },
+          "pill": "DIFFER",
+          "bottom": {
+            "kicker": "PUBLIC MEMORY",
+            "title": "Shared Streets",
+            "sub": "Decides what cities **honour, rename**, or explain today",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Heritage Options",
+          "date": "2020–Present",
+          "rows": [
+            {
+              "kicker": "1 · RELOCATE",
+              "title": "Move Into a Museum",
+              "sub": "**Bristol M Shed** turned bronze into an exhibit",
+              "tone": "red"
+            },
+            {
+              "kicker": "2 · RETAIN & EXPLAIN",
+              "title": "Keep Stone With Plaque",
+              "sub": "**Edinburgh** updated context at eye level",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · ADD MARKERS",
+              "title": "Blue Plaques & Renaming",
+              "sub": "**Bristol Beacon** and new voices broaden streets",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Evidence First, Debate Open",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "AGREED FACTS",
+              "title": "Both Rejected Slavery",
+              "body": "Both cities faced **documented links** to the **slave trade**."
+            },
+            {
+              "kicker": "SPLIT CHOICES",
+              "title": "Gallery vs Square",
+              "body": "**Bristol** moved bronze inside; **Edinburgh** added a **plaque**."
+            },
+            {
+              "kicker": "CITIZEN SKILL",
+              "title": "Read Every Plinth",
+              "body": "Ask **who paid**, **when raised**, and **what stayed unsaid**."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Roughly how many replies did Bristol’s History Commission collect?",
+          "opts": [
+            "About 400",
+            "Nearly 14,000",
+            "Over 200,000"
+          ],
+          "ans": 1,
+          "fb": "Nearly 14,000 locals responded to Bristol’s public consultation on Edward Colston’s statue."
+        },
+        {
+          "q": "What does the heritage policy ‘retain and explain’ mean?",
+          "opts": [
+            "Keeping a statue standing with clearer context",
+            "Removing every stone pillar",
+            "Replacing dates with poems"
+          ],
+          "ans": 0,
+          "fb": "Retain and explain keeps listed monuments outdoors while adding factual plaques explaining fuller history."
+        },
+        {
+          "q": "Which best separates ‘history’ from ‘public memory’?",
+          "opts": [
+            "They are identical words",
+            "History lists dates while memory draws maps",
+            "History tests proof; public memory decides what streets honour"
+          ],
+          "ans": 2,
+          "fb": "History carefully tests primary evidence, whereas public memory decides what living communities honour or explain."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l5_colston_plinth_empty.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 9.53,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Bristol and Edinburgh, 2020 to 2023. Why do historians and local communities disagree so sharply about contested monuments?"
+        },
+        {
+          "id": "b1",
+          "label": "2. 1895 Bronze Honour",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l5_colston_statue.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 9.53,
+          "durSec": 10.23,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "In 1895, Bristol raised a bronze statue to Edward Colston praising his charity. Its plaque stayed silent about his role in the transatlantic slave trade."
+        },
+        {
+          "id": "b2",
+          "label": "3. Stalled Plaque & 2020",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l1_mk_grid.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 19.76,
+          "durSec": 10.69,
+          "isPullBack": false,
+          "scale": 1.44,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 56,
+          "subtitle": "In 2018, talks over a revised plaque stalled over wording. On 7 June 2020, protesters pulled the bronze figure off its pedestal and rolled it into the harbour."
+        },
+        {
+          "id": "b3",
+          "label": "4. Inside M Shed",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l5_colston_mshed.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 30.45,
+          "durSec": 11.06,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": 1.14,
+          "originX": 52,
+          "originY": 50,
+          "subtitle": "City teams recovered the statue without scrubbing off its paint. Nearly 14,000 consultation replies backed displaying it horizontally inside M Shed beside historical context."
+        },
+        {
+          "id": "b4",
+          "label": "5. Edinburgh’s Column",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l5_melville_monument.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 41.51,
+          "durSec": 10.05,
+          "isPullBack": false,
+          "scale": 1.44,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "North in Edinburgh’s St Andrew Square rose the Melville Monument. It honours Henry Dundas, whose 1792 wording delayed abolition of the British slave trade."
+        },
+        {
+          "id": "b5",
+          "label": "6. Retain & Explain",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l5_blue_plaque.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 51.56,
+          "durSec": 9.97,
+          "isPullBack": false,
+          "scale": 1.46,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Some residents urged removing the statue or renaming streets. Others backed retain and explain, keeping stone outdoors beside carefully checked factual plaques."
+        },
+        {
+          "id": "b6",
+          "label": "7. Why Plaques Spark Rows",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l3_war_memorial_names.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 61.53,
+          "durSec": 10.69,
+          "isPullBack": false,
+          "scale": 1.4,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 50,
+          "subtitle": "Even plaque words trigger sharp debate. Historians agree the 1792 vote happened, yet scholars and families still argue over motives and fair wording today."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Street Options",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l2_verdant_works.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 72.22,
+          "durSec": 9.23,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Relocate to a museum, retain and explain outdoors, or add new plaques for overlooked voices. Three choices show how living towns reshape memory.",
+          "compareImages": [
+            {
+              "label": "Colston Inside M Shed",
+              "src": "/images/ks3_local_history_detective/lhd_l5_colston_mshed.jpg"
+            },
+            {
+              "label": "Melville Monument",
+              "src": "/images/ks3_local_history_detective/lhd_l5_melville_monument.jpg"
+            },
+            {
+              "label": "Heritage Blue Plaque",
+              "src": "/images/ks3_local_history_detective/lhd_l5_blue_plaque.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l5_colston_plinth_empty.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 8,
+          "graphicPart": null,
+          "startSec": 81.45,
+          "durSec": 9.93,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Both cities rejected slavery while splitting on stone. History tests primary proof carefully; public memory asks what shared streets should honour or explain."
+        },
+        {
+          "id": "b9",
+          "label": "10. Your Own High Street",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_local_history_detective/lhd_l5_colston_plinth_empty.jpg",
+          "sourceTag": "",
+          "sourceMeta": "",
+          "graphicIdx": 9,
+          "graphicPart": null,
+          "startSec": 91.38,
+          "durSec": 10.44,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Next time you pass any statue or plaque, ask three detective questions: who paid for it, when was it raised, and what stayed unsaid?"
+        }
+      ],
+      "audio": "/audio/visual_sheets/ks3_local_history_detective/l05_cinema.mp3?v=552d7e6b",
+      "durationSec": 101.8
+    }
+  ]
+}
