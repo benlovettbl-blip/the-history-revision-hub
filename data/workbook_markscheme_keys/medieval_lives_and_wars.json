@@ -1,0 +1,177 @@
+{
+  "unitId": "medieval_lives_and_wars",
+  "version": "1.0",
+  "lessons": {
+    "l1_parish_faith_calendars": {
+      "step1Heading": "Step 1 • Inspect Salisbury’s Doom Painting (Teacher Answer Key)",
+      "tableCols": [
+        "Prompt",
+        "Expected Pupil Clue & Historical Meaning"
+      ],
+      "tableRows": [
+        [
+          "Q1 • Upper Arch",
+          "Christ sits on a rainbow high above everyone; angels lead saved souls toward golden towers on the left while judgement unfolds across the arch."
+        ],
+        [
+          "Q2 • Right Side",
+          "Demons pull crowned kings, bishops, and ordinary villagers down together — warning that wealth or rank could not buy escape from sin."
+        ],
+        [
+          "Q3 • Language Clue",
+          "Services ran in Latin, which few farmers understood, so big painted scenes taught Heaven, Hell, and purgatory directly to non-readers."
+        ],
+        [
+          "Q4 • Missing Half",
+          "Doom warnings leave out roughly eighty yearly rest days, bright stained glass, Whitsun church-ales, guild charity, and witty carved oak misericords."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 2",
+          "label": "Fear & Belonging Together",
+          "prompt": "Weigh whether the medieval church shaped village life mainly through fear or through shared community.",
+          "answer": "Fear of sin and purgatory mattered, yet parish budgets, church-ales, saints' days, stained glass, and carved seats prove the church also acted as a bright, neighbour-run centre of rest, art, and care."
+        }
+      ]
+    },
+    "l2_medieval_women_agency": {
+      "step1Heading": "Step 1 • Compare Three Medieval Women Across Ranks (Teacher Answer Key)",
+      "tableCols": [
+        "Question",
+        "Eleanor of Aquitaine",
+        "Margery Kempe",
+        "Margaret Paston"
+      ],
+      "tableRows": [
+        [
+          "Rank & Everyday Role",
+          "Royal duchess of Aquitaine, queen of France then England, and regent for Richard I.",
+          "Urban ale brewer in King’s Lynn, mother of fourteen children, pilgrim, and mystic.",
+          "Gentry wife managing Gresham Manor, household budgets, and estate defence in Norfolk."
+        ],
+        [
+          "Tools Used to Claim Power",
+          "Crown lands, regency at age sixty-seven, taxes, charters, castles, and royal seals.",
+          "Public wit before bishops, spiritual authority, pilgrimages, and dictating to a hired scribe.",
+          "Crossbows, short poleaxes for low ceilings, local legal orders, and family letters."
+        ],
+        [
+          "Limits Faced in Law or Society",
+          "Imprisoned by King Henry II after backing the 1173 revolt until Richard I freed her.",
+          "Mocked for loud tears and questioned by York’s archbishop for suspected illegal preaching.",
+          "Armed gentry rivals tried to seize Gresham Manor in 1448 while John worked in London."
+        ],
+        [
+          "Surviving Source Clue",
+          "Painted royal psalter, seals, and Fontevraud tomb effigy holding an open book.",
+          "Dictated England’s earliest autobiography (BL Add MS 61823, rediscovered in 1934).",
+          "Paston letters blending crossbows and poleaxes with almonds, sugar, and woollen gowns."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 2",
+          "label": "Weigh Similarity, Difference & Silence",
+          "prompt": "What linked all three women despite their different ranks — and why do we hear far less from ordinary peasant women?",
+          "answer": "All three pushed back against male-run laws using wit, faith, courage, and written records (often via scribes). Castles, abbeys, and gentry chests kept parchment safe far longer than peasant cottages, leaving ordinary working women quieter in archives."
+        }
+      ]
+    },
+    "l3_four_nations_wales_scotland": {
+      "step1Heading": "Step 1 • Link Three Turning Points Across the Four Nations (Teacher Answer Key)",
+      "tableCols": [
+        "Turning Point",
+        "Expected Pupil Evidence & Causal Link"
+      ],
+      "tableRows": [
+        [
+          "1. Before Conquest & Divisions in Wales (c. 1250–1282)",
+          "Wales practised organised native law under Cyfraith Hywel (Peniarth MS 28), yet rival Welsh lords split loyalties — leaving Gwynedd exposed when Prince Llywelyn died at Cilmeri in December 1282."
+        ],
+        [
+          "2. Stone Castles, Sea Supply & English Law (1284+)",
+          "Edward I’s 1284 Statute of Rhuddlan imposed English sheriffs and criminal laws, while sea-supplied stone castles at Conwy, Caernarfon, Harlech, and Rhuddlan formed a coastal Iron Ring."
+        ],
+        [
+          "3. Scotland’s Terrain, Tactics & Written Defiance (1314–1406)",
+          "One united crown further north stretched English supply lines; Robert the Bruce’s schiltrons broke Edward II at Bannockburn (June 1314). Later, the Declaration of Arbroath (1320) appealed to the Pope, and Glyndŵr’s Pennal Letter (1406) planned a Welsh Church and two universities."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 2",
+          "label": "Weigh the Strongest Cause",
+          "prompt": "Which mattered most in creating opposite fates for Wales and Scotland: geography and sea supply, leadership unity, or battlefield tactics?",
+          "answer": "Geography and political unity mattered most: Wales’s proximity and divided princes let sea-supplied castles lock down Gwynedd, whereas distance, one united Scottish crown, wet terrain, schiltrons, and French allies stopped England repeating that conquest."
+        }
+      ]
+    },
+    "l4_hundred_years_war_joan": {
+      "step1Heading": "Step 1 • Score Significance Across Decades (Teacher Answer Key)",
+      "tableCols": [
+        "Factor",
+        "Suggested Score /5",
+        "Key Proof From Lesson Notes"
+      ],
+      "tableRows": [
+        [
+          "Paid Clerks & Longbow Archers",
+          "4 / 5 (Short-term)",
+          "Southampton muster rolls (1415) logged sixpence-a-day archers whose longbows behind stakes broke knights in wet mud at Agincourt, leading briefly to the 1420 Treaty of Troyes."
+        ],
+        [
+          "Joan of Arc & French Unity",
+          "5 / 5 (Turning point)",
+          "Seventeen-year-old Joan lifted the siege of Orléans (May 1429) and led Charles VII to coronation at Reims; her Rouen heresy trial and death (1431) only deepened French determination."
+        ],
+        [
+          "Tax Reform & Bronze Artillery",
+          "5 / 5 (Decisive end)",
+          "Reformed French taxes funded permanent bronze cannons that smashed stone walls and ended English Gascony at Castillon (1453), pushing crushing war debt back into England’s 1450s crisis."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 3",
+          "label": "Final Judgement on Lasting Change",
+          "prompt": "Which factor changed the course of the Hundred Years’ War most deeply — and how did final defeat ripple back into England?",
+          "answer": "Archers delivered Agincourt’s famous short-term win, yet Joan of Arc’s morale turnaround and permanent French bronze artillery decided the war long-term. Final defeat in 1453 triggered lost lands, debt, and returning soldiers that fed England’s Wars of the Roses."
+        }
+      ]
+    },
+    "l5_wars_of_roses_bosworth": {
+      "step1Heading": "Step 1 • Audit Both Views Side by Side (Teacher Answer Key)",
+      "tableCols": [
+        "Audit Lens",
+        "Traditional Tudor View (Thomas More, c. 1513)",
+        "Modern View (Foard 2009 & Leicester 2012)"
+      ],
+      "tableRows": [
+        [
+          "Evidence Used",
+          "Hostile Tudor gossip and political histories written decades after Henry VII won Bosworth in 1485.",
+          "34 round shot, Fenn Lane silver-gilt boar badge, 2012 Leicester bones, plus the earlier 1486 Croyland Chronicle."
+        ],
+        [
+          "Evidence Left Out",
+          "Normal arms (disproving the withered-arm myth) and genuine northern loyalty shown on tombs and records.",
+          "Physical finds cannot prove private 1483 motives or settle who ordered the princes killed in the Tower."
+        ],
+        [
+          "Purpose & Verdict",
+          "Portraying Richard as a monstrous usurper justified Henry Tudor seizing the crown as England’s rescuer.",
+          "Tests old legends with science while balancing village continuity against Henry VII’s rebuilding of crown cash (1485–1517)."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 2",
+          "label": "Why Stories Disagree — and What Changed After 1485",
+          "prompt": "Why do Tudor writers and modern archaeologists judge Richard III so differently — and how much changed for ordinary villagers after Bosworth?",
+          "answer": "Writers under winning Tudors leaned on political motives and hindsight, whereas modern archaeologists test claims against battlefield metal and bones. Daily parish life stayed medieval past 23 August 1485, while Henry VII rebuilt royal wealth and calm power toward 1517."
+        }
+      ]
+    }
+  }
+}

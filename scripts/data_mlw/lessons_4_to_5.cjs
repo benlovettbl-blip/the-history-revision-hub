@@ -62,7 +62,7 @@ module.exports = [
     enquiryQuestion: 'How significant were ordinary archers, siege logistics, and Joan of Arc in deciding the Hundred Years’ War?',
     disciplinary_focus: 'significance',
     prologue: 'History books often spotlight King Henry V riding through mud at Agincourt in shining armour. Behind him stood clerks counting arrow shafts, archers earning sixpence a day, and later a teenage peasant girl who turned the whole war around.',
-    oracy_prompt: 'Partner Talk (60s): Argue which mattered more long-term: longbowmen at Agincourt in 1415, or Joan of Arc lifting Orléans in 1429 — and explain why the other still mattered.',
+    oracy_prompt: 'Argue which mattered more long-term: longbowmen at Agincourt in 1415, or Joan of Arc lifting Orléans in 1429 — and explain why the other still mattered.',
     pair_share: 'Weigh the short-term victory of Agincourt against the long-term turning point of 1429 to 1453.',
     do_now: {
       is_baseline: false,
@@ -270,7 +270,7 @@ module.exports = [
         question: 'How significant were ordinary archers, siege logistics, and Joan of Arc in deciding the Hundred Years’ War?',
         topic: 'The Hundred Years’ War, Agincourt & Joan of Arc (1337–1453)',
         scaffolding: {
-          oracy_prompt: 'Partner Talk (60s): Argue which mattered more long-term: longbowmen at Agincourt in 1415, or Joan of Arc lifting Orléans in 1429 — and explain why the other still mattered.',
+          oracy_prompt: 'Argue which mattered more long-term: longbowmen at Agincourt in 1415, or Joan of Arc lifting Orléans in 1429 — and explain why the other still mattered.',
           structure_strip: [
             { col: 'Paragraph 1: Archers & Logistics (1415)', prompt: 'Explain how muster rolls, sixpence-a-day archers, and longbows brought stunning short-term victory despite carols praising only Henry V.' },
             { col: 'Paragraph 2: Joan & Cannons (1429–1453)', prompt: 'Evaluate why Joan’s turning point and French artillery mattered most long-term — and explain how 1453 defeat rippled home to England.' },
@@ -292,11 +292,11 @@ module.exports = [
       title: 'Map & Measure the Hundred Years’ War',
       svg_url: '/images/medieval_lives_and_wars/maps/mlw_l4_blank_outline_mono.svg',
       cornellBridge: 'Plot Southampton, Agincourt, Rouen, Orléans, and Castillon on the blank Channel map using your notes.',
-      question: 'After pinning the 5 sites, score each shift’s impact in the 3 columns below.',
+      question: 'Pin Southampton, Agincourt, Rouen, Orléans, and Castillon on the blank map, then score each factor out of 5 with proof from your Lesson Notes.',
       significanceRows: [
-        { event: 'Agincourt & Muster Rolls (1415)', cells: ['Short-term?', 'Who felt it?', 'Lasting ripple?'] },
-        { event: 'Joan at Orléans & Reims (1429)', cells: ['Short-term?', 'Who felt it?', 'Lasting ripple?'] },
-        { event: 'Castillon Cannons (1453)', cells: ['Short-term?', 'Who felt it?', 'Lasting ripple?'] },
+        { criterion: 'Paid Clerks & Longbow Archers', prompt: 'Score /5 + proof from Southampton muster rolls and Agincourt (1415)' },
+        { criterion: 'Joan of Arc & French Unity', prompt: 'Score /5 + proof from Orléans (1429), Reims coronation, and Rouen (1431)' },
+        { criterion: 'Tax Reform & Bronze Artillery', prompt: 'Score /5 + proof from French cannons, Castillon (1453), and English home debt' },
       ],
     },
     quick_quiz: [
@@ -347,7 +347,7 @@ module.exports = [
     enquiryQuestion: 'Why do historians disagree about Richard III — and how far did Bosworth 1485 end medieval England?',
     disciplinary_focus: 'interpretations',
     prologue: 'In 2009, a small silver-gilt boar gleamed from Leicestershire mud two miles from where guidebooks put the Battle of Bosworth. Three years later, archaeologists lifted a battle-scarred king from beneath a car park. Suddenly, old Tudor stories faced fresh evidence.',
-    oracy_prompt: 'Partner Talk (60s): If you found a silver boar badge two miles from the old battlefield site, what would it force historians to change — and what could it still not prove?',
+    oracy_prompt: 'If you found a silver boar badge two miles from the old battlefield site, what would it force historians to change — and what could it still not prove?',
     pair_share: 'Test the Traditional Tudor View of Richard III against modern archive and battlefield finds.',
     do_now: {
       is_baseline: false,
@@ -559,7 +559,7 @@ module.exports = [
         question: 'Why do historians disagree about Richard III — and how far did Bosworth 1485 end medieval England?',
         topic: 'The Wars of the Roses & Bosworth 1485 (1453–1485)',
         scaffolding: {
-          oracy_prompt: 'Partner Talk (60s): If you found a silver boar badge two miles from the old battlefield site, what would it force historians to change — and what could it still not prove?',
+          oracy_prompt: 'If you found a silver boar badge two miles from the old battlefield site, what would it force historians to change — and what could it still not prove?',
           structure_strip: [
             { col: 'Paragraph 1: Traditional vs Modern View', prompt: 'Explain why Tudor writers like Thomas More painted Richard as a monster, and how Foard’s survey and the 2012 Leicester dig reshaped that view.' },
             { col: 'Paragraph 2: How Far 1485 Changed England', prompt: 'Judge what stayed medieval for parishes versus how Henry VII rebuilt strong, calm Tudor power between 1485 and 1517.' },
@@ -580,14 +580,15 @@ module.exports = [
       kicker: 'Historian Audit • 1453–1485',
       title: 'Tudor Propaganda vs Modern Archaeology',
       cornellBridge: 'Compare Source B (Thomas More) against Sources C–D (Bosworth & Leicester digs).',
+      colHeaders: ['Audit Lens', 'Traditional Tudor View', 'Modern Archaeological View'],
       extracts: [
-        { label: 'Traditional Tudor View (Thomas More, c. 1513)', text: 'Painted Richard III as a wicked usurper with a crooked back and withered arm, praising Henry VII’s win as a clean break from chaos.' },
-        { label: 'Modern View (Foard 2009 & Leicester 2012)', text: 'Uses 34 cannon shot, a white boar badge at Fenn Lane, and Richard’s real bones to test Tudor myths alongside the 1486 Croyland Chronicle.' },
+        { label: 'View 1 • The Traditional Tudor View', author: 'Thomas More (c. 1513, written under winning Tudor kings)', quote: '“Little of stature, ill-featured of limbs, crook-backed, his left shoulder much higher than his right… malicious, wrathful, envious.”' },
+        { label: 'View 2 • The Modern Archaeological View', author: 'Glenn Foard (2005–2009 Bosworth survey) & Leicester Dig (2012)', quote: '“Sweeps across marshland fields and bone tests correct old guidebooks and exaggerated monster stories — revealing a ruthless king trapped in brutal times.”' },
       ],
       auditRows: [
-        { prompt: 'Which clues back each view?', colA: 'Tudor View', colB: 'Modern View' },
-        { prompt: 'What does each view leave out?', colA: 'Tudor View', colB: 'Modern View' },
-        { prompt: 'Why did each view reach its verdict?', colA: 'Tudor View', colB: 'Modern View' },
+        { dim: 'Evidence Used', prompt: 'Which clues back each view?' },
+        { dim: 'Evidence Left Out', prompt: 'What does each view leave out or fail to prove?' },
+        { dim: 'Purpose & Verdict', prompt: 'Why did each writer reach such a different conclusion?' },
       ],
     },
     quick_quiz: [

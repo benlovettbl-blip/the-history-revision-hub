@@ -63,7 +63,7 @@ module.exports = [
     enquiryQuestion: 'How far did the parish church shape everyday medieval life beyond fear of Hell?',
     disciplinary_focus: 'evidence',
     prologue: 'Above the church arch, red paint showed devils hauling greedy villagers towards flaming jaws. Yet down in the wooden nave, neighbours brewed ale to pay for new bells and feast together. Medieval faith mixed sharp warning with warm belonging.',
-    oracy_prompt: 'Partner Talk (60s): Was the medieval parish church mainly a place of fear or the heart of village life? Defend one side aloud using two pieces of evidence.',
+    oracy_prompt: 'Was the medieval parish church mainly a place of fear or the heart of village life? Defend one side aloud using two pieces of evidence.',
     pair_share: 'Test whether medieval village faith leaned more on fear of Hell or shared community joy.',
     do_now: {
       is_baseline: true,
@@ -72,7 +72,7 @@ module.exports = [
         { q: 'From Medieval England, which 1381 revolt followed the Black Death wage caps?', a: 'The Peasants’ Revolt, led by Wat Tyler and preacher John Ball.' },
         { q: 'From Before 1066, what is a primary source compared to a modern textbook?', a: 'A clue made at the time rather than a history written much later.' },
         { q: 'From Medieval England, which great survey listed English manors in 1086?', a: 'The Domesday Book, ordered by King William I.' },
-        { q: 'Name one way villagers who could not read Latin still learned Bible stories.', a: 'Through wall paintings, stained glass, carvings, statues, or church plays.' },
+        { q: 'From Medieval England, which 1215 charter forced King John to obey the law?', a: 'Magna Carta, sealed at Runnymede in June 1215.' },
       ],
     },
     vocab: [
@@ -271,7 +271,7 @@ module.exports = [
         question: 'How far did the parish church shape everyday medieval life beyond fear of Hell?',
         topic: 'Parish Faith, Calendars & Lived Belief (c. 1150–1485)',
         scaffolding: {
-          oracy_prompt: 'Partner Talk (60s): Was the medieval parish church mainly a place of fear or the heart of village life? Defend one side aloud using two pieces of evidence.',
+          oracy_prompt: 'Was the medieval parish church mainly a place of fear or the heart of village life? Defend one side aloud using two pieces of evidence.',
           structure_strip: [
             { col: 'Paragraph 1: Warning & Fear', prompt: 'Show what Salisbury’s Doom painting and belief in purgatory tell us about judgement and sin.' },
             { col: 'Paragraph 2: Time, Community & Craft', prompt: 'Use churchwardens’ accounts, church-ales, rest days, or misericords to prove the church meant far more than fear.' },
@@ -292,13 +292,15 @@ module.exports = [
       kicker: 'Source Halo • Material & Visual Evidence',
       title: 'Inspect Salisbury’s Doom Painting',
       image: '/images/medieval_lives_and_wars/mlw_l1_src_a_doom_salisbury.jpg',
+      imageAlt: "Doom wall painting above the chancel arch at St Thomas's Church, Salisbury",
+      caption: 'Salisbury Doom wall painting above the chancel arch (15th-century parish mural, St Thomas’s Church, Salisbury).',
       cornellBridge: 'Link details in this mural [1.1–1.2] to calendar rest days [1.3–1.4] and church-ales [1.5–1.6] on your left page.',
       stepHeading: 'Step 1: Label Four Clues Around the Mural',
       annotateCues: [
-        '1. Christ seated on the rainbow above everyone',
-        '2. Saved souls led to golden towers on the left',
-        '3. Crowned kings and villagers dragged down on the right',
-        '4. Open stained-glass window glowing underneath the arch',
+        { label: 'Q1 • Upper Arch', detail: 'Who sits at the top centre, and what happens beside Him?' },
+        { label: 'Q2 • Right Side', detail: 'Who is pulled downwards, and why show both rich and poor?' },
+        { label: 'Q3 • Language Clue', detail: 'Why did parishes paint big scenes instead of relying on Latin?' },
+        { label: 'Q4 • Missing Half', detail: 'Which bright or joyful parish habits does this warning leave out?' },
       ],
       canvasPrompt: 'Step 2: Using your mural clues plus parish records, explain why “medieval church equals terror only” misses half the story:',
     },
@@ -350,7 +352,7 @@ module.exports = [
     enquiryQuestion: 'How similar were the ways Eleanor of Aquitaine, Margery Kempe, and Margaret Paston exercised power in a man’s world?',
     disciplinary_focus: 'similarity_difference',
     prologue: 'Stone carvers laid Queen Eleanor of Aquitaine on her tomb holding an open book, not a needle. Two centuries later, a Norfolk wife asked her husband for crossbows, poleaxes, and a pound of almonds in one breath. Power wore many disguises.',
-    oracy_prompt: 'Partner Talk (60s): Who faced the tougher barrier to being heard — a gentry wife defending a manor, or an illiterate townswoman challenging bishops? Pick one and give a reason.',
+    oracy_prompt: 'Who faced the tougher barrier to being heard — a gentry wife defending a manor, or an illiterate townswoman challenging bishops? Pick one and give a reason.',
     pair_share: 'Compare royal, spiritual, and household power across three medieval social ranks.',
     do_now: {
       is_baseline: false,
@@ -558,7 +560,7 @@ module.exports = [
         question: 'How similar were the ways Eleanor of Aquitaine, Margery Kempe, and Margaret Paston exercised power in a man’s world?',
         topic: 'Medieval Women: Agency, Power & Voice (c. 1150–1450)',
         scaffolding: {
-          oracy_prompt: 'Partner Talk (60s): Who faced the tougher barrier to being heard — a gentry wife defending a manor, or an illiterate townswoman challenging bishops? Pick one and give a reason.',
+          oracy_prompt: 'Who faced the tougher barrier to being heard — a gentry wife defending a manor, or an illiterate townswoman challenging bishops? Pick one and give a reason.',
           structure_strip: [
             { col: 'Paragraph 1: Key Differences', prompt: 'Compare their different tools of power: royal regent (Eleanor), spiritual voice (Margery), and estate defence (Margaret).' },
             { col: 'Paragraph 2: Key Similarities & Limits', prompt: 'Show what linked them — working through scribes/letters, faith, and bold courage against male-dominated laws.' },
@@ -579,12 +581,13 @@ module.exports = [
       kicker: 'Comparison Matrix • Three Social Ranks',
       title: 'Eleanor, Margery & Margaret Side by Side',
       cornellBridge: 'Compare Eleanor [2.1–2.2], Margery [2.3–2.4], and Margaret [2.5–2.6] using your left-page notes.',
-      question: 'Fill in all nine boxes, then explain how their power differed — and what linked them all.',
-      columns: ['Eleanor (Royal)', 'Margery (Urban)', 'Margaret (Gentry)'],
+      question: 'Compare Eleanor, Margery, and Margaret across all four rows using your Lesson Notes, then weigh similarity, difference, and archival silence.',
+      columns: ['Question', 'Eleanor of Aquitaine', 'Margery Kempe', 'Margaret Paston'],
       rows: [
-        { label: 'Main type of power?', cells: ['Crown & lands', 'Faith & voice', 'Manor & law'] },
-        { label: 'Biggest barrier faced?', cells: ['Locked by Henry', 'Church critics', 'Armed feud'] },
-        { label: 'How do we hear her?', cells: ['Books & seals', 'Scribe book', 'Family letters'] },
+        { label: 'Rank & Everyday Role', c1: '', c2: '', c3: '' },
+        { label: 'Tools Used to Claim Power', c1: '', c2: '', c3: '' },
+        { label: 'Limits Faced in Law or Society', c1: '', c2: '', c3: '' },
+        { label: 'Surviving Source Clue', c1: '', c2: '', c3: '' },
       ],
       synthesisHeading: 'Big Judgement • Power Across Ranks',
       synthesisPrompt: 'In 2–3 sentences, explain one sharp difference and one shared link across these three medieval women:',
@@ -637,7 +640,7 @@ module.exports = [
     enquiryQuestion: 'Why did England’s kings conquer Wales yet fail to keep control of Scotland?',
     disciplinary_focus: 'causation',
     prologue: 'Medieval Britain was never one single country. Welsh princes ruled by their own ancient laws, and Scottish kings led a proud northern kingdom. Yet by 1320, Edward’s stone castles held Wales tight while Scottish spears had broken English rule.',
-    oracy_prompt: 'Partner Talk (60s): Rank leadership, terrain and castles, and national law or identity from most to least decisive for why Scotland stayed independent.',
+    oracy_prompt: 'Rank leadership, terrain and castles, and national law or identity from most to least decisive for why Scotland stayed independent.',
     pair_share: 'Test which cause mattered most in keeping Scotland free while Wales fell.',
     do_now: {
       is_baseline: false,
@@ -658,7 +661,7 @@ module.exports = [
       { term: 'Sovereignty', definition: 'A nation’s independent right to govern itself without foreign rulers.', syllables: 'sov-er-eign-ty', phonetic: 'SOV-run-tee', tier: '3' },
       { term: 'University', definition: 'A higher school training scholars in law, faith, and writing.', syllables: 'u-ni-ver-si-ty', phonetic: 'yoo-nih-VER-sih-tee', tier: '3' },
     ],
-    vocab_cloze_text: 'A [Four Nations] view studies distinct medieval realms rather than England alone. Before 1282, Wales practised [Cyfraith Hywel], until Edward I issued the [Statute of Rhuddlan] and built an [Iron Ring] of stone castles. Further north, Robert the Bruce used tight [Schiltron] spear formations at Bannockburn to defend Scottish [Sovereignty]. Later, Owain Glyndŵr even planned a new Welsh Church and two centres of learning like a [University].',
+    vocab_cloze_text: 'A [Four Nations] view studies distinct medieval realms rather than England alone. Before 1282, Wales practised [Cyfraith Hywel], until Edward I issued the [Statute of Rhuddlan] and built the coastal [Iron Ring] of stone castles. Further north, Robert the Bruce used tight [Schiltron] spear formations at Bannockburn to defend Scottish [Sovereignty]. Later, Owain Glyndŵr even planned a new Welsh Church and two centres of learning like a [University].',
     narrative_blocks: [
       mkBlock(
         1,
@@ -845,7 +848,7 @@ module.exports = [
         question: 'Why did England’s kings conquer Wales yet fail to keep control of Scotland?',
         topic: 'Four Nations: Edward I, Wales & Scotland (1277–1406)',
         scaffolding: {
-          oracy_prompt: 'Partner Talk (60s): Rank leadership, terrain and castles, and national law or identity from most to least decisive for why Scotland stayed independent.',
+          oracy_prompt: 'Rank leadership, terrain and castles, and national law or identity from most to least decisive for why Scotland stayed independent.',
           structure_strip: [
             { col: 'Paragraph 1: Why Wales Fell', prompt: 'Explain how Welsh prince divisions, Llywelyn’s death (1282), sea-supplied castles, and the Statute of Rhuddlan held Wales.' },
             { col: 'Paragraph 2: Why Scotland Survived', prompt: 'Explain how one united crown, longer distance, Robert the Bruce’s schiltrons (1314), and Arbroath diplomacy kept Scotland free.' },
@@ -866,12 +869,11 @@ module.exports = [
       kicker: 'Causal Web • Four Nations (1277–1406)',
       title: 'How Wales Fell & Scotland Stayed Free',
       cornellBridge: 'Pull dates and key causes from your left-page Stages 1–4 [3.1–3.8].',
-      step1Heading: 'Step 1: Label the Four Links in Order',
+      step1Heading: 'Step 1 • Link Three Turning Points Across the Four Nations',
       milestones: [
-        { date: '1282', title: 'Cilmeri & Llywelyn' },
-        { date: '1284', title: 'Rhuddlan & Iron Ring' },
-        { date: '1314', title: 'Bannockburn Spears' },
-        { date: '1320–1406', title: 'Arbroath & Pennal' },
+        '1. Before Conquest & Divisions in Wales (c. 1250–1282): Cyfraith Hywel, rival princes, and Llywelyn’s death at Cilmeri',
+        '2. Stone Castles, Sea Supply & English Law (1284+): Statute of Rhuddlan and Edward I’s coastal Iron Ring',
+        '3. Scotland’s Terrain, Tactics & Written Defiance (1314–1406): Bannockburn schiltrons, Declaration of Arbroath, and Glyndŵr’s Pennal Letter',
       ],
       canvasPrompt: 'Step 2: Circle the link that mattered most for why Scotland stayed independent while Wales stayed conquered — explain what fails without it:',
     },

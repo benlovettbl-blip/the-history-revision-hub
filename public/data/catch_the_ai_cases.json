@@ -12774,10 +12774,11 @@
             "fact_slip"
           ],
           "validSourceUids": [
+            "medieval_lives_and_wars::2::A",
             "medieval_lives_and_wars::2::D"
           ],
-          "historianNote": "Contradicted! The 1284 Statute of Rhuddlan applied to Wales; Scotland defeated Edward II at Bannockburn (1314) and sealed Arbroath (1320).",
-          "correctedSentence": "Edward I imposed English shires and sea-supplied castles on Wales in 1284, whereas Scotland stayed independent after Bannockburn (1314) and Arbroath (1320)."
+          "historianNote": "Contradicted! The 1284 Statute of Rhuddlan applied to conquered Wales; Scottish barons defended independent sovereignty in the 1320 Declaration of Arbroath.",
+          "correctedSentence": "Edward I imposed English sheriffs and castles on Wales after 1284, whereas Scotland stayed free and sealed the Declaration of Arbroath in 1320."
         },
         {
           "id": "s3",
@@ -12823,6 +12824,7 @@
       "examLink": "KS3 Enquiry: Testing Tudor Propaganda Against Archaeology",
       "missingVoicesPrompt": "Winning Tudor writers shaped the loudest stories after 1485, leaving ordinary villagers and physical battlefield finds needing modern archaeology to be heard.",
       "sourceUids": [
+        "medieval_lives_and_wars::4::A",
         "medieval_lives_and_wars::4::B",
         "medieval_lives_and_wars::4::C",
         "medieval_lives_and_wars::4::D",
@@ -12876,6 +12878,7 @@
             "missing_voice"
           ],
           "validSourceUids": [
+            "medieval_lives_and_wars::4::A",
             "medieval_lives_and_wars::4::B",
             "medieval_lives_and_wars::4::C"
           ],
