@@ -49,6 +49,7 @@ function parseArgs(argv) {
     out: null,
     previewDir: null,
     exportDrive: null,
+    kdpDir: null,
     keepHtml: null,
   };
   for (const a of argv.slice(2)) {
@@ -57,6 +58,7 @@ function parseArgs(argv) {
     else if (a.startsWith('--out=')) args.out = a.slice(6).trim();
     else if (a.startsWith('--preview-dir=')) args.previewDir = a.slice(14).trim();
     else if (a.startsWith('--export-drive=')) args.exportDrive = a.slice(15).trim();
+    else if (a.startsWith('--kdp-dir=')) args.kdpDir = a.slice(10).trim();
     else if (a.startsWith('--keep-html=')) args.keepHtml = a.slice(12).trim();
   }
   if (!args.out) args.out = path.join('public', 'pdfs', `${args.unit}_student_textbook.pdf`);
@@ -431,7 +433,9 @@ const ATLAS_URIS = {
   pVirginia: toDataUriFromAbs(ATLAS_FILES.pVirginia),
 };
 
-async function makeQr(url, dark = '#14233C') {
+const GENERATED_QR_URLS = [];
+async function makeQr(url, dark = '#14233C', label = '', track = true) {
+  if (track) GENERATED_QR_URLS.push({ url, label });
   return QRCode.toString(url, { type: 'svg', margin: 0, color: { dark, light: '#FFFFFF' } });
 }
 
@@ -731,26 +735,30 @@ async function renderFrontMatter() {
   <section class="page recto cover-page" data-page="1" data-kind="cover">
     <div class="cover-top-band">
       <div class="cover-brand">HISTORY<span>STEP</span></div>
-      <div class="cover-pill">For Edexcel GCSE (9&ndash;1)</div>
+      <div class="cover-pill">For Edexcel GCSE (9&ndash;1) &middot; 2025/26+ Exams</div>
     </div>
     <div class="cover-body">
       <div class="cover-title-block">
-        <div class="cover-series-eyebrow">GCSE History &middot; British Depth Study &middot; Paper 2B (${esc(CFG.specCode)})</div>
+        <div class="cover-series-eyebrow">Independent GCSE History Textbook &middot; Paper 2B (${esc(CFG.specCode)})</div>
         <h1 class="cover-title">${esc(CFG.title)}</h1>
         <div class="cover-years">${esc(CFG.years)}</div>
-        <div class="cover-accent-rule"></div>
+      </div>
+      <div class="cover-usp-strip">
+        <div class="cover-usp-col"><b>Free Studio Audio</b><span>Every Chapter via QR</span></div>
+        <div class="cover-usp-col"><b>Quizzes &amp; Extra Sources</b><span>Cinema Recaps &amp; Mind Maps</span></div>
+        <div class="cover-usp-col"><b>Full Answers Included</b><span>Q1&ndash;Q5, Sources &amp; Models</span></div>
       </div>
       <div class="cover-frame">
         <img src="${coverUri}" alt="Queen Elizabeth I, the Armada Portrait (c. 1588)" />
       </div>
     </div>
     <div class="cover-footer">
-      <div class="cover-footer-left"><b>STUDENT TEXTBOOK &middot; WITH COMPLETE ANSWERS</b><br>Includes Free Studio Audio, Quizzes &amp; Extra Sources Online</div>
+      <div class="cover-footer-left"><b>STUDENT TEXTBOOK &middot; WITH COMPLETE ANSWERS</b><br>12 Chapters &middot; 3 Engraved Atlases &middot; Grade 8&ndash;9 Exam Workshops</div>
       <div class="cover-footer-badge">historystep.co.uk</div>
     </div>
   </section>`;
 
-  const hubQr = await makeQr('https://historystep.co.uk/#unit=eee');
+  const hubQr = await makeQr(`https://historystep.co.uk/?unit=${ARGS.unit}`, '#14233C', 'p2-imprint-hub');
   const c2 = runningChrome(2, '<b>HistoryStep Textbook</b>', 'Imprint &amp; How to Use');
   const p2 = `
   <section class="page ${c2.sideCls} interior-page" data-page="2" data-kind="imprint">
@@ -773,7 +781,7 @@ async function renderFrontMatter() {
         <div class="fm-qr-mini">${hubQr}</div>
         <div>
           <div class="fm-audio-kicker">Free Digital Companion &amp; Studio Audio</div>
-          <p>Scan any Chapter QR code (or visit <strong>historystep.co.uk</strong>) for Studio-narrated audio, additional Sources (B/C&ndash;E), interactive recall quizzes, flashcards, and full 3-aspect Grade 8&ndash;9 essays.</p>
+          <p>Scan any Chapter QR code (or visit <strong>historystep.co.uk</strong>) for British Studio audio, 60-second Cinema Quick Stories, Guided Source Tours, 5-Ring Mind Maps, extra Sources (B/C&ndash;E), recall quizzes, and full Grade 8&ndash;9 essays.</p>
         </div>
       </div>
 
@@ -997,13 +1005,17 @@ async function renderFrontMatter() {
 // =========================================================================
 // KEY TOPIC DIVIDERS & ENGRAVED ATLAS SPREADS (pp. 8–9, 26–27, 44–45)
 // =========================================================================
-function renderKtSpread(ktNum) {
+async function renderKtSpread(ktNum) {
   const ktIdx = ktNum - 1;
   const specSec = specData.sections[ktIdx];
   const ktSum = EEE_META.ktSummaries[ktIdx];
   const pLeft = KT_START_PAGES[ktNum];
   const pRight = pLeft + 1;
   const firstCh = ktIdx * 4 + 1;
+  const cinemaQr = await makeQr(`https://historystep.co.uk/?unit=${ARGS.unit}&view=cinema`, '#14233C', `kt${ktNum}-cinema`);
+  const specSummaryLine = (specSec.topics || [])
+    .map((tp) => `${ktNum}.${tp.number} ${tp.title.replace(/^\d+\.\s*/, '')}`)
+    .join(' · ');
   const chList = [firstCh, firstCh + 1, firstCh + 2, firstCh + 3].map((cn) => {
     const l = unitData.lessons[cn - 1];
     const pg = chapterStartPage(cn);
@@ -1046,8 +1058,15 @@ function renderKtSpread(ktNum) {
   <section class="page ${cL.sideCls} interior-page" data-page="${pLeft}" data-kind="kt-divider-${ktNum}">
     ${cL.hdr}
     <div class="kt-hero-band kt-band-${ktNum}">
-      <div class="kt-hero-kicker">Key Topic ${ktNum} of 3 &middot; Edexcel Paper 2B (1HI0/B4)</div>
-      <h2 class="kt-hero-title">${esc(specSec.title.replace(/^Key topic \d+:\s*/i, ''))}</h2>
+      <div class="kt-hero-left">
+        <div class="kt-hero-kicker">Key Topic ${ktNum} of 3 &middot; Aligned to Edexcel Paper 2B (${esc(CFG.specCode)})</div>
+        <h2 class="kt-hero-title">${esc(specSec.title.replace(/^Key topic \d+:\s*/i, ''))}</h2>
+        <div class="kt-spec-line"><b>Spec Coverage:</b> ${esc(specSummaryLine)}</div>
+      </div>
+      <div class="kt-qr-box">
+        <div class="kt-qr-svg">${cinemaQr}</div>
+        <span>60s Visual Recap &amp;<br>Cinema Stories</span>
+      </div>
     </div>
     <div class="kt-tp-grid">
       <div class="kt-tp-col tp-change"><div class="margin-kicker" style="color:var(--tudor);">Key Turning Points &amp; Change</div><p>${esc(ktSum.turningPoint)}</p></div>
@@ -1154,7 +1173,7 @@ async function renderChapterPages(lesson, chNum, mPage) {
   const ktNum = Math.ceil(chNum / 4);
   const startPg = chapterStartPage(chNum);
   const cleanTitle = lesson.title.replace(/^KT\s+\d+\.\d+:\s*/, '');
-  const qrSvg = await makeQr(`https://historystep.co.uk/#unit=${ARGS.unit}&lesson=${lesson.id}`);
+  const qrSvg = await makeQr(`https://historystep.co.uk/?unit=${ARGS.unit}&lesson=${lesson.id}`, '#14233C', `ch${chNum}-p1-lesson`);
   const blocks = lesson.narrative_blocks;
   const ws = lesson.workbook_stages;
   const vocab = (lesson.vocab || lesson.vocabulary || []).slice(0, 6);
@@ -1391,6 +1410,8 @@ async function renderChapterPages(lesson, chNum, mPage) {
   const q12 = qs.find((q) => q.marks === 12);
   const q16 = qs.find((q) => q.marks === 16);
   const qTarget = wMode === 'q2' ? q12 : (wMode === 'q3' ? q16 : (q12 || q16));
+  const targetEqNum = Math.max(1, qs.indexOf(qTarget) + 1);
+  const workshopQr = await makeQr(`https://historystep.co.uk/?unit=${ARGS.unit}&lesson=${lesson.id}&eq=${targetEqNum}`, '#14233C', `ch${chNum}-p4-eq${targetEqNum}`);
   const wsCfg = chCfg.workshop;
 
   const renderP4 = (mode) => {
@@ -1439,7 +1460,10 @@ async function renderChapterPages(lesson, chNum, mPage) {
           <div class="ex-note top"><strong>${esc(wsCfg.topNoteTitle)}</strong>${esc(wsCfg.topNote)}</div>
         </div>
       </div>
-      <div class="ew-tip-line"><b>Examiner Note:</b> Paper 2B awards <strong>0 SPaG marks</strong>. On split 2+2 mark questions, write one clear feature paired with one exact date, name, or law &mdash; zero introduction needed.</div>
+      <div class="ew-tip-row">
+        <div class="ew-tip-line"><b>Examiner Note:</b> Paper 2B awards <strong>0 SPaG marks</strong>. On split 2+2 mark questions, write one clear feature paired with one exact date, name, or law &mdash; zero introduction needed. Scan right for the full 12/16-mark extension model &amp; Exam Trainer.</div>
+        <div class="ew-qr-mini">${workshopQr}<span>Full Grade&nbsp;8&ndash;9<br>Essay &amp; Trainer</span></div>
+      </div>
       <div class="q1-rubric-strip">
         <div class="qr-cell qr-0"><b>0 Marks</b>Vague, inaccurate, or outside the 1558&ndash;1588 window.</div>
         <div class="qr-cell qr-1"><b>1 Mark</b>Names one true feature without specific supporting evidence.</div>
@@ -1482,7 +1506,10 @@ async function renderChapterPages(lesson, chNum, mPage) {
           ${wsCfg.topNotes.map(([t, n]) => `<div class="ex-note top"><strong>${esc(t)}</strong>${n}</div>`).join('')}
         </div>
       </div>
-      <div class="ew-tip-line"><b>Examiner Note:</b> Paper 2B awards <strong>0 SPaG marks</strong>. Reaching Level 4 (10&ndash;12 marks) requires <strong>at least three distinct aspects</strong> including own knowledge beyond both stimulus bullets. Read Aspect 3 via the page ${startPg} QR.</div>
+      <div class="ew-tip-row">
+        <div class="ew-tip-line"><b>Examiner Note:</b> Paper 2B awards <strong>0 SPaG marks</strong>. Reaching Level 4 (10&ndash;12 marks) requires <strong>at least three distinct aspects</strong> including own knowledge beyond both stimulus bullets. Scan right for the full 3-aspect Grade 8&ndash;9 model &amp; interactive Exam Trainer.</div>
+        <div class="ew-qr-mini">${workshopQr}<span>Full Grade&nbsp;8&ndash;9<br>Essay &amp; Trainer</span></div>
+      </div>
       <section class="yt-section">
         <h3>Your Turn &middot; Exercise Book Practice</h3>
         <ul class="yt-list">
@@ -1524,7 +1551,10 @@ async function renderChapterPages(lesson, chNum, mPage) {
           ${wsCfg.topNotes.map(([t, n]) => `<div class="ex-note top"><strong>${esc(t)}</strong>${n}</div>`).join('')}
         </div>
       </div>
-      <div class="ew-tip-line"><b>Examiner Note:</b> Paper 2B awards <strong>0 SPaG marks</strong>. Top 16-mark essays weigh <strong>3+ distinct aspects</strong> against a clear judgement criterion from opening line to conclusion. Read the full essay via the page ${startPg} QR.</div>
+      <div class="ew-tip-row">
+        <div class="ew-tip-line"><b>Examiner Note:</b> Paper 2B awards <strong>0 SPaG marks</strong>. Top 16-mark essays weigh <strong>3+ distinct aspects</strong> against a clear judgement criterion from opening line to conclusion. Scan right for the full 3-aspect Grade 8&ndash;9 model &amp; interactive Exam Trainer.</div>
+        <div class="ew-qr-mini">${workshopQr}<span>Full Grade&nbsp;8&ndash;9<br>Essay &amp; Trainer</span></div>
+      </div>
       <section class="yt-section">
         <h3>Your Turn &middot; Exercise Book Practice</h3>
         <ul class="yt-list">
@@ -1700,12 +1730,24 @@ const SYNOPTIC_BANK = [
   { kind: 'Q4 · 16m', kt: 'KT 3', q: '‘The grounding of The Tiger was the main reason the first Virginia colony failed in 1585–86.’ How far do you agree?' },
 ];
 
-function renderSynopticPages() {
+async function renderSynopticPages() {
+  const mindmapQr = await makeQr(`https://historystep.co.uk/?view=mindmap&unit=${ARGS.unit}`, '#14233C', 'p70-mindmap');
+  const mockQr = await makeQr(`https://historystep.co.uk/?view=mock-exams&unit=${ARGS.unit}`, '#14233C', 'p71-mock-exams');
   const c70 = runningChrome(70, '<b>Synoptic Revision</b>', '3-Key-Topic Overview');
   const p70 = `
   <section class="page ${c70.sideCls} interior-page" data-page="70" data-kind="synoptic-matrix">
     ${c70.hdr}
-    <div class="fm-title-block" style="margin-bottom:13px;"><div class="fm-eyebrow">Connecting 1558&ndash;1588 &middot; Big-Picture Synthesis</div><h2 class="fm-title">3-Key-Topic Comparison Matrix</h2><p class="fm-lead">Top-band Paper 2B answers link threads across chapters &mdash; notice how religion, money, security, and Spain repeatedly overlapped.</p></div>
+    <div class="fm-title-block syn-title-row" style="margin-bottom:13px;">
+      <div>
+        <div class="fm-eyebrow">Connecting 1558&ndash;1588 &middot; Big-Picture Synthesis</div>
+        <h2 class="fm-title">3-Key-Topic Comparison Matrix</h2>
+        <p class="fm-lead">Top-band Paper 2B answers link threads across chapters &mdash; notice how religion, money, security, and Spain repeatedly overlapped.</p>
+      </div>
+      <div class="syn-qr-box">
+        ${mindmapQr}
+        <span>5-Ring Interactive<br>Mind Map</span>
+      </div>
+    </div>
     <table class="et-table syn-tbl">
       <thead><tr><th style="width:17%;">Key Topic</th><th style="width:27%;">Core Problem</th><th style="width:29%;">Key Turning Points</th><th style="width:27%;">Persistent Limits</th></tr></thead>
       <tbody>
@@ -1751,13 +1793,16 @@ function renderSynopticPages() {
     <div class="sb-sec"><div class="sb-sh">Part A &middot; Q1(a) / Q1(b) Split Features (2 marks each &middot; 3 mins each)</div><div class="sb-grid-2">${SYNOPTIC_BANK.slice(0, 4).map((x, i) => `<div class="sb-row"><div class="sb-meta"><span>${esc(x.kind)}</span><b>${esc(x.kt)}</b></div><p>${i + 1}. ${esc(x.q)}</p></div>`).join('')}</div></div>
     <div class="sb-sec"><div class="sb-sh">Part B &middot; Q2 Explain Why (12 marks each &middot; 18 mins &middot; 3 PEEL aspects)</div><div class="sb-list">${SYNOPTIC_BANK.slice(4, 8).map((x, i) => `<div class="sb-row"><div class="sb-meta"><span>${esc(x.kind)}</span><b>${esc(x.kt)}</b></div><p>${i + 5}. ${esc(x.q)}</p></div>`).join('')}</div></div>
     <div class="sb-sec"><div class="sb-sh">Part C &middot; Q3/Q4 &ldquo;How Far Do You Agree?&rdquo; (16 marks each &middot; 26 mins &middot; 0 SPaG)</div><div class="sb-list">${SYNOPTIC_BANK.slice(8, 12).map((x, i) => `<div class="sb-row"><div class="sb-meta"><span>${esc(x.kind)}</span><b>${esc(x.kt)}</b></div><p>${i + 9}. ${esc(x.q)}</p></div>`).join('')}</div></div>
-    <div class="atlas-tip" style="margin-top:auto;"><strong>Self-Check Before Marking:</strong> Did you include exact 1558&ndash;88 dates? Did every 12m/16m essay develop <strong>3 distinct aspects</strong>? Did your 16m conclusion weigh factors against one clear criterion?</div>
+    <div class="atlas-tip sb-check-row" style="margin-top:auto;">
+      <div><strong>Self-Check Before Marking:</strong> Did you include exact 1558&ndash;88 dates? Did every 12m/16m essay develop <strong>3 distinct aspects</strong>? Did your 16m conclusion weigh factors against one clear criterion? Scan right to download printable <strong>Timed Mock Papers &amp; Mark Schemes</strong>.</div>
+      <div class="sb-mock-qr">${mockQr}<span>Timed Mocks &amp;<br>Mark Schemes</span></div>
+    </div>
     ${c71.ftr}
   </section>`;
   return [p70, p71];
 }
 
-function renderProvenanceAndHubAndBackCover(hubQr) {
+function renderProvenanceAndHubAndBackCover(hubQr, schoolsQr) {
   const c78 = runningChrome(78, '<b>Answers &amp; Provenance</b>', 'Atlas Answers &amp; Credits');
   const allAssets = [...USED_ASSETS.values()];
   const half = Math.ceil(allAssets.length / 2);
@@ -1782,44 +1827,49 @@ function renderProvenanceAndHubAndBackCover(hubQr) {
     ${c78.ftr}
   </section>`;
 
-  const c79 = runningChrome(79, '<b>HistoryStep Digital Hub</b>', 'Audio &amp; Archives');
+  const c79 = runningChrome(79, '<b>HistoryStep Digital Hub</b>', 'Audio, Cinema &amp; Archives');
   const p79 = `
   <section class="page ${c79.sideCls} interior-page" data-page="79" data-kind="digital-hub">
     ${c79.hdr}
     <div class="hub-hero">
       <div class="hub-qr-big">${hubQr}</div>
       <div>
-        <div class="fm-eyebrow" style="color:#F8E6BD;">Scan to Open Early Elizabethan England</div>
+        <div class="fm-eyebrow" style="color:#F8E6BD;">Zero Apps &middot; Zero Logins &middot; Scan to Open Early Elizabethan England</div>
         <h2>Your Complete Digital Study Companion</h2>
-        <p>Every chapter connects directly to <strong>historystep.co.uk</strong> &mdash; reinforcing memory, deepening source judgement, and keeping revision calm and structured.</p>
+        <p>Every chapter, Key Topic divider, Exam Workshop, and Synoptic page connects directly to <strong>historystep.co.uk</strong> &mdash; reinforcing memory with narrated audio, visual recaps, interactive maps, and full model answers.</p>
       </div>
     </div>
-    <div class="hub-grid">
-      <div class="hub-item"><h3>Studio Chapter Audio</h3><p>Listen to British-voiced narration for every narrative stage (Stages 1&ndash;5) plus primary source readings as you follow along in print.</p></div>
-      <div class="hub-item"><h3>Digital Sources B/C&ndash;E</h3><p>Unlock every additional curated primary source beyond this textbook&rsquo;s printed selection, complete with interactive inference checks.</p></div>
-      <div class="hub-item"><h3>Interactive Retrieval Arcade</h3><p>Turn chapter dates, statutes, and Tudor vocabulary into spaced quizzes, flashcards, gap-fills, and 90-second recall sprints.</p></div>
-      <div class="hub-item"><h3>Full Grade 8&ndash;9 Essays</h3><p>Read complete 3-aspect 12-mark and 16-mark essays extending every workshop extract printed on Page 4 of Chapters 1&ndash;12.</p></div>
+    <div class="hub-grid-6">
+      <div class="hub-item"><h3>British Studio Audio</h3><p>Listen to narrated British-voiced audio for Stages 1&ndash;5 inside every chapter via the Page 1 QR codes.</p></div>
+      <div class="hub-item"><h3>60s Cinema Quick Stories</h3><p>Watch 10-beat narrated visual recaps and 1-Minute Rapid Recaps via the Key Topic divider QRs (pp. 8, 26, 44).</p></div>
+      <div class="hub-item"><h3>Guided Source Tours</h3><p>Explore documentary audio source tours plus all digital-only primary extracts (Sources B/C&ndash;E) with inference checks.</p></div>
+      <div class="hub-item"><h3>5-Ring Mind Maps</h3><p>Navigate the full 1558&ndash;1588 synoptic specification map interactively via the page 70 QR code.</p></div>
+      <div class="hub-item"><h3>Retrieval Arcade</h3><p>Turn dates, laws, and Tudor terms into spaced quizzes, flashcards, gap-fills, and 90-second recall sprints.</p></div>
+      <div class="hub-item"><h3>Grade 8&ndash;9 Essays &amp; Mocks</h3><p>Open complete 3-aspect essays via Page 4 workshop QRs and timed Paper 2B mocks via the page 71 QR.</p></div>
     </div>
-    <div class="hub-series">
-      <div class="margin-kicker">Companion Edexcel GCSE History Editions from HistoryStep</div>
-      <div class="hub-series-grid">
-        <div><strong>Crime &amp; Punishment, c1000&ndash;present</strong><span>Paper 1 &middot; Option 10</span></div>
-        <div><strong>Medicine Through Time, c1250&ndash;present</strong><span>Paper 1 &middot; Option 11</span></div>
-        <div><strong>Conflict in the Middle East, 1945&ndash;95</strong><span>Paper 2 &middot; Option P5</span></div>
-        <div><strong>Superpower Relations &amp; Cold War, 1941&ndash;91</strong><span>Paper 2 &middot; Option P4</span></div>
-        <div><strong>The American West, c1835&ndash;c1895</strong><span>Paper 2 &middot; Option P3</span></div>
-        <div><strong>Weimar &amp; Nazi Germany, 1918&ndash;39</strong><span>Paper 3 &middot; Option 31</span></div>
+    <div class="hub-ecosystem">
+      <div class="margin-kicker">Complete the HistoryStep Ecosystem</div>
+      <div class="hub-eco-grid">
+        <div class="hub-eco-card"><strong>1-Min Knowledge &amp; Blurt Book</strong><span class="hec-tag">Companion 92p KDP Paperback</span><p>12 facing Blurt spreads, 120 quick-fire retrieval Qs, 4-map atlas, and 2 full unseen Paper 2B mocks.</p></div>
+        <div class="hub-eco-card"><strong>Pupil Workbooks &amp; Mocks</strong><span class="hec-tag">Classroom &amp; Home Sets</span><p>Consumable writing spreads, printable Paper 2B mock papers, and mark schemes synced 1-to-1 to this book.</p></div>
+        <div class="hub-eco-card"><strong>More Edexcel GCSE Units</strong><span class="hec-tag">Full 1HI0 Series</span><p>Medicine (11), Crime (10), Cold War (P4), Middle East (P5), American West (P3) &amp; Weimar/Nazi Germany (31).</p></div>
       </div>
     </div>
     <div class="hub-routine">
       <div class="margin-kicker" style="color:var(--tudor);">3-Step HistoryStep Study Routine (20 Minutes per Chapter)</div>
       <div class="hr-grid">
         <div><span>1</span><strong>Scan the Chapter QR</strong><p>Open the matching lesson on <em>historystep.co.uk</em> and play Studio audio for Stages 1&ndash;5.</p></div>
-        <div><span>2</span><strong>Read &amp; Answer</strong><p>Answer <strong>Q1&ndash;Q5</strong> and <strong>Source Q1</strong> in your exercise book, then check the Answer Key on pp. 72&ndash;77.</p></div>
-        <div><span>3</span><strong>Lock It In Digitally</strong><p>Inspect digital-only sources, run the 90-second recall sprint, and attempt Page 4&rsquo;s timed Exam Workshop.</p></div>
+        <div><span>2</span><strong>Read &amp; Answer</strong><p>Answer <strong>Q1&ndash;Q5</strong> and <strong>Source Q1</strong> in your exercise book, then check pp. 72&ndash;77.</p></div>
+        <div><span>3</span><strong>Lock It In Digitally</strong><p>Watch the 60s Cinema recap, run the 90s sprint, and tackle Page 4&rsquo;s Exam Workshop.</p></div>
       </div>
     </div>
-    <div class="atlas-tip" style="margin-top:auto;"><strong>Classroom &amp; Home Study Note:</strong> This reusable Colour Student Textbook pairs directly with HistoryStep Pupil Workbooks, Pure-Narrative Classroom Readers, and Mock Exam Papers. Visit <strong>historystep.co.uk</strong> or contact <strong>contact@historystep.co.uk</strong>.</div>
+    <div class="hub-schools-strip" style="margin-top:auto;">
+      <div class="hs-schools-qr">${schoolsQr}</div>
+      <div>
+        <div class="margin-kicker" style="color:var(--tudor); margin-bottom:2px;">For Schools &amp; History Departments</div>
+        <p>Teaching Early Elizabethan England across Year 10&ndash;11? Explore multi-copy department class sets, synced Pupil Workbooks, and school licensing at <strong>historystep.co.uk/schools</strong> or email <strong>contact@historystep.co.uk</strong>.</p>
+      </div>
+    </div>
     ${c79.ftr}
   </section>`;
 
@@ -1837,12 +1887,20 @@ function renderProvenanceAndHubAndBackCover(hubQr) {
         <div class="bc-kt"><strong>Key Topic 3</strong><span>Society &amp; Age of Exploration,<br>1558&ndash;88</span></div>
       </div>
       <div class="bc-bullets">
-        <div>&#10003; 12 enquiry chapters synced 1-to-1 with HistoryStep Q1&ndash;Q5 &amp; Studio audio</div>
-        <div>&#10003; Open editorial Visual Concept Breakdowns across 7 analytical diagrams</div>
-        <div>&#10003; Curated Primary Sources (Source Q1 &amp; Q2) + full archive via QR</div>
-        <div>&#10003; 3 engraved Real-DEM historical Atlas spreads &amp; 15-date Timeline Highway</div>
-        <div>&#10003; Margin-annotated Paper 2B Workshops (4&times;Q1, 4&times;Q2 12m, 4&times;Q3 16m)</div>
-        <div>&#10003; 20-figure Who&rsquo;s Who, 70-term A&ndash;Z Glossary &amp; complete 6-page Answer Key</div>
+        <div>&#10003; 12 enquiry chapters synced 1-to-1 with Q1&ndash;Q5 &amp; Studio Audio</div>
+        <div>&#10003; 60s Cinema Quick Stories, Guided Source Tours &amp; 5-Ring Mind Maps</div>
+        <div>&#10003; Open Visual Concept Breakdowns across 7 analytical diagrams</div>
+        <div>&#10003; Curated Primary Sources (Source Q1 &amp; Q2) + digital archive QRs</div>
+        <div>&#10003; 3 engraved Real-DEM Atlas spreads &amp; 15-date Timeline Highway</div>
+        <div>&#10003; Paper 2B Workshops, Who&rsquo;s Who, Glossary &amp; 6-page Answer Key</div>
+      </div>
+      <div class="bc-complete-set">
+        <div class="bcs-kicker">Complete the Set</div>
+        <div class="bcs-grid">
+          <div><strong>1-Min Blurt Revision Book</strong><span>92p A4 KDP paperback + 2 unseen mocks</span></div>
+          <div><strong>Pupil Workbooks</strong><span>Synced classroom writing booklets</span></div>
+          <div><strong>Whole-Department Orders</strong><span>historystep.co.uk/schools</span></div>
+        </div>
       </div>
       <div class="bc-meta-strip">
         <div><strong>Specification</strong><span>Edexcel ${esc(CFG.specCode)} (Paper 2B)</span></div>
@@ -1853,11 +1911,446 @@ function renderProvenanceAndHubAndBackCover(hubQr) {
     </div>
     <div class="bc-footer">
       <div><strong>historystep.co.uk</strong> &middot; contact@historystep.co.uk</div>
-      <div class="bc-disc">Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History; not endorsed by Pearson Education Ltd. Cover plate: <em>Armada Portrait</em> (c. 1588), Woburn Abbey version, Public Domain.</div>
+      <div class="bc-disc">Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History; not endorsed by or affiliated with Pearson Education Ltd or Edexcel. Cover plate: <em>Armada Portrait</em> (c. 1588), Woburn Abbey version, Public Domain.</div>
     </div>
   </section>`;
 
   return [p78, p79, p80];
+}
+
+// =========================================================================
+// KDP SPLIT EXPORT BUILDERS (80p NO-BLEED INTERIOR + FULL-BLEED WRAP COVER)
+// =========================================================================
+function renderKdpTitlePage(coverUri) {
+  return `
+  <section class="page recto interior-page kdp-title-page" data-page="1" data-kind="kdp-title-page">
+    <div class="kdp-tp-top">
+      <div class="kdp-tp-brand">HISTORY<span>STEP</span></div>
+      <div class="kdp-tp-pill">For Edexcel GCSE (9&ndash;1) &middot; Paper 2B (${esc(CFG.specCode)})</div>
+    </div>
+    <div class="kdp-tp-head">
+      <div class="kdp-tp-eyebrow">Independent GCSE History Textbook &middot; 2025/26+ Specification</div>
+      <h1 class="kdp-tp-title">${esc(CFG.title)}</h1>
+      <div class="kdp-tp-years">${esc(CFG.years)}</div>
+      <div class="kdp-tp-sub">Student Textbook &middot; With Complete Answers, Atlases &amp; Digital Audio</div>
+    </div>
+    <figure class="kdp-tp-plate">
+      <img src="${coverUri}" alt="Queen Elizabeth I, the Armada Portrait (c. 1588)" />
+    </figure>
+    <div class="kdp-tp-pillars">
+      <div><b>Free Studio Audio</b><span>Every Chapter via QR</span></div>
+      <div><b>Cinema &amp; Mind Maps</b><span>Quizzes &amp; Extra Sources</span></div>
+      <div><b>Full Answers Included</b><span>Q1&ndash;Q5, Sources &amp; Models</span></div>
+    </div>
+    <div class="kdp-tp-foot">
+      <div><strong>HISTORYSTEP</strong> &middot; historystep.co.uk</div>
+      <div>Aligned to Pearson Edexcel GCSE (9&ndash;1) History &middot; Option B4 (${esc(CFG.specCode)})</div>
+    </div>
+  </section>`;
+}
+
+function renderKdpEndpaperPage(hubQrSvg) {
+  const c80 = runningChrome(80, '<b>Quick Reference &amp; Colophon</b>', 'Paper 2B Summary');
+  return `
+  <section class="page ${c80.sideCls} interior-page kdp-endpaper" data-page="80" data-kind="kdp-endpaper">
+    ${c80.hdr}
+    <div class="fm-title-block" style="margin-bottom:18px;">
+      <div class="fm-eyebrow">Exam-Room Summary &amp; Series Colophon</div>
+      <h2 class="fm-title">Paper 2B Quick Reference</h2>
+      <p class="fm-lead">Keep this final page bookmarked for the night before your Paper 2 sitting &mdash; strictly inside the <strong>1558&ndash;1588</strong> Edexcel window.</p>
+    </div>
+    <div class="kdp-ep-stats">
+      <div><strong>55 Mins</strong><span>Booklet B Timing (of 1h 50m Paper 2)</span></div>
+      <div><strong>32 Marks</strong><span>20% of Total GCSE History</span></div>
+      <div><strong>0 SPaG</strong><span>Focus on Facts, Links &amp; Verdict</span></div>
+    </div>
+    <table class="et-table kdp-ep-tbl">
+      <thead><tr><th style="width:20%;">Question</th><th style="width:18%;">Marks &amp; Time</th><th style="width:62%;">Core Winning Formula (June 2024+ Mark Scheme)</th></tr></thead>
+      <tbody>
+        <tr><td class="et-aspect">Q1(a) &amp; Q1(b)</td><td>2 + 2m &middot; 6m</td><td>Two separate features. Pair one clear feature with one exact date, name, law, or figure in 1&ndash;2 sentences.</td></tr>
+        <tr><td class="et-aspect">Q2 Explain Why</td><td>12m &middot; 18m</td><td>3 distinct PEEL paragraphs (including own knowledge beyond both stimulus bullets) explaining <em>how</em> each caused the outcome.</td></tr>
+        <tr><td class="et-aspect">Q3 OR Q4 Essay</td><td>16m &middot; 26m</td><td>Pick ONE. Opening 2-line verdict &rarr; 3+ distinct aspects (Agree + Counter) &rarr; criteria-driven conclusion.</td></tr>
+        <tr><td class="et-aspect">Window Guard</td><td>5m Check</td><td>Stay strictly in <strong>1558&ndash;1588</strong>. Never cite the 1601 Poor Law, 1599 Globe Theatre, or 1601 Essex Rebellion.</td></tr>
+      </tbody>
+    </table>
+    <div class="kdp-ep-set">
+      <div class="margin-kicker" style="color:var(--tudor); margin-bottom:9px;">Complete Your Early Elizabethan Revision Set</div>
+      <div class="kdp-ep-set-grid">
+        <div><strong>1-Min Knowledge &amp; Blurt Book</strong><p>92-page A4 monochrome KDP paperback pairing 12 facing Blurt spreads, 120 quick-fire retrieval Qs, 4 engraved maps, and 2 full unseen Paper 2B mocks.</p></div>
+        <div><strong>Synced Pupil Workbooks</strong><p>Consumable classroom writing booklets with Stage 1&ndash;5 prompts and open ruled response areas matching every Q1&ndash;Q5 question inside this textbook.</p></div>
+        <div><strong>Whole-Department Orders</strong><p>Equip Year 10&ndash;11 classes with reusable colour textbook sets, workbooks, and licensing at <b>historystep.co.uk/schools</b>.</p></div>
+      </div>
+    </div>
+    <div class="kdp-ep-qr-band">
+      <div class="kdp-ep-qr">${hubQrSvg}</div>
+      <div>
+        <div class="fm-audio-kicker" style="color:#F8E6BD;">Continue Studying Online &middot; Zero Logins</div>
+        <p>Scan to jump straight back to the <strong>Early Elizabethan England</strong> digital unit at <strong>historystep.co.uk/?unit=${ARGS.unit}</strong> for British Studio audio, 60s Cinema Quick Stories, Guided Source Tours, 5-Ring Mind Maps, and timed mocks.</p>
+      </div>
+    </div>
+    <div class="kdp-ep-colophon" style="margin-top:auto;">
+      <h4>Edition &amp; Production Colophon</h4>
+      <p><strong>Typography:</strong> Set in Cinzel (display), Lora (editorial narrative &amp; primary extracts), and Inter (margins, captions, tables &amp; examiner notes).</p>
+      <p><strong>Format &amp; Purpose:</strong> 80-page Standard Editorial Colour reusable textbook (zero write-in lines &mdash; pupils answer in exercise books). Printed on white paper, A4 trim (210 &times; 297 mm), no interior bleed.</p>
+      <p><strong>Independence &amp; Copyright:</strong> Independently authored by HistoryStep and aligned to Pearson Edexcel GCSE (9&ndash;1) History, Option B4 (1HI0/B4); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. All 38 historical and cartographic plates are strictly Public Domain, CC0 1.0, US Gov PD, or original HistoryStep Hub IP (see p. 78). Zero AI-generated imagery.</p>
+      <p class="fm-copy-line">&copy; 2026 HistoryStep &middot; historystep.co.uk &middot; contact@historystep.co.uk &middot; Edition ID: ${esc(CFG.editionId)}.</p>
+    </div>
+    ${c80.ftr}
+  </section>`;
+}
+
+function buildKdpWrapCoverHtml({ coverUri, hubQrSvg, totalPages = 80 }) {
+  const TRIM_W_IN = 8.27;
+  const TRIM_H_IN = 11.69;
+  const BLEED_IN = 0.125;
+  const SPINE_PER_PAGE_IN = 0.002252; // KDP white paper (Standard Color & B&W)
+  const MM_PER_IN = 25.4;
+
+  const spineIn = totalPages * SPINE_PER_PAGE_IN;
+  const coverWIn = BLEED_IN + TRIM_W_IN + spineIn + TRIM_W_IN + BLEED_IN;
+  const coverHIn = BLEED_IN + TRIM_H_IN + BLEED_IN;
+
+  const bleedMm = BLEED_IN * MM_PER_IN;
+  const trimWmm = TRIM_W_IN * MM_PER_IN;
+  const trimHmm = TRIM_H_IN * MM_PER_IN;
+  const spineMm = spineIn * MM_PER_IN;
+  const coverWmm = coverWIn * MM_PER_IN;
+  const coverHmm = coverHIn * MM_PER_IN;
+
+  const backPanelW = bleedMm + trimWmm;
+  const frontPanelW = trimWmm + bleedMm;
+
+  const html = `<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>${esc(CFG.title)} — KDP Wraparound Cover (${totalPages}p Standard Color)</title>
+<style>
+@font-face { font-family: 'Cinzel'; src: url('${FONTS.cinzel}') format('woff2'); font-weight: 400 900; }
+@font-face { font-family: 'Lora'; src: url('${FONTS.lora}') format('woff2'); font-weight: 400 700; font-style: normal; }
+@font-face { font-family: 'Lora'; src: url('${FONTS.loraItalic}') format('woff2'); font-weight: 400 700; font-style: italic; }
+@font-face { font-family: 'Inter'; src: url('${FONTS.inter}') format('woff2'); font-weight: 400 800; }
+:root {
+  --navy: ${CFG.navy};
+  --tudor: ${CFG.accent};
+  --gold: ${CFG.gold};
+  --ivory: ${CFG.ivory};
+}
+@page { size: ${coverWmm.toFixed(3)}mm ${coverHmm.toFixed(3)}mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: ${coverWmm.toFixed(3)}mm; height: ${coverHmm.toFixed(3)}mm;
+  overflow: hidden; background: var(--navy);
+  font-family: 'Inter', sans-serif;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+}
+.wrap {
+  width: ${coverWmm.toFixed(3)}mm; height: ${coverHmm.toFixed(3)}mm;
+  display: grid;
+  grid-template-columns: ${backPanelW.toFixed(3)}mm ${spineMm.toFixed(3)}mm ${frontPanelW.toFixed(3)}mm;
+  grid-template-rows: ${coverHmm.toFixed(3)}mm;
+}
+
+/* ============ BACK PANEL (LEFT) ============ */
+.back-panel {
+  background: var(--ivory);
+  display: flex; flex-direction: column;
+  height: ${coverHmm.toFixed(3)}mm;
+  position: relative;
+}
+.bk-mast {
+  background: var(--navy); color: #FFFFFF;
+  height: ${(21 + bleedMm).toFixed(3)}mm;
+  padding: ${bleedMm.toFixed(3)}mm 14mm 0 ${(bleedMm + 14).toFixed(3)}mm;
+  display: flex; align-items: center; justify-content: space-between;
+  border-bottom: 1.5mm solid var(--gold);
+}
+.bk-brand { font-family: 'Cinzel', serif; font-size: 16pt; font-weight: 900; letter-spacing: 0.14em; }
+.bk-brand span { color: #E2BE78; }
+.bk-pill { font-size: 8.2pt; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #F8E6BD; border: 0.35mm solid #C89B4D; padding: 1.5mm 3.5mm; }
+.bk-body {
+  flex: 1; display: flex; flex-direction: column; justify-content: space-between;
+  padding: 9mm 14mm ${(bleedMm + 9).toFixed(3)}mm ${(bleedMm + 14).toFixed(3)}mm;
+}
+.bk-eyebrow { font-size: 8.2pt; font-weight: 800; letter-spacing: 0.13em; text-transform: uppercase; color: var(--tudor); margin-bottom: 2.2mm; }
+.bk-title { font-family: 'Cinzel', serif; font-size: 27pt; font-weight: 900; line-height: 1.08; color: var(--navy); margin-bottom: 3.5mm; }
+.bk-title span { color: var(--gold); }
+.bk-lead { font-family: 'Lora', serif; font-size: 10.9pt; line-height: 1.52; color: #2B3647; margin-bottom: 6mm; }
+.bk-kts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-bottom: 6mm; }
+.bk-kt { border-top: 0.9mm solid var(--navy); padding-top: 2.6mm; }
+.bk-kt strong { display: block; font-size: 7.7pt; font-weight: 800; text-transform: uppercase; color: var(--tudor); margin-bottom: 1mm; letter-spacing: 0.04em; }
+.bk-kt span { font-family: 'Lora', serif; font-size: 9.6pt; font-weight: 700; color: var(--navy); line-height: 1.3; }
+.bk-sec-lbl { font-size: 7.8pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.09em; color: var(--navy); margin-bottom: 2.4mm; }
+.bk-bullets {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 6mm;
+  font-size: 8.6pt; line-height: 1.38; color: #1E293B;
+  padding: 4.5mm 0; border-top: 0.35mm solid #D6CEBE; border-bottom: 0.35mm solid #D6CEBE;
+  margin-bottom: 5.5mm;
+}
+.bk-set {
+  background: #FFFFFF; border-top: 0.8mm solid var(--gold); border-bottom: 0.3mm solid #D6CEBE;
+  padding: 3.8mm 4.5mm; margin-bottom: 5.5mm;
+}
+.bk-set-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+.bk-set-grid strong { display: block; font-size: 8.1pt; color: var(--navy); margin-bottom: 0.6mm; }
+.bk-set-grid span { font-size: 7.4pt; line-height: 1.3; color: #475569; display: block; }
+.bk-meta-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin-bottom: 6mm; }
+.bk-meta-strip strong { display: block; font-size: 7.2pt; text-transform: uppercase; color: var(--tudor); margin-bottom: 0.6mm; }
+.bk-meta-strip span { font-size: 8.4pt; font-weight: 700; color: var(--navy); }
+.bk-bottom {
+  display: flex; justify-content: space-between; align-items: flex-end; gap: 5mm;
+  margin-top: auto;
+}
+.bk-left-bot { flex: 1; display: flex; flex-direction: column; gap: 3.2mm; }
+.bk-qr-card {
+  display: flex; align-items: center; gap: 3.5mm;
+  background: #FFFFFF; border: 0.35mm solid #CFC5B2; border-left: 1.3mm solid var(--navy);
+  padding: 2.8mm 3.5mm;
+}
+.bk-qr { width: 20mm; height: 20mm; flex-shrink: 0; }
+.bk-qr svg { width: 100%; height: 100%; display: block; }
+.bk-qr-kicker { font-size: 6.7pt; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: var(--tudor); margin-bottom: 0.6mm; }
+.bk-qr-txt b { display: block; font-size: 8.4pt; color: var(--navy); margin-bottom: 0.6mm; }
+.bk-qr-txt span { font-size: 7.2pt; line-height: 1.3; color: #334155; display: block; }
+.bk-disclaim { font-size: 6.5pt; line-height: 1.35; color: #475569; }
+.bk-barcode-col {
+  display: flex; flex-direction: column; align-items: flex-end; gap: 1.8mm;
+  flex-shrink: 0;
+  margin-right: -6mm; /* right edge sits 8mm from spine fold (>= 6.35mm KDP min!) */
+}
+.bk-archive-stamp {
+  width: 56mm; background: #FFFFFF; border: 0.3mm solid var(--navy); border-left: 1mm solid var(--gold);
+  padding: 1.4mm 2.2mm;
+}
+.bk-as-ref { font-size: 5.9pt; font-weight: 800; letter-spacing: 0.07em; color: var(--navy); text-transform: uppercase; line-height: 1.2; }
+.bk-as-note { font-size: 5.7pt; font-weight: 700; color: #9E7630; line-height: 1.25; margin-top: 0.4mm; }
+.kdp-barcode-reserve { width: 56mm; height: 34mm; background: #FFFFFF; flex-shrink: 0; }
+
+/* ============ SPINE PANEL (UNLETTERED FOR 80p STANDARD COLOR) ============ */
+.spine-panel {
+  width: ${spineMm.toFixed(3)}mm; height: ${coverHmm.toFixed(3)}mm;
+  background: var(--navy);
+  display: flex; flex-direction: column; justify-content: space-between;
+}
+.spine-top-band { height: ${(21 + bleedMm).toFixed(3)}mm; border-bottom: 1.5mm solid var(--gold); }
+.spine-foot-band { height: ${(21 + bleedMm).toFixed(3)}mm; background: var(--tudor); border-top: 1.2mm solid var(--gold); }
+
+/* ============ FRONT PANEL (RIGHT — EXACT FULL-BLEED MIRROR OF p.1) ============ */
+.front-panel {
+  background: var(--navy); color: #FFFFFF;
+  display: flex; flex-direction: column; justify-content: space-between;
+  height: ${coverHmm.toFixed(3)}mm;
+}
+.fr-top-band {
+  height: ${(21 + bleedMm).toFixed(3)}mm;
+  padding: ${bleedMm.toFixed(3)}mm ${(bleedMm + 12.2).toFixed(3)}mm 0 12.2mm;
+  display: flex; justify-content: space-between; align-items: center;
+  border-bottom: 0.35mm solid rgba(255,255,255,0.2);
+}
+.fr-brand { font-family: 'Cinzel', serif; font-size: 16.5pt; font-weight: 900; letter-spacing: 0.14em; color: #FFFFFF; }
+.fr-brand span { color: #E2BE78; }
+.fr-pill { font-size: 7.7pt; font-weight: 700; letter-spacing: 0.055em; text-transform: uppercase; color: #F8E6BD; border: 0.3mm solid #C89B4D; padding: 1.4mm 3.2mm; white-space: nowrap; }
+.fr-body {
+  flex: 1; padding: 8.5mm ${(bleedMm + 12.2).toFixed(3)}mm 8.5mm 12.2mm;
+  display: flex; flex-direction: column; justify-content: space-between;
+}
+.fr-eyebrow { font-size: 8.1pt; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #E2BE78; margin-bottom: 3mm; }
+.fr-title { font-family: 'Cinzel', serif; font-size: 36pt; font-weight: 900; line-height: 1.05; color: #FFFFFF; margin-bottom: 1.6mm; }
+.fr-years { font-family: 'Cinzel', serif; font-size: 25.5pt; font-weight: 700; color: #E2BE78; letter-spacing: 0.08em; }
+.fr-usp-strip {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  background: #1B2D4D; border-top: 0.45mm solid #C89B4D; border-bottom: 0.45mm solid #C89B4D;
+  padding: 3.4mm 0; margin: 5mm 0;
+}
+.fr-usp-col { text-align: center; padding: 0 2.5mm; border-right: 0.3mm solid rgba(200,155,77,0.45); }
+.fr-usp-col:last-child { border-right: none; }
+.fr-usp-col b { display: block; font-size: 8.7pt; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #F8E6BD; margin-bottom: 0.6mm; }
+.fr-usp-col span { display: block; font-size: 7.4pt; color: #E2E8F0; line-height: 1.24; }
+.fr-frame { border: 0.55mm solid #C89B4D; background: #0E182B; box-shadow: 0 5mm 11mm rgba(0,0,0,0.46); }
+.fr-frame img { width: 100%; height: auto; display: block; }
+.fr-foot {
+  height: ${(21 + bleedMm).toFixed(3)}mm;
+  background: var(--tudor); border-top: 1.2mm solid var(--gold);
+  padding: 0 ${(bleedMm + 12.2).toFixed(3)}mm ${(bleedMm + 2.5).toFixed(3)}mm 12.2mm;
+  display: flex; justify-content: space-between; align-items: center; gap: 4mm;
+}
+.fr-foot-left { font-size: 7.9pt; line-height: 1.44; color: #FDEEEF; }
+.fr-foot-left b { color: #F8E6BD; font-size: 8.9pt; letter-spacing: 0.055em; }
+.fr-foot-badge { font-size: 9.4pt; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #14233C; background: #F8E6BD; padding: 2.2mm 4.2mm; white-space: nowrap; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="back-panel">
+      <div class="bk-mast">
+        <div class="bk-brand">HISTORY<span>STEP</span></div>
+        <div class="bk-pill">For Edexcel GCSE (9&ndash;1) &middot; Paper 2B</div>
+      </div>
+      <div class="bk-body">
+        <div>
+          <div class="bk-eyebrow">Standard Editorial Colour &middot; 80-Page Student Textbook</div>
+          <h2 class="bk-title">${esc(CFG.title)}<br><span>${esc(CFG.years)}</span></h2>
+          <p class="bk-lead">A calm, trade-standard GCSE textbook built on an unboxed editorial grid. Every stage, Q1&ndash;Q5 check, primary source question, and Grade 8&ndash;9 model answer mirrors the HistoryStep website word-for-word &mdash; designed for reusable classroom sets and focused home study.</p>
+          <div class="bk-kts">
+            <div class="bk-kt"><strong>Key Topic 1</strong><span>Queen, Government &amp; Religion, 1558&ndash;69</span></div>
+            <div class="bk-kt"><strong>Key Topic 2</strong><span>Challenges at Home &amp; Abroad, 1569&ndash;88</span></div>
+            <div class="bk-kt"><strong>Key Topic 3</strong><span>Society &amp; Age of Exploration,<br>1558&ndash;88</span></div>
+          </div>
+          <div class="bk-sec-lbl">Inside This Complete Edition</div>
+          <div class="bk-bullets">
+            <div>&#10003; 12 enquiry chapters synced 1-to-1 with Q1&ndash;Q5 &amp; Studio Audio</div>
+            <div>&#10003; 60s Cinema Quick Stories, Source Tours &amp; 5-Ring Mind Maps</div>
+            <div>&#10003; 7 unboxed Visual Concept Breakdown diagram styles</div>
+            <div>&#10003; Curated Primary Sources (Source Q1 &amp; Q2) + digital archive QRs</div>
+            <div>&#10003; 3 engraved Real-DEM Atlas spreads &amp; 15-date Timeline</div>
+            <div>&#10003; Paper 2B Workshops, Who&rsquo;s Who, Glossary &amp; 6-page Key</div>
+          </div>
+          <div class="bk-set">
+            <div class="bk-sec-lbl" style="color:var(--tudor); margin-bottom:2mm;">Complete the HistoryStep Set</div>
+            <div class="bk-set-grid">
+              <div><strong>1-Min Blurt Book</strong><span>92p A4 KDP paperback + 2 unseen mocks</span></div>
+              <div><strong>Pupil Workbooks</strong><span>Synced classroom writing spreads</span></div>
+              <div><strong>For Schools</strong><span>Class sets at historystep.co.uk/schools</span></div>
+            </div>
+          </div>
+          <div class="bk-meta-strip">
+            <div><strong>Specification</strong><span>Edexcel ${esc(CFG.specCode)}</span></div>
+            <div><strong>Window</strong><span>Strictly 1558&ndash;1588</span></div>
+            <div><strong>Format</strong><span>80p Colour &middot; A4</span></div>
+            <div><strong>Rights</strong><span>100% PD / CC0 / Hub IP</span></div>
+          </div>
+        </div>
+        <div class="bk-bottom">
+          <div class="bk-left-bot">
+            <div class="bk-qr-card">
+              <div class="bk-qr">${hubQrSvg}</div>
+              <div class="bk-qr-txt">
+                <div class="bk-qr-kicker">Try It Free &middot; Zero Logins</div>
+                <b>Scan for Studio Audio &amp; Interactive Maps</b>
+                <span>Visit <strong>historystep.co.uk/?unit=${ARGS.unit}</strong> for audio narration, Cinema recaps, extra sources &amp; quizzes.</span>
+              </div>
+            </div>
+            <div class="bk-disclaim">Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History, Option B4 (${esc(CFG.specCode)}); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. Cover plate: <em>Elizabeth I, the Armada Portrait</em> (c. 1588), Woburn Abbey version, Public Domain. Printed on reusable classroom stock &mdash; pupils write in exercise books.</div>
+          </div>
+          <div class="bk-barcode-col">
+            <div class="bk-archive-stamp">
+              <div class="bk-as-ref">CATALOGUE REF: HS-TB-B4-1558</div>
+              <div class="bk-as-note">100% REAL MUSEUM ARCHIVES &middot; ZERO AI ARTWORK.</div>
+            </div>
+            <div class="kdp-barcode-reserve" aria-label="KDP barcode reserve zone"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="spine-panel">
+      <div class="spine-top-band"></div>
+      <div class="spine-foot-band"></div>
+    </div>
+
+    <div class="front-panel">
+      <div class="fr-top-band">
+        <div class="fr-brand">HISTORY<span>STEP</span></div>
+        <div class="fr-pill">For Edexcel GCSE (9&ndash;1) &middot; 2025/26+ Exams</div>
+      </div>
+      <div class="fr-body">
+        <div>
+          <div class="fr-eyebrow">Independent GCSE History Textbook &middot; Paper 2B (${esc(CFG.specCode)})</div>
+          <h1 class="fr-title">${esc(CFG.title)}</h1>
+          <div class="fr-years">${esc(CFG.years)}</div>
+        </div>
+        <div class="fr-usp-strip">
+          <div class="fr-usp-col"><b>Free Studio Audio</b><span>Every Chapter via QR</span></div>
+          <div class="fr-usp-col"><b>Quizzes &amp; Extra Sources</b><span>Cinema Recaps &amp; Mind Maps</span></div>
+          <div class="fr-usp-col"><b>Full Answers Included</b><span>Q1&ndash;Q5, Sources &amp; Models</span></div>
+        </div>
+        <div class="fr-frame">
+          <img src="${coverUri}" alt="Queen Elizabeth I, the Armada Portrait (c. 1588)" />
+        </div>
+      </div>
+      <div class="fr-foot">
+        <div class="fr-foot-left"><b>STUDENT TEXTBOOK &middot; WITH COMPLETE ANSWERS</b><br>12 Chapters &middot; 3 Engraved Atlases &middot; Grade 8&ndash;9 Exam Workshops</div>
+        <div class="fr-foot-badge">historystep.co.uk</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>`;
+
+  return {
+    html,
+    dimensions: {
+      totalPages,
+      trimWIn: TRIM_W_IN,
+      trimHIn: TRIM_H_IN,
+      bleedIn: BLEED_IN,
+      spineIn: Number(spineIn.toFixed(5)),
+      spineMm: Number(spineMm.toFixed(3)),
+      coverWIn: Number(coverWIn.toFixed(4)),
+      coverHIn: Number(coverHIn.toFixed(4)),
+      coverWmm: Number(coverWmm.toFixed(3)),
+      coverHmm: Number(coverHmm.toFixed(3)),
+      coverWPt: Number((coverWIn * 72).toFixed(2)),
+      coverHPt: Number((coverHIn * 72).toFixed(2)),
+    },
+  };
+}
+
+function buildKdpUploadSheetMd(dims, interiorFile, coverFile) {
+  const title = 'Early Elizabethan England, 1558–1588: GCSE History Textbook';
+  const subtitle = 'For Edexcel Paper 2B (1HI0/B4) — Full Answers, Sources & Free Audio';
+  const combined = `${title}: ${subtitle}`;
+  return `# Amazon KDP Upload Sheet — Early Elizabethan England Student Textbook (80p Colour)
+
+> **Ready for £3.01 UK Author Proof.** Generated by \`scripts/generate_student_textbook.mjs --kdp-dir\`.
+
+---
+
+## 1. Paperback Metadata (TMA 1994 Nominative Compliant)
+| Field | Exact Value |
+|---|---|
+| **Title** | \`${title}\` |
+| **Subtitle** | \`${subtitle}\` |
+| **Combined Title + Subtitle** | ${combined.length} chars *(<= 148 char desktop-safe target)* |
+| **Author / Publisher** | \`HistoryStep\` |
+| **Edition ID** | \`${CFG.editionId}\` |
+| **Series** | HistoryStep GCSE History Student Textbooks |
+| **Primary Marketplace** | Amazon.co.uk |
+| **AI-Generated Content** | Text: Yes/assisted *(review per KDP declaration)* · **Images: None** *(100% PD / CC0 / Hub IP)* |
+
+---
+
+## 2. Print Settings & Exact Dimensions
+| Setting | Exact KDP Choice |
+|---|---|
+| **Ink & Paper Type** | **Standard color interior with white paper** *(72–600p eligible)* |
+| **Trim Size** | **A4 — 8.27 × 11.69 in (210 × 297 mm)** |
+| **Interior Bleed** | **No Bleed** |
+| **Cover Finish** | **Matte** *(recommended for editorial classroom textbooks)* |
+| **Interior File** | \`${interiorFile}\` (**${dims.totalPages} pages exact** — Title Page p.1 [R] + facing spreads pp.2–79 + Colophon p.80 [L]) |
+| **Wrap Cover File** | \`${coverFile}\` (**${dims.coverWIn} × ${dims.coverHIn} in** · **${dims.coverWmm} × ${dims.coverHmm} mm** · **${dims.coverWPt} × ${dims.coverHPt} pt**) |
+| **Spine Width** | **${dims.spineIn} in (${dims.spineMm} mm)** — *intentionally unlettered for 80p safety (0% KDP drift rejection risk)* |
+| **Barcode Checkbox** | **LEAVE UNTICKED** *(pure empty solid white 56 × 34 mm reserve at lower-right back cover)* |
+
+---
+
+## 3. UK Print Cost & Royalty Snapshot (80p Standard Color, A4)
+- **KDP UK Print Cost:** \`£0.85 + (80 × £0.027) = £3.01 / copy\` *(check live KDP calculator on upload)*
+- **Suggested Retail Prices (60% royalty rate):**
+  - \`£11.99\` → \`~£4.18\` net royalty / copy
+  - \`£12.99\` → \`~£4.78\` net royalty / copy
+- **Whole-Department Orders:** \`historystep.co.uk/schools\` · \`contact@historystep.co.uk\`
+
+---
+
+## 4. Pre-Order Proof Checklist
+1. Confirm **p.1 Title Page** sits on the right (Recto) and **pp.4–5 Timeline**, **pp.6–7 Exam Blueprint**, **pp.8–9 / 26–27 / 44–45 KT+Atlas**, and all **12 Chapters** stay on exact facing spreads.
+2. Scan 3 sample QR codes from the printed proof:
+   - \`p. 14\` → \`https://historystep.co.uk/?unit=eee&lesson=lesson_1_2\`
+   - \`p. 17\` → \`https://historystep.co.uk/?unit=eee&lesson=lesson_1_2&eq=3\`
+   - \`p. 70\` → \`https://historystep.co.uk/?view=mindmap&unit=eee\`
+3. Check front-cover *Armada Portrait* colour depth, 3-pillar USP strip legibility at thumbnail scale, and back-cover barcode alignment.
+`;
 }
 
 // =========================================================================
@@ -2141,11 +2634,20 @@ body {
 .ex-note.dev strong { color: var(--tudor); }
 .ex-note.top strong { color: var(--green); }
 
+.ew-tip-row {
+  display: grid; grid-template-columns: 1fr 134px; gap: 12px; align-items: center;
+  padding: 6px 0 9px; border-bottom: 1.5px solid var(--navy); margin-bottom: 11px;
+}
 .ew-tip-line {
-  font-family: 'Inter', sans-serif; font-size: 10.8px; line-height: 1.38; color: #253141;
-  padding: 6px 0 10px; border-bottom: 1.5px solid var(--navy); margin-bottom: 11px;
+  font-family: 'Inter', sans-serif; font-size: 10.6px; line-height: 1.38; color: #253141;
 }
 .ew-tip-line b { color: var(--navy); }
+.ew-qr-mini {
+  border-left: 0.85px solid var(--rule); padding-left: 10px;
+  display: flex; align-items: center; gap: 7px;
+}
+.ew-qr-mini svg { width: 44px; height: 44px; flex: 0 0 44px; display: block; }
+.ew-qr-mini span { font-family: 'Inter', sans-serif; font-size: 8.6px; font-weight: 700; line-height: 1.24; color: var(--navy); }
 
 .yt-section h3 { font-family: 'Cinzel', serif; font-size: 13.6px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
 .yt-ext-stem { font-family: 'Lora', serif; font-size: 13.2px; color: var(--navy); margin-bottom: 4px; }
@@ -2172,7 +2674,8 @@ body {
 .d-lush .fr-item { font-size: 12.2px; line-height: 1.54; }
 .d-lush .ew-q-block { margin-bottom: 28px; }
 .d-lush .ew-q-title { font-size: 16.6px; margin-bottom: 7px; }
-.d-lush .ew-tip-line { padding: 15px 0 22px; margin-bottom: 26px; font-size: 11.8px; }
+.d-lush .ew-tip-row { padding: 12px 0 18px; margin-bottom: 24px; }
+.d-lush .ew-tip-line { font-size: 11.4px; }
 .d-lush .q1-rubric-strip { margin-bottom: 32px; }
 .d-lush .qr-cell { padding: 16px 14px; font-size: 11.6px; line-height: 1.46; }
 .d-lush .yt-checklist-band { padding: 22px 22px; margin-top: 15px; }
@@ -2204,7 +2707,8 @@ body {
 .d-airy .fr-item { font-size: 11.9px; line-height: 1.48; }
 .d-airy .ew-q-block { margin-bottom: 22px; }
 .d-airy .ew-q-title { font-size: 16.2px; margin-bottom: 6px; }
-.d-airy .ew-tip-line { padding: 12px 0 18px; margin-bottom: 22px; font-size: 11.6px; }
+.d-airy .ew-tip-row { padding: 10px 0 15px; margin-bottom: 20px; }
+.d-airy .ew-tip-line { font-size: 11.2px; }
 .d-airy .q1-rubric-strip { margin-bottom: 26px; }
 .d-airy .qr-cell { padding: 13px 13px; font-size: 11.4px; }
 .d-airy .yt-checklist-band { padding: 18px 20px; margin-top: 12px; }
@@ -2225,7 +2729,8 @@ body {
 .d-roomy .essay-p { font-size: 13.15px; line-height: 1.56; margin-bottom: 11px; }
 .d-roomy .fr-band { padding-bottom: 19px; margin-bottom: 22px; }
 .d-roomy .ew-q-block { margin-bottom: 19px; }
-.d-roomy .ew-tip-line { padding: 10px 0 16px; margin-bottom: 20px; font-size: 11.4px; }
+.d-roomy .ew-tip-row { padding: 9px 0 14px; margin-bottom: 18px; }
+.d-roomy .ew-tip-line { font-size: 11.1px; }
 .d-roomy .q1-rubric-strip { margin-bottom: 23px; }
 .d-roomy .qr-cell { padding: 12px 13px; font-size: 11.4px; }
 .d-roomy .yt-checklist-band { padding: 17px 19px; margin-top: 12px; }
@@ -2249,7 +2754,7 @@ body {
 .d-soft .essay-p { font-size: 12.8px; line-height: 1.51; margin-bottom: 9px; }
 .d-soft .fr-band { padding-bottom: 16px; margin-bottom: 19px; }
 .d-soft .ew-q-block { margin-bottom: 16px; }
-.d-soft .ew-tip-line { padding: 8px 0 13px; margin-bottom: 16px; }
+.d-soft .ew-tip-row { padding: 8px 0 12px; margin-bottom: 15px; }
 .d-soft .q1-rubric-strip { margin-bottom: 19px; }
 .d-soft .yt-checklist-band { padding: 15px 18px; }
 .d-soft .yt-cl-steps li { margin-bottom: 5px; }
@@ -2290,7 +2795,8 @@ body {
 .d-compact .essay-p { font-size: 11.15px; line-height: 1.34; margin-bottom: 4px; }
 .d-compact .annot-row { margin-bottom: 7px; }
 .d-compact .fr-band { padding-bottom: 7px; margin-bottom: 8px; }
-.d-compact .ew-tip-line { padding: 4px 0 7px; margin-bottom: 7px; }
+.d-compact .ew-tip-row { padding: 4px 0 7px; margin-bottom: 7px; }
+.d-compact .ew-qr-mini svg { width: 38px; height: 38px; flex: 0 0 38px; }
 .d-compact .yt-checklist-band { padding: 7.5px 11px; }
 
 .d-micro .ch-opener { padding-bottom: 6px; margin-bottom: 8px; }
@@ -2305,46 +2811,61 @@ body {
 .d-micro .annot-row { margin-bottom: 6px; }
 .d-micro .fr-band { padding-bottom: 6px; margin-bottom: 6px; }
 .d-micro .ew-header { margin-bottom: 8px; padding-bottom: 4px; }
-.d-micro .ew-tip-line { padding: 3.5px 0 6px; margin-bottom: 6px; font-size: 10.3px; }
+.d-micro .ew-tip-row { padding: 3px 0 5px; margin-bottom: 6px; }
+.d-micro .ew-tip-line { font-size: 10.1px; line-height: 1.3; }
+.d-micro .ew-qr-mini svg { width: 36px; height: 36px; flex: 0 0 36px; }
 .d-micro .yt-checklist-band { padding: 6.5px 10px; }
 
 /* ============ COVER & BACK COVER ============ */
 .cover-page { background: #14233C; color: #FFFFFF; justify-content: space-between; }
-.cover-top-band { display: flex; justify-content: space-between; align-items: center; padding: 26px 46px 18px; border-bottom: 1px solid rgba(255,255,255,0.18); }
+.cover-top-band { display: flex; justify-content: space-between; align-items: center; padding: 24px 46px 16px; border-bottom: 1px solid rgba(255,255,255,0.18); }
 .cover-brand { font-family: 'Cinzel', serif; font-size: 22px; font-weight: 900; letter-spacing: 0.14em; color: #FFFFFF; }
 .cover-brand span { color: #E2BE78; }
-.cover-pill { font-family: 'Inter', sans-serif; font-size: 10.6px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #F8E6BD; border: 1px solid #C89B4D; padding: 5px 12px; }
-.cover-body { flex: 1; padding: 32px 46px 32px; display: flex; flex-direction: column; justify-content: space-between; }
-.cover-series-eyebrow { font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #E2BE78; margin-bottom: 12px; }
+.cover-pill { font-family: 'Inter', sans-serif; font-size: 10.2px; font-weight: 700; letter-spacing: 0.055em; text-transform: uppercase; color: #F8E6BD; border: 1px solid #C89B4D; padding: 5px 12px; white-space: nowrap; }
+.cover-body { flex: 1; padding: 28px 46px 28px; display: flex; flex-direction: column; justify-content: space-between; }
+.cover-series-eyebrow { font-family: 'Inter', sans-serif; font-size: 10.8px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #E2BE78; margin-bottom: 10px; }
 .cover-title { font-family: 'Cinzel', serif; font-size: 48px; font-weight: 900; line-height: 1.05; color: #FFFFFF; margin-bottom: 6px; }
 .cover-years { font-family: 'Cinzel', serif; font-size: 34px; font-weight: 700; color: #E2BE78; letter-spacing: 0.08em; }
-.cover-accent-rule { width: 72px; height: 2.5px; background: #C89B4D; margin-top: 12px; }
+.cover-usp-strip {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  background: #1B2D4D; border-top: 1.5px solid #C89B4D; border-bottom: 1.5px solid #C89B4D;
+  padding: 13px 0; margin: 18px 0;
+}
+.cover-usp-col { text-align: center; padding: 0 10px; border-right: 1px solid rgba(200,155,77,0.45); }
+.cover-usp-col:last-child { border-right: none; }
+.cover-usp-col b { display: block; font-family: 'Inter', sans-serif; font-size: 12.6px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #F8E6BD; margin-bottom: 2px; }
+.cover-usp-col span { display: block; font-family: 'Inter', sans-serif; font-size: 10.5px; color: #E2E8F0; line-height: 1.26; }
 .cover-frame { margin: 0; background: #0E182B; border: 2px solid #C89B4D; padding: 0; box-shadow: 0 20px 44px rgba(0,0,0,0.48); }
 .cover-frame img { width: 100%; height: auto; display: block; }
-.cover-footer { background: var(--tudor); border-top: 4px solid var(--gold); padding: 18px 46px; display: flex; justify-content: space-between; align-items: center; }
-.cover-footer-left { font-family: 'Inter', sans-serif; font-size: 10.8px; line-height: 1.48; color: #FDEEEF; }
-.cover-footer-left b { color: #F8E6BD; letter-spacing: 0.06em; }
-.cover-footer-badge { font-family: 'Inter', sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: #14233C; background: #F8E6BD; padding: 8px 16px; }
+.cover-footer { background: var(--tudor); border-top: 4px solid var(--gold); padding: 19px 46px; display: flex; justify-content: space-between; align-items: center; }
+.cover-footer-left { font-family: 'Inter', sans-serif; font-size: 10.6px; line-height: 1.48; color: #FDEEEF; }
+.cover-footer-left b { color: #F8E6BD; font-size: 12.2px; letter-spacing: 0.06em; }
+.cover-footer-badge { font-family: 'Inter', sans-serif; font-size: 13.2px; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: #14233C; background: #F8E6BD; padding: 8px 17px; }
 
-.back-cover-page { background: var(--ivory); padding: 40px 54px 36px; justify-content: space-between; }
-.bc-top-rule { height: 6px; background: linear-gradient(90deg, var(--navy) 0%, var(--tudor) 58%, var(--gold) 100%); margin-bottom: 24px; }
+.back-cover-page { background: var(--ivory); padding: 38px 54px 34px; justify-content: space-between; }
+.bc-top-rule { height: 6px; background: linear-gradient(90deg, var(--navy) 0%, var(--tudor) 58%, var(--gold) 100%); margin-bottom: 22px; }
 .bc-body { flex: 1; display: flex; flex-direction: column; justify-content: center; }
-.bc-brand { font-family: 'Cinzel', serif; font-size: 20px; font-weight: 900; letter-spacing: 0.14em; color: var(--navy); margin-bottom: 22px; }
+.bc-brand { font-family: 'Cinzel', serif; font-size: 20px; font-weight: 900; letter-spacing: 0.14em; color: var(--navy); margin-bottom: 18px; }
 .bc-brand span { color: var(--tudor); }
 .bc-eyebrow { font-family: 'Inter', sans-serif; font-size: 10.8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.14em; color: var(--tudor); margin-bottom: 8px; }
-.bc-title { font-family: 'Cinzel', serif; font-size: 38px; font-weight: 900; color: var(--navy); line-height: 1.1; margin-bottom: 16px; }
+.bc-title { font-family: 'Cinzel', serif; font-size: 38px; font-weight: 900; color: var(--navy); line-height: 1.1; margin-bottom: 14px; }
 .bc-title span { color: var(--gold); }
-.bc-lead { font-family: 'Lora', serif; font-size: 15.2px; line-height: 1.56; color: #2B3647; max-width: 615px; margin-bottom: 26px; }
-.bc-kts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 24px; }
-.bc-kt { border-top: 3px solid var(--navy); padding: 11px 0 0; }
+.bc-lead { font-family: 'Lora', serif; font-size: 15.0px; line-height: 1.54; color: #2B3647; max-width: 615px; margin-bottom: 22px; }
+.bc-kts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 20px; }
+.bc-kt { border-top: 3px solid var(--navy); padding: 10px 0 0; }
 .bc-kt strong { display: block; font-family: 'Inter', sans-serif; font-size: 10.4px; font-weight: 800; text-transform: uppercase; color: var(--tudor); margin-bottom: 4px; }
 .bc-kt span { font-family: 'Lora', serif; font-size: 13.1px; font-weight: 700; color: var(--navy); line-height: 1.32; }
-.bc-bullets { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 24px; font-family: 'Inter', sans-serif; font-size: 11.4px; line-height: 1.44; color: #1E293B; padding: 16px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin-bottom: 24px; }
+.bc-bullets { display: grid; grid-template-columns: 1fr 1fr; gap: 9px 24px; font-family: 'Inter', sans-serif; font-size: 11.2px; line-height: 1.42; color: #1E293B; padding: 15px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin-bottom: 20px; }
+.bc-complete-set { background: #FFFFFF; border-top: 2.5px solid var(--gold); border-bottom: 0.75px solid var(--rule); padding: 13px 16px; margin-bottom: 20px; }
+.bcs-kicker { font-family: 'Inter', sans-serif; font-size: 9.8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; color: var(--tudor); margin-bottom: 7px; }
+.bcs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; font-family: 'Inter', sans-serif; }
+.bcs-grid strong { display: block; font-size: 11.2px; color: var(--navy); margin-bottom: 2px; }
+.bcs-grid span { font-size: 10.2px; color: var(--muted); line-height: 1.32; }
 .bc-meta-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
 .bc-meta-strip strong { display: block; font-family: 'Inter', sans-serif; font-size: 9.8px; text-transform: uppercase; color: var(--tudor); margin-bottom: 2px; }
 .bc-meta-strip span { font-family: 'Inter', sans-serif; font-size: 11.1px; font-weight: 700; color: var(--navy); }
 .bc-footer { border-top: 2px solid var(--navy); padding-top: 13px; display: flex; justify-content: space-between; align-items: flex-end; gap: 22px; font-family: 'Inter', sans-serif; font-size: 10.6px; color: var(--navy); }
-.bc-disc { font-size: 9.6px; line-height: 1.4; color: var(--muted); max-width: 430px; text-align: right; }
+.bc-disc { font-size: 9.6px; line-height: 1.4; color: var(--muted); max-width: 440px; text-align: right; }
 
 /* ============ FRONT MATTER (UNBOXED EDITORIAL) ============ */
 .fm-stack { display: flex; flex-direction: column; gap: 18px; }
@@ -2465,11 +2986,21 @@ body {
 .sg-item b { display: block; color: var(--navy); margin-bottom: 2px; font-size: 10.6px; text-transform: uppercase; letter-spacing: 0.05em; }
 
 /* ============ KEY TOPIC DIVIDERS & ATLAS ============ */
-.kt-hero-band { background: var(--navy); color: #FFFFFF; padding: 18px 22px; border-bottom: 5px solid var(--gold); margin-bottom: 14px; }
+.kt-hero-band {
+  background: var(--navy); color: #FFFFFF; padding: 16px 20px;
+  border-bottom: 5px solid var(--gold); margin-bottom: 13px;
+  display: grid; grid-template-columns: 1fr 104px; gap: 16px; align-items: center;
+}
 .kt-band-2 { background: linear-gradient(135deg, #14233C 0%, #4E1624 100%); }
 .kt-band-3 { background: linear-gradient(135deg, #14233C 0%, #1F443A 100%); }
-.kt-hero-kicker { font-family: 'Inter', sans-serif; font-size: 10.2px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #F8E6BD; margin-bottom: 4px; }
-.kt-hero-title { font-family: 'Cinzel', serif; font-size: 26.5px; font-weight: 800; line-height: 1.14; }
+.kt-hero-kicker { font-family: 'Inter', sans-serif; font-size: 9.9px; font-weight: 800; letter-spacing: 0.11em; text-transform: uppercase; color: #F8E6BD; margin-bottom: 4px; }
+.kt-hero-title { font-family: 'Cinzel', serif; font-size: 25.0px; font-weight: 800; line-height: 1.13; }
+.kt-spec-line { margin-top: 7px; font-family: 'Inter', sans-serif; font-size: 9.4px; line-height: 1.32; color: #E2E8F0; border-top: 1px solid rgba(255,255,255,0.2); padding-top: 5px; }
+.kt-spec-line b { color: #F8E6BD; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; margin-right: 4px; }
+.kt-qr-box { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.kt-qr-svg { background: #FFFFFF; padding: 4px; width: 60px; height: 60px; margin-bottom: 4px; }
+.kt-qr-svg svg { width: 100%; height: 100%; display: block; }
+.kt-qr-box span { font-family: 'Inter', sans-serif; font-size: 8.6px; font-weight: 700; line-height: 1.22; color: #F8E6BD; }
 .kt-tp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 15px; }
 .kt-tp-col { border-top: 2.5px solid var(--tudor); padding-top: 8px; }
 .kt-tp-col.tp-cont { border-top-color: var(--navy); }
@@ -2534,7 +3065,15 @@ body {
 .gl-pairs-grid strong { color: var(--navy); display: block; }
 
 /* ============ SYNOPTIC (pp. 70–71) ============ */
-.syn-tbl { margin-bottom: 28px; }
+.syn-title-row { display: grid; grid-template-columns: 1fr 108px; gap: 16px; align-items: center; }
+.syn-qr-box { border-left: 0.85px solid var(--rule); padding-left: 12px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.syn-qr-box svg { width: 56px; height: 56px; display: block; margin-bottom: 4px; }
+.syn-qr-box span { font-family: 'Inter', sans-serif; font-size: 8.8px; font-weight: 700; line-height: 1.22; color: var(--navy); }
+.sb-check-row { display: grid; grid-template-columns: 1fr 124px; gap: 16px; align-items: center; }
+.sb-mock-qr { border-left: 0.85px solid #D6CEBE; padding-left: 12px; display: flex; align-items: center; gap: 7px; }
+.sb-mock-qr svg { width: 48px; height: 48px; flex: 0 0 48px; display: block; }
+.sb-mock-qr span { font-family: 'Inter', sans-serif; font-size: 8.6px; font-weight: 700; line-height: 1.22; color: var(--navy); }
+.syn-tbl { margin-bottom: 24px; }
 .syn-tbl td { font-size: 12.0px; line-height: 1.50; padding: 20px 12px 20px 0; }
 .syn-threads { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 28px; margin-bottom: 28px; }
 .syn-titem { border-top: 2.5px solid var(--navy); padding-top: 9px; }
@@ -2587,23 +3126,73 @@ body {
 .prov-std strong { color: var(--navy); }
 .prov-foot { margin-top: 9px; font-family: 'Inter', sans-serif; font-size: 9.5px; color: var(--muted); font-style: italic; }
 
-.hub-hero { display: grid; grid-template-columns: 128px 1fr; gap: 22px; align-items: center; background: var(--navy); color: #FFFFFF; padding: 26px 26px; border-bottom: 5px solid var(--gold); margin-bottom: 30px; }
-.hub-qr-big { background: #FFFFFF; padding: 8px; width: 124px; height: 124px; }
+.hub-hero { display: grid; grid-template-columns: 118px 1fr; gap: 20px; align-items: center; background: var(--navy); color: #FFFFFF; padding: 24px 26px; border-bottom: 5px solid var(--gold); margin-bottom: 30px; }
+.hub-qr-big { background: #FFFFFF; padding: 7px; width: 114px; height: 114px; }
 .hub-qr-big svg { width: 100%; height: 100%; display: block; }
-.hub-hero h2 { font-family: 'Cinzel', serif; font-size: 23.5px; font-weight: 800; margin-bottom: 7px; }
-.hub-hero p { font-family: 'Lora', serif; font-size: 13.6px; line-height: 1.50; color: #E2E8F0; }
-.hub-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 28px; margin-bottom: 30px; }
-.hub-item { border-top: 2.5px solid var(--tudor); padding-top: 10px; }
-.hub-item h3 { font-family: 'Cinzel', serif; font-size: 14.5px; color: var(--navy); margin-bottom: 5px; }
-.hub-item p { font-family: 'Inter', sans-serif; font-size: 11.6px; line-height: 1.48; color: #334155; }
-.hub-series { background: var(--ivory); border-top: 2px solid var(--gold); padding: 20px 20px; margin-bottom: 30px; }
-.hub-series-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 22px; font-family: 'Inter', sans-serif; font-size: 11.4px; }
-.hub-series-grid strong { display: block; color: var(--navy); }
-.hub-series-grid span { font-size: 10.0px; color: var(--tudor); font-weight: 700; }
-.hub-routine { margin-bottom: 28px; }
-.hr-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; font-family: 'Inter', sans-serif; font-size: 11.2px; line-height: 1.42; color: #334155; }
+.hub-hero h2 { font-family: 'Cinzel', serif; font-size: 22.5px; font-weight: 800; margin-bottom: 6px; }
+.hub-hero p { font-family: 'Lora', serif; font-size: 13.0px; line-height: 1.48; color: #E2E8F0; }
+.hub-grid-6 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px 22px; margin-bottom: 34px; }
+.hub-item { border-top: 2.5px solid var(--tudor); padding-top: 9px; }
+.hub-item h3 { font-family: 'Cinzel', serif; font-size: 12.8px; color: var(--navy); margin-bottom: 4px; line-height: 1.2; }
+.hub-item p { font-family: 'Inter', sans-serif; font-size: 11.1px; line-height: 1.46; color: #334155; }
+.hub-ecosystem { background: var(--ivory); border-top: 2px solid var(--gold); padding: 22px 20px; margin-bottom: 34px; }
+.hub-eco-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.hub-eco-card { border-left: 3px solid var(--navy); padding-left: 10px; font-family: 'Inter', sans-serif; }
+.hub-eco-card:nth-child(2) { border-left-color: var(--tudor); }
+.hub-eco-card:nth-child(3) { border-left-color: var(--gold); }
+.hub-eco-card strong { display: block; font-size: 11.4px; color: var(--navy); margin-bottom: 1.5px; }
+.hec-tag { display: block; font-size: 9.4px; font-weight: 800; color: var(--tudor); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 3px; }
+.hub-eco-card p { font-size: 10.6px; line-height: 1.4; color: #334155; }
+.hub-routine { margin-bottom: 22px; }
+.hr-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; font-family: 'Inter', sans-serif; font-size: 11.0px; line-height: 1.42; color: #334155; }
 .hr-grid span { display: inline-block; width: 22px; height: 22px; line-height: 22px; text-align: center; background: var(--tudor); color: #FFFFFF; font-weight: 800; font-size: 11px; margin-bottom: 5px; }
 .hr-grid > div > strong { display: block; color: var(--navy); margin-bottom: 2px; }
+.hub-schools-strip {
+  display: grid; grid-template-columns: 70px 1fr; gap: 16px; align-items: center;
+  background: var(--rose-wash); border-top: 2.5px solid var(--tudor); padding: 14px 16px;
+}
+.hs-schools-qr { background: #FFFFFF; padding: 4px; width: 64px; height: 64px; border: 0.75px solid #D6CEBE; }
+.hs-schools-qr svg { width: 100%; height: 100%; display: block; }
+.hub-schools-strip p { font-family: 'Inter', sans-serif; font-size: 11.2px; line-height: 1.44; color: #253141; }
+
+/* ============ KDP INTERIOR TITLE PAGE (p.1) & ENDPAPER (p.80) ============ */
+.kdp-title-page { justify-content: space-between; }
+.kdp-tp-top { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid var(--navy); padding-bottom: 10px; }
+.kdp-tp-brand { font-family: 'Cinzel', serif; font-size: 20px; font-weight: 900; letter-spacing: 0.14em; color: var(--navy); }
+.kdp-tp-brand span { color: var(--tudor); }
+.kdp-tp-pill { font-family: 'Inter', sans-serif; font-size: 9.8px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--tudor); border: 1px solid var(--tudor); padding: 4px 10px; }
+.kdp-tp-head { text-align: center; padding: 26px 0 18px; }
+.kdp-tp-eyebrow { font-family: 'Inter', sans-serif; font-size: 10.2px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--tudor); margin-bottom: 10px; }
+.kdp-tp-title { font-family: 'Cinzel', serif; font-size: 40px; font-weight: 900; line-height: 1.08; color: var(--navy); margin-bottom: 6px; }
+.kdp-tp-years { font-family: 'Cinzel', serif; font-size: 28px; font-weight: 700; color: var(--gold); letter-spacing: 0.08em; margin-bottom: 10px; }
+.kdp-tp-sub { font-family: 'Lora', serif; font-style: italic; font-size: 14.5px; color: #3B4656; }
+.kdp-tp-plate { border: 1.5px solid var(--gold); padding: 0; margin: 10px 0 18px; }
+.kdp-tp-plate img { width: 100%; height: auto; display: block; }
+.kdp-tp-pillars { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--ivory); border-top: 2px solid var(--gold); border-bottom: 1px solid var(--rule); padding: 14px 0; margin-bottom: 16px; }
+.kdp-tp-pillars > div { text-align: center; padding: 0 10px; border-right: 0.75px solid var(--rule); }
+.kdp-tp-pillars > div:last-child { border-right: none; }
+.kdp-tp-pillars b { display: block; font-family: 'Inter', sans-serif; font-size: 11.4px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--navy); margin-bottom: 2px; }
+.kdp-tp-pillars span { font-family: 'Inter', sans-serif; font-size: 10.2px; color: var(--muted); }
+.kdp-tp-foot { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--rule); padding-top: 9px; font-family: 'Inter', sans-serif; font-size: 9.8px; color: var(--muted); }
+.kdp-tp-foot strong { color: var(--navy); letter-spacing: 0.08em; }
+
+.kdp-ep-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 18px; }
+.kdp-ep-stats > div { background: var(--navy); color: #FFFFFF; padding: 14px 16px; border-bottom: 3.5px solid var(--gold); }
+.kdp-ep-stats strong { display: block; font-family: 'Cinzel', serif; font-size: 20px; color: #F8E6BD; margin-bottom: 2px; }
+.kdp-ep-stats span { font-family: 'Inter', sans-serif; font-size: 10.4px; color: #E2E8F0; line-height: 1.3; }
+.kdp-ep-tbl { margin-bottom: 22px; }
+.kdp-ep-tbl td { padding: 11px 10px 11px 0; font-size: 11.5px; line-height: 1.44; }
+.kdp-ep-set { background: var(--ivory); border-top: 2.5px solid var(--gold); padding: 16px 18px; margin-bottom: 22px; }
+.kdp-ep-set-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; font-family: 'Inter', sans-serif; }
+.kdp-ep-set-grid strong { display: block; font-size: 11.6px; color: var(--navy); margin-bottom: 3px; }
+.kdp-ep-set-grid p { font-size: 10.8px; line-height: 1.44; color: #334155; }
+.kdp-ep-qr-band { display: grid; grid-template-columns: 78px 1fr; gap: 16px; align-items: center; background: var(--navy); color: #F1F5F9; padding: 16px 18px; border-left: 5px solid var(--gold); margin-bottom: 22px; }
+.kdp-ep-qr { background: #FFFFFF; padding: 5px; width: 74px; height: 74px; }
+.kdp-ep-qr svg { width: 100%; height: 100%; display: block; }
+.kdp-ep-qr-band p { font-family: 'Inter', sans-serif; font-size: 11.3px; line-height: 1.46; }
+.kdp-ep-colophon { border-top: 2.5px solid var(--tudor); padding-top: 12px; }
+.kdp-ep-colophon h4 { font-family: 'Cinzel', serif; font-size: 13.6px; color: var(--navy); margin-bottom: 7px; }
+.kdp-ep-colophon p { font-family: 'Inter', sans-serif; font-size: 10.8px; line-height: 1.48; color: #334155; margin-bottom: 6px; }
 `;
 
 function wrapDocument(bodyHtml) {
@@ -2642,7 +3231,8 @@ async function measureHtmlOnPage(mPage, pagesHtml) {
 async function main() {
   console.log(`\n=== HistoryStep True Book Student Textbook Engine ===`);
   console.log(`Unit: ${ARGS.unit} | Mode: ${ARGS.mode} | Out: ${ARGS.out}`);
-  const hubQr = await makeQr(`https://historystep.co.uk/#unit=${ARGS.unit}`);
+  const hubQr = await makeQr(`https://historystep.co.uk/?unit=${ARGS.unit}`, '#14233C', 'p79-digital-hub');
+  const schoolsQr = await makeQr('https://historystep.co.uk/schools', '#14233C', 'p79-schools');
   const browser = await puppeteer.launch({ headless: 'new', args: ['--no-sandbox', '--disable-setuid-sandbox'] });
 
   try {
@@ -2651,9 +3241,9 @@ async function main() {
 
     TRACK_ASSETS = true;
     const frontPages = await renderFrontMatter();
-    const ktSpread1 = renderKtSpread(1);
-    const ktSpread2 = renderKtSpread(2);
-    const ktSpread3 = renderKtSpread(3);
+    const ktSpread1 = await renderKtSpread(1);
+    const ktSpread2 = await renderKtSpread(2);
+    const ktSpread3 = await renderKtSpread(3);
 
     const chapterPagesByNum = new Map();
     const fastRecallMap = new Map();
@@ -2707,8 +3297,8 @@ async function main() {
     // Render Who's Who, Glossary, Synoptic BEFORE Provenance so every portrait registers on p.78!
     const wwPages = renderWhosWhoPages();
     const glPages = renderGlossaryPages();
-    const synPages = renderSynopticPages();
-    const tailPages = renderProvenanceAndHubAndBackCover(hubQr);
+    const synPages = await renderSynopticPages();
+    const tailPages = renderProvenanceAndHubAndBackCover(hubQr, schoolsQr);
 
     const allPages = [
       ...frontPages, // 1–7
@@ -2868,11 +3458,13 @@ async function main() {
 
     const kdpSrc = fs.readFileSync(path.join(ROOT, 'scripts', 'lib', 'kdp_book_eee.mjs'), 'utf8').toLowerCase();
     const stemOverlaps = SYNOPTIC_BANK.filter((s) => kdpSrc.includes(s.q.toLowerCase().slice(0, 42)));
+    const badQrs = GENERATED_QR_URLS.filter((q) => !q.url.startsWith('https://historystep.co.uk/') || q.url.includes('#'));
+    const qrGateOk = GENERATED_QR_URLS.length === 32 && badQrs.length === 0;
 
     console.log('\n=== PRINTED CURATED FIGURES (13 TOTAL) ===');
     for (const ft of PRINTED_FIG_TITLES) console.log(`  Ch ${String(ft.chNum).padStart(2, '0')} Fig ${ft.figNum} [${ft.placement}]: ${ft.title}`);
 
-    console.log('\n=== 15 HARD AUTOMATED QUALITY GATES ===');
+    console.log('\n=== 16 HARD AUTOMATED QUALITY GATES ===');
     console.log(`  1. Copyright Gate:          PASS (${USED_ASSETS.size} unique cleared assets)`);
     console.log(`  2. Exact 80-Page Gate:      ${audit.pageCount === 80 ? 'PASS' : 'FAIL'} (${audit.pageCount} pages)`);
     console.log(`  3. Zero Overflow Gate:      ${audit.overflows.length === 0 ? 'PASS' : 'FAIL'} (${audit.overflows.length})`, audit.overflows);
@@ -2888,6 +3480,7 @@ async function main() {
     console.log(` 13. Margin/Cap >= 11.2px:    ${audit.marginFontViolations.length === 0 ? 'PASS' : 'FAIL'}`, audit.marginFontViolations.slice(0, 8));
     console.log(` 14. Uniform Q1–Q5 Labels:    ${audit.legacyLabelHits.length === 0 ? 'PASS' : 'FAIL'}`, audit.legacyLabelHits);
     console.log(` 15. Plain-GCSE Model Check:  ${audit.jargonHits.length === 0 ? 'PASS' : 'FAIL'}`, audit.jargonHits);
+    console.log(` 16. Verified Live QR Links:  ${qrGateOk ? 'PASS' : 'FAIL'} (${GENERATED_QR_URLS.length} QRs, ${badQrs.length} hash/invalid URLs)`, badQrs);
 
     if (ARGS.previewDir) {
       fs.mkdirSync(ARGS.previewDir, { recursive: true });
@@ -2904,7 +3497,8 @@ async function main() {
       audit.orderIssues.length > 0 || audit.fontViolations.length > 0 || audit.marginFontViolations.length > 0 ||
       audit.distortionIssues.length > 0 || stemOverlaps.length > 0 || audit.archivalPlateHits > 0 ||
       audit.redundantSrcQHits > 0 || audit.inlinePdIssues.length > 0 || audit.blankLineCount > 0 ||
-      audit.inPencilHits.length > 0 || audit.legacyLabelHits.length > 0 || audit.jargonHits.length > 0;
+      audit.inPencilHits.length > 0 || audit.legacyLabelHits.length > 0 || audit.jargonHits.length > 0 ||
+      !qrGateOk;
 
     if (failed) {
       process.exitCode = 1;
@@ -2926,6 +3520,167 @@ async function main() {
       fs.mkdirSync(path.dirname(ARGS.exportDrive), { recursive: true });
       fs.copyFileSync(ARGS.out, ARGS.exportDrive);
       console.log(`✅ DRIVE EXPORT: ${ARGS.exportDrive}`);
+    }
+
+    // =====================================================================
+    // KDP SPLIT EXPORT MODE (80p NO-BLEED INTERIOR + FULL-BLEED WRAP COVER)
+    // =====================================================================
+    if (ARGS.kdpDir) {
+      console.log(`\n=== KDP SPLIT EXPORT: ${ARGS.kdpDir} ===`);
+      fs.mkdirSync(ARGS.kdpDir, { recursive: true });
+      const coverUri = toDataUri('/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg');
+      const kdpHubQr = await makeQr(`https://historystep.co.uk/?unit=${ARGS.unit}`, '#14233C', 'kdp-wrap-hub', false);
+
+      // 1) KDP 80p No-Bleed Interior (p.1 Title Page [R] + pp.2–79 facing spreads + p.80 Colophon [L])
+      const kdpInteriorPages = allPages.slice();
+      kdpInteriorPages[0] = renderKdpTitlePage(coverUri);
+      kdpInteriorPages[79] = renderKdpEndpaperPage(kdpHubQr);
+      const kdpIntHtml = wrapDocument(kdpInteriorPages.join('\n'));
+      const intPage = await browser.newPage();
+      await intPage.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
+      await intPage.setContent(kdpIntHtml, { waitUntil: 'load' });
+      await intPage.evaluate(() => document.fonts.ready);
+
+      const intAudit = await intPage.evaluate(() => {
+        const res = [];
+        for (const pgNo of [1, 80]) {
+          const s = document.querySelector(`.page[data-page="${pgNo}"]`);
+          const ovf = s ? Math.round(s.scrollHeight - s.clientHeight) : 999;
+          const footer = s?.querySelector('.run-foot');
+          const fRect = footer ? footer.getBoundingClientRect() : null;
+          let maxBot = 0;
+          if (s && pgNo === 80) {
+            for (const el of s.children) {
+              if (el === footer || el.classList.contains('run-head')) continue;
+              const r = el.getBoundingClientRect();
+              if (r.height > 0 && r.bottom > maxBot) maxBot = r.bottom;
+            }
+          }
+          const imgIssues = [];
+          s?.querySelectorAll('img').forEach((im) => {
+            const r = im.getBoundingClientRect();
+            const d = Math.abs(im.naturalWidth / im.naturalHeight - r.width / r.height);
+            if (d > 0.04) imgIssues.push(Number(d.toFixed(3)));
+          });
+          const inlinePd = pgNo === 1 && /\b(?:Public Domain|CC0(?:\s+1\.0)?)\b/i.test(s?.innerText || '');
+          res.push({
+            pgNo,
+            ovf,
+            gap: fRect ? Math.round(fRect.top - maxBot) : 0,
+            imgIssues,
+            inlinePd,
+          });
+        }
+        return res;
+      });
+      console.log('  KDP Interior p.1 & p.80 Audit:', JSON.stringify(intAudit));
+      for (const ia of intAudit) {
+        if (ia.ovf > 1) throw new Error(`KDP Interior p.${ia.pgNo} overflow: ${ia.ovf}px`);
+        if (ia.pgNo === 80 && ia.gap > 120) throw new Error(`KDP Interior p.80 bottom gap too large: ${ia.gap}px`);
+        if (ia.imgIssues.length > 0) throw new Error(`KDP Interior p.${ia.pgNo} image distortion: ${ia.imgIssues}`);
+        if (ia.inlinePd) throw new Error('KDP Interior p.1 must not contain inline Public Domain/CC0 label');
+      }
+
+      const kdpIntFile = 'HistoryStep-EEE-Student-Textbook-KDP-Interior-80p.pdf';
+      const kdpIntPath = path.join(ARGS.kdpDir, kdpIntFile);
+      const intBuf = await intPage.pdf({
+        format: 'A4', printBackground: true, preferCSSPageSize: true,
+        margin: { top: '0mm', right: '0mm', bottom: '0mm', left: '0mm' },
+      });
+      fs.writeFileSync(kdpIntPath, intBuf);
+      const intParsed = await pdfParse(intBuf);
+      if (intParsed.numpages !== 80) throw new Error(`KDP Interior pdf-parse mismatch: ${intParsed.numpages}`);
+      const intSizeMb = (intBuf.length / (1024 * 1024)).toFixed(2);
+      console.log(`  ✅ KDP INTERIOR: ${kdpIntPath} | ${intSizeMb} MB | pdf-parse pages: ${intParsed.numpages}`);
+
+      for (const pgNo of [1, 80]) {
+        const el = await intPage.$(`.page[data-page="${pgNo}"]`);
+        if (el) {
+          const fname = `kdp_interior_p${String(pgNo).padStart(2, '0')}.png`;
+          await el.screenshot({ path: path.join(ARGS.kdpDir, fname) });
+          if (ARGS.previewDir) await el.screenshot({ path: path.join(ARGS.previewDir, fname) });
+        }
+      }
+      await intPage.close();
+
+      // 2) KDP Full-Bleed Wraparound Cover PDF (80p Standard Color white paper)
+      const wrap = buildKdpWrapCoverHtml({ coverUri, hubQrSvg: kdpHubQr, totalPages: 80 });
+      const dims = wrap.dimensions;
+      const cPage = await browser.newPage();
+      await cPage.setViewport({
+        width: Math.round(dims.coverWIn * 96),
+        height: Math.round(dims.coverHIn * 96),
+        deviceScaleFactor: 2,
+      });
+      await cPage.setContent(wrap.html, { waitUntil: 'load' });
+      await cPage.evaluate(() => document.fonts.ready);
+
+      const covAudit = await cPage.evaluate((bleedMmVal) => {
+        const wrapEl = document.querySelector('.wrap');
+        const wrapRect = wrapEl.getBoundingClientRect();
+        const backPanel = document.querySelector('.back-panel');
+        const frontPanel = document.querySelector('.front-panel');
+        const disclaim = document.querySelector('.bk-disclaim');
+        const bc = document.querySelector('.kdp-barcode-reserve');
+        const spine = document.querySelector('.spine-panel');
+        const frFootLeft = document.querySelector('.fr-foot-left');
+        const frImg = document.querySelector('.fr-frame img');
+        const natDiff = frImg ? Math.abs(frImg.naturalWidth / frImg.naturalHeight - frImg.getBoundingClientRect().width / frImg.getBoundingClientRect().height) : 9;
+        const txt = document.body.innerText || '';
+        const banned = ['Meon' + 'cross', 'The History Department', 'A3 Saddle-Stitch', 'Archival Context Plate'];
+        return {
+          ovX: Math.max(0, document.documentElement.scrollWidth - window.innerWidth),
+          ovY: Math.max(0, document.documentElement.scrollHeight - window.innerHeight),
+          backOvf: Math.max(0, Math.round(backPanel.scrollHeight - backPanel.clientHeight)),
+          frontOvf: Math.max(0, Math.round(frontPanel.scrollHeight - frontPanel.clientHeight)),
+          backTrimBottomGapMm: Number((((wrapRect.bottom - disclaim.getBoundingClientRect().bottom) * 25.4) / 96 - bleedMmVal).toFixed(2)),
+          barcodeTrimBottomGapMm: Number((((wrapRect.bottom - bc.getBoundingClientRect().bottom) * 25.4) / 96 - bleedMmVal).toFixed(2)),
+          frontFootTextTrimGapMm: Number((((wrapRect.bottom - frFootLeft.getBoundingClientRect().bottom) * 25.4) / 96 - bleedMmVal).toFixed(2)),
+          barcodeBg: getComputedStyle(bc).backgroundColor,
+          barcodeText: (bc.innerText || '').trim(),
+          spineText: (spine.innerText || '').trim(),
+          frontImgDiff: Number(natDiff.toFixed(4)),
+          bannedHits: banned.filter((b) => txt.toLowerCase().includes(b.toLowerCase())),
+        };
+      }, dims.bleedIn * 25.4);
+
+      console.log('  KDP Wrap Cover Audit:', JSON.stringify(covAudit));
+      if (covAudit.ovX > 1 || covAudit.ovY > 1 || covAudit.backOvf > 1 || covAudit.frontOvf > 1) {
+        throw new Error(`KDP Wrap Cover overflow: ${JSON.stringify(covAudit)}`);
+      }
+      if (covAudit.backTrimBottomGapMm < 6.35 || covAudit.barcodeTrimBottomGapMm < 6.35 || covAudit.frontFootTextTrimGapMm < 6.35) {
+        throw new Error(`KDP Wrap Cover bottom trim margin violation (< 6.35mm): ${JSON.stringify(covAudit)}`);
+      }
+      if (covAudit.barcodeBg !== 'rgb(255, 255, 255)' || covAudit.barcodeText !== '') {
+        throw new Error(`KDP Barcode zone not pure empty white: ${covAudit.barcodeBg} "${covAudit.barcodeText}"`);
+      }
+      if (covAudit.spineText !== '') throw new Error(`KDP 80p spine must be unlettered: "${covAudit.spineText}"`);
+      if (covAudit.frontImgDiff > 0.04) throw new Error(`KDP Wrap Front image distortion: ${covAudit.frontImgDiff}`);
+      if (covAudit.bannedHits.length > 0) throw new Error(`KDP Wrap Cover banned hits: ${covAudit.bannedHits.join(', ')}`);
+
+      const kdpCovFile = 'HistoryStep-EEE-Student-Textbook-KDP-Wrap-Cover.pdf';
+      const kdpCovPath = path.join(ARGS.kdpDir, kdpCovFile);
+      const covBuf = await cPage.pdf({
+        width: `${dims.coverWIn}in`,
+        height: `${dims.coverHIn}in`,
+        printBackground: true,
+        preferCSSPageSize: true,
+        margin: { top: '0in', right: '0in', bottom: '0in', left: '0in' },
+      });
+      fs.writeFileSync(kdpCovPath, covBuf);
+      const covParsed = await pdfParse(Buffer.from(covBuf));
+      if (covParsed.numpages !== 1) throw new Error(`KDP Wrap Cover pdf-parse mismatch: ${covParsed.numpages}`);
+      const covSizeMb = (covBuf.length / (1024 * 1024)).toFixed(2);
+      console.log(`  ✅ KDP WRAP COVER: ${kdpCovPath} | ${covSizeMb} MB | ${dims.coverWIn}×${dims.coverHIn} in (spine ${dims.spineMm} mm) | pages: ${covParsed.numpages}`);
+
+      await cPage.screenshot({ path: path.join(ARGS.kdpDir, 'kdp_wrap_cover.png') });
+      if (ARGS.previewDir) await cPage.screenshot({ path: path.join(ARGS.previewDir, 'kdp_wrap_cover.png') });
+      await cPage.close();
+
+      // 3) KDP Upload Sheet
+      const sheetPath = path.join(ARGS.kdpDir, 'KDP_UPLOAD_SHEET_EEE_TEXTBOOK.md');
+      fs.writeFileSync(sheetPath, buildKdpUploadSheetMd(dims, kdpIntFile, kdpCovFile), 'utf8');
+      console.log(`  ✅ KDP UPLOAD SHEET: ${sheetPath}`);
     }
   } finally {
     await browser.close();

@@ -1,6 +1,6 @@
 ---
 name: Student Textbook Engine
-description: Canonical "True Book" Oxford/Hodder unboxed editorial colour GCSE Student Textbook standard (80-page reference architecture), reusable engine + ~15% per-unit config schema, trade-publisher cover layout, three-layer colour grammar, uniform Q1–Q5 & Source Q1/Q2 labeling, zero-write-in-lines law, plain-GCSE model parity, and 15 hard automated Chromium QA gates. Activate whenever authoring, upgrading, or rolling out any HistoryStep Colour Student Textbook.
+description: Canonical "True Book" Oxford/Hodder unboxed editorial colour GCSE Student Textbook standard (80-page reference architecture), reusable engine + ~15% per-unit config schema, Amazon-thumbnail 3-pillar USP cover, verified query-string multi-QR ecosystem, three-layer colour grammar, uniform Q1–Q5 & Source Q1/Q2 labeling, zero-write-in-lines law, plain-GCSE model parity, `--kdp-dir` split export (80p No-Bleed interior + full-bleed wrap cover), and 16 hard automated Chromium QA gates. Activate whenever authoring, upgrading, or rolling out any HistoryStep Colour Student Textbook.
 ---
 
 # HistoryStep "True Book" Colour Student Textbook Engine
@@ -25,11 +25,12 @@ description: Canonical "True Book" Oxford/Hodder unboxed editorial colour GCSE S
 ---
 
 ## 2. Trade-Publisher Cover & Unboxed Asymmetric Book Grid
-1. **Front Cover (`p. 1`) — Zero Full Sentences, Strong Digital Hub Callout:**
-   - Top Masthead: `HISTORYSTEP` (left) + `For <Board> GCSE (9–1)` pill (right).
-   - Commanding Title Block: Series eyebrow (`GCSE History · <Paper Type> · <Code>`), large `Cinzel 48px` title, bold gold `Cinzel 34px` years, and a short `72px` gold accent rule — **NO marketing paragraph, NO bullet tagline bar, NO museum caption on Page 1** (artwork credit sits on Imprint `p. 2`, Provenance `p. 78`, and Back Cover `p. 80`).
+1. **Front Cover (`p. 1`) — Zero Full Sentences, High-Impact Amazon-Thumbnail USP:**
+   - Top Masthead: `HISTORYSTEP` (left) + `For <Board> GCSE (9–1) · 2025/26+ Exams` pill (right).
+   - Commanding Title Block: Nominative eyebrow (`Independent GCSE History Textbook · Paper 2B (<Code>)`, TMA 1994 s.11(2)(c)), large `Cinzel 48px` title, and bold gold `Cinzel 34px` years — **NO marketing paragraph, NO bullet tagline bar, NO museum caption on Page 1**, and **NO stickers overlaid onto the painting**.
+   - **3-Pillar USP Strip** (between years and hero plate, legible even at 1.5" mobile Amazon thumbnail scale): `FREE STUDIO AUDIO` · `QUIZZES & EXTRA SOURCES` · `FULL ANSWERS INCLUDED`.
    - Hero Artwork: Edge-to-edge inside a clean `2px` gold frame at exact **natural aspect ratio (`width: 100%; height: auto;`)** — **zero dark pillarbox bars**.
-   - Bottom Value Strip (Oxford/CGP pattern): Accent footer with `STUDENT TEXTBOOK · WITH COMPLETE ANSWERS` + `Includes Free Studio Audio, Quizzes & Extra Sources Online` (left) and bold gold **`HISTORYSTEP.CO.UK`** badge (right).
+   - Bottom Value Strip: Accent footer with `STUDENT TEXTBOOK · WITH COMPLETE ANSWERS` + chapter/atlas/workshop count (left) and bold cream-gold **`HISTORYSTEP.CO.UK`** badge (right).
 2. **Mirrored Book Margins & Asymmetric 2-Column Reading Grid:**
    - A4 Portrait (`794×1123px`), `@page { margin: 0 }`.
    - Mirrored binding gutters: Verso (`30px 54px 24px 42px`), Recto (`30px 42px 24px 54px`) → `698px` content width.
@@ -71,10 +72,26 @@ Every chapter spans **4 facing pages** (exact 80-page edition = `7p` Front Matte
 
 ---
 
-## 6. 100% Commercial Clearance & 15 Hard Automated QA Gates
+## 6. Verified Query-String Multi-QR Ecosystem & `--kdp-dir` Split Export
+1. **Zero Hash URLs (`#unit=` Banned):** `src/main.js` parses `window.location.search`, NOT `window.location.hash`. Every QR code across the book MUST use verified query-string deep links (enforced by **Gate 16** — `32` QRs per 80p edition, `0` hash/invalid URLs):
+   - **Imprint (`p. 2`) & Digital Hub (`p. 79`):** `https://historystep.co.uk/?unit=<unit>`
+   - **3 Key Topic Dividers (`pp. 8, 26, 44`):** `https://historystep.co.uk/?unit=<unit>&view=cinema` (paired with a 1-line `Spec Coverage:` strip from `specData.sections`)
+   - **12 Chapter Page 1 Openers (`pp. 10, 14, ...`):** `https://historystep.co.uk/?unit=<unit>&lesson=<lesson.id>`
+   - **12 Chapter Page 4 Exam Workshops (`pp. 13, 17, ...`):** `https://historystep.co.uk/?unit=<unit>&lesson=<lesson.id>&eq=<targetEqNum>` (compact inline `44px` QR beside `Examiner Note`)
+   - **Synoptic Matrix (`p. 70`):** `https://historystep.co.uk/?view=mindmap&unit=<unit>`
+   - **Synoptic Exam Bank (`p. 71`):** `https://historystep.co.uk/?view=mock-exams&unit=<unit>`
+   - **Whole-Department Strip (`p. 79`):** `https://historystep.co.uk/schools`
+2. **Digital Hub (`p. 79`) Live-Feature Honesty:** Showcase ONLY live interactive features verified present in `public/data/` for that unit (e.g. for `eee`: Studio Audio, 60s Cinema Quick Stories, Guided Source Tours, 5-Ring Mind Maps, Retrieval Arcade, Grade 8–9 Essays & Mocks — never advertise `Step Into` or `Escape Rooms` unless `<unit>.json` exists) + Ecosystem cross-sell (`1-Min Blurt Revision Book`, `Pupil Workbooks`, `/schools`).
+3. **Amazon KDP Split Export (`--kdp-dir=<dir>`):**
+   - **No-Bleed 80-Page Interior PDF:** Replace `p. 1` (Front Cover) with a clean No-Bleed **Title Page (Recto)** and `p. 80` (Back Cover) with a clean No-Bleed **Quick Reference & Colophon (Verso)**, keeping `pp. 2–79` verbatim so **every double-page spread stays on facing L–R pages** (`pdf-parse === 80`, write PDF buffers directly before `pdf-parse` to avoid Drive stream races).
+   - **Full-Bleed Wraparound Cover PDF:** KDP Standard Color white-paper thickness `0.002252 in/page` (`80p → 0.18016 in / 4.576 mm` spine, `16.9702 × 11.94 in` total with `0.125 in / 3.175 mm` bleed), **unlettered thin spine** for `<= 90p` (0% drift rejection risk), pure empty `#FFFFFF` `56 × 34 mm` barcode reserve (`>= 6.35 mm` from bottom trim & spine fold), `>= 6.35 mm` bottom trim clearance on all footer/disclaimer copy, and `KDP_UPLOAD_SHEET_<UNIT>.md`.
+
+---
+
+## 7. 100% Commercial Clearance & 16 Hard Automated QA Gates
 - **Strict Commercial Rights:** Public Domain, CC0 1.0, US Gov PD, or HistoryStep Hub IP only — **zero `CC BY-SA`, `NC`, `ND`, or AI images**. Centralize legal notices on Imprint (`p. 2`), Provenance Register (`p. 78`, including all engraved Real-DEM Atlas plates), and Back Cover (`p. 80`) — zero inline `Public Domain`/`CC0` tags on chapter pages.
 - **Per-Page Dynamic Density Balancer:** Measures every page independently in headless Chromium across density tiers (`d-lush`, `d-airy`, `d-roomy`, `d-soft`, `d-mid`, `d-plush`, `d-norm`, `d-tight`, `d-compact`, `d-micro`) without ever dropping below typography floors.
-- **All 15 Automated Gates MUST Pass Before Emitting Final PDF:**
+- **All 16 Automated Gates MUST Pass Before Emitting Final PDF:**
   1. Copyright Gate (all assets cleared)
   2. Exact Page Count Gate (`80` HTML pages + `pdf-parse` verification)
   3. Zero Overflow Gate (`0px` overflow across all pages)
@@ -90,4 +107,5 @@ Every chapter spans **4 facing pages** (exact 80-page edition = `7p` Front Matte
   13. Margin / Caption Font Floor Gate (`>= 11.2px`, Key Terms `>= 10.8px`)
   14. Uniform `Q1–Q5` Labeling Gate (zero `Stage X Check:` / `Check X:`)
   15. Plain-GCSE Non-Voiced Jargon Gate
+  16. Verified Live QR Deep-Link Gate (`32` QRs, `0` `#` hash or non-`https://historystep.co.uk/` URLs)
 - **Post-Render Visual Verification:** Always inspect rendered PNGs (`p01`, `p02`, sample landscape & portrait chapters, Exam Workshops, Synoptic Matrix, Answer Key, Provenance, Digital Hub, Back Cover) via `read_file`, run `npm run audit:textbook-pure` + `node scripts/verify_sanitization.cjs`, and export a copy to `G:\My Drive\HistoryStep Exports\`.
