@@ -750,6 +750,49 @@ function ensureTourStyles() {
       background: transparent;
       filter: drop-shadow(0 18px 36px rgba(0, 0, 0, 0.65));
     }
+    .hrh-tour-dialog.is-overture .hrh-tour-img-layer.is-mobile-contain {
+      object-fit: contain;
+      object-position: 50% 50% !important;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      padding: 0;
+      box-sizing: border-box;
+      background: transparent;
+    }
+    .hrh-tour-dialog.is-overture.is-visual-only .hrh-tour-img-layer.is-mobile-contain {
+      padding: max(56px, env(safe-area-inset-top, 0px)) 0 max(68px, env(safe-area-inset-bottom, 0px));
+    }
+    .hrh-tour-visual-hud {
+      display: none;
+    }
+    .hrh-tour-credit-toggle {
+      display: none;
+      align-items: center;
+      gap: 5px;
+      background: rgba(148, 163, 184, 0.14);
+      color: #cbd5e1;
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      border-radius: 8px;
+      padding: 6px 9px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      margin-left: auto;
+      transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+    .hrh-tour-credit-toggle:hover,
+    .hrh-tour-controls.is-credits-open .hrh-tour-credit-toggle {
+      background: rgba(251, 191, 36, 0.18);
+      border-color: rgba(251, 191, 36, 0.45);
+      color: #fde68a;
+    }
+    .hrh-tour-dialog.is-solemn .hrh-tour-controls.is-credits-open .hrh-tour-credit-toggle {
+      background: rgba(148, 163, 184, 0.26);
+      border-color: rgba(226, 232, 240, 0.5);
+      color: #f8fafc;
+    }
     .hrh-tour-img-layer.is-active {
       opacity: 1;
       z-index: 2;
@@ -1732,7 +1775,128 @@ function ensureTourStyles() {
       }
     }
     @media (max-width: 640px) {
-      .hrh-tour-title { font-size: 0.9rem; }
+      .hrh-tour-header {
+        padding: max(8px, env(safe-area-inset-top, 0px)) 10px 8px;
+        gap: 6px;
+      }
+      .hrh-tour-dialog.is-visual-only .hrh-tour-header {
+        padding: max(10px, env(safe-area-inset-top, 0px)) 10px 16px;
+      }
+      .hrh-tour-header-actions {
+        gap: 5px;
+      }
+      .hrh-tour-dialog.is-visual-only .hrh-tour-btn.hrh-tour-header-play {
+        display: none;
+      }
+      .hrh-tour-title {
+        font-size: 0.86rem;
+        line-height: 1.2;
+        white-space: normal;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+      .hrh-tour-eyebrow {
+        font-size: 0.62rem;
+        margin-bottom: 1px;
+      }
+      .hrh-tour-icon-btn,
+      .hrh-tour-close {
+        width: 34px;
+        height: 34px;
+        font-size: 0.9rem;
+      }
+      .hrh-tour-close {
+        font-size: 1.15rem;
+      }
+      .hrh-tour-music-btn,
+      .hrh-tour-question-btn {
+        min-width: 34px;
+        min-height: 34px;
+        padding: 6px 8px;
+        justify-content: center;
+      }
+      .hrh-tour-mode-switch {
+        padding: 2px;
+        gap: 2px;
+      }
+      .hrh-tour-mode-btn {
+        min-width: 32px;
+        min-height: 30px;
+        padding: 5px 8px;
+        justify-content: center;
+      }
+      .hrh-tour-stage {
+        min-height: min(38dvh, 250px);
+      }
+      .hrh-overture-title-card {
+        padding: 14px 16px;
+      }
+      .hrh-overture-title-main {
+        font-size: clamp(1.32rem, 6vw, 1.85rem);
+        line-height: 1.16;
+      }
+      .hrh-overture-title-card.is-closing .hrh-overture-title-main {
+        font-size: clamp(1.18rem, 5.2vw, 1.6rem);
+      }
+      .hrh-overture-title-sub {
+        font-size: clamp(0.84rem, 3.5vw, 1rem);
+        line-height: 1.36;
+        margin-top: 8px;
+      }
+      .hrh-overture-title-tagline {
+        font-size: 0.68rem;
+        letter-spacing: 0.12em;
+        margin-top: 10px;
+      }
+      .hrh-tour-dialog.is-visual-only .hrh-tour-visual-hud {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 20;
+        padding: 22px 12px max(12px, env(safe-area-inset-bottom, 0px));
+        background: linear-gradient(0deg, rgba(2, 6, 23, 0.9) 0%, rgba(2, 6, 23, 0.56) 65%, rgba(2, 6, 23, 0) 100%);
+        transition: opacity 0.3s ease;
+        box-sizing: border-box;
+      }
+      .hrh-tour-dialog.is-visual-only.is-chrome-idle .hrh-tour-visual-hud {
+        opacity: 0;
+        pointer-events: none;
+      }
+      .hrh-tour-dialog.is-visual-only.is-watch-hold-open .hrh-tour-visual-hud {
+        display: none;
+      }
+      .hrh-tour-visual-hud-play {
+        background: #2563eb;
+        color: #ffffff;
+        border: none;
+        border-radius: 999px;
+        width: 38px;
+        height: 38px;
+        flex-shrink: 0;
+        font-size: 0.9rem;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 12px rgba(37, 99, 235, 0.45);
+      }
+      .hrh-tour-hud-progress {
+        flex: 1 1 auto;
+        min-width: 0;
+        height: 22px;
+      }
+      .hrh-tour-hud-time {
+        min-width: 64px;
+        font-size: 0.74rem;
+        color: #e2e8f0;
+        flex-shrink: 0;
+      }
       .hrh-tour-watch-strip {
         padding: 7px 12px;
         gap: 6px;
@@ -1755,7 +1919,14 @@ function ensureTourStyles() {
       .hrh-tour-hold-tip { font-size: 0.76rem; line-height: 1.34; margin-bottom: 8px; }
       .hrh-tour-hold-actions { gap: 7px; }
       .hrh-tour-hold-actions .hrh-tour-btn { padding: 6px 11px; font-size: 0.78rem; }
-      .hrh-tour-subtitle-bar { font-size: 0.86rem; line-height: 1.32; padding: 8px 12px; height: 116px; min-height: 116px; max-height: 116px; }
+      .hrh-tour-subtitle-bar {
+        font-size: 0.88rem;
+        line-height: 1.36;
+        padding: 8px 14px;
+        height: auto;
+        min-height: 74px;
+        max-height: 22dvh;
+      }
       .hrh-tour-music-btn span { display: none; }
       .hrh-overture-dilemma-overlay { padding: 10px 12px; }
       .hrh-overture-dilemma-card { padding: 14px 14px; border-radius: 12px; }
@@ -1766,14 +1937,139 @@ function ensureTourStyles() {
       .hrh-overture-enquiries-grid { gap: 5px; margin-bottom: 12px; }
       .hrh-overture-enquiry-pill { font-size: 0.68rem; padding: 4px 8px; }
       .hrh-overture-start-btn { padding: 8px 14px; font-size: 0.82rem; }
-      .hrh-tour-controls { padding: 8px 12px 10px; gap: 7px; }
+      .hrh-tour-controls {
+        padding: 8px 12px max(10px, env(safe-area-inset-bottom, 0px));
+        gap: 7px;
+      }
+      .hrh-tour-chapters {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        scroll-snap-type: x proximity;
+        scrollbar-width: none;
+        gap: 6px;
+        padding: 2px 16px 2px 2px;
+        mask-image: linear-gradient(90deg, #000 0%, #000 90%, transparent 100%);
+        -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 90%, transparent 100%);
+      }
+      .hrh-tour-chapters::-webkit-scrollbar {
+        display: none;
+      }
+      .hrh-tour-chapter-btn {
+        flex: 0 0 auto;
+        white-space: nowrap;
+        scroll-snap-align: center;
+        padding: 6px 12px;
+        font-size: 0.78rem;
+        min-height: 32px;
+      }
       .hrh-tour-cameo-endbar { bottom: 12px; }
       .hrh-tour-cameo-endpill { border-radius: 20px; padding: 7px 10px; gap: 8px; }
       .hrh-tour-cameo-return { padding: 7px 13px; font-size: 0.82rem; }
       .hrh-tour-cameo-endpill .hrh-tour-btn-secondary { padding: 7px 12px; font-size: 0.8rem; }
-      .hrh-tour-transport { flex-wrap: wrap; gap: 8px; }
-      .hrh-tour-progress { order: 10; flex: 1 1 100%; }
-      .hrh-tour-credit { font-size: 0.68rem; }
+      .hrh-tour-transport {
+        flex-wrap: wrap;
+        gap: 6px 8px;
+      }
+      .hrh-tour-transport .hrh-tour-progress {
+        order: -1;
+        flex: 1 1 100%;
+        height: 20px;
+      }
+      .hrh-tour-transport .hrh-tour-btn {
+        min-height: 36px;
+        padding: 6px 12px;
+        font-size: 0.82rem;
+      }
+      .hrh-tour-time {
+        min-width: auto;
+        text-align: left;
+        font-size: 0.76rem;
+      }
+      .hrh-tour-credit-toggle {
+        display: inline-flex;
+        min-height: 34px;
+      }
+      .hrh-tour-credit {
+        display: none;
+        font-size: 0.7rem;
+        line-height: 1.45;
+        text-align: left;
+        max-height: 22dvh;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+      }
+      .hrh-tour-controls.is-credits-open .hrh-tour-credit {
+        display: block;
+      }
+    }
+    @media (max-width: 480px) {
+      .hrh-tour-eyebrow {
+        display: none;
+      }
+      .hrh-tour-transport [data-tour-pause-predict] span {
+        display: none;
+      }
+    }
+    @media (max-height: 500px) and (min-width: 641px) {
+      .hrh-tour-header {
+        padding: 6px 14px;
+      }
+      .hrh-tour-eyebrow {
+        display: none;
+      }
+      .hrh-tour-title {
+        font-size: 0.9rem;
+      }
+      .hrh-tour-stage {
+        min-height: 140px;
+      }
+      .hrh-tour-subtitle-bar {
+        height: auto;
+        min-height: 44px;
+        max-height: 62px;
+        padding: 4px 16px;
+        font-size: 0.84rem;
+        line-height: 1.3;
+      }
+      .hrh-tour-controls {
+        padding: 6px 14px 8px;
+        gap: 6px;
+      }
+      .hrh-tour-chapters {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scrollbar-width: none;
+        padding: 1px 14px 1px 2px;
+        mask-image: linear-gradient(90deg, #000 0%, #000 92%, transparent 100%);
+        -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 92%, transparent 100%);
+      }
+      .hrh-tour-chapters::-webkit-scrollbar {
+        display: none;
+      }
+      .hrh-tour-chapter-btn {
+        flex: 0 0 auto;
+        white-space: nowrap;
+        padding: 4px 10px;
+        font-size: 0.74rem;
+      }
+      .hrh-tour-credit-toggle {
+        display: inline-flex;
+      }
+      .hrh-tour-credit {
+        display: none;
+        font-size: 0.68rem;
+        max-height: 18dvh;
+        overflow-y: auto;
+        text-align: left;
+      }
+      .hrh-tour-controls.is-credits-open .hrh-tour-credit {
+        display: block;
+      }
     }
     @media (prefers-reduced-motion: reduce) {
       .hrh-tour-hold-overlay,
@@ -2194,6 +2490,13 @@ export function openSourceTour(tourId) {
         ${dilemmaHtml}
         ${watchHoldHtml}
         ${cameoEndBarHtml}
+        <div class="hrh-tour-visual-hud" data-tour-visual-hud>
+          <button type="button" class="hrh-tour-visual-hud-play" data-tour-hud-play aria-label="Play or pause">
+            <i class="fa-solid fa-play"></i>
+          </button>
+          <input type="range" class="hrh-tour-progress hrh-tour-hud-progress" data-tour-hud-progress min="0" max="${tour.durationSec}" step="0.1" value="0" aria-label="Tour playback progress" />
+          <div class="hrh-tour-time hrh-tour-hud-time" data-tour-hud-time>0:00 / ${fmtTime(tour.durationSec)}</div>
+        </div>
       </div>
       <div class="hrh-tour-subtitle-bar is-idle" aria-live="polite">${isOverture ? (solemn ? 'Press Play or Space to begin the Archival Context&hellip;' : 'Press Play or Space to launch the Unit Trailer&hellip;') : isCameoTour ? (solemn ? 'Press Play or Space to begin the Archival Context&hellip;' : 'Press Play or Space to begin the Closer Look Audio&hellip;') : 'Press Play or Space to begin the Guided Source Tour&hellip;'}</div>
       <div class="hrh-tour-controls">
@@ -2209,7 +2512,7 @@ export function openSourceTour(tourId) {
           <button type="button" class="hrh-tour-btn" data-tour-play ${viewMode === 'full' ? 'autofocus' : ''} title="Play / Pause (Space)">
             <i class="fa-solid fa-play"></i><span>Play</span>
           </button>
-          <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-tour-replay title="Restart from beginning">
+          <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-tour-replay aria-label="Restart from beginning" title="Restart from beginning">
             <i class="fa-solid fa-redo"></i>
           </button>
           ${
@@ -2221,6 +2524,13 @@ export function openSourceTour(tourId) {
           }
           <input type="range" class="hrh-tour-progress" min="0" max="${tour.durationSec}" step="0.1" value="0" aria-label="Tour playback progress" />
           <div class="hrh-tour-time">0:00 / ${fmtTime(tour.durationSec)}</div>
+          ${
+            tour.credit
+              ? `<button type="button" class="hrh-tour-credit-toggle" data-tour-credit-toggle aria-expanded="false" title="Show archival credits and licences">
+                  <i class="fa-solid fa-circle-info" aria-hidden="true"></i><span>Credits</span>
+                </button>`
+              : ''
+          }
         </div>
         <div class="hrh-tour-credit">${tour.credit}<span class="hrh-tour-credit-keys"> • Keys: Space (Play/Pause), ←/→ (Chapters), V (Visual Only / Words)${watchPrompt ? ', Q (Question)' : ''}, F (Fullscreen), Esc (Close)</span></div>
       </div>
@@ -2269,10 +2579,43 @@ export function openSourceTour(tourId) {
   const pausePredictBtn = modal.querySelector('[data-tour-pause-predict]');
   const fullscreenBtn = modal.querySelector('[data-tour-fullscreen]');
   const modeBtns = Array.from(modal.querySelectorAll('[data-tour-mode]'));
-  const progressEl = modal.querySelector('.hrh-tour-progress');
-  const timeEl = modal.querySelector('.hrh-tour-time');
+  const controlsEl = modal.querySelector('.hrh-tour-controls');
+  const chaptersEl = modal.querySelector('.hrh-tour-chapters');
+  const creditToggleBtn = modal.querySelector('[data-tour-credit-toggle]');
+  const visualHudEl = modal.querySelector('[data-tour-visual-hud]');
+  const hudPlayBtn = modal.querySelector('[data-tour-hud-play]');
+  const hudProgressEl = modal.querySelector('[data-tour-hud-progress]');
+  const hudTimeEl = modal.querySelector('[data-tour-hud-time]');
+  const progressEl = modal.querySelector('.hrh-tour-transport .hrh-tour-progress');
+  const timeEl = modal.querySelector('.hrh-tour-transport .hrh-tour-time');
   const closeBtn = modal.querySelector('.hrh-tour-close');
   const chapterBtns = Array.from(modal.querySelectorAll('.hrh-tour-chapter-btn'));
+
+  const scrollActiveChapterIntoView = (idx) => {
+    if (!chaptersEl || !chapterBtns[idx]) return;
+    if (chaptersEl.scrollWidth <= chaptersEl.clientWidth + 4) return;
+    const btn = chapterBtns[idx];
+    const targetLeft = Math.max(
+      0,
+      btn.offsetLeft - (chaptersEl.clientWidth - btn.offsetWidth) / 2,
+    );
+    const prefersReduced =
+      typeof window.matchMedia === 'function' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    try {
+      chaptersEl.scrollTo({ left: targetLeft, behavior: prefersReduced ? 'auto' : 'smooth' });
+    } catch (_) {
+      chaptersEl.scrollLeft = targetLeft;
+    }
+  };
+
+  if (creditToggleBtn && controlsEl) {
+    creditToggleBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = controlsEl.classList.toggle('is-credits-open');
+      creditToggleBtn.setAttribute('aria-expanded', String(open));
+    });
+  }
 
   const audio = new Audio(audioUrl);
   audio.preload = 'auto';
@@ -2847,6 +3190,17 @@ export function openSourceTour(tourId) {
   document.addEventListener('fullscreenchange', updateFullscreenIcon);
   document.addEventListener('webkitfullscreenchange', updateFullscreenIcon);
 
+  if (visualHudEl) {
+    visualHudEl.addEventListener('click', (e) => e.stopPropagation());
+    visualHudEl.addEventListener('pointerenter', () => {
+      pointerInHeader = true;
+      wakeVisualChrome();
+    });
+    visualHudEl.addEventListener('pointerleave', () => {
+      pointerInHeader = false;
+      wakeVisualChrome();
+    });
+  }
   if (headerEl) {
     headerEl.addEventListener('pointerenter', () => {
       pointerInHeader = true;
@@ -2885,6 +3239,25 @@ export function openSourceTour(tourId) {
   const layerAnims = new WeakMap();
   const layerCams = new WeakMap();
 
+  const isPortraitMobileStage = () => {
+    const stageW = stageEl?.clientWidth || window.innerWidth || 0;
+    const stageH = stageEl?.clientHeight || window.innerHeight || 0;
+    if (!stageW || !stageH) return false;
+    return stageW <= 768 && stageW / stageH < 1.15;
+  };
+
+  const shouldUseMobilePortraitContain = (beat, targetImg) => {
+    if (!isOverture || !isPortraitMobileStage()) return false;
+    if (beat?.fit === 'contain' || beat?.fit === 'map') return false;
+    const stageW = stageEl?.clientWidth || window.innerWidth || 0;
+    const stageH = stageEl?.clientHeight || window.innerHeight || 0;
+    const stageAspect = stageW / Math.max(1, stageH);
+    const natW = targetImg?.naturalWidth || 0;
+    const natH = targetImg?.naturalHeight || 0;
+    const imgAspect = natW > 0 && natH > 0 ? natW / natH : 1.45;
+    return imgAspect > stageAspect * 1.15;
+  };
+
   const isWideMapImage = (beat, targetImg) => {
     if (!beat || (beat.fit !== 'contain' && beat.fit !== 'map')) return false;
     if (beat.fit === 'map') return true;
@@ -2898,26 +3271,31 @@ export function openSourceTour(tourId) {
     if (!imgEl || !isOverture) return;
     const isContain = beat?.fit === 'contain' || beat?.fit === 'map';
     const isWide = isContain && isWideMapImage(beat, imgEl);
+    const isMobileContain = !isContain && shouldUseMobilePortraitContain(beat, imgEl);
     imgEl.classList.toggle('is-contain', isContain);
     imgEl.classList.toggle('is-contain-framed', isContain && !isWide);
+    imgEl.classList.toggle('is-mobile-contain', isMobileContain);
   };
 
-  const getMaxSharpScale = (targetImg, { isContain = false, isWideMap = false } = {}) => {
+  const getMaxSharpScale = (targetImg, { isContain = false, isWideMap = false, isMobileContain = false } = {}) => {
     if (!isOverture) return 2.4;
     if (isWideMap) return 1.04;
     if (isContain) return 1.06;
+    if (isMobileContain) return 1.12;
     const natW = targetImg?.naturalWidth || 0;
     const stageW = stageEl?.clientWidth || window.innerWidth || 0;
-    if (natW <= 0 || stageW <= 0) return 1.38;
+    if (natW <= 0 || stageW <= 0) return isPortraitMobileStage() ? 1.2 : 1.38;
     // Cap effective linear upscale to <= 1.75x native pixels so low/medium-res photos stay crisp!
     const resBound = (natW * 1.75) / stageW;
-    return Math.max(1.06, Math.min(2.1, resBound));
+    const portraitCap = isPortraitMobileStage() ? 1.24 : 2.1;
+    return Math.max(1.06, Math.min(portraitCap, resBound));
   };
 
   const capScaleForImageResolution = (requestedScale, targetImg, beat) => {
     const isContain = beat?.fit === 'contain' || beat?.fit === 'map';
     const isWideMap = isContain && isWideMapImage(beat, targetImg);
-    const maxS = getMaxSharpScale(targetImg, { isContain, isWideMap });
+    const isMobileContain = !isContain && shouldUseMobilePortraitContain(beat, targetImg);
+    const maxS = getMaxSharpScale(targetImg, { isContain, isWideMap, isMobileContain });
     const minS = isContain ? 1.0 : 1.0;
     return Math.max(minS, Math.min(maxS, Number(requestedScale) || 1));
   };
@@ -2925,7 +3303,8 @@ export function openSourceTour(tourId) {
   const computeBeatStartEndScales = (beat, targetImg) => {
     const isContain = beat?.fit === 'contain' || beat?.fit === 'map';
     const isWideMap = isContain && isWideMapImage(beat, targetImg);
-    const maxS = getMaxSharpScale(targetImg, { isContain, isWideMap });
+    const isMobileContain = !isContain && shouldUseMobilePortraitContain(beat, targetImg);
+    const maxS = getMaxSharpScale(targetImg, { isContain, isWideMap, isMobileContain });
     const rawStart =
       typeof beat?.startScale === 'number'
         ? beat.startScale
@@ -2949,6 +3328,12 @@ export function openSourceTour(tourId) {
       return rawStart >= rawEnd
         ? { startScale: Math.min(1.035, Math.max(1.0, rawStart)), endScale: 1.0 }
         : { startScale: 1.0, endScale: Math.min(1.035, Math.max(1.0, rawEnd)) };
+    }
+    if (isMobileContain) {
+      // Portrait phone viewing a landscape plate: show the full artwork cleanly with gentle Ken Burns drift
+      return rawStart >= rawEnd
+        ? { startScale: beat?.isPullBack ? 1.08 : 1.11, endScale: 1.0 }
+        : { startScale: 1.0, endScale: 1.09 };
     }
     let startScale = capScaleForImageResolution(rawStart, targetImg, beat);
     let endScale = capScaleForImageResolution(rawEnd, targetImg, beat);
@@ -3215,7 +3600,7 @@ export function openSourceTour(tourId) {
 
   const computeBeatStartCam = (beat, targetImg) => {
     const { startScale } = computeBeatStartEndScales(beat, targetImg);
-    if (beat.fit === 'contain' || beat.fit === 'map') {
+    if (beat.fit === 'contain' || beat.fit === 'map' || shouldUseMobilePortraitContain(beat, targetImg)) {
       return { dx: 0, dy: 0, scale: startScale };
     }
     return computeCameraState({ ...beat, scale: startScale }, targetImg);
@@ -3223,7 +3608,7 @@ export function openSourceTour(tourId) {
 
   const computeBeatEndCam = (beat, targetImg) => {
     const { endScale } = computeBeatStartEndScales(beat, targetImg);
-    if (beat.fit === 'contain' || beat.fit === 'map') {
+    if (beat.fit === 'contain' || beat.fit === 'map' || shouldUseMobilePortraitContain(beat, targetImg)) {
       return { dx: 0, dy: 0, scale: endScale };
     }
     return computeCameraState({ ...beat, scale: endScale }, targetImg);
@@ -3513,6 +3898,7 @@ export function openSourceTour(tourId) {
       }, 190);
       renderBeatSubtitle(beat);
       chapterBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === idx));
+      scrollActiveChapterIntoView(idx);
       return;
     }
 
@@ -3537,6 +3923,7 @@ export function openSourceTour(tourId) {
     }
     renderBeatSubtitle(beat);
     chapterBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === idx));
+    scrollActiveChapterIntoView(idx);
   };
 
   const startWithEstablishingShot = (startZoomTimer = true) => {
@@ -3579,6 +3966,7 @@ export function openSourceTour(tourId) {
         : 'Press Play or Space to begin the Guided Source Tour…';
     }
     chapterBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === 0));
+    scrollActiveChapterIntoView(0);
     const initCam = isOverture
       ? computeBeatStartCam(beat0, activeImgEl)
       : { dx: 0, dy: 0, scale: 1 };
@@ -3589,6 +3977,8 @@ export function openSourceTour(tourId) {
       const launchDrift = () => {
         requestAnimationFrame(() => {
           if (isCleanedUp || currentBeatIdx !== 0 || activeImgEl !== targetImg) return;
+          applyContainClasses(targetImg, beat0);
+          glideCameraTo(computeBeatStartCam(beat0, targetImg), { instant: true, targetImg });
           syncOvertureTitleCards(audio.currentTime || 0);
           glideCameraTo(computeBeatEndCam(beat0, targetImg), {
             targetImg,
@@ -3635,7 +4025,18 @@ export function openSourceTour(tourId) {
       if (isSourceTour && dialogEl?.classList.contains('is-watch-hold-open')) {
         updateSourceDockOrientation();
       }
-      if (hasStartedPlayback && !audio.ended && currentBeatIdx >= 0 && !introHoldActive && !activeCamAnim && tour.beats[currentBeatIdx]) {
+      if (isOverture && currentBeatIdx >= 0 && tour.beats[currentBeatIdx] && activeImgEl) {
+        const activeBeat = tour.beats[currentBeatIdx];
+        const prevMobContain = activeImgEl.classList.contains('is-mobile-contain');
+        applyContainClasses(activeImgEl, activeBeat);
+        const nextMobContain = activeImgEl.classList.contains('is-mobile-contain');
+        if (prevMobContain !== nextMobContain || !activeCamAnim) {
+          glideCameraTo(computeBeatEndCam(activeBeat, activeImgEl), {
+            instant: true,
+            targetImg: activeImgEl,
+          });
+        }
+      } else if (hasStartedPlayback && !audio.ended && currentBeatIdx >= 0 && !introHoldActive && !activeCamAnim && tour.beats[currentBeatIdx]) {
         glideCameraTo(computeCameraState(tour.beats[currentBeatIdx], activeImgEl), {
           instant: true,
           targetImg: activeImgEl,
@@ -3676,6 +4077,12 @@ export function openSourceTour(tourId) {
       : '<i class="fa-solid fa-pause"></i><span>Pause</span>';
     if (playBtn) playBtn.innerHTML = html;
     if (headerPlayBtn) headerPlayBtn.innerHTML = html;
+    if (hudPlayBtn) {
+      hudPlayBtn.innerHTML = audio.paused
+        ? '<i class="fa-solid fa-play"></i>'
+        : '<i class="fa-solid fa-pause"></i>';
+      hudPlayBtn.setAttribute('aria-label', audio.paused ? 'Play' : 'Pause');
+    }
     wakeVisualChrome();
   };
 
@@ -3805,15 +4212,23 @@ export function openSourceTour(tourId) {
 
   audio.addEventListener('loadedmetadata', () => {
     if (audio.duration && Number.isFinite(audio.duration)) {
-      progressEl.max = String(audio.duration);
-      timeEl.textContent = `${fmtTime(audio.currentTime)} / ${fmtTime(audio.duration)}`;
+      const durStr = String(audio.duration);
+      const timeText = `${fmtTime(audio.currentTime)} / ${fmtTime(audio.duration)}`;
+      progressEl.max = durStr;
+      timeEl.textContent = timeText;
+      if (hudProgressEl) hudProgressEl.max = durStr;
+      if (hudTimeEl) hudTimeEl.textContent = timeText;
     }
   });
 
   audio.addEventListener('timeupdate', () => {
     const dur = Number.isFinite(audio.duration) ? audio.duration : tour.durationSec;
-    progressEl.value = String(audio.currentTime);
-    timeEl.textContent = `${fmtTime(audio.currentTime)} / ${fmtTime(dur)}`;
+    const curStr = String(audio.currentTime);
+    const timeText = `${fmtTime(audio.currentTime)} / ${fmtTime(dur)}`;
+    progressEl.value = curStr;
+    timeEl.textContent = timeText;
+    if (hudProgressEl) hudProgressEl.value = curStr;
+    if (hudTimeEl) hudTimeEl.textContent = timeText;
     syncBeatToTime(audio.currentTime);
     syncOvertureTitleCards(audio.currentTime);
   });
@@ -3889,9 +4304,15 @@ export function openSourceTour(tourId) {
       togglePlayPause();
     });
   }
+  if (hudPlayBtn) {
+    hudPlayBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      togglePlayPause();
+    });
+  }
   if (stageEl) {
     stageEl.addEventListener('click', (e) => {
-      if (e.target?.closest?.('.hrh-tour-cameo-endpill')) return;
+      if (e.target?.closest?.('.hrh-tour-cameo-endpill, .hrh-tour-visual-hud')) return;
       if (
         viewMode === 'visual' &&
         (!dilemmaEl || !dilemmaEl.classList.contains('is-visible')) &&
@@ -3912,15 +4333,17 @@ export function openSourceTour(tourId) {
     playBothStems();
   });
 
-  progressEl.addEventListener('input', () => {
+  const handleProgressInput = (srcInput) => {
     cancelEndDilemmaTimer();
     cancelWatchHoldTimer();
     cancelCameoEndTimer();
     holdDismissedToFullImage = false;
     setWatchHoldVisible(false);
     setCameoEndVisible(false);
-    const t = Number(progressEl.value);
+    const t = Number(srcInput.value);
     audio.currentTime = t;
+    if (progressEl && srcInput !== progressEl) progressEl.value = String(t);
+    if (hudProgressEl && srcInput !== hudProgressEl) hudProgressEl.value = String(t);
     if (scoreAudio) {
       scoreAudio.currentTime = Math.min(scoreAudio.duration || t, t);
     }
@@ -3928,7 +4351,13 @@ export function openSourceTour(tourId) {
     syncBeatToTime(t);
     seekActiveBeatAnimsToTime(t);
     syncOvertureTitleCards(t);
-  });
+    wakeVisualChrome();
+  };
+
+  progressEl.addEventListener('input', () => handleProgressInput(progressEl));
+  if (hudProgressEl) {
+    hudProgressEl.addEventListener('input', () => handleProgressInput(hudProgressEl));
+  }
 
   chapterBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
