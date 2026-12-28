@@ -11,6 +11,7 @@
  */
 
 import { resolvePdfUrl } from './assets.js';
+import { canAccessUnitPdfs } from '../data/unit_resources_catalog.js';
 import {
   KS2_STONE_AGE_WORKSHEETS_MAP,
   KS2_STONE_AGE_TEACHER_GUIDANCE,
@@ -981,6 +982,7 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
   }
 
   const currentSheet = activeWsMap[targetId] || activeWsMap.lesson_1;
+  const allowFullPdfs = canAccessUnitPdfs(cfg?.unitId || window.currentUnitId || '');
   const fullWorkbookUrl = cfg.fullWorkbookUrl;
   const fullWorkbookPdf = resolvePdfUrl(cfg.fullWorkbookPdf);
 
@@ -1024,10 +1026,14 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
             <i class="fa-solid fa-file-lines"></i>
             <span>This Lesson Worksheet</span>
           </button>
-          <button id="toggleMasterWorkbook" class="inactive-doc-toggle" style="background: transparent; color: #94a3b8; border: none; padding: 6px 14px; border-radius: 6px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: all 0.2s ease;">
+          ${
+            allowFullPdfs
+              ? `<button id="toggleMasterWorkbook" class="inactive-doc-toggle" style="background: transparent; color: #94a3b8; border: none; padding: 6px 14px; border-radius: 6px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: all 0.2s ease;">
             <i class="fa-solid fa-book-bookmark" style="color: #f59e0b;"></i>
             <span>Full ${cfg.workbookPagesLabel} Illustrated Workbook</span>
-          </button>
+          </button>`
+              : ''
+          }
         </div>
 
         <!-- Right: Actions & Close -->
@@ -1111,11 +1117,14 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
 
     singleBtn.style.background = '#2563eb';
     singleBtn.style.color = '#ffffff';
-    masterBtn.style.background = 'transparent';
-    masterBtn.style.color = '#94a3b8';
+    if (masterBtn) {
+      masterBtn.style.background = 'transparent';
+      masterBtn.style.color = '#94a3b8';
+    }
   };
 
   const setMasterView = () => {
+    if (!allowFullPdfs) return;
     isViewingMaster = true;
     iframe.src = fullWorkbookUrl;
     titleEl.textContent = `${cfg.workbookPagesLabel} Master Illustrated Workbook`;
@@ -1123,14 +1132,16 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
     downloadLink.href = fullWorkbookPdf;
     lessonSelect.style.display = 'none';
 
-    masterBtn.style.background = '#f59e0b';
-    masterBtn.style.color = '#0f172a';
+    if (masterBtn) {
+      masterBtn.style.background = '#f59e0b';
+      masterBtn.style.color = '#0f172a';
+    }
     singleBtn.style.background = 'transparent';
     singleBtn.style.color = '#94a3b8';
   };
 
   singleBtn.onclick = () => setSingleView(lessonSelect.value);
-  masterBtn.onclick = () => setMasterView();
+  if (masterBtn) masterBtn.onclick = () => setMasterView();
 
   lessonSelect.onchange = (e) => {
     setSingleView(e.target.value);

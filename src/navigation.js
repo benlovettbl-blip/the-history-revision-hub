@@ -20,6 +20,7 @@ import {
   renderMarkingView,
 } from './views.js'; // Trigger HMR
 import { isStaffModeActive, getUnitCatalogEntry } from './data/unit_resources_catalog.js';
+import { hasVerifiedStaffSession } from './engine/staff_auth.js';
 import { getUnitRelicCollection, isMuseumExcludedUnit } from './data/unit_relics.js';
 import { getStepIntoForUnit } from './data/step_into_catalog.js';
 import { getUnitCabinetProgress } from './engine/museum_archive.js';
@@ -2647,7 +2648,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       }, 950);
     }
   } else if (viewName === 'curriculum' || viewName === 'department-portal') {
-    if (!isStaffModeActive()) {
+    if (!hasVerifiedStaffSession()) {
       const unlocked =
         typeof window.promptStaffUnlock === 'function' ? window.promptStaffUnlock() : false;
       if (!unlocked) {

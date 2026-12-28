@@ -38,7 +38,7 @@ import {
   formatInteractiveTimestamps,
   renderBlockVideoMicroPillHTML,
 } from './video_utils.js';
-import { isStaffModeActive, UNIT_RESOURCES_CATALOG } from '../data/unit_resources_catalog.js';
+import { isStaffModeActive, canAccessUnitPdfs, UNIT_RESOURCES_CATALOG } from '../data/unit_resources_catalog.js';
 import { renderConsolidateStationHTML, initConsolidateStation } from './lesson_consolidate_station.js';
 import {
   renderKs2WorkbookStationPlaceholder,
@@ -992,6 +992,7 @@ export function renderLesson(lesson) {
         </button>
       </div>`
     : (() => {
+        const allowFullPdfs = canAccessUnitPdfs(unitId);
         const printItems = [];
         const deskRes = renderClassroomDeskResourcesMenuItemsHTML({
           unitId,
@@ -1009,7 +1010,7 @@ export function renderLesson(lesson) {
             `<button type="button" class="hh-menu-item btn-lesson-workbook-pdf" onclick="window.openSlicedLessonPdf && window.openSlicedLessonPdf('${unitId}', '${safeLessonIdJs}', ${currentIndex}, this)" title="Download printable ${pgCount}-page Lesson Worksheet (${sliceInfo.spread}) — auto-stamped with your School Name"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>Lesson PDF (${pgCount}p)</span></button>`,
           );
         }
-        if (isKs1) {
+        if (isKs1 && allowFullPdfs) {
           const ks1Wb = activeUnit?.workbooks || {};
           const ks1Links = [
             [ks1Wb.carpet_slides_pdf, 'fa-chalkboard', '#c2410c', 'Carpet Slides (Offline PDF)'],
@@ -1030,7 +1031,7 @@ export function renderLesson(lesson) {
         }
         if (isKs2) {
           printItems.push(
-            `<button type="button" class="hh-menu-item btn-ks2-worksheet-launcher" onclick="window.openKs2WorksheetModal && window.openKs2WorksheetModal('${lesson.id}', ${currentIndex}, '${unitId}')" title="Open Lesson Worksheet &amp; Full Illustrated Workbook (PDF &amp; Print)"><i class="fa-solid fa-file-lines" style="color: #2563eb;"></i> <span>Worksheet &amp; Workbook</span></button>`,
+            `<button type="button" class="hh-menu-item btn-ks2-worksheet-launcher" onclick="window.openKs2WorksheetModal && window.openKs2WorksheetModal('${lesson.id}', ${currentIndex}, '${unitId}')" title="${allowFullPdfs ? 'Open Lesson Worksheet &amp; Full Illustrated Workbook (PDF &amp; Print)' : 'Open Printable Lesson Worksheet (PDF &amp; Print)'}"><i class="fa-solid fa-file-lines" style="color: #2563eb;"></i> <span>${allowFullPdfs ? 'Worksheet &amp; Workbook' : 'Lesson Worksheet (PDF)'}</span></button>`,
           );
           const unitCatalogEntry = UNIT_RESOURCES_CATALOG[unitId];
           if (unitCatalogEntry?.schemeOfWork?.htmlUrl) {

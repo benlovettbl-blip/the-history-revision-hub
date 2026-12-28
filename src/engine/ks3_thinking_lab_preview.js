@@ -5,6 +5,7 @@
  */
 
 import { isExerciseBookMode, isFrozenClassroomUnit } from './school_config.js';
+import { canAccessUnitPdfs } from '../data/unit_resources_catalog.js';
 
 const ks3SidecarCache = new Map();
 const ks3CardStateMap = new WeakMap();
@@ -3385,7 +3386,8 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
 
   const isSolemnStyle = r.archetype === 'solemn_witness' || Boolean(r.solemn);
   const canScaffold = Boolean(unitId && lesson?.id && !KS3_NO_SCAFFOLD_UNITS.has(unitId) && r.archetype !== 'solemn_witness');
-  const hasPdfLinks = Boolean(anchor.lessonPdf || anchor.unitPdf);
+  const allowFullPdfs = canAccessUnitPdfs(unitId);
+  const hasPdfLinks = Boolean(anchor.lessonPdf || (allowFullPdfs && anchor.unitPdf));
   const pgCount = anchor.lessonPageCount || 4;
 
   ensureKs3ScaffoldingBindingsOnce();
@@ -3409,7 +3411,7 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
             : ''
         }
         ${
-          anchor.unitPdf
+          allowFullPdfs && anchor.unitPdf
             ? `<a href="${esc(anchor.unitPdf)}" target="_blank" rel="noopener" class="ks3-tlab-pdf-btn ks3-tlab-pdf-btn--secondary no-print" title="Open the full ${anchor.unitPageCount || 32}-page unit pupil workbook PDF">
                  <i class="fa-solid fa-book-bookmark" style="color: #16a34a;"></i>
                  <span>Full ${anchor.unitPageCount || 32}p Booklet</span>

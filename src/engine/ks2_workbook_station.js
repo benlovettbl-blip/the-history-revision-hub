@@ -850,6 +850,15 @@ function renderStationInner(unitId, lesson, currentIndex, unitJson) {
   const illBuilt = illTasks.map((t, i) => buildIllustratedStripHtml(unitId, lesson, lessonEntry, t, i));
   const projectorItems = illBuilt.map((b) => b.projectorConfig);
 
+  const allowFullPdfs = canAccessUnitPdfs(unitId);
+  const loosePdfLink = lessonEntry.looseWorksheetPdfUrl
+    ? `<a class="ks2-wb-pdf-link" href="${escHtml(resolvePdfUrl(lessonEntry.looseWorksheetPdfUrl))}" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Open Loose Lesson PDF</a>`
+    : '';
+  const fullPdfLink =
+    allowFullPdfs && unitJson.illustratedPdfUrl
+      ? `<a class="ks2-wb-pdf-link" href="${escHtml(resolvePdfUrl(unitJson.illustratedPdfUrl))}" target="_blank" rel="noopener"><i class="fa-solid fa-book"></i> Full Illustrated PDF</a>`
+      : '';
+
   const illSubbar = `
     <div class="ks2-wb-subbar">
       <span class="ks2-wb-ref-pill">
@@ -857,10 +866,10 @@ function renderStationInner(unitId, lesson, currentIndex, unitJson) {
         Full Booklet: ${escHtml(lessonEntry.bookletSpread)} &bull; Loose Worksheet: 2-sided A4
       </span>
       ${
-        canAccessUnitPdfs(unitId)
+        loosePdfLink || fullPdfLink
           ? `<span class="ks2-wb-pdf-links no-print">
-        ${lessonEntry.looseWorksheetPdfUrl ? `<a class="ks2-wb-pdf-link" href="${escHtml(resolvePdfUrl(lessonEntry.looseWorksheetPdfUrl))}" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Open Loose Lesson PDF</a>` : ''}
-        ${unitJson.illustratedPdfUrl ? `<a class="ks2-wb-pdf-link" href="${escHtml(resolvePdfUrl(unitJson.illustratedPdfUrl))}" target="_blank" rel="noopener"><i class="fa-solid fa-book"></i> Full Illustrated PDF</a>` : ''}
+        ${loosePdfLink}
+        ${fullPdfLink}
       </span>`
           : ''
       }

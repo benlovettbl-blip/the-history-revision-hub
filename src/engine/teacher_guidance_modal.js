@@ -12,7 +12,7 @@
  */
 
 import { appStore } from './store.js';
-import { getUnitCatalogEntry } from '../data/unit_resources_catalog.js';
+import { getUnitCatalogEntry, canAccessUnitPdfs } from '../data/unit_resources_catalog.js';
 import { getCanonicalGcsePaperCode } from './lesson_exam_practice_panel.js';
 import { normalizeLessonExamPractice } from './exam_practice_adapter.js';
 import { openKs2TeacherGuidanceModal } from './ks2_guidance.js';
@@ -502,6 +502,7 @@ function renderDeliveryPlanCardsHTML(dp, isThematic = false, exerciseBookOn = fa
 
 function renderPrintableLinksBarHTML(unitId) {
   const canonicalId = unitId === 'gcse_middle_east_1945_1995' ? 'cme_new' : unitId;
+  if (!canAccessUnitPdfs(canonicalId)) return '';
   const cat = getUnitCatalogEntry(canonicalId) || {};
   const wbPdf = resolvePdfUrl(
     cat.workbook?.pdfUrl ||

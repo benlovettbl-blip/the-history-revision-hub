@@ -8,7 +8,7 @@
 
 import './library_hub.css';
 import { getAssetUrl, resolvePdfUrl } from './engine/assets.js';
-import { canAccessUnitPdfs, isStaffModeActive } from './data/unit_resources_catalog.js';
+import { canAccessUnitPdfs, canAccessAnyFullPdfs, isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isKs2ActiveContext, isKs2PortalSession } from './utils/ks2_mode.js';
 import { isKs1PortalSession, hasOnlyKs1PinnedUnits } from './utils/ks1_mode.js';
 import { openReadingShareModal } from './guided_reading.js';
@@ -363,7 +363,7 @@ export async function renderLibraryView(options = {}) {
                 ${
                   isKs2Locked
                     ? 'Explore true stories, classic myths, and real voices from Prehistory to World War II — all read aloud by British narrators.'
-                    : isStaffModeActive()
+                    : canAccessAnyFullPdfs()
                       ? 'Every voiced read-aloud companion and printable Anthology PDF in one chronological reading room — grab a 5-minute story, print A4, or copy a zero-login homework link.'
                       : 'Every voiced read-aloud companion in one chronological reading room — explore true stories, classic literature, and eyewitness voices with British narration.'
                 }
@@ -383,7 +383,7 @@ export async function renderLibraryView(options = {}) {
           <div class="hh-lib-stats">
             <span class="hh-lib-stat-pill">${allUnits.length} ${isKs2Locked ? 'Topics' : 'Units'}</span>
             <span class="hh-lib-stat-pill">${allStories.length} Voiced Stories</span>
-            ${isStaffModeActive() ? `<span class="hh-lib-stat-pill">${allUnits.length} Printable Anthology PDFs</span>` : ''}
+            ${canAccessAnyFullPdfs() ? `<span class="hh-lib-stat-pill">${allUnits.length} Printable Anthology PDFs</span>` : ''}
             <span class="hh-lib-stat-pill">Zero Login &middot; Free UK Audio</span>
           </div>
         </header>

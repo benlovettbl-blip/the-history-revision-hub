@@ -2,7 +2,7 @@ import { appStore } from './store.js';
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
 import { getAssetUrl, resolvePdfUrl } from './assets.js';
 import { WORKBOOK_PAGE_MAP, getWorkbookPageAnchor } from './workbook_page_map.js';
-import { resolveCanonicalPdfUrl, isStaffModeActive } from '../data/unit_resources_catalog.js';
+import { resolveCanonicalPdfUrl, isStaffModeActive, canAccessUnitPdfs } from '../data/unit_resources_catalog.js';
 import { getNormalizedExamQuestions, hasLessonExamPractice } from './exam_practice_adapter.js';
 
 window.WORKBOOK_PAGE_MAP = WORKBOOK_PAGE_MAP;
@@ -3159,7 +3159,9 @@ window.openTeacherPrintPreview = function (fileBaseName, title, pdfUrl) {
           </button>
           
           ${
-            isVerifiedPdf(pdfUrl)
+            isVerifiedPdf(pdfUrl) &&
+            (/lesson_\d+|worksheet/i.test(String(pdfUrl || '')) ||
+              canAccessUnitPdfs(window.currentUnitId || ''))
               ? `
           <a id="teacherPrintModalPdfDownload" href="${resolvePdfUrl(pdfUrl)}" target="_blank" download style="background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(52, 211, 153, 0.3); font-weight: 600; font-size: 0.88rem; padding: 8px 14px; border-radius: 8px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; transition: all 0.2s ease;">
             <i class="fa-solid fa-file-pdf"></i> High-Resolution PDF

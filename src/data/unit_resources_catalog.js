@@ -10,6 +10,8 @@
  * 6. Infographics               (Whole-course visual roadmaps & timelines — 1-Sheet Lightbox)
  */
 
+import { hasVerifiedStaffSession } from '../engine/staff_auth.js';
+
 const PRINT_SPEC_A3 = 'Print Room: A3 Landscape • 2-Up Booklet • Flip Short Edge • Saddle-Stitch';
 const PRINT_SPEC_A4 = 'Print Room: A4 Portrait • Double-Sided (Flip Long Edge) • Corner Staple';
 const PRINT_SPEC_A5_CARDS = 'Print Room: A4 160gsm Card • Double-Sided (Flip Long Edge) • 1 Horizontal Cut = A5 Cards';
@@ -56,8 +58,16 @@ export function isStaffModeActive() {
 
 export const PUBLIC_PDF_UNIT_ALLOWLIST = new Set(['ks2_ww2']);
 
+export function canAccessAnyFullPdfs() {
+  if (typeof window === 'undefined') return false;
+  try {
+    if (sessionStorage.getItem('hh_preview_as_pupil') === 'true') return false;
+  } catch (_) {}
+  return hasVerifiedStaffSession();
+}
+
 export function canAccessUnitPdfs(unitId = '') {
-  if (isStaffModeActive()) return true;
+  if (canAccessAnyFullPdfs()) return true;
   return PUBLIC_PDF_UNIT_ALLOWLIST.has(String(unitId || '').trim());
 }
 

@@ -286,6 +286,51 @@ async function runSuite() {
       await new Promise((r) => setTimeout(r, 500));
       const weimarPdfBtnHidden = await page.evaluate(() => !document.getElementById('unit-bar-btn-booklets'));
 
+      // Desktop Weimar with 1-click Teacher Mode ON (NO passkey) -> PDFs & Booklets MUST remain hidden
+      await page.evaluate(() => localStorage.setItem('hh_teacher_view_v1', 'true'));
+      await page.goto(`${origin}/weimar-nazi-germany/`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await new Promise((r) => setTimeout(r, 500));
+      const weimarTeacherModeStillLocked = await page.evaluate(() => !document.getElementById('unit-bar-btn-booklets'));
+      await page.evaluate(() => localStorage.removeItem('hh_teacher_view_v1'));
+
+      // Desktop Weimar Lesson 1 (public) -> individual lesson PDF visible, full Textbook & Full Unit Workbook PDFs hidden
+      await page.evaluate(() => window.viewLessonDetail && window.viewLessonDetail(0));
+      await page.waitForFunction(() => Boolean(document.querySelector('#hh-lesson-resources-popover')), { timeout: 15000 });
+      const weimarLessonCheck = await page.evaluate(() => {
+        const pop = document.getElementById('hh-lesson-resources-popover');
+        const html = (pop?.innerHTML || '') + (document.querySelector('.classroom-desk-locator-strip')?.innerHTML || '');
+        const hasLessonPdf = /lesson_01_workbook\.pdf/i.test(html);
+        const hasFullTextbookPdf = /Textbook PDF/i.test(html);
+        const hasFullUnitWb = /Full Unit Workbook/i.test(html);
+        return { hasLessonPdf, hasFullTextbookPdf, hasFullUnitWb };
+      });
+
+      // Desktop KS3 Lesson (medieval_england L1, public) -> Thinking Lab lesson PDF visible, full unit booklet hidden
+      await page.goto(`${origin}/medieval-england/`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await new Promise((r) => setTimeout(r, 500));
+      await page.evaluate(() => window.viewLessonDetail && window.viewLessonDetail(0));
+      await page.waitForFunction(() => Boolean(document.querySelector('.ks3-tlab-card')), { timeout: 15000 });
+      const ks3LessonCheck = await page.evaluate(() => {
+        const btns = Array.from(document.querySelectorAll('.ks3-tlab-card a.ks3-tlab-pdf-btn')).map((el) => el.innerText.trim());
+        return {
+          hasThisLessonPdf: btns.some((t) => /This Lesson/i.test(t)),
+          hasFullBookletPdf: btns.some((t) => /Full\s+\d+p\s+Booklet/i.test(t)),
+        };
+      });
+
+      // Desktop non-allowlisted KS2 Lesson (ks2_ancient_egypt L1, public) -> Loose Lesson PDF visible, Full Illustrated PDF hidden
+      await page.goto(`${origin}/ks2-ancient-egypt/`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await new Promise((r) => setTimeout(r, 500));
+      await page.evaluate(() => window.viewLessonDetail && window.viewLessonDetail(0));
+      await page.waitForFunction(() => Boolean(document.querySelector('.ks2-wb-subbar')), { timeout: 15000 });
+      const ks2EgyptLessonCheck = await page.evaluate(() => {
+        const links = Array.from(document.querySelectorAll('.ks2-wb-pdf-link')).map((el) => el.innerText.trim());
+        return {
+          hasLooseLessonPdf: links.some((t) => /Open Loose Lesson PDF/i.test(t)),
+          hasFullIllustratedPdf: links.some((t) => /Full Illustrated PDF/i.test(t)),
+        };
+      });
+
       // Desktop KS2 WW2 (Staff OFF) -> PDFs & Booklets button stays visible for January KS2 teacher
       await page.goto(`${origin}/ks2-world-war-2/`, { waitUntil: 'networkidle2', timeout: 30000 });
       await new Promise((r) => setTimeout(r, 500));
@@ -307,6 +352,14 @@ async function runSuite() {
         fail('Firewall & Legal Pages', `Expected /schools/ & /international/ redirected (schools=${schoolsRedirected}, intl=${intlRedirected})`);
       } else if (!weimarPdfBtnHidden) {
         fail('Firewall & Legal Pages', 'Expected Weimar #unit-bar-btn-booklets hidden for public visitors');
+      } else if (!weimarTeacherModeStillLocked) {
+        fail('Firewall & Legal Pages', 'Expected Weimar #unit-bar-btn-booklets STILL hidden with 1-click Teacher Mode ON (no passkey)');
+      } else if (!weimarLessonCheck.hasLessonPdf || weimarLessonCheck.hasFullTextbookPdf || weimarLessonCheck.hasFullUnitWb) {
+        fail('Firewall & Legal Pages', `Unexpected Weimar L1 PDF links: ${JSON.stringify(weimarLessonCheck)}`);
+      } else if (!ks3LessonCheck.hasThisLessonPdf || ks3LessonCheck.hasFullBookletPdf) {
+        fail('Firewall & Legal Pages', `Unexpected KS3 L1 Thinking Lab PDF links: ${JSON.stringify(ks3LessonCheck)}`);
+      } else if (!ks2EgyptLessonCheck.hasLooseLessonPdf || ks2EgyptLessonCheck.hasFullIllustratedPdf) {
+        fail('Firewall & Legal Pages', `Unexpected KS2 Egypt L1 PDF links: ${JSON.stringify(ks2EgyptLessonCheck)}`);
       } else if (!ks2Ww2PdfBtnVisible) {
         fail('Firewall & Legal Pages', 'Expected ks2_ww2 #unit-bar-btn-booklets visible for January KS2 teacher');
       } else if (!privacyOk || !termsOk) {
@@ -314,7 +367,7 @@ async function runSuite() {
       } else {
         pass(
           'Firewall & Legal Pages',
-          'Zero /schools/, /international/, or YouTube footer links; /schools/ & /international/ redirect to dashboard; Weimar PDFs hidden; ks2_ww2 PDFs open; Privacy & Terms OK',
+          'Full PDFs passkey-locked (Teacher Mode alone blocked); free single-lesson worksheets open on Weimar/KS3/KS2; ks2_ww2 allowlist intact; /schools/ & /international/ redirect; Privacy & Terms OK',
         );
       }
       await page.close();

@@ -3,7 +3,7 @@
  * (Textbook Flipbook, Lesson/Unit Workbook PDFs, and Staff Homework/Cover links)
  */
 
-import { UNIT_RESOURCES_CATALOG } from '../data/unit_resources_catalog.js';
+import { UNIT_RESOURCES_CATALOG, canAccessUnitPdfs } from '../data/unit_resources_catalog.js';
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
 import { getWorkbookPageAnchor, getWorkbookTaskAnchor } from './workbook_page_map.js';
 import { resolveAqaHistoricEnvironmentPackInfo, resolveTaskPageSliceInfo } from './lesson_pdf_slicer.js';
@@ -256,6 +256,7 @@ export function renderClassroomDeskResourcesMenuItemsHTML({
   const items = [];
   let hasLessonWorkbookPdf = false;
   let hasFullWorkbookPdf = false;
+  const allowFullPdfs = canAccessUnitPdfs(unitId);
   const exerciseBookOn = isExerciseBookMode(unitId);
   const canSliceTaskSlip =
     !isKs2 &&
@@ -278,7 +279,7 @@ export function renderClassroomDeskResourcesMenuItemsHTML({
     items.push(
       `<button type="button" class="hh-menu-item" onclick="if(window.openDigitalTextbookReader){window.openDigitalTextbookReader('${tbLoc.unitId}', '${tbLoc.ktId}', ${tbLoc.spreadIndex}, ${tbLoc.page});}else if(window.switchView){window.switchView('reader', '${tbLoc.unitId}:${tbLoc.ktId}:${tbLoc.spreadIndex}:${tbLoc.page}');}" title="Open Interactive 2-Page Flipbook Textbook directly at ${escHtml(tbLoc.pageLabel)}"><i class="fa-solid fa-book-open" style="color: #0284c7;"></i> <span>Textbook Flipbook (${escHtml(tbLoc.pageLabel)})</span></button>`,
     );
-    if (tbLoc.pdfUrl) {
+    if (allowFullPdfs && tbLoc.pdfUrl) {
       const tbPdfHref = resolveLocatorPdfHref(tbLoc.pdfUrl, tbLoc.page);
       items.push(
         `<a href="${escHtml(tbPdfHref)}" target="_blank" rel="noopener" class="hh-menu-item" title="Open Printable Textbook PDF at ${escHtml(tbLoc.pageLabel)}"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>Textbook PDF (${escHtml(tbLoc.pageLabel)})</span></a>`,
@@ -297,7 +298,7 @@ export function renderClassroomDeskResourcesMenuItemsHTML({
 
   if (!isKs2) {
     const hePack = resolveAqaHistoricEnvironmentPackInfo(unitId, lesson, safeIdx);
-    if (hePack) {
+    if (allowFullPdfs && hePack) {
       hasLessonWorkbookPdf = true;
       const packHref = resolvePdfUrl(hePack.packUrl);
       items.push(
@@ -316,7 +317,7 @@ export function renderClassroomDeskResourcesMenuItemsHTML({
       );
     }
 
-    if (wbAnchor && wbHref) {
+    if (allowFullPdfs && wbAnchor && wbHref) {
       hasFullWorkbookPdf = true;
       items.push(
         `<a href="${escHtml(wbHref)}" target="_blank" rel="noopener" class="hh-menu-item" title="Open full unit Pupil Workbook PDF at ${escHtml(wbAnchor.label)}"><i class="fa-solid fa-book-bookmark" style="color: #92400e;"></i> <span>Full Unit Workbook (PDF)</span></a>`,
@@ -347,6 +348,7 @@ export function renderClassroomDeskLocatorHTML({
   const wbAnchor = getWorkbookPageAnchor(unitId, lesson, safeIdx);
   const wbTaskAnchor = getWorkbookTaskAnchor(unitId, lesson, safeIdx);
   const wbUrl = resolveWorkbookPdfForLesson(unitId, tbLoc);
+  const allowFullPdfs = canAccessUnitPdfs(unitId);
   const exerciseBookOn = isExerciseBookMode(unitId);
 
   if (!tbLoc && (!wbAnchor || exerciseBookOn) && !inlineHero) return '';
@@ -381,16 +383,22 @@ export function renderClassroomDeskLocatorHTML({
       );
     }
     const hePack = resolveAqaHistoricEnvironmentPackInfo(unitId, lesson, safeIdx);
-    const quietWbHref = hePack
-      ? resolvePdfUrl(hePack.packUrl)
-      : wbAnchor && (wbTaskAnchor?.lessonPdf ? resolveLocatorPdfHref(wbTaskAnchor.lessonPdf) : wbHref);
-    if (!exerciseBookOn && !isKs2 && (hePack || wbAnchor) && quietWbHref) {
-      const compactWbLabel = hePack
-        ? `AQA ${hePack.year} Pack (8p)`
+    const activeHePack = allowFullPdfs ? hePack : null;
+    const quietWbHref = activeHePack
+      ? resolvePdfUrl(activeHePack.packUrl)
+      : wbAnchor &&
+        (wbTaskAnchor?.lessonPdf
+          ? resolveLocatorPdfHref(wbTaskAnchor.lessonPdf)
+          : allowFullPdfs
+            ? wbHref
+            : '');
+    if (!exerciseBookOn && !isKs2 && (activeHePack || wbAnchor) && quietWbHref) {
+      const compactWbLabel = activeHePack
+        ? `AQA ${activeHePack.year} Pack (8p)`
         : String(wbDisplayLabel || `Workbook ${wbAnchor.shortLabel}`).replace(/:\s*/, ' ');
-      const heAttr = hePack ? ' data-aqa-he-wb-link="hero"' : '';
-      const heTitle = hePack
-        ? `Open printable 8-page AQA ${hePack.year} Historic Environment Pack (pp. 1–8)`
+      const heAttr = activeHePack ? ' data-aqa-he-wb-link="hero"' : '';
+      const heTitle = activeHePack
+        ? `Open printable 8-page AQA ${activeHePack.year} Historic Environment Pack (pp. 1–8)`
         : `Open Pupil Workbook (${wbAnchor.label}) — all PDFs in Resources menu`;
       quietLinks.push(
         `<a href="${escHtml(quietWbHref)}" target="_blank" rel="noopener" class="cdl-hero-quiet-link"${heAttr} title="${escHtml(heTitle)}">${escHtml(compactWbLabel)}</a>`,
@@ -430,7 +438,7 @@ export function renderClassroomDeskLocatorHTML({
           <span style="font-size: 0.66rem; font-weight: 800; background: #0284c7; color: #ffffff; padding: 1px 5px; border-radius: 4px; margin-left: 2px;">Flipbook</span>
         </button>
         ${
-          tbLoc.pdfUrl
+          allowFullPdfs && tbLoc.pdfUrl
             ? `<a href="${tbLoc.pdfUrl}#page=${tbLoc.page}" target="_blank" rel="noopener" class="cdl-pill-tb-pdf" title="Open Printable Textbook PDF at ${escHtml(tbLoc.pageLabel)}">
                 <i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> PDF
               </a>`
@@ -457,7 +465,7 @@ export function renderClassroomDeskLocatorHTML({
             <span style="font-size: 0.66rem; font-weight: 800; background: #d97706; color: #ffffff; padding: 1px 5px; border-radius: 4px; margin-left: 2px;">${inferredWbPgCount}p PDF</span>
           </a>
           ${
-            wbHref
+            allowFullPdfs && wbHref
               ? `<a href="${wbHref}" target="_blank" rel="noopener" class="cdl-pill-wb-full" title="Open full unit Pupil Workbook PDF at ${escHtml(wbAnchor.label)}">
                   <i class="fa-solid fa-book-bookmark" style="color: #92400e;"></i> Full 32p
                 </a>`
@@ -465,7 +473,7 @@ export function renderClassroomDeskLocatorHTML({
           }
         </span>
       `
-      : wbAnchor && wbHref
+      : allowFullPdfs && wbAnchor && wbHref
         ? `
         <a href="${wbHref}" target="_blank" rel="noopener" class="cdl-pill-btn cdl-pill-wb" title="Open Pupil Workbook at ${escHtml(wbAnchor.label)}">
           <i class="fa-solid fa-pen-to-square" style="color: #d97706;"></i>

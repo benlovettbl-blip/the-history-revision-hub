@@ -1136,11 +1136,12 @@ function searchCurriculumWithCounts(
     if (enforceKs2SafeguardFence) {
       if (item.type === 'exam' || !isKs2UnitId(item.unitId)) continue;
     }
-    // Hide printable PDF booklet downloads from public pupil search (Staff Mode + ks2_ww2 allowlist only)
+    // Hide full printable PDF booklets from public pupil search (Staff Passkey + ks2_ww2 allowlist only); keep single-lesson worksheets searchable
     if (
       !canAccessUnitPdfs(item.unitId) &&
       item.type === 'resource' &&
-      item.resourceKind === 'booklet'
+      item.resourceKind === 'booklet' &&
+      item.pillarType !== 'WORKSHEET'
     ) {
       continue;
     }

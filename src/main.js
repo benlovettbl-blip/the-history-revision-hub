@@ -1215,18 +1215,51 @@ const bootHistoryHubApp = async () => {
 
   if (typeof window !== 'undefined') {
     window.syncVerifiedStaffUi = () => syncStaffUiState();
+    const refreshCurrentViewAfterAuthChange = () => {
+      const curView = (window.state && window.state.currentView) || '';
+      const curUnit =
+        (window.state && window.state.selectedUnitId) || window.currentUnitId || null;
+      const verified =
+        typeof staffAuthModule.hasVerifiedStaffSession === 'function' &&
+        staffAuthModule.hasVerifiedStaffSession();
+      if (
+        !verified &&
+        (curView === 'homework-studio' ||
+          curView === 'department-portal' ||
+          curView === 'curriculum')
+      ) {
+        if (typeof window.switchView === 'function') window.switchView('dashboard');
+        return;
+      }
+      if (curView === 'lessons' && curUnit) {
+        if (
+          typeof window.currentLessonIndex === 'number' &&
+          window.currentLessonIndex >= 0 &&
+          typeof window.viewLessonDetail === 'function'
+        ) {
+          window.viewLessonDetail(window.currentLessonIndex);
+        } else if (typeof window.switchView === 'function') {
+          window.switchView('lessons', curUnit);
+        }
+      } else if (
+        (curView === 'mock-exams' || curView === 'aqa-he') &&
+        curUnit &&
+        typeof window.switchView === 'function'
+      ) {
+        window.switchView(curView, curUnit);
+      } else if (curView === 'library' && typeof window.switchView === 'function') {
+        window.switchView('library');
+      }
+    };
     window.toggleVerifiedStaffLogin = () => {
       if (staffAuthModule.hasVerifiedStaffSession()) {
         const ok = window.confirm(
-          'Sign out of Staff Login? Homework Studio and lesson HW pills will be hidden.',
+          'Sign out of Staff Login? Full-book PDFs, Homework Studio, and lesson HW pills will be hidden.',
         );
         if (!ok) return;
         staffAuthModule.clearStaffSyncAuthDigest();
         syncStaffUiState();
-        const curView = (window.state && window.state.currentView) || '';
-        if (curView === 'homework-studio' && typeof window.switchView === 'function') {
-          window.switchView('dashboard');
-        }
+        refreshCurrentViewAfterAuthChange();
         return;
       }
 
@@ -1251,7 +1284,7 @@ const bootHistoryHubApp = async () => {
             </button>
           </div>
           <p style="margin:0 0 14px 0;font-size:0.84rem;color:#475569;line-height:1.5;">
-            Enter your Staff Passkey to unlock the <strong>Homework Studio</strong>, lesson <strong>HW</strong> pills, and your cloud-synced classes.
+            Enter your Staff Passkey to unlock <strong>full-book PDFs</strong>, the <strong>Homework Studio</strong>, lesson <strong>HW</strong> pills, and your cloud-synced classes.
           </p>
           <form id="hh-staff-login-form" style="display:flex;flex-direction:column;gap:10px;">
             <input type="password" id="hh-staff-login-input" placeholder="Enter Staff Passkey" autocomplete="current-password" required style="width:100%;box-sizing:border-box;padding:10px 12px;border:1.5px solid #cbd5e1;border-radius:8px;font-size:16px;color:#0f172a;outline:none;" />
@@ -1288,6 +1321,7 @@ const bootHistoryHubApp = async () => {
           if (result?.ok) {
             close();
             syncStaffUiState();
+            refreshCurrentViewAfterAuthChange();
             import('./homework_studio.js')
               .then((m) => m.syncTeacherHomeworkCloudOnLogin?.())
               .catch(() => {});
