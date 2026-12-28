@@ -1340,6 +1340,78 @@ const SOW_KS123 = {
       }
     ]
   },
+  "early_modern_empires": {
+    "unitId": "early_modern_empires",
+    "yearGroup": "Year 8",
+    "keyStage": "KS3",
+    "title": "Gunpowder & Oceanic Empires (c. 1450–1750)",
+    "subtitle": "Ottoman Istanbul & Hurrem Sultan, Mughal India & Nur Jahan, Ming–Qing China & Global Silver, Print & Islamic-to-European Science, Aztec–Inca Worlds, and Why Europe Was Not Yet Number One in 1700",
+    "overarchingEnquiry": "How did early modern empires govern diverse worlds—and why was Europe still not the centre of world wealth in 1700?",
+    "textbookPdf": "/pdfs/early_modern_empires_textbook.pdf",
+    "workbookPdf": "/pdfs/early_modern_empires_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "The Ottoman Empire & Suleiman the Magnificent (1453–1566)",
+        "enquiryQuestion": "Why did Ottoman rule expand across three continents and endure for centuries?",
+        "disciplinaryFocus": "causation",
+        "sources": "Dardanelles Great Bombard (1464); Gentile Bellini’s Mehmed II (1480); Rabbi Eliyahu Capsali (1523); Battle of Mohács Miniature (1526); Hurrem Sultan’s Palace Letter (c. 1530s)",
+        "keyFigure": "Sultan Suleiman I & Hurrem Sultan",
+        "figureRole": "Ottoman Lawgiver & Imperial Diplomat",
+        "vocabulary": ["Sultan", "Devshirme", "Janissaries", "Millet System", "Kanun", "Grand Vizier"]
+      },
+      {
+        "num": 2,
+        "title": "Mughal India: Babur, Akbar & Nur Jahan (1526–1658)",
+        "enquiryQuestion": "What made Mughal India one of the wealthiest and most significant empires of the early modern world?",
+        "disciplinaryFocus": "significance",
+        "sources": "Baburnama on Panipat (1526); Akbarnama Presentation Miniature (c. 1590s); Abu’l-Fazl on Sulh-i-kul (c. 1595); Silver Rupee of Empress Nur Jahan (c. 1624); François Bernier on Bengal (1660s)",
+        "keyFigure": "Emperor Akbar & Empress Nur Jahan",
+        "figureRole": "Toleration Architect & Ruling Empress",
+        "vocabulary": ["Sulh-i-kul", "Jizya", "Ibadat Khana", "Mansabdar", "Farman", "Muslin"]
+      },
+      {
+        "num": 3,
+        "title": "Ming & Qing China: Zheng He, Forbidden City & Silver (1405–1750)",
+        "enquiryQuestion": "How far did China shift from outward sea voyages to a closed land empire between 1405 and 1750?",
+        "disciplinaryFocus": "change_continuity",
+        "sources": "Zheng He’s Changle Stele (1431); Ma Huan on Calicut (1433); Ming Official Liu Daxia (c. 1477); Ming Blue-and-White Lotus Jar; The Kangxi Emperor With Astronomers (c. 1690–1705)",
+        "keyFigure": "Admiral Zheng He & The Kangxi Emperor",
+        "figureRole": "Treasure Fleet Admiral & Qing Ruler",
+        "vocabulary": ["Treasure Fleet", "Forbidden City", "Single Whip Reform", "Porcelain", "Manchu", "Canton System"]
+      },
+      {
+        "num": 4,
+        "title": "Printing Press, Renaissance & Scientific Revolution (1450–1705)",
+        "enquiryQuestion": "What were the most far-reaching consequences of the printing press and shared global scholarship for European knowledge?",
+        "disciplinaryFocus": "consequence",
+        "sources": "Ibn al-Haytham’s Optics Printed in Basel (1572); Copernicus’s Preface (1543); Galileo’s Moon Sketches (1610); Isaac Newton’s Principia (1687); Maria Sibylla Merian’s Suriname Plate (1705)",
+        "keyFigure": "Ibn al-Haytham, Galileo Galilei & Maria Sibylla Merian",
+        "figureRole": "Optics Pioneer, Astronomer & Naturalist",
+        "vocabulary": ["Movable Type", "Renaissance", "Heliocentric", "Empirical Method", "Inquisition", "Royal Society"]
+      },
+      {
+        "num": 5,
+        "title": "Aztec & Inca Worlds and Spanish Conquest (1492–1615)",
+        "enquiryQuestion": "What can Indigenous codices, khipu cords, and Spanish letters reveal about why Aztec and Inca empires fell and what survived?",
+        "disciplinaryFocus": "evidence",
+        "sources": "Bernal Díaz on Tenochtitlán (1519); Lienzo de Tlaxcala Showing Malintzin (c. 1552); Florentine Codex on Smallpox (c. 1577); Guaman Poma’s Khipu Accountant (c. 1615); Friar Domingo de Santo Tomás on Potosí (1550)",
+        "keyFigure": "Malintzin (Doña Marina) & Felipe Guaman Poma de Ayala",
+        "figureRole": "Indigenous Interpreter & Andean Chronicler",
+        "vocabulary": ["Chinampas", "Codex", "Khipu", "Mita", "Columbian Exchange", "Smallpox"]
+      },
+      {
+        "num": 6,
+        "title": "Ruling Diverse Worlds: Why Europe Was Not Yet Number One (1450–1750)",
+        "enquiryQuestion": "Why do modern historians reject the traditional view that Europe already dominated world wealth and power by 1700?",
+        "disciplinaryFocus": "interpretations",
+        "sources": "Spanish Silver Piece of Eight (1621–1665); Abraham Ortelius’s Atlas Title Page (1570/1606); Traditional Eurocentric View Summary; Kenneth Pomeranz’s Great Divergence (2000); Sanjay Subrahmanyam’s Connected Histories",
+        "keyFigure": "Kenneth Pomeranz & Sanjay Subrahmanyam",
+        "figureRole": "Global Economic & Connected Historians",
+        "vocabulary": ["Eurocentrism", "Great Divergence", "Connected Histories", "Piece of Eight", "Manila Galleon", "Interpretation"]
+      }
+    ]
+  },
   "ks3_migration_britain": {
     "unitId": "ks3_migration_britain",
     "yearGroup": "Year 7",

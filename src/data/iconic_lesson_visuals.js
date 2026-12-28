@@ -655,6 +655,33 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
 
+  early_modern_empires: {
+    l1_ottoman_empire_suleiman: {
+      cardImage: "/images/early_modern_empires/eme_l1_constantinople_1453.jpg",
+      cardPosition: "center 35%",
+    },
+    l2_mughal_india_akbar_nur_jahan: {
+      cardImage: "/images/early_modern_empires/eme_l2_taj_mahal_agra.jpg",
+      cardPosition: "center 40%",
+    },
+    l3_ming_qing_china_silver: {
+      cardImage: "/images/early_modern_empires/eme_l3_forbidden_city_hall.jpg",
+      cardPosition: "center 42%",
+    },
+    l4_renaissance_print_science: {
+      cardImage: "/images/early_modern_empires/eme_l4_gutenberg_bible.jpg",
+      cardPosition: "center 35%",
+    },
+    l5_aztec_inca_spanish_conquest: {
+      cardImage: "/images/early_modern_empires/eme_l5_sacsayhuaman_cusco.jpg",
+      cardPosition: "center 45%",
+    },
+    l6_early_modern_global_comparison: {
+      cardImage: "/images/early_modern_empires/eme_l6_manila_galleon_goods.jpg",
+      cardPosition: "center 40%",
+    },
+  },
+
   stuarts_civil_war: {
     l1_james_vi_gunpowder_plot: {
       cardImage: "/images/stuarts_civil_war/scw_gunpowder_conspirators_1605.jpg",

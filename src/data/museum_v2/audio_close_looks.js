@@ -18719,5 +18719,263 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "text": "This clever image of the Five Senses proves late Anglo-Saxon England prized curiosity, humour, and dazzling silver art."
       }
     ]
+  },
+  "eme_01": {
+    "audio": "/audio/museum_tours/eme_01.mp3?v=edaaaf25",
+    "durationSec": 35.49,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Coral Red & Emerald Orbs",
+        "startSec": 0,
+        "endSec": 11.02,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Step up close to these glowing white circles. Inside each ring sits emerald green, dotted cleanly with raised sealing-wax red."
+      },
+      {
+        "id": "b2",
+        "label": "Wavy Stripes of Strength",
+        "startSec": 11.57,
+        "endSec": 22.68,
+        "scale": 1.95,
+        "originX": 28,
+        "originY": 54,
+        "spotlight": null,
+        "text": "Sweeping diagonally beside the dots run bold double white ribbons, a royal Ottoman tiger-stripe motif known as cintamani."
+      },
+      {
+        "id": "b3",
+        "label": "Colour Built for Cities",
+        "startSec": 23.23,
+        "endSec": 34.92,
+        "scale": 1.05,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Kilns in Anatolia fired thousands of gleaming panels to turn soup kitchens, baths, and public halls into shimmering royal landmarks."
+      }
+    ]
+  },
+  "eme_02": {
+    "audio": "/audio/museum_tours/eme_02.mp3?v=7dfb674b",
+    "durationSec": 36,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Gold Vines in Tough Stone",
+        "startSec": 0,
+        "endSec": 11.12,
+        "scale": 2.25,
+        "originX": 52,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Barely wider than a thumb, this pale curved grip is solid nephrite jade, threaded with fine gold stems that took patient weeks to inlay."
+      },
+      {
+        "id": "b2",
+        "label": "Beaded Velvet Scabbard",
+        "startSec": 11.67,
+        "endSec": 23.49,
+        "scale": 2.1,
+        "originX": 52,
+        "originY": 64,
+        "spotlight": null,
+        "text": "Below the sculpted lotus guard, black velvet sparkles with tiny stitched white beads and sky-blue turquoise dots running down to a pointed tip."
+      },
+      {
+        "id": "b3",
+        "label": "Gifts of an Economic Giant",
+        "startSec": 24.04,
+        "endSec": 35.43,
+        "scale": 1.04,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Tucked neatly into a noble sash, a jewelled blade signalled personal favour from emperors whose booming realm produced a quarter of world goods."
+      }
+    ]
+  },
+  "eme_03": {
+    "audio": "/audio/museum_tours/eme_03.mp3?v=44c5bec9",
+    "durationSec": 34.66,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Scholar Beneath the Canopy",
+        "startSec": 0,
+        "endSec": 11.19,
+        "scale": 2.15,
+        "originX": 48,
+        "originY": 57,
+        "spotlight": null,
+        "text": "Across gleaming white clay, a mounted scholar rides smoothly beneath a wide scalloped silk parasol held steady by his attendant."
+      },
+      {
+        "id": "b2",
+        "label": "Persian Blue Over Mountains",
+        "startSec": 11.74,
+        "endSec": 22.26,
+        "scale": 2,
+        "originX": 46,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Above the traveller, misty peaks and a bright disc glow in deep cobalt blue, ground from precious ore carried overland from Persia."
+      },
+      {
+        "id": "b3",
+        "label": "China’s Global Silver Pull",
+        "startSec": 22.81,
+        "endSec": 34.09,
+        "scale": 1.05,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "No European potter could match this ringing white ware, so foreign ships sailed east carrying American silver just to fill their holds."
+      }
+    ]
+  },
+  "eme_04": {
+    "audio": "/audio/museum_tours/eme_04.mp3?v=82d07c73",
+    "durationSec": 39.72,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Flame-Shaped Star Pointers",
+        "startSec": 0,
+        "endSec": 11.59,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Curved brass tongues flicker across the openwork wheel like tiny golden flames, each razor tip marking the exact place of a bright star."
+      },
+      {
+        "id": "b2",
+        "label": "Engraved Sky Ruler",
+        "startSec": 12.14,
+        "endSec": 23.87,
+        "scale": 2.2,
+        "originX": 66,
+        "originY": 55,
+        "spotlight": null,
+        "text": "Sweeping diagonally across the centre sits a rotating brass scale cut with crisp degree numbers and Latin labels for reading altitude and time."
+      },
+      {
+        "id": "b3",
+        "label": "Inherited Astronomy",
+        "startSec": 24.42,
+        "endSec": 39.15,
+        "scale": 1.05,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Flemish metalworkers completed this brass sky computer in 1569 using sky geometry sharpened for centuries by Muslim scientists in Cairo, Baghdad, and Spain."
+      }
+    ]
+  },
+  "eme_05": {
+    "audio": "/audio/museum_tours/eme_05.mp3?v=0e42cb2d",
+    "durationSec": 36.23,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Sculpted Puma",
+        "startSec": 0,
+        "endSec": 11.64,
+        "scale": 2.25,
+        "originX": 72,
+        "originY": 32,
+        "spotlight": null,
+        "text": "Clinging upright along the right edge, a carved mountain puma grips the lip firmly with curved paws, watching over every toast poured inside."
+      },
+      {
+        "id": "b2",
+        "label": "Dense Andean Grain",
+        "startSec": 12.19,
+        "endSec": 23.55,
+        "scale": 1.95,
+        "originX": 46,
+        "originY": 62,
+        "spotlight": null,
+        "text": "Fine tool marks ripple across dark mountain hardwood, shaped from a single solid trunk into clean stepped bands around the sturdy base."
+      },
+      {
+        "id": "b3",
+        "label": "Paired Vessels of Trust",
+        "startSec": 24.1,
+        "endSec": 35.66,
+        "scale": 1.05,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Highland families raised matching twin cups of maize beer to seal promises, keeping Andean pride and custom alive well after Spanish rule arrived."
+      }
+    ]
+  },
+  "eme_06": {
+    "audio": "/audio/museum_tours/eme_06.mp3?v=2e3a4262",
+    "durationSec": 33.3,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Shattered Rim Off St Helena",
+        "startSec": 0,
+        "endSec": 10.41,
+        "scale": 2.15,
+        "originX": 60,
+        "originY": 22,
+        "spotlight": null,
+        "text": "A sharp V-shaped gap cuts right down the delicate white lip, scarred when a Dutch cargo ship exploded in battle in 1613."
+      },
+      {
+        "id": "b2",
+        "label": "Cobalt Fronds & Dotted Bands",
+        "startSec": 10.96,
+        "endSec": 21.14,
+        "scale": 2.1,
+        "originX": 48,
+        "originY": 54,
+        "spotlight": null,
+        "text": "Between slim vertical strings of blue beads, rapid Chinese brushstrokes sketch feathery leaves designed specially for overseas buyers."
+      },
+      {
+        "id": "b3",
+        "label": "Who Led World Craft?",
+        "startSec": 21.69,
+        "endSec": 32.73,
+        "scale": 1.05,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Dragged from the South Atlantic seabed, this modest shattered cup proves European fleets crossed two oceans chasing Asian craftsmanship."
+      }
+    ]
   }
 };

@@ -16941,6 +16941,252 @@
           "text": "This clever image of the Five Senses proves late Anglo-Saxon England prized curiosity, humour, and dazzling silver art."
         }
       ]
+    },
+    {
+      "id": "eme_01",
+      "unitId": "early_modern_empires",
+      "title": "Ottoman Iznik Tile with Cintamani Pattern",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/early_modern_empires/museum/eme_mus_iznik_tile.jpg",
+      "styleSuffix": "speaking with warm investigative clarity and measured British documentary pace",
+      "defaultPauseAfterSec": 0.55,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Coral Red & Emerald Orbs",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 46,
+          "text": "Step up close to these glowing white circles. Inside each ring sits emerald green, dotted cleanly with raised sealing-wax red.",
+          "spokenText": "Step up close to these glowing white circles. Inside each ring sits emerald green, dotted cleanly with raised sealing-wax red."
+        },
+        {
+          "id": "b2",
+          "label": "Wavy Stripes of Strength",
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 54,
+          "text": "Sweeping diagonally beside the dots run bold double white ribbons, a royal Ottoman tiger-stripe motif known as cintamani.",
+          "spokenText": "Sweeping diagonally beside the dots run bold double white ribbons, a royal Ottoman tiger-stripe motif known as chin-tah-mah-nee."
+        },
+        {
+          "id": "b3",
+          "label": "Colour Built for Cities",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Kilns in Anatolia fired thousands of gleaming panels to turn soup kitchens, baths, and public halls into shimmering royal landmarks.",
+          "spokenText": "Kilns in Anatolia fired thousands of gleaming panels to turn soup kitchens, baths, and public halls into shimmering royal landmarks."
+        }
+      ]
+    },
+    {
+      "id": "eme_02",
+      "unitId": "early_modern_empires",
+      "title": "Mughal Nephrite Jade-Hilted Khanjar Dagger",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/early_modern_empires/museum/eme_mus_mughal_khanjar.jpg",
+      "styleSuffix": "speaking with warm investigative clarity and measured British documentary pace",
+      "defaultPauseAfterSec": 0.55,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Gold Vines in Tough Stone",
+          "scale": 2.25,
+          "originX": 52,
+          "originY": 22,
+          "text": "Barely wider than a thumb, this pale curved grip is solid nephrite jade, threaded with fine gold stems that took patient weeks to inlay.",
+          "spokenText": "Barely wider than a thumb, this pale curved grip is solid nephrite jade, threaded with fine gold stems that took patient weeks to inlay."
+        },
+        {
+          "id": "b2",
+          "label": "Beaded Velvet Scabbard",
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 64,
+          "text": "Below the sculpted lotus guard, black velvet sparkles with tiny stitched white beads and sky-blue turquoise dots running down to a pointed tip.",
+          "spokenText": "Below the sculpted lotus guard, black velvet sparkles with tiny stitched white beads and sky-blue turquoise dots running down to a pointed tip."
+        },
+        {
+          "id": "b3",
+          "label": "Gifts of an Economic Giant",
+          "scale": 1.04,
+          "originX": 50,
+          "originY": 50,
+          "text": "Tucked neatly into a noble sash, a jewelled blade signalled personal favour from emperors whose booming realm produced a quarter of world goods.",
+          "spokenText": "Tucked neatly into a noble sash, a jewelled blade signalled personal favour from emperors whose booming realm produced a quarter of world goods."
+        }
+      ]
+    },
+    {
+      "id": "eme_03",
+      "unitId": "early_modern_empires",
+      "title": "Ming Blue-and-White Cylindrical Porcelain Vase",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/early_modern_empires/museum/eme_mus_ming_porcelain_vase.jpg",
+      "styleSuffix": "speaking with warm investigative clarity and measured British documentary pace",
+      "defaultPauseAfterSec": 0.55,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Scholar Beneath the Canopy",
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 57,
+          "text": "Across gleaming white clay, a mounted scholar rides smoothly beneath a wide scalloped silk parasol held steady by his attendant.",
+          "spokenText": "Across gleaming white clay, a mounted scholar rides smoothly beneath a wide scalloped silk parasol held steady by his attendant."
+        },
+        {
+          "id": "b2",
+          "label": "Persian Blue Over Mountains",
+          "scale": 2,
+          "originX": 46,
+          "originY": 36,
+          "text": "Above the traveller, misty peaks and a bright disc glow in deep cobalt blue, ground from precious ore carried overland from Persia.",
+          "spokenText": "Above the traveller, misty peaks and a bright disc glow in deep cobalt blue, ground from precious ore carried overland from Persia."
+        },
+        {
+          "id": "b3",
+          "label": "China’s Global Silver Pull",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "No European potter could match this ringing white ware, so foreign ships sailed east carrying American silver just to fill their holds.",
+          "spokenText": "No European potter could match this ringing white ware, so foreign ships sailed east carrying American silver just to fill their holds."
+        }
+      ]
+    },
+    {
+      "id": "eme_04",
+      "unitId": "early_modern_empires",
+      "title": "Gilt-Brass Planispheric Astrolabe (Arsenius)",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/early_modern_empires/museum/eme_mus_arsenius_astrolabe.jpg",
+      "styleSuffix": "speaking with warm investigative clarity and measured British documentary pace",
+      "defaultPauseAfterSec": 0.55,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Flame-Shaped Star Pointers",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 44,
+          "text": "Curved brass tongues flicker across the openwork wheel like tiny golden flames, each razor tip marking the exact place of a bright star.",
+          "spokenText": "Curved brass tongues flicker across the openwork wheel like tiny golden flames, each razor tip marking the exact place of a bright star."
+        },
+        {
+          "id": "b2",
+          "label": "Engraved Sky Ruler",
+          "scale": 2.2,
+          "originX": 66,
+          "originY": 55,
+          "text": "Sweeping diagonally across the centre sits a rotating brass scale cut with crisp degree numbers and Latin labels for reading altitude and time.",
+          "spokenText": "Sweeping diagonally across the centre sits a rotating brass scale cut with crisp degree numbers and Latin labels for reading altitude and time."
+        },
+        {
+          "id": "b3",
+          "label": "Inherited Astronomy",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Flemish metalworkers completed this brass sky computer in 1569 using sky geometry sharpened for centuries by Muslim scientists in Cairo, Baghdad, and Spain.",
+          "spokenText": "Flemish metalworkers completed this brass sky computer in fifteen sixty-nine using sky geometry sharpened for centuries by Muslim scientists in Cairo, Baghdad, and Spain."
+        }
+      ]
+    },
+    {
+      "id": "eme_05",
+      "unitId": "early_modern_empires",
+      "title": "Inca Carved Hardwood Ceremonial Kero",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/early_modern_empires/museum/eme_mus_inca_kero.jpg",
+      "styleSuffix": "speaking with warm investigative clarity and measured British documentary pace",
+      "defaultPauseAfterSec": 0.55,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "The Sculpted Puma",
+          "scale": 2.25,
+          "originX": 72,
+          "originY": 32,
+          "text": "Clinging upright along the right edge, a carved mountain puma grips the lip firmly with curved paws, watching over every toast poured inside.",
+          "spokenText": "Clinging upright along the right edge, a carved mountain puma grips the lip firmly with curved paws, watching over every toast poured inside."
+        },
+        {
+          "id": "b2",
+          "label": "Dense Andean Grain",
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 62,
+          "text": "Fine tool marks ripple across dark mountain hardwood, shaped from a single solid trunk into clean stepped bands around the sturdy base.",
+          "spokenText": "Fine tool marks ripple across dark mountain hardwood, shaped from a single solid trunk into clean stepped bands around the sturdy base."
+        },
+        {
+          "id": "b3",
+          "label": "Paired Vessels of Trust",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Highland families raised matching twin cups of maize beer to seal promises, keeping Andean pride and custom alive well after Spanish rule arrived.",
+          "spokenText": "Highland families raised matching twin cups of maize beer to seal promises, keeping Andean pride and custom alive well after Spanish rule arrived."
+        }
+      ]
+    },
+    {
+      "id": "eme_06",
+      "unitId": "early_modern_empires",
+      "title": "Ming Kraak Porcelain Cup From the Witte Leeuw",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/early_modern_empires/museum/eme_mus_witte_leeuw_bowl.jpg",
+      "styleSuffix": "speaking with warm investigative clarity and measured British documentary pace",
+      "defaultPauseAfterSec": 0.55,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Shattered Rim Off St Helena",
+          "scale": 2.15,
+          "originX": 60,
+          "originY": 22,
+          "text": "A sharp V-shaped gap cuts right down the delicate white lip, scarred when a Dutch cargo ship exploded in battle in 1613.",
+          "spokenText": "A sharp V-shaped gap cuts right down the delicate white lip, scarred when a Dutch cargo ship exploded in battle in sixteen thirteen."
+        },
+        {
+          "id": "b2",
+          "label": "Cobalt Fronds & Dotted Bands",
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 54,
+          "text": "Between slim vertical strings of blue beads, rapid Chinese brushstrokes sketch feathery leaves designed specially for overseas buyers.",
+          "spokenText": "Between slim vertical strings of blue beads, rapid Chinese brushstrokes sketch feathery leaves designed specially for overseas buyers."
+        },
+        {
+          "id": "b3",
+          "label": "Who Led World Craft?",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Dragged from the South Atlantic seabed, this modest shattered cup proves European fleets crossed two oceans chasing Asian craftsmanship.",
+          "spokenText": "Dragged from the South Atlantic seabed, this modest shattered cup proves European fleets crossed two oceans chasing Asian craftsmanship."
+        }
+      ]
     }
   ]
 }

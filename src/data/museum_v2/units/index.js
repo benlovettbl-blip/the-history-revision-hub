@@ -13,6 +13,7 @@ import { BRITISH_AMERICA_CURATED } from './british_america.js';
 import { CME_NEW_CURATED } from './cme_new.js';
 import { COLD_WAR_CURATED } from './cold_war.js';
 import { CRIME_PUNISHMENT_CURATED } from './crime_punishment.js';
+import { EARLY_MODERN_EMPIRES_CURATED } from './early_modern_empires.js';
 import { EDEXCEL_MEDICINE_CURATED } from './edexcel_medicine.js';
 import { EEE_CURATED } from './eee.js';
 import { FIRST_BRITISH_EMPIRE_CURATED } from './first_british_empire.js';
@@ -69,6 +70,7 @@ export const ALL_UNIT_CURATED = {
   ...CME_NEW_CURATED,
   ...COLD_WAR_CURATED,
   ...CRIME_PUNISHMENT_CURATED,
+  ...EARLY_MODERN_EMPIRES_CURATED,
   ...EDEXCEL_MEDICINE_CURATED,
   ...EEE_CURATED,
   ...FIRST_BRITISH_EMPIRE_CURATED,

@@ -36,6 +36,7 @@ import { MEDIEVAL_ENGLAND_CORNERS } from './arena_corners/medieval_england.js';
 import { MEDIEVAL_LIVES_AND_WARS_CORNERS } from './arena_corners/medieval_lives_and_wars.js';
 import { MONARCHY_RELIGION_POWER_CORNERS } from './arena_corners/monarchy_religion_power.js';
 import { STUARTS_CIVIL_WAR_CORNERS } from './arena_corners/stuarts_civil_war.js';
+import { EARLY_MODERN_EMPIRES_CORNERS } from './arena_corners/early_modern_empires.js';
 import { KS3_LOCAL_HISTORY_DETECTIVE_CORNERS } from './arena_corners/ks3_local_history_detective.js';
 import { KS3_MIGRATION_BRITAIN_CORNERS } from './arena_corners/ks3_migration_britain.js';
 import { PRE_1066_BRITAIN_CORNERS } from './arena_corners/pre_1066_britain.js';
@@ -114,6 +115,7 @@ export const ARENA_CORNERS_REGISTRY = {
   medieval_lives_and_wars: MEDIEVAL_LIVES_AND_WARS_CORNERS,
   monarchy_religion_power: MONARCHY_RELIGION_POWER_CORNERS,
   stuarts_civil_war: STUARTS_CIVIL_WAR_CORNERS,
+  early_modern_empires: EARLY_MODERN_EMPIRES_CORNERS,
   ks3_local_history_detective: KS3_LOCAL_HISTORY_DETECTIVE_CORNERS,
   ks3_migration_britain: KS3_MIGRATION_BRITAIN_CORNERS,
   pre_1066_britain: PRE_1066_BRITAIN_CORNERS,

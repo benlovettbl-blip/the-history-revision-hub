@@ -24,6 +24,7 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "cme_new",
   "cold_war",
   "crime_punishment",
+  "early_modern_empires",
   "edexcel_medicine",
   "eee",
   "first_british_empire",
@@ -1486,5 +1487,29 @@ export const CATCH_THE_AI_LESSON_MAP = {
   "medieval_lives_and_wars::4": {
     "id": "mlw_richard_iii_and_bosworth",
     "label": "Evidence Audit: Did Bosworth 1485 End Medieval England Overnight — And Was Richard III a Monster?"
+  },
+  "early_modern_empires::0": {
+    "id": "eme_ottoman_mughal_power",
+    "label": "Evidence Audit: Did Gunpowder Sultans Rule Solely by Force — With Royal Women Invisible?"
+  },
+  "early_modern_empires::1": {
+    "id": "eme_ottoman_mughal_power",
+    "label": "Evidence Audit: Did Gunpowder Sultans Rule Solely by Force — With Royal Women Invisible?"
+  },
+  "early_modern_empires::2": {
+    "id": "eme_china_print_science",
+    "label": "Evidence Audit: Was China Sealed Off — And Did European Science Grow Alone?"
+  },
+  "early_modern_empires::3": {
+    "id": "eme_china_print_science",
+    "label": "Evidence Audit: Was China Sealed Off — And Did European Science Grow Alone?"
+  },
+  "early_modern_empires::4": {
+    "id": "eme_americas_global_1700",
+    "label": "Evidence Audit: Did Spanish Steel Alone Win the Americas — Making Europe Number One by 1700?"
+  },
+  "early_modern_empires::5": {
+    "id": "eme_americas_global_1700",
+    "label": "Evidence Audit: Did Spanish Steel Alone Win the Americas — Making Europe Number One by 1700?"
   }
 };

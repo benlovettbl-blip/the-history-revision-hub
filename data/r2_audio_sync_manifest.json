@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-28T02:42:49.039Z",
+  "updatedAt": "2026-12-28T03:24:46.114Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -200351,11 +200351,11 @@
       "uploadedAt": "2026-12-22T01:31:14.016Z"
     },
     "audio/museum_tours/shoah_06.mp3": {
-      "sha256": "f3ac3138066bca9923f783d17b45a62b9add64bab36a4669a175a7a852b2633d",
-      "md5": "496bc34696d6285ab8b3665aedb1812f",
-      "bytes": 361677,
-      "mtimeMs": 1797900831106,
-      "uploadedAt": "2026-12-22T01:31:14.048Z"
+      "sha256": "3df59ef7d50b66d22c9683a31ff184817842d36db7e842064165eb27f676f88d",
+      "md5": "dfe98c797042e19228c447f54e506b4d",
+      "bytes": 367869,
+      "mtimeMs": 1798426398393,
+      "uploadedAt": "2026-12-28T03:09:07.648Z"
     },
     "video/museum_tours/uscr_04_v2.mp4": {
       "sha256": "e7f6a7430232915f0dd5dc26eb927206970ce717ea287aee09ef48c80f5316de",
@@ -284328,6 +284328,216 @@
       "bytes": 53229,
       "mtimeMs": 1798424497832,
       "uploadedAt": "2026-12-28T02:42:49.039Z"
+    },
+    "audio/museum_tours/eme_02.mp3": {
+      "sha256": "d29d701f70bee6e0e82f0cb8486b7b11d7be1ebe509f1b7873a057793d3c863b",
+      "md5": "3afd9b55136874808f10dc70f519ac92",
+      "bytes": 216525,
+      "mtimeMs": 1798428078271,
+      "uploadedAt": "2026-12-28T03:24:46.114Z"
+    },
+    "audio/museum_tours/eme_06.mp3": {
+      "sha256": "5668805d95af5a24085e87c2c3f5fc568fbb4259fd52277568265326a151be26",
+      "md5": "2f5ddd70df8de50a9f3f2006c59e132a",
+      "bytes": 200253,
+      "mtimeMs": 1798426478605,
+      "uploadedAt": "2026-12-28T03:09:07.546Z"
+    },
+    "audio/source_tours/eme_l2_src_d.mp3": {
+      "sha256": "9f0d692971ed118f57b7ba61296400d4b6aa3918bf64522fbcc5b11ffe08e0de",
+      "md5": "06bda74f930d8cd8360f04489dd42439",
+      "bytes": 222285,
+      "mtimeMs": 1798426761500,
+      "uploadedAt": "2026-12-28T03:09:07.549Z"
+    },
+    "audio/museum_tours/eme_01.mp3": {
+      "sha256": "07d6cfcef21644c86ec0dc22b918d3743cf6ec64066ec6ee0d62ccc9f13c986d",
+      "md5": "b3038fd862ed14e1f4cc0224910b1ca8",
+      "bytes": 213357,
+      "mtimeMs": 1798426433016,
+      "uploadedAt": "2026-12-28T03:09:07.553Z"
+    },
+    "audio/source_tours/eme_l3_banner.mp3": {
+      "sha256": "8373fd250ad006c8c21e0b177099914e8c98431e6f7dfb8b2f505c2999a96b67",
+      "md5": "e2c49b3de8054fdf53e3dd04cc27307d",
+      "bytes": 237405,
+      "mtimeMs": 1798426766519,
+      "uploadedAt": "2026-12-28T03:09:07.564Z"
+    },
+    "audio/source_tours/eme_l4_banner.mp3": {
+      "sha256": "ea31e4090cb576a62ebd2cade43a502718fa9fc74096e59aa71598664f05818b",
+      "md5": "a5d4147149e8f476694e723b4df77cc4",
+      "bytes": 247341,
+      "mtimeMs": 1798426768109,
+      "uploadedAt": "2026-12-28T03:09:07.566Z"
+    },
+    "audio/museum_tours/eme_03.mp3": {
+      "sha256": "1aa9e1fef57ed714bbe15891e6eea607de692474da8be1a2abf4ab0f5accc4a4",
+      "md5": "1e7727d8a5fbe710e32ab2a2a403bf61",
+      "bytes": 208461,
+      "mtimeMs": 1798426451414,
+      "uploadedAt": "2026-12-28T03:09:07.569Z"
+    },
+    "audio/source_tours/eme_l2_banner.mp3": {
+      "sha256": "319225947aab6e03c01dc7f0bf949e0199c687e08e7944fb9cee2f31ec22a240",
+      "md5": "9c7800e73b0224b240898c0e07b46d77",
+      "bytes": 272397,
+      "mtimeMs": 1798426762619,
+      "uploadedAt": "2026-12-28T03:09:07.572Z"
+    },
+    "audio/source_tours/eme_l1_banner.mp3": {
+      "sha256": "bc35c9b3f8cdeb88721a10a0caf8cb25d52170806563f9e27a2d54b772334e6a",
+      "md5": "841ccd36be7cb94c8527fe985243b6da",
+      "bytes": 214797,
+      "mtimeMs": 1798426761788,
+      "uploadedAt": "2026-12-28T03:09:07.582Z"
+    },
+    "audio/source_tours/eme_l1_src_d.mp3": {
+      "sha256": "c6d8ab939325f730fe15f1d9fc62520ba0700123a385a3d503a11e5183851140",
+      "md5": "549a5ebb51b3cfb4c10a3588123b29ab",
+      "bytes": 205293,
+      "mtimeMs": 1798426760600,
+      "uploadedAt": "2026-12-28T03:09:07.588Z"
+    },
+    "audio/source_tours/eme_l3_src_e.mp3": {
+      "sha256": "4c75ea6b4d582d8572a0fdab6e496bb4d4bad5642c777d55ed6b8e2ddc210a4a",
+      "md5": "11be0b622a8333ecfd29a01d9bc05459",
+      "bytes": 252381,
+      "mtimeMs": 1798426767516,
+      "uploadedAt": "2026-12-28T03:09:07.596Z"
+    },
+    "audio/museum_tours/eme_04.mp3": {
+      "sha256": "4f29d0ad45ecaf8a90aab5b1bd5b83b7ec1ae36d3033a1462e3706e793419fd5",
+      "md5": "e37eff2ad5587d3c5851f68c2d9eacc6",
+      "bytes": 238845,
+      "mtimeMs": 1798428084848,
+      "uploadedAt": "2026-12-28T03:24:45.970Z"
+    },
+    "audio/source_tours/eme_l1_src_a.mp3": {
+      "sha256": "fbe520e490fa88bdc35623d01afda1521e18a6ffdb8bf06a8d2c0626540ab380",
+      "md5": "c774b4122c8b60003e68fd00ce999c56",
+      "bytes": 252381,
+      "mtimeMs": 1798428064354,
+      "uploadedAt": "2026-12-28T03:24:45.984Z"
+    },
+    "audio/museum_tours/eme_05.mp3": {
+      "sha256": "916d106067a91ca291b3ef5554c4d4206a88d841d4fea31f12d849f20fc5dea6",
+      "md5": "b0ead36534acef7e2a2a6bf350718bf4",
+      "bytes": 217821,
+      "mtimeMs": 1798426469651,
+      "uploadedAt": "2026-12-28T03:09:07.630Z"
+    },
+    "audio/source_tours/eme_l2_src_b.mp3": {
+      "sha256": "3e7af8ec71c002f7bd85349c8c17c78b8f38475d977567e59cf2a163f4c851cf",
+      "md5": "4e0aab0a7ea79f41a7cd2284b3fd7f38",
+      "bytes": 220845,
+      "mtimeMs": 1798426761161,
+      "uploadedAt": "2026-12-28T03:09:07.640Z"
+    },
+    "audio/source_tours/eme_l4_src_e.mp3": {
+      "sha256": "fcda05c14baaf934489fc1c1b65ea80ea0f8224d9a3ca641803c6aa679253c61",
+      "md5": "6b0be8a8a9cb0b9d17ba03e5918f3626",
+      "bytes": 227613,
+      "mtimeMs": 1798426768424,
+      "uploadedAt": "2026-12-28T03:09:07.678Z"
+    },
+    "audio/source_tours/eme_l5_src_b.mp3": {
+      "sha256": "7679b5ce683c583fdccab11be170856a574734d838d57aa9afc9a3bd68212106",
+      "md5": "efdfca1b9e54233158b416c7d56fb5a7",
+      "bytes": 263181,
+      "mtimeMs": 1798428063874,
+      "uploadedAt": "2026-12-28T03:24:45.960Z"
+    },
+    "audio/source_tours/eme_l5_src_d.mp3": {
+      "sha256": "2249e7e6c86512fcfcef8ad5e8e4870a3f10c8f103788e9ed54ab7566977793a",
+      "md5": "40347b7c2de577a95df5cc2bf2c1b5d2",
+      "bytes": 238701,
+      "mtimeMs": 1798426771570,
+      "uploadedAt": "2026-12-28T03:09:07.687Z"
+    },
+    "audio/source_tours/eme_l5_banner.mp3": {
+      "sha256": "f80cf0f92dfccd2eb8cc3f9cd5541f32976cd082d51e5b8c580f1259a0125d18",
+      "md5": "04efa64222fabc2b035d9429553315f2",
+      "bytes": 240717,
+      "mtimeMs": 1798426767068,
+      "uploadedAt": "2026-12-28T03:09:07.690Z"
+    },
+    "audio/source_tours/eme_l6_banner.mp3": {
+      "sha256": "ce5acc1d25bc993712ab30d66654d02cb0defc700d33c6b554bcbdea9e9658c8",
+      "md5": "a2bce7489a7b1f5c33fc9a993a8dca52",
+      "bytes": 257997,
+      "mtimeMs": 1798426774126,
+      "uploadedAt": "2026-12-28T03:09:07.701Z"
+    },
+    "audio/source_tours/eme_l4_src_c.mp3": {
+      "sha256": "fd043c346d04e9e3eea4e5c0eadf6bc667282a0467caead8e3826bf6ec7ee1e3",
+      "md5": "5c2b33cb3d6b1719a0c82612742f3852",
+      "bytes": 212925,
+      "mtimeMs": 1798426766137,
+      "uploadedAt": "2026-12-28T03:09:07.719Z"
+    },
+    "audio/source_tours/eme_unit_cover_voice.mp3": {
+      "sha256": "567c4d4a8dec98c82296981b194c0d9da54a65acc4b0ade796b6b365ff8e9965",
+      "md5": "55f8e4eb3fb79d4f13be7fb266eb2692",
+      "bytes": 948333,
+      "mtimeMs": 1798428067978,
+      "uploadedAt": "2026-12-28T03:09:07.766Z"
+    },
+    "audio/source_tours/eme_l6_src_b.mp3": {
+      "sha256": "31825bc2dd62ae80e0fdfb1808711d09a00fc2539a647c77e3192db853285a17",
+      "md5": "a29c89315bcec53075f2adc615a17ae1",
+      "bytes": 244893,
+      "mtimeMs": 1798426772319,
+      "uploadedAt": "2026-12-28T03:09:07.846Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l01_cinema.mp3": {
+      "sha256": "90e538b6232a26605e848a477afef6d714935059ab3ff3a2df4d900158247708",
+      "md5": "17e86229e0f36806150427ce39291309",
+      "bytes": 1649421,
+      "mtimeMs": 1798427320920,
+      "uploadedAt": "2026-12-28T03:09:07.889Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l04_cinema.mp3": {
+      "sha256": "47364221e13073af2842fd5a1e54d2231e4a80818921ceae01e57b3427cc3013",
+      "md5": "9b6201f137bf651d978bf928837089b3",
+      "bytes": 1684845,
+      "mtimeMs": 1798427135613,
+      "uploadedAt": "2026-12-28T03:09:07.889Z"
+    },
+    "audio/source_tours/eme_unit_cover_score.mp3": {
+      "sha256": "9ef639078010f03ef10175ce8a87d37553820f876ffa30daed7e8dde551b491b",
+      "md5": "f3ebdcc7f2db8fc8c1763099d008059e",
+      "bytes": 1422255,
+      "mtimeMs": 1798428074214,
+      "uploadedAt": "2026-12-28T03:09:07.924Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l03_cinema.mp3": {
+      "sha256": "afe93b41c1732c0988b7b1fa1edbc08bffb061a09341114394ec23598df1bc43",
+      "md5": "cc1e9162af777f03c525547f2998b5ee",
+      "bytes": 1595853,
+      "mtimeMs": 1798428264596,
+      "uploadedAt": "2026-12-28T03:24:46.082Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l06_cinema.mp3": {
+      "sha256": "b403238f7610798c39d07fae388b4e96bd6db599ddbac5857d19185abf98c198",
+      "md5": "cc67e5270f858a4155c6ea7938e22ff4",
+      "bytes": 1708173,
+      "mtimeMs": 1798427144835,
+      "uploadedAt": "2026-12-28T03:09:07.947Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l05_cinema.mp3": {
+      "sha256": "a35c1cd45b28694c9033f7c14051c9e19b30331d4733b6ba38ad2e8c2f8a7141",
+      "md5": "495a444089b0ef96aca32ff536d4d5d1",
+      "bytes": 1705869,
+      "mtimeMs": 1798427140291,
+      "uploadedAt": "2026-12-28T03:09:07.974Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l02_cinema.mp3": {
+      "sha256": "c9883d3029b8f5df9722d17200fffdf2bb3e34711bd549b1eaeefd091e545258",
+      "md5": "86dadc788aa2acd765910ed2e8cff45e",
+      "bytes": 1577709,
+      "mtimeMs": 1798427126688,
+      "uploadedAt": "2026-12-28T03:09:07.975Z"
     }
   }
 }

@@ -87,6 +87,7 @@ const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'medieval_world_connected', phase: 'KS3', cohort: 'Year 7/8', displayTitle: 'The Medieval World Connected (c. 900–1500)' },
   { unitId: 'monarchy_religion_power', phase: 'KS3', cohort: 'Year 8', displayTitle: 'Crown, Church & Parliament (1517–1689)' },
   { unitId: 'stuarts_civil_war', phase: 'KS3', cohort: 'Year 8', displayTitle: 'A World Turned Upside Down: Stuarts, Civil War, Witchcraft & 1689 (1603–1689)' },
+  { unitId: 'early_modern_empires', phase: 'KS3', cohort: 'Year 8', displayTitle: 'Gunpowder & Oceanic Empires (c. 1450–1750)' },
   { unitId: 'ks3_local_history_detective', phase: 'KS3', cohort: 'Years 7–9', displayTitle: 'Local History Detective Toolkit: Landscapes, Archives & Public Memory (AD 43–Present)' },
   { unitId: 'first_british_empire', phase: 'KS3', cohort: 'Year 8', displayTitle: 'The First British Empire (1600–1838)' },
   { unitId: 'age_of_revolutions', phase: 'KS3', cohort: 'Year 8/9', displayTitle: 'Age of Revolutions & Votes for Women (1789–1928)' },

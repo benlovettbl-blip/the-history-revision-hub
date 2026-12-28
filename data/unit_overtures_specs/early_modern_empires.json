@@ -1,0 +1,296 @@
+{
+  "unitId": "early_modern_empires",
+  "id": "eme_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "early_modern_empires_unit_cover"
+  ],
+  "title": "Gunpowder & Oceanic Empires",
+  "eyebrow": "KS3 YEAR 8 • c. 1450 – 1750",
+  "image": "/images/early_modern_empires/eme_l1_constantinople_1453.jpg",
+  "credit": "Archival plates & HistoryStep Historical GIS cartography: Constantinople 1453 (Zonaro), Dardanelles Bombard, Taj Mahal, Akbarnama, Nur Jahan Rupee, Forbidden City, Ming Porcelain, Gutenberg Bible, Galileo’s Moon, Sacsayhuamán, Lienzo de Tlaxcala, Piece of Eight & Ortelius Atlas (Public Domain / CC BY-SA)",
+  "coldOpenSec": 2.1,
+  "actSwellSec": 0.85,
+  "turnPauseSec": 0.2,
+  "finalLingerSec": 3.4,
+  "openingTitle": {
+    "eyebrow": "KS3 HISTORY • YEAR 8",
+    "title": "Gunpowder & Oceanic Empires",
+    "subtitle": "Why was Europe still not the centre of world wealth in 1700?"
+  },
+  "closingTitle": {
+    "eyebrow": "ISTANBUL • AGRA • BEIJING • MAINZ • CUSCO • MANILA",
+    "title": "Connected empires—before Europe’s Great Divergence.",
+    "tagline": "Six Global Enquiries • Gunpowder, Silver & Shared Science • 1450–1750"
+  },
+  "scorePrompt": "Create a 95-second strictly instrumental BBC historical documentary trailer score for a sweeping Year 8 global history series on Gunpowder and Oceanic Empires (1450–1750). Strictly NO vocals, NO singing, NO humming, NO choir. Three-act arc: Act 1 warm acoustic oud, bowed cello, and soft resonant low drone at 78 BPM; Act 2 crisp framed percussion, plucked lute-like strings, and rising orchestral cello momentum at 102 BPM evoking vast empires and ocean crossings; Act 3 drops cleanly into quiet reflective strings and warm harp resolving on an open fifth. Mixed softly in the mid-range for crystal-clear voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Enquiry 1: If you travelled the world in 1700, which empire would look the richest and most powerful — Ottoman Istanbul, Mughal India, Qing China, or Spain’s silver empire?",
+    "tip": "Pick one clue you just glimpsed — giant bronze cannons, Nur Jahan’s silver rupee, Jingdezhen porcelain, Galileo’s Moon craters, or a Spanish Piece of Eight — and explain why.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test whether Europe really dominated the world before 1750.",
+    "museumCta": {
+      "unitId": "early_modern_empires",
+      "label": "Bonus: Unit Museum"
+    },
+    "enquiries": [
+      {
+        "index": 0,
+        "num": "1",
+        "title": "The Ottoman Empire & Suleiman the Magnificent (1453–1566)"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "Mughal India: Babur, Akbar & Nur Jahan (1526–1658)"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Ming & Qing China: Zheng He, Forbidden City & Silver (1405–1750)"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Printing Press, Renaissance & Scientific Revolution (1450–1705)"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "Aztec & Inca Worlds and Spanish Conquest (1492–1615)"
+      },
+      {
+        "index": 5,
+        "num": "6",
+        "title": "Ruling Diverse Worlds: Why Europe Was Not Yet Number One (1450–1750)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Bronze Thunder, 1453",
+      "eraBadge": "1453",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "dramatic, resonant British male documentary narrator opening a sweeping global story",
+      "image": "/images/early_modern_empires/eme_l1_constantinople_1453.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.18,
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 48,
+      "pauseAfterSec": 0.14,
+      "text": "In May 1453, giant bronze cannons cracked Constantinople’s walls — launching an age of vast gunpowder empires."
+    },
+    {
+      "id": "b2",
+      "label": "2. Three Asian Giants",
+      "eraBadge": "1450–1700",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "clear, sweeping British female historian guiding eyes across an engraved historical map",
+      "image": "/images/early_modern_empires/maps/eme_trailer_map_1_gunpowder_empires.webp",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 1.06,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.14,
+      "text": "From Istanbul across Agra to Beijing, Ottoman, Mughal, and Chinese courts commanded the richest workshops on Earth."
+    },
+    {
+      "id": "b3",
+      "label": "3. Cannons & Written Law",
+      "eraBadge": "OTTOMAN RULE",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp British male historian contrasting military steel with civic domes and law",
+      "image": "/images/early_modern_empires/eme_l1_dardanelles_cannon.png",
+      "compareImages": [
+        {
+          "image": "/images/early_modern_empires/eme_l1_dardanelles_cannon.png",
+          "label": "1464 Bombard",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/early_modern_empires/eme_l1_suleymaniye_mosque.jpg",
+          "label": "Süleymaniye",
+          "objectPosition": "50% 45%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Suleiman’s empire balanced Janissary gunners with Kanun laws, millet courts, and Hurrem Sultan’s palace diplomacy."
+    },
+    {
+      "id": "b4",
+      "label": "4. Mughal Wealth & Rule",
+      "eraBadge": "1526–1658",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, authoritative British female historian spotlighting Mughal toleration and female sovereignty",
+      "image": "/images/early_modern_empires/eme_l2_akbarnama_abul_fazl.jpg",
+      "compareImages": [
+        {
+          "image": "/images/early_modern_empires/eme_l2_akbarnama_abul_fazl.jpg",
+          "label": "Akbar’s Court",
+          "objectPosition": "50% 34%"
+        },
+        {
+          "image": "/images/early_modern_empires/eme_l2_nur_jahan_coin.jpg",
+          "label": "Nur Jahan Rupee",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "In India, Akbar ruled diverse faiths through Sulh-i-kul, while Empress Nur Jahan stamped her own name onto silver rupees."
+    },
+    {
+      "id": "b5",
+      "label": "5. Fleets, Walls & Clay",
+      "eraBadge": "MING & QING",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "vivid British male narrator challenging the myth of Chinese isolation",
+      "image": "/images/early_modern_empires/eme_l3_ming_porcelain_jar.jpg",
+      "compareImages": [
+        {
+          "image": "/images/early_modern_empires/eme_l3_zheng_he_giraffe.jpg",
+          "label": "Zheng He’s Gift",
+          "objectPosition": "50% 68%"
+        },
+        {
+          "image": "/images/early_modern_empires/eme_l3_ming_porcelain_jar.jpg",
+          "label": "Jingdezhen Kilns",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "China halted Zheng He’s giant fleets to guard Beijing, yet Jingdezhen porcelain still pulled silver across every ocean."
+    },
+    {
+      "id": "b6",
+      "label": "6. Print & Shared Skies",
+      "eraBadge": "1450–1705",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "sparkling, curious British female historian linking printing presses and empirical science",
+      "image": "/images/early_modern_empires/eme_l4_gutenberg_bible.jpg",
+      "compareImages": [
+        {
+          "image": "/images/early_modern_empires/eme_l4_gutenberg_bible.jpg",
+          "label": "Gutenberg Press",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/early_modern_empires/eme_l4_galileo_moon.png",
+          "label": "Galileo’s Moon",
+          "objectPosition": "50% 42%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Across Europe, metal type spread Islamic optics, Galileo’s rocky Moon sketches, Newton’s laws, and Merian’s Suriname plates."
+    },
+    {
+      "id": "b7",
+      "label": "7. Stone Empires of the Americas",
+      "eraBadge": "1492–1615",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "grounded, respectful British male narrator examining Aztec and Inca achievements",
+      "image": "/images/early_modern_empires/eme_l5_sacsayhuaman_cusco.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.16,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.14,
+      "text": "Across the Atlantic stood mighty Aztec and Inca capitals — toppled not by steel alone, but by Indigenous alliances and smallpox."
+    },
+    {
+      "id": "b8",
+      "label": "8. Voices That Survived",
+      "eraBadge": "INDIGENOUS ARCHIVES",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "poised, forensic British female historian highlighting Indigenous records",
+      "image": "/images/early_modern_empires/eme_l5_malintzin_codex.jpg",
+      "compareImages": [
+        {
+          "image": "/images/early_modern_empires/eme_l5_malintzin_codex.jpg",
+          "label": "Malintzin Codex",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/early_modern_empires/eme_l5_inca_khipu.jpg",
+          "label": "Andean Khipu",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.16,
+      "text": "Codices starring Malintzin, knotted khipu cords, and Guaman Poma’s drawings preserve Indigenous voices Spanish chronicles missed."
+    },
+    {
+      "id": "b9",
+      "label": "9. The Silver Trail East",
+      "eraBadge": "1571–1700",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "forensic, measured British male narrator revealing the global twist as the music drops",
+      "image": "/images/early_modern_empires/maps/eme_trailer_map_2_global_silver_1700.webp",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 1.06,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 50,
+      "scoreDrop": true,
+      "pauseAfterSec": 0.18,
+      "text": "Potosí silver crossed both oceans — yet where did those Pieces of Eight end up? Straight inside Chinese and Indian markets."
+    },
+    {
+      "id": "b10",
+      "label": "10. Testing Eurocentric Myths",
+      "eraBadge": "1700 DEBATE",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "incisive British female historian inviting Year 8 to weigh competing interpretations",
+      "image": "/images/early_modern_empires/eme_l6_ortelius_titlepage.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 45%",
+      "startScale": 1.12,
+      "scale": 1.02,
+      "originX": 50,
+      "originY": 45,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.16,
+      "text": "Ortelius crowned Europe on his 1570 atlas, yet as late as 1700 China and India still produced over half of world output."
+    },
+    {
+      "id": "b11",
+      "label": "11. Six Global Enquiries",
+      "eraBadge": "1450–1750",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "calm, resonant British male narrator landing cleanly on the big unit question",
+      "image": "/images/early_modern_empires/eme_l6_manila_galleon_goods.jpg",
+      "objectPosition": "50% 50%",
+      "scale": 1.02,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true,
+      "pauseAfterSec": 0.2,
+      "text": "Six enquiries carry you across four continents to test how early modern empires ruled — and when global power truly shifted."
+    }
+  ]
+}

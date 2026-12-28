@@ -12886,6 +12886,233 @@
           "correctedSentence": "Thomas More wrote under Tudor rulers decades after Bosworth, so historians weigh his harsh claims against 1486 notes and archaeological proof."
         }
       ]
+    },
+    {
+      "id": "eme_ottoman_mughal_power",
+      "unitId": "early_modern_empires",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Gunpowder & Oceanic Empires",
+      "lessonIndex": 0,
+      "lessonId": "l1_ottoman_empire_suleiman",
+      "lessonLabel": "Enquiries 1 & 2: Ottoman & Mughal Rule",
+      "title": "Did Gunpowder Sultans Rule Solely by Force — With Royal Women Invisible?",
+      "examLink": "KS3 Enquiry: Causation & Governance Across Diverse Empires",
+      "missingVoicesPrompt": "Royal decrees, siege cannons, and court histories highlight emperors and sultans, so historians cross-check minority chronicles, palace letters, and silver coins to hear wider voices.",
+      "sourceUids": [
+        "early_modern_empires::0::A",
+        "early_modern_empires::0::C",
+        "early_modern_empires::0::E",
+        "early_modern_empires::1::C",
+        "early_modern_empires::1::D"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Ottoman engineer Munir Ali cast the massive Dardanelles bronze siege cannon in 1464 in two hollow pieces that screwed together for transport.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "early_modern_empires::0::A"
+          ],
+          "historianNote": "Supported! The 1464 Dardanelles Great Bombard shows Ottoman heavy bronze casting engineered for transport."
+        },
+        {
+          "id": "s2",
+          "text": "Ottoman and Mughal rulers kept control strictly by forcing every minority faith to abandon its own worship and customs.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "early_modern_empires::0::C",
+            "early_modern_empires::1::C"
+          ],
+          "historianNote": "Overstated! Rabbi Capsali records Sultan Bayezid welcoming expelled Spanish Jews in 1492, and Abu’l-Fazl describes Akbar abolishing the jizya tax under Sulh-i-kul.",
+          "correctedSentence": "Both empires paired military strength with pragmatic toleration—such as Ottoman refuge for expelled Spanish Jews and Akbar’s abolition of the jizya tax."
+        },
+        {
+          "id": "s3",
+          "text": "Women held zero visible public authority at the Mughal court, and royal coinage carried only the emperor’s name.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "early_modern_empires::1::D"
+          ],
+          "historianNote": "Contradicted! The c. 1624 Patna silver rupee explicitly bears Persian verse naming Empress Nur Jahan alongside Jahangir.",
+          "correctedSentence": "Empress Nur Jahan exercised open political authority, striking Patna silver rupees carrying her royal name alongside Emperor Jahangir."
+        },
+        {
+          "id": "s4",
+          "text": "Palace letters and official court histories tell us directly how ordinary peasants and taxpayers experienced imperial rule.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "early_modern_empires::0::E",
+            "early_modern_empires::1::C"
+          ],
+          "historianNote": "Missing Voices! Hurrem Sultan’s letters and Abu’l-Fazl’s court records reflect palace elites rather than everyday rural subjects.",
+          "correctedSentence": "Court chronicles and royal letters reveal elite diplomacy and ideals, leaving ordinary villagers and artisans quieter in written archives."
+        }
+      ]
+    },
+    {
+      "id": "eme_china_print_science",
+      "unitId": "early_modern_empires",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Gunpowder & Oceanic Empires",
+      "lessonIndex": 2,
+      "lessonId": "l3_ming_qing_china_silver",
+      "lessonLabel": "Enquiries 3 & 4: Ming–Qing China & Scientific Revolution",
+      "title": "Was China Sealed Off — And Did European Science Grow Alone?",
+      "examLink": "KS3 Enquiry: Change, Continuity & Shared Global Scholarship",
+      "missingVoicesPrompt": "European title pages and royal tapestries often spotlight famous monarchs or authors, hiding Persian cobalt miners, Chinese kiln workers, Islamic scholars, and Indigenous field helpers.",
+      "sourceUids": [
+        "early_modern_empires::2::A",
+        "early_modern_empires::2::D",
+        "early_modern_empires::2::E",
+        "early_modern_empires::3::A",
+        "early_modern_empires::3::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "On his 1431 stone inscription at Changle, Admiral Zheng He recorded sailing over a hundred thousand miles and visiting more than thirty kingdoms.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "early_modern_empires::2::A"
+          ],
+          "historianNote": "Supported! Zheng He’s 1431 Changle stele records voyages across immense water spaces to more than thirty distant kingdoms."
+        },
+        {
+          "id": "s2",
+          "text": "Once Zheng He’s voyages ended, Ming and Qing China cut off every link with foreign craft, global trade, and outside astronomical knowledge.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "early_modern_empires::2::D",
+            "early_modern_empires::2::E"
+          ],
+          "historianNote": "Overstated! Jingdezhen kilns painted Persian cobalt onto porcelain exported globally for silver, and the Kangxi Emperor worked with European and Chinese astronomers.",
+          "correctedSentence": "Even after ending state treasure fleets, Ming and Qing China imported Persian cobalt for global porcelain exports and exchanged astronomical methods under Kangxi."
+        },
+        {
+          "id": "s3",
+          "text": "Europe’s Scientific Revolution was created entirely from scratch by European men without drawing on Islamic scholarship or female naturalists.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "early_modern_empires::3::A",
+            "early_modern_empires::3::E"
+          ],
+          "historianNote": "Contradicted! Basel printers published eleventh-century Cairo scholar Ibn al-Haytham’s Optics in 1572, and Maria Sibylla Merian engraved Suriname insect metamorphosis from life in 1705.",
+          "correctedSentence": "European science drew directly on printed Islamic works like Ibn al-Haytham’s Optics and gained vital fieldwork from female naturalists like Maria Sibylla Merian."
+        },
+        {
+          "id": "s4",
+          "text": "Printed European science books and French tapestries automatically preserve the personal voices of unnamed Jingdezhen potters and Surinamese guides.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "early_modern_empires::2::D",
+            "early_modern_empires::2::E",
+            "early_modern_empires::3::A",
+            "early_modern_empires::3::E"
+          ],
+          "historianNote": "Missing Voices! Elite tapestries and Latin editions rarely record the names or words of working artisans and local informants.",
+          "correctedSentence": "Luxury tapestries and published natural-history plates highlight patrons and authors while leaving local kiln workers and Indigenous guides largely unnamed."
+        }
+      ]
+    },
+    {
+      "id": "eme_americas_global_1700",
+      "unitId": "early_modern_empires",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Gunpowder & Oceanic Empires",
+      "lessonIndex": 4,
+      "lessonId": "l5_aztec_inca_spanish_conquest",
+      "lessonLabel": "Enquiries 5 & 6: Aztec–Inca Worlds & Global Wealth in 1700",
+      "title": "Did Spanish Steel Alone Win the Americas — Making Europe Number One by 1700?",
+      "examLink": "KS3 Enquiry: Evidential Enquiry & Competing Global Interpretations",
+      "missingVoicesPrompt": "European atlases and conquistador letters framed Europe as triumphant, so historians weigh Nahua codices, Andean protest drawings, silver coins, and global output studies.",
+      "sourceUids": [
+        "early_modern_empires::4::B",
+        "early_modern_empires::4::C",
+        "early_modern_empires::4::D",
+        "early_modern_empires::5::A",
+        "early_modern_empires::5::B",
+        "early_modern_empires::5::D"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In the sixteenth-century Lienzo de Tlaxcala, Indigenous artists portrayed Malintzin standing beside Cortés as chief interpreter while Tlaxcalan lords negotiated.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "early_modern_empires::4::B"
+          ],
+          "historianNote": "Supported! The Lienzo de Tlaxcala places Malintzin at the centre of alliance talks between Cortés and Tlaxcalan leaders."
+        },
+        {
+          "id": "s2",
+          "text": "Spanish armies won solely through steel swords, instantly erasing every Indigenous record and Andean accounting tradition.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "early_modern_empires::4::C",
+            "early_modern_empires::4::D"
+          ],
+          "historianNote": "Contradicted! The Florentine Codex records smallpox devastating Tenochtitlán in 1520, and Guaman Poma’s 1615 drawing preserved Andean khipu memory in protest.",
+          "correctedSentence": "Indigenous allies and the 1520 smallpox epidemic proved decisive alongside Spanish weapons, while Andean chroniclers like Guaman Poma preserved khipu memory into the 1600s."
+        },
+        {
+          "id": "s3",
+          "text": "Because Abraham Ortelius placed Europe on top of his 1570 atlas title page, Western Europe already outproduced China and India across the world economy by 1700.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "early_modern_empires::5::A",
+            "early_modern_empires::5::D"
+          ],
+          "historianNote": "Overstated! Spanish Pieces of Eight flowed across oceans to buy Asian goods, and Kenneth Pomeranz showed Yangzi Delta and Indian markets matched Western Europe as late as 1750.",
+          "correctedSentence": "Ortelius’s title page reflected European ambition rather than economic supremacy; silver Pieces of Eight and Pomeranz’s research show Asia remained a powerhouse past 1700."
+        },
+        {
+          "id": "s4",
+          "text": "European allegorical title pages like Ortelius’s 1570 atlas provide a neutral, balanced mirror of how Asian and American peoples viewed themselves.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "early_modern_empires::4::D",
+            "early_modern_empires::5::B"
+          ],
+          "historianNote": "Missing Voices! Ortelius staged crowned Europe above Asia, Africa, and America; Indigenous works like Guaman Poma’s 1615 book challenge European framing directly.",
+          "correctedSentence": "Ortelius’s atlas projected a European self-image, so historians balance it with Indigenous American records and Asian economic evidence."
+        }
+      ]
     }
   ]
 }

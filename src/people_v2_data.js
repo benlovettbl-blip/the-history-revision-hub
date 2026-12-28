@@ -2001,6 +2001,49 @@ export const CURATED_COMPARE_PAIRS = {
     },
   ],
 
+  early_modern_empires: [
+    {
+      label: 'Suleiman I vs Hurrem Sultan',
+      badge: 'Ottoman Court Power',
+      a: 'Sultan Suleiman I',
+      b: 'Hurrem Sultan',
+      takeaway:
+        'Suleiman commanded Janissaries and wrote Kanun law across three continents; Hurrem turned palace letters, diplomacy with Poland, and public charity into lasting political influence.',
+    },
+    {
+      label: 'Akbar vs Empress Nur Jahan',
+      badge: 'Mughal Governance',
+      a: 'Emperor Akbar',
+      b: 'Empress Nur Jahan',
+      takeaway:
+        'Akbar built stability across faiths through Sulh-i-kul and fair tax surveys; Nur Jahan extended royal power as co-ruler, issuing farmans and striking silver rupees in her name.',
+    },
+    {
+      label: 'Zheng He vs The Kangxi Emperor',
+      badge: 'Ming Sea vs Qing Land',
+      a: 'Admiral Zheng He',
+      b: 'The Kangxi Emperor',
+      takeaway:
+        'Zheng He projected Ming prestige across the Indian Ocean by giant treasure fleets; Kangxi expanded Qing borders by land while engaging European astronomers on China’s own terms.',
+    },
+    {
+      label: 'Ibn al-Haytham vs Galileo Galilei',
+      badge: 'Connected Empirical Science',
+      a: 'Ibn al-Haytham (Alhazen)',
+      b: 'Galileo Galilei',
+      takeaway:
+        'Printed in Basel in 1572, Ibn al-Haytham’s light experiments laid experimental foundations that Galileo pushed further with his 1610 telescope sketches of Moon craters.',
+    },
+    {
+      label: 'Malintzin vs Felipe Guaman Poma',
+      badge: 'Indigenous Voices & Archives',
+      a: 'Malintzin (Doña Marina)',
+      b: 'Felipe Guaman Poma de Ayala',
+      takeaway:
+        'Both navigated Spanish colonial power through language and records—Malintzin translating Tlaxcalan alliances in 1519, Guaman Poma drawing 1,200 pages of Andean protest in 1615.',
+    },
+  ],
+
   stuarts_civil_war: [
     {
       label: 'James VI & I vs Jenny Geddes (Tradition)',

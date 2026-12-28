@@ -256,6 +256,7 @@ const UNIT_TIMESCALE_META = {
   migrants_britain: { study_type: 'thematic', start: 800, end: 2025, span: 1225 },
   monarchy_religion_power: { study_type: 'ks3_enquiry', start: 1517, end: 1689, span: 172 },
   stuarts_civil_war: { study_type: 'ks3_enquiry', start: 1603, end: 1689, span: 86 },
+  early_modern_empires: { study_type: 'ks3_enquiry', start: 1450, end: 1750, span: 300 },
   ks3_local_history_detective: { study_type: 'ks3_enquiry', start: 43, end: 2023, span: 1980 },
   ocr_alexander: { study_type: 'depth', start: -356, end: -323, span: 33 },
   ocr_cleopatra: { study_type: 'depth', start: -69, end: -30, span: 39 },

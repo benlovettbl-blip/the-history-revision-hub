@@ -73,6 +73,7 @@ const CANONICAL_UNITS = [
   'post_war_britain',
   'second_british_empire',
   'stuarts_civil_war',
+  'early_modern_empires',
   'ks3_local_history_detective',
   'pre_1066_britain',
   'medieval_lives_and_wars',

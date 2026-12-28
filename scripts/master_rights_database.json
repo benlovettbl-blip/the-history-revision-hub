@@ -139471,6 +139471,105 @@
           "attribution": "Ming Kraak Porcelain Cup Salvaged From the VOC Shipwreck Witte Leeuw (Before 1613) — Rijksmuseum, Amsterdam (NG-1978-127-9503-W) (Public Domain (Rijksmuseum CC0)).",
           "verified_date": "2026-12-28",
           "eyes_first_inspected": true
+        },
+        {
+          "asset_path": "/images/early_modern_empires/maps/eme_trailer_map_1_gunpowder_empires.svg",
+          "title": "Afro-Eurasian Gunpowder Empires GIS Map (c. 1450–1700)",
+          "creator": "HistoryStep Cartographic Engine (Natural Earth Public Domain + Historical GIS)",
+          "date": "2026",
+          "repository": "HistoryStep Original Cartography",
+          "rights_status": "HistoryStep Original IP (Natural Earth Public Domain basemap)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/early_modern_empires/maps/eme_trailer_map_1_gunpowder_empires.webp",
+          "title": "Afro-Eurasian Gunpowder Empires GIS Map WebP (c. 1450–1700)",
+          "creator": "HistoryStep Cartographic Engine (Natural Earth Public Domain + Historical GIS)",
+          "date": "2026",
+          "repository": "HistoryStep Original Cartography",
+          "rights_status": "HistoryStep Original IP (Natural Earth Public Domain basemap)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/early_modern_empires/maps/eme_trailer_map_2_global_silver_1700.svg",
+          "title": "Connected Global Silver & Trade Web GIS Map (c. 1571–1700)",
+          "creator": "HistoryStep Cartographic Engine (Natural Earth Public Domain + Historical GIS)",
+          "date": "2026",
+          "repository": "HistoryStep Original Cartography",
+          "rights_status": "HistoryStep Original IP (Natural Earth Public Domain basemap)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/early_modern_empires/maps/eme_trailer_map_2_global_silver_1700.webp",
+          "title": "Connected Global Silver & Trade Web GIS Map WebP (c. 1571–1700)",
+          "creator": "HistoryStep Cartographic Engine (Natural Earth Public Domain + Historical GIS)",
+          "date": "2026",
+          "repository": "HistoryStep Original Cartography",
+          "rights_status": "HistoryStep Original IP (Natural Earth Public Domain basemap)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/early_modern_empires/maps/eme_era_atlas_early_modern_empires_1450_1750.webp",
+          "title": "HistoryStep Historical GIS Map: eme_era_atlas_early_modern_empires_1450_1750",
+          "creator": "HistoryStep Cartographic Engine (Natural Earth Public Domain)",
+          "date": "2026",
+          "repository": "HistoryStep Original Cartography",
+          "rights_status": "HistoryStep Original IP (Natural Earth Public Domain basemap)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/early_modern_empires/maps/eme_l1_ottoman_mediterranean_1453_1566.webp",
+          "title": "HistoryStep Historical GIS Map: eme_l1_ottoman_mediterranean_1453_1566",
+          "creator": "HistoryStep Cartographic Engine (Natural Earth Public Domain)",
+          "date": "2026",
+          "repository": "HistoryStep Original Cartography",
+          "rights_status": "HistoryStep Original IP (Natural Earth Public Domain basemap)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/early_modern_empires/maps/eme_l2_mughal_blank_outline_mono.webp",
+          "title": "HistoryStep Historical GIS Map: eme_l2_mughal_blank_outline_mono",
+          "creator": "HistoryStep Cartographic Engine (Natural Earth Public Domain)",
+          "date": "2026",
+          "repository": "HistoryStep Original Cartography",
+          "rights_status": "HistoryStep Original IP (Natural Earth Public Domain basemap)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/early_modern_empires/maps/eme_l2_mughal_india_1526_1658.webp",
+          "title": "HistoryStep Historical GIS Map: eme_l2_mughal_india_1526_1658",
+          "creator": "HistoryStep Cartographic Engine (Natural Earth Public Domain)",
+          "date": "2026",
+          "repository": "HistoryStep Original Cartography",
+          "rights_status": "HistoryStep Original IP (Natural Earth Public Domain basemap)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/early_modern_empires/maps/eme_l3_ming_qing_maritime_silver_1405_1750.webp",
+          "title": "HistoryStep Historical GIS Map: eme_l3_ming_qing_maritime_silver_1405_1750",
+          "creator": "HistoryStep Cartographic Engine (Natural Earth Public Domain)",
+          "date": "2026",
+          "repository": "HistoryStep Original Cartography",
+          "rights_status": "HistoryStep Original IP (Natural Earth Public Domain basemap)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/early_modern_empires/maps/eme_l4_print_science_networks_1450_1687.webp",
+          "title": "HistoryStep Historical GIS Map: eme_l4_print_science_networks_1450_1687",
+          "creator": "HistoryStep Cartographic Engine (Natural Earth Public Domain)",
+          "date": "2026",
+          "repository": "HistoryStep Original Cartography",
+          "rights_status": "HistoryStep Original IP (Natural Earth Public Domain basemap)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/early_modern_empires/maps/eme_l5_americas_silver_exchange_1492_1550.webp",
+          "title": "HistoryStep Historical GIS Map: eme_l5_americas_silver_exchange_1492_1550",
+          "creator": "HistoryStep Cartographic Engine (Natural Earth Public Domain)",
+          "date": "2026",
+          "repository": "HistoryStep Original Cartography",
+          "rights_status": "HistoryStep Original IP (Natural Earth Public Domain basemap)",
+          "commercial_use_permitted": true
         }
       ]
     }

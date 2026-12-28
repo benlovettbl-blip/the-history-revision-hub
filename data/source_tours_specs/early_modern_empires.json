@@ -1,0 +1,671 @@
+{
+  "unitId": "early_modern_empires",
+  "tours": [
+    {
+      "id": "eme_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "early_modern_empires_l1_ottoman_empire_suleiman_banner"
+      ],
+      "title": "Sultan Mehmed II Advancing on Constantinople (1453)",
+      "eyebrow": "OTTOMAN COURT PAINTING • 1453 SCENE",
+      "image": "/images/early_modern_empires/eme_l1_constantinople_1453.jpg",
+      "credit": "Fausto Zonaro, Mehmed II Advancing Toward Constantinople, 1903 (Public Domain)",
+      "styleSuffix": "speaking with crisp BBC documentary pace and coiled historical tension",
+      "watchQuestion": "Teams of oxen strain beside a young rider in crimson and gold: what clue here hints that force alone would never keep three continents loyal?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Oxen & Bronze",
+          "scale": 1.68,
+          "originX": 78,
+          "originY": 62,
+          "text": "Thick ropes lash a colossal bronze barrel onto wooden rollers as teams of dark oxen heave it across spring grass toward distant stone walls."
+        },
+        {
+          "id": "b2",
+          "label": "2. The White Charger",
+          "scale": 1.62,
+          "originX": 30,
+          "originY": 56,
+          "text": "Beside the gun rides twenty-one-year-old Sultan Mehmed the Second, red brocade blazing above a prancing white stallion as green and crimson banners snap behind him."
+        },
+        {
+          "id": "b3",
+          "label": "3. Walls on the Horizon",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 48,
+          "text": "Cannon fire shattered Constantinople’s ancient gates in 1453 — yet holding Europe, Asia, and North Africa for four centuries demanded far more than bronze barrels."
+        }
+      ]
+    },
+    {
+      "id": "eme_l1_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "l1_eme_src_a"
+      ],
+      "matchImageSubstrings": [
+        "eme_l1_dardanelles_cannon.png"
+      ],
+      "title": "Ottoman Cast-Bronze Great Bombard (1464)",
+      "eyebrow": "MILITARY ENGINEERING • 1464",
+      "image": "/images/early_modern_empires/eme_l1_dardanelles_cannon.png",
+      "credit": "Dardanelles Gun cast by Munir Ali, 1464 · Royal Armouries Fort Nelson (Public Domain)",
+      "styleSuffix": "speaking with sharp forensic fascination like a curator inspecting cast bronze",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Cavernous Muzzle",
+          "scale": 1.72,
+          "originX": 18,
+          "originY": 56,
+          "text": "Nearly seventeen tonnes of green-patinaed bronze open into a mouth wide enough to swallow a massive carved marble boulder — cast by Ottoman engineer Munir Ali in 1464."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Screwed Mid-Joint",
+          "scale": 1.75,
+          "originX": 66,
+          "originY": 38,
+          "text": "Notice the thick notched collar near the rear: engineers cast the gun in two giant halves that twisted together with iron levers so oxen could haul it across rough mountain roads."
+        },
+        {
+          "id": "b3",
+          "label": "3. Foundry State Power",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pouring molten bronze on this scale proved Ottoman mastery of tax collection, skilled metalworkers, and battlefield engineering long before European rivals caught up."
+        }
+      ]
+    },
+    {
+      "id": "eme_l1_src_d",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "l1_eme_src_d"
+      ],
+      "matchImageSubstrings": [
+        "eme_l1_mohacs_miniature.jpg"
+      ],
+      "title": "Janissaries & Chained Cannons at Mohács (1526)",
+      "eyebrow": "OTTOMAN MINIATURE • SULEYMANNAME",
+      "image": "/images/early_modern_empires/eme_l1_mohacs_miniature.jpg",
+      "credit": "Battle of Mohács (1526), Ottoman court miniature from the Suleymanname (Public Domain)",
+      "styleSuffix": "speaking with vivid tactical clarity tracing a battlefield formation",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Gun Wall",
+          "scale": 1.75,
+          "originX": 44,
+          "originY": 38,
+          "text": "Straight down the centre runs a vertical barrier of gilded bronze wheels — Ottoman cannons chained tightly side by side to stop charging Hungarian cavalry dead."
+        },
+        {
+          "id": "b2",
+          "label": "2. White-Capped Musketeers",
+          "scale": 1.72,
+          "originX": 74,
+          "originY": 44,
+          "text": "Directly behind those gun barrels stand ranked Janissaries in tall white felt caps, shoulder to shoulder, waiting to loose disciplined volleys of matchlock fire."
+        },
+        {
+          "id": "b3",
+          "label": "3. Knights Against Volleys",
+          "scale": 1.12,
+          "originX": 30,
+          "originY": 50,
+          "text": "Heavy armoured horsemen charged from the left with lances raised, only to crash into chained artillery — crushing Hungary’s royal army in under two hours."
+        }
+      ]
+    },
+    {
+      "id": "eme_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "early_modern_empires_l2_mughal_india_akbar_nur_jahan_banner"
+      ],
+      "title": "The Taj Mahal & Mughal Gardens, Agra",
+      "eyebrow": "MUGHAL ARCHITECTURE • AGRA, INDIA",
+      "image": "/images/early_modern_empires/eme_l2_taj_mahal_agra.jpg",
+      "credit": "Wikimedia Commons contributor · Taj Mahal, Agra (CC BY-SA)",
+      "styleSuffix": "speaking with luminous composure and quiet historical curiosity",
+      "watchQuestion": "Perfect white marble rises above mirrored gardens and cypress trees: what hidden system of taxes, weavers, and court politics funded splendour on this scale?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Bulbous Dome",
+          "scale": 1.64,
+          "originX": 50,
+          "originY": 30,
+          "text": "Pale Makrana marble swells into a soaring onion dome flanked by four slender minarets — a monument built by Shah Jahan using twenty thousand skilled artisans."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mirrored Water Axis",
+          "scale": 1.56,
+          "originX": 50,
+          "originY": 64,
+          "text": "Down the central channel, trimmed cypress hedges frame a still pool reflecting every arch — Persian garden geometry transplanted seamlessly onto northern India’s river plain."
+        },
+        {
+          "id": "b3",
+          "label": "3. Wealth Behind Marble",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 46,
+          "text": "Marble monuments are easy to photograph, yet the deeper puzzle sits behind the stone: how did Mughal rulers govern a vast Hindu-majority realm that generated a quarter of world output?"
+        }
+      ]
+    },
+    {
+      "id": "eme_l2_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "l2_eme_src_b"
+      ],
+      "matchImageSubstrings": [
+        "eme_l2_akbarnama_abul_fazl.jpg"
+      ],
+      "title": "Abu’l-Fazl Presenting the Akbarnama to Akbar",
+      "eyebrow": "MUGHAL COURT PAINTING • c. 1596",
+      "image": "/images/early_modern_empires/eme_l2_akbarnama_abul_fazl.jpg",
+      "credit": "Govardhan (attr.), Abu’l-Fazl Presenting the Akbarnama to Akbar, c. 1596–1602 (Public Domain)",
+      "styleSuffix": "speaking with perceptive visual detail like an art historian reading court politics",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Knelt Historian",
+          "scale": 1.72,
+          "originX": 46,
+          "originY": 38,
+          "text": "Kneeling on a bright blue carpet under a red sandstone pavilion, scholar Abu’l-Fazl lifts an open illustrated chronicle straight into Emperor Akbar’s reach."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mixed Court Ranks",
+          "scale": 1.64,
+          "originX": 22,
+          "originY": 46,
+          "text": "Scan the standing nobles along both rails: Muslim and Hindu Rajput courtiers wear richly tied turbans side by side, visually broadcasting Akbar’s policy of peaceful inclusion."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crafted Imperial Image",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Remember who paid the painter — Akbar commissioned this glowing chronicle himself, making it priceless proof of how he wanted subjects and rivals to see his justice."
+        }
+      ]
+    },
+    {
+      "id": "eme_l2_src_d",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "l2_eme_src_d"
+      ],
+      "matchImageSubstrings": [
+        "eme_l2_nur_jahan_coin.jpg"
+      ],
+      "title": "Silver Rupee Struck in the Name of Empress Nur Jahan",
+      "eyebrow": "MUGHAL COINAGE • PATNA MINT, c. 1624",
+      "image": "/images/early_modern_empires/eme_l2_nur_jahan_coin.jpg",
+      "credit": "Silver Rupee of Empress Nur Jahan & Jahangir, Patna Mint, c. 1624 (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with crisp delight at an extraordinary survival of female sovereignty",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Her Name in Silver",
+          "scale": 1.75,
+          "originX": 29,
+          "originY": 48,
+          "text": "Cut deeply across the left silver face, flowing Persian letters spell out a name almost unheard of on Islamic royal coinage: Nur Jahan, the Empress Queen."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shared Royal Stamp",
+          "scale": 1.75,
+          "originX": 72,
+          "originY": 48,
+          "text": "Turn to the matching side: the rhyming couplet declares that by Emperor Jahangir’s order, metal gained a hundred splendours through Nur Jahan’s royal name."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sovereignty in Every Market",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 50,
+          "text": "In the Mughal world, striking coins was the clearest legal mark of sovereignty — proving Nur Jahan governed publicly across markets from Patna to Agra."
+        }
+      ]
+    },
+    {
+      "id": "eme_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "early_modern_empires_l3_ming_qing_china_silver_banner"
+      ],
+      "title": "Hall of Supreme Harmony — Beijing’s Forbidden City",
+      "eyebrow": "IMPERIAL BEIJING • MING & QING CAPITAL",
+      "image": "/images/early_modern_empires/eme_l3_forbidden_city_hall.jpg",
+      "credit": "Wikimedia Commons contributor · Forbidden City panorama, Beijing (CC BY-SA)",
+      "styleSuffix": "speaking with wide architectural sweep and sharp investigative intrigue",
+      "watchQuestion": "Yellow glazed roofs stretch across marble terraces far inland from the sea: why did emperors who built the world’s largest fleets choose Beijing’s palace walls instead?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Three-Tiered Marble",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 56,
+          "text": "Triple white marble staircases rise like carved waves toward crimson pillars and sweeping imperial-yellow tiles — built after 1406 to anchor China’s capital near the northern frontier."
+        },
+        {
+          "id": "b2",
+          "label": "2. Vast Stone Courtyard",
+          "scale": 1.55,
+          "originX": 26,
+          "originY": 64,
+          "text": "Across this colossal stone square, tens of thousands of court officials could kneel in silence before the Son of Heaven — a stage designed to project calm order."
+        },
+        {
+          "id": "b3",
+          "label": "3. Closed or Connected?",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 52,
+          "text": "Ending ocean armadas after 1433 looked like shutting the door — yet silver coins from half a world away still poured relentlessly toward these palace gates."
+        }
+      ]
+    },
+    {
+      "id": "eme_l3_src_e",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "l3_eme_src_e"
+      ],
+      "matchImageSubstrings": [
+        "eme_l3_kangxi_astronomers.jpg"
+      ],
+      "title": "The Kangxi Emperor With Astronomers (c. 1690–1705)",
+      "eyebrow": "BEAUVAIS TAPESTRY • c. 1690–1705",
+      "image": "/images/early_modern_empires/eme_l3_kangxi_astronomers.jpg",
+      "credit": "The Astronomers, French Beauvais wool-and-silk tapestry, c. 1690–1705 (Public Domain)",
+      "styleSuffix": "speaking with bright curiosity about cross-cultural science and European imagination",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Brass Sky Rings",
+          "scale": 1.68,
+          "originX": 66,
+          "originY": 54,
+          "text": "Inside a scarlet-draped pavilion sits a towering brass armillary sphere beside an observer raising a long wooden telescope skyward — instruments shared across Beijing’s imperial observatory."
+        },
+        {
+          "id": "b2",
+          "label": "2. Emperor & Globe",
+          "scale": 1.68,
+          "originX": 20,
+          "originY": 62,
+          "text": "On the left, the scarlet-robed Kangxi Emperor rests his hand on a giant celestial globe while conversing calmly with a white-bearded Jesuit scholar holding dividers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Seen Through French Looms",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Woven in France from Jesuit letters, the palm trees and peacocks reveal European fantasy — yet the core truth holds: Kangxi tested foreign science strictly on China’s terms."
+        }
+      ]
+    },
+    {
+      "id": "eme_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "early_modern_empires_l4_renaissance_print_science_banner"
+      ],
+      "title": "Open Spread of a Gutenberg Bible (1450s)",
+      "eyebrow": "MOVABLE METAL TYPE • MAINZ, c. 1455",
+      "image": "/images/early_modern_empires/eme_l4_gutenberg_bible.jpg",
+      "credit": "Gutenberg Bible open in display case, Mainz printing c. 1455 (Public Domain / CC BY)",
+      "styleSuffix": "speaking with crisp precision and quiet amazement at early print craft",
+      "watchQuestion": "Razor-straight ink columns sit beside hand-painted red initials: how did casting tiny reusable metal letters shake churches, kings, and ancient science alike?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Forty-Two Crisp Lines",
+          "scale": 1.65,
+          "originX": 46,
+          "originY": 44,
+          "text": "Every black letter aligns down razor-straight vertical margins — pressed cleanly from cast metal pieces dipped in oily ink instead of copied slowly by tired monastery quills."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hand-Painted Initials",
+          "scale": 1.72,
+          "originX": 60,
+          "originY": 42,
+          "text": "Spot the glowing red and blue initials brushed in by hand afterwards: early printers blended brand-new mechanical speed with the familiar beauty of medieval manuscripts."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ideas Beyond Censors",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 50,
+          "text": "Within fifty years, presses multiplied millions of books across Europe — carrying Islamic optics, star charts, and bold new experiments faster than any ruler could silence."
+        }
+      ]
+    },
+    {
+      "id": "eme_l4_src_c",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "l4_eme_src_c"
+      ],
+      "matchImageSubstrings": [
+        "eme_l4_galileo_moon.png"
+      ],
+      "title": "Galileo’s Engraved Moon Drawings (1610)",
+      "eyebrow": "SIDEREUS NUNCIUS • VENICE, 1610",
+      "image": "/images/early_modern_empires/eme_l4_galileo_moon.png",
+      "credit": "Galileo Galilei, Sidereus Nuncius (The Starry Messenger), Venice, 1610 (Public Domain)",
+      "styleSuffix": "speaking with electric scientific wonder like watching the night sky change forever",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Jagged Shadow Line",
+          "scale": 1.74,
+          "originX": 48,
+          "originY": 20,
+          "text": "Look along the boundary where sunlit white meets ink-black night on the top Moon: instead of a smooth curve, the shadow breaks into jagged rocky teeth."
+        },
+        {
+          "id": "b2",
+          "label": "2. Craters Catching Light",
+          "scale": 1.75,
+          "originX": 28,
+          "originY": 50,
+          "text": "Halfway down on the left, a deep circular bowl sits straddling the twilight edge — its far rim catching bright sunlight exactly like mountain peaks on Earth."
+        },
+        {
+          "id": "b3",
+          "label": "3. Five Engravings Break Myth",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 52,
+          "text": "Printed across Europe in March 1610, these five copperplate Moons shattered two thousand years of ancient teaching that heavenly bodies were smooth, flawless spheres."
+        }
+      ]
+    },
+    {
+      "id": "eme_l4_src_e",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "l4_eme_src_e"
+      ],
+      "matchImageSubstrings": [
+        "eme_l4_merian_butterfly.jpg"
+      ],
+      "title": "Maria Sibylla Merian’s Suriname Plate (1705)",
+      "eyebrow": "NATURAL HISTORY ENGRAVING • 1705",
+      "image": "/images/early_modern_empires/eme_l4_merian_butterfly.jpg",
+      "credit": "Maria Sibylla Merian, Metamorphosis Insectorum Surinamensium, 1705 (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with warm admiration for careful empirical fieldwork",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Caterpillar on Chewed Leaf",
+          "scale": 1.82,
+          "originX": 38,
+          "originY": 48,
+          "text": "Crawling along a nibbled green hibiscus leaf sits a pale bristly caterpillar — drawn straight from living insects Maria Sibylla Merian raised and observed in South America."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cocoon to Yellow Moth",
+          "scale": 1.78,
+          "originX": 36,
+          "originY": 24,
+          "text": "Follow the stem upwards: beside a tight oval cocoon near the swelling bud, a delicate speckled yellow moth spreads its wings in mid-air."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fieldwork Over Guesswork",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 48,
+          "text": "Published in Amsterdam in 1705 with help from Indigenous and enslaved observers in Suriname, Merian’s plate proved insects transformed by biology rather than springing from mud."
+        }
+      ]
+    },
+    {
+      "id": "eme_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "early_modern_empires_l5_aztec_inca_spanish_conquest_banner"
+      ],
+      "title": "Megalithic Limestone Walls of Sacsayhuamán, Cusco",
+      "eyebrow": "INCA ENGINEERING • CUSCO, PERU",
+      "image": "/images/early_modern_empires/eme_l5_sacsayhuaman_cusco.jpg",
+      "credit": "Wikimedia Commons contributor · Sacsayhuamán megalithic stonework, Cusco (CC BY-SA)",
+      "styleSuffix": "speaking with grounded respect and analytical edge",
+      "watchQuestion": "Multi-tonne boulders lock together without mortar high in the Andes: how could a handful of Spanish soldiers ever topple empires capable of engineering like this?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Giant Shaped Boulder",
+          "scale": 1.62,
+          "originX": 26,
+          "originY": 52,
+          "text": "Towering higher than two grown adults in the foreground stands a single dressed limestone block — dragged uphill without iron chisels, draft horses, or wheeled carts."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mortarless Earthquake Joints",
+          "scale": 1.68,
+          "originX": 56,
+          "originY": 46,
+          "text": "Trace the zigzagging joints stretching across the ridge: Inca masons ground multi-sided stones so tightly together that centuries of Andean earthquakes still cannot shake them loose."
+        },
+        {
+          "id": "b3",
+          "label": "3. Beyond Steel Swords",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 50,
+          "text": "Standing before walls like these destroys the lazy myth of weak kingdoms — proving we must check Indigenous alliances, civil war, and deadly smallpox to explain what really happened."
+        }
+      ]
+    },
+    {
+      "id": "eme_l5_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "l5_eme_src_b"
+      ],
+      "matchImageSubstrings": [
+        "eme_l5_malintzin_codex.jpg"
+      ],
+      "title": "Malintzin, Cortés & Tlaxcalan Lords — Lienzo de Tlaxcala",
+      "eyebrow": "INDIGENOUS CODEX • c. 1552",
+      "image": "/images/early_modern_empires/eme_l5_malintzin_codex.jpg",
+      "credit": "Lienzo de Tlaxcala (1892 facsimile of c. 1552 Indigenous original, Public Domain)",
+      "styleSuffix": "speaking with sharp detective clarity unpacking Indigenous political agency",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Malintzin Commands Centre",
+          "scale": 1.78,
+          "originX": 78,
+          "originY": 48,
+          "text": "Standing taller than the seated bearded Spaniard beside her, Malintzin points cleanly forward — the Indigenous artist drew her as the diplomatic voice holding the whole room together."
+        },
+        {
+          "id": "b2",
+          "label": "2. Feathered Tlaxcalan Lords",
+          "scale": 1.68,
+          "originX": 30,
+          "originY": 46,
+          "text": "Facing them on the left three standing feathered Tlaxcalan leaders and one seated lord appear in long white cloaks, gesturing calmly as proud allies negotiating terms against their bitter Aztec rivals."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provisions & Alliance",
+          "scale": 1.12,
+          "originX": 48,
+          "originY": 72,
+          "text": "Beneath their feet sit turkeys, caged birds, and heaped tortillas — Tlaxcala’s own pictorial record proving Spain never conquered Tenochtitlán without massive Indigenous backing."
+        }
+      ]
+    },
+    {
+      "id": "eme_l5_src_d",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "l5_eme_src_d"
+      ],
+      "matchImageSubstrings": [
+        "eme_l5_guaman_poma_khipu.png"
+      ],
+      "title": "Guaman Poma’s Inca Chief Accountant With Khipu (c. 1615)",
+      "eyebrow": "ANDEAN PROTEST MANUSCRIPT • c. 1615",
+      "image": "/images/early_modern_empires/eme_l5_guaman_poma_khipu.png",
+      "credit": "Felipe Guaman Poma de Ayala, Nueva corónica y buen gobierno, p. 360, c. 1615 (Public Domain)",
+      "styleSuffix": "speaking with resonant respect for a remarkable surviving Indigenous voice",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Knotted String Records",
+          "scale": 1.72,
+          "originX": 48,
+          "originY": 54,
+          "text": "Stretched between both hands hangs a wide khipu — dozens of knotted cords that stored harvest totals, troop numbers, and tribute across thousands of miles of mountain road."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Yupana Grid",
+          "scale": 1.85,
+          "originX": 18,
+          "originY": 82,
+          "text": "Drop down to the lower-left corner: black and white dots fill a neat twenty-square grid called a yupana, the Andean calculating board paired directly with knotted cords."
+        },
+        {
+          "id": "b3",
+          "label": "3. Drawn Eighty Years Later",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 48,
+          "text": "Andean nobleman Felipe Guaman Poma penned this inside a twelve-hundred-page protest to Spain’s king around 1615 — proving Indigenous administration and memory refused to disappear."
+        }
+      ]
+    },
+    {
+      "id": "eme_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "early_modern_empires_l6_early_modern_global_comparison_banner"
+      ],
+      "title": "Asian Silk, Painted Fan & Lacquerware From the Manila Galleon",
+      "eyebrow": "PACIFIC TRADE CARGO • 17TH CENTURY",
+      "image": "/images/early_modern_empires/eme_l6_manila_galleon_goods.jpg",
+      "credit": "Wikimedia Commons contributor · Manila Galleon Asian trade goods (CC BY-SA)",
+      "styleSuffix": "speaking with poised investigative curiosity uniting the whole unit",
+      "watchQuestion": "Chinese embroidered silk, painted folding fans, and carved boxes crossed the Pacific to Mexico: what does Europe’s craving for Asian luxury reveal about who led the globe in 1700?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Embroidered Floral Silk",
+          "scale": 1.68,
+          "originX": 68,
+          "originY": 62,
+          "text": "Soft pink blossoms and curving blue-green vines shimmer across fringed cream silk — woven in Chinese workshops specifically to travel east across the Pacific toward Acapulco."
+        },
+        {
+          "id": "b2",
+          "label": "2. Painted Fan & Mother-of-Pearl",
+          "scale": 1.72,
+          "originX": 30,
+          "originY": 44,
+          "text": "Beside the silk stand a black-and-gold painted folding fan and an inlaid box — luxury Asian goods prized across Mexico City, Madrid, Amsterdam, and London alike."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Held Economic Gravity?",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 52,
+          "text": "European ships sailed the Pacific route, yet look at what filled their holds going east versus west: silver paid to enter Asia’s booming workshops, testing old claims of early European supremacy."
+        }
+      ]
+    },
+    {
+      "id": "eme_l6_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "l6_eme_src_b"
+      ],
+      "matchImageSubstrings": [
+        "eme_l6_ortelius_titlepage.jpg"
+      ],
+      "title": "Abraham Ortelius’s Theatrum Orbis Terrarum Title Page (1606)",
+      "eyebrow": "ALLEGORICAL WORLD ATLAS • 1570 / 1606",
+      "image": "/images/early_modern_empires/eme_l6_ortelius_titlepage.jpg",
+      "credit": "Abraham Ortelius, Theatrum Orbis Terrarum, London 1606 after 1570 Antwerp original (Public Domain)",
+      "styleSuffix": "speaking with sharp historiographical scepticism unpacking visual bias",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crowned Europe Enthroned",
+          "scale": 1.76,
+          "originX": 50,
+          "originY": 16,
+          "text": "High above the blue title tablet sits Europe wearing a golden crown, gripping a royal sceptre in one hand and resting the other firmly over a globe topped with a cross."
+        },
+        {
+          "id": "b2",
+          "label": "2. Asia & Africa Flanking",
+          "scale": 1.65,
+          "originX": 22,
+          "originY": 52,
+          "text": "Below her on the left stands richly robed Asia holding a smoking incense burner, balanced on the right by sun-crowned Africa — rich worlds deliberately placed a step lower."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ambition Versus 1700 Reality",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 62,
+          "text": "Reclining America lies at the very foot of the page: Ortelius drew European ambition, not economic fact — because in 1700 China and India still produced over half of world output."
+        }
+      ]
+    }
+  ]
+}

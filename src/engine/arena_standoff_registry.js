@@ -37,6 +37,7 @@ import { MEDIEVAL_ENGLAND_STANDOFFS } from './arena_standoffs/medieval_england.j
 import { MEDIEVAL_LIVES_AND_WARS_STANDOFFS } from './arena_standoffs/medieval_lives_and_wars.js';
 import { MONARCHY_RELIGION_POWER_STANDOFFS } from './arena_standoffs/monarchy_religion_power.js';
 import { STUARTS_CIVIL_WAR_STANDOFFS } from './arena_standoffs/stuarts_civil_war.js';
+import { EARLY_MODERN_EMPIRES_STANDOFFS } from './arena_standoffs/early_modern_empires.js';
 import { KS3_LOCAL_HISTORY_DETECTIVE_STANDOFFS } from './arena_standoffs/ks3_local_history_detective.js';
 import { KS3_MIGRATION_BRITAIN_STANDOFFS } from './arena_standoffs/ks3_migration_britain.js';
 import { PRE_1066_BRITAIN_STANDOFFS } from './arena_standoffs/pre_1066_britain.js';
@@ -115,6 +116,7 @@ export const ARENA_STANDOFF_REGISTRY = {
   medieval_lives_and_wars: MEDIEVAL_LIVES_AND_WARS_STANDOFFS,
   monarchy_religion_power: MONARCHY_RELIGION_POWER_STANDOFFS,
   stuarts_civil_war: STUARTS_CIVIL_WAR_STANDOFFS,
+  early_modern_empires: EARLY_MODERN_EMPIRES_STANDOFFS,
   ks3_local_history_detective: KS3_LOCAL_HISTORY_DETECTIVE_STANDOFFS,
   ks3_migration_britain: KS3_MIGRATION_BRITAIN_STANDOFFS,
   pre_1066_britain: PRE_1066_BRITAIN_STANDOFFS,

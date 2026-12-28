@@ -290,7 +290,21 @@
             ],
             "discussion_prompt": "Which factor mattered most for keeping the Ottoman Empire stable over centuries—gunpowder armies, written Kanun law, or the millet system?",
             "prose_hash": "ad4d196f0a2b"
-          }
+          },
+          "plate_tabs": [
+            {
+              "label": "Süleymaniye",
+              "image": "/images/early_modern_empires/eme_l1_suleymaniye_mosque.jpg",
+              "image_alt": "Marble courtyard arches and grey lead domes of the Süleymaniye Mosque designed by Mimar Sinan in Istanbul",
+              "caption": "Courtyard of the Süleymaniye Mosque in Istanbul, designed by chief architect Mimar Sinan for Suleiman I in the 1550s (CC BY-SA 3.0)."
+            },
+            {
+              "label": "Iznik Tile",
+              "image": "/images/early_modern_empires/museum/eme_mus_iznik_tile.jpg",
+              "image_alt": "Rectangular Ottoman Iznik tile glazed in deep cobalt blue with white triple-orb cintamani medallions, emerald rings, coral-red spots, and wavy white bands",
+              "caption": "Ottoman Iznik Tile with Cintamani Pattern (c. 1570s, Metropolitan Museum of Art, CC0): Imperial kilns at Iznik dressed mosques, kitchens, and Topkapi halls in glowing quartz glaze."
+            }
+          ]
         }
       ],
       "sources": [
@@ -1268,7 +1282,10 @@
             ],
             "discussion_prompt": "Which pillar made Mughal India most significant globally—its religious toleration under Akbar, Nur Jahan’s rare female sovereignty, or its quarter share of world wealth?",
             "prose_hash": "695ed8420c81"
-          }
+          },
+          "image": "/images/early_modern_empires/museum/eme_mus_mughal_khanjar.jpg",
+          "image_alt": "Mughal khanjar dagger with curved pale nephrite jade hilt inlaid with gold floral vines and black velvet scabbard stitched with white beads and turquoise",
+          "caption": "Mughal Nephrite Jade-Hilted Khanjar Dagger (17th century, Metropolitan Museum of Art, CC0): Imported Central Asian jade inlaid with gold vines signalled royal favour at the world’s wealthiest court."
         }
       ],
       "sources": [
@@ -2227,7 +2244,10 @@
             "continuity_anchor": "Chinese workshops still anchored global silver demand even after state ocean fleets ended.",
             "discussion_prompt": "Was stopping Zheng He’s voyages in 1433 a mistake, or a sensible choice for an empire facing northern threats?",
             "prose_hash": "ded784073f06"
-          }
+          },
+          "image": "/images/early_modern_empires/museum/eme_mus_ming_porcelain_vase.jpg",
+          "image_alt": "Tall cylindrical Ming blue-and-white porcelain vase painted with cobalt mountains and a scholar riding horseback under a silk canopy parasol",
+          "caption": "Ming Blue-and-White Cylindrical Porcelain Vase (17th century, Jingdezhen Kilns, CC0): Persian cobalt and Chinese white kaolin clay pulled global silver straight into China."
         }
       ],
       "sources": [
@@ -3064,7 +3084,21 @@
           "isReversed": true,
           "image": "/images/early_modern_empires/eme_l4_printing_workshop.jpg",
           "image_alt": "Historical copperplate engraving of an early modern European printing shop with typesetters arranging metal letters and pressmen pulling a wooden screw press",
-          "caption": "An early modern European printing workshop showing typesetters and pressmen pulling sheets, engraved by Daniel Chodowiecki (Public Domain)."
+          "caption": "An early modern European printing workshop showing typesetters and pressmen pulling sheets, engraved by Daniel Chodowiecki (Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "Print Shop",
+              "image": "/images/early_modern_empires/eme_l4_printing_workshop.jpg",
+              "image_alt": "Historical copperplate engraving of an early modern European printing shop with typesetters arranging metal letters and pressmen pulling a wooden screw press",
+              "caption": "An early modern European printing workshop showing typesetters and pressmen pulling sheets, engraved by Daniel Chodowiecki (Public Domain)."
+            },
+            {
+              "label": "1569 Astrolabe",
+              "image": "/images/early_modern_empires/museum/eme_mus_arsenius_astrolabe.jpg",
+              "image_alt": "Circular gilt-brass planispheric astrolabe engraved in Louvain in 1569 with flame-shaped brass star pointers and a diagonal engraved rule",
+              "caption": "Gilt-Brass Planispheric Astrolabe by Arsenius (Louvain, 1569, Musée des Arts et Métiers, CC BY-SA 3.0): Precision European sky instruments built directly on centuries of Islamic and Greek astronomy."
+            }
+          ]
         },
         {
           "act": 3,
@@ -4135,7 +4169,21 @@
           "isReversed": true,
           "image": "/images/early_modern_empires/eme_l5_inca_khipu.jpg",
           "image_alt": "Surviving Inca khipu made of hundreds of dyed brown, cream, and blue cotton cords knotted neatly along a curved main cord",
-          "caption": "Surviving Inca knotted khipu cord used by Andean accountants to record numbers, tribute, and stores (Larco Museum, CC BY-SA 3.0)."
+          "caption": "Surviving Inca knotted khipu cord used by Andean accountants to record numbers, tribute, and stores (Larco Museum, CC BY-SA 3.0).",
+          "plate_tabs": [
+            {
+              "label": "Inca Khipu",
+              "image": "/images/early_modern_empires/eme_l5_inca_khipu.jpg",
+              "image_alt": "Surviving Inca khipu made of hundreds of dyed brown, cream, and blue cotton cords knotted neatly along a curved main cord",
+              "caption": "Surviving Inca knotted khipu cord used by Andean accountants to record numbers, tribute, and stores (Larco Museum, CC BY-SA 3.0)."
+            },
+            {
+              "label": "Inca Kero",
+              "image": "/images/early_modern_empires/museum/eme_mus_inca_kero.jpg",
+              "image_alt": "Carved dark Andean hardwood flaring kero drinking vessel with horizontal lower ridges and a sculpted puma gripping the right rim",
+              "caption": "Inca Carved Hardwood Ceremonial Kero (15th–16th century, Walters Art Museum, Public Domain): Paired wooden cups sealed maize-beer toasts and preserved Andean memory after conquest."
+            }
+          ]
         },
         {
           "act": 5,
@@ -5088,7 +5136,10 @@
           "theme_heading": "One Silver Coin Around the World (1571–1700)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Follow one stamped Spanish <strong>piece of eight</strong> to see who held true trade pull in 1700. Dug from rock at <strong>Potosí</strong>, the coin crossed the sea on a <strong>Manila galleon</strong>. Other coins crossed the Atlantic to Seville, London, and Dutch ports, yet silver rarely stayed in Europe long.</p><p class=\"prose-p\">Western traders had to ship full chests of silver straight to Surat, Dhaka, and Guangzhou. Asian buyers wanted almost no wool or iron from Europe. In return, Asian ports sent out fine muslin, green tea, silk, and Jingdezhen bowls. Europe sailed wide oceans, yet Asia ran the world’s top workshops.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Follow one stamped Spanish <strong>piece of eight</strong> to see who held true trade pull in 1700. Dug from rock at <strong>Potosí</strong>, the coin crossed the sea on a <strong>Manila galleon</strong>. Other coins crossed the Atlantic to Seville, London, and Dutch ports, yet silver rarely stayed in Europe long.</p><p class=\"prose-p\">Western traders had to ship full chests of silver straight to Surat, Dhaka, and Guangzhou. Asian buyers wanted almost no wool or iron from Europe. In return, Asian ports sent out fine muslin, green tea, silk, and Jingdezhen bowls. Europe sailed wide oceans, yet Asia ran the world’s top workshops.</p>",
-          "isReversed": true
+          "isReversed": true,
+          "image": "/images/early_modern_empires/museum/eme_mus_witte_leeuw_bowl.jpg",
+          "image_alt": "Delicate white Chinese kraak porcelain cup painted in cobalt-blue panels with a jagged V-shaped break from the 1613 Witte Leeuw shipwreck",
+          "caption": "Ming Kraak Porcelain Cup From the Witte Leeuw (before 1613, Rijksmuseum, Public Domain): Sunk off St Helena aboard a Dutch East India ship, proving European fleets crossed oceans chasing Asian craft."
         },
         {
           "act": 3,

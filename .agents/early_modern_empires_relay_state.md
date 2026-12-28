@@ -1,6 +1,6 @@
 # `early_modern_empires` — Overnight Relay State & Morning Report
 
-- **Overall Status:** `IN PROGRESS — Leg 2 COMPLETE · Spawning Leg 3`
+- **Overall Status:** `IN PROGRESS — Leg 3 COMPLETE · Spawning Leg 4`
 - **Protocol:** `.agents/early_modern_empires_relay_protocol.md`
 - **Unit ID:** `early_modern_empires` (*Gunpowder & Oceanic Empires, c. 1450–1750*, 6 enquiries, Year 8, `ks3_standard: "v3"`)
 - **relay_model:** `gemini-4-neon-high`
@@ -18,9 +18,9 @@
 | Leg | Scope | Conversation ID | Status | Commit | Double-Check |
 | :-: | :--- | :--- | :--- | :--- | :--- |
 | **1/4** | Step 0 + Waves 1–2 Authoring, GIS Maps, Eyes-First Visuals, Open-Drawer QA (`$0` TTS) | `9309c2a1-01fd-4993-a84c-4e4024719a64` | `✅ COMPLETE` | `e6214e252` | Pass #1 ✅ (15 critical + polish + 4 UI defects fixed; 19/19 CLI gates PASS) |
-| **2/4** | Wave 3: Studio TTS, Literary Audio, Core v2 Workbook + MS + Full-Colour Textbook + Retrieval + Bib, PNG QA, R2 Sync | `c6b62e76-f75c-414e-bbf0-b7eff02d29f8` | `✅ COMPLETE` | `PENDING_HASH` | Pass #2 ✅ (7 critical + 4 polish defects fixed; 114/114 Studio MP3s + 13/13 PDFs + R2 sync 0 failed) |
-| **3/4** | Waves 4–5: Core + Deep Wiring (`DW:8/8`), Tours + Trailer, 6 Cinema Stories, 6 Museum V2 Exhibits + Audio, R2 Sync | `PENDING` | `LAUNCHING` | — | Pass #3 PENDING |
-| **4/4** | Independent Deep QA, Live R2 HTTP 200, Multi-Surface Chromium QA, Tracker Sync, Pre-Push Gate & Release | `PENDING` | `PENDING` | — | Pass #4 PENDING |
+| **2/4** | Wave 3: Studio TTS, Literary Audio, Core v2 Workbook + MS + Full-Colour Textbook + Retrieval + Bib, PNG QA, R2 Sync | `c6b62e76-f75c-414e-bbf0-b7eff02d29f8` | `✅ COMPLETE` | `c43aca6d2` | Pass #2 ✅ (7 critical + 4 polish defects fixed; 114/114 Studio MP3s + 13/13 PDFs + R2 sync 0 failed) |
+| **3/4** | Waves 4–5: Core + Deep Wiring (`DW:8/8`), Tours + Trailer, 6 Cinema Stories, 6 Museum V2 Exhibits + Audio, R2 Sync | `6d4618e6-f2b0-4a1c-82ac-dd21a79da2f7` | `✅ COMPLETE` | `PENDING_COMMIT` | Pass #3 ✅ (6 critical + 5 polish defects fixed; `T1:0 T2:0 PDFs:7 DW:8/8✅ FM: Trio— Cin✅ Tour+Tr✅ Mus✅`; 36 Studio MP3s synced to R2) |
+| **4/4** | Independent Deep QA, Live R2 HTTP 200, Multi-Surface Chromium QA, Tracker Sync, Pre-Push Gate & Release | `PENDING` | `LAUNCHING` | — | Pass #4 PENDING |
 
 ---
 
@@ -53,12 +53,27 @@ All **7 Critical defects**, **4 Polish items**, and **2 Freshness/Museum pre-fli
 7. **Banned Decorative Tier-2 Term (`bullion`) in Classroom Textbook:** Replaced `"global bullion"` → `"global silver"` on pp. 2 & 3 (`scripts/components/master_textbook_registry.cjs`) and recompiled 16p Textbook (`30/30` verbatim blocks, `audit:textbook-pure` PASS).
 8. **Polish & Freshness Fixes:** Updated `L4` (`1450–1705`) & `L5` (`1492–1615`) task dates, added `Pomeranz & Subrahmanyam` to L6 p. 13 header, varied Front Cover `secondOverviewPara`, added inline `↓ Link:` fill lines on p. 3, tagged `tier: "schema"` & `"causal"` on quiz items (unlocking full `▸ / ▸▸ / ▸▸▸` ramp on Retrieval Companion), and resolved 2 duplicate Visual Story Sheet outcome images (`verify_unit_freshness.cjs` 100% FRESH).
 
-- **Pass #3 (Leg 3 — Wiring & Flagship Media):** Pending
+### Pass #3 (Leg 3 — Waves 4–5 Wiring & Flagship Media · Subagent `19531192-381d-431f-91ea-fd7d33b8e1b9` + Eyes-First/Ears-First QA)
+All **6 Critical defects**, **all 5 Polish items**, and **1 Ears-First pronunciation catch** were fixed, delta-recompiled, and re-verified (`T1:0 T2:0`, `PDFs: 7`, `DW:8/8✅`, `FM: Trio— Cin✅ Tour+Tr✅ Mus✅`, `audit:provenance` `7,440` assets `0` violations, `verify_unit_freshness` 100% FRESH, `verify_sanitization` `21,075` files `0` issues):
+1. **Cinema Quick Stories `graphicIdx` Sync & `verdict3` Finale:** Added explicit `graphicIdx` (`[0,0,1,2,3,4,4,5,6,6]`) across all 60 beats (`L1–L6`) in `data/quick_story_cinema/early_modern_empires.json`, recompiled `public/data/quick_story_cinema/early_modern_empires.json`, and re-synced all 6 Visual Story Sheet HTMLs so every beat matches its top graphic and `b8`/`b9` execute the smooth 2-turn `verdict3` card reveal.
+2. **Resources Drawer Missing Printable PDFs (`src/data/unit_resources_catalog.js`):** Added full `textbook`, `workbook` (+ Mark Scheme HTML/PDF), `retrieval` (+ Answer Key HTML/PDF), `literaryAnthology`, and `sourceBibliography` entries to `UNIT_RESOURCES_CATALOG.early_modern_empires` (`PDFs: 0` → `PDFs: 7`).
+3. **Trailer Maps 1 & 2 Factual & Cartography Polish (`scripts/generate_early_modern_empires_trailer_maps.cjs`):** Corrected Map 2 pin from `"Mughal Bengal (~25% Output)"` → `"Mughal India (~25% Output)"` anchored at Agra, repositioned `"Manila Galleon Hub (1571)"` clear of the dashed Cape route and right edge, expanded Map 2 cartouche legend cleanly to all 6 items, and removed unlabelled Safavid purple tint from Map 1 (both re-verified Eyes-First: `0 overlaps, 0 clips`).
+4. **Catch the AI Case 2 `s4` Grounding (`public/data/catch_the_ai_cases.json`):** Added `early_modern_empires::2::D` (Jingdezhen jar) and `early_modern_empires::3::A` (Basel 1572 Latin edition) to `validSourceUids` (`0` grounding warnings).
+5. **Unit Trailer `b5` Panorama Replacement (`data/unit_overtures_specs/early_modern_empires.json`):** Replaced the `5.08:1` Forbidden City panorama (modern tourists in `cover` crop) on `b5` with a crisp historical diptych (`eme_l3_zheng_he_giraffe.jpg` + `eme_l3_ming_porcelain_jar.jpg`, `$0.00` TTS).
+6. **Banned Tier-2 Terms (`AGENTS.md` §4.3) & British Spelling / Visual Precision:** Replaced `"bullion"` → `"silver"` (Museum V2 `eme_02` + Cinema L3 g2), `"clamoured"` → `"competed"` (Cinema L3 `b3`), `"seventeen tons"` / `"Multi-ton"` → `"seventeen tonnes"` / `"Multi-tonne"` (`eme_l1_src_a`, `eme_l5_banner`), `"four feathered leaders"` → `"three standing feathered Tlaxcalan leaders and one seated lord"` (`eme_l5_src_b`), `"stitched pearls"` → `"stitched white beads"` (Museum `eme_02`), `"crisp Latin numbers"` / `"pocket computer"` → `"crisp degree numbers and Latin labels"` / `"brass sky computer"` (Museum `eme_04`), varied `quickCheck[3]` correct answer indices across all 6 Cinema lessons, and added `ttsText` for `Mohács` & `Sinan` on Cinema L1 `b7`.
+7. **Museum V2 Gate 9 In-Lesson Plate Wiring (`data/early_modern_empires.json`):** Wired all 6 Museum V2 exhibits cleanly into L1–L6 `plate_tabs` / un-imaged blocks while keeping narrative prose SHA-1 100% locked (`0` Museum V2 violations for `early_modern_empires`).
+
 - **Pass #4 (Leg 4 — Final Release Auditor):** Pending
 
 ---
 
 ## Live R2 & Audit Verification Summary
+- **Leg 3 Waves 4–5 Wiring, Flagship Media & R2 Inventory (`100% PASS`, `0` Edge fallbacks):**
+  - **Core + Deep Wiring (`T1:0 T2:0`, `PDFs: 7`, `DW:8/8✅`):** Wired `scheme_of_work_data.js`, `unit_resources_catalog.js` (Textbook, Workbook + MS, Retrieval + AK, Literary Anthology, Source Bibliography, Era Atlases), `people_v2_data.js` (5 comparisons across 12 `key_individuals`), `iconic_lesson_visuals.js`, `verified_pdf_manifest.js` (14 PDFs), `arena_corners/early_modern_empires.js`, `arena_standoffs/early_modern_empires.js`, `catch_the_ai_cases.json` (3 cases, `0` grounding warnings) + `catch_the_ai_lesson_map.js`, `build_cross_archive_index.mjs` (30 sources embedded), `source_tour_engine.js`, `curriculum_strands.js/.cjs`, `keyword_search.js`, `layout.js`, `mobile_app_shell.js`, `build_library_index.cjs`, `sync_spotlight_stage_answers.cjs`.
+  - **Guided Source Tours + Scored Unit Trailer (`Tour+Tr✅`):** 16 single-voice Studio tours (`8` Male / `8` Female, 6 banners with `watchQuestion` + 10 visual sources) + 11-beat Gen-2 Unit Trailer (`eme_unit_cover_voice.mp3` `118.5s` + Lyria 3.5 pure-instrumental `eme_unit_cover_score.mp3` `118.5s`) + 2 new 1600×900 Historical GIS trailer maps (`0 overlaps, 0 clips`).
+  - **6 × 10-Beat Cinema Quick Stories (`Cin✅`):** 60 beats across Cast A + Cast B British Studio voices (`avgWps 12.2`, `maxSentWords 24`, `readingAge 14.0`, `0` portraits, `0` deictics, `60/60` explicit `graphicIdx`, 6 stitched MP3s + 6 synced HTML Visual Story Sheets).
+  - **Unexpected Museum V2 (`Mus✅`):** `src/data/museum_v2/units/early_modern_empires.js` (`eme_01`..`eme_06`), 6/6 Gate 9 in-lesson plate tabs wired, 6 Gemini Studio Audio Close-Looks (`eme_01..06.mp3`, `overlap 21–39%`, `0` bare pre-1900 years).
+  - **Cloudflare R2 Sync:** `31 + 5` delta audio uploads (`0` failed) & `74` PDF uploads (`0` failed, incl. updated `early_modern_empires_source_bibliography.pdf`).
 - **Leg 2 Wave-3 Audio, Print & R2 Inventory (`100% PASS`, `0` Edge fallbacks):**
   - **Studio Audio (`114` MP3s, `0` tiny/zero-byte):** `30` Narrative Blocks + `6` Cold-Open Prologues + `30` Layer 3 Sources + `42` Visual Story Sheet clips + `6` Literary Companion tracks (`r0..r5.mp3`), all with exact acoustic `timings.json` & SHA-256 `audio_hashes.json`.
   - **Canonical Print Suite (`13` PDFs `pdf-parse` verified):** `16p` Core KS3 v2 Pupil Workbook (`3.47 MB`), `13p` Page-Matched Teacher Mark Scheme (`1.12 MB`), `6 × 2p` per-lesson Workbook slices, `16p` Full-Colour Master Textbook (`2.92 MB`, `30/30` verbatim blocks), `8p` Gen-2 Retrieval Companion (`1.24 MB`, `70` Qs) + `3p` Printable Answer Key (`355 KB`) + Interactive Web Answer Key, `8p` Literary Companion Magazine Anthology (`2.11 MB`), and `6p` Standalone Source Bibliography (`537 KB`).

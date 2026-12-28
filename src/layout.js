@@ -108,6 +108,7 @@ export function refreshSidebarUnits() {
       'medieval_world_connected',
       'monarchy_religion_power',
       'stuarts_civil_war',
+      'early_modern_empires',
       'ks3_local_history_detective',
       'first_british_empire',
       'age_of_revolutions',
