@@ -166,12 +166,18 @@ export function renderDashboard() {
       return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
     });
 
-  // KS3 Grouping (All 12 Units — Period-Band Agnostic for Flexible 2-Year or 3-Year School Adoption)
+  // KS3 Grouping (All 22 Live KS3 Units — Period-Band Agnostic for Flexible 2-Year or 3-Year School Adoption)
   const ks3Meta = {
+    pre_1066_britain: { year: 7, eraGroup: 'ks3-early', stage: 'ks3', eraBadge: 'KS3 • Before 1066', stageLabel: 'KS3 • Early Britain' },
     water_and_sanitation: { year: 7, eraGroup: 'ks3-early', stage: 'ks3', eraBadge: 'KS3 • Thematic', stageLabel: 'KS3 • Thematic Study' },
     medieval_england: { year: 7, eraGroup: 'ks3-early', stage: 'ks3', eraBadge: 'KS3 • Medieval', stageLabel: 'KS3 • Medieval' },
+    medieval_lives_and_wars: { year: 7, eraGroup: 'ks3-early', stage: 'ks3', eraBadge: 'KS3 • Medieval', stageLabel: 'KS3 • Medieval Britain' },
     medieval_world_connected: { year: 7, eraGroup: 'ks3-early', stage: 'ks3', eraBadge: 'KS3 • World Study', stageLabel: 'KS3 • World Study' },
-    monarchy_religion_power: { year: 7, eraGroup: 'ks3-early', stage: 'ks3', eraBadge: 'KS3 • Early Modern', stageLabel: 'KS3 • Early Modern' },
+    ks3_migration_britain: { year: 7, eraGroup: 'ks3-early', stage: 'ks3', eraBadge: 'KS3 • Migration', stageLabel: 'KS3 • Migration Through Time' },
+    monarchy_religion_power: { year: 8, eraGroup: 'ks3-early', stage: 'ks3', eraBadge: 'KS3 • Early Modern', stageLabel: 'KS3 • Early Modern' },
+    stuarts_civil_war: { year: 8, eraGroup: 'ks3-early', stage: 'ks3', eraBadge: 'KS3 • Three Kingdoms', stageLabel: 'KS3 • Early Modern Britain' },
+    early_modern_empires: { year: 8, eraGroup: 'ks3-empire', stage: 'ks3', eraBadge: 'KS3 • Global Study', stageLabel: 'KS3 • Global Empires' },
+    ks3_local_history_detective: { year: 7, eraGroup: 'ks3-early', stage: 'ks3', eraBadge: 'KS3 • Local Study', stageLabel: 'KS3 • Statutory Local Study' },
     first_british_empire: { year: 8, eraGroup: 'ks3-empire', stage: 'ks3', eraBadge: 'KS3 • Slavery & Abolition', stageLabel: 'KS3 • Empire, Slavery & Abolition' },
     age_of_revolutions: { year: 8, eraGroup: 'ks3-empire', stage: 'ks3', eraBadge: 'KS3 • Revolutions & Rights', stageLabel: 'KS3 • Revolutions & Rights' },
     industrialisation_and_empire: { year: 8, eraGroup: 'ks3-empire', stage: 'ks3', eraBadge: 'KS3 • Industry & Reform', stageLabel: 'KS3 • Industry & Reform' },
@@ -466,6 +472,12 @@ export function renderDashboard() {
 
     const positionFallbacks = {
       the_shoah: 'center 20%',
+      pre_1066_britain: 'center 42%',
+      medieval_lives_and_wars: 'center 42%',
+      ks3_migration_britain: 'center 38%',
+      stuarts_civil_war: 'center 45%',
+      early_modern_empires: 'center 35%',
+      ks3_local_history_detective: 'center 42%',
       monarchy_religion_power: 'center 12%',
       first_british_empire: 'center 52%',
       medieval_england: 'center 38%',
@@ -770,7 +782,7 @@ export function renderDashboard() {
       const meta = ks3Meta[u.id] || { year: 7, stage: 'ks3', stageLabel: 'KS3' };
       html += renderUnitCard(u, idx, meta);
     });
-    if (units.some((u) => u.id === 'ks2_local_history_detective')) {
+    if (units.some((u) => u.id === 'ks2_local_history_detective') && !ks3Units.some((u) => u.id === 'ks3_local_history_detective')) {
       const lhThumb = getAssetUrl('/images/thumbs/ks2_local_history_detective.webp', 'ks2_local_history_detective');
       const lhHero = getAssetUrl('/units/ks2_local_history_detective/assets/banner_unit_hero.jpg', 'ks2_local_history_detective');
       html += `
