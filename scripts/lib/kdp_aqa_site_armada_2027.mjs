@@ -229,7 +229,7 @@ export const ARMADA_2027_CRITERIA = [
         items: [
           { t: 'Stop the Rendezvous', d: 'England did not need to sink all 130 ships — it only had to **keep fleet and army apart**.', l: 'Disrupting Calais denied Spain victory even before Gravelines peaked.' },
           { t: 'Privy Council Beacons', d: '**Burghley and Walsingham** linked hilltop **warning beacons** from Cornwall right to London.', l: 'Rapid alerts rallied local JPs and county militias within hours.' },
-          { t: 'Tilbury River Defence', d: 'The Earl of **Leicester** gathered **16,000 militia** behind earthworks and a river boom at Tilbury.', l: 'A backup land shield protected London if the fleet broke through.' },
+          { t: 'Tilbury River Defence', d: 'The Earl of **Leicester** gathered **up to 16,000 militia** behind earthworks and a river boom at Tilbury.', l: 'A backup land shield protected London if the fleet broke through.' },
         ],
       },
       {
@@ -363,7 +363,7 @@ export const ARMADA_2027_CRITERIA = [
         headline: 'Justin of Nassau’s Blockade',
         items: [
           { t: 'Admiral Justin of Nassau', d: 'Commanded **flat-bottomed Dutch flyboats** guarding Dunkirk and Nieuwpoort creeks.', l: 'Denied Parma safe sea access so veteran Spanish troops sat stranded.' },
-          { t: 'Elizabeth I at Tilbury', d: 'On **9 Aug OS (19 Aug NS)**, Elizabeth addressed **16,000 militia** wearing steel breastplate armour.', l: 'Projected fearless Protestant resolve uniting nobles and townspeople.' },
+          { t: 'Elizabeth I at Tilbury', d: 'On **9 Aug OS (19 Aug NS)**, Elizabeth addressed **up to 16,000 militia** wearing steel breastplate armour.', l: 'Projected fearless Protestant resolve uniting nobles and townspeople.' },
           { t: 'Earl of Leicester', d: 'Robert Dudley led **Tilbury’s land defences** despite earlier setbacks in the **1585–86 Netherlands** campaign.', l: 'Trusted royal favourite organised earthworks, rations, and Thames river booms.' },
         ],
       },
@@ -544,7 +544,7 @@ export const ARMADA_2027_PHASES = [
     dates: '8 August – September 1588',
     mapSvgPath: '/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route.svg',
     summary:
-      'Close-range rapid broadsides battered scattered Spanish galleons off Gravelines on 8 August, Elizabeth rallied 16,000 militia at Tilbury (9 Aug OS / 19 Aug NS), and September gales wrecked over 24 anchorless ships off Scotland and western Ireland.',
+      'Close-range rapid broadsides battered scattered Spanish galleons off Gravelines on 8 August, Elizabeth rallied up to 16,000 militia at Tilbury (9 Aug OS / 19 Aug NS), and September gales wrecked over 24 anchorless ships off Scotland and western Ireland.',
     hotspots: [
       {
         label: '1. Battle of Gravelines (8 Aug)',
@@ -553,8 +553,8 @@ export const ARMADA_2027_PHASES = [
       },
       {
         label: '2. Tilbury Fort & Thames Militia',
-        note: 'Leicester fortified Tilbury with a river boom and ~16,000 militia, where Elizabeth I delivered her 9 Aug OS / 19 Aug NS speech in breastplate armour to rally Protestant resolve.',
-        hint: 'Link Leicester’s 16,000 militia, river boom, and 9 Aug OS / 19 Aug NS royal propaganda.',
+        note: 'Leicester fortified Tilbury with a river boom and up to 16,000 militia, where Elizabeth I delivered her 9 Aug OS / 19 Aug NS speech in breastplate armour to rally Protestant resolve.',
+        hint: 'Link Leicester’s up to 16,000 militia, river boom, and 9 Aug OS / 19 Aug NS royal propaganda.',
       },
       {
         label: '3. Scotland & Ireland Storm Wrecks',
@@ -621,7 +621,7 @@ export const ARMADA_2027_LINKER = [
 ];
 
 export const ARMADA_2027_WHOS_WHO = [
-  { name: 'Queen Elizabeth I', role: 'Monarch (1558–1603)', era: 'England', detail: 'Backed navy reform, signed 1585 Nonsuch, rallied 16,000 militia at Tilbury (9 Aug OS / 19 Aug NS).', link: 'Projected unity & divine Protestant favour.' },
+  { name: 'Queen Elizabeth I', role: 'Monarch (1558–1603)', era: 'England', detail: 'Backed navy reform, signed 1585 Nonsuch, rallied up to 16,000 militia at Tilbury (9 Aug OS / 19 Aug NS).', link: 'Projected unity & divine Protestant favour.' },
   { name: 'Charles Howard', role: 'Lord High Admiral', era: 'England', detail: 'Aristocratic commander aboard Ark Royal; blended caution with aggressive fireship tactics.', link: 'Held rival captains inside one strategy.' },
   { name: 'Sir Francis Drake', role: 'Vice-Admiral (Revenge)', era: 'England', detail: 'Raided Cadiz (1587), seized weather gauge, pushed Calais fireships & close Gravelines fire.', link: 'Turned boldness into tactical panic.' },
   { name: 'Sir John Hawkins', role: 'Treasurer of the Navy', era: 'England', detail: 'Rebuilt royal fleet into faster, sturdier warships and improved sailors’ pay and rations.', link: 'Decades of reform paid off in 1588.' },
@@ -659,11 +659,11 @@ export const ARMADA_2027_UPGRADES = [
   ['“English warships were sleeker and lower in the water than tall Spanish galleons.”', 'Hawkins’s low-slung race-built galleons let Howard seize the upwind weather gauge off Plymouth, denying Spain the close boarding combat Philip II’s escort strategy relied upon.'],
   ['“On 7–8 August the English floated eight burning fireships into Calais harbour.”', 'The midnight Calais fireships forced panicked Spanish captains to cut anchor cables, shattering Medina Sidonia’s protective crescent and leaving ships defenceless against later Atlantic gales.'],
   ['“Shallow sandbanks off Dunkirk stopped the Duke of Parma from sailing out.”', 'Shallow Flemish shoals combined with Justin of Nassau’s Dutch flyboats under the 1585 Treaty of Nonsuch severed Spain’s naval escort from its ~17,000-man Dunkirk embarkation force.'],
-  ['“Queen Elizabeth visited Tilbury Fort in August 1588 to give a speech to soldiers.”', 'Elizabeth’s Tilbury appearance on 9 Aug OS (19 Aug NS) alongside 16,000 militia projected fearless Protestant majesty and cemented domestic loyalty just as Gravelines ended invasion peril.'],
+  ['“Queen Elizabeth visited Tilbury Fort in August 1588 to give a speech to soldiers.”', 'Elizabeth’s Tilbury appearance on 9 Aug OS (19 Aug NS) alongside up to 16,000 militia projected fearless Protestant majesty and cemented domestic loyalty just as Gravelines ended invasion peril.'],
 ];
 
 export const ARMADA_2027_TRAP_COMPARE = {
-  focus: '‘The main reason for the defeat of the Spanish Armada was superior English ship design and gunnery.’ How far do you agree?',
+  focus: '‘The main reason for the defeat of the Spanish Armada was superior English ship design and gunnery.’ How far does a study of the Spanish Armada support this statement?',
   l2Title: 'The Tour-Guide Trap (Level 2 · 6/16)',
   l2Text:
     'English ships were much faster than Spanish ships during the Armada in 1588. They were race-built galleons with lower castles, and their cannons sat on four-wheeled carriages instead of two-wheeled ones. At the Battle of Gravelines on 8 August, the English sailed close to the Spanish and fired lots of broadsides. Also, the English sent eight fireships into Calais at midnight, which made the Spanish cut their anchors and scatter.',
@@ -755,7 +755,7 @@ export const ARMADA_2027_QUIZ_SECTIONS = [
     questions: [
       { q: 'Who served as English Lord High Admiral commanding Ark Royal?', a: '<b>Charles Howard</b>, Baron Howard of Effingham.', era: 'C5' },
       { q: 'Who replaced the veteran Santa Cruz to command Spain’s Armada?', a: 'The <b>Duke of Medina Sidonia</b>.', era: 'C5' },
-      { q: 'Which commander oversaw Tilbury’s 16,000 English militia troops?', a: 'Robert Dudley, <b>Earl of Leicester</b>.', era: 'C5' },
+      { q: 'Which commander oversaw Tilbury’s militia army (up to 16,000 planned)?', a: 'Robert Dudley, <b>Earl of Leicester</b>.', era: 'C5' },
       { q: 'How did the Privy Council help maintain ships before 1588?', a: '<b>Burghley and Walsingham</b> coordinated taxes and dockyards.', era: 'C5' },
       { q: 'Which 1587 royal execution pushed Philip II into final invasion plans?', a: 'Execution of <b>Mary, Queen of Scots</b>.', era: 'C6' },
       { q: 'Give both calendar dates for Elizabeth’s Tilbury speech in 1588.', a: '<b>9 Aug OS</b> (Julian) / <b>19 Aug NS</b> (Gregorian).', era: 'C6' },
@@ -779,7 +779,7 @@ export const ARMADA_2027_QUIZ_SECTIONS = [
       { q: 'Which English trading company grew from post-1588 maritime confidence?', a: 'The <b>East India Company</b> (1600).', era: 'C7' },
       { q: 'In what decade were John Pine’s famous Armada engravings published?', a: 'Published in <b>1739</b> after 1590s tapestries.', era: 'C7' },
       { q: 'In which century was van Wieringen’s Armada marine painting created?', a: 'Early <b>17th century</b> (c. 1620–25).', era: 'C7' },
-      { q: 'Which single word describes how long guns differed from English culverins?', a: 'Spain lacked nimble, <b>fast-reloading</b> naval carriages.', era: 'C7' },
+      { q: 'What range advantage did long-barrelled English culverins hold over heavier Spanish cannon?', a: 'Fired smaller shot at <b>longer range</b> with flatter paths.', era: 'C7' },
     ],
   },
 ];
@@ -795,7 +795,7 @@ export const ARMADA_2027_WORKED_MODELS = [
     paragraphs: [
       'A study of the 1588 Spanish Armada strongly supports the claim that superior English tactics and naval technology were the decisive driver behind defeat. Under Treasurer Sir John Hawkins, master shipwright Matthew Baker redesigned English warships into sleek, low-lying race-built galleons such as Ark Royal and Revenge, riding lower with longer keels than Spain’s tall floating fortresses. Warping out of Plymouth against the tide on 30 July to seize the upwind weather gauge, Lord Admiral Charles Howard and Sir Francis Drake dictated fighting range past Portland Bill and the Isle of Wight. Inside gun decks, compact four-wheeled truck carriages let English crews haul cannon back, swab, and reload significantly faster than Spanish gunners wrestling heavy two-wheeled siege carts. When eight days of Channel gunfire failed to crack the Duke of Medina Sidonia’s seven-mile defensive crescent, Howard and Drake’s midnight 7 August Calais fireships panicked captains into cutting irreplaceable storm anchors, driving scattered galleons straight into crushing close-range English broadsides at Gravelines on 8 August.',
       'Nevertheless, English brilliance operated inside fatal strategic and geographical traps built into King Philip II’s plan. Deprived of a single friendly deep-water harbour between Lisbon and Antwerp, Medina Sidonia had nowhere safe to shelter, patch leaks, or collect fresh shot once pushed past Calais. Meanwhile, shallow Flemish sandbanks off Dunkirk blocked deep Spanish hulls from linking up with the Duke of Parma’s waiting barges, while Justin of Nassau’s flat-bottomed Dutch flyboats—secured through Elizabeth’s 1585 Treaty of Nonsuch—penned roughly seventeen thousand troops ready to embark from Parma’s wider twenty-seven-thousand-strong Army of Flanders. Earlier, Drake’s 1587 Cadiz raid had burned seasoned barrel staves, leaving Spanish rations spoiled before sailing.',
-      'Finally, Atlantic storms turned tactical repulse into ruin. Forced north around Scotland by opposing winds without spare anchors or reliable charts, over twenty-four leaking Spanish vessels smashed ashore off Scotland and western Ireland during September gales. Roughly a third of the fleet was wrecked at sea and nearly half failed to return, inspiring celebratory Dutch Flavit Jehovah victory medals while Elizabeth rallied sixteen thousand militia at Tilbury on 9 August Old Style, 19 August New Style.',
+      'Finally, Atlantic storms turned tactical repulse into ruin. Forced north around Scotland by opposing winds without spare anchors or reliable charts, over twenty-four leaking Spanish vessels smashed ashore off Scotland and western Ireland during September gales. Roughly a third of the fleet was wrecked at sea and nearly half failed to return, inspiring Dutch Flavit Jehovah medals while Elizabeth rallied up to sixteen thousand militia at Tilbury on 9 August Old Style, 19 August New Style.',
       'In conclusion, although September gales sank the most ships and Dutch shallow-water geography ruined Spain’s invasion rendezvous, English tactics and naval technology were the main reason for defeat because they actively shattered the intact crescent at Calais and crippled anchorless hulls at Gravelines so Atlantic storms finished Spain off.',
     ],
     verdictLabel: 'Level 4 (16/16 · 0 SPaG)',
@@ -823,7 +823,7 @@ export const ARMADA_2027_WORKED_MODELS = [
     paragraphs: [
       'A study of the 1588 Spanish Armada shows clearly that physical geography and autumn weather dealt Spain its heaviest physical losses. Throughout the campaign, the narrow twenty-one-mile Strait of Dover pinned one hundred and thirty Spanish vessels close to English repair ports and fresh powder stores. Farther east, shallow Flemish sandbanks off Dunkirk prevented deep-hulled Spanish galleons from closing in to collect roughly seventeen thousand troops ready to embark from the Duke of Parma’s wider twenty-seven-thousand-strong Army of Flanders. Worse still, prevailing south-westerly winds barred any retreat down the Channel after Gravelines, driving leaking vessels around Scotland and onto the jagged, poorly mapped Atlantic coasts of Scotland and western Ireland, where fierce September gales wrecked over twenty-four ships.',
       'Yet geography and weather alone did not outweigh English military tactics, because skilled commanders repeatedly turned natural conditions into lethal weapons. On 30 July, Lord Admiral Charles Howard and Sir Francis Drake hauled Sir John Hawkins’s sleek race-built galleons out of Plymouth Sound against the incoming tide at night to capture the upwind weather gauge. Past Portland Bill and the Isle of Wight on 3 and 4 August, disciplined squadrons denied Spain sheltered Solent anchorage and shoved the fleet toward Dover. Above all, midnight tidal currents at Calais worked only because English leaders deliberately drifted eight pitch-soaked fireships straight into the crowded Spanish anchorage on 7 August, sparking panic that forced captains to cut irreplaceable heavy storm anchors.',
-      'Human warfare also dictated both combat damage and political control before the storms ever struck. Off Gravelines on 8 August, compact four-wheeled naval gun carriages enabled rapid close-range broadsides that shredded Spanish masts and rudders, sinking or beaching five warships and breaking fleet cohesion. Meanwhile, Elizabeth’s 1585 Treaty of Nonsuch kept Justin of Nassau’s flat-bottomed Dutch flyboats patrolling Dunkirk’s shallows so Parma could never exploit calm summer days to cross the Channel safely towards Tilbury’s sixteen thousand waiting militia.',
+      'Human warfare also dictated both combat damage and political control before the storms ever struck. Off Gravelines on 8 August, compact four-wheeled naval gun carriages enabled rapid close-range broadsides that shredded Spanish masts and rudders, sinking or beaching five warships and breaking fleet cohesion. Meanwhile, Elizabeth’s 1585 Treaty of Nonsuch kept Justin of Nassau’s flat-bottomed Dutch flyboats patrolling Dunkirk’s shallows so Parma could never exploit calm summer days to cross the Channel safely towards Tilbury’s up to sixteen thousand waiting militia.',
       'In conclusion, September gales wrecked roughly a third of the Armada and shallow Flemish sands ruined Spain’s invasion junction, yet weather did not outweigh human military skill. Storms finished off a beaten fleet only because English seamanship, Calais fireships, Gravelines gunnery, and Dutch blockaders trapped Spain without anchors, repairs, or a northern port.',
     ],
     verdictLabel: 'Level 4 (16/16 · 0 SPaG)',
@@ -866,13 +866,13 @@ export const ARMADA_2027_UNSEEN_PACKS = [
     title: 'Royal Leadership & Protestant Faith',
     stem: '‘The Spanish Armada campaign reveals that Elizabethan England was united by strong royal leadership and Protestant faith.’ How far does a study of the Spanish Armada support this statement? Explain your answer. You should refer to the Spanish Armada and your contextual knowledge. [16 marks]',
     planPrompts: [
-      'Factor 1 (Unity, Crown & Faith): Tilbury 9 Aug OS / 19 Aug NS, 16,000 militia, beacon chain, loyal English Catholics, St Paul’s & Flavit Jehovah.',
+      'Factor 1 (Unity, Crown & Faith): Tilbury 9 Aug OS / 19 Aug NS, up to 16,000 militia, beacon chain, loyal English Catholics, St Paul’s & Flavit Jehovah.',
       'Factor 2 (Practical Divisions & Limits): Drake vs Frobisher tension, low powder, typhus & sour ale, 1589 Counter-Armada failure.',
       'Factor 3 (Other Military/Strategic Drivers): Race-built ships, 4-wheeled carriages, Dutch blockade, Atlantic storms.',
       'Sustained Verdict: How far did royal propaganda reflect true unity versus practical naval survival?',
     ],
     paragraphs: [
-      'A study of the 1588 Spanish Armada gives strong evidence that strong royal leadership and Protestant resolve rallied Elizabethan England during acute danger. On 9 August Old Style, 19 August New Style, Queen Elizabeth rode before roughly sixteen thousand militia gathered by the Earl of Leicester behind earthworks and a river chain boom at Tilbury, wearing burnished steel breastplate armour over white velvet. Backed by Burghley and Walsingham’s Privy Council coordinating coastal warning beacons from Cornwall to London, her appearance projected fearless majesty across Europe. Crucially, Philip II’s gamble that English Catholics would rise against a heretic queen failed; memories of northern plots such as Babington in 1586 had hardened loyalty, and Catholic gentry joined county militias to defend England. Later, November’s St Paul’s Thanksgiving and Dutch Flavit Jehovah victory medals cast survival as divine Protestant favour.',
+      'A study of the 1588 Spanish Armada gives strong evidence that strong royal leadership and Protestant resolve rallied Elizabethan England during acute danger. On 9 August Old Style, 19 August New Style, Queen Elizabeth rode before up to sixteen thousand militia gathered by the Earl of Leicester behind earthworks and a river chain boom at Tilbury, wearing burnished steel breastplate armour over white velvet. Backed by Burghley and Walsingham’s Privy Council coordinating coastal warning beacons from Cornwall to London, her appearance projected fearless majesty across Europe. Crucially, Philip II’s gamble that English Catholics would rise against a heretic queen failed; memories of northern plots such as Babington in 1586 had hardened loyalty, and Catholic gentry joined county militias to defend England. Later, November’s St Paul’s Thanksgiving and Dutch Flavit Jehovah victory medals cast survival as divine Protestant favour.',
       'Yet treating 1588 purely as a triumph of flawless unity overlooks serious practical strains and internal friction. At sea, English captains sometimes clashed sharply; on 31 July Drake briefly broke night watch to capture the crippled treasure ship Rosario, angering Martin Frobisher. English warships also ran dangerously short of gunpowder during Channel chases, while sour beer, poor victualling, and outbreak of typhus killed thousands of sailors in home ports straight after the fighting ended. Nor did victory produce lasting security: the 1589 Counter-Armada collapsed off Portugal and expensive Spanish warfare continued until 1604, triggering steep 1590s tax resentment.',
       'Moreover, unity and morale alone could never stop one hundred and thirty Spanish vessels crossing Dover Strait. England survived chiefly through hard material factors: Sir John Hawkins’s decade-long redesign of race-built galleons, compact four-wheeled truck carriages out-reloading Spanish siege carts at Gravelines, Justin of Nassau’s Dutch flyboats sealing Dunkirk under the 1585 Treaty of Nonsuch, and September Atlantic gales smashing anchorless hulls off Scotland and Ireland.',
       'In conclusion, the Armada campaign clearly shows strong royal leadership and genuine cross-faith national loyalty strengthening home defence from beacon hills to Tilbury Fort. However, propaganda masked real supply flaws, captain rivalries, and post-1588 war costs, meaning faith and leadership rallied the country while naval engineering, Dutch allies, and storms actually won the sea fight.',
@@ -898,7 +898,7 @@ export const ARMADA_2027_UNSEEN_PACKS = [
     paragraphs: [
       'A study of the 1588 Spanish Armada gives powerful support to the claim that aggressive English tactics during forty-eight decisive hours at Calais and Gravelines broke Spain’s invasion threat. For eight earlier days from Plymouth past the Isle of Wight, cautious long-range gunfire had failed to split the Duke of Medina Sidonia’s disciplined seven-mile crescent. Only when Lord Admiral Charles Howard and Sir Francis Drake boldly launched eight pitch-soaked English fireships downwind into crowded Calais Roads at midnight on 7 August did panic shatter Spanish order. Although zero Spanish vessels burned, captains hacked loose heavy storm anchors to flee, scattering directly into close-range English broadsides off Gravelines on 8 August that sank or beached five ships and ended any hope of collecting Parma’s troops.',
       'However, those daring tactics succeeded only because of decades of careful long-term naval and diplomatic preparation. From the 1570s, Navy Treasurer Sir John Hawkins and master shipwright Matthew Baker rebuilt royal warships into nimble, low-castle race-built galleons like Ark Royal and Revenge and equipped gun decks with compact four-wheeled truck carriages enabling rapid reloading. Earlier, Elizabeth’s 1585 Treaty of Nonsuch brought Justin of Nassau’s flat-bottomed Dutch flyboats to seal shallow Flemish shoals off Dunkirk against roughly seventeen thousand waiting troops from Parma’s wider Army of Flanders. Drake’s April 1587 Cadiz raid also sabotaged Spanish planning a year early by burning seasoned oak barrel staves, leaving food and water spoiled before departure.',
-      'Long-term preparation even shaped the physical aftermath once battles ended. Burghley and Walsingham’s Privy Council maintained coastal warning beacons and gathered sixteen thousand militia at Tilbury behind earthworks and a Thames river boom, while Spain’s lack of a friendly northern deep-water port left anchorless retreating hulls exposed to September Atlantic gales smashing over twenty-four vessels off Scotland and western Ireland.',
+      'Long-term preparation even shaped the physical aftermath once battles ended. Burghley and Walsingham’s Privy Council maintained coastal warning beacons and gathered up to sixteen thousand militia at Tilbury behind earthworks and a Thames river boom, while Spain’s lack of a friendly northern deep-water port left anchorless retreating hulls exposed to September Atlantic gales smashing over twenty-four vessels off Scotland and western Ireland.',
       'In conclusion, aggressive tactics at Calais and Gravelines delivered the sharp tactical knockouts that finally split the intact crescent and crippled retreating hulls. Nevertheless, bold night attacks owed more to long-term preparation than chance, because without Hawkins’s race-built warships, four-wheeled carriages, Cadiz sabotage, and the 1585 Dutch blockade, English captains would never have trapped Spain in Calais Roads ready to break.',
     ],
     selfCheck: [
@@ -925,7 +925,7 @@ export const ARMADA_2027_NIGHT_BEFORE = [
   ['0 burned', 'Spanish ships burned by Calais fireships'],
   ['5 ships', 'Sunk or beached at Gravelines (8 Aug)'],
   ['4-wheeled', 'English truck carriages beat siege carts'],
-  ['16,000', 'Militia under Leicester at Tilbury Fort'],
+  ['Up to 16,000', 'Militia under Leicester at Tilbury Fort'],
   ['9 Aug OS', 'Tilbury speech (19 Aug NS Gregorian)'],
   ['24+ wrecks', 'Atlantic gales off Scotland & Ireland'],
   ['Flavit Jehovah', 'Dutch victory medals: God blew & scattered'],

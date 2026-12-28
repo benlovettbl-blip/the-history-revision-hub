@@ -188,7 +188,7 @@ export const HASTINGS_2027_CRITERIA = [
         items: [
           { t: 'Narrow Dry Track', d: 'A single **sandstone ridgeway** threaded north through forest linking Hastings towards **London**.', l: 'Harold deployed astride it so William could not slip round to the capital.' },
           { t: 'Close to Sussex Estates', d: 'Hastings sat inside **Godwinson family lands**, where William’s raids torched villages deliberately.', l: 'Baited Harold into a rapid fight before starving the Normans out.' },
-          { t: 'Caldbeck Hill Muster', d: 'English survivors gathered beside **Hoar Apple Tree** near Senlac before dawn on **14 October**.', l: 'Rushed positioning denied Harold time to rest his exhausted housecarls.' },
+          { t: 'Caldbec Hill Muster', d: 'English survivors gathered beside **Hoar Apple Tree** near Senlac before dawn on **14 October**.', l: 'Rushed positioning denied Harold time to rest his exhausted housecarls.' },
         ],
       },
       {
@@ -283,9 +283,9 @@ export const HASTINGS_2027_CRITERIA = [
       },
       {
         tag: 'OPPOSITE HILL',
-        headline: 'Telham Hill (~360 ft ASL) & Traps',
+        headline: 'Telham Hill (~337–360 ft ASL) & Traps',
         items: [
-          { t: 'Telham Assembly Ridge', d: 'Higher **Telham Hill (~360 ft ASL)** sat opposite Senlac across a wet valley floor.', l: 'Gave William clear panoramic vision to coordinate three army arms.' },
+          { t: 'Telham Assembly Ridge', d: 'Higher **Telham Hill (~337–360 ft ASL)** sat opposite Senlac across a wet valley floor.', l: 'Gave William clear panoramic vision to coordinate three army arms.' },
           { t: 'Exposed Lower Slopes', d: 'Open ground **below Telham Hill** offered zero shield cover once English fyrdmen chased downhill.', l: 'Turned defensive high ground into a fatal trap during feigned retreats.' },
           { t: 'Steep Return Climb', d: 'Tiring English peasants trying to run **back up Senlac’s mud** got cut down from behind.', l: 'Same steep slope that protected them now blocked their escape.' },
         ],
@@ -404,7 +404,7 @@ export const HASTINGS_2027_CRITERIA = [
         items: [
           { t: 'Pope Alexander II’s Banner', d: 'William sailed beneath a **consecrated papal banner**, casting conquest as a **moral crusade**.', l: 'Boosted Norman morale and pressured European kings not to interfere.' },
           { t: 'Harold’s Alleged 1064 Oath', d: 'Normans claimed Harold **swore on holy relics** to support William’s claim, making him an oath-breaker.', l: 'Legitimised invasion as punishment for perjury in Christian eyes.' },
-          { t: 'Halley’s Comet Omen (1066)', d: 'Appeared **April 1066** — woven into Bayeux Scene 32 as warning of **doomed royal pride**.', l: 'Showed how deeply ordinary medieval people read skies as God’s sign.' },
+          { t: 'Halley’s Comet Omen (1066)', d: 'Appeared **April 1066** — stitched into Bayeux Scene 32 as warning of **doomed royal pride**.', l: 'Showed how deeply ordinary medieval people read skies as God’s sign.' },
         ],
       },
       {
@@ -413,7 +413,7 @@ export const HASTINGS_2027_CRITERIA = [
         items: [
           { t: 'Conical Nasal Helmets', d: 'Steel **conical helmets with nose-guards** plus long **chainmail hauberks** defined knightly fashion.', l: 'Offered strong face/torso protection while requiring William to lift his.' },
           { t: 'Teardrop Kite Shields', d: 'Both Normans and housecarls carried **curved kite shields** protecting knees down to shoulders.', l: 'New continental military style designed for mounted lance combat.' },
-          { t: 'Bayeux Tapestry (c. 1070s)', d: 'Commissioned by **Bishop Odo**; English embroiderers wove a **70-metre victory narrative**.', l: 'Key source — yet heavily shaped by Norman patron bias.' },
+          { t: 'Bayeux Tapestry (c. 1070s)', d: 'Commissioned by **Bishop Odo**; English embroiderers stitched a **70-metre victory narrative**.', l: 'Key source — yet heavily shaped by Norman patron bias.' },
         ],
       },
       {
@@ -617,7 +617,7 @@ export const HASTINGS_2027_LINKER = [
   ['Dense Anderida Weald woodland behind the Saxon line', 'Blocked William’s inland march yet hindered orderly English retreat once broken.'],
   ['Ruined Roman walls of Pevensey & Hastings timber fort', 'Secured Normandy’s supply line and provoked Harold into fighting early.'],
   ['Battle Abbey high altar (tradition / Chronicle)', 'Stamped papal penance and permanent Norman religious legitimacy onto Sussex soil.'],
-  ['Open lower slopes facing higher Telham Hill (~360 ft)', 'Let feigned retreats lure raw fyrdmen off high ground into circling horsemen.'],
+  ['Open lower slopes facing higher Telham Hill (~337–360 ft)', 'Let feigned retreats lure raw fyrdmen off high ground into circling horsemen.'],
   ['Panoramic vantage point on Telham Hill opposite Senlac', 'Enabled William to coordinate archers, infantry, and knights for nine hours.'],
 ];
 
@@ -664,7 +664,7 @@ export const HASTINGS_2027_UPGRADES = [
 ];
 
 export const HASTINGS_2027_TRAP_COMPARE = {
-  focus: '‘The main reason William of Normandy won the Battle of Hastings was his superior tactics and leadership.’ How far do you agree?',
+  focus: '‘The main reason William of Normandy won the Battle of Hastings was his superior tactics and leadership.’ How far does a study of the Battle of Hastings support this statement?',
   l2Title: 'The Tour-Guide Trap (Level 2 · 6/16)',
   l2Text:
     'At the Battle of Hastings on 14 October 1066, Harold’s army stood at the top of Senlac Hill in a shieldwall with marshy ground on the sides and forest behind. First William’s archers shot arrows uphill, then his infantry and cavalry charged. When the Bretons ran away, William took off his helmet to show he was alive. Later he used feigned retreats and Harold was killed near dusk.',
@@ -722,7 +722,7 @@ export const HASTINGS_2027_QUIZ_SECTIONS = [
     questions: [
       { q: 'Roughly how long was the sandstone ridge crest at Senlac?', a: 'About <b>750 metres</b> running east-west.', era: 'C3' },
       { q: 'Roughly how high above sea level stood Senlac Ridge?', a: 'Around <b>275 feet ASL</b> above wet valleys.', era: 'C3' },
-      { q: 'Name the higher hill standing directly opposite Senlac Ridge.', a: '<b>Telham Hill</b>, roughly 360 feet ASL.', era: 'C3' },
+      { q: 'Name the higher hill standing directly opposite Senlac Ridge.', a: '<b>Telham Hill</b>, rising roughly 337–360 feet ASL.', era: 'C3' },
       { q: 'What wet natural features blocked Norman cavalry sweeping round Harold’s flanks?', a: '<b>Marshy stream valleys</b> on both sides.', era: 'C3' },
       { q: 'How did woodland behind Harold’s rear affect retreating English troops at dusk?', a: 'It <b>trapped fleeing soldiers</b> in darkness.', era: 'C3' },
       { q: 'What defensive tactic stood shoulder to shoulder along Senlac’s crest?', a: 'An interlocked <b>shield-to-shield line</b>.', era: 'C3' },
@@ -758,7 +758,7 @@ export const HASTINGS_2027_QUIZ_SECTIONS = [
       { q: 'What instant gesture stopped Breton panic during the afternoon crisis?', a: 'William <b>lifted his nasal helmet</b> to show life.', era: 'C5' },
       { q: 'Which warrior half-brother of William rallied knights carrying a club?', a: '<b>Bishop Odo of Bayeux</b>.', era: 'C5' },
       { q: 'Which Pope blessed William’s invasion with a consecrated banner?', a: '<b>Pope Alexander II</b> backing the crusade.', era: 'C6' },
-      { q: 'Which sky omen in April 1066 warned medieval readers of upheaval?', a: '<b>Halley’s Comet</b> woven into Bayeux.', era: 'C6' },
+      { q: 'Which sky omen in April 1066 warned medieval readers of upheaval?', a: '<b>Halley’s Comet</b> stitched into Bayeux.', era: 'C6' },
       { q: 'Roughly how long is the embroidered Bayeux Tapestry narrative cloth?', a: 'About <b>70 metres long</b> on linen.', era: 'C6' },
       { q: 'What Latin words mark the English king’s fall at Bayeux’s finale?', a: '<b>Harold Rex Interfectus Est</b>.', era: 'C6' },
       { q: 'Which two sources link the abbey’s high altar to Harold’s death spot?', a: 'Tradition and the <b>Battle Abbey Chronicle</b>.', era: 'C6' },
@@ -795,13 +795,13 @@ export const HASTINGS_2027_WORKED_MODELS = [
     title: 'Superior Tactics & Leadership',
     stem: '‘The main reason William of Normandy won the Battle of Hastings was his superior tactics and leadership.’ How far does a study of the Battle of Hastings support this statement? Explain your answer. You should refer to the Battle of Hastings and your contextual knowledge. [16 marks]',
     paragraphs: [
-      'A study of the 1066 Battle of Hastings site strongly supports the view that Duke William’s tactics and calm leadership proved decisive once fighting opened on 14 October. Facing a stubborn morning deadlock below Senlac Ridge, William showed remarkable nerve around midday when Breton cavalry broke downhill amid rumours that he lay dead. Shoving back his steel nasal helmet to rally fleeing riders, William cut down isolated English pursuers and turned sudden panic into calculated combined arms. From higher Telham Hill opposite, around three hundred and sixty feet above sea level, William coordinated archers firing high-angle volleys over raised kite shields while Norman knights staged deliberate feigned retreats down the lower slope, luring less disciplined fyrdmen off the crest until horsemen broke through the thinned shieldwall and slew King Harold.',
+      'A study of the 1066 Battle of Hastings site strongly supports the view that Duke William’s tactics and calm leadership proved decisive once fighting opened on 14 October. Facing a stubborn morning deadlock below Senlac Ridge, William showed remarkable nerve around midday when Breton cavalry broke downhill amid rumours that he lay dead. Shoving back his steel nasal helmet to rally fleeing riders, William cut down isolated English pursuers and turned sudden panic into calculated combined arms. From higher Telham Hill opposite, over three hundred and thirty-seven feet above sea level, William coordinated archers firing high-angle volleys over raised kite shields while Norman knights staged deliberate feigned retreats down the lower slope, luring less disciplined fyrdmen off the crest until horsemen broke through the thinned shieldwall and slew King Harold.',
       'However, battlefield geography reveals that terrain nearly handed victory to Anglo-Saxon England instead. Harold deliberately chose the steep 750-metre east-west crest of Senlac Ridge—rising sharply to roughly two hundred and seventy-five feet above sea level—to block the sole dry track threading through the dense Anderida Weald toward London. Protected on both flanks by boggy stream valleys preventing cavalry encirclements, housecarls locked kite shields and swung two-handed Danish axes downward for roughly six hours, draining uphill Norman momentum. Yet once inexperienced fyrdmen chased downhill into open ground below Telham Hill, that same steep climb and wooded rear trapped shattered English soldiers.',
       'Pre-battle preparation and English fatigue across Sussex also heavily shaped the outcome. Landing unopposed inside Pevensey’s ruined Roman walls on 28 September, William erected a pre-cut timber motte-and-bailey castle at Hastings to guard his Channel lifeline while ravaging Harold’s local estates. That calculated pressure forced Harold to race roughly 250 miles south straight after crushing Harald Hardrada at Stamford Bridge on 25 September, arriving exhausted without archers or fresh northern levies under Earls Edwin and Morcar.',
       'Overall, while Senlac Ridge’s steep slopes created six hours of stalemate and Stamford Bridge fatigue weakened Harold’s army beforehand, William’s steady nerve and combined-arms use of feigned retreats and plunging archery proved the decisive catalyst that cracked an unbroken shieldwall—remembered later when William founded Benedictine Battle Abbey, where contemporary tradition and the Battle Abbey Chronicle place the high altar over the spot where Harold fell.',
     ],
     verdictLabel: 'Level 4 (16/16 · 0 SPaG)',
-    criteriaHit: ['Location: Pevensey, Stamford Bridge, Senlac, London track', 'Function: Blocking London vs forcing decisive win', 'Structure & Terrain: 750m ridge (~275 ft ASL), Telham (~360 ft), marshy flanks', 'People: William, Harold, Hardrada, Edwin & Morcar', 'Culture & Legacy: Nasal helmet, kite shields, Battle Abbey Chronicle'],
+    criteriaHit: ['Location: Pevensey, Stamford Bridge, Senlac, London track', 'Function: Blocking London vs forcing decisive win', 'Structure & Terrain: 750m ridge (~275 ft ASL), Telham (~337–360 ft), marshy flanks', 'People: William, Harold, Hardrada, Edwin & Morcar', 'Culture & Legacy: Nasal helmet, kite shields, Battle Abbey Chronicle'],
     l3ToL4Note: 'Notice exact site calibration: qualifies Battle Abbey’s altar through tradition & the Chronicle, and shows how William converted midday Breton panic into calculated afternoon feigned retreats.',
   },
   {
@@ -810,12 +810,12 @@ export const HASTINGS_2027_WORKED_MODELS = [
     stem: '‘Geography and terrain were the most important factors shaping the outcome of the Battle of Hastings.’ How far does a study of the Battle of Hastings support this statement? Explain your answer. You should refer to the Battle of Hastings and your contextual knowledge. [16 marks]',
     paragraphs: [
       'A study of the 1066 Battle of Hastings site gives clear evidence that coastal geography and battlefield terrain heavily shaped how fighting unfolded. Landing unopposed at Pevensey on 28 September inside ruined Roman stone walls, Duke William operated on an isolated Sussex peninsula hemmed by marsh and dense Anderida Weald woodland. To block the sole dry ridge track running inland toward London, King Harold deployed across Senlac Ridge—a steep 750-metre east-west sandstone crest rising roughly two hundred and seventy-five feet above sea level. Protected on both sides by boggy stream valleys stopping flanking cavalry sweeps, Senlac’s uphill slope drained Norman warhorses for roughly six hours while housecarls swung two-handed Danish axes downward.',
-      'Terrain also determined how defeat unfolded once fighting turned. Higher Telham Hill opposite, standing around three hundred and sixty feet above sea level, gave William a commanding vantage point to see both wings clearly across the wet valley floor. When less experienced English fyrdmen chased retreating riders down into open lower slopes below Telham, the exact same steep climb and thick Anderida Weald forest behind Harold’s rear trapped exhausted foot soldiers and prevented any orderly withdrawal at dusk.',
+      'Terrain also determined how defeat unfolded once fighting turned. Higher Telham Hill opposite, standing over three hundred and thirty-seven feet above sea level, gave William a commanding vantage point to see both wings clearly across the wet valley floor. When less experienced English fyrdmen chased retreating riders down into open lower slopes below Telham, the exact same steep climb and thick Anderida Weald forest behind Harold’s rear trapped exhausted foot soldiers and prevented any orderly withdrawal at dusk.',
       'Yet geography and terrain alone were not the most important factors deciding who won, because human leadership and dual-front exhaustion overruled strong defensive ground. Harold’s exhausting dash roughly 190 miles north to crush Harald Hardrada at Stamford Bridge on 25 September and roughly 250 miles back south starved Senlac Ridge of archers and fresh northern levies under Earls Edwin and Morcar. Facing an unbroken shieldwall, William lifted his nasal helmet to halt Breton panic and combined high-angle archery with deliberate feigned retreats—forcing inexperienced defenders off high ground rather than simply out-charging the slope.',
       'In conclusion, physical terrain dictated the entire battle plan, giving Harold six hours of stout protection while trapping fleeing survivors in the woods behind. However, terrain did not outweigh human command and timing: William’s nerve and feigned retreats cracked Senlac’s shieldwall only because northern exhaustion left Harold’s forces stretched thin, clearing William’s path past Dover and Berkhamsted to Westminster Abbey and the later foundation of Battle Abbey on Sussex soil.',
     ],
     verdictLabel: 'Level 4 (16/16 · 0 SPaG)',
-    criteriaHit: ['Location: Pevensey peninsula, London track, Anderida Weald', 'Structure & Terrain: 750m ridge, ~275 ft vs ~360 ft Telham, boggy flanks', 'Function: Blocking road vs dusk retreat trap', 'People: William, Harold, Hardrada, Edwin & Morcar', 'Wider Events: Stamford Bridge, Westminster, Battle Abbey'],
+    criteriaHit: ['Location: Pevensey peninsula, London track, Anderida Weald', 'Structure & Terrain: 750m ridge, ~275 ft vs ~337–360 ft Telham, boggy flanks', 'Function: Blocking road vs dusk retreat trap', 'People: William, Harold, Hardrada, Edwin & Morcar', 'Wider Events: Stamford Bridge, Westminster, Battle Abbey'],
     l3ToL4Note: 'Shows two-sided terrain evaluation: Senlac protected Harold uphill for 6 hours, yet the same steep climb and wooded rear turned retreat into slaughter once fyrdmen chased downhill.',
   },
   {
@@ -922,7 +922,7 @@ export const HASTINGS_2027_NIGHT_BEFORE = [
   ['14 Oct 1066', '9-hour Battle of Hastings on Senlac Ridge'],
   ['~750 metres', 'East-west sandstone ridge length'],
   ['~275 ft ASL', 'Height of Senlac Ridge crest'],
-  ['~360 ft ASL', 'Height of Telham Hill opposite Senlac'],
+  ['~337–360 ft', 'Height of Telham Hill opposite Senlac'],
   ['~6 hours', 'Shieldwall held against uphill cavalry'],
   ['Scene 45', 'Bayeux Hastings timber motte-and-bailey'],
   ['Scene 55', 'William lifts nasal helmet (Breton rally)'],
