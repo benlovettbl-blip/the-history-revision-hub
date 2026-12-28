@@ -1348,3 +1348,70 @@ body.ks2-mode-active .hh-plate-museum-btn {
   background: linear-gradient(135deg, #115e59 0%, #134e4a 100%);
   border-color: #115e59;
 }
+
+/* ==========================================================================
+   Editorial Reading Canvas & Balanced Two-Column Stage Geometry
+   - Scoped to desktop screen lesson routes (preserves Focus mode, Print,
+     Home Dashboard, Museum, and mobile viewports untouched)
+   - Uses Baseline container queries + :has() content-aware alignment
+   ========================================================================== */
+@media screen and (min-width: 1280px) {
+  body.hh-lesson-route-active:not(.lesson-full-width) .lesson-content {
+    max-inline-size: 1180px;
+    margin-inline: auto;
+  }
+}
+
+body.hh-lesson-route-active
+  .standard-narrative-container.is-unified-stage-card
+  > :is(.narrative-visual-row, .stage-hook-map-row)
+  > .narrative-chunk:not(:has(.narrative-cameo-callout)) {
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+}
+
+@container stage-card (inline-size >= 760px) {
+  body.ks2-mode-active:not(.lesson-full-width)
+    .standard-narrative-container.is-unified-stage-card
+    > .narrative-visual-row:not(.has-svg-plate) {
+    grid-template-columns: minmax(0, 1.05fr) minmax(320px, 1fr);
+  }
+
+  body.ks2-mode-active:not(.lesson-full-width)
+    .standard-narrative-container.is-unified-stage-card
+    > .narrative-visual-row.row-reversed:not(.has-svg-plate) {
+    grid-template-columns: minmax(320px, 1fr) minmax(0, 1.05fr);
+  }
+
+  body.ks2-mode-active:not(.lesson-full-width)
+    .standard-narrative-container.is-unified-stage-card
+    > .narrative-visual-row
+    > .narrative-chunk {
+    padding-block: 20px !important;
+    padding-inline: clamp(24px, 3cqi, 40px) !important;
+  }
+
+  body.ks2-mode-active:not(.lesson-full-width)
+    .standard-narrative-container.is-unified-stage-card
+    > .narrative-visual-row
+    > .narrative-chunk
+    .narrative-text {
+    max-inline-size: 52ch;
+  }
+
+  body.ks2-mode-active:not(.lesson-full-width)
+    .standard-narrative-container.is-unified-stage-card
+    .narrative-visual-plate.plate-compact:not(.plate-svg-map)
+    .archival-image:not([src*='map' i]):not([src*='diagram' i]) {
+    max-block-size: 230px !important;
+  }
+
+  body.ks2-mode-active:not(.lesson-full-width)
+    .standard-narrative-container.is-unified-stage-card
+    .narrative-visual-plate.plate-compact
+    .narrative-plate-caption {
+    max-inline-size: 54ch !important;
+    margin-block-start: 9px !important;
+  }
+}
