@@ -1,0 +1,757 @@
+{
+  "unitId": "russia_china_revolutions",
+  "tours": [
+    {
+      "id": "rcr_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "russia_china_revolutions_l1_tsarist_collapse_1917_banner"
+      ],
+      "title": "Barricades on a Snowy Petrograd Street (February 1917)",
+      "eyebrow": "ARCHIVAL PHOTOGRAPH • PETROGRAD, FEB 1917",
+      "image": "/images/russia_china_revolutions/rcr_l1_petrograd_feb_1917.jpg",
+      "credit": "Street barricades in Petrograd during the February Revolution, 1917 (Public Domain)",
+      "styleSuffix": "speaking with crisp BBC documentary pace and coiled historical tension",
+      "watchQuestion": "Citizens and armed soldiers gather beside stacked wooden crates in deep winter snow: what turned bread-queue anger into the collapse of a three-hundred-year empire?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crates Across the Snow",
+          "scale": 1.72,
+          "originX": 58,
+          "originY": 72,
+          "text": "Rough wooden crates and torn planks block this snow-packed Petrograd avenue — thrown together overnight in freezing February 1917."
+        },
+        {
+          "id": "b2",
+          "label": "2. White Armbands in the Crowd",
+          "scale": 1.68,
+          "originX": 22,
+          "originY": 74,
+          "text": "Look left among the dark winter overcoats: white armbands mark mutinying garrison soldiers now standing shoulder to shoulder with striking factory workers."
+        },
+        {
+          "id": "b3",
+          "label": "3. When Orders Stopped Working",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 52,
+          "text": "Within days of women walking out for bread, troops refused to fire — snapping three centuries of Romanov rule and opening the road to October."
+        }
+      ]
+    },
+    {
+      "id": "rcr_l1_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "l1_rcr_src_b"
+      ],
+      "matchImageSubstrings": [
+        "rcr_l1_rasputin_cartoon.jpg"
+      ],
+      "title": "“The Russian Tsars at Home” Anti-Monarchist Cartoon (1916)",
+      "eyebrow": "UNDERGROUND SATIRE • 1916",
+      "image": "/images/russia_china_revolutions/rcr_l1_rasputin_cartoon.jpg",
+      "credit": "Anonymous Russian satirical cartoon “The Russian Tsars at Home”, 1916 (Public Domain)",
+      "styleSuffix": "speaking with sharp, dry British analytical clarity dissecting political satire",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Towering Gaze",
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 22,
+          "text": "Dark ink swells Grigori Rasputin to monstrous proportions, staring straight out beneath a mocking Old Church Slavonic heading that calls this the Russian royal household."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tiny Puppets on His Knees",
+          "scale": 1.68,
+          "originX": 24,
+          "originY": 58,
+          "text": "Perched helplessly on his right knee sits a shrunk, sleepy Tsar Nicholas the Second, while across on his huge left hand balances a tiny crowned Tsarina Alexandra."
+        },
+        {
+          "id": "b3",
+          "label": "3. Wartime Trust Shattered",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Circulated illegally in 1916, cartoons like this show how wartime defeats and palace scandal stripped the monarchy of respect before a single 1917 strike began."
+        }
+      ]
+    },
+    {
+      "id": "rcr_l1_src_e",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "l1_rcr_src_e"
+      ],
+      "matchImageSubstrings": [
+        "rcr_l1_red_guards_factory.jpg"
+      ],
+      "title": "Armed Red Guards of the Vulkan Factory (1917)",
+      "eyebrow": "ARCHIVAL PHOTOGRAPH • PETROGRAD, 1917",
+      "image": "/images/russia_china_revolutions/rcr_l1_red_guards_factory.jpg",
+      "credit": "Red Guard detachment of the Vulkan Factory, Petrograd, 1917 (Public Domain)",
+      "styleSuffix": "speaking with grounded, forensic British documentary clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Factory Banner",
+          "scale": 1.85,
+          "originX": 52,
+          "originY": 16,
+          "text": "Stretched between tall workshop windows hangs a cloth standard painted in bold white letters: Red Guard of the Vulkan Factory."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flat Caps & Wheeled Machine Guns",
+          "scale": 1.72,
+          "originX": 30,
+          "originY": 84,
+          "text": "Drop down to the front row. Men in ordinary civilian jackets, ties, and worker flat caps pose behind wheeled Maxim machine guns and draped cartridge belts."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Held Real Force in October",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 54,
+          "text": "Factory militias trained across Petrograd explain how the Bolsheviks could seize bridges, stations, and telegraph halls almost overnight in October 1917."
+        }
+      ]
+    },
+    {
+      "id": "rcr_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "russia_china_revolutions_l2_civil_war_stalin_terror_banner"
+      ],
+      "title": "Installing a Giant Soviet Hydro-Electric Turbine (1930s)",
+      "eyebrow": "FIVE-YEAR PLANS • INDUSTRIAL PHOTOGRAPH",
+      "image": "/images/russia_china_revolutions/rcr_l2_dnieproges_dam.jpg",
+      "credit": "Installation of a massive hydro-electric spiral turbine casing in the Soviet Union, 1930s (Public Domain)",
+      "styleSuffix": "speaking with vivid BBC documentary poise contrasting industrial scale with human cost",
+      "watchQuestion": "Look at the tiny workers clinging to this colossal riveted steel spiral: how did Stalin build industrial giants at breakneck speed — and who paid the human price?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Men Dwarfed by Steel",
+          "scale": 1.82,
+          "originX": 28,
+          "originY": 22,
+          "text": "Perch up on the upper rim of this vast coiled casing: dark figures in cloth caps look tiny beside hundreds of hand-hammered steel rivets."
+        },
+        {
+          "id": "b2",
+          "label": "2. Timber Scaffolds & Raw Muscle",
+          "scale": 1.68,
+          "originX": 68,
+          "originY": 66,
+          "text": "Below, rough wooden planks brace the gaping turbine mouth while a lone worker braces his boots along the curved steel to bolt it shut."
+        },
+        {
+          "id": "b3",
+          "label": "3. Triumph Paired With Tragedy",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 50,
+          "text": "Stalin’s Five-Year Plans poured steel and hydro-power across the USSR — financed by seizing grain from villages that starved in the Ukrainian Holodomor."
+        }
+      ]
+    },
+    {
+      "id": "rcr_l2_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "l2_rcr_src_b"
+      ],
+      "matchImageSubstrings": [
+        "rcr_l2_kolkhoz_poster.jpg"
+      ],
+      "title": "Ukrainian Collective Farm Propaganda Poster (c. 1930)",
+      "eyebrow": "SOVIET POSTER • COLLECTIVISATION",
+      "image": "/images/russia_china_revolutions/rcr_l2_kolkhoz_poster.jpg",
+      "credit": "Ukrainian-language Soviet collectivisation poster “We will not let a single priest or kulak into our kolkhoz!”, c. 1930 (Public Domain)",
+      "styleSuffix": "speaking with razor-sharp forensic contrast exposing propaganda techniques",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Towering Red Figure & Rake",
+          "scale": 1.72,
+          "originX": 68,
+          "originY": 30,
+          "text": "Drawn twice the height of the horizon, a crimson peasant woman grips a wooden rake overhead, her flat palm pushing outward like a living barrier."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shrunk Targets & Distant Tractors",
+          "scale": 1.78,
+          "originX": 22,
+          "originY": 76,
+          "text": "In the dark lower-left corner, small grey caricatures of a priest and a kulak scatter beneath bold Ukrainian lettering, while neat rows of tractors roll across sunny fields behind."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Story the Poster Hid",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Designed to turn villagers against neighbours labelled kulaks, bright posters like this masked forced deportations, slaughtered livestock, and the 1932–1933 famine."
+        }
+      ]
+    },
+    {
+      "id": "rcr_l2_src_d",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "l2_rcr_src_d"
+      ],
+      "matchImageSubstrings": [
+        "rcr_l2_yezhov_erased.jpg"
+      ],
+      "title": "Stalin and NKVD Chief Nikolai Yezhov at the Moscow–Volga Canal (1937)",
+      "eyebrow": "GREAT TERROR • UNRETOUCHED PHOTOGRAPH",
+      "image": "/images/russia_china_revolutions/rcr_l2_yezhov_erased.jpg",
+      "credit": "Joseph Stalin walking beside the Moscow–Volga Canal with NKVD chief Nikolai Yezhov, 1937 (Public Domain)",
+      "styleSuffix": "speaking with quiet, solemn British documentary restraint",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Walking Beside Gulag Water",
+          "scale": 1.65,
+          "originX": 46,
+          "originY": 38,
+          "text": "Joseph Stalin strolls calmly in a heavy overcoat along the bank of the newly opened Moscow–Volga Canal — a vast waterway dug largely by forced Gulag prisoners."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Man Later Erased",
+          "scale": 1.85,
+          "originX": 80,
+          "originY": 44,
+          "text": "Right beside him walks Nikolai Yezhov, head of the NKVD secret police at the height of the Great Terror. After Stalin ordered Yezhov executed in 1940, censors airbrushed him cleanly into empty canal water."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rewriting Memory Itself",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 50,
+          "text": "Even Stalin’s chief enforcer could vanish from photographs overnight — reminding historians never to take official Soviet images at face value."
+        }
+      ]
+    },
+    {
+      "id": "rcr_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "russia_china_revolutions_l3_qing_fall_mao_1949_banner"
+      ],
+      "title": "PLA Soldiers on the Presidential Palace Roof, Nanjing (April 1949)",
+      "eyebrow": "ARCHIVAL PHOTOGRAPH • NANJING, APRIL 1949",
+      "image": "/images/russia_china_revolutions/rcr_l3_banner_nanjing_1949.jpg",
+      "credit": "People’s Liberation Army troops atop the Presidential Palace in Nanjing, April 1949 (Public Domain)",
+      "styleSuffix": "speaking with resonant BBC documentary energy framing a historic turning point",
+      "watchQuestion": "Soldiers line the stone parapet around a bare white flagpole in China’s capital: how did rural guerrillas move from near-defeat to seizing Nanjing in 1949?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. An Empty Flagpole",
+          "scale": 1.75,
+          "originX": 42,
+          "originY": 48,
+          "text": "High above classical stone columns, soldiers perch around a stripped white flagpole where the Nationalist government banner flew only hours earlier."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rifles Along the Parapet",
+          "scale": 1.68,
+          "originX": 78,
+          "originY": 58,
+          "text": "Spanning the right ledge stand dozens of People’s Liberation Army troops holding rifles — fighters who crossed the Yangtze River in wooden junks to enter Nanjing."
+        },
+        {
+          "id": "b3",
+          "label": "3. Thirty-Eight Years After the Qing",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 54,
+          "text": "Since the Qing dynasty fell in 1911, warlords, civil war, and Japanese invasion had torn China apart. Months after this photograph, Mao proclaimed the People’s Republic."
+        }
+      ]
+    },
+    {
+      "id": "rcr_l3_src_c",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "l3_rcr_src_c"
+      ],
+      "matchImageSubstrings": [
+        "rcr_l3_long_march_red_army.jpg"
+      ],
+      "title": "Red Army Survivors Gathering in Shaanxi After the Long March (1936)",
+      "eyebrow": "ARCHIVAL PHOTOGRAPH • SHAANXI, 1936",
+      "image": "/images/russia_china_revolutions/rcr_l3_long_march_red_army.jpg",
+      "credit": "Chinese Red Army survivors assembled in northern Shaanxi after the Long March, 1936 (Public Domain)",
+      "styleSuffix": "speaking with poised, evocative British documentary clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. One Speaker in a Sea of Caps",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 56,
+          "text": "Right in the middle stands a lone speaker on a makeshift wooden stage, surrounded by rows of battered cloth caps sitting cross-legged on bare earth."
+        },
+        {
+          "id": "b2",
+          "label": "2. Banners & Village Walls",
+          "scale": 1.68,
+          "originX": 18,
+          "originY": 62,
+          "text": "To the left, tattered unit flags lean beside wooden benches, while low tiled village roofs enclose this remote northern Shaanxi courtyard far from China’s coast."
+        },
+        {
+          "id": "b3",
+          "label": "3. Survival Turned Into Legend",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Fewer than one in ten marchers who left Jiangxi reached Yan’an alive — yet turning a desperate retreat into a disciplined rural base made Mao China’s future leader."
+        }
+      ]
+    },
+    {
+      "id": "rcr_l3_src_d",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "l3_rcr_src_d"
+      ],
+      "matchImageSubstrings": [
+        "rcr_l3_sino_japanese_war_1937.jpg"
+      ],
+      "title": "Nationalist Soldiers Defending Shanghai (1937)",
+      "eyebrow": "WARTIME PHOTOGRAPH • SHANGHAI, 1937",
+      "image": "/images/russia_china_revolutions/rcr_l3_sino_japanese_war_1937.jpg",
+      "credit": "Chinese Nationalist machine-gun nest defending Shanghai against Japanese forces, 1937 (Public Domain)",
+      "styleSuffix": "speaking with grave, measured British military-history clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Ring of Sandbags",
+          "scale": 1.72,
+          "originX": 54,
+          "originY": 32,
+          "text": "Shot from above, steel-helmeted Nationalist soldiers crouch shoulder to shoulder along a stacked wall of sandbags, aiming rifles and light machine guns over the rim."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shattered Cobbles & Rubble",
+          "scale": 1.68,
+          "originX": 42,
+          "originY": 76,
+          "text": "Inside the cramped ring lies a heap of blasted stone and brick beside exhausted fighters sprawled flat on paved street stones."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Cost That Shifted China’s War",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Fighting Japan’s modern army for three brutal months at Shanghai drained Chiang Kai-shek’s finest divisions — weakening Nationalist rule long before civil war resumed."
+        }
+      ]
+    },
+    {
+      "id": "rcr_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "russia_china_revolutions_l4_red_china_great_leap_banner"
+      ],
+      "title": "Building Heavy Industry at Anshan Steelworks (1953)",
+      "eyebrow": "FIRST FIVE-YEAR PLAN • ANSHAN, 1953",
+      "image": "/images/russia_china_revolutions/rcr_l4_banner_anshan_steel_1953.jpg",
+      "credit": "Construction trucks and excavators at Anshan Iron and Steel Works, Liaoning, 1953 (Public Domain)",
+      "styleSuffix": "speaking with clear, energetic British documentary cadence",
+      "watchQuestion": "Heavy trucks and cranes raise vast steel girders in 1953: why did China’s early industrial progress give way five years later to famine?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Mechanical Shovels in Mud",
+          "scale": 1.68,
+          "originX": 68,
+          "originY": 36,
+          "text": "Towering steel cranes swing loaded buckets straight over a muddy flatbed lorry as workers carve foundations into Liaoning’s hillsides."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Steel Skeleton Behind",
+          "scale": 1.65,
+          "originX": 36,
+          "originY": 40,
+          "text": "Behind the Soviet-built trucks stretches a vast steel-girder hall — part of China’s First Five-Year Plan, which doubled heavy output between 1953 and 1957."
+        },
+        {
+          "id": "b3",
+          "label": "3. Before the Great Leap Gamble",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 52,
+          "text": "Steady engineers built Anshan with Soviet blueprints — yet by 1958, Mao impatiently gambled on backyard furnaces and People’s Communes, triggering catastrophe."
+        }
+      ]
+    },
+    {
+      "id": "rcr_l4_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "l4_rcr_src_b"
+      ],
+      "matchImageSubstrings": [
+        "rcr_l4_literacy_booklets_1951.jpg"
+      ],
+      "title": "Shanghai Workers & Children Reading Literacy Booklets (1951)",
+      "eyebrow": "EVERYDAY REFORM • SHANGHAI, 1951",
+      "image": "/images/russia_china_revolutions/rcr_l4_literacy_booklets_1951.jpg",
+      "credit": "Workers and children reading illustrated pocket booklets in Shanghai, 1951 (Public Domain)",
+      "styleSuffix": "speaking with warm, observant British social-history clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hundreds of Pocket Storybooks",
+          "scale": 1.75,
+          "originX": 54,
+          "originY": 62,
+          "text": "Down the length of this wooden trestle lie hundreds of palm-sized illustrated booklets — cheap picture-stories printed to teach everyday reading fast."
+        },
+        {
+          "id": "b2",
+          "label": "2. Generations Reading Together",
+          "scale": 1.75,
+          "originX": 20,
+          "originY": 50,
+          "text": "Look left: a young girl leans right beside a white-shirted father and a soldier in cap, every head bent over open pages."
+        },
+        {
+          "id": "b3",
+          "label": "3. Real Gains & New Control",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Mass literacy campaigns lifted millions out of illiteracy after 1949, while also ensuring every new reader absorbed the Communist Party’s printed message."
+        }
+      ]
+    },
+    {
+      "id": "rcr_l4_src_c",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "l4_rcr_src_c"
+      ],
+      "matchImageSubstrings": [
+        "rcr_l4_sparrow_poster_1958.jpg"
+      ],
+      "title": "“Everyone Come Strike the Sparrows” Poster (1958)",
+      "eyebrow": "GREAT LEAP FORWARD • FOUR PESTS CAMPAIGN",
+      "image": "/images/russia_china_revolutions/rcr_l4_sparrow_poster_1958.jpg",
+      "credit": "Chinese Four Pests campaign poster “Everyone Come Strike the Sparrows”, 1958 (Public Domain)",
+      "styleSuffix": "speaking with sharp, illuminating British documentary precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Red Scarf & Stretched Slingshot",
+          "scale": 1.78,
+          "originX": 54,
+          "originY": 24,
+          "text": "Wearing a bright crimson Young Pioneer scarf, a boy pulls a rubber slingshot taut toward the sky — turning children into foot-soldiers of a national campaign."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dead Sparrows & Village Fields",
+          "scale": 1.78,
+          "originX": 46,
+          "originY": 76,
+          "text": "Beside a painted village bridge, a younger girl grips a bundle of dead sparrows while bold red characters below command everyone to join the hunt."
+        },
+        {
+          "id": "b3",
+          "label": "3. An Ecological Miscalculation",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Officials blamed sparrows for eating grain, forgetting they also ate locusts. When bird numbers collapsed, insect swarms ravaged crops right as the Great Famine struck."
+        }
+      ]
+    },
+    {
+      "id": "rcr_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "russia_china_revolutions_l5_cultural_revolution_youth_banner"
+      ],
+      "title": "Mao Zedong and Lin Biao Above Tiananmen Rallies (1966)",
+      "eyebrow": "CULTURAL REVOLUTION • BEIJING, 1966",
+      "image": "/images/russia_china_revolutions/rcr_l5_red_guards_mao_1966.jpg",
+      "credit": "Mao Zedong and Defence Minister Lin Biao on Tiananmen rostrum during 1966 Red Guard rallies (Public Domain)",
+      "styleSuffix": "speaking with intense, measured BBC documentary tension",
+      "watchQuestion": "Mao and Defence Minister Lin Biao smile across a white Tiananmen balcony rail: what happened in the streets below once teenagers took Mao’s call literally?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Chairman in Uniform",
+          "scale": 1.75,
+          "originX": 34,
+          "originY": 28,
+          "text": "Wearing an olive military cap with a bright red star, seventy-two-year-old Mao Zedong leans forward along the pale balcony rail, back at the centre of power."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lin Biao & the Red Book",
+          "scale": 1.75,
+          "originX": 72,
+          "originY": 32,
+          "text": "Across from him grins Defence Minister Lin Biao in a fur-collared coat — the general who printed hundreds of millions of Little Red Books to build Mao’s cult."
+        },
+        {
+          "id": "b3",
+          "label": "3. Looking Down on Millions of Youths",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 50,
+          "text": "Below this platform, teenage Red Guards waved red vinyl books and cheered — before turning Beijing’s streets into scenes of smashed shops, wall accusations, and chaos."
+        }
+      ]
+    },
+    {
+      "id": "rcr_l5_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "l5_rcr_src_a"
+      ],
+      "matchImageSubstrings": [
+        "rcr_l5_sunshine_poster.jpg"
+      ],
+      "title": "“The Sunshine of Mao Zedong Thought” Poster (c. 1966)",
+      "eyebrow": "STATE PROPAGANDA • c. 1966",
+      "image": "/images/russia_china_revolutions/rcr_l5_sunshine_poster.jpg",
+      "credit": "Cultural Revolution state poster “The Sunshine of Mao Zedong Thought Illuminates the Road of the Great Proletarian Cultural Revolution”, c. 1966 · Thomas Fisher Rare Book Library, University of Toronto (CC BY 2.0)",
+      "styleSuffix": "speaking with crisp, forensic British art-historian clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Mao Painted as the Sun",
+          "scale": 1.72,
+          "originX": 62,
+          "originY": 26,
+          "text": "Golden beams radiate straight out of a giant glowing portrait of Mao Zedong, casting the Chairman as a sun illuminating the whole sky above crimson banners."
+        },
+        {
+          "id": "b2",
+          "label": "2. Every Hand Holding Red",
+          "scale": 1.78,
+          "originX": 52,
+          "originY": 78,
+          "text": "Drop to the lower edge: workers, a green-uniformed soldier, and ethnic minority citizens march in spotless lockstep, every smiling figure clutching a Little Red Book."
+        },
+        {
+          "id": "b3",
+          "label": "3. Reading What Propaganda Conceals",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 50,
+          "text": "Not one worried face, rival faction, or broken sign appears here — making this poster prime evidence of official ideals, and a warning to cross-check street photos."
+        }
+      ]
+    },
+    {
+      "id": "rcr_l5_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "l5_rcr_src_b"
+      ],
+      "matchImageSubstrings": [
+        "rcr_l5_red_guards_smashing_1966.jpg"
+      ],
+      "title": "Red Guards Tearing Down a Beijing Watchmaker’s Sign (August 1966)",
+      "eyebrow": "STREET PHOTOGRAPH • FOUR OLDS CAMPAIGN",
+      "image": "/images/russia_china_revolutions/rcr_l5_red_guards_smashing_1966.jpg",
+      "credit": "Red Guards pulling down the hanging sign of a Beijing watchmaker’s shop, August 1966 (Public Domain)",
+      "styleSuffix": "speaking with urgent, eyewitness British documentary clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Rope Around the Clock",
+          "scale": 1.85,
+          "originX": 42,
+          "originY": 20,
+          "text": "High above a traditional carved shopfront, a taut white rope loops tightly around a watchmaker’s round hanging clock — targeted as part of the Four Olds."
+        },
+        {
+          "id": "b2",
+          "label": "2. Teenagers Heaving Below",
+          "scale": 1.75,
+          "originX": 28,
+          "originY": 74,
+          "text": "Follow the cord down to the pavement: youths in crisp summer shirts lean back together to yank the bracket loose while bystanders press close along the kerb."
+        },
+        {
+          "id": "b3",
+          "label": "3. Street Reality Versus Poster Harmony",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Taken in August 1966, one unposed street frame shatters the calm unity of state posters — showing how quickly ideology spilled into public intimidation."
+        }
+      ]
+    },
+    {
+      "id": "rcr_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "russia_china_revolutions_l6_comparing_revolutions_1900_1976_banner"
+      ],
+      "title": "Young Women Raising Floral Boughs on Red Square (1930s)",
+      "eyebrow": "ARCHIVAL PHOTOGRAPH • MOSCOW MAY DAY",
+      "image": "/images/russia_china_revolutions/rcr_l6_banner_mayday_parade.jpg",
+      "credit": "Young Soviet women marching with floral branches on Red Square, Moscow, 1930s (Public Domain)",
+      "styleSuffix": "speaking with thoughtful, nuanced British historical poise",
+      "watchQuestion": "Smiling young women in starred caps lift blossom branches high on Red Square: were Russia and China’s revolutions driven mainly from above by leaders, or also shaped from below?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Starred Caps & Blossoms",
+          "scale": 1.72,
+          "originX": 46,
+          "originY": 62,
+          "text": "Sunlight catches smiling young women in matching white caps stamped with dark stars, hoisting leafy boughs high during a Moscow May Day march."
+        },
+        {
+          "id": "b2",
+          "label": "2. Staged Pride on Red Square",
+          "scale": 1.65,
+          "originX": 20,
+          "originY": 30,
+          "text": "Behind their raised arms rises Moscow’s ornate Red Square facade — a grand civic theatre carefully choreographed by party organisers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Above Versus Below",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 50,
+          "text": "Look closely and the central historical debate appears in one frame: top-down state staging meeting real young people hoping revolution would widen their lives."
+        }
+      ]
+    },
+    {
+      "id": "rcr_l6_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "l6_rcr_src_a"
+      ],
+      "matchImageSubstrings": [
+        "rcr_l6_worker_kolkhoz_woman.jpg"
+      ],
+      "title": "Vera Mukhina’s “Worker and Kolkhoz Woman” (1937)",
+      "eyebrow": "SOVIET MONUMENT • 1937 PARIS EXHIBITION",
+      "image": "/images/russia_china_revolutions/rcr_l6_worker_kolkhoz_woman.jpg",
+      "credit": "Vera Mukhina, Worker and Kolkhoz Woman (1937), stainless steel monument in Moscow (CC BY 4.0)",
+      "styleSuffix": "speaking with crisp, evocative British art-history authority",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steel Hammer & Sickle Aloft",
+          "scale": 1.88,
+          "originX": 48,
+          "originY": 16,
+          "text": "High against the twilight sky, a factory worker lifts a heavy hammer to meet a collective farm woman’s raised sickle — forged in gleaming stainless steel by sculptor Vera Mukhina."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Tall Pedestal & Emblem",
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 80,
+          "text": "Far below their windswept robes stands a soaring stone pavilion stamped with the Soviet crest — built to project unstoppable industrial unity at the 1937 Paris Exhibition."
+        },
+        {
+          "id": "b3",
+          "label": "3. Monumental Dream, Bitter Year",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 44,
+          "text": "Mukhina unveiled this radiant alliance of city and farm in 1937 — the exact year Stalin’s Great Terror swept hundreds of thousands into prisons and camps."
+        }
+      ]
+    },
+    {
+      "id": "rcr_l6_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "l6_rcr_src_b"
+      ],
+      "matchImageSubstrings": [
+        "rcr_l6_barefoot_doctor_1966.jpg"
+      ],
+      "title": "Rural Mobile Medical Team (“Barefoot Doctors”) in Hunan (1966)",
+      "eyebrow": "SOCIAL HISTORY • HUNAN, 1966",
+      "image": "/images/russia_china_revolutions/rcr_l6_barefoot_doctor_1966.jpg",
+      "credit": "Rural mobile medical team (“Barefoot Doctors”) examining a villager beside a stream in Hunan, 1966 (Public Domain)",
+      "styleSuffix": "speaking with warm, balanced British social-history insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examination by the Stream",
+          "scale": 1.82,
+          "originX": 42,
+          "originY": 46,
+          "text": "Standing barefoot on wet riverside stones in western Hunan, a capped medical worker checks a young woman’s neck right beside a hillside stream."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Portable Medicine Box",
+          "scale": 1.92,
+          "originX": 88,
+          "originY": 46,
+          "text": "Look right along the stone wall: a compact dark medicine case marked with a pale cross holds vaccines, bandages, and basic remedies carried on foot between villages."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Social Historians Look Below",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Even amid Cultural Revolution upheaval, Barefoot Doctors brought basic healthcare to millions of peasants for the first time — proving revolutionary history cannot be told from capitals alone."
+        }
+      ]
+    }
+  ]
+}

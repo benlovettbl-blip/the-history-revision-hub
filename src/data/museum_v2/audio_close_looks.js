@@ -18977,5 +18977,263 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "text": "Dragged from the South Atlantic seabed, this modest shattered cup proves European fleets crossed two oceans chasing Asian craftsmanship."
       }
     ]
+  },
+  "rcr_01": {
+    "audio": "/audio/museum_tours/rcr_01.mp3?v=bd1ac0d9",
+    "durationSec": 33.49,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "A Crownless Double Eagle",
+        "startSec": 0,
+        "endSec": 9.71,
+        "scale": 2.35,
+        "originX": 50,
+        "originY": 30,
+        "spotlight": null,
+        "text": "Zoom right onto the brown double-headed eagle in the upper oval. Every royal crown, orb, and sceptre has been scraped clean away."
+      },
+      {
+        "id": "b2",
+        "label": "No Serial Number Anywhere",
+        "startSec": 10.26,
+        "endSec": 20.78,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 78,
+        "spotlight": null,
+        "text": "Drop down to the pink lattice margin and legal notice. Notice what is missing: no cashier signature and not a single serial number."
+      },
+      {
+        "id": "b3",
+        "label": "Scissors Cash of 1917",
+        "startSec": 21.33,
+        "endSec": 32.92,
+        "scale": 1.05,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Printed by the sheet and snipped apart with scissors, twenty-rouble Kerenki notes expose a provisional regime trapped by runaway wartime inflation."
+      }
+    ]
+  },
+  "rcr_02": {
+    "audio": "/audio/museum_tours/rcr_02.mp3?v=0024e40b",
+    "durationSec": 40.44,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Locomotive & State Wreath",
+        "startSec": 0,
+        "endSec": 12.49,
+        "scale": 2.25,
+        "originX": 50,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Start at the top centre, where a dark steam locomotive pulls carriages above the Soviet wreath emblem and dotted lines for workplace and rank."
+      },
+      {
+        "id": "b2",
+        "label": "Fifty-Six Bread Squares",
+        "startSec": 13.04,
+        "endSec": 25.53,
+        "scale": 2.1,
+        "originX": 32,
+        "originY": 76,
+        "spotlight": null,
+        "text": "Scan across the lower buff grid. Fifty-six numbered tear-off squares measure out a household’s daily bread ration one snipped ticket at a time."
+      },
+      {
+        "id": "b3",
+        "label": "Work Tied to Survival",
+        "startSec": 26.08,
+        "endSec": 39.87,
+        "scale": 1.05,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Because railway workers received priority categories, this single kartochka sheet reveals how early Soviet planning linked daily food straight to state employment."
+      }
+    ]
+  },
+  "rcr_03": {
+    "audio": "/audio/museum_tours/rcr_03.mp3?v=8c4bbca5",
+    "durationSec": 35.72,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "A New Profile in Silver",
+        "startSec": 0,
+        "endSec": 11.02,
+        "scale": 2.15,
+        "originX": 26,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Begin on the left face: a clean-cut profile of Doctor Sun Yat-sen framed in bold English lettering announcing the birth of the Republic of China."
+      },
+      {
+        "id": "b2",
+        "label": "Crossed Flags, Zero Dragon",
+        "startSec": 11.57,
+        "endSec": 22.21,
+        "scale": 2.15,
+        "originX": 75,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Turn to the reverse on the right. Gone is the Qing imperial dragon, replaced by two knotted banners of the 1911 uprising and the new republic."
+      },
+      {
+        "id": "b3",
+        "label": "Revolution in Every Pocket",
+        "startSec": 22.76,
+        "endSec": 35.15,
+        "scale": 1.05,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Struck in Nanjing in 1912, everyday silver change broadcast the fall of two millennia of emperors to Chinese shoppers and foreign powers alike."
+      }
+    ]
+  },
+  "rcr_04": {
+    "audio": "/audio/museum_tours/rcr_04.mp3?v=6cc71410",
+    "durationSec": 36.54,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Star, Wheat & Legal Clause",
+        "startSec": 0,
+        "endSec": 12.75,
+        "scale": 2.1,
+        "originX": 66,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Follow the bold vertical characters on the right beneath the wheat-sheaf border and top five-pointed star: both partners testify they marry by free mutual choice."
+      },
+      {
+        "id": "b2",
+        "label": "The Municipal Seal",
+        "startSec": 13.3,
+        "endSec": 24.64,
+        "scale": 2.25,
+        "originX": 18,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Shift left to the heavy square stamp of Changzhou’s municipal government. Town clerks, not matchmakers or patriarchs, now sealed a legal marriage."
+      },
+      {
+        "id": "b3",
+        "label": "Equality Printed in Ink",
+        "startSec": 25.19,
+        "endSec": 35.97,
+        "scale": 1.05,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Issued just a year after the May 1950 Marriage Law, this plain certificate offered millions of young women legal protection against forced matches."
+      }
+    ]
+  },
+  "rcr_05": {
+    "audio": "/audio/museum_tours/rcr_05.mp3?v=4b7edbc0",
+    "durationSec": 38.6,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Glazed Porcelain at Centre",
+        "startSec": 0,
+        "endSec": 12.52,
+        "scale": 2.05,
+        "originX": 46,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Focus on the tan-rimmed porcelain disc in the centre: Chairman Mao smiles in a red-starred cap, strung on a braided cord like a civic talisman."
+      },
+      {
+        "id": "b2",
+        "label": "Red-Anodised Metal Pins",
+        "startSec": 13.07,
+        "endSec": 24.55,
+        "scale": 2.25,
+        "originX": 90,
+        "originY": 82,
+        "spotlight": null,
+        "text": "Move down to the glossy red aluminium pins in the lower corners, stamped with raised silver profiles produced by the hundreds of millions."
+      },
+      {
+        "id": "b3",
+        "label": "Loyalty on Every Jacket",
+        "startSec": 25.1,
+        "endSec": 38.03,
+        "scale": 1.05,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Between 1966 and 1969, pinning Mao to your chest signalled revolutionary devotion, and quietly shielded wearers from Red Guard suspicion."
+      }
+    ]
+  },
+  "rcr_06": {
+    "audio": "/audio/museum_tours/rcr_06.mp3?v=4b9239c9",
+    "durationSec": 44.28,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "An Engraved Steel Blast Furnace",
+        "startSec": 0,
+        "endSec": 12.96,
+        "scale": 2.25,
+        "originX": 76,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Begin on the right: dark navy ink engraves a towering modern steel blast furnace, conveyor ramp, and smokestacks celebrating heavy industrial ambition."
+      },
+      {
+        "id": "b2",
+        "label": "Two Units for Everyday Goods",
+        "startSec": 13.51,
+        "endSec": 27.02,
+        "scale": 2.15,
+        "originX": 28,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Now cross left past the giant red two. The navy cartouche and red Nanjing commerce seal ration basic household goods, soap, cloth, and cooking pots."
+      },
+      {
+        "id": "b3",
+        "label": "Heavy Industry, Daily Scarcity",
+        "startSec": 27.57,
+        "endSec": 43.71,
+        "scale": 1.05,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Dated 1962 right after the Great Chinese Famine, this small slip captures a shared tension across Soviet Russia and Mao’s China: giant steel targets alongside tightly rationed kitchens."
+      }
+    ]
   }
 };

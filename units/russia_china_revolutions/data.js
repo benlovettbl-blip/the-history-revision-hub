@@ -293,7 +293,21 @@ window.UNIT_DATA = {
             ],
             "discussion_prompt": "Which caused the fall of the Tsar more directly: long-term anger after 1905 or the strain of the First World War?",
             "prose_hash": "5f084f63af23"
-          }
+          },
+          "plate_tabs": [
+            {
+              "label": "Cruiser Aurora",
+              "image": "/images/russia_china_revolutions/rcr_l1_aurora_cruiser.jpg",
+              "image_alt": "Archival photograph of the Russian naval cruiser Aurora steaming across open water",
+              "caption": "The Russian cruiser Aurora, whose blank signal shot on 25 October 1917 announced the Red Guard advance on the Winter Palace (Public Domain)."
+            },
+            {
+              "label": "1917 Kerenki Note",
+              "image": "/images/russia_china_revolutions/museum/rcr_mus_01_kerenki_1917.jpg",
+              "image_alt": "Small 1917 Russian 20-rouble Kerenki emergency treasury note showing a double-headed eagle stripped of royal crowns and orbs, with no serial number.",
+              "caption": "1917 Russian Provisional Government 20-Rouble “Kerenki” Note (State Bank of Russia, Public Domain): Snipped from uncut sheets with scissors, crownless emergency notes exposed runaway wartime inflation."
+            }
+          ]
         }
       ],
       "sources": [
@@ -1373,7 +1387,21 @@ window.UNIT_DATA = {
             ],
             "discussion_prompt": "Why do historians say Stalin’s 1930s transformation created both real pride for some citizens and terror for millions of others?",
             "prose_hash": "5d9b94efd136"
-          }
+          },
+          "plate_tabs": [
+            {
+              "label": "Moscow Metro",
+              "image": "/images/russia_china_revolutions/rcr_l2_moscow_metro_1935.jpg",
+              "image_alt": "Archival 1938 photograph of the bronze-sculptured marble arches inside Moscow’s Revolution Square Metro station",
+              "caption": "Archival 1938 photograph of Moscow’s Ploshchad Revolyutsii (Revolution Square) Metro hall, showcasing Stalinist public architecture (CC BY 4.0)."
+            },
+            {
+              "label": "Bread Ration Card",
+              "image": "/images/russia_china_revolutions/museum/rcr_mus_02_soviet_bread_ration_card.jpg",
+              "image_alt": "Aged buff Soviet railway worker’s bread ration card (kartochka) topped by a steam locomotive and RSFSR wreath above fifty-six numbered tear-off bread squares.",
+              "caption": "1920s Soviet Railway Worker’s Bread Ration Card (Mogilev Regional Museum via Wikimedia, Public Domain): Fifty-six numbered tear-off bread squares linked household survival directly to workplace status."
+            }
+          ]
         }
       ],
       "sources": [
@@ -2301,7 +2329,21 @@ window.UNIT_DATA = {
           "isReversed": false,
           "image": "/images/russia_china_revolutions/rcr_l3_xinhai_1911.jpg",
           "image_alt": "Nanjing Road in Shanghai decorated with five-striped flags of the new Republic of China during the 1911 Xinhai Revolution",
-          "caption": "Five-coloured Republican flags hanging along Shanghai’s Nanjing Road during the 1911 Xinhai Revolution (Public Domain)."
+          "caption": "Five-coloured Republican flags hanging along Shanghai’s Nanjing Road during the 1911 Xinhai Revolution (Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "1911 Xinhai",
+              "image": "/images/russia_china_revolutions/rcr_l3_xinhai_1911.jpg",
+              "image_alt": "Nanjing Road in Shanghai decorated with five-striped flags of the new Republic of China during the 1911 Xinhai Revolution",
+              "caption": "Five-coloured Republican flags hanging along Shanghai’s Nanjing Road during the 1911 Xinhai Revolution (Public Domain)."
+            },
+            {
+              "label": "1912 Republic Coin",
+              "image": "/images/russia_china_revolutions/museum/rcr_mus_03_sun_yatsen_1912_coin.jpg",
+              "image_alt": "Obverse and reverse of a 1912 silver Chinese Republic commemorative coin showing Dr Sun Yat-sen’s profile in English lettering and crossed five-bar and eighteen-star flags.",
+              "caption": "1912 Sun Yat-sen “Memento of the Republic” Silver Coin (Nanjing Mint / Scott Semans, CC BY 3.0): Replaced the Qing imperial dragon with Sun Yat-sen and crossed revolutionary flags."
+            }
+          ]
         },
         {
           "act": 2,
@@ -3386,7 +3428,21 @@ window.UNIT_DATA = {
           "isReversed": true,
           "image": "/images/russia_china_revolutions/rcr_l4_women_voters_1953.jpg",
           "image_alt": "Museum display of 1953 People’s Republic of China voter registration certificates issued to women citizens",
-          "caption": "1953 voter registration certificates issued to Chinese women following the 1950 Marriage Law reforms (CC BY-SA 4.0)."
+          "caption": "1953 voter registration certificates issued to Chinese women following the 1950 Marriage Law reforms (CC BY-SA 4.0).",
+          "plate_tabs": [
+            {
+              "label": "1953 Women Voters",
+              "image": "/images/russia_china_revolutions/rcr_l4_women_voters_1953.jpg",
+              "image_alt": "Museum display of 1953 People’s Republic of China voter registration certificates issued to women citizens",
+              "caption": "1953 voter registration certificates issued to Chinese women following the 1950 Marriage Law reforms (CC BY-SA 4.0)."
+            },
+            {
+              "label": "1951 Marriage Cert",
+              "image": "/images/russia_china_revolutions/museum/rcr_mus_04_marriage_cert_1951.jpg",
+              "image_alt": "Archival 1951 Changzhou Municipal People’s Government marriage certificate bordered in wheat sheaves under a five-pointed star with a square municipal seal.",
+              "caption": "1951 Changzhou Municipal People’s Government Marriage Certificate (Changzhou Municipal Archive, Public Domain): Registered free-choice marriage under China’s May 1950 Marriage Law."
+            }
+          ]
         },
         {
           "act": 3,
@@ -4447,7 +4503,21 @@ window.UNIT_DATA = {
           "isReversed": true,
           "image": "/images/russia_china_revolutions/rcr_l5_little_red_book.jpg",
           "image_alt": "Red vinyl pocket editions of Quotations from Chairman Mao Zedong in Chinese, English, French, Russian, and Spanish",
-          "caption": "Pocket vinyl editions of Quotations from Chairman Mao Zedong (“Little Red Book”), printed in over a billion copies (CC BY-SA 2.0)."
+          "caption": "Pocket vinyl editions of Quotations from Chairman Mao Zedong (“Little Red Book”), printed in over a billion copies (CC BY-SA 2.0).",
+          "plate_tabs": [
+            {
+              "label": "Little Red Book",
+              "image": "/images/russia_china_revolutions/rcr_l5_little_red_book.jpg",
+              "image_alt": "Red vinyl pocket editions of Quotations from Chairman Mao Zedong in Chinese, English, French, Russian, and Spanish",
+              "caption": "Pocket vinyl editions of Quotations from Chairman Mao Zedong (“Little Red Book”), printed in over a billion copies (CC BY-SA 2.0)."
+            },
+            {
+              "label": "Mao Lapel Badges",
+              "image": "/images/russia_china_revolutions/museum/rcr_mus_05_mao_badges_1968.jpg",
+              "image_alt": "Display against black velvet of Cultural Revolution glazed porcelain and red-anodised aluminium Chairman Mao lapel badges.",
+              "caption": "Chairman Mao Porcelain & Aluminium Lapel Badges (c. 1967–1969, Gary Todd Museum Collection, CC0): Hundreds of millions of badges turned everyday jackets into a daily display of loyalty."
+            }
+          ]
         },
         {
           "act": 3,
@@ -5623,7 +5693,21 @@ window.UNIT_DATA = {
           "isReversed": true,
           "image": "/images/russia_china_revolutions/rcr_l6_wuhan_women_textile_1966.jpg",
           "image_alt": "Women textile workers operating vast rows of spinning machines inside Wuhan No. 2 Cotton Mill in 1966",
-          "caption": "Women textile workers tending cotton spinning frames inside Wuhan No. 2 Cotton Mill, 1966 (Public Domain)."
+          "caption": "Women textile workers tending cotton spinning frames inside Wuhan No. 2 Cotton Mill, 1966 (Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "Wuhan Workers",
+              "image": "/images/russia_china_revolutions/rcr_l6_wuhan_women_textile_1966.jpg",
+              "image_alt": "Women textile workers operating vast rows of spinning machines inside Wuhan No. 2 Cotton Mill in 1966",
+              "caption": "Women textile workers tending cotton spinning frames inside Wuhan No. 2 Cotton Mill, 1966 (Public Domain)."
+            },
+            {
+              "label": "1962 Ration Coupon",
+              "image": "/images/russia_china_revolutions/museum/rcr_mus_06_china_ration_coupon_1962.jpg",
+              "image_alt": "Pale green 1962 Nanjing everyday industrial goods ration coupon printed in brick-red and navy ink with a steel blast furnace engraved on the right and a giant red “2”.",
+              "caption": "1962 Nanjing Everyday Industrial Goods Ration Coupon (Nanjing Municipal Bureau of Commerce, CC BY-SA 3.0): Engraved with a blast furnace yet rationing soap and cloth, linking Soviet and Chinese planned economies."
+            }
+          ]
         },
         {
           "act": 5,

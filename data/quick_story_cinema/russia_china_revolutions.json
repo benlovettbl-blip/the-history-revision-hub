@@ -1,0 +1,2140 @@
+{
+  "unitId": "russia_china_revolutions",
+  "version": "v3",
+  "lessons": [
+    {
+      "lessonId": "l1_tsarist_collapse_1917",
+      "num": 1,
+      "shortTitle": "Tsarist Collapse & 1917",
+      "label": "Enquiry 1 · 1900–1917",
+      "takeaway": "Bloody Sunday, First World War misery, and Petrograd women’s strikes broke Romanov rule in February 1917; Dual Power failings let Lenin’s Bolsheviks seize October.",
+      "cover": {
+        "title": "Bread Queues to Red Guards: Russia 1917",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Tsarist rule collapse in 1917 and allow the Bolsheviks to seize power?",
+        "hookSub": "Bloody Sunday, First World War collapse, Vyborg women’s strikes, Dual Power, and October Red Guards.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Petrograd street barricades during the February Revolution, 1917 (Public Domain)",
+        "image": "/images/russia_china_revolutions/rcr_l1_petrograd_feb_1917.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Cracks in Autocracy",
+          "date": "1905",
+          "top": {
+            "kicker": "BLOODY SUNDAY",
+            "title": "Troops Fired on Petitioners",
+            "sub": "Father Gapon’s peaceful crowd met **rifles and sabres**",
+            "tone": "red"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "BROKEN TRUST",
+            "title": "Weak Duma Concessions",
+            "sub": "Tsar Nicholas II kept **autocratic veto power**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "First World War Strain",
+          "date": "1914–1916",
+          "top": {
+            "kicker": "FRONT & HOME",
+            "num": "War Collapse",
+            "sub": "Huge losses, empty shelves, and **broken rail supply**",
+            "tone": "red"
+          },
+          "pill": "WORSENED BY",
+          "bottom": {
+            "kicker": "COURT SCANDAL",
+            "title": "Rasputin’s Shadow",
+            "sub": "Illegal cartoons mocked **royal puppet rule**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "February Revolution",
+          "date": "Feb–Mar 1917",
+          "kicker": "VYBORG WALKOUT",
+          "num": "Women’s Day",
+          "sub": "Textile workers marched for **bread** without party orders",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · MUTINY",
+              "title": "Garrison Refused Orders",
+              "sub": "Soldiers joined strikers on **Petrograd avenues**",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · ABDICATION",
+              "title": "300 Years Ended",
+              "sub": "Nicholas II stepped down in **March 1917**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Dual Power Deadlock",
+          "date": "Apr–Aug 1917",
+          "kicker": "SPLIT AUTHORITY",
+          "num": "Two Rivals",
+          "sub": "Provisional Government shared Petrograd with the **Soviet**",
+          "tone": "blue",
+          "bullets": [
+            "Kept fighting the **First World War** despite exhaustion",
+            "Delayed **land reform** for impatient peasant villages",
+            "Lenin returned promising **Peace, Bread, and Land**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "October Seizure",
+          "date": "Oct 1917",
+          "top": {
+            "kicker": "ARMED FORCE",
+            "title": "Factory Red Guards",
+            "sub": "Workers seized **bridges, rail hubs, and telegraphs**",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "WINTER PALACE",
+            "title": "Bolshevik Takeover",
+            "sub": "Cruiser Aurora fired a **blank signal shot**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Turning Points",
+          "date": "1905–1917",
+          "rows": [
+            {
+              "kicker": "1 · 1905",
+              "title": "Bloody Sunday",
+              "sub": "Shattered faith in the Tsar as **protector**",
+              "tone": "red"
+            },
+            {
+              "kicker": "2 · FEB 1917",
+              "title": "Women’s Strikes & Mutiny",
+              "sub": "Ended Romanov rule from **the streets below**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · OCT 1917",
+              "title": "Bolshevik Red Guards",
+              "sub": "Turned **Dual Power failure** into seizure",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Why Tsarism Fell & Bolsheviks Won",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "LONG-TERM",
+              "title": "Autocracy & War",
+              "body": "**Bloody Sunday and First World War** defeats hollowed out Tsarist loyalty."
+            },
+            {
+              "kicker": "FEBRUARY",
+              "title": "Bread & Mutiny",
+              "body": "**Vyborg women and garrison troops** toppled Nicholas II in days."
+            },
+            {
+              "kicker": "OCTOBER",
+              "title": "Dual Power & Lenin",
+              "body": "**War exhaustion and armed Red Guards** delivered power to the Bolsheviks."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Who sparked the mass strikes in Petrograd on 23 February (8 March, New Style) 1917?",
+          "opts": [
+            "Vyborg women textile workers marching for bread without party orders",
+            "Armed Bolshevik Red Guards ordered directly from Moscow",
+            "Senior generals inside the Winter Palace"
+          ],
+          "ans": 0,
+          "fb": "Women textile workers walked out on International Women’s Day, pulling metalworkers and soldiers into ending Tsarism."
+        },
+        {
+          "q": "Why did the Provisional Government lose support between March and October 1917?",
+          "opts": [
+            "It immediately signed peace with Germany and handed out all estates",
+            "It stayed in the First World War and delayed land redistribution",
+            "It closed down the Petrograd Soviet on day one"
+          ],
+          "ans": 1,
+          "fb": "Continuing the unpopular war and postponing land reform pushed hungry workers, peasants, and soldiers toward Bolshevik slogans."
+        },
+        {
+          "q": "What crisp three-word promise helped Lenin win growing support in 1917?",
+          "opts": [
+            "Victory, Empire, and Gold",
+            "Factories, Railways, and Steel",
+            "Peace, Bread, and Land"
+          ],
+          "ans": 2,
+          "fb": "Lenin’s slogan answered the exact demands of war-weary soldiers, starving cities, and land-hungry peasants."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "image": "/images/russia_china_revolutions/rcr_l1_petrograd_feb_1917.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "graphicIdx": 0,
+          "text": "Russia, 1900 to 1917. Why did three centuries of Tsarist rule fall and let the Bolsheviks seize power?",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "Russia, nineteen hundred to nineteen seventeen. Why did three centuries of Tsarist rule fall and let the Bolsheviks seize power?",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        },
+        {
+          "id": "b1",
+          "label": "2. Bloody Sunday, 1905",
+          "image": "/images/russia_china_revolutions/rcr_l1_bloody_sunday_1905.jpg",
+          "scale": 1.56,
+          "originX": 46,
+          "originY": 64,
+          "driftScale": 1.13,
+          "graphicIdx": 0,
+          "text": "In freezing January 1905, unarmed families marched to the Winter Palace behind Father Georgy Gapon. They carried petitions begging for fair pay and protection. Imperial troops opened fire in the snow, shattering trust in Tsar Nicholas II forever.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "In freezing January nineteen oh-five, unarmed families marched to the Winter Palace behind Father Georgy Gapon. They carried petitions begging for fair pay and protection. Imperial troops opened fire in the snow, shattering trust in Tsar Nicholas the Second forever.",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        },
+        {
+          "id": "b2",
+          "label": "3. War & Scandal",
+          "image": "/images/russia_china_revolutions/rcr_l1_rasputin_cartoon.jpg",
+          "scale": 1.54,
+          "originX": 46,
+          "originY": 36,
+          "driftScale": 1.13,
+          "graphicIdx": 1,
+          "text": "A decade later, the First World War broke Russia’s railways, farms, and armies. Millions of soldiers died or deserted without rifles or boots. Underground cartoons mocked Grigori Rasputin dangling the Tsar and Tsarina like tiny puppets.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "ttsText": "A decade later, the First World War broke Russia’s railways, farms, and armies. Millions of soldiers died or deserted without rifles or boots. Underground cartoons mocked Grigori Rasputin dangling the Tsar and Tsarina like tiny puppets.",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth"
+        },
+        {
+          "id": "b3",
+          "label": "4. Women’s Day Strikes",
+          "image": "/images/russia_china_revolutions/rcr_l1_womens_day_petrograd.jpg",
+          "scale": 1.56,
+          "originX": 48,
+          "originY": 44,
+          "driftScale": 1.13,
+          "graphicIdx": 2,
+          "text": "On International Women’s Day in February 1917, Vyborg textile women walked out demanding bread. They did not wait for party leaders. Metalworkers poured onto snowy avenues, garrison troops mutinied, and Tsar Nicholas II abdicated within days.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "On International Women’s Day in February nineteen seventeen, Vyborg textile women walked out demanding bread. They did not wait for party leaders. Metalworkers poured onto snowy avenues, garrison troops mutinied, and Tsar Nicholas the Second abdicated within days.",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        },
+        {
+          "id": "b4",
+          "label": "5. Dual Power Deadlock",
+          "image": "/images/russia_china_revolutions/rcr_l1_petrograd_soviet.jpg",
+          "scale": 1.54,
+          "originX": 48,
+          "originY": 56,
+          "driftScale": 1.13,
+          "graphicIdx": 3,
+          "text": "Two rival bodies now shared Petrograd: the Provisional Government and the workers’ and soldiers’ Petrograd Soviet. The ministers kept fighting the First World War and delayed land reform. Meanwhile, Vladimir Lenin returned promising Peace, Bread, and Land.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "ttsText": "Two rival bodies now shared Petrograd: the Provisional Government and the workers’ and soldiers’ Petrograd Soviet. The ministers kept fighting the First World War and delayed land reform. Meanwhile, Vladimir Lenin returned promising Peace, Bread, and Land.",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth"
+        },
+        {
+          "id": "b5",
+          "label": "6. Vulkan Red Guards",
+          "image": "/images/russia_china_revolutions/rcr_l1_red_guards_factory.jpg",
+          "scale": 1.54,
+          "originX": 48,
+          "originY": 66,
+          "driftScale": 1.13,
+          "graphicIdx": 4,
+          "text": "As bread prices soared and emergency paper notes lost value, factory workers armed themselves. Detachments like the Vulkan Factory Red Guards drilled with rifles and wheeled machine guns. By autumn, real force in Petrograd lay with the Soviet.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "As bread prices soared and emergency paper notes lost value, factory workers armed themselves. Detachments like the Vulkan Factory Red Guards drilled with rifles and wheeled machine guns. By autumn, real force in Petrograd lay with the Soviet.",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        },
+        {
+          "id": "b6",
+          "label": "7. Cruiser Aurora, October",
+          "image": "/images/russia_china_revolutions/rcr_l1_aurora_cruiser.jpg",
+          "scale": 1.54,
+          "originX": 52,
+          "originY": 60,
+          "driftScale": 1.13,
+          "graphicIdx": 4,
+          "text": "On the night of 25 October 1917, Red Guards captured Petrograd’s bridges, railway stations, and telegraph office. The warship Aurora fired a single blank signal shot across the River Neva. Bolshevik fighters walked into the Winter Palace and arrested the ministers.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "ttsText": "On the night of 25 October nineteen seventeen, Red Guards captured Petrograd’s bridges, railway stations, and telegraph office. The warship Aurora fired a single blank signal shot across the River Neva. Bolshevik fighters walked into the Winter Palace and arrested the ministers.",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth"
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Clues Together",
+          "image": "/images/russia_china_revolutions/rcr_l1_bloody_sunday_1905.jpg",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "graphicIdx": 5,
+          "compareImages": [
+            {
+              "label": "Bloody Sunday (1905)",
+              "src": "/images/russia_china_revolutions/rcr_l1_bloody_sunday_1905.jpg"
+            },
+            {
+              "label": "Women’s March (Feb 1917)",
+              "src": "/images/russia_china_revolutions/rcr_l1_womens_day_petrograd.jpg"
+            },
+            {
+              "label": "Vulkan Red Guards (1917)",
+              "src": "/images/russia_china_revolutions/rcr_l1_red_guards_factory.jpg"
+            }
+          ],
+          "text": "Connect Bloody Sunday’s snow, February’s women strikers, and October’s armed factory guards. Ordinary outrage toppled the Tsar, while Dual Power errors opened the door to Bolshevik rule.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "Connect Bloody Sunday’s snow, February’s women strikers, and October’s armed factory guards. Ordinary outrage toppled the Tsar, while Dual Power errors opened the door to Bolshevik rule.",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "image": "/images/russia_china_revolutions/rcr_l1_petrograd_feb_1917.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "graphicIdx": 6,
+          "text": "Tsarism collapsed because 1905 grievances, First World War misery, and Petrograd women’s strikes broke army loyalty. Bolsheviks then seized October because rivals kept fighting the war.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "ttsText": "Tsarism collapsed because nineteen oh-five grievances, First World War misery, and Petrograd women’s strikes broke army loyalty. Bolsheviks then seized October because rivals kept fighting the war.",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth"
+        },
+        {
+          "id": "b9",
+          "label": "10. Next: Stalin’s USSR",
+          "image": "/images/russia_china_revolutions/rcr_l1_petrograd_feb_1917.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "graphicIdx": 6,
+          "text": "Seizing Petrograd was only the beginning. Next, confront civil war, Stalin’s giant steel cities, the Ukrainian Holodomor, and the midnight arrests of the Great Terror.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "Seizing Petrograd was only the beginning. Next, confront civil war, Stalin’s giant steel cities, the Ukrainian ho-lo-do-MOR, and the midnight arrests of the Great Terror.",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        }
+      ]
+    },
+    {
+      "lessonId": "l2_civil_war_stalin_terror",
+      "num": 2,
+      "shortTitle": "Stalin’s USSR & Terror",
+      "label": "Enquiry 2 · 1918–1939",
+      "takeaway": "Stalin’s Five-Year Plans turned the USSR into an industrial giant, yet forced collectivisation, the Ukrainian Holodomor, and the Great Terror exacted an immense human price.",
+      "cover": {
+        "title": "Steel Cities & Silence: Stalin’s USSR",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "What were the human and industrial consequences of Stalin’s drive to transform the Soviet Union?",
+        "hookSub": "Russian Civil War, Five-Year Plans, collectivisation & the Holodomor, Show Trials, Gulag, and everyday Soviet life.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Installing a giant Soviet hydro-electric turbine casing, 1930s (Public Domain)",
+        "image": "/images/russia_china_revolutions/rcr_l2_dnieproges_dam.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Civil War to Stalin",
+          "date": "1918–1928",
+          "top": {
+            "kicker": "RED VS WHITE",
+            "title": "Brutal Civil War",
+            "sub": "Red Army held **central rails and factories** to win by 1921",
+            "tone": "red"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "PARTY CONTROL",
+            "title": "Stalin Outmanoeuvred Rivals",
+            "sub": "Used General Secretary posts to take **sole command by 1928**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Five-Year Plans",
+          "date": "1928–1939",
+          "top": {
+            "kicker": "HEAVY INDUSTRY",
+            "num": "Steel & Power",
+            "sub": "**Magnitogorsk** and **Dnieproges** transformed output fast",
+            "tone": "blue"
+          },
+          "pill": "PAID FOR BY",
+          "bottom": {
+            "kicker": "HARSH TARGETS",
+            "title": "Rationing & Forced Labour",
+            "sub": "Crowded barracks, strict **discipline**, and Gulag canals",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Collectivisation & Famine",
+          "date": "1929–1933",
+          "kicker": "RURAL CATASTROPHE",
+          "num": "Holodomor",
+          "sub": "Armed grain brigades stripped **Ukrainian villages** bare",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · DEKULAKISATION",
+              "title": "Peasant Families Deported",
+              "sub": "Resisters branded **kulaks** lost homes and livestock",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · STARVATION",
+              "title": "Millions Perished (1932–33)",
+              "sub": "Brigades seized even **spring seed grain** under quota laws",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Great Terror & Erasure",
+          "date": "1934–1938",
+          "kicker": "POLICE STATE",
+          "num": "NKVD Purges",
+          "sub": "Midnight arrests, staged trials, and **airbrushed history**",
+          "tone": "red",
+          "bullets": [
+            "Old Bolsheviks forced to confess at **Show Trials**",
+            "Hundreds of thousands sent to **Siberian Gulag camps**",
+            "Censors airbrushed **Nikolai Yezhov** out of 1937 canal photos"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Double Legacy",
+          "date": "1930s",
+          "top": {
+            "kicker": "NEW OPENINGS",
+            "title": "Literacy & Women Workers",
+            "sub": "Moscow Metro, schools, and **female engineers** expanded",
+            "tone": "blue"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "QUIET GRIEF",
+            "title": "Prison Queues & Fear",
+            "sub": "Poet **Anna Akhmatova** stood 17 months waiting for her son",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Weighing the 1930s",
+          "date": "1928–1939",
+          "rows": [
+            {
+              "kicker": "1 · INDUSTRY",
+              "title": "Giant Dams & Steel Cities",
+              "sub": "Rapid heavy industry built **defence capacity** before 1941",
+              "tone": "blue"
+            },
+            {
+              "kicker": "2 · COUNTRYSIDE",
+              "title": "Collectivisation & Holodomor",
+              "sub": "Seized grain caused **catastrophic Ukrainian famine**",
+              "tone": "red"
+            },
+            {
+              "kicker": "3 · TERROR",
+              "title": "Gulag & Censorship",
+              "sub": "Purges silenced **critics, generals, and ordinary families**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Stalin’s Double Legacy",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "INDUSTRY",
+              "title": "Heavy Power Built Fast",
+              "body": "**Five-Year Plans, Magnitogorsk, and Dnieproges** transformed Soviet factories."
+            },
+            {
+              "kicker": "HUMAN COST",
+              "title": "Holodomor & Gulag",
+              "body": "**Forced collectivisation and NKVD purges** killed and scarred millions."
+            },
+            {
+              "kicker": "DAILY LIFE",
+              "title": "Progress Beside Fear",
+              "body": "**Mass literacy and Metro halls** stood beside prison queues and silence."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did Stalin force peasants onto collective farms (kolkhozes) from 1929?",
+          "opts": [
+            "To let private village farmers keep all surplus wheat for local markets",
+            "To control grain supplies to feed industrial cities and pay for machinery",
+            "Because Tsar Nicholas II had already collectivised Ukraine"
+          ],
+          "ans": 1,
+          "fb": "Stalin seized control of farm grain to feed booming factory towns and export wheat for foreign industrial machines."
+        },
+        {
+          "q": "What happened to NKVD chief Nikolai Yezhov in official versions of the 1937 Moscow–Volga Canal photograph after 1940?",
+          "opts": [
+            "Soviet censors airbrushed him completely out of the photograph",
+            "Artists painted a larger uniform onto him beside Stalin",
+            "The photograph was reprinted to praise his canal engineering"
+          ],
+          "ans": 0,
+          "fb": "After Yezhov fell from favour and was executed in 1940, censors erased him into empty canal water."
+        },
+        {
+          "q": "What did poet Anna Akhmatova witness outside Leningrad’s Kresty Prison during the Great Terror?",
+          "opts": [
+            "Workers celebrating the opening of the Moscow Metro",
+            "Red Army troops preparing for the 1920 Civil War",
+            "Mothers and wives queuing for seventeen months waiting for news of arrested loved ones"
+          ],
+          "ans": 2,
+          "fb": "Akhmatova’s Requiem preserved the grief of ordinary families silenced during Stalin’s purges."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "image": "/images/russia_china_revolutions/rcr_l2_dnieproges_dam.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "graphicIdx": 0,
+          "text": "The Soviet Union, 1918 to 1939. What were the industrial and human consequences of Stalin’s drive to transform Russia?",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "The Soviet Union, nineteen eighteen to nineteen thirty-nine. What were the industrial and human consequences of Stalin’s drive to transform Russia?",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        },
+        {
+          "id": "b1",
+          "label": "2. Red Army & Civil War",
+          "image": "/images/russia_china_revolutions/rcr_l2_red_army_parade_1920.jpg",
+          "midImage": "/images/russia_china_revolutions/rcr_l2_civil_war_poster.jpg",
+          "midAtFrac": 0.56,
+          "scale": 1.54,
+          "originX": 46,
+          "originY": 52,
+          "driftScale": 1.13,
+          "graphicIdx": 0,
+          "text": "Between 1918 and 1921, a savage civil war pitted the Bolshevik Red Army against divided White rivals. Holding central railways and factories gave the Reds victory. After Lenin died, Joseph Stalin used party appointments to defeat rivals by 1928.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "Between nineteen eighteen and nineteen twenty-one, a savage civil war pitted the Bolshevik Red Army against divided White rivals. Holding central railways and factories gave the Reds victory. After Lenin died, Joseph Stalin used party appointments to defeat rivals by nineteen twenty-eight.",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        },
+        {
+          "id": "b2",
+          "label": "3. Five-Year Plans",
+          "image": "/images/russia_china_revolutions/maps/rcr_l2_ussr_stalin_1918_1939.svg",
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 50,
+          "driftScale": 1.12,
+          "graphicIdx": 1,
+          "text": "Stalin warned that a backward country would be crushed within a decade. His Five-Year Plans set punishing targets for coal, steel, and power. Workers built giant hydro-turbines at Dnieproges and raised the steel city of Magnitogorsk on empty steppe.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "ttsText": "Stalin warned that a backward country would be crushed within a decade. His Five-Year Plans set punishing targets for coal, steel, and power. Workers built giant hydro-turbines at dnyep-ro-GESS and raised the steel city of mag-nee-to-GORSK on empty steppe.",
+          "style": "lively, clear, warm early-30s modern British male history podcaster speaking crisply at an engaging revision pace (150–160 WPM)"
+        },
+        {
+          "id": "b3",
+          "label": "4. Collectivisation Push",
+          "image": "/images/russia_china_revolutions/rcr_l2_kolkhoz_poster.jpg",
+          "scale": 1.54,
+          "originX": 58,
+          "originY": 42,
+          "driftScale": 1.13,
+          "graphicIdx": 2,
+          "text": "To feed factory cities and buy foreign machines, Stalin forced peasant families onto collective farms called kolkhozes. Posters promised shiny tractors and denounced better-off farmers as kulaks. Many peasants slaughtered their own livestock rather than surrender it.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "To feed factory cities and buy foreign machines, Stalin forced peasant families onto collective farms called kolkhozes. Posters promised shiny tractors and denounced better-off farmers as kulaks. Many peasants slaughtered their own livestock rather than surrender it.",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        },
+        {
+          "id": "b4",
+          "label": "5. The Holodomor, 1932–33",
+          "image": "/images/russia_china_revolutions/rcr_l2_dekulakisation_1930.jpg",
+          "scale": 1.54,
+          "originX": 42,
+          "originY": 44,
+          "driftScale": 1.13,
+          "graphicIdx": 2,
+          "text": "Families branded kulaks were evicted into mud and deported east. In Ukraine, armed grain brigades probed floorboards and confiscated even spring seed wheat. Across 1932 and 1933, the man-made Holodomor famine killed millions of villagers.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "ttsText": "Families branded kulaks were evicted into mud and deported east. In Ukraine, armed grain brigades probed floorboards and confiscated even spring seed wheat. Across nineteen thirty-two and nineteen thirty-three, the man-made ho-lo-do-MOR famine killed millions of villagers.",
+          "style": "lively, clear, warm early-30s modern British male history podcaster speaking crisply at an engaging revision pace (150–160 WPM)"
+        },
+        {
+          "id": "b5",
+          "label": "6. Great Terror & Erasure",
+          "image": "/images/russia_china_revolutions/rcr_l2_yezhov_erased.jpg",
+          "scale": 1.56,
+          "originX": 58,
+          "originY": 42,
+          "driftScale": 1.13,
+          "graphicIdx": 3,
+          "text": "From 1934, Stalin’s Great Terror swept away rivals, army officers, and ordinary citizens. Staged Show Trials ended in executions or Siberian Gulag camps. After secret-police chief Nikolai Yezhov was executed in 1940, censors erased him from canal photographs.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "From nineteen thirty-four, Stalin’s Great Terror swept away rivals, army officers, and ordinary citizens. Staged Show Trials ended in executions or Siberian Gulag camps. After secret-police chief Nikolai yeh-ZHOF was executed in nineteen forty, censors erased him from canal photographs.",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        },
+        {
+          "id": "b6",
+          "label": "7. Everyday Double Legacy",
+          "image": "/images/russia_china_revolutions/rcr_l2_moscow_metro_1935.jpg",
+          "scale": 1.54,
+          "originX": 50,
+          "originY": 54,
+          "driftScale": 1.13,
+          "graphicIdx": 4,
+          "text": "Daily Soviet life held sharp contradictions. Marble Moscow Metro halls, clinics, and colleges opened engineering jobs to millions of workers and women, following early reforms championed by Alexandra Kollontai. Yet poet Anna Akhmatova waited seventeen months outside Leningrad’s prison for her son.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "ttsText": "Daily Soviet life held sharp contradictions. Marble Moscow Metro halls, clinics, and colleges opened engineering jobs to millions of workers and women, following early reforms championed by Alexandra kol-on-TYE. Yet poet Anna ahk-MAH-to-vah waited seventeen months outside Leningrad’s prison for her son.",
+          "style": "lively, clear, warm early-30s modern British male history podcaster speaking crisply at an engaging revision pace (150–160 WPM)"
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Clues Together",
+          "image": "/images/russia_china_revolutions/rcr_l2_red_army_parade_1920.jpg",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "graphicIdx": 5,
+          "compareImages": [
+            {
+              "label": "Moscow Metro (1938)",
+              "src": "/images/russia_china_revolutions/rcr_l2_moscow_metro_1935.jpg"
+            },
+            {
+              "label": "Evicted Peasants (1930)",
+              "src": "/images/russia_china_revolutions/rcr_l2_dekulakisation_1930.jpg"
+            },
+            {
+              "label": "Stalin & Yezhov (1937)",
+              "src": "/images/russia_china_revolutions/rcr_l2_yezhov_erased.jpg"
+            }
+          ],
+          "text": "Place gleaming Moscow Metro halls beside evicted farm families and Stalin’s retouched canal walk. Rapid heavy industry came fused with famine, camps, and fear.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "Place gleaming Moscow Metro halls beside evicted farm families and Stalin’s retouched canal walk. Rapid heavy industry came fused with famine, camps, and fear.",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "image": "/images/russia_china_revolutions/rcr_l2_dnieproges_dam.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "graphicIdx": 6,
+          "text": "Stalin transformed the USSR into a heavy industrial power with mass literacy. Yet collectivisation, the Ukrainian Holodomor, Gulag camps, and NKVD purges exacted a devastating human toll.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "ttsText": "Stalin transformed the U S S R into a heavy industrial power with mass literacy. Yet collectivisation, the Ukrainian ho-lo-do-MOR, Gulag camps, and N K V D purges exacted a devastating human toll.",
+          "style": "lively, clear, warm early-30s modern British male history podcaster speaking crisply at an engaging revision pace (150–160 WPM)"
+        },
+        {
+          "id": "b9",
+          "label": "10. Next: China 1900–49",
+          "image": "/images/russia_china_revolutions/rcr_l2_dnieproges_dam.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "graphicIdx": 6,
+          "text": "Now cross Asia to a second fallen empire. Next, trace how China journeyed from the collapse of the Qing dynasty through the Long March to Mao’s 1949 victory.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "Now cross Asia to a second fallen empire. Next, trace how China journeyed from the collapse of the Ching dynasty through the Long March to Mao’s nineteen forty-nine victory.",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        }
+      ]
+    },
+    {
+      "lessonId": "l3_qing_fall_mao_1949",
+      "num": 3,
+      "shortTitle": "Qing Fall to Mao 1949",
+      "label": "Enquiry 3 · 1900–1949",
+      "takeaway": "Between 1900 and 1949 China replaced two millennia of Qing emperors with a unified Communist republic—built not in cities, but through rural peasant bases and war against Japan.",
+      "cover": {
+        "title": "Emperors to Red Banners: China 1900–1949",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How far did China change from imperial dynasty to Communist republic between 1900 and 1949?",
+        "hookSub": "Fall of the Qing, 1911 Republic, May Fourth youth, 1927 split, Long March to Yan’an, War with Japan, and 1949.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "People’s Liberation Army troops atop the Presidential Palace in Nanjing, April 1949 (Public Domain)",
+        "image": "/images/russia_china_revolutions/rcr_l3_banner_nanjing_1949.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "End of Imperial Rule",
+          "date": "1911–1916",
+          "top": {
+            "kicker": "XINHAI REVOLUTION",
+            "title": "Qing Dynasty Fell",
+            "sub": "Wuchang Uprising ended **2,000 years of emperors**",
+            "tone": "red"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "FRAGILE REPUBLIC",
+            "title": "Warlord Division",
+            "sub": "Sun Yat-sen’s republic fractured under **regional armies**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Awakening & Split",
+          "date": "1919–1927",
+          "top": {
+            "kicker": "MAY FOURTH 1919",
+            "num": "Youth Protest",
+            "sub": "Students rallied against **Versailles and corrupt officials**",
+            "tone": "blue"
+          },
+          "pill": "SHATTERED IN 1927",
+          "bottom": {
+            "kicker": "SHANGHAI PURGE",
+            "title": "GMD Turned on CCP",
+            "sub": "Chiang Kai-shek drove **Communists to the countryside**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "The Long March",
+          "date": "1934–1935",
+          "kicker": "RURAL SURVIVAL",
+          "num": "To Yan’an",
+          "sub": "Red Army marched **thousands of miles** across mountains",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · ZUNYI (1935)",
+              "title": "Mao Took Leadership",
+              "sub": "Shifted strategy firmly to **China’s peasant villages**",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · DISCIPLINE",
+              "title": "Peasant Support Grew",
+              "sub": "Strict rules ordered troops to **pay fairly and protect crops**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "War Against Japan",
+          "date": "1937–1945",
+          "kicker": "DECISIVE SHIFT",
+          "num": "Eight Years",
+          "sub": "Japanese invasion reshaped **both Chinese parties**",
+          "tone": "gold",
+          "bullets": [
+            "Nationalist divisions bled heavily defending **Shanghai (1937)**",
+            "Runaway inflation and corruption weakened **GMD cities**",
+            "CCP guerrilla bases expanded across **northern villages**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Civil War Victory",
+          "date": "1946–1949",
+          "top": {
+            "kicker": "PEASANT SUPPORT",
+            "title": "PLA Crossed the Yangtze",
+            "sub": "Villagers pushed supply wheelbarrows; **Nanjing fell (Apr 1949)**",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "1 OCTOBER 1949",
+            "title": "PRC Proclaimed",
+            "sub": "Mao announced **unified Communist rule** at Tiananmen",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Turning Points",
+          "date": "1911–1949",
+          "rows": [
+            {
+              "kicker": "1 · 1911",
+              "title": "Xinhai Revolution",
+              "sub": "Replaced **imperial Qing dynasty** with a republic",
+              "tone": "blue"
+            },
+            {
+              "kicker": "2 · 1934–35",
+              "title": "Long March to Yan’an",
+              "sub": "Turned near-defeat into **Mao’s peasant movement**",
+              "tone": "red"
+            },
+            {
+              "kicker": "3 · 1937–49",
+              "title": "War & PLA Victory",
+              "sub": "Exhausted GMD rule and united mainland **under the CCP**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Change & Continuity (1900–1949)",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "BIG CHANGE",
+              "title": "Empire to Republic",
+              "body": "**Dynastic monarchy ended in 1911–12** and unity returned under the PRC in 1949."
+            },
+            {
+              "kicker": "PATH TO POWER",
+              "title": "Peasant Revolution",
+              "body": "**Long March survival and Japanese war** lifted Mao’s rural movement over Chiang."
+            },
+            {
+              "kicker": "CONTINUITY",
+              "title": "Strong Central Rule",
+              "body": "**Warlord hardship lingered for decades**, and tight central rule returned in 1949."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What triggered the May Fourth student protests across Beijing in 1919?",
+          "opts": [
+            "The Qing emperor tried to return to the Forbidden City",
+            "Anger that the Versailles Treaty handed former German rights in Shandong to Japan",
+            "Mao Zedong’s proclamation of the People’s Republic of China"
+          ],
+          "ans": 1,
+          "fb": "Peking University students rallied on 4 May 1919 to defend China’s sovereignty after the Versailles settlement."
+        },
+        {
+          "q": "How did the 1937–1945 war against Japan change the balance between the Guomindang and the CCP?",
+          "opts": [
+            "Nationalist cities and armies suffered devastating losses while Communist rural bases expanded",
+            "Japan formed a military alliance with Mao Zedong in Yan’an",
+            "The Guomindang captured Yan’an and ended the Communist Party"
+          ],
+          "ans": 0,
+          "fb": "Chiang Kai-shek’s finest divisions bled heavily at battles like Shanghai, while CCP guerrilla zones grew across rural northern China."
+        },
+        {
+          "q": "Why did the PLA’s Eight Points of Attention help win rural support during 1947–1949?",
+          "opts": [
+            "They promised free urban factories to every landlord",
+            "They allowed soldiers to seize crops freely from wealthy towns",
+            "They ordered soldiers to speak politely, pay fairly, and never damage peasant crops"
+          ],
+          "ans": 2,
+          "fb": "Strict military discipline contrasted sharply with corrupt warlord and Nationalist requisitions, inspiring peasants to supply PLA campaigns."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "image": "/images/russia_china_revolutions/rcr_l3_banner_nanjing_1949.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "graphicIdx": 0,
+          "text": "China, 1900 to 1949. How far did China change from an ancient imperial dynasty into a Communist republic?",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "China, nineteen hundred to nineteen forty-nine. How far did China change from an ancient imperial dynasty into a Communist republic?",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        },
+        {
+          "id": "b1",
+          "label": "2. Fall of the Qing, 1911",
+          "image": "/images/russia_china_revolutions/rcr_l3_xinhai_1911.jpg",
+          "scale": 1.54,
+          "originX": 48,
+          "originY": 42,
+          "driftScale": 1.13,
+          "graphicIdx": 0,
+          "text": "In October 1911, rebel soldiers sparked the Xinhai Revolution in Wuchang. Five-bar flags soon hung above bustling streets, and child emperor Puyi abdicated in 1912. Dr Sun Yat-sen led a new republic, yet rival warlords quickly split China apart.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "In October nineteen eleven, rebel soldiers sparked the shin-HYE Revolution in woo-chahng. Five-bar flags soon hung above bustling streets, and child emperor Puyi abdicated in nineteen twelve. Dr Sun Yat-sen led a new republic, yet rival warlords quickly split China apart.",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        },
+        {
+          "id": "b2",
+          "label": "3. May Fourth & 1927 Split",
+          "image": "/images/russia_china_revolutions/rcr_l3_may_fourth_1919.jpg",
+          "scale": 1.54,
+          "originX": 48,
+          "originY": 46,
+          "driftScale": 1.13,
+          "graphicIdx": 1,
+          "text": "On 4 May 1919, outraged students marched in Beijing after the Versailles Treaty handed Chinese territory rights to Japan. Both the Nationalist Guomindang and a young Communist Party grew fast. Then in 1927, Chiang Kai-shek turned on his Communist allies in Shanghai.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "ttsText": "On 4 May nineteen nineteen, outraged students marched in Beijing after the Versailles Treaty handed Chinese territory rights to Japan. Both the Nationalist gwoh-min-dahng and a young Communist Party grew fast. Then in nineteen twenty-seven, chahng kye-shek turned on his Communist allies in Shanghai.",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth"
+        },
+        {
+          "id": "b3",
+          "label": "4. The Long March Route",
+          "image": "/images/russia_china_revolutions/maps/rcr_l3_china_1911_1949_long_march.svg",
+          "scale": 1.24,
+          "originX": 46,
+          "originY": 54,
+          "driftScale": 1.12,
+          "graphicIdx": 2,
+          "text": "Driven out of cities, Mao Zedong built peasant bases in Jiangxi. Surrounded by Nationalist armies in 1934, the Red Army broke out on the epic Long March. Crossing snowy peaks and rivers, survivors reached northern Shaanxi with Mao confirmed as leader at Zunyi.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "Driven out of cities, Mao Zedong built peasant bases in jyahng-shee. Surrounded by Nationalist armies in nineteen thirty-four, the Red Army broke out on the epic Long March. Crossing snowy peaks and rivers, survivors reached northern shahn-shee with Mao confirmed as leader at dzoon-yee.",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        },
+        {
+          "id": "b4",
+          "label": "5. Survivors at Yan’an",
+          "image": "/images/russia_china_revolutions/rcr_l3_long_march_red_army.jpg",
+          "scale": 1.56,
+          "originX": 50,
+          "originY": 56,
+          "driftScale": 1.13,
+          "graphicIdx": 2,
+          "text": "Fewer than one in ten marchers reached Yan’an alive. Yet inside remote cave bases, disciplined survivors regrouped among poor villagers. Unlike Russia’s urban factory revolt, Mao built China’s Communist revolution directly upon the rural peasantry.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "ttsText": "Fewer than one in ten marchers reached yahn-ahn alive. Yet inside remote cave bases, disciplined survivors regrouped among poor villagers. Unlike Russia’s urban factory revolt, Mao built China’s Communist revolution directly upon the rural peasantry.",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth"
+        },
+        {
+          "id": "b5",
+          "label": "6. War Against Japan",
+          "image": "/images/russia_china_revolutions/rcr_l3_sino_japanese_war_1937.jpg",
+          "scale": 1.54,
+          "originX": 52,
+          "originY": 44,
+          "driftScale": 1.13,
+          "graphicIdx": 3,
+          "text": "Full-scale Japanese invasion in 1937 changed everything. Nationalist soldiers fought ferociously in sandbagged positions at Shanghai, losing Chiang’s best divisions and coastal tax bases. Meanwhile, Communist guerrillas expanded quietly behind Japanese lines.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "Full-scale Japanese invasion in nineteen thirty-seven changed everything. Nationalist soldiers fought ferociously in sandbagged positions at Shanghai, losing Chiang’s best divisions and coastal tax bases. Meanwhile, Communist guerrillas expanded quietly behind Japanese lines.",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        },
+        {
+          "id": "b6",
+          "label": "7. 1 October 1949",
+          "image": "/images/russia_china_revolutions/rcr_l3_mao_prc_1949.jpg",
+          "scale": 1.52,
+          "originX": 46,
+          "originY": 36,
+          "driftScale": 1.13,
+          "graphicIdx": 4,
+          "text": "When civil war resumed after 1945, disciplined People’s Liberation Army troops obeyed strict peasant-protection rules. Millions of villagers pushed supply wheelbarrows to the front. On 1 October 1949, Mao stood atop Tiananmen and proclaimed the People’s Republic of China.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "ttsText": "When civil war resumed after nineteen forty-five, disciplined People’s Liberation Army troops obeyed strict peasant-protection rules. Millions of villagers pushed supply wheelbarrows to the front. On 1 October nineteen forty-nine, Mao stood atop Tiananmen and proclaimed the People’s Republic of China.",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth"
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Clues Together",
+          "image": "/images/russia_china_revolutions/rcr_l3_xinhai_1911.jpg",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "graphicIdx": 5,
+          "compareImages": [
+            {
+              "label": "Xinhai Flags (1911)",
+              "src": "/images/russia_china_revolutions/rcr_l3_xinhai_1911.jpg"
+            },
+            {
+              "label": "Long March Base (1936)",
+              "src": "/images/russia_china_revolutions/rcr_l3_long_march_red_army.jpg"
+            },
+            {
+              "label": "Shanghai Defence (1937)",
+              "src": "/images/russia_china_revolutions/rcr_l3_sino_japanese_war_1937.jpg"
+            }
+          ],
+          "text": "Link 1911’s republican streets, Yan’an’s ragged survivors, and Shanghai’s bitter war against Japan. Political upheaval ended emperors, yet peasant war forged China’s new state.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "Link nineteen eleven’s republican streets, yahn-ahn’s ragged survivors, and Shanghai’s bitter war against Japan. Political upheaval ended emperors, yet peasant war forged China’s new state.",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "image": "/images/russia_china_revolutions/rcr_l3_banner_nanjing_1949.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "graphicIdx": 6,
+          "text": "Between 1900 and 1949, China ended two millennia of emperors and reunited under a single-party Communist republic. Yet strong central control echoed older traditions after decades of war.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "ttsText": "Between nineteen hundred and nineteen forty-nine, China ended two millennia of emperors and reunited under a single-party Communist republic. Yet strong central control echoed older traditions after decades of war.",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth"
+        },
+        {
+          "id": "b9",
+          "label": "10. Next: Red China",
+          "image": "/images/russia_china_revolutions/rcr_l3_banner_nanjing_1949.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "graphicIdx": 6,
+          "text": "Winning power was only half the task. Next, weigh China’s landmark 1950 Marriage Law and literacy gains against the catastrophic famine of Mao’s Great Leap Forward.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "Winning power was only half the task. Next, weigh China’s landmark nineteen fifty Marriage Law and literacy gains against the catastrophic famine of Mao’s Great Leap Forward.",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        }
+      ]
+    },
+    {
+      "lessonId": "l4_red_china_great_leap",
+      "num": 4,
+      "shortTitle": "Red China & Great Leap",
+      "label": "Enquiry 4 · 1949–1962",
+      "takeaway": "Early PRC land reform, the 1950 Marriage Law, and literacy lifted millions, yet Mao’s 1958 Great Leap Forward communes, backyard furnaces, and silenced warnings caused the Great Chinese Famine.",
+      "cover": {
+        "title": "New Laws & Empty Bowls: Red China 1949–62",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "What made 1949–1962 a significant turning point for social reform and human cost in China?",
+        "hookSub": "Land reform, 1950 Marriage Law, mass literacy, First Five-Year Plan, People’s Communes, backyard furnaces, Lushan & famine.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Heavy construction trucks and cranes at Anshan Steelworks, Liaoning, 1953 (Public Domain)",
+        "image": "/images/russia_china_revolutions/rcr_l4_banner_anshan_steel_1953.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Remaking Villages",
+          "date": "1949–1953",
+          "top": {
+            "kicker": "LAND REFORM LAW",
+            "title": "Landlords Overthrown",
+            "sub": "Poor farmers gained plots amid **harsh struggle trials**",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "ONE-PARTY STATE",
+            "title": "Party Committees Everywhere",
+            "sub": "New village loyalty tied tightly to **CCP rule**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Social Breakthroughs",
+          "date": "1950–1957",
+          "top": {
+            "kicker": "MARRIAGE LAW (1950)",
+            "num": "Free Choice",
+            "sub": "Banned **arranged child marriage** and gave women **1953 ballots**",
+            "tone": "blue"
+          },
+          "pill": "PAIRED WITH",
+          "bottom": {
+            "kicker": "LITERACY & STEEL",
+            "title": "Night Schools & Anshan",
+            "sub": "Illustrated booklets and **First Five-Year Plan** raised output",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Great Leap Forward",
+          "date": "1958",
+          "kicker": "MASS GAMBLE",
+          "num": "Communes",
+          "sub": "Private plots ended as villages merged into **huge collectives**",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · CANTEENS",
+              "title": "Shared Mess Halls",
+              "sub": "Slogans promised **free meals**, draining grain reserves fast",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · STEEL TARGETS",
+              "title": "Backyard Furnaces",
+              "sub": "Farmers melted **ploughs and pots** into useless brittle iron",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Backyard Furnaces & Pests",
+          "date": "1958",
+          "kicker": "FAILED TARGETS",
+          "num": "Scrap Iron",
+          "sub": "Rushed steel drives and **Four Pests** wrecked farm labour",
+          "tone": "red",
+          "bullets": [
+            "Villagers melted **ploughs and cooking woks** into brittle scrap",
+            "Forests were felled for fuel while **ripe grain rotted unharvested**",
+            "Killing **sparrows** unleashed **locust swarms** across crops"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Lushan, Famine & Recovery",
+          "date": "1959–1962",
+          "top": {
+            "kicker": "LUSHAN PURGE & FAMINE",
+            "title": "Peng Dehuai Silenced",
+            "sub": "Hiding hunger deepened the **Great Chinese Famine**",
+            "tone": "red"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "RIVAL LEADERS",
+            "title": "Pragmatic Recovery",
+            "sub": "Liu Shaoqi and Deng Xiaoping reopened **private garden plots**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Turning Points",
+          "date": "1949–1962",
+          "rows": [
+            {
+              "kicker": "1 · 1950–53",
+              "title": "Marriage Law & Literacy",
+              "sub": "Historic legal gains for **women and poor readers**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "2 · 1958",
+              "title": "Backyard Furnaces",
+              "sub": "Pulled labour off harvests for **unusable scrap iron**",
+              "tone": "red"
+            },
+            {
+              "kicker": "3 · 1959–62",
+              "title": "Lushan Purge & Famine",
+              "sub": "Silencing honest reports prolonged **mass starvation**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Why 1949–1962 Was Pivotal",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "REFORM GAINS",
+              "title": "Dignity & Learning",
+              "body": "**Land reform, the 1950 Marriage Law, and literacy** reshaped everyday family life."
+            },
+            {
+              "kicker": "GREAT LEAP",
+              "title": "Catastrophic Human Cost",
+              "body": "**Communes, backyard furnaces, and silenced warnings** triggered the Great Famine."
+            },
+            {
+              "kicker": "POLITICAL SHIFT",
+              "title": "Mao Sidelined Briefly",
+              "body": "**Pragmatic rivals led 1961–62 recovery**, sowing seeds for the Cultural Revolution."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What major change did Article 1 of China’s May 1950 Marriage Law introduce?",
+          "opts": [
+            "It handed marriage decisions to local village landlords",
+            "It required all young couples to move to northern factories",
+            "It abolished compulsory arranged marriages and granted equal legal rights to women"
+          ],
+          "ans": 2,
+          "fb": "The 1950 Marriage Law outlawed forced child marriages and concubinage, giving women legal choice and consent."
+        },
+        {
+          "q": "Why did the 1958 Four Pests campaign against sparrows backfire disastrously?",
+          "opts": [
+            "Without sparrows to eat insects, locust swarms multiplied and devoured crops",
+            "Sparrows had been used to carry messages between communes",
+            "Foreign traders stopped buying Chinese grain after the campaign"
+          ],
+          "ans": 0,
+          "fb": "Wiping out sparrows disrupted the rural ecosystem, allowing crop-eating locusts to surge just as harvests failed."
+        },
+        {
+          "q": "What happened after Defence Minister Peng Dehuai handed Mao a private warning letter at Lushan in July 1959?",
+          "opts": [
+            "Mao immediately ended People’s Communes across China",
+            "Mao denounced and purged Peng Dehuai, scaring officials from reporting famine",
+            "Peng Dehuai replaced Mao as Chairman of the Communist Party"
+          ],
+          "ans": 1,
+          "fb": "Purging Peng silenced honest reporting across China’s provinces, deepening the 1959–1962 Great Chinese Famine."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "image": "/images/russia_china_revolutions/rcr_l4_banner_anshan_steel_1953.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "graphicIdx": 0,
+          "text": "Red China, 1949 to 1962. What made these thirteen years a turning point for both social reform and human catastrophe?",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "Red China, nineteen forty-nine to nineteen sixty-two. What made these thirteen years a turning point for both social reform and human catastrophe?",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        },
+        {
+          "id": "b1",
+          "label": "2. Land Reform Law, 1950",
+          "image": "/images/russia_china_revolutions/rcr_l4_land_reform_1950.jpg",
+          "scale": 1.54,
+          "originX": 50,
+          "originY": 56,
+          "driftScale": 1.13,
+          "graphicIdx": 0,
+          "text": "In 1950, the Land Reform Law broke centuries of landlord power across Chinese villages. Hundreds of millions of poor farmers received plots of land. Yet public struggle trials also turned violent and cemented strict one-party Communist control.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "In nineteen fifty, the Land Reform Law broke centuries of landlord power across Chinese villages. Hundreds of millions of poor farmers received plots of land. Yet public struggle trials also turned violent and cemented strict one-party Communist control.",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        },
+        {
+          "id": "b2",
+          "label": "3. Women’s Rights & Ballots",
+          "image": "/images/russia_china_revolutions/rcr_l4_women_voters_1953.jpg",
+          "scale": 1.54,
+          "originX": 38,
+          "originY": 44,
+          "driftScale": 1.13,
+          "graphicIdx": 1,
+          "text": "The May 1950 Marriage Law outlawed arranged child marriages, concubinage, and male supremacy. Millions of women registered free-choice weddings and carried 1953 voter cards for the first time. Meanwhile, China’s First Five-Year Plan raised heavy steel plants like Anshan.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "ttsText": "The May nineteen fifty Marriage Law outlawed arranged child marriages, concubinage, and male supremacy. Millions of women registered free-choice weddings and carried nineteen fifty-three voter cards for the first time. Meanwhile, China’s First Five-Year Plan raised heavy steel plants like ahn-shahn.",
+          "style": "lively, clear, warm early-30s modern British male history podcaster speaking crisply at an engaging revision pace (150–160 WPM)"
+        },
+        {
+          "id": "b3",
+          "label": "4. Mass Literacy Drive",
+          "image": "/images/russia_china_revolutions/rcr_l4_literacy_booklets_1951.jpg",
+          "scale": 1.54,
+          "originX": 46,
+          "originY": 56,
+          "driftScale": 1.13,
+          "graphicIdx": 1,
+          "text": "In bustling Shanghai streets and rural evening classes, workers and children crowded tables piled with cheap illustrated storybooks. Basic literacy and public clinics spread rapidly across China. Ordinary families saw real improvements alongside tighter party oversight.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "In bustling Shanghai streets and rural evening classes, workers and children crowded tables piled with cheap illustrated storybooks. Basic literacy and public clinics spread rapidly across China. Ordinary families saw real improvements alongside tighter party oversight.",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        },
+        {
+          "id": "b4",
+          "label": "5. People’s Communes, 1958",
+          "image": "/images/russia_china_revolutions/rcr_l4_commune_canteen_1958.jpg",
+          "scale": 1.54,
+          "originX": 50,
+          "originY": 46,
+          "driftScale": 1.13,
+          "graphicIdx": 2,
+          "text": "Impatient for faster growth, Mao launched the Great Leap Forward in 1958. Villages merged into giant People’s Communes where private land vanished. Communal canteens painted slogans promising free meals, yet unrealistic quotas soon drained village grain stores.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "ttsText": "Impatient for faster growth, Mao launched the Great Leap Forward in nineteen fifty-eight. Villages merged into giant People’s Communes where private land vanished. Communal canteens painted slogans promising free meals, yet unrealistic quotas soon drained village grain stores.",
+          "style": "lively, clear, warm early-30s modern British male history podcaster speaking crisply at an engaging revision pace (150–160 WPM)"
+        },
+        {
+          "id": "b5",
+          "label": "6. Backyard Furnaces",
+          "image": "/images/russia_china_revolutions/rcr_l4_backyard_furnaces_1958.jpg",
+          "scale": 1.54,
+          "originX": 50,
+          "originY": 40,
+          "driftScale": 1.13,
+          "graphicIdx": 3,
+          "text": "Ordered to overtake Britain’s steel output, millions of farmers built clay backyard furnaces. Families chopped down forests for fuel and melted iron ploughs and cooking woks. The result was brittle, unusable metal while ripe grain rotted unharvested in the fields.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "Ordered to overtake Britain’s steel output, millions of farmers built clay backyard furnaces. Families chopped down forests for fuel and melted iron ploughs and cooking woks. The result was brittle, unusable metal while ripe grain rotted unharvested in the fields.",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        },
+        {
+          "id": "b6",
+          "label": "7. Sparrows & Lushan 1959",
+          "image": "/images/russia_china_revolutions/rcr_l4_sparrow_poster_1958.jpg",
+          "midImage": "/images/russia_china_revolutions/rcr_l4_lushan_hall_1959.jpg",
+          "midAtFrac": 0.56,
+          "scale": 1.54,
+          "originX": 52,
+          "originY": 36,
+          "driftScale": 1.13,
+          "graphicIdx": 4,
+          "text": "Killing grain-eating sparrows let locust swarms devour crops. At Lushan in July 1959, Defence Minister Peng Dehuai privately warned Mao of wasted furnaces and hunger. Mao purged him instead, frightening officials into hiding the Great Chinese Famine.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "ttsText": "Killing grain-eating sparrows let locust swarms devour crops. At loo-shahn in July nineteen fifty-nine, Defence Minister pung duh-hwhy privately warned Mao of wasted furnaces and hunger. Mao purged him instead, frightening officials into hiding the Great Chinese Famine.",
+          "style": "lively, clear, warm early-30s modern British male history podcaster speaking crisply at an engaging revision pace (150–160 WPM)"
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Clues Together",
+          "image": "/images/russia_china_revolutions/rcr_l4_land_reform_1950.jpg",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "graphicIdx": 5,
+          "compareImages": [
+            {
+              "label": "Literacy Drive (1951)",
+              "src": "/images/russia_china_revolutions/rcr_l4_literacy_booklets_1951.jpg"
+            },
+            {
+              "label": "Backyard Furnaces (1958)",
+              "src": "/images/russia_china_revolutions/rcr_l4_backyard_furnaces_1958.jpg"
+            },
+            {
+              "label": "Lushan Hall (1959)",
+              "src": "/images/russia_china_revolutions/rcr_l4_lushan_hall_1959.jpg"
+            }
+          ],
+          "text": "Weigh Shanghai’s eager new readers beside clay scrap furnaces and Lushan’s stone assembly hall. Genuine early social progress collided with disastrous top-down policy.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "Weigh Shanghai’s eager new readers beside clay scrap furnaces and loo-shahn’s stone assembly hall. Genuine early social progress collided with disastrous top-down policy.",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "image": "/images/russia_china_revolutions/rcr_l4_banner_anshan_steel_1953.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "graphicIdx": 6,
+          "text": "Between 1949 and 1962, land reform, the Marriage Law, and literacy transformed millions of lives. Yet the Great Leap Forward and silenced warnings triggered famine killing tens of millions.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "ttsText": "Between nineteen forty-nine and nineteen sixty-two, land reform, the Marriage Law, and literacy transformed millions of lives. Yet the Great Leap Forward and silenced warnings triggered famine killing tens of millions.",
+          "style": "lively, clear, warm early-30s modern British male history podcaster speaking crisply at an engaging revision pace (150–160 WPM)"
+        },
+        {
+          "id": "b9",
+          "label": "10. Next: Cultural Rev",
+          "image": "/images/russia_china_revolutions/rcr_l4_banner_anshan_steel_1953.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "graphicIdx": 6,
+          "text": "Pragmatic rivals stepped in to rescue China’s farms by 1962, leaving Mao furious on the sidelines. Next, watch Mao strike back by unleashing teenage Red Guards in 1966.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "Pragmatic rivals stepped in to rescue China’s farms by nineteen sixty-two, leaving Mao furious on the sidelines. Next, watch Mao strike back by unleashing teenage Red Guards in nineteen sixty-six.",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        }
+      ]
+    },
+    {
+      "lessonId": "l5_cultural_revolution_youth",
+      "num": 5,
+      "shortTitle": "Cultural Revolution Youth",
+      "label": "Enquiry 5 · 1966–1976",
+      "takeaway": "Cross-checking glowing Cultural Revolution posters and honour certificates against candid street photos, dazibao walls, and zhiqing oral histories exposes chaos and grief beneath state unity.",
+      "cover": {
+        "title": "Posters, Red Guards & Youth: 1966–1976",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "What can state posters, wall newspapers, and eyewitness accounts reveal about the Cultural Revolution?",
+        "hookSub": "Yangtze swim, Little Red Book, Four Olds, dazibao accusation walls, sent-down youth (xiaxiang), and testing propaganda.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "State propaganda poster “The Sunshine of Mao Zedong Thought Illuminates the Cultural Revolution”, c. 1966 · Thomas Fisher Rare Book Library, UofT (CC BY 2.0)",
+        "image": "/images/russia_china_revolutions/rcr_l5_sunshine_poster.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Mao’s Return",
+          "date": "Jul 1966",
+          "top": {
+            "kicker": "YANGTZE SWIM",
+            "title": "Staged Show of Strength",
+            "sub": "72-year-old Mao swam at **Wuhan** to signal his comeback",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "POWER STRUGGLE",
+            "title": "Bypassing Party Rivals",
+            "sub": "Appealed straight to **school and university youth**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Cult & Mobilisation",
+          "date": "1966–1967",
+          "top": {
+            "kicker": "LITTLE RED BOOK",
+            "num": "Mass Cult",
+            "sub": "Hundreds of millions of **quotations and Mao badges**",
+            "tone": "red"
+          },
+          "pill": "UNLEASHED",
+          "bottom": {
+            "kicker": "RED GUARDS",
+            "title": "Smashing the Four Olds",
+            "sub": "Targeted **old ideas, culture, customs, and habits**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Streets & Wall Posters",
+          "date": "1966–1968",
+          "kicker": "EVIDENCE CLASH",
+          "num": "Dazibao",
+          "sub": "Handwritten accusation sheets plastered **schools and streets**",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · SHOP SIGNS",
+              "title": "Watchmaker’s Clock Pulled",
+              "sub": "August 1966 street scenes expose **public intimidation**",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · FACTION CHAOS",
+              "title": "Rival Youth Bands Clashed",
+              "sub": "Schools closed and **teachers were publicly humiliated**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Sent-Down Youth",
+          "date": "1968–1976",
+          "kicker": "XIAXIANG CAMPAIGN",
+          "num": "17 Million",
+          "sub": "City teenagers sent to **remote farms for re-education**",
+          "tone": "blue",
+          "bullets": [
+            "Ended urban Red Guard street fighting by **emptying schools**",
+            "Hangzhou **honour certificates** framed exile as patriotic duty",
+            "Zhiqing oral histories reveal **weeping parents and rural poverty**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Testing the Evidence",
+          "date": "1966–1976",
+          "top": {
+            "kicker": "OFFICIAL VIEW",
+            "title": "Posters & Certificates",
+            "sub": "Reveal **state ideals and intense loyalty pressure**",
+            "tone": "gold"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "EYEWITNESS VIEW",
+            "title": "Street Photos & Memoirs",
+            "sub": "Uncover **lost education, fear, and quiet doubt**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Layers of Evidence",
+          "date": "1966–1976",
+          "rows": [
+            {
+              "kicker": "1 · PROPAGANDA",
+              "title": "Mao Sunshine Poster",
+              "sub": "Shows **crafted unity and personality cult**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · STREET REALITY",
+              "title": "Smashed Shop Sign",
+              "sub": "Captures **Four Olds disruption** in August 1966",
+              "tone": "red"
+            },
+            {
+              "kicker": "3 · ORAL HISTORY",
+              "title": "Sent-Down Youth Voices",
+              "sub": "Exposes **private grief behind waving station flags**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Enquiry Verdict",
+          "title": "Reading Cultural Revolution Sources",
+          "variant": "source_utility",
+          "cards": [
+            {
+              "kicker": "CONTENT",
+              "title": "Contrasting Worlds",
+              "body": "**Posters staged glowing harmony** while street photos and dazibao show upheaval."
+            },
+            {
+              "kicker": "PROVENANCE",
+              "title": "Purpose Shapes Records",
+              "body": "**State certificates pushed obedience**, whereas oral histories speak after 1976."
+            },
+            {
+              "kicker": "WHAT'S MISSING",
+              "title": "Hidden Rural Shock",
+              "body": "**Crossing posters with zhiqing memoirs** reveals lost schooling and disillusionment."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did 72-year-old Mao Zedong stage a widely photographed swim across the Yangtze River in July 1966?",
+          "opts": [
+            "To open a new hydro-electric dam near Shanghai",
+            "To prove he was healthy, strong, and ready to reclaim control over party rivals",
+            "To celebrate the end of the Cultural Revolution"
+          ],
+          "ans": 1,
+          "fb": "State newspapers broadcast Mao’s swim nationwide to show he was vigorous and ready to launch a fresh political campaign."
+        },
+        {
+          "q": "What were dazibao during 1966–1968?",
+          "opts": [
+            "Large handwritten big-character wall posters used to denounce teachers and officials",
+            "Official ration coupons for soap and cotton cloth",
+            "Village night schools teaching basic reading"
+          ],
+          "ans": 0,
+          "fb": "Dense walls of handwritten dazibao turned streets and campuses into public arenas of accusation and fear."
+        },
+        {
+          "q": "Why did Mao launch the xiaxiang (“Up to the Mountains, Down to the Villages”) campaign from 1968?",
+          "opts": [
+            "To reward teenagers with brief summer holidays in Heilongjiang",
+            "To build new modern universities in mountain villages",
+            "To end Red Guard street chaos by sending around seventeen million urban youths to rural farms"
+          ],
+          "ans": 2,
+          "fb": "Relocating urban teenagers ended rival Red Guard fighting in cities while exposing educated youths to harsh rural poverty."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "image": "/images/russia_china_revolutions/rcr_l5_sunshine_poster.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "graphicIdx": 0,
+          "text": "China, 1966 to 1976. What can glowing state posters, street photographs, and youth memoirs reveal about the Cultural Revolution?",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "China, nineteen sixty-six to nineteen seventy-six. What can glowing state posters, street photographs, and youth memoirs reveal about the Cultural Revolution?",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        },
+        {
+          "id": "b1",
+          "label": "2. Swim in the Yangtze",
+          "image": "/images/russia_china_revolutions/rcr_l5_mao_yangtze_1966.jpg",
+          "scale": 1.54,
+          "originX": 54,
+          "originY": 56,
+          "driftScale": 1.13,
+          "graphicIdx": 0,
+          "text": "In July 1966, seventy-two-year-old Mao swam across the wide Yangtze River at Wuhan. Front-page headlines hailed his vigour. Sidelined after the Great Leap famine, Mao bypassed party rivals by calling directly on teenagers to defend his revolution.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "In July nineteen sixty-six, seventy-two-year-old Mao swam across the wide Yangtze River at woo-hahn. Front-page headlines hailed his vigour. Sidelined after the Great Leap famine, Mao bypassed party rivals by calling directly on teenagers to defend his revolution.",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        },
+        {
+          "id": "b2",
+          "label": "3. The Little Red Book",
+          "image": "/images/russia_china_revolutions/rcr_l5_little_red_book.jpg",
+          "scale": 1.54,
+          "originX": 38,
+          "originY": 48,
+          "driftScale": 1.13,
+          "graphicIdx": 1,
+          "text": "Defence Minister Lin Biao printed hundreds of millions of vinyl Little Red Books packed with Mao’s quotations. Students waved them at vast Tiananmen rallies and pinned Mao badges to their jackets. Schools closed as teenage Red Guards swore to smash the Four Olds.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "ttsText": "Defence Minister Lin Biao printed hundreds of millions of vinyl Little Red Books packed with Mao’s quotations. Students waved them at vast Tiananmen rallies and pinned Mao badges to their jackets. Schools closed as teenage Red Guards swore to smash the Four Olds.",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth"
+        },
+        {
+          "id": "b3",
+          "label": "4. Four Olds on the Streets",
+          "image": "/images/russia_china_revolutions/rcr_l5_red_guards_smashing_1966.jpg",
+          "scale": 1.56,
+          "originX": 40,
+          "originY": 42,
+          "driftScale": 1.13,
+          "graphicIdx": 2,
+          "text": "Glowing posters showed smiling crowds marching under Mao’s golden rays. Street scenes in August 1966 told another story. Teenagers looped ropes around a Beijing watchmaker’s hanging clock, yanking down old shop signs, books, and temples across China.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "Glowing posters showed smiling crowds marching under Mao’s golden rays. Street scenes in August nineteen sixty-six told another story. Teenagers looped ropes around a Beijing watchmaker’s hanging clock, yanking down old shop signs, books, and temples across China.",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        },
+        {
+          "id": "b4",
+          "label": "5. Dazibao Wall Accusations",
+          "image": "/images/russia_china_revolutions/rcr_l5_dazibao_wall_1967.jpg",
+          "scale": 1.54,
+          "originX": 46,
+          "originY": 66,
+          "driftScale": 1.13,
+          "graphicIdx": 2,
+          "text": "Beneath city trees, huge crowds pressed against walls plastered in handwritten dazibao posters. Anyone could be publicly named as a traitor or enemy. Teachers and party officials were shamed in public while rival Red Guard gangs fought in the streets.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "ttsText": "Beneath city trees, huge crowds pressed against walls plastered in handwritten dah-dzuh-bow posters. Anyone could be publicly named as a traitor or enemy. Teachers and party officials were shamed in public while rival Red Guard gangs fought in the streets.",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth"
+        },
+        {
+          "id": "b5",
+          "label": "6. Sent-Down Youth, 1968",
+          "image": "/images/russia_china_revolutions/rcr_l5_sent_down_youth.jpg",
+          "scale": 1.54,
+          "originX": 48,
+          "originY": 52,
+          "driftScale": 1.13,
+          "graphicIdx": 3,
+          "text": "By 1968, street chaos had gone too far even for Mao. He launched xiaxiang, sending seventeen million city teenagers to distant farms to learn from peasants. Drums banged at train stations while parents wept behind platform fences.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "By nineteen sixty-eight, street chaos had gone too far even for Mao. He launched shyah-shyahng, sending seventeen million city teenagers to distant farms to learn from peasants. Drums banged at train stations while parents wept behind platform fences.",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        },
+        {
+          "id": "b6",
+          "label": "7. Certificates & Memories",
+          "image": "/images/russia_china_revolutions/rcr_l5_xiaxiang_cert.jpg",
+          "scale": 1.52,
+          "originX": 52,
+          "originY": 48,
+          "driftScale": 1.13,
+          "graphicIdx": 4,
+          "text": "Hangzhou honour slips praised the move in bold red ink on yellow cloth. Yet zhiqing oral histories recall cold winters, lost schooling, and stark rural poverty. Many youths began to doubt the slogans they had shouted.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "ttsText": "hahng-joh honour slips praised the move in bold red ink on yellow cloth. Yet jur-ching oral histories recall cold winters, lost schooling, and stark rural poverty. Many youths began to doubt the slogans they had shouted.",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth"
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Clues Together",
+          "image": "/images/russia_china_revolutions/rcr_l5_mao_yangtze_1966.jpg",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "graphicIdx": 5,
+          "compareImages": [
+            {
+              "label": "Little Red Books",
+              "src": "/images/russia_china_revolutions/rcr_l5_little_red_book.jpg"
+            },
+            {
+              "label": "Watchmaker Sign (1966)",
+              "src": "/images/russia_china_revolutions/rcr_l5_red_guards_smashing_1966.jpg"
+            },
+            {
+              "label": "Dazibao Wall (1967)",
+              "src": "/images/russia_china_revolutions/rcr_l5_dazibao_wall_1967.jpg"
+            }
+          ],
+          "text": "Set Mao’s Little Red Books beside Beijing’s pulled shop sign and crowded accusation walls. Official print reveals state aims, while candid photos and memoirs expose real fear.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "Set Mao’s Little Red Books beside Beijing’s pulled shop sign and crowded accusation walls. Official print reveals state aims, while candid photos and memoirs expose real fear.",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "image": "/images/russia_china_revolutions/rcr_l5_sunshine_poster.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "graphicIdx": 6,
+          "text": "State posters and honour certificates reveal how Mao’s personality cult mobilised teenagers. Cross-checking them with street photos, dazibao walls, and zhiqing oral histories uncovers violence, grief, and lost education.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "ttsText": "State posters and honour certificates reveal how Mao’s personality cult mobilised teenagers. Cross-checking them with street photos, dah-dzuh-bow walls, and jur-ching oral histories uncovers violence, grief, and lost education.",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth"
+        },
+        {
+          "id": "b9",
+          "label": "10. Next: Above vs Below",
+          "image": "/images/russia_china_revolutions/rcr_l5_sunshine_poster.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "graphicIdx": 6,
+          "text": "After Mao died in September 1976, rival leaders arrested the Gang of Four. Next, step back across seventy-six years to compare Russia and China head to head.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "ttsText": "After Mao died in September nineteen seventy-six, rival leaders arrested the Gang of Four. Next, step back across seventy-six years to compare Russia and China head to head.",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
+        }
+      ]
+    },
+    {
+      "lessonId": "l6_comparing_revolutions_1900_1976",
+      "num": 6,
+      "shortTitle": "Comparing Revolutions",
+      "label": "Enquiry 6 · 1900–1976",
+      "takeaway": "Comparing Russia and China tests the Traditional View (top-down totalitarian control) against the Modern View (social history and everyday agency)—showing both forces collided throughout 1900–1976.",
+      "cover": {
+        "title": "Above or Below? Comparing Russia & China",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why do historians disagree over whether Russia and China’s revolutions came from above or below?",
+        "hookSub": "Cities vs countryside, Stalin & Mao compared, Traditional View (Pipes & Dikötter) vs Modern View (Fitzpatrick, Figes & Mitter).",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Young Soviet women raising floral boughs on Red Square, Moscow, 1930s (Public Domain)",
+        "image": "/images/russia_china_revolutions/rcr_l6_banner_mayday_parade.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Two Paths to Power",
+          "date": "1917 & 1949",
+          "top": {
+            "kicker": "RUSSIA (1917)",
+            "title": "Urban Factory Revolution",
+            "sub": "Petrograd strikes and **Red Guards** won in months",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "CHINA (1949)",
+            "title": "Rural Peasant War",
+            "sub": "Mao won through **22 years of countryside bases**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Stalin & Mao Compared",
+          "date": "1928–1976",
+          "top": {
+            "kicker": "SHARED BLUEPRINTS",
+            "num": "One-Party Rule",
+            "sub": "Five-Year Plans, **personality cults**, and **command economies**",
+            "tone": "red"
+          },
+          "pill": "KEY CONTRAST",
+          "bottom": {
+            "kicker": "DIFFERENT CRISES",
+            "title": "NKVD Purges vs Red Guards",
+            "sub": "Stalin used **secret police**; Mao mobilised **mass youth**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "The Traditional View",
+          "date": "FROM ABOVE",
+          "kicker": "PIPES & DIKÖTTER",
+          "num": "Top-Down Force",
+          "sub": "Single-party leaders drove change through **coercion and fear**",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · MONOPOLY",
+              "title": "Banned Rivals & Press",
+              "sub": "States controlled **armies, police, courts, and grain**",
+              "tone": "red"
+            },
+            {
+              "label": "2 · FAMINE & TERROR",
+              "title": "Ideology Over Lives",
+              "sub": "**Holodomor, Gulag, and Great Famine** flowed from top orders",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "The Modern View",
+          "date": "FROM BELOW",
+          "kicker": "FITZPATRICK, FIGES & MITTER",
+          "num": "Social History",
+          "sub": "Ordinary citizens actively **shaped and navigated revolution**",
+          "tone": "blue",
+          "bullets": [
+            "**Vyborg textile women** and **May Fourth students** acted first",
+            "Rural **Barefoot Doctors** and **literacy classes** changed daily life",
+            "Workers in **Magnitogorsk** and **Wuhan** pursued new skills"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Where Both Collide",
+          "date": "1930s–1962",
+          "top": {
+            "kicker": "EVERYDAY DUALITY",
+            "title": "Magnitogorsk & Henan",
+            "sub": "Families gained **schooling** while fearing **quotas and whispers**",
+            "tone": "blue"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "PLANNED SCARCITY",
+            "title": "Ration Coupons in Both",
+            "sub": "Blast-furnace dreams met **strict soap and bread rations**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Lenses Side by Side",
+          "date": "1900–1976",
+          "rows": [
+            {
+              "kicker": "1 · STATE IDEAL",
+              "title": "Mukhina’s Steel Monument",
+              "sub": "Heroic unity unveiled during **1937 Great Terror**",
+              "tone": "red"
+            },
+            {
+              "kicker": "2 · RURAL GAIN",
+              "title": "Hunan Barefoot Doctors",
+              "sub": "Brought **basic medicine** to remote villages",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · DAILY WORK",
+              "title": "Wuhan Textile Mill",
+              "sub": "Ordinary women powering **industrial transformation**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Final Unit Verdict",
+          "title": "Weighing Both Historical Views",
+          "variant": "thematic_change",
+          "cards": [
+            {
+              "kicker": "TRADITIONAL VIEW",
+              "title": "Power From Above",
+              "body": "**Single-party coercion, purges, and grain quotas** explain mass terror and famine."
+            },
+            {
+              "kicker": "MODERN VIEW",
+              "title": "Agency From Below",
+              "body": "**Strikers, rural women, and local healthcare** show ordinary people were never mere puppets."
+            },
+            {
+              "kicker": "BEST JUDGEMENT",
+              "title": "Constant Collision",
+              "body": "**State dictatorship and everyday agency** collided across Russia and China from 1900 to 1976."
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What was a key difference between how the Bolsheviks won power in 1917 and how Mao’s CCP won power in 1949?",
+          "opts": [
+            "Russia’s revolution was centred on urban workers and soldiers, whereas Mao built a decades-long rural peasant movement",
+            "China’s revolution finished in a single week inside Shanghai",
+            "The Bolsheviks refused to use factories or railways during 1917"
+          ],
+          "ans": 0,
+          "fb": "Bolsheviks seized power rapidly in Petrograd’s cities, while Mao won after twenty-two years of rural guerrilla bases and war."
+        },
+        {
+          "q": "What does “The Traditional View” (linked with historians like Richard Pipes and Frank Dikötter) emphasise most?",
+          "opts": [
+            "Spontaneous grassroots reforms created completely without party leaders",
+            "Top-down single-party control, secret police, censorship, and state coercion driving events from above",
+            "That neither Stalin nor Mao ever controlled grain supplies or industry"
+          ],
+          "ans": 1,
+          "fb": "The Traditional View focuses on ideological dictatorships using monopoly state force and terror from above."
+        },
+        {
+          "q": "Why do Modern View social historians (like Sheila Fitzpatrick, Orlando Figes, and Rana Mitter) study Magnitogorsk families, Hunan Barefoot Doctors, and Vyborg women strikers?",
+          "opts": [
+            "To prove that Stalin and Mao never used violence or censorship",
+            "Because official Soviet and Chinese archives have all been destroyed",
+            "To show how ordinary workers, women, and villagers actively shaped and navigated daily revolutionary life from below"
+          ],
+          "ans": 2,
+          "fb": "Social history balances top-down political history by uncovering everyday hopes, agency, and survival strategies."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Enquiry Hook",
+          "image": "/images/russia_china_revolutions/rcr_l6_banner_mayday_parade.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "graphicIdx": 0,
+          "text": "Russia and China, 1900 to 1976. Why do historians disagree over whether these two vast revolutions came from above or below?",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "Russia and China, nineteen hundred to nineteen seventy-six. Why do historians disagree over whether these two vast revolutions came from above or below?",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        },
+        {
+          "id": "b1",
+          "label": "2. Cities vs Countryside",
+          "image": "/images/russia_china_revolutions/maps/rcr_era_atlas_russia_china_1900_1976.svg",
+          "scale": 1.22,
+          "originX": 52,
+          "originY": 48,
+          "driftScale": 1.12,
+          "graphicIdx": 0,
+          "text": "Both upheavals grew out of fallen empires, war, and deep poverty. Yet their paths split sharply. Russia’s Bolsheviks won swiftly in Petrograd’s factories in 1917. Mao’s Communists fought a twenty-two-year peasant war before winning in 1949.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "Both upheavals grew out of fallen empires, war, and deep poverty. Yet their paths split sharply. Russia’s Bolsheviks won swiftly in Petrograd’s factories in nineteen seventeen. Mao’s Communists fought a twenty-two-year peasant war before winning in nineteen forty-nine.",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        },
+        {
+          "id": "b2",
+          "label": "3. Stalin & Mao in Moscow",
+          "image": "/images/russia_china_revolutions/rcr_l6_mao_stalin_1949.jpg",
+          "scale": 1.54,
+          "originX": 48,
+          "originY": 44,
+          "driftScale": 1.13,
+          "graphicIdx": 1,
+          "text": "When Mao visited Moscow in December 1949, both states shared one-party rule, Five-Year Plans, and leader cults. Yet their methods clashed too. Stalin relied on NKVD police purges, while Mao later unleashed teenage Red Guards against his own party.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "ttsText": "When Mao visited Moscow in December nineteen forty-nine, both states shared one-party rule, Five-Year Plans, and leader cults. Yet their methods clashed too. Stalin relied on N K V D police purges, while Mao later unleashed teenage Red Guards against his own party.",
+          "style": "lively, clear, warm early-30s modern British male history podcaster speaking crisply at an engaging revision pace (150–160 WPM)"
+        },
+        {
+          "id": "b3",
+          "label": "4. The Traditional View",
+          "image": "/images/russia_china_revolutions/rcr_l6_worker_kolkhoz_woman.jpg",
+          "scale": 1.54,
+          "originX": 48,
+          "originY": 24,
+          "driftScale": 1.13,
+          "graphicIdx": 2,
+          "text": "Vera Mukhina unveiled her steel Worker and Kolkhoz Woman in 1937, the peak year of Stalin’s Great Terror. Traditional writers like Richard Pipes and Frank Dikötter stress power from above. Leaders banned rivals, took grain, and ruled by force.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "Vera MOO-khee-nah unveiled her steel Worker and kol-KOZ Woman in nineteen thirty-seven, the peak year of Stalin’s Great Terror. Traditional writers like Richard Pipes and Frank Dikötter stress power from above. Leaders banned rivals, took grain, and ruled by force.",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        },
+        {
+          "id": "b4",
+          "label": "5. The Modern View",
+          "image": "/images/russia_china_revolutions/rcr_l6_barefoot_doctor_1966.jpg",
+          "scale": 1.54,
+          "originX": 48,
+          "originY": 46,
+          "driftScale": 1.13,
+          "graphicIdx": 3,
+          "text": "Modern historians like Sheila Fitzpatrick, Orlando Figes, and Rana Mitter ask how ordinary people acted from below. Vyborg women strikers, May Fourth students, and Hunan’s Barefoot Doctors all pushed real daily change.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "ttsText": "Modern historians like Sheila Fitzpatrick, Orlando Figes, and Rana Mitter ask how ordinary people acted from below. Vyborg women strikers, May Fourth students, and hoo-nahn’s Barefoot Doctors all pushed real daily change.",
+          "style": "lively, clear, warm early-30s modern British male history podcaster speaking crisply at an engaging revision pace (150–160 WPM)"
+        },
+        {
+          "id": "b5",
+          "label": "6. Ordinary Working Lives",
+          "image": "/images/russia_china_revolutions/rcr_l6_wuhan_women_textile_1966.jpg",
+          "scale": 1.54,
+          "originX": 44,
+          "originY": 60,
+          "driftScale": 1.13,
+          "graphicIdx": 4,
+          "text": "In booming steel towns like Magnitogorsk and Wuhan’s textile mills, families felt both forces at once. Daughters trained as engineers or cast ballots for the first time. Yet they still shared cramped rooms and whispered behind closed doors.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "In booming steel towns like mag-nee-to-GORSK and woo-hahn’s textile mills, families felt both forces at once. Daughters trained as engineers or cast ballots for the first time. Yet they still shared cramped rooms and whispered behind closed doors.",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        },
+        {
+          "id": "b6",
+          "label": "7. Planned Scarcity",
+          "image": "/images/russia_china_revolutions/museum/rcr_mus_06_china_ration_coupon_1962.jpg",
+          "scale": 1.52,
+          "originX": 52,
+          "originY": 48,
+          "driftScale": 1.13,
+          "graphicIdx": 4,
+          "text": "A 1962 Nanjing ration slip links both countries in one small card. Dark navy ink shows a proud steel blast furnace right beside strict limits on soap and cloth. Planned states chased heavy steel while rationing home kitchens.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "ttsText": "A nineteen sixty-two nahn-jing ration slip links both countries in one small card. Dark navy ink shows a proud steel blast furnace right beside strict limits on soap and cloth. Planned states chased heavy steel while rationing home kitchens.",
+          "style": "lively, clear, warm early-30s modern British male history podcaster speaking crisply at an engaging revision pace (150–160 WPM)"
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Clues Together",
+          "image": "/images/russia_china_revolutions/maps/rcr_era_atlas_russia_china_1900_1976.svg",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "graphicIdx": 5,
+          "compareImages": [
+            {
+              "label": "Mukhina Monument (1937)",
+              "src": "/images/russia_china_revolutions/rcr_l6_worker_kolkhoz_woman.jpg"
+            },
+            {
+              "label": "Barefoot Doctors (1966)",
+              "src": "/images/russia_china_revolutions/rcr_l6_barefoot_doctor_1966.jpg"
+            },
+            {
+              "label": "Wuhan Mill Workers (1966)",
+              "src": "/images/russia_china_revolutions/rcr_l6_wuhan_women_textile_1966.jpg"
+            }
+          ],
+          "text": "Set Moscow’s giant steel ideal beside Hunan’s village doctors and Wuhan’s factory floor. Neither pure force nor pure grassroots hope explains the full story alone.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "Set Moscow’s giant steel ideal beside hoo-nahn’s village doctors and woo-hahn’s factory floor. Neither pure force nor pure grassroots hope explains the full story alone.",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull-Back Verdict",
+          "image": "/images/russia_china_revolutions/rcr_l6_banner_mayday_parade.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "graphicIdx": 6,
+          "text": "Historians disagree because different records spotlight different truths. State files expose harsh rule from above, while local stories uncover new schools, health care, and action from below.",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "ttsText": "Historians disagree because different records spotlight different truths. State files expose harsh rule from above, while local stories uncover new schools, health care, and action from below.",
+          "style": "lively, clear, warm early-30s modern British male history podcaster speaking crisply at an engaging revision pace (150–160 WPM)"
+        },
+        {
+          "id": "b9",
+          "label": "10. Final Reflection",
+          "image": "/images/russia_china_revolutions/rcr_l6_banner_mayday_parade.jpg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "graphicIdx": 6,
+          "text": "From Petrograd’s 1917 bread queues to Mao’s China in 1976, power from above and choices from below clashed constantly. Together, those forces reshaped the modern world.",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "ttsText": "From Petrograd’s nineteen seventeen bread queues to Mao’s China in nineteen seventy-six, power from above and choices from below clashed constantly. Together, those forces reshaped the modern world.",
+          "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
+        }
+      ]
+    }
+  ]
+}

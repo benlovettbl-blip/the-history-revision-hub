@@ -2044,6 +2044,49 @@ export const CURATED_COMPARE_PAIRS = {
     },
   ],
 
+  russia_china_revolutions: [
+    {
+      label: 'Petrograd Women Textile Workers vs Vladimir Lenin',
+      badge: '1917: Street Spark vs Party Seizure',
+      a: 'Petrograd Women Textile Workers (1917)',
+      b: 'Vladimir Lenin',
+      takeaway:
+        'Vyborg textile women sparked the February Revolution on bread lines without party orders; Lenin returned in April promising “Peace, Bread, and Land” and directed the Bolshevik seizure in October.',
+    },
+    {
+      label: 'Joseph Stalin vs Anna Akhmatova',
+      badge: 'State Power vs Witness of Terror',
+      a: 'Joseph Stalin',
+      b: 'Anna Akhmatova',
+      takeaway:
+        'Stalin drove rapid heavy industry alongside forced collectivisation, the Holodomor, and the Great Terror; Akhmatova stood seventeen months in Leningrad’s prison queues preserving victims’ memory in verse.',
+    },
+    {
+      label: 'Alexandra Kollontai vs Chinese Rural Women (1950)',
+      badge: 'Women’s Rights Across Two Revolutions',
+      a: 'Alexandra Kollontai',
+      b: 'Chinese Rural Women (1950 Marriage Law)',
+      takeaway:
+        'Kollontai championed early Soviet legal equality and nurseries, while millions of rural Chinese women used the 1950 Marriage Law and literacy classes to challenge arranged marriages and claim ballots.',
+    },
+    {
+      label: 'Dr Sun Yat-sen vs Mao Zedong',
+      badge: 'Two Paths After the Qing Fall',
+      a: 'Dr Sun Yat-sen',
+      b: 'Mao Zedong',
+      takeaway:
+        'Sun Yat-sen ended two millennia of emperors in 1911–12 with republican ideals, whereas Mao rebuilt Communist power in rural peasant bases after the Long March to proclaim the PRC in 1949.',
+    },
+    {
+      label: 'Marshal Peng Dehuai vs China’s Sent-Down Youth',
+      badge: 'Dissent & Youth Lived Experience',
+      a: 'Marshal Peng Dehuai',
+      b: 'China’s Sent-Down Youth (Zhiqing)',
+      takeaway:
+        'Peng Dehuai risked purge at Lushan in 1959 to warn Mao about rural famine, while seventeen million zhiqing relocated after 1968 witnessed countryside poverty first-hand beyond glowing posters.',
+    },
+  ],
+
   stuarts_civil_war: [
     {
       label: 'James VI & I vs Jenny Geddes (Tradition)',

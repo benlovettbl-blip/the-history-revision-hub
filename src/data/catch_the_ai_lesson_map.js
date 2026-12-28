@@ -55,6 +55,7 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "post_war_britain",
   "pre_1066_britain",
   "richard_and_john",
+  "russia_china_revolutions",
   "russia_soviet_union",
   "second_british_empire",
   "spain_new_world",
@@ -1511,5 +1512,29 @@ export const CATCH_THE_AI_LESSON_MAP = {
   "early_modern_empires::5": {
     "id": "eme_americas_global_1700",
     "label": "Evidence Audit: Did Spanish Steel Alone Win the Americas — Making Europe Number One by 1700?"
+  },
+  "russia_china_revolutions::0": {
+    "id": "rcr_1917_stalin_rule",
+    "label": "Evidence Audit: Did Bolshevik Leaders Alone Spark 1917 — And Did Stalin’s Drive Bring Only Gains?"
+  },
+  "russia_china_revolutions::1": {
+    "id": "rcr_1917_stalin_rule",
+    "label": "Evidence Audit: Did Bolshevik Leaders Alone Spark 1917 — And Did Stalin’s Drive Bring Only Gains?"
+  },
+  "russia_china_revolutions::2": {
+    "id": "rcr_qing_great_leap",
+    "label": "Evidence Audit: Did Early PRC Law Keep Old Family Rules — And Did Everyone Praise the Great Leap?"
+  },
+  "russia_china_revolutions::3": {
+    "id": "rcr_qing_great_leap",
+    "label": "Evidence Audit: Did Early PRC Law Keep Old Family Rules — And Did Everyone Praise the Great Leap?"
+  },
+  "russia_china_revolutions::4": {
+    "id": "rcr_cultural_rev_interpretations",
+    "label": "Evidence Audit: Was the Cultural Revolution Pure Harmony — And Were Both Revolutions Solely Top-Down?"
+  },
+  "russia_china_revolutions::5": {
+    "id": "rcr_cultural_rev_interpretations",
+    "label": "Evidence Audit: Was the Cultural Revolution Pure Harmony — And Were Both Revolutions Solely Top-Down?"
   }
 };

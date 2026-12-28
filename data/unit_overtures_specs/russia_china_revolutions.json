@@ -1,0 +1,303 @@
+{
+  "unitId": "russia_china_revolutions",
+  "id": "rcr_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "russia_china_revolutions_unit_cover"
+  ],
+  "title": "Revolutions of the East: Russia & China",
+  "eyebrow": "KS3 YEAR 9 • 1900 – 1976",
+  "image": "/images/russia_china_revolutions/rcr_l1_petrograd_feb_1917.jpg",
+  "credit": "Archival plates & HistoryStep Historical GIS cartography: Petrograd Barricades (1917), Women’s Day March (1917), Vulkan Red Guards, Soviet Hydro-Turbine, Stalin & Yezhov (1937), Long March Survivors (1936), Nanjing Palace (1949), Mao Proclaiming PRC (1949), Anshan Steelworks (1953), Backyard Furnaces (1958), Mao Sunshine Poster (1966), Beijing Watchmaker Sign (1966), Vera Mukhina Monument (1937), Hunan Barefoot Doctors (1966) & Red Square May Day Parade (Public Domain / CC BY 2.0 / CC BY 4.0)",
+  "coldOpenSec": 2.1,
+  "actSwellSec": 0.85,
+  "turnPauseSec": 0.2,
+  "finalLingerSec": 3.4,
+  "openingTitle": {
+    "eyebrow": "KS3 HISTORY • YEAR 9",
+    "title": "Revolutions of the East: Russia & China",
+    "subtitle": "Were two vast twentieth-century revolutions driven from above — or from below?"
+  },
+  "closingTitle": {
+    "eyebrow": "PETROGRAD • MOSCOW • KYIV • YAN’AN • BEIJING • SHANGHAI",
+    "title": "Two collapsed empires — one haunting century of upheaval.",
+    "tagline": "Six Comparative Enquiries • Russia & China • 1900–1976"
+  },
+  "scorePrompt": "Create a 98-second strictly instrumental BBC historical documentary trailer score for a gripping Year 9 modern world history series on the Russian and Chinese Revolutions (1900–1976). Strictly NO vocals, NO singing, NO humming, NO choir. Three-act arc: Act 1 taut bowed cello ostinato, solemn low piano chords, and subtle wintry string tension at 76 BPM; Act 2 urgent orchestral strings, crisp brushed snare and muted timpani momentum at 104 BPM evoking mass upheaval, industrial steel, and long overland marches; Act 3 strips back to quiet, contemplative solo cello and warm sustained strings resolving on a haunting open fifth. Mixed cleanly in the mid-range for crystal-clear documentary voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Enquiry 1: Do huge revolutions happen mainly because powerful leaders seize the state from above — or because ordinary workers, women, and peasants force change from below?",
+    "tip": "Pick one clue you just glimpsed — Petrograd women’s strikes, Stalin’s steel turbines and airbrushed canal photo, Mao’s Long March, the 1950 Marriage Law, or Cultural Revolution posters — and justify your view.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and weigh the Traditional View against the Modern View across both countries.",
+    "museumCta": {
+      "unitId": "russia_china_revolutions",
+      "label": "Bonus: Unit Museum"
+    },
+    "enquiries": [
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Tsarist Collapse & the Two Russian Revolutions (1900–1917)"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "Civil War, Stalin’s Terror & Collectivisation (1918–1939)"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Fall of the Qing, Warlords & Mao’s 1949 Revolution (1900–1949)"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Building Red China: Reform, Women’s Rights & the Great Leap Forward (1949–1962)"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "The Cultural Revolution: Red Guards, Propaganda & Youth (1966–1976)"
+      },
+      {
+        "index": 5,
+        "num": "6",
+        "title": "Comparing Revolutions: Russia & China in the Twentieth Century (1900–1976)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Winter Barricades, 1917",
+      "eraBadge": "FEB 1917",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "dramatic, resonant British male documentary narrator opening a sweeping modern history story",
+      "image": "/images/russia_china_revolutions/rcr_l1_petrograd_feb_1917.jpg",
+      "objectPosition": "50% 62%",
+      "startScale": 1.18,
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 62,
+      "pauseAfterSec": 0.14,
+      "text": "In freezing February 1917, bread queues and street barricades in Petrograd toppled three centuries of Romanov emperors in a single week."
+    },
+    {
+      "id": "b2",
+      "label": "2. Strikes & Red Guards",
+      "eraBadge": "1917 RUSSIA",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, incisive British female historian contrasting spontaneous strikes with armed party seizure",
+      "image": "/images/russia_china_revolutions/rcr_l1_womens_day_petrograd.jpg",
+      "compareImages": [
+        {
+          "image": "/images/russia_china_revolutions/rcr_l1_womens_day_petrograd.jpg",
+          "label": "Women’s Day March",
+          "objectPosition": "50% 44%"
+        },
+        {
+          "image": "/images/russia_china_revolutions/rcr_l1_red_guards_factory.jpg",
+          "label": "Vulkan Red Guards",
+          "objectPosition": "50% 42%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Vyborg women textile workers sparked the February revolt without party orders — yet by October, Lenin’s armed Red Guards seized the capital."
+    },
+    {
+      "id": "b3",
+      "label": "3. Mapping Stalin’s USSR",
+      "eraBadge": "1905–1939",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "clear, sweeping British male narrator guiding eyes across a historical map of the USSR",
+      "image": "/images/russia_china_revolutions/maps/rcr_trailer_map_1_russia_ussr_1905_1939.webp",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 1.06,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.14,
+      "text": "Across the vast Soviet Union, Joseph Stalin drove steel railways east to Magnitogorsk while northern Gulag camps and Ukrainian grain seizures scarred the map."
+    },
+    {
+      "id": "b4",
+      "label": "4. Steel Dreams & Erasure",
+      "eraBadge": "STALIN’S 1930s",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "measured, solemn British female historian weighing industrial might against terror",
+      "image": "/images/russia_china_revolutions/rcr_l2_dnieproges_dam.jpg",
+      "compareImages": [
+        {
+          "image": "/images/russia_china_revolutions/rcr_l2_dnieproges_dam.jpg",
+          "label": "Giant Turbine",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/russia_china_revolutions/rcr_l2_yezhov_erased.jpg",
+          "label": "Canal Photo (1937)",
+          "objectPosition": "50% 40%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Colossal turbines turned Russia into a heavy industrial giant — paid for in the Holodomor famine, Gulag labour, and airbrushed Great Terror photographs."
+    },
+    {
+      "id": "b5",
+      "label": "5. China’s Long Revolution",
+      "eraBadge": "1911–1976",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "sweeping, authoritative British male narrator shifting across Eurasia to China",
+      "image": "/images/russia_china_revolutions/maps/rcr_trailer_map_2_china_revolutions_1911_1976.webp",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 1.06,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.14,
+      "text": "Far to the east, China’s two-thousand-year empire also shattered in 1911 — plunging the country through warlords, Japanese invasion, and the epic Long March to Yan’an."
+    },
+    {
+      "id": "b6",
+      "label": "6. From Yan’an to 1949",
+      "eraBadge": "1936–1949",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "vivid British female historian linking rural survivors to Communist victory",
+      "image": "/images/russia_china_revolutions/rcr_l3_long_march_red_army.jpg",
+      "compareImages": [
+        {
+          "image": "/images/russia_china_revolutions/rcr_l3_long_march_red_army.jpg",
+          "label": "Long March (1936)",
+          "objectPosition": "50% 54%"
+        },
+        {
+          "image": "/images/russia_china_revolutions/rcr_l3_banner_nanjing_1949.jpg",
+          "label": "Nanjing (1949)",
+          "objectPosition": "50% 52%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Unlike Russia’s factory revolt, Mao Zedong built revolution among rural villages — marching from Shaanxi caves to the Presidential Palace in Nanjing."
+    },
+    {
+      "id": "b7",
+      "label": "7. China Stands Up",
+      "eraBadge": "1 OCT 1949",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "resonant British male narrator marking the founding of the People’s Republic",
+      "image": "/images/russia_china_revolutions/rcr_l3_mao_prc_1949.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 34%",
+      "startScale": 1.15,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 34,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.14,
+      "text": "On the first of October 1949, Mao proclaimed the People’s Republic — launching land reform, literacy drives, and the landmark 1950 Marriage Law."
+    },
+    {
+      "id": "b8",
+      "label": "8. Steel Ambition & Famine",
+      "eraBadge": "1953–1962",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "sober, clear British female historian contrasting early industrial gains with Great Leap disaster",
+      "image": "/images/russia_china_revolutions/rcr_l4_banner_anshan_steel_1953.jpg",
+      "compareImages": [
+        {
+          "image": "/images/russia_china_revolutions/rcr_l4_banner_anshan_steel_1953.jpg",
+          "label": "Anshan Steel (1953)",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/russia_china_revolutions/rcr_l4_backyard_furnaces_1958.jpg",
+          "label": "Backyard Furnaces",
+          "objectPosition": "50% 45%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.16,
+      "text": "Yet when Mao rushed into People’s Communes and backyard furnaces in 1958, silencing Marshal Peng Dehuai’s warning at Lushan deepened the Great Chinese Famine."
+    },
+    {
+      "id": "b9",
+      "label": "9. Posters Versus Streets",
+      "eraBadge": "1966–1976",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "forensic, measured British male narrator revealing the Cultural Revolution contrast as music drops",
+      "image": "/images/russia_china_revolutions/rcr_l5_sunshine_poster.jpg",
+      "compareImages": [
+        {
+          "image": "/images/russia_china_revolutions/rcr_l5_sunshine_poster.jpg",
+          "label": "State Poster (1966)",
+          "objectPosition": "50% 40%"
+        },
+        {
+          "image": "/images/russia_china_revolutions/rcr_l5_red_guards_smashing_1966.jpg",
+          "label": "Beijing Street (1966)",
+          "objectPosition": "50% 45%"
+        }
+      ],
+      "scoreDrop": true,
+      "pauseAfterSec": 0.18,
+      "text": "During the Cultural Revolution, glowing state posters showed Mao as a golden sun — while candid street photos captured Red Guards tearing down shop signs and sending millions of youths to distant farms."
+    },
+    {
+      "id": "b10",
+      "label": "10. Power Above, Lives Below",
+      "eraBadge": "THE DEBATE",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "poised, analytical British female historian introducing the unit’s core historiographical debate",
+      "image": "/images/russia_china_revolutions/rcr_l6_worker_kolkhoz_woman.jpg",
+      "compareImages": [
+        {
+          "image": "/images/russia_china_revolutions/rcr_l6_worker_kolkhoz_woman.jpg",
+          "label": "Soviet Monument",
+          "objectPosition": "50% 24%"
+        },
+        {
+          "image": "/images/russia_china_revolutions/rcr_l6_barefoot_doctor_1966.jpg",
+          "label": "Hunan Doctors (1966)",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.16,
+      "text": "Traditional historians trace ruthless single-party control from above; modern social historians spotlight strikers, rural women, and Barefoot Doctors shaping life from below."
+    },
+    {
+      "id": "b11",
+      "label": "11. Six Comparative Enquiries",
+      "eraBadge": "1900–1976",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "calm, resonant British male narrator landing cleanly on the big comparative question",
+      "image": "/images/russia_china_revolutions/rcr_l6_banner_mayday_parade.jpg",
+      "objectPosition": "50% 48%",
+      "scale": 1.02,
+      "originX": 50,
+      "originY": 48,
+      "isPullBack": true,
+      "pauseAfterSec": 0.2,
+      "text": "Six enquiries pair Russia and China across seventy-six turbulent years — testing how revolutions promised freedom, built giant states, and reshaped everyday lives."
+    }
+  ]
+}

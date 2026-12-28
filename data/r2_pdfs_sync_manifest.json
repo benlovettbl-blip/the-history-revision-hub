@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-28T12:05:42.155Z",
+  "updatedAt": "2026-12-28T12:49:11.586Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -18589,11 +18589,11 @@
       "uploadedAt": "2026-12-28T12:05:42.142Z"
     },
     "pdfs/russia_china_revolutions/russia_china_revolutions_source_bibliography.pdf": {
-      "sha256": "ce6c7ac004b4e0b32b8fe0b8bd680cedf1bab845b8260bf1cac74e9fed693464",
-      "md5": "48da680023b370b43378644cc382f647",
-      "bytes": 691283,
-      "mtimeMs": 1798458133320,
-      "uploadedAt": "2026-12-28T12:04:30.206Z"
+      "sha256": "03c1f7fba135a47b4e107338f1cd333a7d1b835b8b3e07ec24d8a0af26de6480",
+      "md5": "2fe1456e48445a4e5649f6b8ccf8ee64",
+      "bytes": 718805,
+      "mtimeMs": 1798462120398,
+      "uploadedAt": "2026-12-28T12:49:11.586Z"
     },
     "pdfs/history_praise_postcards_series1.pdf": {
       "sha256": "57cd09d6975e24ef9ca244823df76e4bcb7724ee5d0e8ce78d004555fd1ae2cd",

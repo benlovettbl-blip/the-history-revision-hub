@@ -682,6 +682,33 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
 
+  russia_china_revolutions: {
+    l1_tsarist_collapse_1917: {
+      cardImage: "/images/russia_china_revolutions/rcr_l1_petrograd_feb_1917.jpg",
+      cardPosition: "center 38%",
+    },
+    l2_civil_war_stalin_terror: {
+      cardImage: "/images/russia_china_revolutions/rcr_l2_dnieproges_dam.jpg",
+      cardPosition: "center 42%",
+    },
+    l3_qing_fall_mao_1949: {
+      cardImage: "/images/russia_china_revolutions/rcr_l3_banner_nanjing_1949.jpg",
+      cardPosition: "center 40%",
+    },
+    l4_red_china_great_leap: {
+      cardImage: "/images/russia_china_revolutions/rcr_l4_banner_anshan_steel_1953.jpg",
+      cardPosition: "center 40%",
+    },
+    l5_cultural_revolution_youth: {
+      cardImage: "/images/russia_china_revolutions/rcr_l5_red_guards_mao_1966.jpg",
+      cardPosition: "center 35%",
+    },
+    l6_comparing_revolutions_1900_1976: {
+      cardImage: "/images/russia_china_revolutions/rcr_l6_banner_mayday_parade.jpg",
+      cardPosition: "center 40%",
+    },
+  },
+
   stuarts_civil_war: {
     l1_james_vi_gunpowder_plot: {
       cardImage: "/images/stuarts_civil_war/scw_gunpowder_conspirators_1605.jpg",

@@ -13113,6 +13113,232 @@
           "correctedSentence": "Ortelius’s atlas projected a European self-image, so historians balance it with Indigenous American records and Asian economic evidence."
         }
       ]
+    },
+    {
+      "id": "rcr_1917_stalin_rule",
+      "unitId": "russia_china_revolutions",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Revolutions of the East: Russia & China",
+      "lessonIndex": 0,
+      "lessonId": "l1_tsarist_collapse_1917",
+      "lessonLabel": "Enquiries 1 & 2: 1917 & Stalin’s USSR",
+      "title": "Did Bolshevik Leaders Alone Spark 1917 — And Did Stalin’s Drive Bring Only Gains?",
+      "examLink": "KS3 Enquiry: Causation & Consequence in Revolutionary Russia",
+      "missingVoicesPrompt": "Official posters and retouched state photographs highlight factory targets and party leaders, so historians cross-check petitions, worker walkout accounts, and Ukrainian village testimonies.",
+      "sourceUids": [
+        "russia_china_revolutions::0::A",
+        "russia_china_revolutions::0::C",
+        "russia_china_revolutions::1::B",
+        "russia_china_revolutions::1::C",
+        "russia_china_revolutions::1::D"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In January 1905, St Petersburg workers and their families carried Father Georgy Gapon’s petition asking Tsar Nicholas II for truth and protection from unbearable work.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "russia_china_revolutions::0::A"
+          ],
+          "historianNote": "Supported! Father Gapon’s January 1905 petition appealed to Tsar Nicholas II on behalf of impoverished workers and their families."
+        },
+        {
+          "id": "s2",
+          "text": "The February 1917 Revolution began only after disciplined Bolshevik party leaders ordered Petrograd’s textile factories to walk out.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "russia_china_revolutions::0::C"
+          ],
+          "historianNote": "Contradicted! Vyborg eyewitness accounts record women textile workers walking out on 23 February / 8 March 1917 without waiting for party orders.",
+          "correctedSentence": "Vyborg women textile workers sparked the February 1917 walkout on International Women’s Day without waiting for party orders."
+        },
+        {
+          "id": "s3",
+          "text": "Stalin’s collectivisation brought shiny tractors and plentiful grain to every Ukrainian village throughout 1930–1933.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "russia_china_revolutions::1::B",
+            "russia_china_revolutions::1::C"
+          ],
+          "historianNote": "Overstated! While c. 1930 propaganda promised shiny tractors, Ukrainian Holodomor testimonies record armed grain brigades seizing even spring seed grain in 1932–1933.",
+          "correctedSentence": "Soviet posters promised collective tractors, yet armed grain brigades stripped Ukrainian villages even of spring seed grain during the 1932–1933 Holodomor."
+        },
+        {
+          "id": "s4",
+          "text": "Official Soviet photographs and collective-farm posters provide an unaltered, complete record of Stalin’s leadership and peasant life.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "russia_china_revolutions::1::B",
+            "russia_china_revolutions::1::D"
+          ],
+          "historianNote": "Missing Voices! After 1940, censors airbrushed executed NKVD chief Nikolai Yezhov from the 1937 canal photo, while posters hid village hunger.",
+          "correctedSentence": "Official Soviet imagery was censored and staged—censors erased Nikolai Yezhov after 1940—so historians cross-check it with village testimonies."
+        }
+      ]
+    },
+    {
+      "id": "rcr_qing_great_leap",
+      "unitId": "russia_china_revolutions",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Revolutions of the East: Russia & China",
+      "lessonIndex": 2,
+      "lessonId": "l3_qing_fall_mao_1949",
+      "lessonLabel": "Enquiries 3 & 4: Fall of the Qing & Red China",
+      "title": "Did Early PRC Law Keep Old Family Rules — And Did Everyone Praise the Great Leap?",
+      "examLink": "KS3 Enquiry: Change, Continuity & Significance in China (1900–1962)",
+      "missingVoicesPrompt": "Campaign posters and formal discipline codes display ideal slogans, so historians cross-check laws, student manifestos, and Marshal Peng Dehuai’s private Lushan warning.",
+      "sourceUids": [
+        "russia_china_revolutions::2::B",
+        "russia_china_revolutions::2::E",
+        "russia_china_revolutions::3::A",
+        "russia_china_revolutions::3::C",
+        "russia_china_revolutions::3::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "On 4 May 1919, Peking University students distributed a leaflet urging Chinese citizens to defend national sovereignty and confront traitors at home.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "russia_china_revolutions::2::B"
+          ],
+          "historianNote": "Supported! The 4 May 1919 student manifesto called on fellow citizens to struggle for sovereignty outside and throw out traitors at home."
+        },
+        {
+          "id": "s2",
+          "text": "China’s May 1950 Marriage Law preserved compulsory arranged marriages and male legal supremacy across rural villages.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "russia_china_revolutions::3::A"
+          ],
+          "historianNote": "Contradicted! Article 1 of the 1 May 1950 Marriage Law abolished compulsory feudal marriage and male supremacy in favour of free choice and equal rights.",
+          "correctedSentence": "Article 1 of the May 1950 Marriage Law abolished compulsory arranged marriage and male supremacy, establishing free-choice marriage with equal rights."
+        },
+        {
+          "id": "s3",
+          "text": "Every senior Communist Party leader praised the Great Leap Forward’s backyard furnaces as a complete triumph with zero private criticism.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "russia_china_revolutions::3::C",
+            "russia_china_revolutions::3::E"
+          ],
+          "historianNote": "Overstated! At Lushan on 14 July 1959, Marshal Peng Dehuai warned Mao that small blast furnaces wasted manpower, timber, and money amid a “wind of exaggeration”.",
+          "correctedSentence": "Although 1958 posters hailed mass campaigns, Defence Minister Peng Dehuai warned Mao at Lushan on 14 July 1959 about wasted furnaces and exaggeration."
+        },
+        {
+          "id": "s4",
+          "text": "Official 1958 sparrow-campaign posters and PLA discipline codes alone capture the full lived experience of rural villagers.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "russia_china_revolutions::2::E",
+            "russia_china_revolutions::3::C",
+            "russia_china_revolutions::3::E"
+          ],
+          "historianNote": "Missing Voices! Campaign posters and military rules present ideal aims while leaving hungry villagers quiet unless paired with critical letters like Peng’s.",
+          "correctedSentence": "State campaign posters and army discipline rules show official aims, so historians pair them with Peng Dehuai’s warning and rural testimonies."
+        }
+      ]
+    },
+    {
+      "id": "rcr_cultural_rev_interpretations",
+      "unitId": "russia_china_revolutions",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Revolutions of the East: Russia & China",
+      "lessonIndex": 4,
+      "lessonId": "l5_cultural_revolution_youth",
+      "lessonLabel": "Enquiries 5 & 6: Cultural Revolution & Interpretations",
+      "title": "Was the Cultural Revolution Pure Harmony — And Were Both Revolutions Solely Top-Down?",
+      "examLink": "KS3 Enquiry: Evidential Enquiry & Historical Interpretations",
+      "missingVoicesPrompt": "Radiant Mao posters and red-ink certificates stage state unity, so historians weigh street photographs, zhiqing oral histories, and competing historical interpretations.",
+      "sourceUids": [
+        "russia_china_revolutions::4::A",
+        "russia_china_revolutions::4::B",
+        "russia_china_revolutions::4::D",
+        "russia_china_revolutions::4::E",
+        "russia_china_revolutions::5::C",
+        "russia_china_revolutions::5::D"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The c. 1969 Hangzhou Revolutionary Committee yellow cloth certificate quoted Mao’s instruction that educated young people should go to the countryside to be re-educated.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "russia_china_revolutions::4::D"
+          ],
+          "historianNote": "Supported! The c. 1969 Hangzhou honour certificate quotes Mao instructing educated young people to go to the countryside for re-education."
+        },
+        {
+          "id": "s2",
+          "text": "Radiant 1966 Cultural Revolution posters prove that Red Guards marched peacefully without damaging Beijing shops or traditional heritage.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "russia_china_revolutions::4::A",
+            "russia_china_revolutions::4::B"
+          ],
+          "historianNote": "Contradicted! The August 1966 street photograph shows Red Guards pulling down a Beijing watchmaker’s hanging clock and sign during the Four Olds campaign.",
+          "correctedSentence": "While 1966 posters staged smiling harmony, August 1966 street photographs show Red Guards tearing down a Beijing watchmaker’s shop sign."
+        },
+        {
+          "id": "s3",
+          "text": "Historians unanimously agree that the Russian and Chinese revolutions were driven entirely from above, with ordinary workers, women, and peasants playing no independent role.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "russia_china_revolutions::5::C",
+            "russia_china_revolutions::5::D"
+          ],
+          "historianNote": "Overstated! Traditional historians stress top-down control, while Modern social historians (Fitzpatrick, Figes, Mitter) highlight striking women, students, and peasants acting from below.",
+          "correctedSentence": "Historians debate both forces: the Traditional View stresses top-down coercion, while the Modern View emphasises ordinary strikers, students, and peasants."
+        },
+        {
+          "id": "s4",
+          "text": "Glowing Mao posters and official Hangzhou honour certificates tell the complete emotional truth of what sent-down teenagers experienced leaving their cities.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "russia_china_revolutions::4::A",
+            "russia_china_revolutions::4::D",
+            "russia_china_revolutions::4::E"
+          ],
+          "historianNote": "Missing Voices! Official posters and certificates celebrate departure, whereas zhiqing oral histories reveal weeping parents behind platform fences and rural hardship.",
+          "correctedSentence": "Official posters and honour certificates highlight state duty, while sent-down youth oral histories uncover family grief and harsh rural life."
+        }
+      ]
     }
   ]
 }

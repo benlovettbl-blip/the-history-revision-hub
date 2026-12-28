@@ -288,6 +288,19 @@ export const unitSynopses = {
       'Global Interpretations: 1700 Balance (1450–1750)',
     ],
   },
+  russia_china_revolutions: {
+    period: '1900–1976',
+    synopsis:
+      'Two ancient empires—Tsarist Russia and Qing China—collapsed into the fiercest revolutions of the twentieth century. Walk with Petrograd’s striking women textile workers in February 1917 as three hundred years of Romanov rule shattered, then confront Stalin’s roaring steel cities, forced collectivisation, the Ukrainian Holodomor, and the Great Terror. Cross Asia to watch China’s last dynasty fall, follow the Red Army along the Long March to Mao’s 1949 proclamation, weigh the 1950 Marriage Law against the Great Chinese Famine, and test glowing Cultural Revolution posters against eyewitness testimony to judge whether revolution came from above or below.',
+    tags: [
+      'Tsarist Collapse & 1917 Revolutions (1900–1917)',
+      'Civil War, Stalin & Holodomor (1918–1939)',
+      'Fall of the Qing & Mao’s 1949 Victory (1900–1949)',
+      'Red China, Women’s Rights & Great Leap (1949–1962)',
+      'Cultural Revolution: Posters & Youth (1966–1976)',
+      'Comparing Revolutions: Above vs Below (1900–1976)',
+    ],
+  },
   medieval_world_connected: {
     period: 'c. 900 – 1500',
     synopsis:
@@ -1173,6 +1186,8 @@ export const UNIT_HOME_HOOKS = {
     'Five hundred years ago, Western Europe was not the centre of the world—it sat quietly on the outer edge. Wealth, science, and power pulsed through the bustling libraries of Baghdad, Cairo, and Córdoba, where scholars wrote on cheap paper long before Europe caught up. Across Silk Road highways and monsoon sea lanes, caravans and sailing ships carried silk, spices, diplomats, and ideas from China all the way to England. South of the Sahara, Mali’s emperor Mansa Musa dazzled Egypt with his gold while Great Zimbabwe and Benin built thriving kingdoms. Open the map wider, and medieval history looks completely different.',
   early_modern_empires:
     'In 1700, Europe was still far from ruling the world. Half the planet’s wealth came from Mughal India and Qing China, whose treasure fleets, porcelain kilns, and dazzling imperial courts dwarfed European capitals. Journey from Suleiman’s Ottoman Istanbul and Empress Nur Jahan’s Mughal court to Beijing’s Forbidden City. Watch Gutenberg’s printing press spread Islamic and European scientific ideas while Spanish conquistadors collided with the mighty Aztec and Inca empires. As mountains of Andean silver flowed across the oceans into Chinese markets, discover who truly held power—and why Europe was not yet number one.',
+  russia_china_revolutions:
+    'Two ancient empires—Tsarist Russia and Qing China—collapsed into the fiercest revolutions of the twentieth century. Walk with Petrograd’s striking women textile workers in February 1917 as three hundred years of Romanov rule shattered, then confront Stalin’s roaring steel cities, forced collectivisation, the Ukrainian Holodomor, and the Great Terror. Cross Asia to watch China’s last dynasty fall, follow the Red Army along the Long March to Mao’s 1949 proclamation, weigh the 1950 Marriage Law against the Great Chinese Famine, and test glowing Cultural Revolution posters against eyewitness testimony to judge whether revolution came from above or below.',
   water_and_sanitation:
     'Why did it take Britain nearly two thousand years to get clean drinking water? Roman engineers brought steaming public baths and stone aqueducts to Britain. Yet when their empire vanished, medieval towns slid back into open cesspits and filthy rivers. Centuries later, Britain’s booming industrial cities grew so crowded and polluted that cholera swept through working-class streets like wildfire. In 1858, the River Thames smelled so foul that Parliament hung bleach-soaked curtains over its windows. Meet the determined doctors and engineers—like John Snow and Joseph Bazalgette—who finally cracked the secret of disease and rebuilt Britain underground.',
   monarchy_religion_power:

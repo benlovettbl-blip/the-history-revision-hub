@@ -51,6 +51,7 @@ const UNIT_META = {
   ks3_local_history_detective: { era: 'early_modern', sort: 296, shortTitle: 'Local History Toolkit', year: 'KS3 · Y7–9', dates: 'AD 43 – Present' },
   great_war: { era: 'modern', sort: 310, shortTitle: 'The Great War (1914–16)', year: 'KS3 · Y9', dates: '1914 – 1916' },
   great_war_part2: { era: 'modern', sort: 320, shortTitle: 'The Great War (1916–18)', year: 'KS3 · Y9', dates: '1916 – 1918' },
+  russia_china_revolutions: { era: 'modern', sort: 325, shortTitle: 'Russia & China Revolutions', year: 'KS3 · Y9', dates: '1900 – 1976' },
   interwar_ww2: { era: 'modern', sort: 330, shortTitle: 'Interwar & World War II', year: 'KS3 · Y9', dates: '1919 – 1945' },
   ks2_ww2: { era: 'modern', sort: 340, shortTitle: 'World War II & Home Front', year: 'KS2 · Y5–6', dates: '1939 – 1945' },
   the_shoah: { era: 'modern', sort: 350, shortTitle: 'The Shoah (Holocaust)', year: 'KS3 · Y9', dates: '1933 – 1945' },

@@ -160,6 +160,11 @@ export const UNIT_TITLE_REGISTRY = {
     shortTitle: 'Early Modern Empires',
     stage: 'ks3',
   },
+  russia_china_revolutions: {
+    title: 'Revolutions of the East: Russia & China (1900–1976)',
+    shortTitle: 'Russia & China Revolutions',
+    stage: 'ks3',
+  },
   first_british_empire: {
     title: 'The First British Empire: Slavery, Resistance & Abolition (1600–1838)',
     shortTitle: 'First British Empire & Abolition',

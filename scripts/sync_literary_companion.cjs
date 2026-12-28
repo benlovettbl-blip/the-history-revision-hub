@@ -59,6 +59,7 @@ const KS2_KS3_UNITS = [
   'great_war_part2',
   'the_shoah',
   'cold_war',
+  'russia_china_revolutions',
   'post_war_britain',
   'us_civil_rights',
 ];

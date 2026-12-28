@@ -1412,6 +1412,78 @@ const SOW_KS123 = {
       }
     ]
   },
+  "russia_china_revolutions": {
+    "unitId": "russia_china_revolutions",
+    "yearGroup": "Year 9",
+    "keyStage": "KS3",
+    "title": "Revolutions of the East: Russia & China (1900–1976)",
+    "subtitle": "Tsarist Collapse & 1917, Stalin’s Terror & Holodomor, Fall of the Qing & Mao’s 1949 Victory, Red China & Great Leap Forward, Cultural Revolution Youth, and Comparing Revolutions From Above vs Below",
+    "overarchingEnquiry": "How did revolutions reshape Russia and China between 1900 and 1976—and were they driven mainly from above or below?",
+    "textbookPdf": "/pdfs/russia_china_revolutions_textbook.pdf",
+    "workbookPdf": "/pdfs/russia_china_revolutions_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "Tsarist Collapse & the Two Russian Revolutions (1900–1917)",
+        "enquiryQuestion": "Why did Tsarist rule collapse in 1917 and allow the Bolsheviks to seize power?",
+        "disciplinaryFocus": "causation",
+        "sources": "Father Gapon’s Workers’ Petition (Jan 1905); “The Russian Tsars at Home” Cartoon (1916); Vyborg Women’s Walkout Account (Feb/Mar 1917); Petrograd Soviet Delegates (1917); Armed Red Guards of the Vulkan Factory (1917)",
+        "keyFigure": "Petrograd Women Textile Workers & Vladimir Lenin",
+        "figureRole": "Grassroots Strikers & Bolshevik Leader",
+        "vocabulary": ["Tsar", "Bloody Sunday", "Duma", "Soviet", "Provisional Government", "Bolsheviks"]
+      },
+      {
+        "num": 2,
+        "title": "Civil War, Stalin’s Terror & Collectivisation (1918–1939)",
+        "enquiryQuestion": "What were the human and industrial consequences of Stalin’s drive to transform the Soviet Union?",
+        "disciplinaryFocus": "consequence",
+        "sources": "Dmitry Moor “Have You Volunteered?” Poster (1920); Ukrainian Kolkhoz Poster (c. 1930); Ukrainian Holodomor Oral Testimonies (1932–1933); Stalin & Nikolai Yezhov at the Moscow–Volga Canal (1937); Anna Akhmatova’s Prison Queue & Women Workers (1930s)",
+        "keyFigure": "Joseph Stalin, Alexandra Kollontai & Anna Akhmatova",
+        "figureRole": "Soviet Leader, Reformer & Poet Witness",
+        "vocabulary": ["Red Army", "Five-Year Plans", "Collectivisation", "Holodomor", "Great Terror", "Gulag"]
+      },
+      {
+        "num": 3,
+        "title": "Fall of the Qing, Warlords & Mao’s 1949 Revolution (1900–1949)",
+        "enquiryQuestion": "How far did China change from imperial dynasty to Communist republic between 1900 and 1949?",
+        "disciplinaryFocus": "change_continuity",
+        "sources": "Dr Sun Yat-sen Portrait (c. 1912); Peking University Students’ Leaflet (4 May 1919); Red Army Long March Survivors in Shaanxi (1936); Chinese Nationalist Soldiers at Shanghai (1937); PLA Rules of Discipline & Eight Points of Attention (1947–1949)",
+        "keyFigure": "Dr Sun Yat-sen & Mao Zedong",
+        "figureRole": "Republic Founder & Chairman of the PRC",
+        "vocabulary": ["Qing Dynasty", "Xinhai Revolution", "May Fourth Movement", "Guomindang", "Long March", "People’s Republic of China"]
+      },
+      {
+        "num": 4,
+        "title": "Building Red China: Reform, Women’s Rights & the Great Leap Forward (1949–1962)",
+        "enquiryQuestion": "What made 1949–1962 a significant turning point for social reform and human cost in China?",
+        "disciplinaryFocus": "significance",
+        "sources": "PRC Marriage Law (1 May 1950); Shanghai Literacy Booklets Street Table (1951); “Strike the Sparrows” Four Pests Poster (1958); Lushan Conference Assembly Hall (1959); Marshal Peng Dehuai’s Private Letter of Opinion (14 July 1959)",
+        "keyFigure": "Chinese Rural Women (1950 Marriage Law) & Marshal Peng Dehuai",
+        "figureRole": "Equality Campaigners & Whistleblower",
+        "vocabulary": ["Land Reform Law", "Marriage Law", "People’s Communes", "Backyard Furnaces", "Great Leap Forward", "Great Chinese Famine"]
+      },
+      {
+        "num": 5,
+        "title": "The Cultural Revolution: Red Guards, Propaganda & Youth (1966–1976)",
+        "enquiryQuestion": "What can state posters, wall newspapers, and eyewitness accounts reveal about the Cultural Revolution?",
+        "disciplinaryFocus": "evidence",
+        "sources": "“Sunshine of Mao Zedong Thought” Poster (c. 1966); Red Guards Tearing Down a Beijing Watchmaker’s Sign (Aug 1966); Crowds Reading Dazibao Walls (1967); Hangzhou Zhiqing Honour Certificate (c. 1969); Sent-Down Youth Oral Histories (1968–1976)",
+        "keyFigure": "China’s Sent-Down Youth (Zhiqing)",
+        "figureRole": "Relocated Urban Generation",
+        "vocabulary": ["Cultural Revolution", "Little Red Book", "Red Guards", "Four Olds", "Dazibao", "Xiaxiang"]
+      },
+      {
+        "num": 6,
+        "title": "Comparing Revolutions: Russia & China in the Twentieth Century (1900–1976)",
+        "enquiryQuestion": "Why do historians disagree over whether Russia and China’s revolutions came from above or below?",
+        "disciplinaryFocus": "interpretations",
+        "sources": "Vera Mukhina’s “Worker and Kolkhoz Woman” (1937); Rural “Barefoot Doctors” in Hunan (1966); The Traditional View (Pipes & Dikötter); The Modern View (Fitzpatrick, Figes & Mitter); Ordinary Lives in Magnitogorsk & Rural Henan",
+        "keyFigure": "Richard Pipes, Frank Dikötter, Sheila Fitzpatrick & Rana Mitter",
+        "figureRole": "Traditional & Modern Social Historians",
+        "vocabulary": ["Totalitarian", "Personality Cult", "The Traditional View", "The Modern View", "Agency", "Command Economy"]
+      }
+    ]
+  },
   "ks3_migration_britain": {
     "unitId": "ks3_migration_britain",
     "yearGroup": "Year 7",

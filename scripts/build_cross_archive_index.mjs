@@ -264,6 +264,7 @@ const UNIT_TIMESCALE_META = {
   ocr_persian_empire: { study_type: 'period', start: -559, end: -465, span: 94 },
   post_war_britain: { study_type: 'ks3_enquiry', start: 1900, end: 2025, span: 125 },
   richard_and_john: { study_type: 'depth', start: 1189, end: 1216, span: 27 },
+  russia_china_revolutions: { study_type: 'ks3_enquiry', start: 1900, end: 1976, span: 76 },
   russia_soviet_union: { study_type: 'depth', start: 1917, end: 1941, span: 24 },
   second_british_empire: { study_type: 'ks3_enquiry', start: 1783, end: 1914, span: 131 },
   the_shoah: { study_type: 'ks3_enquiry', start: 1933, end: 1945, span: 12 },

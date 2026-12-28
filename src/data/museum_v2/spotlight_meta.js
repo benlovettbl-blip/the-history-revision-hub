@@ -490,6 +490,24 @@ export const MUSEUM_SPOTLIGHT_META = {
   "eme_06": {
     "hook": "How does one broken porcelain cup from a 1613 Atlantic shipwreck overturn the myth of European dominance?"
   },
+  "rcr_01": {
+    "hook": "Why did Russia’s 1917 emergency banknotes erase the Tsar’s crowns—and skip serial numbers altogether?"
+  },
+  "rcr_02": {
+    "hook": "How did fifty-six tiny paper bread squares turn everyday meals into a lever of Soviet state control?"
+  },
+  "rcr_03": {
+    "hook": "Why did China’s 1912 Nanjing mint strike a silver coin ringed in English—and crossed battle flags instead of a dragon?"
+  },
+  "rcr_04": {
+    "hook": "How did one plain printed certificate overturn centuries of arranged marriage customs across China?"
+  },
+  "rcr_05": {
+    "hook": "Why did factories melt down tonnes of aluminium to pin hundreds of millions of portraits onto everyday jackets?"
+  },
+  "rcr_06": {
+    "hook": "Why is a proud steel blast furnace engraved on a tiny 1962 paper coupon needed just to buy soap or cloth?"
+  },
   "ks2ww2_01": {
     "hook": "One folded card handed to every door in Britain in September 1939."
   },

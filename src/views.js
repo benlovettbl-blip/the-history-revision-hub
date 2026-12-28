@@ -188,6 +188,7 @@ export function renderDashboard() {
     interwar_ww2: { year: 9, eraGroup: 'ks3-modern', stage: 'ks3', eraBadge: 'KS3 • Modern World', stageLabel: 'KS3 • Modern World' },
     the_shoah: { year: 9, eraGroup: 'ks3-modern', stage: 'ks3', eraBadge: 'KS3 • Holocaust Study', stageLabel: 'KS3 • Holocaust Study' },
     cold_war: { year: 9, eraGroup: 'ks3-modern', stage: 'ks3', eraBadge: 'KS3 • Modern World', stageLabel: 'KS3 • Modern World' },
+    russia_china_revolutions: { year: 9, eraGroup: 'ks3-modern', stage: 'ks3', eraBadge: 'KS3 • Modern World', stageLabel: 'KS3 • Modern World' },
     post_war_britain: { year: 9, eraGroup: 'ks3-modern', stage: 'ks3', eraBadge: 'KS3 • Modern Britain', stageLabel: 'KS3 • Modern Britain' },
     us_civil_rights: { year: 9, eraGroup: 'ks3-modern', stage: 'ks3', eraBadge: 'KS3 • Modern World', stageLabel: 'KS3 • Modern World' },
   };
@@ -477,6 +478,7 @@ export function renderDashboard() {
       ks3_migration_britain: 'center 38%',
       stuarts_civil_war: 'center 45%',
       early_modern_empires: 'center 35%',
+      russia_china_revolutions: 'center 38%',
       ks3_local_history_detective: 'center 42%',
       monarchy_religion_power: 'center 12%',
       first_british_empire: 'center 52%',

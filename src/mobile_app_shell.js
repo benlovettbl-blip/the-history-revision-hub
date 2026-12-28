@@ -99,6 +99,7 @@ export const CANONICAL_COURSES = [
   { id: 'interwar_ww2', title: 'Interwar Dictatorships & WWII (1919–1945)', group: 'ks3', badge: 'KS3 Modern' },
   { id: 'the_shoah', title: 'The Shoah (1933–1948)', group: 'ks3', badge: 'KS3 Holocaust' },
   { id: 'cold_war', title: 'The Cold War (1945–1991)', group: 'ks3', badge: 'KS3 Modern' },
+  { id: 'russia_china_revolutions', title: 'Revolutions of the East: Russia & China (1900–1976)', group: 'ks3', badge: 'KS3 Modern' },
   { id: 'post_war_britain', title: 'Rights, Protest & Post-War Britain', group: 'ks3', badge: 'KS3 Modern Britain' },
   { id: 'us_civil_rights', title: 'US Civil Rights & Global Protest (1954–1968)', group: 'ks3', badge: 'KS3 Modern World' },
 
@@ -441,6 +442,7 @@ function getCourseThumbMeta(uId, liveUnit = {}) {
     monarchy_religion_power: 'center 12%',
     stuarts_civil_war: 'center 45%',
     early_modern_empires: 'center 35%',
+    russia_china_revolutions: 'center 38%',
   pre_1066_britain: 'center 48%',
   medieval_lives_and_wars: 'center 45%',
   ks3_local_history_detective: 'center 42%',

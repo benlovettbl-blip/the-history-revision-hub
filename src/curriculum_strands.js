@@ -101,6 +101,7 @@ export const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'interwar_ww2', phase: 'KS3', cohort: 'Year 9', displayTitle: 'Interwar Dictatorships & The Second World War (1919–1945)' },
   { unitId: 'the_shoah', phase: 'KS3', cohort: 'Year 9', displayTitle: 'The Shoah (1933–1948)' },
   { unitId: 'cold_war', phase: 'KS3', cohort: 'Year 9', displayTitle: 'The Cold War (1945–1991)' },
+  { unitId: 'russia_china_revolutions', phase: 'KS3', cohort: 'Year 9', displayTitle: 'Revolutions of the East: Russia & China (1900–1976)' },
   { unitId: 'post_war_britain', phase: 'KS3', cohort: 'Year 9', displayTitle: 'Rights, Protest & Post-War Britain (1945–1990s)' },
   { unitId: 'us_civil_rights', phase: 'KS3', cohort: 'Year 9', displayTitle: 'US Civil Rights & Global Protest (1954–1968)' },
 

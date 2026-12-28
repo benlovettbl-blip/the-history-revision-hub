@@ -759,6 +759,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.85',
   },
   {
+    unitId: 'russia_china_revolutions',
+    slug: 'ks3-russia-china-revolutions',
+    aliases: ['russia-china-revolutions', 'revolutions-of-the-east-ks3'],
+    keyStage: 'Key Stage 3',
+    examBoard: 'UK National Curriculum Key Stage 3 History',
+    heading: 'Revolutions of the East: Russia & China (1900–1976)',
+    seoTitle:
+      'Revolutions of the East: Russia & China (1900–1976) | KS3 Year 9 Russian & Chinese Revolutions | HistoryStep',
+    metaDescription:
+      'Year 9 KS3 History comparative depth unit: 1917 Russian Revolutions, Stalin’s Five-Year Plans, collectivisation & the Holodomor, fall of the Qing & Mao’s 1949 victory, China’s 1950 Marriage Law & Great Leap Forward, Cultural Revolution youth, and comparing revolution from above and below.',
+    priority: '0.85',
+  },
+  {
     unitId: 'medieval_world_connected',
     slug: 'medieval-world-connected-baghdad-silk-roads-crusades-mali-900-1500',
     aliases: ['ks3-medieval-world', 'mansa-musa-mali-silk-roads'],

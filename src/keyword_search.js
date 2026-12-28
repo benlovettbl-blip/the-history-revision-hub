@@ -255,6 +255,7 @@ function getYearStageBadge(unitId) {
       'interwar_ww2',
       'the_shoah',
       'cold_war',
+      'russia_china_revolutions',
       'post_war_britain',
       'us_civil_rights',
     ].includes(id)
