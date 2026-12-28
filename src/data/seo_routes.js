@@ -746,6 +746,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.85',
   },
   {
+    unitId: 'early_modern_empires',
+    slug: 'ks3-early-modern-empires',
+    aliases: ['early-modern-empires', 'gunpowder-oceanic-empires-ks3'],
+    keyStage: 'Key Stage 3',
+    examBoard: 'UK National Curriculum Key Stage 3 History',
+    heading: 'Gunpowder & Oceanic Empires (c. 1450–1750)',
+    seoTitle:
+      'Gunpowder & Oceanic Empires (c. 1450–1750) | KS3 Year 8 Ottomans, Mughals, Ming–Qing & Americas | HistoryStep',
+    metaDescription:
+      'Year 8 KS3 History global depth unit: Ottoman Istanbul & Hurrem Sultan, Mughal India under Akbar & Nur Jahan before British rule, Ming–Qing China & silver flows, Gutenberg’s press & Islamic-to-European science, Aztec & Inca worlds, and why Asia led world output in 1700.',
+    priority: '0.85',
+  },
+  {
     unitId: 'medieval_world_connected',
     slug: 'medieval-world-connected-baghdad-silk-roads-crusades-mali-900-1500',
     aliases: ['ks3-medieval-world', 'mansa-musa-mali-silk-roads'],

@@ -1,0 +1,1133 @@
+{
+  "unitId": "early_modern_empires",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "KS3",
+  "paperType": "KS3",
+  "paperLabel": "Key Stage 3 History",
+  "courseTitle": "Gunpowder & Oceanic Empires (c. 1450–1750)",
+  "examDateBoundary": "c. 1450–1750",
+  "disclaimer": "HistoryStep — Key Stage 3 Curriculum Knowledge & Revision Mind Map.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Early Modern Empires",
+    "subLabel": "KS3 Year 8",
+    "dateChip": "1450–1750",
+    "gloss": "Ottoman, Mughal, Ming–Qing, European Print & Science, and Aztec–Inca worlds connected by silver, ideas, and trade.",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#991b1b",
+        "label": "Part 1: Ottomans & Mughals",
+        "dateChip": "1453–1658",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Sultan",
+        "gloss": "Ottoman Istanbul, Janissaries, millets, Hurrem Sultan, Mughal Panipat, Sulh-i-kul, Nur Jahan, and textile wealth.",
+        "children": [
+          {
+            "id": "eme_l1",
+            "code": "1",
+            "tier": 2,
+            "label": "1. The Ottoman Empire & Suleiman the…",
+            "dateChip": "1453–1566",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Sultan",
+            "gloss": "Why did Ottoman rule expand across three continents and endure for centuries?",
+            "children": [
+              {
+                "id": "eme_l1_s1",
+                "tier": 3,
+                "label": "Cannon Smoke Over Constantinople",
+                "dateChip": "1453–1566",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Cannon",
+                "gloss": "How did Mehmed II capture Constantinople and why did it matter?",
+                "children": [
+                  {
+                    "id": "eme_l1_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Bronze cannons and dragged warships won Is…",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "Cannon",
+                    "gloss": "Bronze cannons and dragged warships won Istanbul in May 1453.",
+                    "children": [
+                      {
+                        "id": "eme_l1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Bronze cannons and dragged warships won Istanbul in May 1453.",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Cannon",
+                        "gloss": "Bronze cannons and dragged warships won Istanbul in May 1453."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l1_s2",
+                "tier": 3,
+                "label": "Devshirme, Janissaries, and Millet Rule",
+                "dateChip": "1453–1566",
+                "lessonIndex": 0,
+                "stageIndex": 1,
+                "searchTerm": "Devshirme,",
+                "gloss": "How did the devshirme and millet system balance control with diversity?",
+                "children": [
+                  {
+                    "id": "eme_l1_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Salaried Janissaries and self-governing re…",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "Devshirme,",
+                    "gloss": "Salaried Janissaries and self-governing religious millets steadied rule.",
+                    "children": [
+                      {
+                        "id": "eme_l1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Salaried Janissaries and self-governing religious millets steadied rule.",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Devshirme,",
+                        "gloss": "Salaried Janissaries and self-governing religious millets steadied rule."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l1_s3",
+                "tier": 3,
+                "label": "Suleiman the Lawgiver Across Three Continents",
+                "dateChip": "1453–1566",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Suleiman",
+                "gloss": "Why did Suleiman win victories abroad yet earn the name Lawgiver?",
+                "children": [
+                  {
+                    "id": "eme_l1_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Victories at Mohács and Baghdad paired wit…",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Suleiman",
+                    "gloss": "Victories at Mohács and Baghdad paired with written Kanun justice.",
+                    "children": [
+                      {
+                        "id": "eme_l1_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Victories at Mohács and Baghdad paired with written Kanun justice.",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Suleiman",
+                        "gloss": "Victories at Mohács and Baghdad paired with written Kanun justice."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l1_s4",
+                "tier": 3,
+                "label": "Hurrem Sultan Inside Topkapi Palace",
+                "dateChip": "1453–1566",
+                "lessonIndex": 0,
+                "stageIndex": 3,
+                "searchTerm": "Hurrem",
+                "gloss": "How did Hurrem Sultan shape Istanbul politics and public life?",
+                "children": [
+                  {
+                    "id": "eme_l1_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Hurrem advised Suleiman, funded charities,…",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "Hurrem",
+                    "gloss": "Hurrem advised Suleiman, funded charities, and wrote to foreign kings.",
+                    "children": [
+                      {
+                        "id": "eme_l1_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Hurrem advised Suleiman, funded charities, and wrote to foreign kings.",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "Hurrem",
+                        "gloss": "Hurrem advised Suleiman, funded charities, and wrote to foreign kings."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l1_s5",
+                "tier": 3,
+                "label": "Domes, Merit, and Enduring Power",
+                "dateChip": "1453–1566",
+                "lessonIndex": 0,
+                "stageIndex": 4,
+                "searchTerm": "Domes,",
+                "gloss": "Why did Ottoman rule endure across three continents for centuries?",
+                "children": [
+                  {
+                    "id": "eme_l1_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Gunpowder, meritocracy, law, and toleratio…",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "Domes,",
+                    "gloss": "Gunpowder, meritocracy, law, and toleration sustained centuries of power.",
+                    "children": [
+                      {
+                        "id": "eme_l1_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Gunpowder, meritocracy, law, and toleration sustained centuries of power.",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "Domes,",
+                        "gloss": "Gunpowder, meritocracy, law, and toleration sustained centuries of power."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "eme_l2",
+            "code": "2",
+            "tier": 2,
+            "label": "2. Mughal India: Babur, Akbar & Nur…",
+            "dateChip": "1526–1658",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Sulh-i-kul",
+            "gloss": "What made Mughal India one of the wealthiest and most significant empires of the early modern world?",
+            "children": [
+              {
+                "id": "eme_l2_s1",
+                "tier": 3,
+                "label": "Babur’s Cannons at Panipat",
+                "dateChip": "1526–1658",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Babur’s",
+                "gloss": "How did Babur defeat Ibrahim Lodi’s larger army at Panipat in 1526?",
+                "children": [
+                  {
+                    "id": "eme_l2_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Chained carts and bronze cannons founded M…",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Babur’s",
+                    "gloss": "Chained carts and bronze cannons founded Mughal rule in 1526.",
+                    "children": [
+                      {
+                        "id": "eme_l2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Chained carts and bronze cannons founded Mughal rule in 1526.",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Babur’s",
+                        "gloss": "Chained carts and bronze cannons founded Mughal rule in 1526."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l2_s2",
+                "tier": 3,
+                "label": "Akbar, Todar Mal, and Sulh-i-kul",
+                "dateChip": "1526–1658",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "searchTerm": "Akbar,",
+                "gloss": "How did Akbar and Todar Mal win trust across a diverse empire?",
+                "children": [
+                  {
+                    "id": "eme_l2_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Ending jizya, interfaith debate, and fair…",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Akbar,",
+                    "gloss": "Ending jizya, interfaith debate, and fair land taxes built stability.",
+                    "children": [
+                      {
+                        "id": "eme_l2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Ending jizya, interfaith debate, and fair land taxes built stability.",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "Akbar,",
+                        "gloss": "Ending jizya, interfaith debate, and fair land taxes built stability."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l2_s3",
+                "tier": 3,
+                "label": "A Quarter of the World’s Wealth",
+                "dateChip": "1526–1658",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Quarter",
+                "gloss": "What made Mughal India produce roughly a quarter of world output?",
+                "children": [
+                  {
+                    "id": "eme_l2_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Dhaka muslin and Surat textiles drew globa…",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Quarter",
+                    "gloss": "Dhaka muslin and Surat textiles drew global silver to Indian ports.",
+                    "children": [
+                      {
+                        "id": "eme_l2_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Dhaka muslin and Surat textiles drew global silver to Indian ports.",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Quarter",
+                        "gloss": "Dhaka muslin and Surat textiles drew global silver to Indian ports."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l2_s4",
+                "tier": 3,
+                "label": "Empress Nur Jahan’s Sovereignty",
+                "dateChip": "1526–1658",
+                "lessonIndex": 1,
+                "stageIndex": 3,
+                "searchTerm": "Empress",
+                "gloss": "What actions proved Nur Jahan ruled openly beside Emperor Jahangir?",
+                "children": [
+                  {
+                    "id": "eme_l2_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Nur Jahan issued royal farmans, minted coi…",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "Empress",
+                    "gloss": "Nur Jahan issued royal farmans, minted coins, and defended Jahangir.",
+                    "children": [
+                      {
+                        "id": "eme_l2_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Nur Jahan issued royal farmans, minted coins, and defended Jahangir.",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "Empress",
+                        "gloss": "Nur Jahan issued royal farmans, minted coins, and defended Jahangir."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l2_s5",
+                "tier": 3,
+                "label": "Shah Jahan’s Peak and Global Significance",
+                "dateChip": "1526–1658",
+                "lessonIndex": 1,
+                "stageIndex": 4,
+                "searchTerm": "Jahan’s",
+                "gloss": "Why was Mughal India so significant before British rule?",
+                "children": [
+                  {
+                    "id": "eme_l2_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "The Taj Mahal crowned an empire anchoring…",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "Jahan’s",
+                    "gloss": "The Taj Mahal crowned an empire anchoring 25% of global output.",
+                    "children": [
+                      {
+                        "id": "eme_l2_s5_c1_t1",
+                        "tier": 5,
+                        "label": "The Taj Mahal crowned an empire anchoring 25% of global output.",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Jahan’s",
+                        "gloss": "The Taj Mahal crowned an empire anchoring 25% of global output."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "left",
+        "color": "#0f766e",
+        "label": "Part 2: China & Print Science",
+        "dateChip": "1405–1750",
+        "lessonIndex": 2,
+        "stageIndex": 0,
+        "searchTerm": "Treasure Fleet",
+        "gloss": "Zheng He fleets, Forbidden City, Single Whip silver, Qing Kangxi, Gutenberg press, Islamic optics, Galileo, Newton, and Merian.",
+        "children": [
+          {
+            "id": "eme_l3",
+            "code": "3",
+            "tier": 2,
+            "label": "3. Ming & Qing China: Zheng He, Forb…",
+            "dateChip": "1405–1750",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Treasure Fleet",
+            "gloss": "How far did China shift from outward sea voyages to a closed land empire between 1405 and 1750?",
+            "children": [
+              {
+                "id": "eme_l3_s1",
+                "tier": 3,
+                "label": "Zheng He’s Giant Treasure Fleets",
+                "dateChip": "1405–1750",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Zheng",
+                "gloss": "What made Zheng He’s 1405–1433 voyages to Calicut and Africa remarkable?",
+                "children": [
+                  {
+                    "id": "eme_l3_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Seven Ming voyages linked Nanjing to India…",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Zheng",
+                    "gloss": "Seven Ming voyages linked Nanjing to India and East Africa (1405–33).",
+                    "children": [
+                      {
+                        "id": "eme_l3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Seven Ming voyages linked Nanjing to India and East Africa (1405–33).",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Zheng",
+                        "gloss": "Seven Ming voyages linked Nanjing to India and East Africa (1405–33)."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l3_s2",
+                "tier": 3,
+                "label": "The Maritime Turn and Forbidden City",
+                "dateChip": "1405–1750",
+                "lessonIndex": 2,
+                "stageIndex": 1,
+                "searchTerm": "Maritime",
+                "gloss": "Why did Ming officials halt treasure fleets and focus north after 1433?",
+                "children": [
+                  {
+                    "id": "eme_l3_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Border threats and Beijing’s costs ended c…",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Maritime",
+                    "gloss": "Border threats and Beijing’s costs ended costly state sea expeditions.",
+                    "children": [
+                      {
+                        "id": "eme_l3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Border threats and Beijing’s costs ended costly state sea expeditions.",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "Maritime",
+                        "gloss": "Border threats and Beijing’s costs ended costly state sea expeditions."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l3_s3",
+                "tier": 3,
+                "label": "Silver, Porcelain, and Single Whip Tax",
+                "dateChip": "1405–1750",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Silver,",
+                "gloss": "How did the Single Whip Reform tie Ming China to global silver flows?",
+                "children": [
+                  {
+                    "id": "eme_l3_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Silver taxes pulled Japanese and Andean si…",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "Silver,",
+                    "gloss": "Silver taxes pulled Japanese and Andean silver in for porcelain and tea.",
+                    "children": [
+                      {
+                        "id": "eme_l3_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Silver taxes pulled Japanese and Andean silver in for porcelain and tea.",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Silver,",
+                        "gloss": "Silver taxes pulled Japanese and Andean silver in for porcelain and tea."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l3_s4",
+                "tier": 3,
+                "label": "Manchu Conquest and the Kangxi Emperor",
+                "dateChip": "1405–1750",
+                "lessonIndex": 2,
+                "stageIndex": 3,
+                "searchTerm": "Manchu",
+                "gloss": "How did the Kangxi Emperor strengthen and expand Qing China?",
+                "children": [
+                  {
+                    "id": "eme_l3_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Kangxi kept Confucian exams while doubling…",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "Manchu",
+                    "gloss": "Kangxi kept Confucian exams while doubling China’s Inner Asian lands.",
+                    "children": [
+                      {
+                        "id": "eme_l3_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Kangxi kept Confucian exams while doubling China’s Inner Asian lands.",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Manchu",
+                        "gloss": "Kangxi kept Confucian exams while doubling China’s Inner Asian lands."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l3_s5",
+                "tier": 3,
+                "label": "Change and Continuity in China’s Role",
+                "dateChip": "1405–1750",
+                "lessonIndex": 2,
+                "stageIndex": 4,
+                "searchTerm": "Change",
+                "gloss": "Why is calling Qing China a closed land too simple by 1750?",
+                "children": [
+                  {
+                    "id": "eme_l3_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "State fleets stopped, yet Chinese workshop…",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "Change",
+                    "gloss": "State fleets stopped, yet Chinese workshops still anchored global trade.",
+                    "children": [
+                      {
+                        "id": "eme_l3_s5_c1_t1",
+                        "tier": 5,
+                        "label": "State fleets stopped, yet Chinese workshops still anchored global trade.",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "Change",
+                        "gloss": "State fleets stopped, yet Chinese workshops still anchored global trade."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "eme_l4",
+            "code": "4",
+            "tier": 2,
+            "label": "4. Printing Press, Renaissance & Sci…",
+            "dateChip": "1450–1705",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Movable Type",
+            "gloss": "What were the most far-reaching consequences of the printing press and shared global scholarship for European knowledge?",
+            "children": [
+              {
+                "id": "eme_l4_s1",
+                "tier": 3,
+                "label": "Metal Letters in Mainz",
+                "dateChip": "1450–1705",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Metal",
+                "gloss": "Why did Gutenberg’s movable type press slash book costs by 1500?",
+                "children": [
+                  {
+                    "id": "eme_l4_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Gutenberg’s press produced twenty million…",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Metal",
+                    "gloss": "Gutenberg’s press produced twenty million identical books by 1500.",
+                    "children": [
+                      {
+                        "id": "eme_l4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Gutenberg’s press produced twenty million identical books by 1500.",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Metal",
+                        "gloss": "Gutenberg’s press produced twenty million identical books by 1500."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l4_s2",
+                "tier": 3,
+                "label": "Shared Debt to Islamic and Greek Learning",
+                "dateChip": "1450–1705",
+                "lessonIndex": 3,
+                "stageIndex": 1,
+                "searchTerm": "Shared",
+                "gloss": "How did Muslim and Greek scholars feed Europe’s Renaissance?",
+                "children": [
+                  {
+                    "id": "eme_l4_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Printed Ibn al-Haytham optics and Greek te…",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Shared",
+                    "gloss": "Printed Ibn al-Haytham optics and Greek texts fed European thinkers.",
+                    "children": [
+                      {
+                        "id": "eme_l4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Printed Ibn al-Haytham optics and Greek texts fed European thinkers.",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Shared",
+                        "gloss": "Printed Ibn al-Haytham optics and Greek texts fed European thinkers."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l4_s3",
+                "tier": 3,
+                "label": "Print Shatters Old Skies (1543)",
+                "dateChip": "1450–1705",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "Print",
+                "gloss": "What ancient beliefs did Vesalius and Copernicus challenge in 1543?",
+                "children": [
+                  {
+                    "id": "eme_l4_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Vesalius mapped real bodies while Copernic…",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Print",
+                    "gloss": "Vesalius mapped real bodies while Copernicus placed the Sun centrally.",
+                    "children": [
+                      {
+                        "id": "eme_l4_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Vesalius mapped real bodies while Copernicus placed the Sun centrally.",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Print",
+                        "gloss": "Vesalius mapped real bodies while Copernicus placed the Sun centrally."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l4_s4",
+                "tier": 3,
+                "label": "Galileo’s Telescope and the Roman Trial",
+                "dateChip": "1450–1705",
+                "lessonIndex": 3,
+                "stageIndex": 3,
+                "searchTerm": "Galileo’s",
+                "gloss": "What did Galileo see in 1610 and why did the Inquisition try him?",
+                "children": [
+                  {
+                    "id": "eme_l4_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Moon drawings spread widely even after the…",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "Galileo’s",
+                    "gloss": "Moon drawings spread widely even after the 1633 Roman Inquisition trial.",
+                    "children": [
+                      {
+                        "id": "eme_l4_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Moon drawings spread widely even after the 1633 Roman Inquisition trial.",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "Galileo’s",
+                        "gloss": "Moon drawings spread widely even after the 1633 Roman Inquisition trial."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l4_s5",
+                "tier": 3,
+                "label": "Merian, Newton, and the Empirical Revolution",
+                "dateChip": "1450–1705",
+                "lessonIndex": 3,
+                "stageIndex": 4,
+                "searchTerm": "Merian,",
+                "gloss": "How did the Royal Society, Newton, and Merian transform science?",
+                "children": [
+                  {
+                    "id": "eme_l4_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Experiments, gravity laws, and fieldwork b…",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Merian,",
+                    "gloss": "Experiments, gravity laws, and fieldwork built modern scientific method.",
+                    "children": [
+                      {
+                        "id": "eme_l4_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Experiments, gravity laws, and fieldwork built modern scientific method.",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Merian,",
+                        "gloss": "Experiments, gravity laws, and fieldwork built modern scientific method."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "right",
+        "color": "#b45309",
+        "label": "Part 3: Americas & 1700 World",
+        "dateChip": "1492–1750",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "Chinampas",
+        "gloss": "Tenochtitlán, Malintzin, Tlaxcala, Inca Cusco, khipu, Potosí silver, Pomeranz Great Divergence, and Connected Histories.",
+        "children": [
+          {
+            "id": "eme_l5",
+            "code": "5",
+            "tier": 2,
+            "label": "5. Aztec & Inca Worlds and Spanish C…",
+            "dateChip": "1492–1615",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Chinampas",
+            "gloss": "What can Indigenous codices, khipu cords, and Spanish letters reveal about why Aztec and Inca empires fell and what survived?",
+            "children": [
+              {
+                "id": "eme_l5_s1",
+                "tier": 3,
+                "label": "Tenochtitlán and Tawantinsuyu Before Conquest",
+                "dateChip": "1492–1615",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Tenochtitlán",
+                "gloss": "What proved the skill of Mexica and Inca builders before 1519?",
+                "children": [
+                  {
+                    "id": "eme_l5_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Chinampas gardens, stone highways, and tig…",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Tenochtitlán",
+                    "gloss": "Chinampas gardens, stone highways, and tight masonry dazzled outsiders.",
+                    "children": [
+                      {
+                        "id": "eme_l5_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Chinampas gardens, stone highways, and tight masonry dazzled outsiders.",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Tenochtitlán",
+                        "gloss": "Chinampas gardens, stone highways, and tight masonry dazzled outsiders."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l5_s2",
+                "tier": 3,
+                "label": "Malintzin, Tlaxcalan Allies, and Smallpox",
+                "dateChip": "1492–1615",
+                "lessonIndex": 4,
+                "stageIndex": 1,
+                "searchTerm": "Malintzin,",
+                "gloss": "Why did Tenochtitlán fall in 1521 rather than to Spanish troops alone?",
+                "children": [
+                  {
+                    "id": "eme_l5_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Indigenous allies, Malintzin’s diplomacy,…",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Malintzin,",
+                    "gloss": "Indigenous allies, Malintzin’s diplomacy, and smallpox broke Tenochtitlán.",
+                    "children": [
+                      {
+                        "id": "eme_l5_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Indigenous allies, Malintzin’s diplomacy, and smallpox broke Tenochtitlán.",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Malintzin,",
+                        "gloss": "Indigenous allies, Malintzin’s diplomacy, and smallpox broke Tenochtitlán."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l5_s3",
+                "tier": 3,
+                "label": "Civil War, Cajamarca, and Resistance",
+                "dateChip": "1492–1615",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Civil",
+                "gloss": "How did smallpox and civil war aid Pizarro—and how did Incas resist?",
+                "children": [
+                  {
+                    "id": "eme_l5_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Inca civil war aided Pizarro, yet Manco In…",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "Civil",
+                    "gloss": "Inca civil war aided Pizarro, yet Manco Inca fought back fiercely.",
+                    "children": [
+                      {
+                        "id": "eme_l5_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Inca civil war aided Pizarro, yet Manco Inca fought back fiercely.",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "Civil",
+                        "gloss": "Inca civil war aided Pizarro, yet Manco Inca fought back fiercely."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l5_s4",
+                "tier": 3,
+                "label": "Khipu Cords and Surviving Voices",
+                "dateChip": "1492–1615",
+                "lessonIndex": 4,
+                "stageIndex": 3,
+                "searchTerm": "Khipu",
+                "gloss": "How did Nahua, Tlaxcalan, and Andean peoples preserve their own voices?",
+                "children": [
+                  {
+                    "id": "eme_l5_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Indigenous paintings and knotted cords pre…",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "Khipu",
+                    "gloss": "Indigenous paintings and knotted cords preserved memory and protest.",
+                    "children": [
+                      {
+                        "id": "eme_l5_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Indigenous paintings and knotted cords preserved memory and protest.",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "Khipu",
+                        "gloss": "Indigenous paintings and knotted cords preserved memory and protest."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l5_s5",
+                "tier": 3,
+                "label": "Potosí Silver and the Columbian Exchange",
+                "dateChip": "1492–1615",
+                "lessonIndex": 4,
+                "stageIndex": 4,
+                "searchTerm": "Potosí",
+                "gloss": "How did Potosí silver and the Columbian Exchange reshape the world?",
+                "children": [
+                  {
+                    "id": "eme_l5_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Forced mita silver and New World crops tra…",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "Potosí",
+                    "gloss": "Forced mita silver and New World crops transformed global diets and trade.",
+                    "children": [
+                      {
+                        "id": "eme_l5_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Forced mita silver and New World crops transformed global diets and trade.",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "Potosí",
+                        "gloss": "Forced mita silver and New World crops transformed global diets and trade."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "eme_l6",
+            "code": "6",
+            "tier": 2,
+            "label": "6. Ruling Diverse Worlds: Why Europe…",
+            "dateChip": "1450–1750",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Eurocentrism",
+            "gloss": "Why do modern historians reject the traditional view that Europe already dominated world wealth and power by 1700?",
+            "children": [
+              {
+                "id": "eme_l6_s1",
+                "tier": 3,
+                "label": "Ruling Diverse Peoples Across Empires",
+                "dateChip": "1450–1750",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Ruling",
+                "gloss": "How did Ottoman, Akbar, Qing, and Spanish rulers govern varied faiths?",
+                "children": [
+                  {
+                    "id": "eme_l6_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Asian land empires mixed military force wi…",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Ruling",
+                    "gloss": "Asian land empires mixed military force with flexible religious and exam deals.",
+                    "children": [
+                      {
+                        "id": "eme_l6_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Asian land empires mixed military force with flexible religious and exam deals.",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Ruling",
+                        "gloss": "Asian land empires mixed military force with flexible religious and exam deals."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l6_s2",
+                "tier": 3,
+                "label": "One Silver Coin Around the World",
+                "dateChip": "1450–1750",
+                "lessonIndex": 5,
+                "stageIndex": 1,
+                "searchTerm": "Silver",
+                "gloss": "Why did Potosí silver keep flowing through Europe straight to Asia?",
+                "children": [
+                  {
+                    "id": "eme_l6_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Potosí pieces of eight flowed to Surat and…",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Silver",
+                    "gloss": "Potosí pieces of eight flowed to Surat and Guangzhou for Asian goods.",
+                    "children": [
+                      {
+                        "id": "eme_l6_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Potosí pieces of eight flowed to Surat and Guangzhou for Asian goods.",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Silver",
+                        "gloss": "Potosí pieces of eight flowed to Surat and Guangzhou for Asian goods."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l6_s3",
+                "tier": 3,
+                "label": "The Traditional Eurocentric View",
+                "dateChip": "1450–1750",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Traditional",
+                "gloss": "Why did European writers claim Europe already led the world?",
+                "children": [
+                  {
+                    "id": "eme_l6_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Ortelius and older textbooks claimed Europ…",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Traditional",
+                    "gloss": "Ortelius and older textbooks claimed Europe led straight after 1492.",
+                    "children": [
+                      {
+                        "id": "eme_l6_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Ortelius and older textbooks claimed Europe led straight after 1492.",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Traditional",
+                        "gloss": "Ortelius and older textbooks claimed Europe led straight after 1492."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l6_s4",
+                "tier": 3,
+                "label": "The Modern Global View",
+                "dateChip": "1450–1750",
+                "lessonIndex": 5,
+                "stageIndex": 3,
+                "searchTerm": "Modern",
+                "gloss": "How did Pomeranz and Subrahmanyam challenge older views for 1700?",
+                "children": [
+                  {
+                    "id": "eme_l6_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Pomeranz and Subrahmanyam proved Asia held…",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "Modern",
+                    "gloss": "Pomeranz and Subrahmanyam proved Asia held over half of output in 1700.",
+                    "children": [
+                      {
+                        "id": "eme_l6_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Pomeranz and Subrahmanyam proved Asia held over half of output in 1700.",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "Modern",
+                        "gloss": "Pomeranz and Subrahmanyam proved Asia held over half of output in 1700."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eme_l6_s5",
+                "tier": 3,
+                "label": "Weighing Both Interpretations for 1700",
+                "dateChip": "1450–1750",
+                "lessonIndex": 5,
+                "stageIndex": 4,
+                "searchTerm": "Weighing",
+                "gloss": "Why is the Modern Global View stronger for judging world power in 1700?",
+                "children": [
+                  {
+                    "id": "eme_l6_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Europe ran key sea lanes, yet Asia led glo…",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "Weighing",
+                    "gloss": "Europe ran key sea lanes, yet Asia led global wealth until after 1750.",
+                    "children": [
+                      {
+                        "id": "eme_l6_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Europe ran key sea lanes, yet Asia led global wealth until after 1750.",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Weighing",
+                        "gloss": "Europe ran key sea lanes, yet Asia led global wealth until after 1750."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

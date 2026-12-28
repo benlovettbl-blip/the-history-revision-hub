@@ -275,6 +275,19 @@ export const unitSynopses = {
       'Wars of the Roses & Bosworth (1453–1485)',
     ],
   },
+  early_modern_empires: {
+    period: 'c. 1450–1750',
+    synopsis:
+      'Bridge Medieval World Connected into the First British Empire across six Year 8 global enquiries: Ottoman Istanbul, Janissaries, millets and Hurrem Sultan; Mughal India under Babur, Akbar and Empress Nur Jahan before European conquest; Ming and Qing China from Zheng He to Single Whip silver; Gutenberg’s press and Islamic-to-European science; Aztec and Inca worlds, Malintzin, khipu and Potosí silver; and why Qing China and Mughal India still produced over half of world output in 1700.',
+    tags: [
+      'Ottoman Empire & Suleiman (1453–1566)',
+      'Mughal India: Akbar & Nur Jahan (1526–1658)',
+      'Ming & Qing China: Zheng He & Silver (1405–1750)',
+      'Print, Islamic Optics & Science (1450–1687)',
+      'Aztec & Inca Worlds & Potosí (1492–1550)',
+      'Global Interpretations: 1700 Balance (1450–1750)',
+    ],
+  },
   medieval_world_connected: {
     period: 'c. 900 – 1500',
     synopsis:

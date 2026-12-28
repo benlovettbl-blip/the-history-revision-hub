@@ -1,0 +1,584 @@
+[
+  {
+    "lesson_index": 0,
+    "lesson_id": "l1_ottoman_empire_suleiman",
+    "lesson_label": "Enquiry 1",
+    "short_tab_title": "1. Topkapi Letters",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "adapted_primary",
+    "source_type": "intimate_eyewitness",
+    "source_type_label": "Palace Correspondence · Istanbul (c. 1530s)",
+    "is_primary": true,
+    "is_adapted": true,
+    "book_title": "“Do Not Withhold Your Letters”: Hurrem Sultan Writes From Topkapi",
+    "author": "Hurrem Sultan · Adapted From Ottoman Imperial Archive Letters",
+    "provenance_note": "Composite adaptation into clear Year 8 English blending themes from several surviving sixteenth-century Topkapi Palace letters of Hurrem Sultan.",
+    "author_context": "While Sultan Suleiman led armies far across Hungary and Iraq, his wife Hurrem Sultan managed family news, city stability, and court politics from Istanbul.",
+    "cover_image": "/images/early_modern_empires/eme_l1_suleymaniye_mosque.jpg",
+    "cover_caption": "Marble courtyard arches of Istanbul’s Süleymaniye Mosque built during Suleiman and Hurrem’s era.",
+    "vocabVault": [
+      {
+        "term": "Topkapi",
+        "pronunciation": "top-KAH-pee",
+        "def": "The walled royal palace overlooking the sea strait in Istanbul."
+      },
+      {
+        "term": "Courier",
+        "pronunciation": "KUHR-ee-uh",
+        "def": "A fast mounted messenger carrying sealed imperial letters."
+      },
+      {
+        "term": "Anguish",
+        "pronunciation": "ANG-gwish",
+        "def": "Deep emotional pain caused by long separation or worry."
+      },
+      {
+        "term": "Plague",
+        "pronunciation": "PLAYG",
+        "def": "A deadly contagious outbreak that periodically struck crowded cities."
+      }
+    ],
+    "extract": "My dearest Sultan, my bright sun, there is no measure for the burning anguish I feel while you ride far from Istanbul. Even the marble courtyard fountains seem quiet and empty without the sound of your voice. Each morning I watch the road for a dusty courier carrying your royal seal.\n\nIf you ask about your capital city, know that the summer plague still lingers in several narrow quarters, though far fewer houses are shut than last month. Our sons are well and study hard with their palace tutors, asking every sunset when their father’s banners will shine again across the hills.\n\nYet I must also warn you plainly, as your loyal eyes inside Topkapi Palace. Certain ambitious courtiers whisper too boldly when your camp lies weeks away on the border. Keep close guard around your council tent, and do not trust smooth words from men who seek higher rank.\n\nI have packed soft silk shirts stitched by my own hands along with sweet rosewater and warm spices for your journey. Have pity on this lonely heart, my Sultan, and do not withhold your noble letters. Write swiftly so that peace may return to Topkapi until God brings you safely home.",
+    "parent_discussion": [
+      {
+        "question": "What everyday city news did Hurrem report to Suleiman alongside her personal feelings?",
+        "answer": "She reported on the summer plague easing in Istanbul and how their sons were studying."
+      },
+      {
+        "question": "Which paragraph shows Hurrem acting as a sharp political adviser as well as a loving wife?",
+        "answer": "The third paragraph, where she warns Suleiman not to trust ambitious courtiers whispering behind his back."
+      },
+      {
+        "question": "Why are personal letters like Hurrem’s so valuable for historians studying royal courts?",
+        "answer": "They show human emotion and hidden female political influence that battle chronicles often leave out."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "What danger in Istanbul did Hurrem update Suleiman about?",
+        "options": [
+          "A lingering summer plague",
+          "A winter sea freeze",
+          "A rebel cannon attack",
+          "A drought in Egypt"
+        ],
+        "correctIndex": 0,
+        "feedback": "Hurrem tracked public health in Istanbul, reassuring Suleiman that fewer houses were shut."
+      },
+      {
+        "question": "What handmade gifts did Hurrem send along with her letter?",
+        "options": [
+          "Gold swords and maps",
+          "Silk shirts and rosewater",
+          "Silver coins and spices",
+          "Books and brass clocks"
+        ],
+        "correctIndex": 1,
+        "feedback": "She sent silk shirts stitched by her own hands alongside sweet rosewater."
+      },
+      {
+        "question": "Who did Hurrem warn Suleiman to watch carefully?",
+        "options": [
+          "Venetian sea captains",
+          "Ambitious courtiers",
+          "Balkan village farmers",
+          "Polish royal messengers"
+        ],
+        "correctIndex": 1,
+        "feedback": "Hurrem acted as Suleiman’s trusted eyes in Istanbul, warning him about ambitious courtiers."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "How did Hurrem Sultan combine personal care with political advice in her letters from Topkapi?",
+      "answer": "She shared family and plague news while warning Suleiman about ambitious court rivals."
+    },
+    "studio_audio": "/audio/reading/early_modern_empires/r0.mp3",
+    "studio_voice_label": "Studio Female Historian · Palace Letter",
+    "audio_file": "/audio/reading/early_modern_empires/r0.mp3"
+  },
+  {
+    "lesson_index": 1,
+    "lesson_id": "l2_mughal_india_akbar_nur_jahan",
+    "lesson_label": "Enquiry 2",
+    "short_tab_title": "2. Empress on Elephant",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Malwa & Agra (1617–1624)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "Four Tigers and a Silver Coin: Empress Nur Jahan in Action",
+    "author": "HistoryStep · Grounded in Jahangir’s Tuzuk-i-Jahangiri Memoir",
+    "provenance_note": "Original true narrative grounded in Emperor Jahangir’s eyewitness memoir Tuzuk-i-Jahangiri (1617) and surviving Patna mint silver coins.",
+    "author_context": "While travelling through Malwa in 1617, Mughal scouts reported four fierce tigers prowling near the royal camp. Emperor Jahangir handed his musket to Empress Nur Jahan.",
+    "cover_image": "/images/early_modern_empires/eme_l2_nur_jahan_portrait.jpg",
+    "cover_caption": "Empress Nur Jahan holding a portrait of Emperor Jahangir, c. 1627 (Public Domain).",
+    "vocabVault": [
+      {
+        "term": "Howdah",
+        "pronunciation": "HOW-duh",
+        "def": "A wooden seat strapped high on the back of a royal elephant."
+      },
+      {
+        "term": "Matchlock",
+        "pronunciation": "MACH-lok",
+        "def": "A heavy early musket fired using a slow-burning cord."
+      },
+      {
+        "term": "Rupee",
+        "pronunciation": "roo-PEE",
+        "def": "The heavy silver coin used across the Mughal Empire."
+      },
+      {
+        "term": "Mint",
+        "pronunciation": "MINT",
+        "def": "A royal workshop where official silver and gold coins were stamped."
+      }
+    ],
+    "extract": "Tall grass rustled along the forest edge in Malwa during the royal tour of 1617. Scouts had tracked four prowling tigers threatening the imperial camp. Emperor Jahangir knew his wife was already famous for her calm nerve, so he invited Empress Nur Jahan to take the lead.\n\nPerched high inside a swaying wooden howdah atop a giant elephant, Nur Jahan lifted a heavy matchlock musket. Firing accurately from a shifting elephant was notoriously hard even for seasoned soldiers. Yet Nur Jahan kept her eyes steady as the grass parted.\n\nSix sharp shots rang across the clearing. Not one bullet missed its mark. In his diary that evening, an astonished Jahangir recorded that she brought down two tigers with single shots and finished the other two with two shots each—six shots in all. He rewarded her on the spot with a pair of diamond bracelets and a thousand gold coins.\n\nThat same iron nerve soon guided the empire itself. Within a few years, mint masters in Patna and Agra were hammering heavy silver rupees stamped with Nur Jahan’s own imperial title. Whether holding a musket or a royal seal, she refused to sit quietly behind a palace curtain.",
+    "parent_discussion": [
+      {
+        "question": "Why was hitting four tigers from an elephant howdah considered so impressive?",
+        "answer": "A swaying elephant made aiming a heavy matchlock musket extremely difficult even for trained soldiers."
+      },
+      {
+        "question": "How did Jahangir’s diary describe Nur Jahan’s six shots in 1617?",
+        "answer": "He wrote she killed two tigers with one shot each and the other two with two shots each, without missing."
+      },
+      {
+        "question": "How did Nur Jahan’s bravery on the hunt connect to her role at the Agra court?",
+        "answer": "The same steady nerve helped her sign royal farmans, mint silver coins, and lead troops to rescue Jahangir."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "How many shots did Nur Jahan need to kill all four tigers in 1617?",
+        "options": [
+          "Six shots",
+          "Two shots",
+          "Twelve shots",
+          "Twenty shots"
+        ],
+        "correctIndex": 0,
+        "feedback": "Jahangir’s memoir records she fired six shots—two single shots plus two shots each on the other two."
+      },
+      {
+        "question": "Where do we know the exact details of Nur Jahan’s 1617 hunt from?",
+        "options": [
+          "Emperor Jahangir’s diary",
+          "An English sea logbook",
+          "A Portuguese poem",
+          "An Ottoman peace treaty"
+        ],
+        "correctIndex": 0,
+        "feedback": "Jahangir recorded the event proudly in his own memoir, the Tuzuk-i-Jahangiri."
+      },
+      {
+        "question": "What silver proof of Nur Jahan’s authority did mints in Patna strike?",
+        "options": [
+          "Silver rupees bearing her name",
+          "Silver swords for archers",
+          "Silver bells for elephants",
+          "Silver cups for envoys"
+        ],
+        "correctIndex": 0,
+        "feedback": "Stamping her name onto imperial silver rupees proved her open co-sovereignty."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why did Jahangir record Nur Jahan’s 1617 Malwa hunt so proudly in his memoir?",
+      "answer": "She killed four tigers with six steady shots from a swaying elephant howdah without missing once."
+    },
+    "studio_audio": "/audio/reading/early_modern_empires/r1.mp3",
+    "studio_voice_label": "Studio Male Historian · True Story",
+    "audio_file": "/audio/reading/early_modern_empires/r1.mp3"
+  },
+  {
+    "lesson_index": 2,
+    "lesson_id": "l3_ming_qing_china_silver",
+    "lesson_label": "Enquiry 3",
+    "short_tab_title": "3. The 1414 Giraffe",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Nanjing (Autumn 1414)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "The Tallest Passenger on the Ocean: Malindi’s Giraffe in Nanjing",
+    "author": "HistoryStep · Grounded in Shen Du’s 1414 Scroll & Ming Court Records",
+    "provenance_note": "Original true narrative grounded in Ming Veritable Records and court scholar Shen Du’s 1414 poem on the giraffe scroll.",
+    "author_context": "During Admiral Zheng He’s fourth Indian Ocean expedition, envoys from Bengal and Malindi in East Africa brought an extraordinary creature across thousands of ocean miles to Ming China.",
+    "cover_image": "/images/early_modern_empires/eme_l3_zheng_he_giraffe.jpg",
+    "cover_caption": "Ming dynasty silk painting of the giraffe and attendant presented to the Yongle Emperor (Public Domain).",
+    "vocabVault": [
+      {
+        "term": "Qilin",
+        "pronunciation": "chee-LIN",
+        "def": "A mythical gentle beast in Chinese lore said to appear only under a wise ruler."
+      },
+      {
+        "term": "Junk",
+        "pronunciation": "JUNGK",
+        "def": "A sturdy Chinese ocean vessel built with watertight compartments and ribbed sails."
+      },
+      {
+        "term": "Envoy",
+        "pronunciation": "EN-voy",
+        "def": "An official diplomat sent by one ruler to greet another kingdom."
+      },
+      {
+        "term": "Scroll",
+        "pronunciation": "SKROHL",
+        "def": "A long painted silk roll unrolled carefully for viewing at court."
+      }
+    ],
+    "extract": "Crowds packed the wide stone gates of Nanjing in autumn 1414, craning their necks toward the busy river harbour. Down the avenue stepped a gentle creature taller than two horses stacked together. Its long brown-spotted neck swayed peacefully beside a bearded attendant holding a simple woven cloth halter.\n\nNo one in Ming China had ever seen a live giraffe before. Gifted first to Bengal from Malindi in East Africa, this giraffe arrived with Bengal’s envoys in 1414. One year later, Malindi’s own diplomats sailed to China with a second giraffe. Both survived months aboard sturdy wooden Ming ships fed on leaves and grain.\n\nWhen the creature bowed its long head inside the imperial palace courtyard, delighted ministers gasped in amazement. In Somali, the animal’s name sounded remarkably close to “qilin,” the mythical gentle beast that Chinese legends claimed appeared only during the reign of a truly wise emperor. Court painter Shen Du swiftly captured its spotted coat on golden silk.\n\nThe Yongle Emperor tried to look modest, yet he knew the gift carried immense diplomatic power. One peaceful animal walking through Nanjing proved China’s treasure fleets had knitted Bengal and East African ports straight into Beijing’s world—decades before any European ship rounded Africa’s tip.",
+    "parent_discussion": [
+      {
+        "question": "How did the giraffe survive a sea journey of thousands of miles to Nanjing?",
+        "answer": "Crew aboard a sturdy Ming treasure junk cared for it over months with fresh leaves and grain."
+      },
+      {
+        "question": "Why did Ming ministers excitedly compare the giraffe to a mythical qilin?",
+        "answer": "Its African name sounded like qilin, and legends said a qilin appeared only under a wise ruler."
+      },
+      {
+        "question": "What does this 1414 event show about links between East Africa and China before Europe entered the Indian Ocean?",
+        "answer": "It proves African and Asian kingdoms already traded and exchanged diplomats peacefully across the sea."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "From which East African coast did the 1414 giraffe originate before reaching China?",
+        "options": [
+          "Malindi on the Swahili Coast",
+          "Algiers in North Africa",
+          "Cairo beside the Nile",
+          "Cape Town in the south"
+        ],
+        "correctIndex": 0,
+        "feedback": "Malindi’s traders connected East Africa to Bengal and Zheng He’s Ming voyages."
+      },
+      {
+        "question": "Who painted the famous 1414 court scroll celebrating the giraffe?",
+        "options": [
+          "Shen Du",
+          "Ma Huan",
+          "Liu Daxia",
+          "Kangxi"
+        ],
+        "correctIndex": 0,
+        "feedback": "Ming court scholar Shen Du painted the scroll and wrote a celebratory poem above it."
+      },
+      {
+        "question": "What mythical creature did Ming courtiers believe the giraffe resembled?",
+        "options": [
+          "A gentle qilin",
+          "A sea dragon",
+          "A golden phoenix",
+          "A mountain tiger"
+        ],
+        "correctIndex": 0,
+        "feedback": "Its Somali name sounded close to qilin, a lucky sign of wise rule."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why did the arrival of Malindi’s giraffe in 1414 delight the Ming Yongle Emperor?",
+      "answer": "Ministers linked it to the lucky mythical qilin, showcasing China’s peaceful reach to East Africa."
+    },
+    "studio_audio": "/audio/reading/early_modern_empires/r2.mp3",
+    "studio_voice_label": "Studio Female Historian · True Story",
+    "audio_file": "/audio/reading/early_modern_empires/r2.mp3"
+  },
+  {
+    "lesson_index": 3,
+    "lesson_id": "l4_renaissance_print_science",
+    "lesson_label": "Enquiry 4",
+    "short_tab_title": "4. Four Tiny Moons",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "adapted_primary",
+    "source_type": "intimate_eyewitness",
+    "source_type_label": "Scientific Logbook · Padua (January 1610)",
+    "is_primary": true,
+    "is_adapted": true,
+    "book_title": "Four Tiny Stars Beside Jupiter: Galileo’s Winter Notebook",
+    "author": "Galileo Galilei · Adapted From Sidereus Nuncius (1610)",
+    "provenance_note": "Adapted directly from Galileo Galilei’s public-domain Latin treatise Sidereus Nuncius (Venice, March 1610).",
+    "author_context": "Standing in his freezing Padua garden in January 1610, Galileo pointed a hand-ground glass telescope at Jupiter and noticed three tiny points of light lined up like beads.",
+    "cover_image": "/images/early_modern_empires/eme_l4_galileo_moon.png",
+    "cover_caption": "Galileo’s printed engravings of the Moon’s shadowed craters from Sidereus Nuncius (1610, Public Domain).",
+    "vocabVault": [
+      {
+        "term": "Spyglass",
+        "pronunciation": "SPY-glahs",
+        "def": "An early name for a brass-and-glass telescope tube."
+      },
+      {
+        "term": "Crater",
+        "pronunciation": "KRAY-tuh",
+        "def": "A bowl-shaped hollow casting dark shadows across the Moon’s face."
+      },
+      {
+        "term": "Orbit",
+        "pronunciation": "OR-bit",
+        "def": "The curved path one heavenly body travels around another."
+      },
+      {
+        "term": "Venice",
+        "pronunciation": "VEN-iss",
+        "def": "The bustling Italian port whose print shops rushed Galileo’s book out."
+      }
+    ],
+    "extract": "On the seventh day of January in 1610, at the first hour of night, I turned my new spyglass toward the bright planet Jupiter. Having ground sharper lenses than before, I noticed something no human eye had ever recorded. Three tiny, brilliant stars sat right beside Jupiter in a straight line—two to the east and one to the west.\n\nAt first I supposed them to be ordinary fixed stars. Yet the very next night, led by I know not what curiosity, I looked again. My breath caught in the frosty air. All three little stars now stood to the west of Jupiter! Fixed stars could never jump across the sky overnight.\n\nCloudy winter fog blocked my view on the ninth of January, leaving me pacing anxiously indoors. On the tenth, the sky cleared and two tiny moons shone east of Jupiter. By the eleventh one glowed twice as bright, and on the thirteenth a fourth tiny companion appeared.\n\nNo doubt remained. Four small worlds were circling Jupiter just as our Moon circles Earth. That proved ancient books were wrong to claim everything in heaven moved around Earth alone. I rushed my ink sketches straight to a Venice printer so every reader in Europe could see with their own eyes.",
+    "parent_discussion": [
+      {
+        "question": "What sudden change on 8 January 1610 proved those three bright dots were NOT ordinary fixed stars?",
+        "answer": "All three dots had shifted to the opposite side of Jupiter overnight."
+      },
+      {
+        "question": "Why was Galileo frustrated by the cloudy winter night of 9 January in Padua?",
+        "answer": "He desperately needed clear skies to test his discovery through nightly observations."
+      },
+      {
+        "question": "Why did rushing his sketches to a Venice printer make Galileo’s discovery impossible to hide?",
+        "answer": "Hundreds of printed copies let scholars across Europe check the night sky for themselves."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "How many tiny orbiting moons did Galileo eventually spot circling Jupiter?",
+        "options": [
+          "Two moons",
+          "Four moons",
+          "Six moons",
+          "Nine moons"
+        ],
+        "correctIndex": 1,
+        "feedback": "By 13 January 1610, Galileo tracked all four moons orbiting Jupiter."
+      },
+      {
+        "question": "Why did Jupiter’s moons shake ancient astronomy so badly?",
+        "options": [
+          "Proved not all bodies orbited Earth",
+          "Proved the Sun was made of ice",
+          "Showed Jupiter was flat stone",
+          "Hid the Moon behind clouds"
+        ],
+        "correctIndex": 0,
+        "feedback": "Seeing moons circle Jupiter disproved the old claim that Earth was the sole centre of motion."
+      },
+      {
+        "question": "Where did Galileo rush his drawings to be printed in March 1610?",
+        "options": [
+          "Venice",
+          "London",
+          "Mainz",
+          "Cairo"
+        ],
+        "correctIndex": 0,
+        "feedback": "Venetian printers published Sidereus Nuncius and sold out five hundred copies in days."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "What observation in January 1610 proved to Galileo that not everything in the sky orbited Earth?",
+      "answer": "He tracked four tiny moons moving nightly in orbit around the planet Jupiter."
+    },
+    "studio_audio": "/audio/reading/early_modern_empires/r3.mp3",
+    "studio_voice_label": "Studio Male Historian · Scientific Journal",
+    "audio_file": "/audio/reading/early_modern_empires/r3.mp3"
+  },
+  {
+    "lesson_index": 4,
+    "lesson_id": "l5_aztec_inca_spanish_conquest",
+    "lesson_label": "Enquiry 5",
+    "short_tab_title": "5. Guaman Poma’s Letter",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Lima to Europe (1615)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "Twelve Hundred Pages of Ink: Felipe Guaman Poma’s Letter to a King",
+    "author": "HistoryStep · Grounded in El primer nueva corónica (c. 1615)",
+    "provenance_note": "Original true narrative grounded in Felipe Guaman Poma de Ayala’s surviving 1615 illustrated manuscript at the Royal Danish Library.",
+    "author_context": "In February 1615, an elderly Andean nobleman walked into colonial Lima carrying a heavy leather bundle packed with nearly four hundred pen drawings meant for King Philip III of Spain.",
+    "cover_image": "/images/early_modern_empires/eme_l5_guaman_poma_khipu.png",
+    "cover_caption": "Felipe Guaman Poma de Ayala’s c. 1615 pen drawing of the Inca Chief Treasurer holding a knotted khipu cord (Public Domain).",
+    "vocabVault": [
+      {
+        "term": "Chronicle",
+        "pronunciation": "KRON-ih-kul",
+        "def": "A detailed written history recording events, rulers, and customs."
+      },
+      {
+        "term": "Quipucamayoc",
+        "pronunciation": "kee-poo-kah-MY-ok",
+        "def": "A trained Inca accountant who kept exact records on knotted khipu cords."
+      },
+      {
+        "term": "Mita",
+        "pronunciation": "MEE-tah",
+        "def": "Forced colonial labour sending Andean villagers down into Potosí’s silver tunnels."
+      },
+      {
+        "term": "Archive",
+        "pronunciation": "AR-kive",
+        "def": "A library or royal vault preserving historic manuscripts for centuries."
+      }
+    ],
+    "extract": "In February 1615, an eighty-year-old Andean nobleman named Felipe Guaman Poma de Ayala stepped along the dusty road into colonial Lima. Clutched safely against his coat lay a heavy wrapped bundle that had taken him nearly thirty years to finish. Inside sat almost twelve hundred handwritten pages and 398 bold black-ink drawings.\n\nGuaman Poma addressed his extraordinary book directly to King Philip III of Spain across the Atlantic Ocean. Page after page defended the dignity and skill of his ancestors. He drew the Inca royal treasurer holding a long knotted khipu cord beside a counting grid, proving Tawantinsuyu had run an orderly, well-fed empire long before Spanish ships arrived.\n\nThen his ink turned fiercely brave. In blunt Quechua and Spanish, Guaman Poma pictured greedy officials beating villagers and driving Andean families down into Potosí’s freezing mita silver tunnels. He urged the king to respect local Indigenous leaders and restore honest justice.\n\nNo record proves King Philip III ever read a single page. Somehow the precious bundle crossed the sea and lay forgotten inside the Royal Library of Denmark until a scholar rediscovered it in 1908. Three centuries late, Guaman Poma’s ink still speaks loudly for Andean memory.",
+    "parent_discussion": [
+      {
+        "question": "How long had Guaman Poma spent writing and drawing the bundle he carried to Lima in 1615?",
+        "answer": "Nearly thirty years, filling almost twelve hundred pages with 398 ink drawings."
+      },
+      {
+        "question": "Why did he draw an Inca accountant with a khipu cord before showing colonial abuses?",
+        "answer": "To prove Andean people had run an orderly, skilled empire deserving respect and fair self-government."
+      },
+      {
+        "question": "Why is the 1908 rediscovery of Guaman Poma’s manuscript in Denmark so important for historians today?",
+        "answer": "It preserves a rare, direct Indigenous eyewitness protest that balances Spanish conquerors’ accounts."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "To which European monarch did Felipe Guaman Poma address his 1615 illustrated book?",
+        "options": [
+          "King Philip III of Spain",
+          "King James I of England",
+          "Sultan Suleiman I",
+          "Emperor Jahangir"
+        ],
+        "correctIndex": 0,
+        "feedback": "Guaman Poma addressed his 1,200-page protest directly to King Philip III of Spain."
+      },
+      {
+        "question": "How many bold black-ink drawings did Guaman Poma include inside his manuscript?",
+        "options": [
+          "398 drawings",
+          "12 drawings",
+          "50 drawings",
+          "1,000 drawings"
+        ],
+        "correctIndex": 0,
+        "feedback": "He paired his Quechua and Spanish text with 398 vivid pen-and-ink illustrations."
+      },
+      {
+        "question": "Where was Guaman Poma’s lost manuscript finally rediscovered in 1908?",
+        "options": [
+          "The Royal Library of Denmark",
+          "The Tower of London",
+          "Topkapi Palace in Istanbul",
+          "The Forbidden City in Beijing"
+        ],
+        "correctIndex": 0,
+        "feedback": "A German scholar found the forgotten manuscript inside the Royal Library in Copenhagen in 1908."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why did Felipe Guaman Poma include 398 drawings alongside his 1615 letter to King Philip III?",
+      "answer": "To prove Inca administrative skill with khipu cords and expose colonial mita abuses visually."
+    },
+    "studio_audio": "/audio/reading/early_modern_empires/r4.mp3",
+    "studio_voice_label": "Studio Female Historian · True Story",
+    "audio_file": "/audio/reading/early_modern_empires/r4.mp3"
+  },
+  {
+    "lesson_index": 5,
+    "lesson_id": "l6_early_modern_global_comparison",
+    "lesson_label": "Enquiry 6",
+    "short_tab_title": "6. Marvell’s Bermudas",
+    "literary_mode": "verbatim_literature",
+    "provenance_tier": "verbatim_literature",
+    "source_type": "verbatim_literature",
+    "source_type_label": "Classic 17th-Century Verse · Andrew Marvell (1681)",
+    "is_primary": true,
+    "is_adapted": false,
+    "book_title": "“Bermudas” (1681): Ocean Voyagers Imagine a Connected Globe",
+    "author": "Andrew Marvell (1621–1678 · Published 1681 · Public Domain)",
+    "provenance_note": "Verbatim public-domain English verse from Andrew Marvell’s Miscellaneous Poems (London, 1681), linking Atlantic islands to Ormus, Lebanon, and the Mexique Bay.",
+    "author_context": "Written in the 1650s and printed in 1681, English poet Andrew Marvell imagined Atlantic sailors singing as they rowed toward Bermuda—comparing Caribbean fruit to treasures from Persian Ormus and Ottoman Lebanon.",
+    "cover_image": "/images/early_modern_empires/eme_l6_ortelius_titlepage.jpg",
+    "cover_caption": "Abraham Ortelius’s world atlas title page (1606 London edition), reflecting how 17th-century Europeans imagined the four continents (Public Domain).",
+    "vocabVault": [
+      {
+        "term": "Ormus",
+        "pronunciation": "OR-mus",
+        "def": "Hormuz, the wealthy Persian Gulf island port famous for Asian jewels and pearls."
+      },
+      {
+        "term": "Ambergris",
+        "pronunciation": "AM-ber-grees",
+        "def": "A rare fragrant substance washed onto ocean shores and prized for perfume."
+      },
+      {
+        "term": "Mexique Bay",
+        "pronunciation": "MEK-sik BAY",
+        "def": "Seventeenth-century English name for the Gulf of Mexico near New Spain."
+      },
+      {
+        "term": "Pomegranates",
+        "pronunciation": "POM-ih-gran-its",
+        "def": "Ruby-seeded fruits Marvell compared to Asian jewels from Ormus."
+      }
+    ],
+    "extract": "<div class=\"reading-stanza\">Where the remote Bermudas ride<br>In th’ Oceans bosome unespy’d,<br>From a small Boat, that row’d along,<br>The listning Winds receiv’d this Song.<br>What should we do but sing his Praise<br>That led us through the watry Maze,<br>Unto an Isle so long unknown,<br>And yet far kinder than our own?</div>\n\n<div class=\"reading-stanza\">Where he the huge Sea-Monsters wracks,<br>That lift the Deep upon their Backs.<br>He lands us on a grassy Stage;<br>Safe from the Storms, and Prelat’s rage.<br>He gave us this eternal Spring,<br>Which here enamells every thing;<br>And sends the Fowl’s to us in care,<br>On daily Visits through the Air.</div>\n\n<div class=\"reading-stanza\">He hangs in shades the Orange bright,<br>Like golden Lamps in a green Night.<br>And does in the Pomgranates close,<br>Jewels more rich than Ormus show’s.<br>He makes the Figs our mouths to meet;<br>And throws the Melons at our feet.<br>But Apples plants of such a price,<br>No Tree could ever bear them twice.</div>\n\n<div class=\"reading-stanza\">With Cedars, chosen by his hand,<br>From Lebanon, he stores the Land.<br>And makes the hollow Seas, that roar,<br>Proclaime the Ambergris on shoar.<br>He cast (of which we rather boast)<br>The Gospels Pearl upon our Coast.<br>And in these Rocks for us did frame<br>A Temple, where to sound his Name.</div>\n\n<div class=\"reading-stanza\">Oh let our Voice his Praise exalt,<br>Till it arrive at Heavens Vault:<br>Which thence (perhaps) rebounding, may<br>Eccho beyond the Mexique Bay.<br>Thus sung they, in the English boat,<br>An holy and a chearful Note,<br>And all the way, to guide their Chime,<br>With falling Oars they kept the time.</div>",
+    "parent_discussion": [
+      {
+        "question": "Which real global places outside England does Marvell name inside this poem?",
+        "answer": "Bermudas in the Atlantic, Ormus in the Persian Gulf, Lebanon in the Ottoman Middle East, and the Mexique Bay."
+      },
+      {
+        "question": "Why did an English poet in the 1650s compare island fruit to jewels from Ormus and cedars from Lebanon?",
+        "answer": "Even when writing about the Atlantic, seventeenth-century Europeans still measured luxury and wealth against Asian and Middle Eastern ports."
+      },
+      {
+        "question": "How does Marvell’s poem reflect both European sea ambition and an interconnected early modern world?",
+        "answer": "It celebrates English boats crossing oceans while showing global minds linked Persian Gulf trade, Ottoman lands, and the Americas together."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "To what bright objects does Marvell compare oranges hanging in the green shade?",
+        "options": [
+          "Golden lamps in a green night",
+          "Silver pieces of eight",
+          "White marble palace domes",
+          "Bright stars beside Jupiter"
+        ],
+        "correctIndex": 0,
+        "feedback": "Marvell calls the bright oranges “golden Lamps in a green Night.”"
+      },
+      {
+        "question": "Which rich Asian trade port does Marvell compare the pomegranate’s jewels against?",
+        "options": [
+          "Ormus (Hormuz)",
+          "Calicut",
+          "Guangzhou",
+          "Manila"
+        ],
+        "correctIndex": 0,
+        "feedback": "He writes of “Jewels more rich than Ormus show’s,” referencing the famous Persian Gulf port."
+      },
+      {
+        "question": "How did the sailors in the English boat keep rhythm as they sang?",
+        "options": [
+          "With falling oars",
+          "With bronze cannons",
+          "With brass drums",
+          "With church bells"
+        ],
+        "correctIndex": 0,
+        "feedback": "The closing line reads: “With falling Oars they kept the time.”"
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why does Andrew Marvell’s 1681 poem “Bermudas” mention Ormus and Lebanon alongside the Mexique Bay?",
+      "answer": "Even Atlantic voyagers measured luxury against rich Asian and Ottoman trade centres in a connected globe."
+    },
+    "studio_audio": "/audio/reading/early_modern_empires/r5.mp3",
+    "studio_voice_label": "Studio Male Historian · Classic Verse",
+    "audio_file": "/audio/reading/early_modern_empires/r5.mp3"
+  }
+]

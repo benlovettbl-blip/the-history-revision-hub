@@ -17,6 +17,7 @@ const CORE_V2_UNITS = [
   'age_of_revolutions',
   'australia',
   'cold_war',
+  'early_modern_empires',
   'first_british_empire',
   'great_war',
   'great_war_part2',

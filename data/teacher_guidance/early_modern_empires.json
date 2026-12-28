@@ -1,0 +1,164 @@
+{
+  "unit_id": "early_modern_empires",
+  "title": "Gunpowder & Oceanic Empires (c. 1450–1750)",
+  "year_group": "Year 8",
+  "overview": "Evergreen KS3 v3 Year 8 global depth unit plugging the 1450–1750 chronological gap between Medieval World Connected (c. 900–1500) and First British Empire (1600–1838). Rotates across all 6 distinct second-order disciplinary concepts (1 per enquiry) with strict 3-Way Alignment, foregrounds non-European, Indigenous, and female voices (>70% of Layer 3 sources), and grounds Mughal India at its peak strictly before East India Company military conquest.",
+  "safeguarding_and_impartiality": [
+    "Ottoman Devshirme (Lesson 1): Present honestly as a forced child levy separating Balkan Christian families alongside its unusual path to high state office—never romanticise coercion.",
+    "Mughal India Before British Rule (Lesson 2): Honour agency-before-conquest scholarship by establishing Akbar’s Sulh-i-kul, Nur Jahan’s co-sovereignty, and Bengal/Gujarat’s quarter share of global output strictly before students encounter EIC conquest in First British Empire.",
+    "Aztec & Inca Worlds, Smallpox & Potosí Mita (Lesson 5): Maintain solemn factual dignity on epidemic mortality and forced underground mining; foreground Indigenous authorship (Lienzo de Tlaxcala, Florentine Codex, khipu, Guaman Poma) and dismantle the Eurocentric “handful of Spaniards” myth.",
+    "Historiographical Balance (Lesson 6): Contrast the Traditional Eurocentric View neutrally against Kenneth Pomeranz and Sanjay Subrahmanyam so pupils evaluate selected evidence rather than memorising slogans."
+  ],
+  "lessons": [
+    {
+      "lesson_number": 1,
+      "id": "l1_ottoman_empire_suleiman",
+      "title": "Enquiry 1: The Ottoman Empire & Suleiman the Magnificent (1453–1566)",
+      "enquiry": "Why did Ottoman rule expand across three continents and endure for centuries?",
+      "primer": "Launches Year 8 Gunpowder & Oceanic Empires by shattering the stereotype of the Ottoman Empire as merely a military foe of Europe. Highlights three-continent geography, gunpowder engineering, the millet system, Hurrem Sultan’s agency, and Suleiman’s Kanun law.",
+      "objectives": [
+        {
+          "objective": "Explain how bronze artillery and naval power expanded Ottoman rule across three continents after 1453.",
+          "primer": "Use Blocks [1.1] and [1.3] with Sources A and D.",
+          "question": "Why did cannons and Janissary muskets defeat older castles and feudal knights?"
+        },
+        {
+          "objective": "Analyse how the devshirme, millet system, and 1492 refugee welcome held diverse provinces together.",
+          "primer": "Pair Block [1.2] with Source C and the L1 GIS map.",
+          "question": "Why did taxing religious diversity work better for Istanbul than forcing one faith?"
+        },
+        {
+          "objective": "Evaluate the roles of Suleiman’s Kanun law, Hurrem Sultan, and merit-based promotion in lasting Ottoman stability.",
+          "primer": "Use Blocks [1.4]–[1.5] alongside Source E.",
+          "question": "Which mattered more for long-term stability: military power or legal and administrative skill?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 1A covers Do Now baseline retrieval, reading Blocks [1.1]–[1.5] with the in-lesson GIS map, and Sources A–C. Lesson 1B covers Sources D–E, the Causal Web Thinking Lab on the workbook right page, and Partner Talk + 2-paragraph causation write-up."
+    },
+    {
+      "lesson_number": 2,
+      "id": "l2_mughal_india_akbar_nur_jahan",
+      "title": "Enquiry 2: Mughal India: Babur, Akbar & Nur Jahan (1526–1658)",
+      "enquiry": "What made Mughal India one of the wealthiest and most significant empires of the early modern world?",
+      "primer": "Establishes Mughal India at its cultural, political, and economic zenith (1526–1658) strictly BEFORE students encounter East India Company conquest in First British Empire Lesson 1. Highlights Babur, Akbar’s Sulh-i-kul, Raja Todar Mal, Nur Jahan’s sovereignty, and Bengal/Gujarat’s ~25% share of global output.",
+      "objectives": [
+        {
+          "objective": "Explain how Babur’s gunpowder tactics and Akbar’s inclusive Sulh-i-kul policies built a stable Indian empire.",
+          "primer": "Use Blocks [2.1]–[2.2] with Sources A, B, and C.",
+          "question": "Why was Akbar’s abolition of jizya in 1564 just as vital as Babur’s cannons in 1526?"
+        },
+        {
+          "objective": "Evaluate the significance of Empress Nur Jahan’s open co-rule using numismatic and narrative evidence.",
+          "primer": "Pair Block [2.4] with Source D (silver rupee coin).",
+          "question": "What does Nur Jahan’s Patna coin reveal about gender and sovereignty at the Mughal court?"
+        },
+        {
+          "objective": "Weigh Mughal India’s global economic and architectural significance by 1658.",
+          "primer": "Use Blocks [2.3] and [2.5] with Source E and the Page 5 Geo-Significance Lab.",
+          "question": "Why did foreign merchants have to bring silver to buy Indian goods?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 2A covers Do Now from L1, reading Blocks [2.1]–[2.5] with the in-lesson GIS map, and Sources A–C. Lesson 2B covers Sources D–E, the blank-map Geo-Significance Lab on the workbook right page, and Partner Talk + 2-paragraph significance write-up."
+    },
+    {
+      "lesson_number": 3,
+      "id": "l3_ming_qing_china_silver",
+      "title": "Enquiry 3: Ming & Qing China: Zheng He, Forbidden City & Silver (1405–1750)",
+      "enquiry": "How far did China shift from outward sea voyages to a closed land empire between 1405 and 1750?",
+      "primer": "Challenges the cliché that China “closed its doors” after Zheng He. Tracks nuanced Change & Continuity (1405–1750): state naval voyages ended in 1433 for logical fiscal/border reasons, yet Ming Single Whip silver taxes, Jingdezhen porcelain, and Qing Inner Asian expansion kept China a global superpower.",
+      "objectives": [
+        {
+          "objective": "Explain why Ming China launched Zheng He’s voyages in 1405 and why officials ended them after 1433.",
+          "primer": "Pair Blocks [3.1]–[3.2] with Sources A, B, and C.",
+          "question": "Why did Beijing value the Great Wall over Indian Ocean prestige?"
+        },
+        {
+          "objective": "Trace how silver, porcelain, and tea kept China central to world trade across the Ming–Qing transition.",
+          "primer": "Use Blocks [3.3]–[3.4] with Sources D and E and the L3 GIS map.",
+          "question": "Why did Peruvian silver end up in Ming tax offices?"
+        },
+        {
+          "objective": "Plot shifting levels of outward global engagement on the Living Graph from 1405 to 1750.",
+          "primer": "Complete the Page 7 Living Graph and 2-paragraph Change & Continuity write-up.",
+          "question": "Was China “isolated” in 1750, or simply trading on its own terms?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 3A covers Do Now from L1–L2, reading Blocks [3.1]–[3.5] with the in-lesson GIS map, and Sources A–C. Lesson 3B covers Sources D–E, the Living Graph Thinking Lab on the workbook right page, and Partner Talk + 2-paragraph change-and-continuity write-up."
+    },
+    {
+      "lesson_number": 4,
+      "id": "l4_renaissance_print_science",
+      "title": "Enquiry 4: Printing Press, Renaissance & Scientific Revolution (1450–1705)",
+      "enquiry": "What were the most far-reaching consequences of the printing press and shared global scholarship for European knowledge?",
+      "primer": "Connects directly back to Year 7 Medieval World Connected (Baghdad/Córdoba) so pupils understand the European Renaissance and Scientific Revolution as a connected global milestone powered by movable type rather than an isolated miracle. Includes Maria Sibylla Merian alongside Gutenberg, Ibn al-Haytham, Copernicus, Galileo, and Newton.",
+      "objectives": [
+        {
+          "objective": "Explain how Gutenberg’s press and Greek/Islamic texts sparked a rapid explosion of printed learning.",
+          "primer": "Use Blocks [4.1]–[4.2] with Source A and the L4 GIS map.",
+          "question": "Why was cheap rag paper from the Islamic world just as necessary as Gutenberg’s metal letters?"
+        },
+        {
+          "objective": "Trace the immediate consequences of exact printed diagrams for Vesalius, Copernicus, and Galileo.",
+          "primer": "Pair Blocks [4.3]–[4.4] with Sources B and C.",
+          "question": "Why could neither kings nor the Inquisition stop printed scientific ideas from spreading?"
+        },
+        {
+          "objective": "Evaluate the long-term impact of the Royal Society, Newton’s Principia, and Merian’s empirical fieldwork.",
+          "primer": "Use Block [4.5] with Sources D and E and the Consequence Shockwave Lab.",
+          "question": "How did “Take nobody’s word for it” change the way people proved truth?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 4A covers Do Now from L1–L3, reading Blocks [4.1]–[4.5] with the in-lesson GIS map, and Sources A–C. Lesson 4B covers Sources D–E, the Consequence Shockwave Audit on the workbook right page, and Partner Talk + 2-paragraph consequence write-up."
+    },
+    {
+      "lesson_number": 5,
+      "id": "l5_aztec_inca_spanish_conquest",
+      "title": "Enquiry 5: Aztec & Inca Worlds and Spanish Conquest (1492–1615)",
+      "enquiry": "What can Indigenous codices, khipu cords, and Spanish letters reveal about why Aztec and Inca empires fell and what survived?",
+      "primer": "100% original Year 8 Evidential Enquiry (zero copy-paste from GCSE Spain & the New World). Pairs Matthew Restall and Camilla Townsend scholarship with Indigenous primary sources (Lienzo de Tlaxcala, Florentine Codex, khipu, Guaman Poma) to dismantle the “handful of Spaniards” myth and link Potosí silver straight into global trade.",
+      "objectives": [
+        {
+          "objective": "Use eyewitness and archaeological evidence to evaluate the sophistication of Tenochtitlán and Cusco before conquest.",
+          "primer": "Use Block [5.1] with Source A and Sacsayhuamán.",
+          "question": "What made Mexica chinampas and Inca stonework so remarkable?"
+        },
+        {
+          "objective": "Analyse what Indigenous codices reveal about Malintzin, Tlaxcalan allies, and smallpox compared with Spanish accounts.",
+          "primer": "Run the Page 11 Centrepiece Source Halo on Source B paired with Source C.",
+          "question": "Why is the Lienzo de Tlaxcala a vital counterweight to Spanish conquerors’ letters?"
+        },
+        {
+          "objective": "Evaluate Indigenous survival alongside the human cost of Potosí’s mita mines and the Columbian Exchange.",
+          "primer": "Pair Blocks [5.4]–[5.5] with Sources D and E.",
+          "question": "How did Andean khipu cords and Guaman Poma preserve Indigenous identity after conquest?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 5A covers Do Now from L1–L4, reading Blocks [5.1]–[5.5] with the in-lesson GIS map, and Sources A and C. Lesson 5B runs the Source B Centrepiece Source Halo on the workbook right page, Sources D–E, and Partner Talk + 2-paragraph evidential write-up."
+    },
+    {
+      "lesson_number": 6,
+      "id": "l6_early_modern_global_comparison",
+      "title": "Enquiry 6: Ruling Diverse Worlds: Why Europe Was Not Yet Number One (1450–1750)",
+      "enquiry": "Why do modern historians reject the traditional view that Europe already dominated world wealth and power by 1700?",
+      "primer": "Capstone Year 8 Historical Interpretations & Global Comparison enquiry. Pairs Ortelius’s 1570/1606 Eurocentric title page with Kenneth Pomeranz’s Great Divergence and Sanjay Subrahmanyam’s Connected Histories, leaving pupils crystal clear on WHY Asian empires still produced >50% of world output in 1700 before studying First British Empire.",
+      "objectives": [
+        {
+          "objective": "Compare how Ottoman, Mughal, Qing, and Spanish empires balanced coercion and negotiation to rule diverse peoples.",
+          "primer": "Use Block [6.1] and the Global Era Atlas.",
+          "question": "What did millet rule, Sulh-i-kul, and Qing civil exams have in common?"
+        },
+        {
+          "objective": "Explain why global silver flows prove Asia remained the world’s manufacturing centre in 1700.",
+          "primer": "Pair Block [6.2] with Source A (piece of eight).",
+          "question": "Why did Europe control ocean shipping yet still have to pay Asia in silver?"
+        },
+        {
+          "objective": "Contrast the Traditional Eurocentric View with Pomeranz and Subrahmanyam to reach a supported historical verdict.",
+          "primer": "Run the Page 13 Historian Audit on Sources B–E and write the 2-paragraph Interpretations response.",
+          "question": "Why did reading history backwards from 1850 distort older accounts of 1700?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 6A covers Do Now from L1–L5, reading Blocks [6.1]–[6.5] with the Global Era Atlas, and Sources A–B. Lesson 6B covers Sources C–E, the Historian Audit Thinking Lab on the workbook right page, and Partner Talk + 2-paragraph interpretations write-up."
+    }
+  ]
+}

@@ -1,0 +1,1038 @@
+{
+  "unit_id": "early_modern_empires",
+  "plain_english_verified": true,
+  "lessons": {
+    "l1_ottoman_empire_suleiman": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "In 1453, Mehmed II dragged bronze cannons against Constantinople and hauled ships overland past the chain."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Ottoman troops broke through on 29 May 1453, turning Hagia Sophia into a grand mosque."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Making the city, known in Turkish as Istanbul, his seat gave sultans Europe’s Asian trade bridge."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Capturing Istanbul handed Ottoman rulers a rich crossroads across continents."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Capturing Constantinople mattered in 1453 because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "e9291166a7",
+        "prose_fp": "617ec8fe",
+        "question_hash": "f46cc194a1"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Through the forced devshirme levy, agents trained Balkan Christian boys as Janissaries or palace clerks."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Under the millet system, Orthodox, Armenian, and Jewish groups kept local churches and family courts."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Sultan Bayezid II welcomed expelled Spanish Jews into Salonika and Istanbul after 1492."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Strict army loyalty sat alongside flexible religious self-rule for millets."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "The devshirme and millet system balanced power by..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "1fd241c97c",
+        "prose_fp": "60560f1b",
+        "question_hash": "98e607effc"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Suleiman I defeated Hungary at Mohács in 1526 and took Baghdad in 1534 while Barbarossa ruled seas."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Heavy autumn rains halted his siege outside Vienna in 1529, marking the western limit."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "His own people named him Lawgiver because his written Kanun codes curbed unfair taxes and judges."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Military reach across three continents was matched by clear written Kanun justice."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Suleiman earned the title Lawgiver because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "40448b91da",
+        "prose_fp": "b3208491",
+        "question_hash": "8e0180be07"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Rising from enslaved rank, Hurrem Sultan became Suleiman’s legal wife and close palace adviser."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "While Suleiman campaigned abroad, she sent letters tracking court rivals and Istanbul plague news."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "She built free soup kitchens and hospitals and wrote straight to King Sigismund of Poland."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Hurrem Sultan proved palace diplomacy and charity shaped imperial power."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Hurrem Sultan influenced Ottoman politics by..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "d8e2d96d9e",
+        "prose_fp": "2a214812",
+        "question_hash": "893799e98f"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "In 1555, envoy Ogier de Busbecq marvelled that Ottoman officials rose through skill rather than birth."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Builder Mimar Sinan raised the Süleymaniye Mosque beside free colleges, kitchens, and care wards."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Gunpowder, sea trade, Kanun law, and millet rule kept Ottoman power standing for four centuries."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Skill, law, and toleration held three continents together far longer than force alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Ottoman rule endured for centuries because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "8c38e0a648",
+        "prose_fp": "6655bfe6",
+        "question_hash": "80ea12f869"
+      }
+    ],
+    "l2_mughal_india_akbar_nur_jahan": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "In April 1526, Babur marched from Kabul to Panipat against Ibrahim Lodi’s army and war elephants."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Babur tied seven hundred carts together to shelter matchlock gunners and Ottoman-style bronze cannons."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Loud blasts panicked Lodi’s elephants and founded the Mughal Empire across north India."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Gunpowder tactics adapted from the Ottomans won Panipat against far larger numbers."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Babur won the Battle of Panipat in 1526 because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "220ad79def",
+        "prose_fp": "b1736550",
+        "question_hash": "34cddffde4"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Akbar took power at thirteen in 1556, promoted Hindu mansabdars, and ended the jizya tax in 1564."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "At Fatehpur Sikri, his Ibadat Khana hall hosted multi-faith debates under Sulh-i-kul."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Finance chief Raja Todar Mal measured farm fields so cash taxes stayed fair and steady."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Inclusive Sulh-i-kul rule and fair taxes united a diverse population."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Akbar and Todar Mal won multi-faith trust by..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "5d0ce4a71e",
+        "prose_fp": "bc4733d5",
+        "question_hash": "c59cecef38"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Over one hundred million Mughal subjects produced roughly a quarter of total world output."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Dhaka weavers spun fine cotton muslin while Gujarat’s port of Surat exported dyed cloth and silk."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Foreign buyers brought silver chests because Europe made little Mughal buyers wanted."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Skilled textile centres in Bengal and Gujarat powered unmatched Mughal wealth."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Mughal India produced a quarter of world output because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "2675ce72b3",
+        "prose_fp": "b747f425",
+        "question_hash": "78b3eec308"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "As Emperor Jahangir grew weak, Empress Nur Jahan stepped openly into imperial leadership."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "She signed royal farmans with her own seal and struck silver rupees naming her at Patna."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "When rebel chiefs captured Jahangir in 1626, Nur Jahan rode a war elephant out to free him."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Coins, sealed decrees, and battlefield courage proved Nur Jahan ruled as co-sovereign."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Nur Jahan proved her open royal authority by..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "0121d08d4b",
+        "prose_fp": "fcc03666",
+        "question_hash": "6ad960941e"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "After Mumtaz Mahal died in 1631, twenty thousand workers spent decades raising Agra’s marble Taj Mahal."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Although grand building stretched taxes, Mughal India stayed mighty when Aurangzeb took power in 1658."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "For over a century before British control, Mughal rulers set trade terms and led world wealth."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Mughal India stood at its economic and artistic peak long before British colonial rule."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Studying Mughal India before 1658 is vital because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "a38d158e91",
+        "prose_fp": "b984cc99",
+        "question_hash": "dd4e51d101"
+      }
+    ],
+    "l3_ming_qing_china_silver": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "From 1405 to 1433, Admiral Zheng He led seven Ming voyages from Nanjing to Calicut and Malindi."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Rather than seizing colonies, Zheng He traded Chinese silk and bowls for pepper and royal ties."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "In 1414 and 1415, Bengal and Malindi gifts brought live giraffes to China, proving wide sea reach."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Ming China commanded huge ocean fleets decades before European ships reached India."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Zheng He’s voyages stood out because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "c3f531a503",
+        "prose_fp": "cf864ef0",
+        "question_hash": "63c66dafb8"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Building Beijing’s Forbidden City and border costs halted Zheng He’s sea fleets after 1433."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Sixteen years later, Mongol horsemen captured a Ming emperor in 1449, sealing the inward shift."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Officials hid Zheng He’s ship logs around 1477 and poured silver into rebuilding the Great Wall."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Border threats and Beijing costs drove a shift from ocean fleets to northern defence."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Ming officials halted treasure fleets after 1433 because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "599d73df80",
+        "prose_fp": "8fa1464c",
+        "question_hash": "fc65dd6891"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "In the 1580s, the Single Whip Reform combined local dues into one tax paid in silver."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Lacking enough domestic mines, China drew silver from Japan and Spanish Peru through Manila."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Jingdezhen’s blue-and-white porcelain, silk, and tea kept China central to world trade."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Silver tax demand tied Ming workshops straight into Pacific and Asian trade routes."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "The Single Whip Reform connected China globally by..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "e85e4446fe",
+        "prose_fp": "a5cfa50a",
+        "question_hash": "e3caeca4f1"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Crop failures and revolts ended Ming rule in 1644, letting Manchu armies found the Qing Dynasty."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "The Kangxi Emperor won Han scholars over by keeping Confucian exams and welcoming Jesuit astronomy."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Under Kangxi and Qianlong, Qing armies expanded across Inner Asia, doubling China’s territory."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Manchu rulers blended military expansion with Chinese scholarly traditions."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "The Kangxi Emperor strengthened Qing rule by..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "398c249f34",
+        "prose_fp": "37f3be6f",
+        "question_hash": "3b7bcf76bf"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "By 1750, state fleets had ended and Qing officials regulated foreign ships through Guangzhou."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Beijing focused on Inner Asian borders and steady harvests for over two hundred million people."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Global demand for tea, silk, and porcelain still drew silver in on China’s own terms."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Naval policy changed sharply, yet global economic power remained continuous."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Calling Qing China isolated in 1750 is inaccurate because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "b970e894b9",
+        "prose_fp": "4ed41c2e",
+        "question_hash": "737d5545d9"
+      }
+    ],
+    "l4_renaissance_print_science": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Around 1450 in Mainz, Johannes Gutenberg paired oil ink, a screw press, and metal movable type."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Europe’s short alphabet made casting metal letters fast, building on earlier Chinese and Korean printing."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "By 1500, over two hundred towns had printed roughly twenty million affordable identical books."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Movable type slashed book costs and allowed exact copies to cross Europe."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Gutenberg’s press transformed European reading by..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "efac8d8079",
+        "prose_fp": "07a21413",
+        "question_hash": "dddc1a2269"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "After 1453, Greek texts reached Italy alongside Latin works saved in Baghdad, Cairo, and Córdoba."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "In 1572, Basel presses printed Ibn al-Haytham’s Book of Optics, guiding European glass makers."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Doctors read Ibn Sina and al-Khwarizmi’s maths, proving Europe stood on Greek and Muslim shoulders."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Printing multiplied Mediterranean and Islamic scholarship across Europe."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "European science owed a clear debt to Islamic scholarship because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "5ab5dee6e0",
+        "prose_fp": "4f1612a3",
+        "question_hash": "4e6083b6ec"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "In 1543, Andreas Vesalius printed drawings from real dissections that corrected ancient Roman medicine."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "That same year, Nicolaus Copernicus printed On the Revolutions, proposing a sun-centred heliocentric sky."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Hundreds of printed copies crossed borders at once, stopping any ruler from silencing debate."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Exact printed diagrams let thinkers check and overturn thousand-year-old errors."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "The year 1543 marked a turning point because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "b33addedb1",
+        "prose_fp": "a582381b",
+        "question_hash": "00f79eb564"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "In winter 1610, Galileo aimed a spyglass skyward, sketching Moon craters and four moons of Jupiter."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Fearing conflict with the Bible, the Roman Inquisition put him under lifelong house arrest in 1633."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Dutch print shops kept Galileo’s discoveries circulating freely across Europe."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Telescope proof collided with censorship, yet print networks preserved new science."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Galileo’s 1610 observations sparked conflict in 1633 because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "8b90669dd5",
+        "prose_fp": "cae7d292",
+        "question_hash": "af8e95f203"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "London’s Royal Society backed the empirical method and licensed Isaac Newton’s 1687 Principia on gravity."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Naturalist Maria Sibylla Merian sailed to Suriname in 1699 and painted live caterpillars and moths."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Shared books and direct tests replaced blind trust in old books with real observation."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Institutions, printed journals, and fieldwork locked in evidence-based science."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Newton, Merian, and the Royal Society changed science by..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "c430217334",
+        "prose_fp": "b6c34991",
+        "question_hash": "6944260675"
+      }
+    ],
+    "l5_aztec_inca_spanish_conquest": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "In 1519, Tenochtitlán held over two hundred thousand people fed by floating chinampas gardens."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Across the Andes, the Inca Empire of Tawantinsuyu linked ten million people around Cusco."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Inca builders fitted giant quake-proof rocks at Sacsayhuamán without mortar, horses, or wheels."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Aztec and Inca capitals rivalled or surpassed Europe’s largest cities before conquest."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Tenochtitlán and Cusco proved Indigenous skill because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "aa1ecd7f93",
+        "prose_fp": "ecd0bcc5",
+        "question_hash": "11c5300cba"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Native painted books disprove conquest by Spaniards alone: enslaved Nahua woman Malintzin guided diplomacy."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Tens of thousands of Tlaxcalan troops joined Cortés to overthrow harsh Aztec tribute demands."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "In autumn 1520, a fierce smallpox plague paralysed Tenochtitlán before its fall in August 1521."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Indigenous alliances, Malintzin’s diplomacy, and smallpox proved decisive."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Tenochtitlán fell in 1521 not to Spaniards alone, but because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "ebb9db2f36",
+        "prose_fp": "7f82c5ad",
+        "question_hash": "48e21bf1f3"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Smallpox reached the Andes around 1527, killing Huayna Capac and sparking civil war over the throne."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Pizarro seized Atahualpa at Cajamarca in 1532, took vast ransom, and still killed him in 1533."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Manco Inca besieged Cusco in 1536 and free Inca resistance survived in mountain woods until 1572."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Epidemic and civil war opened Peru, yet Inca resistance lasted for decades."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Pizarro seized Peru in 1532 through..., yet Incas resisted by..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "65006adfe5",
+        "prose_fp": "d556087b",
+        "question_hash": "1538278e5b"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Nahua elders painted the Florentine Codex in Nahuatl while Tlaxcalans painted the Lienzo de Tlaxcala."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Across the Andes, Inca clerks kept tying coloured khipu cords to record village tribute."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Around 1615, Felipe Guaman Poma drew a long protest book for Spain’s king defending Andean skill."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Indigenous books, knotted cords, and protest art preserved voices under colonial rule."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Indigenous voices survived conquest through..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "d8606e6899",
+        "prose_fp": "928b0f5a",
+        "question_hash": "d219d9ab8a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "After silver veins opened inside Potosí’s Cerro Rico in 1545, Spain forced harsh mita mining."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Thousands of Andean miners endured cave-ins and toxic fumes to dig silver for global trade."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Meanwhile, the Columbian Exchange spread American crops worldwide while Old World plagues struck the Americas."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Andean silver and American crops reshaped the entire globe at a steep human price."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Potosí silver and the Columbian Exchange reshaped the world by..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "fc6c1a56fd",
+        "prose_fp": "bb3b300c",
+        "question_hash": "a677004921"
+      }
+    ],
+    "l6_early_modern_global_comparison": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Asian land empires governed varied faiths through Ottoman millets, Mughal Sulh-i-kul, and Qing civil exams."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "By contrast, Spanish sea rule imposed missionary Catholicism and forced mita mine labour."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Even Madrid relied on Tlaxcalan allies and local lords, showing every empire mixed force with deals."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Ruling diversity required balancing military strength with local agreements."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Early modern empires governed diverse peoples differently because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "dbdaf57a00",
+        "prose_fp": "8164efa5",
+        "question_hash": "a09ff90257"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Potosí pieces of eight sailed on Manila galleons or crossed the Atlantic to European ports."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Silver rarely stayed in Europe because Asian buyers wanted almost no European wool or iron."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Traders shipped chests of silver to Surat, Dhaka, and Guangzhou for muslin, silk, tea, and porcelain."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Global silver flows prove Asia remained the world’s manufacturing powerhouse."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Spanish silver flowing straight into Asia proves that..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "1e7d07b5b8",
+        "prose_fp": "fc059b1f",
+        "question_hash": "a5669194fc"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "On his 1570 atlas title page, Abraham Ortelius placed crowned Europe above Asia, Africa, and America."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Older Eurocentric writers pointed to Atlantic ships, Gutenberg’s press, Galileo, and Newton."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Reading history backwards from 1850 led them to assume Europe had already passed Asia in 1700."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Eurocentric writers mistook Europe’s nineteenth-century dominance for early modern reality."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "The Traditional Eurocentric View argued Europe led because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "8c258727cc",
+        "prose_fp": "d2ba8036",
+        "question_hash": "71e84c67bb"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "In 2000, Kenneth Pomeranz showed Qing China and Mughal India made over half of world output in 1700."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Pomeranz argued Europe pulled ahead only after 1750 using cheap British coal and American land."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Sanjay Subrahmanyam’s Connected Histories showed Europe relied on Arabic optics, Asian paper, and Andean silver."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Comparative economic evidence overturns Eurocentrism for the year 1700."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Pomeranz and Subrahmanyam challenged older textbooks by showing..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "348313226b",
+        "prose_fp": "7fa5e44d",
+        "question_hash": "a54e2cb358"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "The Traditional View spots real European seeds yet mixes up 1850 power with 1700 facts."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "In 1700, Istanbul stayed resilient, Mughal looms led textiles, and Qing China set Asian trade terms."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Modern global history gives the stronger verdict: Europe was not yet number one in 1700."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "In 1700, Europe ran key sea routes while Asia still led global manufacturing."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "The Modern Global View gives a truer verdict for 1700 because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "675f0d0fa9",
+        "prose_fp": "350adf9a",
+        "question_hash": "5b41ed04e9"
+      }
+    ]
+  }
+}

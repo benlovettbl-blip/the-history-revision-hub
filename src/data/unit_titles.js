@@ -155,6 +155,11 @@ export const UNIT_TITLE_REGISTRY = {
     shortTitle: 'Medieval Lives & Wars',
     stage: 'ks3',
   },
+  early_modern_empires: {
+    title: 'Gunpowder & Oceanic Empires (c. 1450–1750)',
+    shortTitle: 'Early Modern Empires',
+    stage: 'ks3',
+  },
   first_british_empire: {
     title: 'The First British Empire: Slavery, Resistance & Abolition (1600–1838)',
     shortTitle: 'First British Empire & Abolition',

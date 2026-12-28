@@ -2668,6 +2668,56 @@ export const UNIT_RESOURCES_CATALOG = {
     ],
   },
 
+  early_modern_empires: {
+    unitTitle: 'Gunpowder & Oceanic Empires (c. 1450–1750)',
+    specSubtitle: 'Key Stage 3 • Year 8 Global Empires Depth Study (c. 1450–1750)',
+    stage: 'ks3',
+    eraAtlases: [
+      {
+        id: 'eme_map_overview',
+        tabBadge: 'Atlas',
+        label: 'Connected Early Modern Worlds (c. 1450–1750)',
+        desc: 'Ottoman, Mughal, Ming–Qing, European Print, and Aztec–Inca empires linked by silver and sea lanes.',
+        svgUrl: '/images/early_modern_empires/maps/eme_era_atlas_early_modern_empires_1450_1750.svg',
+      },
+      {
+        id: 'eme_map_l1',
+        tabBadge: 'E1',
+        label: 'The Ottoman Empire Across Three Continents (1453–1566)',
+        desc: 'Constantinople/Istanbul, Salonika, Belgrade, Vienna, Rhodes, Cairo, Baghdad, and Algiers.',
+        svgUrl: '/images/early_modern_empires/maps/eme_l1_ottoman_mediterranean_1453_1566.svg',
+      },
+      {
+        id: 'eme_map_l2',
+        tabBadge: 'E2',
+        label: 'Mughal India: Capitals, Ports & Textiles (1526–1658)',
+        desc: 'Kabul, Lahore, Panipat, Fatehpur Sikri, Agra, Surat, and Dhaka in Bengal.',
+        svgUrl: '/images/early_modern_empires/maps/eme_l2_mughal_india_1526_1658.svg',
+      },
+      {
+        id: 'eme_map_l3',
+        tabBadge: 'E3',
+        label: 'Ming & Qing China: Zheng He & Global Silver (1405–1750)',
+        desc: 'Beijing, Nanjing, Jingdezhen, Guangzhou, Manila, Melaka, Calicut, and Malindi.',
+        svgUrl: '/images/early_modern_empires/maps/eme_l3_ming_qing_maritime_silver_1405_1750.svg',
+      },
+      {
+        id: 'eme_map_l4',
+        tabBadge: 'E4',
+        label: 'Printing Presses & Scientific Networks (1450–1687)',
+        desc: 'Istanbul, Mainz, Venice & Padua, Florence, Rome, Frombork, Amsterdam, and London.',
+        svgUrl: '/images/early_modern_empires/maps/eme_l4_print_science_networks_1450_1687.svg',
+      },
+      {
+        id: 'eme_map_l5',
+        tabBadge: 'E5',
+        label: 'Aztec & Inca Worlds, Alliances & Andean Silver (1492–1550)',
+        desc: 'Tenochtitlán, Tlaxcala, Veracruz, Hispaniola, Cajamarca, Cusco, and Potosí.',
+        svgUrl: '/images/early_modern_empires/maps/eme_l5_americas_silver_exchange_1492_1550.svg',
+      },
+    ],
+  },
+
   ks3_local_history_detective: {
     unitTitle: 'Local History Detective Toolkit: Landscapes, Archives & Public Memory',
     specSubtitle: 'Key Stage 3 • Modular Years 7–9 Four-Nations Toolkit',

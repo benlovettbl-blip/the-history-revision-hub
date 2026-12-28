@@ -1,0 +1,221 @@
+{
+  "unit_id": "early_modern_empires",
+  "terms": [
+    {
+      "term": "Sultan",
+      "definition": "The supreme Muslim monarch and military leader of the Ottoman Empire.",
+      "lesson": 1,
+      "pronunciation": "SUL-tun"
+    },
+    {
+      "term": "Devshirme",
+      "definition": "An Ottoman royal levy taking Balkan Christian boys to train as elite soldiers or state clerks.",
+      "lesson": 1,
+      "pronunciation": "dev-SHEER-meh"
+    },
+    {
+      "term": "Janissaries",
+      "definition": "Full-time, salaried elite Ottoman infantry loyal directly to the Sultan and trained in musket warfare.",
+      "lesson": 1,
+      "pronunciation": "JAN-ih-suh-reez"
+    },
+    {
+      "term": "Millet System",
+      "definition": "Ottoman rule letting Christian and Jewish communities run their own churches, schools, and family courts in exchange for tax.",
+      "lesson": 1,
+      "pronunciation": "MIL-it SIS-tum"
+    },
+    {
+      "term": "Kanun",
+      "definition": "Written secular state laws issued by Sultan Suleiman alongside Sharia law to curb unfair taxes and corrupt judges.",
+      "lesson": 1,
+      "pronunciation": "kah-NOON"
+    },
+    {
+      "term": "Grand Vizier",
+      "definition": "The Sultan’s chief minister, chairing the imperial council and overseeing armies or diplomacy.",
+      "lesson": 1,
+      "pronunciation": "GRAND vih-ZEER"
+    },
+    {
+      "term": "Sulh-i-kul",
+      "definition": "Emperor Akbar’s policy meaning “peace with all,” welcoming open respect and debate across faiths.",
+      "lesson": 2,
+      "pronunciation": "sool-hee-KOOL"
+    },
+    {
+      "term": "Jizya",
+      "definition": "A traditional head tax paid by non-Muslim subjects, abolished by Mughal Emperor Akbar in 1564.",
+      "lesson": 2,
+      "pronunciation": "JIZ-yah"
+    },
+    {
+      "term": "Ibadat Khana",
+      "definition": "Akbar’s “House of Worship” at Fatehpur Sikri where Muslim, Hindu, Jain, Zoroastrian, and Christian scholars debated.",
+      "lesson": 2,
+      "pronunciation": "ih-BAH-dut KAH-nah"
+    },
+    {
+      "term": "Mansabdar",
+      "definition": "A ranked Mughal noble official paid to govern provinces and maintain trained cavalrymen.",
+      "lesson": 2,
+      "pronunciation": "mun-sub-DAR"
+    },
+    {
+      "term": "Farman",
+      "definition": "An official sealed royal decree issued by the Mughal ruler, famously signed by Empress Nur Jahan.",
+      "lesson": 2,
+      "pronunciation": "far-MAHN"
+    },
+    {
+      "term": "Muslin",
+      "definition": "Ultra-fine handwoven cotton cloth produced in Mughal Bengal and prized across global markets.",
+      "lesson": 2,
+      "pronunciation": "MUZ-lin"
+    },
+    {
+      "term": "Treasure Fleet",
+      "definition": "Giant Ming wooden ships led by Admiral Zheng He across the Indian Ocean between 1405 and 1433.",
+      "lesson": 3,
+      "pronunciation": "TREZH-er FLEET"
+    },
+    {
+      "term": "Forbidden City",
+      "definition": "The vast walled imperial palace complex built in Beijing from 1406 as the heart of Ming and Qing rule.",
+      "lesson": 3,
+      "pronunciation": "for-BID-un SIT-ee"
+    },
+    {
+      "term": "Single Whip Reform",
+      "definition": "A 1580s Ming tax change merging dues into one payment collected strictly in silver.",
+      "lesson": 3,
+      "pronunciation": "SING-gul WIP"
+    },
+    {
+      "term": "Porcelain",
+      "definition": "Hard white-and-blue ceramic pottery fired at high heat in Chinese kiln towns such as Jingdezhen.",
+      "lesson": 3,
+      "pronunciation": "POR-suh-lin"
+    },
+    {
+      "term": "Manchu",
+      "definition": "A horse-riding northern people from Manchuria who founded China’s Qing Dynasty in 1644.",
+      "lesson": 3,
+      "pronunciation": "MAN-choo"
+    },
+    {
+      "term": "Canton System",
+      "definition": "Qing rules steering European sea traders through the southern port of Guangzhou under strict customs control.",
+      "lesson": 3,
+      "pronunciation": "KAN-ton SIS-tum"
+    },
+    {
+      "term": "Movable Type",
+      "definition": "Reusable metal letters arranged in frames and inked to print identical pages rapidly.",
+      "lesson": 4,
+      "pronunciation": "MOO-vuh-bul TIPE"
+    },
+    {
+      "term": "Renaissance",
+      "definition": "A cultural revival starting in Italy (c. 1350–1600) inspired by ancient Greek, Roman, and Islamic art and learning.",
+      "lesson": 4,
+      "pronunciation": "rih-NAY-suns"
+    },
+    {
+      "term": "Heliocentric",
+      "definition": "The sun-centred astronomical model arguing that Earth and the planets orbit around the Sun.",
+      "lesson": 4,
+      "pronunciation": "hee-lee-oh-SEN-trik"
+    },
+    {
+      "term": "Empirical Method",
+      "definition": "Testing claims through direct observation, measurement, and repeatable experiments rather than blind trust in old books.",
+      "lesson": 4,
+      "pronunciation": "em-PIR-ih-kul METH-ud"
+    },
+    {
+      "term": "Inquisition",
+      "definition": "A Catholic Church court investigating teachings that challenged official doctrine, which tried Galileo in 1633.",
+      "lesson": 4,
+      "pronunciation": "in-kwih-ZISH-un"
+    },
+    {
+      "term": "Royal Society",
+      "definition": "A scientific club founded in London in 1660 whose members tested experiments and published journals like Newton’s Principia.",
+      "lesson": 4,
+      "pronunciation": "ROY-ul suh-SYE-uh-tee"
+    },
+    {
+      "term": "Chinampas",
+      "definition": "Fertile floating garden islands built by Mexica engineers on Lake Texcoco to feed Tenochtitlán.",
+      "lesson": 5,
+      "pronunciation": "chih-NAM-puz"
+    },
+    {
+      "term": "Codex",
+      "definition": "An illustrated folding manuscript painted by Indigenous Nahua or Tlaxcalan artists recording history and events.",
+      "lesson": 5,
+      "pronunciation": "KOH-deks"
+    },
+    {
+      "term": "Khipu",
+      "definition": "Coloured knotted cotton cords used by Inca accountants to track taxes, censuses, and storehouse goods.",
+      "lesson": 5,
+      "pronunciation": "KEE-poo"
+    },
+    {
+      "term": "Mita",
+      "definition": "An Inca community work duty twisted by Spanish officials into harsh forced silver mining inside Potosí.",
+      "lesson": 5,
+      "pronunciation": "MEE-tah"
+    },
+    {
+      "term": "Columbian Exchange",
+      "definition": "The post-1492 global transfer of crops, livestock, silver, and deadly diseases between the Americas and Afro-Eurasia.",
+      "lesson": 5,
+      "pronunciation": "kuh-LUM-bee-un eks-CHAYNJ"
+    },
+    {
+      "term": "Smallpox",
+      "definition": "A deadly Old World virus that devastated Indigenous American populations who had no prior immunity after 1492.",
+      "lesson": 5,
+      "pronunciation": "SMAWL-poks"
+    },
+    {
+      "term": "Eurocentrism",
+      "definition": "A habit of telling world history as if Europe was always the main driver of wealth, science, and power.",
+      "lesson": 6,
+      "pronunciation": "yoo-roh-SEN-triz-um"
+    },
+    {
+      "term": "Great Divergence",
+      "definition": "Historian Kenneth Pomeranz’s term for the post-1750 shift when Western Europe finally pulled ahead of Asia’s economies.",
+      "lesson": 6,
+      "pronunciation": "GRAYT dye-VUR-juns"
+    },
+    {
+      "term": "Connected Histories",
+      "definition": "Historian Sanjay Subrahmanyam’s idea that early modern empires shaped one another through shared silver, crops, guns, and books.",
+      "lesson": 6,
+      "pronunciation": "kuh-NEK-tid HIS-tuh-reez"
+    },
+    {
+      "term": "Piece of Eight",
+      "definition": "A stamped Spanish silver 8-reales coin from Potosí or Mexico accepted as global currency from London to Guangzhou.",
+      "lesson": 6,
+      "pronunciation": "PEES ov AYT"
+    },
+    {
+      "term": "Manila Galleon",
+      "definition": "Annual Spanish treasure ships sailing across the Pacific from Acapulco to Manila to swap American silver for Chinese silk and porcelain.",
+      "lesson": 6,
+      "pronunciation": "muh-NIL-uh GAL-ee-un"
+    },
+    {
+      "term": "Interpretation",
+      "definition": "A historian’s argued view of the past, built by choosing which evidence and perspective to highlight.",
+      "lesson": 6,
+      "pronunciation": "in-tur-prih-TAY-shun"
+    }
+  ]
+}

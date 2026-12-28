@@ -25,7 +25,7 @@ const KS2_UNITS = new Set([
   'ks2_crime_and_punishment', 'ks2_local_history_detective', 'ks2_ww2',
 ]);
 const KS3_UNITS = new Set([
-  'medieval_england', 'medieval_lives_and_wars', 'ks3_migration_britain', 'water_and_sanitation',
+  'medieval_england', 'medieval_lives_and_wars', 'early_modern_empires', 'ks3_migration_britain', 'water_and_sanitation',
   'medieval_world_connected', 'monarchy_religion_power', 'stuarts_civil_war', 'ks3_local_history_detective', 'pre_1066_britain', 'first_british_empire',
   'age_of_revolutions', 'industrialisation_and_empire', 'second_british_empire',
   'australia', 'great_war', 'great_war_part2', 'interwar_ww2',
