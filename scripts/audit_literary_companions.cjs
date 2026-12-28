@@ -84,7 +84,7 @@ const COHORT_SPECS = {
     maxSingleSent: 35,
     maxFk: 11.5,
     requirePronunciation: false,
-    units: ['interwar_ww2', 'great_war', 'great_war_part2', 'the_shoah', 'cold_war', 'post_war_britain', 'us_civil_rights'],
+    units: ['interwar_ww2', 'great_war', 'great_war_part2', 'the_shoah', 'cold_war', 'post_war_britain', 'us_civil_rights', 'russia_china_revolutions'],
   },
 };
 

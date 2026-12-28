@@ -1,0 +1,221 @@
+{
+  "unit_id": "russia_china_revolutions",
+  "terms": [
+    {
+      "term": "Tsar",
+      "definition": "The autocratic emperor of Russia who claimed supreme authority without an elected parliament checking his rule.",
+      "lesson": 1,
+      "pronunciation": "ZAR"
+    },
+    {
+      "term": "Bloody Sunday",
+      "definition": "The January 1905 massacre when imperial troops fired on unarmed workers marching to the Winter Palace.",
+      "lesson": 1,
+      "pronunciation": "BLUD-ee SUN-day"
+    },
+    {
+      "term": "Duma",
+      "definition": "Russia’s elected parliament promised by Nicholas II in 1905, though the Tsar kept power to dissolve it.",
+      "lesson": 1,
+      "pronunciation": "DOO-mah"
+    },
+    {
+      "term": "Soviet",
+      "definition": "An elected local council of factory workers, soldiers, and sailors that rivalled the official government in 1917.",
+      "lesson": 1,
+      "pronunciation": "SOH-vee-ut"
+    },
+    {
+      "term": "Provisional Government",
+      "definition": "The temporary cabinet of Duma politicians that took charge after Tsar Nicholas II abdicated in March 1917.",
+      "lesson": 1,
+      "pronunciation": "pruh-VIZH-uh-nul GUV-un-munt"
+    },
+    {
+      "term": "Bolsheviks",
+      "definition": "Vladimir Lenin’s disciplined radical party promising “Peace, Bread, and Land” before seizing power in October 1917.",
+      "lesson": 1,
+      "pronunciation": "BOL-shuh-viks"
+    },
+    {
+      "term": "Red Army",
+      "definition": "The Bolshevik military force organised by Leon Trotsky to defeat rival White armies in the Russian Civil War.",
+      "lesson": 2,
+      "pronunciation": "RED AR-mee"
+    },
+    {
+      "term": "Five-Year Plans",
+      "definition": "Stalin’s strict state targets designed to turn the Soviet Union into a heavy industrial power at breakneck speed.",
+      "lesson": 2,
+      "pronunciation": "FYVE-yeer PLANZ"
+    },
+    {
+      "term": "Collectivisation",
+      "definition": "Stalin’s policy forcing millions of private peasant farms to merge into state-controlled collective farms called kolkhozy.",
+      "lesson": 2,
+      "pronunciation": "kuh-lek-tih-vye-ZAY-shun"
+    },
+    {
+      "term": "Holodomor",
+      "definition": "The catastrophic 1932–1933 famine in Ukraine worsened by state grain seizures and sealed village borders.",
+      "lesson": 2,
+      "pronunciation": "hol-oh-DOH-mor"
+    },
+    {
+      "term": "Great Terror",
+      "definition": "Stalin’s 1936–1938 wave of NKVD arrests, staged Show Trials, and executions targeting rivals and ordinary citizens.",
+      "lesson": 2,
+      "pronunciation": "GRAYT TER-ur"
+    },
+    {
+      "term": "Gulag",
+      "definition": "The vast Soviet network of forced-labour prison camps across northern forests, Arctic mines, and Siberia.",
+      "lesson": 2,
+      "pronunciation": "GOO-lag"
+    },
+    {
+      "term": "Qing Dynasty",
+      "definition": "China’s last imperial ruling house (1644–1912), weakened by foreign pressure before collapsing in the 1911 revolution.",
+      "lesson": 3,
+      "pronunciation": "CHING DIE-nus-tee"
+    },
+    {
+      "term": "Xinhai Revolution",
+      "definition": "The October 1911 uprising starting at Wuchang that ended two thousand years of imperial rule and founded a republic.",
+      "lesson": 3,
+      "pronunciation": "SHIN-hye rev-uh-LOO-shun"
+    },
+    {
+      "term": "May Fourth Movement",
+      "definition": "The 1919 Beijing student protest against foreign bullying that inspired modern Chinese nationalism and radical politics.",
+      "lesson": 3,
+      "pronunciation": "MAY FORTH MOOV-munt"
+    },
+    {
+      "term": "Guomindang",
+      "definition": "China’s Nationalist Party (GMD), founded by Sun Yat-sen and later led by General Chiang Kai-shek.",
+      "lesson": 3,
+      "pronunciation": "GWO-min-dang"
+    },
+    {
+      "term": "Long March",
+      "definition": "The gruelling 1934–1935 retreat of Chinese Communist armies across six thousand miles to safety at Yan’an.",
+      "lesson": 3,
+      "pronunciation": "LONG MARCH"
+    },
+    {
+      "term": "People’s Republic of China",
+      "definition": "The Communist state proclaimed by Mao Zedong from Tiananmen Gate in Beijing on 1 October 1949.",
+      "lesson": 3,
+      "pronunciation": "PEE-pulz rih-PUB-lik uv CHYE-nuh"
+    },
+    {
+      "term": "Land Reform Law",
+      "definition": "The June 1950 law seizing landlords’ estates across China and dividing plots among hundreds of millions of poor peasants.",
+      "lesson": 4,
+      "pronunciation": "LAND rih-FORM LAW"
+    },
+    {
+      "term": "Marriage Law",
+      "definition": "The May 1950 reform banning arranged marriages, child brides, and concubines while granting women equal divorce rights.",
+      "lesson": 4,
+      "pronunciation": "MAR-ij LAW"
+    },
+    {
+      "term": "People’s Communes",
+      "definition": "Huge 1958 rural units merging tens of thousands of peasants into shared dining halls, nurseries, and state farms.",
+      "lesson": 4,
+      "pronunciation": "PEE-pulz KOM-yoonz"
+    },
+    {
+      "term": "Backyard Furnaces",
+      "definition": "Small clay kilns built in villages during 1958 to melt pots and tools into mostly useless brittle scrap iron.",
+      "lesson": 4,
+      "pronunciation": "BAK-yard FUR-nis-iz"
+    },
+    {
+      "term": "Great Leap Forward",
+      "definition": "Mao’s 1958–1962 campaign to overtake Western industry and farming overnight through mass labour and communes.",
+      "lesson": 4,
+      "pronunciation": "GRAYT LEEP FOR-wud"
+    },
+    {
+      "term": "Great Chinese Famine",
+      "definition": "The catastrophic 1959–1962 starvation killing tens of millions of Chinese citizens after failed commune policies and false quotas.",
+      "lesson": 4,
+      "pronunciation": "GRAYT chye-NEEZ FAM-in"
+    },
+    {
+      "term": "Cultural Revolution",
+      "definition": "Mao’s 1966–1976 political upheaval mobilising youth to purge rivals, attack old traditions, and rebuild revolutionary loyalty.",
+      "lesson": 5,
+      "pronunciation": "KUL-chur-ul rev-uh-LOO-shun"
+    },
+    {
+      "term": "Little Red Book",
+      "definition": "Pocket vinyl-bound collection of Quotations from Chairman Mao Zedong carried and chanted by millions after 1966.",
+      "lesson": 5,
+      "pronunciation": "LIT-ul RED BOOK"
+    },
+    {
+      "term": "Red Guards",
+      "definition": "Militant groups of secondary-school and university students mobilised by Mao in 1966 to attack rivals and old customs.",
+      "lesson": 5,
+      "pronunciation": "RED GARDZ"
+    },
+    {
+      "term": "Four Olds",
+      "definition": "Old Ideas, Old Culture, Old Customs, and Old Habits targeted for destruction by Red Guards from August 1966.",
+      "lesson": 5,
+      "pronunciation": "FOR OHLDZ"
+    },
+    {
+      "term": "Dazibao",
+      "definition": "Handwritten big-character wall posters pasted across schools and streets to publicly denounce teachers, officials, or rivals.",
+      "lesson": 5,
+      "pronunciation": "DAH-tsih-bow"
+    },
+    {
+      "term": "Xiaxiang",
+      "definition": "The “Down to the Countryside” campaign sending roughly seventeen million urban teenagers to remote farms from 1968.",
+      "lesson": 5,
+      "pronunciation": "SHYAH-shyang"
+    },
+    {
+      "term": "Totalitarian",
+      "definition": "A political system where a single party seeks total control over government, media, economy, and citizens’ daily beliefs.",
+      "lesson": 6,
+      "pronunciation": "toh-tal-ih-TAIR-ee-un"
+    },
+    {
+      "term": "Personality Cult",
+      "definition": "Intense state propaganda portraying a ruler like Stalin or Mao as an all-wise, almost superhuman father figure.",
+      "lesson": 6,
+      "pronunciation": "pur-sun-AL-ih-tee KULT"
+    },
+    {
+      "term": "The Traditional View",
+      "definition": "Historical interpretation stressing how ruthless top-down dictators, secret police, and party ideology drove events from above.",
+      "lesson": 6,
+      "pronunciation": "truh-DISH-uh-nul VYOO"
+    },
+    {
+      "term": "The Modern View",
+      "definition": "Social-history interpretation exploring how ordinary workers, peasants, women, and youth shaped events alongside state power.",
+      "lesson": 6,
+      "pronunciation": "MOD-un VYOO"
+    },
+    {
+      "term": "Agency",
+      "definition": "The ability of ordinary people—such as striking women, peasants, or students—to make choices that shape history.",
+      "lesson": 6,
+      "pronunciation": "AY-jun-see"
+    },
+    {
+      "term": "Command Economy",
+      "definition": "An economic system where state planners set factory targets and farm quotas rather than private markets.",
+      "lesson": 6,
+      "pronunciation": "kuh-MAHND ih-KON-uh-mee"
+    }
+  ]
+}

@@ -1,0 +1,1133 @@
+{
+  "unitId": "russia_china_revolutions",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "KS3",
+  "paperType": "KS3",
+  "paperLabel": "Key Stage 3 History",
+  "courseTitle": "Revolutions of the East: Russia & China (1900–1976)",
+  "examDateBoundary": "1900–1976",
+  "disclaimer": "HistoryStep — Key Stage 3 Curriculum Knowledge & Revision Mind Map.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Russia & China Revolutions",
+    "subLabel": "KS3 Year 9",
+    "dateChip": "1900–1976",
+    "gloss": "Comparing Russia’s 1900–1939 revolutions and Stalinism with China’s 1900–1976 path from Qing collapse through Mao’s rule.",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#991b1b",
+        "label": "Part 1: Russian Revolutions & Stalin",
+        "dateChip": "1900–1939",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Tsar",
+        "gloss": "Bloody Sunday, Petrograd 1917, Civil War, Five-Year Plans, Holodomor famine, Great Terror, and Gulag camps.",
+        "children": [
+          {
+            "id": "rcr_l1",
+            "code": "1",
+            "tier": 2,
+            "label": "1. Tsarist Collapse & the Two Russia…",
+            "dateChip": "1900–1917",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Tsar",
+            "gloss": "Why did Tsarist rule collapse in 1917 and allow the Bolsheviks to seize power?",
+            "children": [
+              {
+                "id": "rcr_l1_s1",
+                "tier": 3,
+                "label": "Bloody Sunday and a Cracked Autocracy",
+                "dateChip": "1900–1917",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Bloody",
+                "gloss": "Why did Bloody Sunday in 1905 shatter ordinary Russians’ trust in the Tsar?",
+                "children": [
+                  {
+                    "id": "rcr_l1_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Troops shot peaceful marchers, breaking fa…",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "Bloody",
+                    "gloss": "Troops shot peaceful marchers, breaking faith in the Tsar and weak Duma.",
+                    "children": [
+                      {
+                        "id": "rcr_l1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Troops shot peaceful marchers, breaking faith in the Tsar and weak Duma.",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Bloody",
+                        "gloss": "Troops shot peaceful marchers, breaking faith in the Tsar and weak Duma."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l1_s2",
+                "tier": 3,
+                "label": "War Breaks the Tsar’s Regime",
+                "dateChip": "1900–1917",
+                "lessonIndex": 0,
+                "stageIndex": 1,
+                "searchTerm": "Breaks",
+                "gloss": "How did the First World War push Russia’s army and cities toward collapse?",
+                "children": [
+                  {
+                    "id": "rcr_l1_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Five million casualties, bread queues, and…",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "Breaks",
+                    "gloss": "Five million casualties, bread queues, and Rasputin rumours crippled Tsarist authority.",
+                    "children": [
+                      {
+                        "id": "rcr_l1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Five million casualties, bread queues, and Rasputin rumours crippled Tsarist authority.",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Breaks",
+                        "gloss": "Five million casualties, bread queues, and Rasputin rumours crippled Tsarist authority."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l1_s3",
+                "tier": 3,
+                "label": "Women’s Day and the February Revolution",
+                "dateChip": "1900–1917",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Women’s",
+                "gloss": "How did Petrograd women workers and mutinous troops end Romanov rule?",
+                "children": [
+                  {
+                    "id": "rcr_l1_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Women textile strikes and mutinous Petrogr…",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Women’s",
+                    "gloss": "Women textile strikes and mutinous Petrograd troops forced Nicholas II to abdicate.",
+                    "children": [
+                      {
+                        "id": "rcr_l1_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Women textile strikes and mutinous Petrograd troops forced Nicholas II to abdicate.",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Women’s",
+                        "gloss": "Women textile strikes and mutinous Petrograd troops forced Nicholas II to abdicate."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l1_s4",
+                "tier": 3,
+                "label": "Dual Power and Peace, Bread, and Land",
+                "dateChip": "1900–1917",
+                "lessonIndex": 0,
+                "stageIndex": 3,
+                "searchTerm": "Power",
+                "gloss": "Why did Dual Power weaken the Provisional Government and aid Lenin?",
+                "children": [
+                  {
+                    "id": "rcr_l1_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Provisional ministers stayed at war while…",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "Power",
+                    "gloss": "Provisional ministers stayed at war while Lenin promised Peace, Bread, and Land.",
+                    "children": [
+                      {
+                        "id": "rcr_l1_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Provisional ministers stayed at war while Lenin promised Peace, Bread, and Land.",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "Power",
+                        "gloss": "Provisional ministers stayed at war while Lenin promised Peace, Bread, and Land."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l1_s5",
+                "tier": 3,
+                "label": "The October Seizure of Petrograd",
+                "dateChip": "1900–1917",
+                "lessonIndex": 0,
+                "stageIndex": 4,
+                "searchTerm": "October",
+                "gloss": "How did Trotsky’s Red Guards take Petrograd and why did Tsarism fall?",
+                "children": [
+                  {
+                    "id": "rcr_l1_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Trotsky’s armed Red Guards seized Petrogra…",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "October",
+                    "gloss": "Trotsky’s armed Red Guards seized Petrograd’s hubs and toppled the weak cabinet.",
+                    "children": [
+                      {
+                        "id": "rcr_l1_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Trotsky’s armed Red Guards seized Petrograd’s hubs and toppled the weak cabinet.",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "October",
+                        "gloss": "Trotsky’s armed Red Guards seized Petrograd’s hubs and toppled the weak cabinet."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "rcr_l2",
+            "code": "2",
+            "tier": 2,
+            "label": "2. Civil War, Stalin’s Terror & Coll…",
+            "dateChip": "1918–1939",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Red Army",
+            "gloss": "What were the human and industrial consequences of Stalin’s drive to transform the Soviet Union?",
+            "children": [
+              {
+                "id": "rcr_l2_s1",
+                "tier": 3,
+                "label": "Civil War and Stalin’s Rise",
+                "dateChip": "1918–1939",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Civil",
+                "gloss": "How did the Red Army win the Civil War and how did Stalin defeat rivals?",
+                "children": [
+                  {
+                    "id": "rcr_l2_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Red Army victory and Party posts left Stal…",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Civil",
+                    "gloss": "Red Army victory and Party posts left Stalin sole ruler by 1928.",
+                    "children": [
+                      {
+                        "id": "rcr_l2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Red Army victory and Party posts left Stalin sole ruler by 1928.",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Civil",
+                        "gloss": "Red Army victory and Party posts left Stalin sole ruler by 1928."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l2_s2",
+                "tier": 3,
+                "label": "Five-Year Plans and Heavy Industry",
+                "dateChip": "1918–1939",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "searchTerm": "Five-Year",
+                "gloss": "What did Stalin’s Five-Year Plans build and what remained scarce?",
+                "children": [
+                  {
+                    "id": "rcr_l2_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Magnitogorsk steel and DnieproGES dam boom…",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Five-Year",
+                    "gloss": "Magnitogorsk steel and DnieproGES dam boomed while consumer goods stayed scarce.",
+                    "children": [
+                      {
+                        "id": "rcr_l2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Magnitogorsk steel and DnieproGES dam boomed while consumer goods stayed scarce.",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "Five-Year",
+                        "gloss": "Magnitogorsk steel and DnieproGES dam boomed while consumer goods stayed scarce."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l2_s3",
+                "tier": 3,
+                "label": "Collectivisation and the Holodomor",
+                "dateChip": "1918–1939",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Collectivisation",
+                "gloss": "How did forced collectivisation lead to the 1932–1933 Ukrainian Holodomor?",
+                "children": [
+                  {
+                    "id": "rcr_l2_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Forced kolkhozy and grain seizures killed…",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Collectivisation",
+                    "gloss": "Forced kolkhozy and grain seizures killed nearly four million in Ukraine.",
+                    "children": [
+                      {
+                        "id": "rcr_l2_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Forced kolkhozy and grain seizures killed nearly four million in Ukraine.",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Collectivisation",
+                        "gloss": "Forced kolkhozy and grain seizures killed nearly four million in Ukraine."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l2_s4",
+                "tier": 3,
+                "label": "The Great Terror and the Gulag",
+                "dateChip": "1918–1939",
+                "lessonIndex": 1,
+                "stageIndex": 3,
+                "searchTerm": "Great",
+                "gloss": "How did Stalin use Show Trials, the NKVD, and Gulag camps to spread fear?",
+                "children": [
+                  {
+                    "id": "rcr_l2_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "NKVD arrests, Show Trials, and Arctic labo…",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "Great",
+                    "gloss": "NKVD arrests, Show Trials, and Arctic labour camps crushed real and imagined rivals.",
+                    "children": [
+                      {
+                        "id": "rcr_l2_s4_c1_t1",
+                        "tier": 5,
+                        "label": "NKVD arrests, Show Trials, and Arctic labour camps crushed real and imagined rivals.",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "Great",
+                        "gloss": "NKVD arrests, Show Trials, and Arctic labour camps crushed real and imagined rivals."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l2_s5",
+                "tier": 3,
+                "label": "Everyday Life and Stalin’s Double Legacy",
+                "dateChip": "1918–1939",
+                "lessonIndex": 1,
+                "stageIndex": 4,
+                "searchTerm": "Everyday",
+                "gloss": "Why did Stalin’s transformation leave both real gains and huge human cost?",
+                "children": [
+                  {
+                    "id": "rcr_l2_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Heavy industry and literacy rose alongside…",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "Everyday",
+                    "gloss": "Heavy industry and literacy rose alongside terror, shortages, and immense loss.",
+                    "children": [
+                      {
+                        "id": "rcr_l2_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Heavy industry and literacy rose alongside terror, shortages, and immense loss.",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Everyday",
+                        "gloss": "Heavy industry and literacy rose alongside terror, shortages, and immense loss."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "left",
+        "color": "#b45309",
+        "label": "Part 2: Qing Fall & Red China",
+        "dateChip": "1900–1962",
+        "lessonIndex": 2,
+        "stageIndex": 0,
+        "searchTerm": "Qing Dynasty",
+        "gloss": "1911 Xinhai Republic, May Fourth protests, Long March, 1949 PRC, 1950 Marriage Law, and Great Leap famine.",
+        "children": [
+          {
+            "id": "rcr_l3",
+            "code": "3",
+            "tier": 2,
+            "label": "3. Fall of the Qing, Warlords & Mao’…",
+            "dateChip": "1900–1949",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Qing Dynasty",
+            "gloss": "How far did China change from an imperial dynasty to a Communist republic between 1900 and 1949?",
+            "children": [
+              {
+                "id": "rcr_l3_s1",
+                "tier": 3,
+                "label": "Fall of the Qing and the 1911 Republic",
+                "dateChip": "1900–1949",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Republic",
+                "gloss": "Why did the Qing Dynasty collapse in 1911 and give way to warlords?",
+                "children": [
+                  {
+                    "id": "rcr_l3_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Wuchang mutiny ended imperial rule, yet wa…",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Republic",
+                    "gloss": "Wuchang mutiny ended imperial rule, yet warlords soon divided China.",
+                    "children": [
+                      {
+                        "id": "rcr_l3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Wuchang mutiny ended imperial rule, yet warlords soon divided China.",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Republic",
+                        "gloss": "Wuchang mutiny ended imperial rule, yet warlords soon divided China."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l3_s2",
+                "tier": 3,
+                "label": "May Fourth Youth and the 1927 Split",
+                "dateChip": "1900–1949",
+                "lessonIndex": 2,
+                "stageIndex": 1,
+                "searchTerm": "Fourth",
+                "gloss": "How did the 1919 protests and 1927 split reshape Chinese politics?",
+                "children": [
+                  {
+                    "id": "rcr_l3_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "1919 student protests energised parties be…",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Fourth",
+                    "gloss": "1919 student protests energised parties before Chiang’s 1927 purge.",
+                    "children": [
+                      {
+                        "id": "rcr_l3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "1919 student protests energised parties before Chiang’s 1927 purge.",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "Fourth",
+                        "gloss": "1919 student protests energised parties before Chiang’s 1927 purge."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l3_s3",
+                "tier": 3,
+                "label": "Peasant Bases and the Long March",
+                "dateChip": "1900–1949",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Peasant",
+                "gloss": "Why did Mao turn to peasants and how did the Long March make him leader?",
+                "children": [
+                  {
+                    "id": "rcr_l3_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "A 6,000-mile retreat forged Mao’s rural le…",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "Peasant",
+                    "gloss": "A 6,000-mile retreat forged Mao’s rural leadership and legend.",
+                    "children": [
+                      {
+                        "id": "rcr_l3_s3_c1_t1",
+                        "tier": 5,
+                        "label": "A 6,000-mile retreat forged Mao’s rural leadership and legend.",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Peasant",
+                        "gloss": "A 6,000-mile retreat forged Mao’s rural leadership and legend."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l3_s4",
+                "tier": 3,
+                "label": "War Against Japan Reshapes Both Parties",
+                "dateChip": "1900–1949",
+                "lessonIndex": 2,
+                "stageIndex": 3,
+                "searchTerm": "Against",
+                "gloss": "How did the 1937–1945 war with Japan weaken the GMD and aid the CCP?",
+                "children": [
+                  {
+                    "id": "rcr_l3_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "1937–45 war battered Nationalist zones whi…",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "Against",
+                    "gloss": "1937–45 war battered Nationalist zones while CCP village support soared.",
+                    "children": [
+                      {
+                        "id": "rcr_l3_s4_c1_t1",
+                        "tier": 5,
+                        "label": "1937–45 war battered Nationalist zones while CCP village support soared.",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Against",
+                        "gloss": "1937–45 war battered Nationalist zones while CCP village support soared."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l3_s5",
+                "tier": 3,
+                "label": "Civil War Victory and 1949 Turning Point",
+                "dateChip": "1900–1949",
+                "lessonIndex": 2,
+                "stageIndex": 4,
+                "searchTerm": "Civil",
+                "gloss": "What changed by 1 October 1949 and what challenges remained?",
+                "children": [
+                  {
+                    "id": "rcr_l3_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Peasant-backed PLA won unity, though pover…",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "Civil",
+                    "gloss": "Peasant-backed PLA won unity, though poverty and one-party rule stayed.",
+                    "children": [
+                      {
+                        "id": "rcr_l3_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Peasant-backed PLA won unity, though poverty and one-party rule stayed.",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "Civil",
+                        "gloss": "Peasant-backed PLA won unity, though poverty and one-party rule stayed."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "rcr_l4",
+            "code": "4",
+            "tier": 2,
+            "label": "4. Building Red China: Reform, Women…",
+            "dateChip": "1949–1962",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Land Reform Law",
+            "gloss": "What made 1949–1962 such a significant turning point for both social reform and human cost in China?",
+            "children": [
+              {
+                "id": "rcr_l4_s1",
+                "tier": 3,
+                "label": "Land Reform and One-Party Rule",
+                "dateChip": "1949–1962",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Reform",
+                "gloss": "How did the 1950 Land Reform Law transform villages and party power?",
+                "children": [
+                  {
+                    "id": "rcr_l4_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Landlord estates split among 300 million p…",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Reform",
+                    "gloss": "Landlord estates split among 300 million peasants alongside violent tribunals.",
+                    "children": [
+                      {
+                        "id": "rcr_l4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Landlord estates split among 300 million peasants alongside violent tribunals.",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Reform",
+                        "gloss": "Landlord estates split among 300 million peasants alongside violent tribunals."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l4_s2",
+                "tier": 3,
+                "label": "Women’s Rights, Literacy, and Early Industry",
+                "dateChip": "1949–1962",
+                "lessonIndex": 3,
+                "stageIndex": 1,
+                "searchTerm": "Women’s",
+                "gloss": "What real social gains did Chinese women, learners, and workers see in 1950–57?",
+                "children": [
+                  {
+                    "id": "rcr_l4_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "The 1950 Marriage Law, night schools, vacc…",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Women’s",
+                    "gloss": "The 1950 Marriage Law, night schools, vaccines, and Anshan steel lifted living standards.",
+                    "children": [
+                      {
+                        "id": "rcr_l4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "The 1950 Marriage Law, night schools, vaccines, and Anshan steel lifted living standards.",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Women’s",
+                        "gloss": "The 1950 Marriage Law, night schools, vaccines, and Anshan steel lifted living standards."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l4_s3",
+                "tier": 3,
+                "label": "The Great Leap and People’s Communes",
+                "dateChip": "1949–1962",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "Great",
+                "gloss": "Why did Mao create People’s Communes and the Four Pests drive in 1958?",
+                "children": [
+                  {
+                    "id": "rcr_l4_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Giant communes and the Four Pests sparrow…",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Great",
+                    "gloss": "Giant communes and the Four Pests sparrow drive disrupted farming and ecology.",
+                    "children": [
+                      {
+                        "id": "rcr_l4_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Giant communes and the Four Pests sparrow drive disrupted farming and ecology.",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Great",
+                        "gloss": "Giant communes and the Four Pests sparrow drive disrupted farming and ecology."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l4_s4",
+                "tier": 3,
+                "label": "Backyard Furnaces, Lushan, and Famine",
+                "dateChip": "1949–1962",
+                "lessonIndex": 3,
+                "stageIndex": 3,
+                "searchTerm": "Backyard",
+                "gloss": "How did backyard furnaces and silencing Peng Dehuai cause mass famine?",
+                "children": [
+                  {
+                    "id": "rcr_l4_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Backyard furnaces, false quotas, and purgi…",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "Backyard",
+                    "gloss": "Backyard furnaces, false quotas, and purging Peng Dehuai killed 30–45 million.",
+                    "children": [
+                      {
+                        "id": "rcr_l4_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Backyard furnaces, false quotas, and purging Peng Dehuai killed 30–45 million.",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "Backyard",
+                        "gloss": "Backyard furnaces, false quotas, and purging Peng Dehuai killed 30–45 million."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l4_s5",
+                "tier": 3,
+                "label": "Recovery and a Pivotal Decade",
+                "dateChip": "1949–1962",
+                "lessonIndex": 3,
+                "stageIndex": 4,
+                "searchTerm": "Recovery",
+                "gloss": "Why was 1949–1962 such a significant turning point for modern China?",
+                "children": [
+                  {
+                    "id": "rcr_l4_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Liu and Deng restored private plots while…",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Recovery",
+                    "gloss": "Liu and Deng restored private plots while 1949–62 left a bitter turning point.",
+                    "children": [
+                      {
+                        "id": "rcr_l4_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Liu and Deng restored private plots while 1949–62 left a bitter turning point.",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Recovery",
+                        "gloss": "Liu and Deng restored private plots while 1949–62 left a bitter turning point."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "right",
+        "color": "#0f766e",
+        "label": "Part 3: Cultural Rev & Debate",
+        "dateChip": "1966–1976",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "Cultural Revolution",
+        "gloss": "Red Guards, Four Olds, dazibao, xiaxiang youth, and weighing Traditional vs Modern historians across Russia and China.",
+        "children": [
+          {
+            "id": "rcr_l5",
+            "code": "5",
+            "tier": 2,
+            "label": "5. The Cultural Revolution: Red Guar…",
+            "dateChip": "1966–1976",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Cultural Revolution",
+            "gloss": "What can state posters, wall newspapers, and eyewitness accounts reveal about the Cultural Revolution?",
+            "children": [
+              {
+                "id": "rcr_l5_s1",
+                "tier": 3,
+                "label": "Mao’s Return and the Yangtze Swim",
+                "dateChip": "1966–1976",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Mao’s",
+                "gloss": "Why did Mao return in 1966 and appeal straight to China’s youth?",
+                "children": [
+                  {
+                    "id": "rcr_l5_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Yangtze swim and Tiananmen rallies mobilis…",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Mao’s",
+                    "gloss": "Yangtze swim and Tiananmen rallies mobilised eleven million chanting teens.",
+                    "children": [
+                      {
+                        "id": "rcr_l5_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Yangtze swim and Tiananmen rallies mobilised eleven million chanting teens.",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Mao’s",
+                        "gloss": "Yangtze swim and Tiananmen rallies mobilised eleven million chanting teens."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l5_s2",
+                "tier": 3,
+                "label": "Red Guards, Four Olds, and Dazibao",
+                "dateChip": "1966–1976",
+                "lessonIndex": 4,
+                "stageIndex": 1,
+                "searchTerm": "Guards,",
+                "gloss": "How did Red Guards attack the Four Olds and elders across China?",
+                "children": [
+                  {
+                    "id": "rcr_l5_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Closed schools, smashed signs, and wall de…",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Guards,",
+                    "gloss": "Closed schools, smashed signs, and wall denunciations targeted elders and rivals.",
+                    "children": [
+                      {
+                        "id": "rcr_l5_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Closed schools, smashed signs, and wall denunciations targeted elders and rivals.",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Guards,",
+                        "gloss": "Closed schools, smashed signs, and wall denunciations targeted elders and rivals."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l5_s3",
+                "tier": 3,
+                "label": "Glowing Posters Versus Street Chaos",
+                "dateChip": "1966–1976",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Glowing",
+                "gloss": "How did official state art differ from real life in cities like Shanghai?",
+                "children": [
+                  {
+                    "id": "rcr_l5_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Radiant state art masked bitter Red Guard…",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "Glowing",
+                    "gloss": "Radiant state art masked bitter Red Guard faction fights and fear.",
+                    "children": [
+                      {
+                        "id": "rcr_l5_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Radiant state art masked bitter Red Guard faction fights and fear.",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "Glowing",
+                        "gloss": "Radiant state art masked bitter Red Guard faction fights and fear."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l5_s4",
+                "tier": 3,
+                "label": "Sent-Down Youth and Xiaxiang",
+                "dateChip": "1966–1976",
+                "lessonIndex": 4,
+                "stageIndex": 3,
+                "searchTerm": "Sent-Down",
+                "gloss": "Why did Mao send seventeen million city teens to remote farms in 1968?",
+                "children": [
+                  {
+                    "id": "rcr_l5_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Seventeen million urban teens sent to remo…",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "Sent-Down",
+                    "gloss": "Seventeen million urban teens sent to remote farms saw rural poverty firsthand.",
+                    "children": [
+                      {
+                        "id": "rcr_l5_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Seventeen million urban teens sent to remote farms saw rural poverty firsthand.",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "Sent-Down",
+                        "gloss": "Seventeen million urban teens sent to remote farms saw rural poverty firsthand."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l5_s5",
+                "tier": 3,
+                "label": "Testing Propaganda Against Eyewitnesses",
+                "dateChip": "1966–1976",
+                "lessonIndex": 4,
+                "stageIndex": 4,
+                "searchTerm": "Testing",
+                "gloss": "What does comparing posters and eyewitnesses reveal about 1966–1976?",
+                "children": [
+                  {
+                    "id": "rcr_l5_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Mao’s death ended upheaval; comparing sour…",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "Testing",
+                    "gloss": "Mao’s death ended upheaval; comparing sources exposes propaganda versus lived reality.",
+                    "children": [
+                      {
+                        "id": "rcr_l5_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Mao’s death ended upheaval; comparing sources exposes propaganda versus lived reality.",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "Testing",
+                        "gloss": "Mao’s death ended upheaval; comparing sources exposes propaganda versus lived reality."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "rcr_l6",
+            "code": "6",
+            "tier": 2,
+            "label": "6. Comparing Revolutions: Russia & C…",
+            "dateChip": "1900–1976",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Totalitarian",
+            "gloss": "Why do historians disagree over whether the Russian and Chinese revolutions were driven mainly from above or below?",
+            "children": [
+              {
+                "id": "rcr_l6_s1",
+                "tier": 3,
+                "label": "Two Paths: Cities Versus Countryside",
+                "dateChip": "1900–1976",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Paths:",
+                "gloss": "How did Lenin’s 1917 urban takeover differ from Mao’s 1949 rural path?",
+                "children": [
+                  {
+                    "id": "rcr_l6_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Bolsheviks seized Petrograd overnight; Mao…",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Paths:",
+                    "gloss": "Bolsheviks seized Petrograd overnight; Mao spent 22 years winning rural China.",
+                    "children": [
+                      {
+                        "id": "rcr_l6_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Bolsheviks seized Petrograd overnight; Mao spent 22 years winning rural China.",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Paths:",
+                        "gloss": "Bolsheviks seized Petrograd overnight; Mao spent 22 years winning rural China."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l6_s2",
+                "tier": 3,
+                "label": "Stalin and Mao: Blueprints and Contrasts",
+                "dateChip": "1900–1976",
+                "lessonIndex": 5,
+                "stageIndex": 1,
+                "searchTerm": "Stalin",
+                "gloss": "How were Stalin’s and Mao’s methods of ruling similar and different?",
+                "children": [
+                  {
+                    "id": "rcr_l6_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Both built totalitarian cults and famines,…",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Stalin",
+                    "gloss": "Both built totalitarian cults and famines, yet NKVD control differed from Red Guards.",
+                    "children": [
+                      {
+                        "id": "rcr_l6_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Both built totalitarian cults and famines, yet NKVD control differed from Red Guards.",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Stalin",
+                        "gloss": "Both built totalitarian cults and famines, yet NKVD control differed from Red Guards."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l6_s3",
+                "tier": 3,
+                "label": "The Traditional View: Power From Above",
+                "dateChip": "1900–1976",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Traditional",
+                "gloss": "Why do Traditional historians argue both revolutions were driven from above?",
+                "children": [
+                  {
+                    "id": "rcr_l6_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Pipes and Dikötter stress top-down party c…",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Traditional",
+                    "gloss": "Pipes and Dikötter stress top-down party control, terror, and state force.",
+                    "children": [
+                      {
+                        "id": "rcr_l6_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Pipes and Dikötter stress top-down party control, terror, and state force.",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Traditional",
+                        "gloss": "Pipes and Dikötter stress top-down party control, terror, and state force."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l6_s4",
+                "tier": 3,
+                "label": "The Modern View: Agency From Below",
+                "dateChip": "1900–1976",
+                "lessonIndex": 5,
+                "stageIndex": 3,
+                "searchTerm": "Modern",
+                "gloss": "How do Modern social historians challenge a purely top-down explanation?",
+                "children": [
+                  {
+                    "id": "rcr_l6_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Fitzpatrick, Figes, and Mitter foreground…",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "Modern",
+                    "gloss": "Fitzpatrick, Figes, and Mitter foreground workers’, women’s, and villagers’ agency.",
+                    "children": [
+                      {
+                        "id": "rcr_l6_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Fitzpatrick, Figes, and Mitter foreground workers’, women’s, and villagers’ agency.",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "Modern",
+                        "gloss": "Fitzpatrick, Figes, and Mitter foreground workers’, women’s, and villagers’ agency."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcr_l6_s5",
+                "tier": 3,
+                "label": "Weighing Both Views Across 1900–1976",
+                "dateChip": "1900–1976",
+                "lessonIndex": 5,
+                "stageIndex": 4,
+                "searchTerm": "Weighing",
+                "gloss": "Why do historians disagree and how did forces from above and below combine?",
+                "children": [
+                  {
+                    "id": "rcr_l6_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Different evidence drives debate; popular…",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "Weighing",
+                    "gloss": "Different evidence drives debate; popular anger and state power both shaped 1900–76.",
+                    "children": [
+                      {
+                        "id": "rcr_l6_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Different evidence drives debate; popular anger and state power both shaped 1900–76.",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Weighing",
+                        "gloss": "Different evidence drives debate; popular anger and state power both shaped 1900–76."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

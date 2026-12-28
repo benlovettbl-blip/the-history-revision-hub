@@ -1,0 +1,1038 @@
+{
+  "unit_id": "russia_china_revolutions",
+  "plain_english_verified": true,
+  "lessons": {
+    "l1_tsarist_collapse_1917": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "On 22 January 1905, troops fired on Father Gapon’s unarmed marchers outside the Winter Palace."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Eight in ten Russians were poor peasants, while factory workers faced harsh twelve-hour shifts."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Nicholas II promised an elected Duma yet curbed it, breaking popular faith in the Tsar."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Bloody Sunday shattered ordinary Russians’ belief that the Tsar protected them."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Bloody Sunday weakened Tsarist rule in 1905 because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "5a1d3705c3",
+        "prose_fp": "8ed624f7",
+        "question_hash": "7900fd9aff"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Entering the First World War in 1914 left over five million Russian troops lost by late 1916."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Taking command in 1915 left Nicholas II blamed for every defeat while Rasputin rumours spread."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Jammed railways, scarce coal, and quadrupled bread prices pushed Petrograd streets to breaking point."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "War losses and city hunger turned long-term resentment into immediate crisis."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "The First World War broke the Tsar’s regime because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "520e518a3b",
+        "prose_fp": "e45990e9",
+        "question_hash": "bc0304f79e"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Women textile workers walked out on International Women’s Day in February 1917 demanding bread."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Over two hundred thousand strikers filled Petrograd before Volynsky soldiers mutinied against officers."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Cut off aboard his train at Pskov, Nicholas II abdicated, ending three centuries of Romanov rule."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Army mutiny stripped the Tsar of force and sealed the February Revolution."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Romanov rule ended in March 1917 when..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "bc4b7102c0",
+        "prose_fp": "2dcce300",
+        "question_hash": "c9fc699a75"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "The unelected Provisional Government kept fighting the war and delayed peasant land reform."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "The Petrograd Soviet held real troop loyalty through Order Number One across railways and barracks."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Lenin’s slogan Peace, Bread, and Land and blocking Kornilov’s coup armed Bolshevik Red Guards."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Dual Power paralysed ministers and boosted Bolshevik backing across Petrograd."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Dual Power helped Lenin’s Bolsheviks because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "c90debd734",
+        "prose_fp": "72e4cdc3",
+        "question_hash": "ae36d63dce"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "On 24–25 October 1917, Trotsky’s Red Guards seized Petrograd’s bridges, stations, and telegraph offices."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "A blank shot from cruiser Aurora signalled the Winter Palace takeover with barely any resistance."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Tsarism fell from war and hunger, while Bolsheviks captured a weakened Provisional cabinet."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Separate February’s collapse of Tsarism from October’s swift Bolshevik seizure."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "The Bolsheviks took Petrograd swiftly in October 1917 because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "6e18d14948",
+        "prose_fp": "7272240f",
+        "question_hash": "9d260a130b"
+      }
+    ],
+    "l2_civil_war_stalin_terror": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "From 1918 to 1921, Trotsky’s Red Army defeated divided White armies by holding Moscow and railways."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "After Lenin died in 1924, Joseph Stalin used Party Secretary posts to build loyal backing."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Stalin isolated and exiled Trotsky, standing alone as Soviet leader by 1928."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Control over party appointments gave Stalin supreme power after the Civil War."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Stalin defeated rivals like Trotsky by..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "ca28f63d23",
+        "prose_fp": "379f4229",
+        "question_hash": "99a02150f5"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Stalin warned the USSR had ten years to catch foreign industry or face defeat."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Five-Year Plans built Magnitogorsk steelworks in the Urals and Ukraine’s 1932 DnieproGES dam."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Heavy coal and steel output soared, yet boots, soap, and warm flats stayed desperately scarce."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Stalin put steel and power plants far ahead of workers’ daily comfort."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Stalin’s Five-Year Plans transformed heavy industry by..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "1becf4555f",
+        "prose_fp": "39760e40",
+        "question_hash": "d84c2c5295"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "From 1929, Stalin forced private peasant plots into state-run collective farms called kolkhozy."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Authorities deported better-off kulaks to Siberia while angry villagers slaughtered millions of cattle."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Harsh grain seizures and sealed borders killed nearly four million in Ukraine’s 1932–1933 Holodomor."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "State grain quotas turned rural resistance into catastrophic man-made famine."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Forced collectivisation triggered the Holodomor because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "79c613b43a",
+        "prose_fp": "0c0c5a29",
+        "question_hash": "08d946bcd7"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "After Sergei Kirov’s 1934 murder, Stalin’s NKVD staged Moscow Show Trials against Old Bolsheviks."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Over seven hundred thousand people were shot during the Great Terror of 1937–1938."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Millions entered Arctic and Siberian Gulag camps while families queued outside prisons in silence."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "NKVD terror crushed every real or imagined threat across Soviet society."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Stalin’s Great Terror spread nationwide fear through..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "44f8f4d470",
+        "prose_fp": "ec299f5d",
+        "question_hash": "63497efb0a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Schools cut illiteracy sharply, and millions of women entered engineering, medicine, and skilled work."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Women still carried unpaid housework in cramped flats beside grand 1935 Moscow Metro halls."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Heavy industry helped build tanks later, yet cost millions of lives in famine and camps."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Stalin’s USSR combined genuine industrial modernisation with immense human suffering."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Stalin’s transformation left a double legacy because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "a9c0664c41",
+        "prose_fp": "5a196328",
+        "question_hash": "e31dc40d6a"
+      }
+    ],
+    "l3_qing_fall_mao_1949": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "An October 1911 army mutiny at Wuchang ended the Qing Dynasty and two thousand years of emperors."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Sun Yat-sen became provisional president in 1912, promising unity, democracy, and better livelihoods."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Lacking a loyal army, China broke apart under rival provincial warlords after 1916."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Toppling the emperor proved far easier than uniting China under one republic."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "China fractured into warlord territories after 1911 because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "2eb84b0011",
+        "prose_fp": "f0b630a0",
+        "question_hash": "ba87b8cb35"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "On 4 May 1919, three thousand Beijing students protested Versailles giving Shandong ports to Japan."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "The May Fourth Movement energised both the Nationalist Guomindang and the new 1921 CCP."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "In April 1927, Chiang Kai-shek massacred Shanghai Communists, splitting the two parties in blood."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Youth protest sparked modern politics before Chiang’s 1927 purge began civil strife."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "1919 and 1927 reshaped Chinese politics by..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "55364b1500",
+        "prose_fp": "0e7c852c",
+        "question_hash": "1ac70141ec"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Unlike Lenin, Mao Zedong built Communist strength among China’s rural peasantry in Jiangxi."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Surrounded in October 1934, 86,000 Red Army fighters trekked six thousand miles on the Long March."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Fewer than ten thousand reached caves at Yan’an, yet Mao emerged as undisputed leader."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Surviving the Long March forged Mao’s rural strategy and political legend."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "The Long March became a turning point for Mao because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "2b6a5f3913",
+        "prose_fp": "cc950446",
+        "question_hash": "79a1ae20f4"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Japan launched full-scale war in July 1937, inflicting heavy Nationalist losses at Shanghai and Nanjing."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Inflation, corruption, and harsh conscription battered Chiang Kai-shek’s inland capital at Chongqing."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Disciplined Red Army soldiers paid fairly for food, multiplying CCP village membership twentyfold."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "War against Japan weakened Nationalist cities while boosting Communist rural support."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "The 1937–1945 war with Japan helped the Communists because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "03c9b587f1",
+        "prose_fp": "9402297c",
+        "question_hash": "9457f1b05e"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Civil war resumed in 1946, with peasants supplying the People’s Liberation Army against collapsing Nationalist zones."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Chiang fled to Taiwan, and Mao proclaimed the People’s Republic of China on 1 October 1949."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Mainland unity returned after decades of war, though poverty and one-party power remained."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "1949 marked huge political change alongside deep social continuities."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "By October 1949, China had changed dramatically because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "be11bac22d",
+        "prose_fp": "a02959fa",
+        "question_hash": "56339c0578"
+      }
+    ],
+    "l4_red_china_great_leap": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "The June 1950 Land Reform Law divided nearly half of China’s farmland among 300 million peasants."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Speak bitterness village tribunals broke landlord power while killing roughly one million landlords."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Beijing ended runaway inflation while tightening strict single-party rule over press and politics."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Land reform won wide peasant backing while cementing one-party control."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "The 1950 Land Reform Law changed villages by..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "0072cf8418",
+        "prose_fp": "32479672",
+        "question_hash": "48ffb44ea8"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "The May 1950 Marriage Law banned arranged child marriages and gave women equal divorce rights."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "1953 voter cards, simplified characters, night schools, and vaccines sharply lifted literacy and health."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "China’s First Five-Year Plan expanded Anshan steelworks and opened the Wuhan Yangtze Bridge."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Early 1950s reforms delivered real gains in rights, health, and modern industry."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Ordinary Chinese citizens saw real gains in 1950–1957 through..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "f6c94118a5",
+        "prose_fp": "52fa472d",
+        "question_hash": "6884b63d20"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "In 1958, Mao launched the Great Leap Forward to overtake Britain’s steel output in fifteen years."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Giant People’s Communes merged up to 50,000 villagers into shared dining halls and state farms."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Wiping out sparrows in the Four Pests drive allowed locust swarms to devour grain harvests."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Impatient mass campaigns disrupted both rural farming and natural insect control."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "People’s Communes and the Four Pests drive hurt farming because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "193f293883",
+        "prose_fp": "70e19fae",
+        "question_hash": "d7f356fc0e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Peasants melted pots and ploughs in clay backyard furnaces into useless brittle iron while crops rotted."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "At Lushan in July 1959, Mao purged Defence Minister Peng Dehuai for honestly warning of hunger."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "False harvest boasts and harsh taxes caused the 1959–1962 Great Chinese Famine killing 30–45 million."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Silencing honest critics turned reckless targets into one of history’s worst famines."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "The Great Chinese Famine became so deadly because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "1203b7dade",
+        "prose_fp": "676ae42f",
+        "question_hash": "19b39465bb"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "From 1961, Liu Shaoqi and Deng Xiaoping closed dining halls, allowed small family plots, and imported grain."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Village markets reopened and harvests slowly recovered across devastated rural provinces."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "1949–1962 proved significant for both lasting social reforms and the tragic cost of unchecked rule."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Recovery saved lives yet opened a bitter split between Mao and practical leaders."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "1949–1962 marked a pivotal turning point because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "30be4d2dbe",
+        "prose_fp": "f0a3d563",
+        "question_hash": "39a7c3f029"
+      }
+    ],
+    "l5_cultural_revolution_youth": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Sidelined after the famine, Mao feared leaders like Liu Shaoqi were drifting away from revolution."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "In July 1966, photos of Mao swimming the Yangtze River at Wuhan signalled his comeback."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Mao urged youth to rebel as eleven million teens waved Little Red Books in Tiananmen Square."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Mao bypassed senior party committees by mobilising teenagers directly."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Mao appealed straight to China’s young people in 1966 because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "3b86835d66",
+        "prose_fp": "26ca58fd",
+        "question_hash": "1b99f663bd"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Schools slammed shut as teenage Red Guards attacked the Four Olds across Chinese cities."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Youths smashed old shop signs, burned books, and ransacked the Temple of Confucius at Qufu."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Handwritten dazibao posters and public struggle sessions humiliated teachers, writers, and Liu Shaoqi."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Youth mobilisation quickly turned against education, heritage, and senior officials."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Red Guards disrupted everyday Chinese society by..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "4ee7a4a250",
+        "prose_fp": "110a2ddf",
+        "question_hash": "5821b26697"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Official posters painted Mao glowing like a sun above smiling workers, soldiers, and minority citizens."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Families hung Mao’s portrait indoors, wore enamel badges, and quoted the Little Red Book daily."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Eyewitness records expose rival Red Guard gun battles in Shanghai and Wuhan behind those smiles."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "State art showed spotless harmony while real streets faced faction fighting and fear."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Official posters differed sharply from street reality because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "23c9094fab",
+        "prose_fp": "ae496680",
+        "question_hash": "0963e47dfc"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "By 1968, Mao ordered the army to disarm Red Guards and launched the xiaxiang campaign."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Roughly seventeen million urban teenagers were sent to distant farms in Heilongjiang, Shaanxi, and Yunnan."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Hard labour, lost university exams, and seeing village poverty quietly shattered faith in propaganda."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Xiaxiang cleared cities while unintentionally opening teens’ eyes to rural hardship."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "The xiaxiang movement changed young people’s views because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "898ee0ba37",
+        "prose_fp": "8ed93c75",
+        "question_hash": "a6aac40aee"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Mao’s death in September 1976 and arresting the Gang of Four ended ten years of turmoil."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Universities reopened entrance exams in 1977 for a scarred generation eager to study again."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Comparing posters and honour certificates with dazibao photos and memoirs exposes propaganda versus reality."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Historians cross-examine state propaganda against eyewitness sources for truth."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Comparing official posters with eyewitness accounts reveals..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "a26fd6421c",
+        "prose_fp": "79e50bdd",
+        "question_hash": "57a7b08484"
+      }
+    ],
+    "l6_comparing_revolutions_1900_1976": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "In 1917, Lenin’s Bolsheviks seized Petrograd overnight before fighting a civil war across Russia."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Mao took the reverse path, spending twenty-two years building rural peasant bases after 1927."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Only after surrounding cities from the countryside did the PLA march into Beijing in 1949."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Russia’s revolution started in cities, whereas China’s rose from peasant villages."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Lenin’s 1917 path differed from Mao’s 1949 path because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "6110495207",
+        "prose_fp": "02e71e71",
+        "question_hash": "3fccd3aba2"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Stalin and Mao both built totalitarian one-party states, glowing personality cults, and command economies."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Forced collective farming caused man-made mass famines in both Ukraine and China."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Yet Stalin policed via secret NKVD bureaucracy while Mao unleashed teenage Red Guards against officials."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Shared totalitarian goals still produced distinct methods of political control."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Stalin and Mao shared totalitarian tools, yet differed because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "556f213f86",
+        "prose_fp": "ba06b158",
+        "question_hash": "f8caf92f2b"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Historians holding The Traditional View stress how ruthless leaders drove both revolutions from above."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Richard Pipes viewed October 1917 as an armed minority coup leading straight to Stalin’s police state."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Frank Dikötter used local Chinese archives to highlight Mao’s top-down force and famine toll."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Top-down archives stress dictators’ orders, secret police, and state force."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Traditional historians like Pipes and Dikötter argue..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "50bdfbbab9",
+        "prose_fp": "8b891793",
+        "question_hash": "5d5473fdc8"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Historians of The Modern View study everyday life to show ordinary agency from below."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Sheila Fitzpatrick and Orlando Figes highlighted Soviet workers, women, and wartime popular anger."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Rana Mitter showed May Fourth students, villagers, textile workers, and barefoot doctors shaped modern China."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Social history reveals how ordinary citizens sought rights, schools, and survival."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Modern social historians challenge top-down views by showing..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "74db07adc3",
+        "prose_fp": "9fa1d469",
+        "question_hash": "3e75d58fec"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opening fact",
+            "bullet": "Historians disagree because state decrees and NKVD files highlight control from above."
+          },
+          {
+            "hint": "Key detail",
+            "bullet": "Letters, factory records, and rural oral histories reveal ordinary people’s agency from below."
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Popular fury enabled revolution, yet totalitarian states later turned it into industry beside tragedy."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Key link",
+            "bullet": "Evidence selection explains rival verdicts—and both lenses belong together."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Historians disagree on 1900–1976 because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "3a50143467",
+        "prose_fp": "f37fc7c8",
+        "question_hash": "b676d92f30"
+      }
+    ]
+  }
+}

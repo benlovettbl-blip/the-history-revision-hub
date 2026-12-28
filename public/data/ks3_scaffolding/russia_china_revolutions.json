@@ -1,0 +1,304 @@
+{
+  "unitId": "russia_china_revolutions",
+  "version": 1,
+  "lessons": {
+    "l1_tsarist_collapse_1917": {
+      "archetype": "chronological_causal_web",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[1.1–1.2]",
+          "hint": "Check [1.1–1.2]: Pair Bloody Sunday (1905) with First World War strain.",
+          "check": "Shooting unarmed marchers in 1905 broke trust in the Tsar, while five million war casualties, Rasputin scandals, and soaring bread prices pushed Petrograd to breaking point."
+        },
+        {
+          "index": 1,
+          "stageRef": "[1.3]",
+          "hint": "Check [1.3]: Connect women mill workers with the Volynsky regiment mutiny.",
+          "check": "Petrograd women textile workers sparked strikes on International Women’s Day, and garrison soldiers mutinied, forcing Nicholas II to abdicate at Pskov in March 1917."
+        },
+        {
+          "index": 2,
+          "stageRef": "[1.4–1.5]",
+          "hint": "Check [1.4–1.5]: Link Dual Power, staying at war, and Trotsky’s Red Guards.",
+          "check": "Provisional ministers stayed in the war and delayed land reform, letting Lenin’s “Peace, Bread, and Land” and armed Red Guards seize Petrograd in October 1917."
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "Wartime hunger turned old distrust into city-wide mutiny."
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "Dual Power and staying at war opened the door to Bolsheviks."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "counterfactual",
+          "stageRef": "[1.4–1.5]",
+          "hint": "Think about why soldiers and peasants backed Lenin’s slogan after April 1917.",
+          "check": "Leaving the First World War and granting land in spring 1917 would have removed Lenin’s strongest slogan and helped the Provisional Government keep army backing."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[1.1]",
+          "hint": "Notice how respectfully workers addressed Nicholas II before troops fired.",
+          "check": "Shooting peaceful petitioners who still called the Tsar “Sire” shattered ordinary people’s loyalty long before 1914."
+        }
+      ]
+    },
+    "l2_civil_war_stalin_terror": {
+      "archetype": "consequence_shockwave_audit",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[2.2, 2.5]",
+          "hint": "Check [2.2, 2.5]: Pair Magnitogorsk and DnieproGES with scarce everyday goods.",
+          "check": "Five-Year Plans built Magnitogorsk steelworks, DnieproGES dam, and the Moscow Metro while slashing illiteracy, yet boots, soap, and warm flats stayed scarce."
+        },
+        {
+          "index": 1,
+          "stageRef": "[2.3]",
+          "hint": "Check [2.3]: Link forced kolkhozy and grain quotas to 1932–1933 Ukraine.",
+          "check": "Forced collectivisation deported kulaks, triggered mass cattle slaughter, and caused the 1932–1933 Ukrainian Holodomor killing nearly four million people."
+        },
+        {
+          "index": 2,
+          "stageRef": "[2.4–2.5]",
+          "hint": "Check [2.4–2.5]: Connect Kirov’s death, NKVD arrests, Gulag camps, and women workers.",
+          "check": "Stalin’s Great Terror shot over 700,000 people and filled Arctic Gulag camps, leaving daily fear alongside women’s double burden of skilled work and housework."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "verdictPrompt",
+          "stageRef": "[2.3–2.5]",
+          "hint": "Weigh heavy industrial growth against famine and midnight arrests.",
+          "check": "Industrial factories and schools transformed Soviet cities, yet the Holodomor famine and Great Terror scarred families for generations at a staggering human price."
+        }
+      ]
+    },
+    "l3_qing_fall_mao_1949": {
+      "archetype": "living_graph",
+      "points": [
+        {
+          "score": 7,
+          "hint": "Check [3.1]: Wuchang ended 2,000 years of emperors and founded Sun Yat-sen’s republic.",
+          "check": "Score ~7 (bold hope as the 1911 Xinhai Revolution ended the Qing Dynasty and declared a republic)."
+        },
+        {
+          "score": 3,
+          "hint": "Check [3.1–3.2]: Warlords split China after 1916, sparking angry May Fourth protests in 1919.",
+          "check": "Score ~3 (deep fragmentation under rival warlords and foreign humiliation at Versailles)."
+        },
+        {
+          "score": 4,
+          "hint": "Check [3.2–3.3]: Chiang purged Shanghai Communists in 1927; Mao survived the Long March to Yan’an.",
+          "check": "Score ~4 (bitter civil split, though Mao built rural peasant leadership by 1935)."
+        },
+        {
+          "score": 2,
+          "hint": "Check [3.4]: Full-scale Japanese invasion in 1937 devastated cities like Shanghai and Nanjing.",
+          "check": "Score ~2 (terrifying wartime suffering and inflation, even as CCP village support surged)."
+        },
+        {
+          "score": 8,
+          "hint": "Check [3.5]: Mao proclaimed a unified People’s Republic in Beijing on 1 October 1949.",
+          "check": "Score ~8 (mainland unity returned under the PRC, though poverty and one-party rule remained)."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "closingPrompt",
+          "stageRef": "[3.1, 3.4–3.5]",
+          "hint": "Link warlord chaos and Japanese invasion to why the curve rose only in 1949.",
+          "check": "Decades of warlord division and Japanese invasion battered Nationalist zones, letting the peasant-backed PLA unify mainland China in 1949 while poverty and single-party power endured."
+        }
+      ]
+    },
+    "l4_red_china_great_leap": {
+      "archetype": "d3_geo_significance_matrix",
+      "map": {
+        "viewBox": "0 0 680 265",
+        "pins": [
+          {
+            "id": "beijing",
+            "num": 1,
+            "x": 404.3,
+            "y": 120.5,
+            "label": "Beijing (1950)",
+            "group": "primary",
+            "stageRef": "[4.1–4.2]",
+            "hint": "Check [4.1–4.2]: Which two landmark 1950 laws were issued from Beijing?",
+            "check": "The June 1950 Land Reform Law and May 1950 Marriage Law reshaped rural land and women’s rights.",
+            "mapLabel": "Beijing",
+            "labelPos": "left"
+          },
+          {
+            "id": "anshan",
+            "num": 2,
+            "x": 439.9,
+            "y": 111.9,
+            "label": "Anshan Steel",
+            "group": "secondary",
+            "stageRef": "[4.2]",
+            "hint": "Check [4.2]: What succeeded here during China’s First Five-Year Plan?",
+            "check": "Soviet engineers helped expand modern blast furnaces at Anshan before 1958.",
+            "mapLabel": "Anshan",
+            "labelPos": "right"
+          },
+          {
+            "id": "henan",
+            "num": 3,
+            "x": 389.3,
+            "y": 155.5,
+            "label": "Henan Communes",
+            "group": "primary",
+            "stageRef": "[4.3–4.4]",
+            "hint": "Check [4.3–4.4]: Link 1958 communes and false harvest boasts to famine.",
+            "check": "First People’s Communes opened in Henan in 1958, later suffering severe 1959–1962 famine losses.",
+            "mapLabel": "Henan",
+            "labelPos": "left"
+          },
+          {
+            "id": "lushan",
+            "num": 4,
+            "x": 402.1,
+            "y": 188.6,
+            "label": "Lushan (1959)",
+            "group": "primary",
+            "stageRef": "[4.4]",
+            "hint": "Check [4.4] and Source E: Who warned Mao here in July 1959?",
+            "check": "Defence Minister Peng Dehuai warned Mao of hunger and wasted furnaces, only to be purged.",
+            "mapLabel": "Lushan",
+            "labelPos": "left"
+          },
+          {
+            "id": "shanghai",
+            "num": 5,
+            "x": 431.6,
+            "y": 178.2,
+            "label": "Shanghai Literacy",
+            "group": "secondary",
+            "stageRef": "[4.2]",
+            "hint": "Check [4.2] and Source B: How did urban workers learn to read fast?",
+            "check": "Illustrated pocket booklets, simplified characters, and night classes lifted literacy rapidly.",
+            "mapLabel": "Shanghai",
+            "labelPos": "right"
+          }
+        ]
+      },
+      "cells": {
+        "sig_0": {
+          "stageRef": "[4.1–4.2]",
+          "hint": "Check [4.1–4.2]: Pair 300 million peasants with the May 1950 Marriage Law.",
+          "check": "Score 5/5: Giving land to 300 million farmers and outlawing arranged child marriages transformed family life, even alongside violent landlord tribunals."
+        },
+        "sig_1": {
+          "stageRef": "[4.2]",
+          "hint": "Check [4.2]: Connect simplified characters, vaccines, Anshan, and Wuhan.",
+          "check": "Score 4/5: Mass literacy drives, clean water, vaccines doubling life expectancy, and First Five-Year Plan steel brought real everyday gains."
+        },
+        "sig_2": {
+          "stageRef": "[4.3–4.4]",
+          "hint": "Check [4.3–4.4]: Link communes, backyard furnaces, sparrows, and Lushan.",
+          "check": "Score 5/5: Unchecked one-man rule and silencing Peng Dehuai turned reckless policies into the 1959–1962 Great Chinese Famine killing 30–45 million people."
+        }
+      },
+      "prompts": [
+        {
+          "id": "verdict",
+          "stageRef": "[4.5]",
+          "hint": "Explain why historians cannot look at only 1950–1957 or only 1958–1962.",
+          "check": "Early reforms truly widened women’s rights, literacy, and healthcare, yet the Great Leap Forward proved how unchecked power turned bold ambition into catastrophic famine."
+        }
+      ]
+    },
+    "l5_cultural_revolution_youth": {
+      "archetype": "centrepiece_source_halo",
+      "hotspots": [
+        {
+          "num": 1,
+          "xPct": 63,
+          "yPct": 30,
+          "label": "Radiant Mao as Sun",
+          "stageRef": "[5.3]",
+          "hint": "Look at Mao’s giant smiling head with golden rays streaming outwards.",
+          "check": "Painting Mao as a glowing sun built an intense personality cult showing him as an all-wise, almost godlike guide."
+        },
+        {
+          "num": 2,
+          "xPct": 24,
+          "yPct": 22,
+          "label": "Bold Red Slogan",
+          "stageRef": "[5.1, 5.3]",
+          "hint": "Notice both Chinese characters and Pinyin letters printed in bold red.",
+          "check": "The slogan claims Mao Zedong Thought lights the entire Cultural Revolution, using Pinyin so young and newly literate readers could chant it."
+        },
+        {
+          "num": 3,
+          "xPct": 32,
+          "yPct": 58,
+          "label": "Crimson Flag Wave",
+          "stageRef": "[5.2–5.3]",
+          "hint": "Look at the unbroken wall of waving red flags behind the crowd.",
+          "check": "The towering sea of crimson flags creates a mood of unstoppable mass unity—hiding bitter rival Red Guard faction fights."
+        },
+        {
+          "num": 4,
+          "xPct": 50,
+          "yPct": 78,
+          "label": "Marchers & Quotation Books",
+          "stageRef": "[5.1, 5.4]",
+          "hint": "Look closely at what every worker, soldier, and minority citizen clutches at chest height.",
+          "check": "Every smiling figure clutches a white-covered quotation booklet in spotless order, concealing closed schools, dazibao fear, and 17 million sent-down teens."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "closingPrompt",
+          "stageRef": "[5.3, 5.5]",
+          "hint": "Contrast what propaganda reveals about Mao’s aims with what Sources B, C, and E expose.",
+          "check": "Source A is valuable evidence of the state’s personality cult and idealised message, while street photos and xiaxiang memoirs expose the chaos and lost schooling hidden behind it."
+        }
+      ]
+    },
+    "l6_comparing_revolutions_1900_1976": {
+      "archetype": "historian_extract_audit",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[6.2–6.3]",
+          "hint": "Check [6.2–6.3]: Name Russian and Chinese events supporting Pipes and Dikötter.",
+          "check": "Lenin’s overnight October takeover, Stalin’s NKVD purges and Holodomor grain quotas, and Mao’s Lushan purge and Great Leap famine."
+        },
+        "r0_c2": {
+          "stageRef": "[6.1, 6.4]",
+          "hint": "Check [6.1, 6.4]: Name grassroots evidence stressed by Fitzpatrick, Figes, and Mitter.",
+          "check": "1917 Petrograd women strikers, 1919 May Fourth students, peasant wheelbarrows for the PLA, Soviet women engineers, the 1950 Marriage Law, and barefoot doctors."
+        },
+        "r1_c1": {
+          "stageRef": "[6.4–6.5]",
+          "hint": "Check [6.4–6.5]: What does a purely top-down view miss?",
+          "check": "Misses genuine popular anger before revolution and real everyday agency as ordinary people pursued schooling, rights, and survival."
+        },
+        "r1_c2": {
+          "stageRef": "[6.2, 6.5]",
+          "hint": "Check [6.2, 6.5]: What grim truth must social historians never overlook?",
+          "check": "Must never downplay single-party censorship, NKVD arrest lists, Gulag camps, or the tens of millions killed in state-driven famines."
+        }
+      },
+      "prompts": [
+        {
+          "id": "verdictPrompt",
+          "stageRef": "[6.5]",
+          "hint": "Explain why evidence selection drives disagreement and how both forces worked together.",
+          "check": "Historians disagree because state archives highlight cruelty from above while diaries and factory records show agency from below; both forces combined to shape Russia and China."
+        }
+      ]
+    }
+  }
+}

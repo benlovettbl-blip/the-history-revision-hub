@@ -1,0 +1,637 @@
+{
+  "unitId": "russia_china_revolutions",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Revolutions of the East: Russia & China (1900–1976)",
+  "eyebrow": "KEY STAGE 3 HISTORY • YEAR 9 REVOLUTIONS CHRONOLOGY • 18 MILESTONES",
+  "beatLabels": {
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Leads To →"
+  },
+  "streamFilters": [],
+  "eras": [
+    {
+      "id": "era_1",
+      "code": "Part 1",
+      "badge": "PART 1 • 1905–1917",
+      "pillLabel": "Empires Crack",
+      "title": "Part 1: Bloody Sunday, Xinhai 1911 & Russia’s 1917 Revolutions (1905–1917)",
+      "color": "#991b1b",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "era_2",
+      "code": "Part 2",
+      "badge": "PART 2 • 1918–1939",
+      "pillLabel": "Stalin & Long March",
+      "title": "Part 2: Civil War, May Fourth, Five-Year Plans, Holodomor & Long March (1918–1939)",
+      "color": "#b45309",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "era_3",
+      "code": "Part 3",
+      "badge": "PART 3 • 1937–1962",
+      "pillLabel": "1949 & Great Leap",
+      "title": "Part 3: War With Japan, PRC Founding & Great Leap Forward (1937–1962)",
+      "color": "#0f766e",
+      "accent": "#0d9488",
+      "softBg": "#f0fdfa",
+      "softBorder": "#99f6e4"
+    },
+    {
+      "id": "era_4",
+      "code": "Part 4",
+      "badge": "PART 4 • 1966–1977",
+      "pillLabel": "Cultural Revolution",
+      "title": "Part 4: Red Guards, Xiaxiang & Mao’s Legacy (1966–1977)",
+      "color": "#1e3a8a",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    }
+  ],
+  "milestones": [
+    {
+      "num": 1,
+      "id": "rcr_ms_1",
+      "era": "era_1",
+      "date": "22 Jan 1905",
+      "shortDate": "1905",
+      "shortTitle": "Bloody Sunday",
+      "title": "Imperial Troops Fire on Marchers Outside Winter Palace",
+      "specTag": "Enquiry 1",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l1_bloody_sunday_1905.jpg",
+      "imageCaption": "Kossak painting of Bloody Sunday.",
+      "catalyst": "Factory hands and poor families marched carrying a peaceful petition.",
+      "turningPoint": "Troops killed over **100 unarmed marchers** on Bloody Sunday.",
+      "impact": "Shattered ordinary Russians’ faith in Tsar Nicholas II.",
+      "bridgeToNext": "Wartime defeats would finish what 1905 began.",
+      "keyAgents": [
+        "Father Georgy Gapon",
+        "Tsar Nicholas II"
+      ],
+      "keyTerms": [
+        {
+          "term": "Bloody Sunday",
+          "definition": "January 1905 shooting of unarmed petitioners in St Petersburg."
+        },
+        {
+          "term": "Duma",
+          "definition": "Elected Russian parliament promised in 1905 but curbed by the Tsar."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "id": "rcr_ms_2",
+      "era": "era_1",
+      "date": "Oct 1911",
+      "shortDate": "1911",
+      "shortTitle": "Xinhai Revolution",
+      "title": "Wuchang Mutiny Ends China’s Qing Dynasty",
+      "specTag": "Enquiry 3",
+      "lessonIndex": 2,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l3_xinhai_1911.jpg",
+      "imageCaption": "Republican flags in Shanghai, 1911.",
+      "catalyst": "Foreign pressure and internal anger weakened the Qing throne.",
+      "turningPoint": "Rebels at **Wuchang** toppled **2,000 years** of imperial rule.",
+      "impact": "Sun Yat-sen declared a republic, though warlords soon split China.",
+      "bridgeToNext": "Youth anger erupted in Beijing in 1919.",
+      "keyAgents": [
+        "Sun Yat-sen",
+        "Emperor Puyi"
+      ],
+      "keyTerms": [
+        {
+          "term": "Qing Dynasty",
+          "definition": "China’s last imperial ruling family, ending in 1912."
+        },
+        {
+          "term": "Xinhai Revolution",
+          "definition": "The 1911 uprising replacing emperors with the Republic of China."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "id": "rcr_ms_3",
+      "era": "era_1",
+      "date": "Feb–Mar 1917",
+      "shortDate": "Feb 1917",
+      "shortTitle": "February Revolution",
+      "title": "Petrograd Women’s Strikes & Army Mutiny End Tsarism",
+      "specTag": "Enquiry 1",
+      "lessonIndex": 0,
+      "stageNum": 3,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l1_womens_day_petrograd.jpg",
+      "imageCaption": "Petrograd women marching in 1917.",
+      "catalyst": "Five million war losses and freezing bread queues hit Petrograd.",
+      "turningPoint": "Women mill workers struck and **garrison troops mutinied**.",
+      "impact": "Nicholas II abdicated at Pskov, ending 300 years of Romanov rule.",
+      "bridgeToNext": "Uneasy Dual Power left Russia divided.",
+      "keyAgents": [
+        "Petrograd Women Workers",
+        "Tsar Nicholas II"
+      ],
+      "keyTerms": [
+        {
+          "term": "Provisional Government",
+          "definition": "Temporary cabinet that stayed in the First World War after March 1917."
+        },
+        {
+          "term": "Soviet",
+          "definition": "Elected workers’ and soldiers’ council holding real military loyalty."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "id": "rcr_ms_4",
+      "era": "era_1",
+      "date": "25 Oct 1917",
+      "shortDate": "Oct 1917",
+      "shortTitle": "October Revolution",
+      "title": "Lenin & Trotsky’s Bolsheviks Seize Petrograd",
+      "specTag": "Enquiry 1",
+      "lessonIndex": 0,
+      "stageNum": 5,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l1_aurora_cruiser.jpg",
+      "imageCaption": "Cruiser Aurora signal ship.",
+      "catalyst": "Provisional ministers stayed at war and delayed peasant land reform.",
+      "turningPoint": "Armed **Red Guards** took bridges, stations, and the Winter Palace.",
+      "impact": "Bolsheviks launched the world’s first Communist-led state.",
+      "bridgeToNext": "Three years of brutal civil war followed.",
+      "keyAgents": [
+        "Vladimir Lenin",
+        "Leon Trotsky"
+      ],
+      "keyTerms": [
+        {
+          "term": "Bolsheviks",
+          "definition": "Lenin’s disciplined radical party promising Peace, Bread, and Land."
+        },
+        {
+          "term": "Red Guards",
+          "definition": "Armed Petrograd factory militias organised by Trotsky."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "id": "rcr_ms_5",
+      "era": "era_2",
+      "date": "1918–1921",
+      "shortDate": "1918–21",
+      "shortTitle": "Russian Civil War",
+      "title": "Red Army Defeats White Armies Across Russia",
+      "specTag": "Enquiry 2",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l2_red_army_parade_1920.jpg",
+      "imageCaption": "Red Army troops in Kharkiv, 1920.",
+      "catalyst": "Royalist and anti-Bolshevik armies attacked the new Soviet state.",
+      "turningPoint": "Holding Moscow and central rails won **Red Army** victory.",
+      "impact": "Left millions dead and cemented strict single-party rule.",
+      "bridgeToNext": "Meanwhile, student protests erupted in Beijing.",
+      "keyAgents": [
+        "Leon Trotsky",
+        "Joseph Stalin"
+      ],
+      "keyTerms": [
+        {
+          "term": "Red Army",
+          "definition": "Bolshevik military force built by Trotsky during the Civil War."
+        },
+        {
+          "term": "Cheka",
+          "definition": "Early Bolshevik secret police suppressing opposition."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "id": "rcr_ms_6",
+      "era": "era_2",
+      "date": "4 May 1919",
+      "shortDate": "1919",
+      "shortTitle": "May Fourth Movement",
+      "title": "Beijing Students Protest the Treaty of Versailles",
+      "specTag": "Enquiry 3",
+      "lessonIndex": 2,
+      "stageNum": 2,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l3_may_fourth_1919.jpg",
+      "imageCaption": "Beijing students protesting in May 1919.",
+      "catalyst": "Versailles handed former German Shandong ports to Japan.",
+      "turningPoint": "**Three thousand students** marched to Tiananmen sparking boycotts.",
+      "impact": "Energised modern Chinese nationalism and the 1921 Communist Party.",
+      "bridgeToNext": "Nationalists and Communists soon clashed in 1927.",
+      "keyAgents": [
+        "Beijing University Students"
+      ],
+      "keyTerms": [
+        {
+          "term": "May Fourth Movement",
+          "definition": "1919 student and cultural movement demanding national independence."
+        },
+        {
+          "term": "Guomindang",
+          "definition": "China’s Nationalist Party led later by Chiang Kai-shek."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "id": "rcr_ms_7",
+      "era": "era_2",
+      "date": "Apr 1927",
+      "shortDate": "1927",
+      "shortTitle": "Shanghai Split",
+      "title": "Chiang Kai-shek Purges Communist Allies in Shanghai",
+      "specTag": "Enquiry 3",
+      "lessonIndex": 2,
+      "stageNum": 2,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l3_sun_yat_sen.jpg",
+      "imageCaption": "Legacy of the 1912 republic splits.",
+      "catalyst": "Nationalist and Communist wings distrusted each other’s goals.",
+      "turningPoint": "**Chiang Kai-shek** massacred Shanghai Communists and unionists.",
+      "impact": "Drove Mao Zedong into rural hills to build peasant bases.",
+      "bridgeToNext": "Nationalist encirclement forced the Long March.",
+      "keyAgents": [
+        "Chiang Kai-shek",
+        "Mao Zedong"
+      ],
+      "keyTerms": [
+        {
+          "term": "Guomindang",
+          "definition": "Nationalist Party ruling Nanjing after 1927."
+        },
+        {
+          "term": "Peasantry",
+          "definition": "Rural farmers whom Mao made the core of China’s revolution."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "id": "rcr_ms_8",
+      "era": "era_2",
+      "date": "1928–1932",
+      "shortDate": "1928–32",
+      "shortTitle": "Five-Year Plans",
+      "title": "Stalin Launches Steel Cities & DnieproGES Dam",
+      "specTag": "Enquiry 2",
+      "lessonIndex": 1,
+      "stageNum": 2,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l2_dnieproges_dam.jpg",
+      "imageCaption": "DnieproGES turbine assembly, 1932.",
+      "catalyst": "Stalin vowed to close a 100-year industrial gap in ten years.",
+      "turningPoint": "Giant plants rose at **Magnitogorsk** and **DnieproGES**.",
+      "impact": "Heavy output surged while everyday clothes and flats stayed scarce.",
+      "bridgeToNext": "Funding factories drove brutal rural grain seizures.",
+      "keyAgents": [
+        "Joseph Stalin",
+        "Soviet Factory Workers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Five-Year Plans",
+          "definition": "Strict state industrial targets transforming the Soviet economy."
+        },
+        {
+          "term": "Command Economy",
+          "definition": "System where state planners set all output targets and quotas."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "rcr_ms_9",
+      "era": "era_2",
+      "date": "1932–1933",
+      "shortDate": "1932–33",
+      "shortTitle": "The Holodomor",
+      "title": "Collectivisation & Grain Seizures Devastate Ukraine",
+      "specTag": "Enquiry 2",
+      "lessonIndex": 1,
+      "stageNum": 3,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l2_dekulakisation_1930.jpg",
+      "imageCaption": "Evicted Ukrainian peasants, 1930.",
+      "catalyst": "Forced kolkhozy and kulak deportations wrecked rural harvests.",
+      "turningPoint": "Brigades seized grain and sealed borders across **Ukraine**.",
+      "impact": "Nearly **four million** perished in Ukraine’s Holodomor famine.",
+      "bridgeToNext": "State terror soon swept cities and party ranks.",
+      "keyAgents": [
+        "Ukrainian Villagers",
+        "Joseph Stalin"
+      ],
+      "keyTerms": [
+        {
+          "term": "Collectivisation",
+          "definition": "Forcing private peasant plots into state-controlled kolkhozy."
+        },
+        {
+          "term": "Holodomor",
+          "definition": "Catastrophic 1932–33 Ukrainian famine worsened by state seizures."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "rcr_ms_10",
+      "era": "era_2",
+      "date": "1934–1935",
+      "shortDate": "1934–35",
+      "shortTitle": "The Long March",
+      "title": "Chinese Red Army Treks 6,000 Miles to Yan’an",
+      "specTag": "Enquiry 3",
+      "lessonIndex": 2,
+      "stageNum": 3,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l3_long_march_red_army.jpg",
+      "imageCaption": "Red Army survivors in Shaanxi.",
+      "catalyst": "Nationalist armies encircled Mao’s southern Jiangxi base.",
+      "turningPoint": "**86,000 fighters** crossed icy passes and **Luding Bridge**.",
+      "impact": "Fewer than 10,000 reached Yan’an, making Mao undisputed CCP leader.",
+      "bridgeToNext": "Japan’s 1937 invasion soon transformed China.",
+      "keyAgents": [
+        "Mao Zedong",
+        "Red Army Marchers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Long March",
+          "definition": "Six-thousand-mile 1934–35 Communist retreat to northern Shaanxi."
+        },
+        {
+          "term": "Yan’an",
+          "definition": "Shaanxi cave base where Mao rebuilt Communist rural strength."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "id": "rcr_ms_11",
+      "era": "era_2",
+      "date": "1936–1938",
+      "shortDate": "1936–38",
+      "shortTitle": "The Great Terror",
+      "title": "NKVD Show Trials, Executions & Arctic Gulag Camps",
+      "specTag": "Enquiry 2",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l2_yezhov_erased.jpg",
+      "imageCaption": "Stalin and NKVD chief Yezhov, 1937.",
+      "catalyst": "Sergei Kirov’s 1934 murder gave Stalin a pretext for purges.",
+      "turningPoint": "The **NKVD** shot over **700,000 citizens** in two years.",
+      "impact": "Millions entered Gulag camps while censors erased fallen rivals.",
+      "bridgeToNext": "Soviet industry later faced global war.",
+      "keyAgents": [
+        "Anna Akhmatova",
+        "Nikolai Yezhov"
+      ],
+      "keyTerms": [
+        {
+          "term": "Great Terror",
+          "definition": "1936–38 wave of Show Trials, NKVD arrests, and mass executions."
+        },
+        {
+          "term": "Gulag",
+          "definition": "Forced-labour prison camp network across Siberia and the Arctic."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "rcr_ms_12",
+      "era": "era_3",
+      "date": "1937–1945",
+      "shortDate": "1937–45",
+      "shortTitle": "War Against Japan",
+      "title": "Full-Scale Japanese Invasion Reshapes Chinese Politics",
+      "specTag": "Enquiry 3",
+      "lessonIndex": 2,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l3_sino_japanese_war_1937.jpg",
+      "imageCaption": "Chinese soldiers defending Shanghai, 1937.",
+      "catalyst": "After seizing Manchuria in 1931, Japan invaded central China.",
+      "turningPoint": "Bitter battles battered Nationalist armies while **CCP rural support** soared.",
+      "impact": "CCP membership multiplied twentyfold before civil war resumed.",
+      "bridgeToNext": "Peasant logistics carried the PLA to Beijing.",
+      "keyAgents": [
+        "Chiang Kai-shek",
+        "Chinese Villagers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Chongqing",
+          "definition": "Inland wartime capital of Nationalist China after 1937."
+        },
+        {
+          "term": "People’s Liberation Army",
+          "definition": "Disciplined Communist military force winning peasant support."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "id": "rcr_ms_13",
+      "era": "era_3",
+      "date": "1 Oct 1949",
+      "shortDate": "1949",
+      "shortTitle": "PRC Proclaimed",
+      "title": "Mao Zedong Declares the People’s Republic of China",
+      "specTag": "Enquiry 3",
+      "lessonIndex": 2,
+      "stageNum": 5,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l3_mao_prc_1949.jpg",
+      "imageCaption": "Mao atop Tiananmen Gate, 1949.",
+      "catalyst": "Hyperinflation weakened Nationalist cities while peasants supplied the PLA.",
+      "turningPoint": "Chiang fled to **Taiwan** and Mao proclaimed the **PRC** in Beijing.",
+      "impact": "United mainland China under single-party Communist rule.",
+      "bridgeToNext": "Sweeping 1950 social laws followed immediately.",
+      "keyAgents": [
+        "Mao Zedong",
+        "People’s Liberation Army"
+      ],
+      "keyTerms": [
+        {
+          "term": "People’s Republic of China",
+          "definition": "Communist Chinese state founded in Beijing on 1 October 1949."
+        },
+        {
+          "term": "Taiwan",
+          "definition": "Island where Chiang Kai-shek’s Nationalist government retreated in 1949."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "id": "rcr_ms_14",
+      "era": "era_3",
+      "date": "May–Jun 1950",
+      "shortDate": "1950",
+      "shortTitle": "Marriage & Land Laws",
+      "title": "New PRC Laws Transform Land Ownership & Women’s Rights",
+      "specTag": "Enquiry 4",
+      "lessonIndex": 3,
+      "stageNum": 2,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l4_women_voters_1953.jpg",
+      "imageCaption": "1953 women’s voter certificates.",
+      "catalyst": "Beijing moved swiftly to break landlord and patriarchal power.",
+      "turningPoint": "Laws ended **arranged child marriage** and shared land with **300 million**.",
+      "impact": "Literacy, vaccines, and women’s legal rights surged alongside landlord tribunals.",
+      "bridgeToNext": "Mao soon pushed far faster in 1958.",
+      "keyAgents": [
+        "Chinese Rural Women",
+        "Rural Village Medics"
+      ],
+      "keyTerms": [
+        {
+          "term": "Marriage Law",
+          "definition": "May 1950 reform banning arranged child marriage and granting equal divorce."
+        },
+        {
+          "term": "Land Reform Law",
+          "definition": "June 1950 law redistributing landlord estates to poor farmers."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "rcr_ms_15",
+      "era": "era_3",
+      "date": "1958–1962",
+      "shortDate": "1958–62",
+      "shortTitle": "Great Leap & Famine",
+      "title": "Communes, Lushan Purge & Great Chinese Famine",
+      "specTag": "Enquiry 4",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l4_backyard_furnaces_1958.jpg",
+      "imageCaption": "Clay backyard blast furnaces, 1958.",
+      "catalyst": "Mao vowed to overtake Britain’s steel via communes and backyard furnaces.",
+      "turningPoint": "Purging **Peng Dehuai** at Lushan silenced warnings of rural starvation.",
+      "impact": "Roughly **30 to 45 million** perished before Liu and Deng restored plots.",
+      "bridgeToNext": "Policy splits set up Mao’s 1966 strike-back.",
+      "keyAgents": [
+        "Peng Dehuai",
+        "Liu Shaoqi",
+        "Deng Xiaoping"
+      ],
+      "keyTerms": [
+        {
+          "term": "People’s Communes",
+          "definition": "Giant 1958 rural units replacing private family plots and kitchens."
+        },
+        {
+          "term": "Great Chinese Famine",
+          "definition": "1959–62 catastrophe caused by reckless commune targets and false quotas."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "id": "rcr_ms_16",
+      "era": "era_4",
+      "date": "Jul–Aug 1966",
+      "shortDate": "1966",
+      "shortTitle": "Red Guards & Four Olds",
+      "title": "Mao Swims the Yangtze & Launches Cultural Revolution",
+      "specTag": "Enquiry 5",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l5_sunshine_poster.jpg",
+      "imageCaption": "1966 Mao sunshine propaganda poster.",
+      "catalyst": "Sidelined after 1961, Mao feared rivals were abandoning revolution.",
+      "turningPoint": "**Eleven million youths** rallied in Beijing to smash the **Four Olds**.",
+      "impact": "Schools closed as dazibao walls and struggle sessions gripped cities.",
+      "bridgeToNext": "Street battles spiralled out of control by 1968.",
+      "keyAgents": [
+        "Mao Zedong",
+        "Teenage Red Guards"
+      ],
+      "keyTerms": [
+        {
+          "term": "Cultural Revolution",
+          "definition": "1966–76 mass political upheaval targeting rivals and old culture."
+        },
+        {
+          "term": "Dazibao",
+          "definition": "Handwritten big-character wall posters denouncing teachers and officials."
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "id": "rcr_ms_17",
+      "era": "era_4",
+      "date": "1968–1976",
+      "shortDate": "1968–76",
+      "shortTitle": "Sent-Down Youth",
+      "title": "Xiaxiang Sends 17 Million City Teens to Remote Farms",
+      "specTag": "Enquiry 5",
+      "lessonIndex": 4,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l5_xiaxiang_cert.jpg",
+      "imageCaption": "Hangzhou xiaxiang Honour Certificate.",
+      "catalyst": "Rival Red Guard factions fought street battles stalling factories.",
+      "turningPoint": "The PLA disarmed youth and launched **xiaxiang** rural relocation.",
+      "impact": "Hard labour and witnessing rural poverty quietly broke blind faith in slogans.",
+      "bridgeToNext": "A whole generation waited for schools to reopen.",
+      "keyAgents": [
+        "Sent-Down Urban Youth"
+      ],
+      "keyTerms": [
+        {
+          "term": "Xiaxiang",
+          "definition": "Down to the Countryside campaign sending 17 million urban teens to farms."
+        },
+        {
+          "term": "Little Red Book",
+          "definition": "Pocket quotations of Chairman Mao carried across China after 1966."
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "id": "rcr_ms_18",
+      "era": "era_4",
+      "date": "1976–1977",
+      "shortDate": "1976–77",
+      "shortTitle": "End of Mao Era",
+      "title": "Mao’s Death, Gang of Four Arrest & Historians’ Debate",
+      "specTag": "Enquiry 6",
+      "lessonIndex": 5,
+      "stageNum": 5,
+      "imageUrl": "/images/russia_china_revolutions/rcr_l6_mao_stalin_1949.jpg",
+      "imageCaption": "Mao and Stalin in Moscow, 1949.",
+      "catalyst": "Mao Zedong died in September 1976 after ten years of upheaval.",
+      "turningPoint": "Arresting the **Gang of Four** reopened university exams in **1977**.",
+      "impact": "Historians still weigh top-down terror against ordinary agency across 1900–76.",
+      "bridgeToNext": "Compare Russia and China’s full revolutionary arc.",
+      "keyAgents": [
+        "Sheila Fitzpatrick",
+        "Frank Dikötter",
+        "Rana Mitter"
+      ],
+      "keyTerms": [
+        {
+          "term": "The Traditional View",
+          "definition": "Interpretation stressing ruthless top-down dictators and secret police."
+        },
+        {
+          "term": "The Modern View",
+          "definition": "Social history highlighting ordinary workers’, women’s, and villagers’ agency."
+        }
+      ]
+    }
+  ]
+}

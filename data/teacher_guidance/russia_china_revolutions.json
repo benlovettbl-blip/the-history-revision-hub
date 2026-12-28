@@ -1,0 +1,164 @@
+{
+  "unit_id": "russia_china_revolutions",
+  "title": "Revolutions of the East: Russia & China (1900–1976)",
+  "year_group": "Year 9",
+  "overview": "Year 9 global depth and comparison unit exploring how twentieth-century revolutions transformed Russia (1900–1939) and China (1900–1976). Across six enquiries, pupils develop all six second-order historical concepts—Causation, Consequence, Change & Continuity, Historical Significance, Evidential Enquiry, and Historical Interpretations—through primary sources, interactive Historical GIS maps, structured oracy, and disciplined analytical writing.",
+  "safeguarding_and_impartiality": [
+    "Solemn Dignity on Mass Famine & Terror (Lessons 2 & 4): Present the 1932–1933 Ukrainian Holodomor, the Great Terror, Gulag camps, violent 1950 land tribunals, and the 1959–1962 Great Chinese Famine with calm, factual gravity—zero flippancy, zero gratuitous graphic detail, and zero victim-blaming.",
+    "Balanced Multi-Perspective Social History (All Lessons): Foreground ordinary women workers, Ukrainian villagers, May Fourth students, rural Chinese women under the 1950 Marriage Law, barefoot doctors, and sent-down youths alongside state leaders so students never reduce millions of citizens to passive statistics.",
+    "Fair Wartime Coverage (Lesson 3): Acknowledge Nationalist wartime sacrifice at Shanghai and Nanjing (Rana Mitter) alongside CCP rural guerrilla mobilisation.",
+    "Historiographical Neutrality (Lesson 6): Present The Traditional View (Richard Pipes, Frank Dikötter) and The Modern View (Sheila Fitzpatrick, Orlando Figes, Rana Mitter) fairly so Year 9 pupils evaluate evidence selection rather than memorise partisan verdicts."
+  ],
+  "lessons": [
+    {
+      "lesson_number": 1,
+      "id": "l1_tsarist_collapse_1917",
+      "title": "Enquiry 1: Tsarist Collapse & the Two Russian Revolutions (1900–1917)",
+      "enquiry": "Why did Tsarist rule collapse in 1917 and allow the Bolsheviks to seize power?",
+      "primer": "Launches Year 9 Revolutions of the East by disentangling the two distinct 1917 Russian revolutions: the spontaneous February collapse of Tsarism sparked by women workers and mutinous troops, versus the organised October Bolshevik takeover.",
+      "objectives": [
+        {
+          "objective": "Explain how Bloody Sunday (1905) and First World War strain undermined Tsarist autocracy.",
+          "primer": "Use Blocks [1.1]–[1.2] with Sources A, B, and the L1 GIS map.",
+          "question": "Why did personal command at the Eastern Front leave Nicholas II with no one left to blame?"
+        },
+        {
+          "objective": "Trace how women textile workers and army mutinies triggered the February Revolution of 1917.",
+          "primer": "Pair Block [1.3] with Source C.",
+          "question": "Why did the Volynsky regiment’s mutiny matter more than any Duma speech?"
+        },
+        {
+          "objective": "Evaluate why Dual Power failed and allowed Lenin and Trotsky’s Bolsheviks to seize Petrograd in October 1917.",
+          "primer": "Use Blocks [1.4]–[1.5] with Sources D–E and the Causal Web Thinking Lab.",
+          "question": "Did the Bolsheviks topple the Tsar, or did they capture a power vacuum left by the Provisional Government?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 1A covers the Do Now baseline, reading Blocks [1.1]–[1.5] with the in-lesson GIS map, and Sources A–C. Lesson 1B examines Sources D–E, completes the Causal Web Thinking Lab, and concludes with Partner Talk and the 2-paragraph causation essay."
+    },
+    {
+      "lesson_number": 2,
+      "id": "l2_civil_war_stalin_terror",
+      "title": "Enquiry 2: Civil War, Stalin’s Terror & Collectivisation (1918–1939)",
+      "enquiry": "What were the human and industrial consequences of Stalin’s drive to transform the Soviet Union?",
+      "primer": "Examines the profound human and industrial consequences of Stalin’s transformation of the USSR (1918–1939) with solemn dignity on the Holodomor and Great Terror, avoiding simplistic caricatures by showing genuine industrial/literacy gains alongside immense state violence.",
+      "objectives": [
+        {
+          "objective": "Explain how the Bolsheviks won the Civil War and how Stalin rose to sole leadership by 1928.",
+          "primer": "Use Block [2.1] with Source A.",
+          "question": "Why did control of Party appointments beat Trotsky’s fame as an orator?"
+        },
+        {
+          "objective": "Weigh the industrial achievements of the Five-Year Plans against collectivisation and the Ukrainian Holodomor.",
+          "primer": "Pair Blocks [2.2]–[2.3] with Sources B, C, and the L2 GIS map.",
+          "question": "How did Magnitogorsk and DnieproGES depend directly on seizing peasant grain?"
+        },
+        {
+          "objective": "Assess the human impact of the Great Terror, Gulag camps, and everyday Soviet life for women and workers.",
+          "primer": "Use Blocks [2.4]–[2.5] with Sources D–E and the Consequence Shockwave Audit.",
+          "question": "Why did real gains in literacy and industry fail to erase daily fear during the 1930s?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 2A covers Do Now from L1, reading Blocks [2.1]–[2.5] with the in-lesson GIS map, and Sources A–C. Lesson 2B covers Sources D–E, the Consequence Shockwave Audit on the workbook right page, and Partner Talk + 2-paragraph consequence write-up."
+    },
+    {
+      "lesson_number": 3,
+      "id": "l3_qing_fall_mao_1949",
+      "title": "Enquiry 3: Fall of the Qing, Warlords & Mao’s 1949 Revolution (1900–1949)",
+      "enquiry": "How far did China change from an imperial dynasty to a Communist republic between 1900 and 1949?",
+      "primer": "Traces China’s dramatic Change & Continuity across 1900–1949—from Qing imperial collapse and warlord fragmentation through the May Fourth youth awakening, the Long March, Japanese invasion, and Communist victory—giving fair weight to Nationalist wartime resistance alongside CCP peasant mobilisation.",
+      "objectives": [
+        {
+          "objective": "Explain why the 1911 Xinhai Revolution ended imperial rule yet slid into warlord fragmentation.",
+          "primer": "Use Block [3.1] with Source A.",
+          "question": "What changed in 1911–1912, and what remained fragile?"
+        },
+        {
+          "objective": "Trace how the May Fourth Movement, 1927 Shanghai split, and 1934–1935 Long March shaped Mao’s rural path.",
+          "primer": "Pair Blocks [3.2]–[3.3] with Sources B, C, and the L3 GIS map.",
+          "question": "Why did Mao look to peasant villages instead of coastal factories?"
+        },
+        {
+          "objective": "Plot shifting stability and political change across 1900–1949 on the Living Graph.",
+          "primer": "Use Blocks [3.4]–[3.5] with Sources D–E and complete the Page 7 Living Graph.",
+          "question": "How far had China truly transformed by 1 October 1949?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 3A covers Do Now from L1–L2, reading Blocks [3.1]–[3.5] with the in-lesson GIS map, and Sources A–C. Lesson 3B covers Sources D–E, the Living Graph Thinking Lab on the workbook right page, and Partner Talk + 2-paragraph change-and-continuity write-up."
+    },
+    {
+      "lesson_number": 4,
+      "id": "l4_red_china_great_leap",
+      "title": "Enquiry 4: Building Red China: Reform, Women’s Rights & the Great Leap Forward (1949–1962)",
+      "enquiry": "What made 1949–1962 such a significant turning point for both social reform and human cost in China?",
+      "primer": "Evaluates the double-edged Significance of 1949–1962 in China with solemn honesty: genuine breakthroughs in women’s legal rights, literacy, and basic healthcare paired squarely against violent land tribunals, People’s Communes, backyard furnaces, and 30–45 million Great Chinese Famine deaths.",
+      "objectives": [
+        {
+          "objective": "Assess the significance of the 1950 Land Reform Law (Agrarian Reform Law), Marriage Law, literacy drives, and First Five-Year Plan.",
+          "primer": "Use Blocks [4.1]–[4.2] with Sources A and B.",
+          "question": "Why did 1950–1957 reforms win real hope among many poor families and women?"
+        },
+        {
+          "objective": "Explain why People’s Communes, backyard furnaces, and false reporting triggered the 1959–1962 Great Chinese Famine.",
+          "primer": "Pair Blocks [4.3]–[4.4] with Sources C, D, E, and the L4 GIS map.",
+          "question": "How did political fear turn economic mistakes into a nationwide catastrophe?"
+        },
+        {
+          "objective": "Plot five key geographic hubs on the blank China map and weigh the overall significance of 1949–1962.",
+          "primer": "Use Block [4.5] and complete the Page 9 Blank-Map Significance Matrix.",
+          "question": "Why did 1961–1962 recovery create a deep political split between Mao and Liu/Deng?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 4A covers Do Now from L3, reading Blocks [4.1]–[4.5] with the in-lesson GIS map, and Sources A–C. Lesson 4B covers Sources D–E, the blank-map Geo-Significance Lab on the workbook right page, and Partner Talk + 2-paragraph significance write-up."
+    },
+    {
+      "lesson_number": 5,
+      "id": "l5_cultural_revolution_youth",
+      "title": "Enquiry 5: The Cultural Revolution: Red Guards, Propaganda & Youth (1966–1976)",
+      "enquiry": "What can state posters, wall newspapers, and eyewitness accounts reveal about the Cultural Revolution?",
+      "primer": "Dedicated Year 9 Evidential Enquiry teaching students how to cross-examine official totalitarian propaganda (sunshine posters, xiaxiang honour certificates) against documentary street photography (smashed signs, dazibao) and sent-down youth testimony.",
+      "objectives": [
+        {
+          "objective": "Explain why Mao mobilised Red Guards in 1966 through his Yangtze swim, Tiananmen rallies, and Little Red Book.",
+          "primer": "Use Blocks [5.1]–[5.2] with Sources B and C.",
+          "question": "Why did Mao appeal straight to teenagers instead of working through senior party committees?"
+        },
+        {
+          "objective": "Deconstruct visual propaganda inside the Source A Centrepiece Halo and test it against street evidence.",
+          "primer": "Use Block [5.3] and run the Page 11 Centrepiece Source Halo on Source A.",
+          "question": "What is Source A useful for—and what would mislead a historian who used it alone?"
+        },
+        {
+          "objective": "Cross-examine xiaxiang Honour Certificates against eyewitness youth testimony to evaluate the Cultural Revolution.",
+          "primer": "Pair Blocks [5.4]–[5.5] with Sources D, E, and the L5 GIS map.",
+          "question": "How did the xiaxiang movement accidentally undermine blind loyalty to Mao’s slogans?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 5A covers Do Now from L4, reading Blocks [5.1]–[5.5] with the in-lesson GIS map, and Sources B–C. Lesson 5B runs the Source A Centrepiece Source Halo on the workbook right page, compares Sources D–E, and writes the 2-paragraph evidential enquiry."
+    },
+    {
+      "lesson_number": 6,
+      "id": "l6_comparing_revolutions_1900_1976",
+      "title": "Enquiry 6: Comparing Revolutions: Russia & China in the Twentieth Century (1900–1976)",
+      "enquiry": "Why do historians disagree over whether the Russian and Chinese revolutions were driven mainly from above or below?",
+      "primer": "Capstone Year 9 Historical Interpretations & Comparative Synthesis unit closing all 23 KS3 units. Trains pupils to compare Russia (1900–1939) and China (1900–1976) cleanly and evaluate WHY Traditional top-down historians (Pipes, Dikötter) and Modern social historians (Fitzpatrick, Figes, Mitter) emphasise different evidence.",
+      "objectives": [
+        {
+          "objective": "Compare the urban Russian path (1917) with China’s rural peasant path (1949) and Stalin’s NKVD control with Mao’s Red Guards.",
+          "primer": "Use Blocks [6.1]–[6.2] with the Global Era Atlas and Source A.",
+          "question": "Were Stalin’s USSR and Mao’s China more similar or more different?"
+        },
+        {
+          "objective": "Distinguish The Traditional View (Pipes, Dikötter) from The Modern View (Fitzpatrick, Figes, Mitter).",
+          "primer": "Pair Blocks [6.3]–[6.4] with Sources B, C, and D.",
+          "question": "What different types of evidence does each group of historians select?"
+        },
+        {
+          "objective": "Reach a sustained historiographical judgement using the Page 13 Historian Audit.",
+          "primer": "Use Block [6.5] with Source E and complete the 2-paragraph Interpretations write-up.",
+          "question": "Can either lens explain 1900–1976 fully on its own?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 6A covers Do Now from L5, reading Blocks [6.1]–[6.5] with the Global Era Atlas, and Sources A–B. Lesson 6B runs the Historian Extract Audit Thinking Lab on Sources C–E, Partner Talk, and the capstone 2-paragraph interpretations essay."
+    }
+  ]
+}

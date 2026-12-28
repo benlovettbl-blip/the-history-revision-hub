@@ -31,6 +31,7 @@ const CORE_V2_UNITS = [
   'medieval_world_connected',
   'monarchy_religion_power',
   'post_war_britain',
+  'russia_china_revolutions',
   'second_british_empire',
   'stuarts_civil_war',
   'us_civil_rights',

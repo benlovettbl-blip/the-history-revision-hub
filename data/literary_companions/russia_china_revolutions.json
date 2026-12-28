@@ -1,0 +1,584 @@
+[
+  {
+    "lesson_index": 0,
+    "lesson_id": "l1_tsarist_collapse_1917",
+    "lesson_label": "Enquiry 1",
+    "short_tab_title": "1. Snowy Petition",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "adapted_primary",
+    "source_type": "intimate_eyewitness",
+    "source_type_label": "Workers’ Petition · St Petersburg (22 January 1905)",
+    "is_primary": true,
+    "is_adapted": true,
+    "book_title": "“Sire, We Have Come to Seek Truth”: The Snowy Petition of 1905",
+    "author": "Father Georgy Gapon & St Petersburg Factory Workers (Public Domain, 1905)",
+    "provenance_note": "Adapted into clear Year 9 English from the public-domain 9/22 January 1905 St Petersburg Workers’ Petition carried toward the Winter Palace.",
+    "author_context": "On a bitter Sunday morning in January 1905, over a hundred thousand unarmed factory workers, mothers, and children walked through deep snow to hand this respectful plea to Tsar Nicholas II.",
+    "cover_image": "/images/russia_china_revolutions/rcr_l1_bloody_sunday_1905.jpg",
+    "cover_caption": "Wojciech Kossak’s 1905 painting of Cossack cavalry charging marchers outside the Winter Palace (Public Domain).",
+    "vocabVault": [
+      {
+        "term": "Sire",
+        "pronunciation": "SYE-ur",
+        "def": "A deeply respectful title used when speaking directly to a king or emperor."
+      },
+      {
+        "term": "Petition",
+        "pronunciation": "puh-TISH-un",
+        "def": "A formal written appeal signed by many people asking a ruler to fix wrongs."
+      },
+      {
+        "term": "Tyranny",
+        "pronunciation": "TIR-uh-nee",
+        "def": "Cruel and unfair rule where ordinary people have no legal protection."
+      },
+      {
+        "term": "Icons",
+        "pronunciation": "EYE-konz",
+        "def": "Sacred painted religious panels carried by Russian Orthodox believers."
+      }
+    ],
+    "extract": "Sire! On this cold January Sunday of 1905, we—the workers and citizens of St Petersburg, our wives, our children, and our helpless aged parents—have walked through the winter snow to seek truth and justice from You. We are poor, worn down by endless shifts, and treated not as human beings, but as silent beasts of burden.\n\nWe have endured in patience for years, yet every winter pushes us deeper into hunger and cold. Our masters refuse to hear our voices, and local officials mock every lawful complaint we write. Even asking for an eight-hour working day or fair wages is treated like a crime.\n\nSire, there are more than three hundred thousand of us here in Your capital, yet in appearance only are we people. We have no single human right—not even the right to speak, think, or meet openly to discuss our needs. Do not turn away from Your suffering people. Tear down the thick wall of proud officials standing between You and Russia.\n\nLook kindly upon our humble requests without anger. Give us elected representatives so that workers and peasants may share in making fair laws. We stand unarmed outside Your palace gates holding crosses and Your royal portrait. Only two paths lie ahead of us today: one leads to freedom and justice, and the other leads straight to the grave.",
+    "parent_discussion": [
+      {
+        "question": "Why did the workers bring their wives, children, crosses, and royal portraits on this march?",
+        "answer": "To prove they came peacefully as loyal subjects seeking help, not as armed rebels."
+      },
+      {
+        "question": "What did the writers mean by the “thick wall of proud officials” standing between the Tsar and Russia?",
+        "answer": "They hoped cruel ministers—not the Tsar himself—were to blame for their poverty and harsh factory hours."
+      },
+      {
+        "question": "Why did imperial troops opening fire on this march prove so damaging to Nicholas II twelve years later?",
+        "answer": "Shooting respectful, unarmed families destroyed the belief that the Tsar cared for ordinary Russians."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "What working-day limit did the 1905 petitioners ask for alongside fair wages?",
+        "options": [
+          "An eight-hour working day",
+          "A four-hour working day",
+          "A fourteen-hour shift",
+          "A weekend-only shift"
+        ],
+        "correctIndex": 0,
+        "feedback": "Factory hands worked twelve-hour shifts and pleaded for an eight-hour day and fair pay."
+      },
+      {
+        "question": "Who did the marchers initially blame for blocking their complaints from reaching the Tsar?",
+        "options": [
+          "Proud local officials",
+          "Foreign railway owners",
+          "Village schoolteachers",
+          "Mutinous army officers"
+        ],
+        "correctIndex": 0,
+        "feedback": "Before Bloody Sunday, many workers blamed greedy officials rather than Nicholas II himself."
+      },
+      {
+        "question": "What objects did the unarmed marchers carry to prove their peaceful intentions?",
+        "options": [
+          "Crosses and royal portraits",
+          "Rifles and red banners",
+          "Factory hammers and iron",
+          "Duma voting papers"
+        ],
+        "correctIndex": 0,
+        "feedback": "Carrying religious icons and the Tsar’s portrait showed they came hoping for fatherly protection."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why did the respectful tone of the 1905 Workers’ Petition make Bloody Sunday such a turning point?",
+      "answer": "Because workers still trusted the Tsar enough to call him Sire, shooting them shattered loyalty forever."
+    },
+    "studio_audio": "/audio/reading/russia_china_revolutions/r0.mp3",
+    "studio_voice_label": "Studio Male Historian · Archival Reading",
+    "audio_file": "/audio/reading/russia_china_revolutions/r0.mp3"
+  },
+  {
+    "lesson_index": 1,
+    "lesson_id": "l2_civil_war_stalin_terror",
+    "lesson_label": "Enquiry 2",
+    "short_tab_title": "2. Prison Queue",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Leningrad (1937–1939)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "Seventeen Months Outside the Red Brick Wall: Anna Akhmatova’s Vigil",
+    "author": "HistoryStep · Grounded in Leningrad Archival Memoirs",
+    "provenance_note": "100% original factual narrative grounded in Russian poet Anna Akhmatova’s verified 1937–1939 prison-queue vigil in Leningrad (zero copyrighted verse reproduced).",
+    "author_context": "During Stalin’s Great Terror, thousands of mothers and wives queued in sub-zero Leningrad frost outside Kresty Prison hoping a clerk would accept a small parcel of warm socks or dried bread for an arrested relative.",
+    "cover_image": "/images/russia_china_revolutions/rcr_ki_akhmatova.png",
+    "cover_caption": "Portrait photograph of Russian poet Anna Akhmatova (1926–1928, Public Domain).",
+    "vocabVault": [
+      {
+        "term": "Vigil",
+        "pronunciation": "VIJ-il",
+        "def": "A quiet, determined period of waiting and watching through fear or grief."
+      },
+      {
+        "term": "Parcel",
+        "pronunciation": "PAR-sul",
+        "def": "A small wrapped package of food or warm clothing brought for a prisoner."
+      },
+      {
+        "term": "Censor",
+        "pronunciation": "SEN-sur",
+        "def": "A state official who checks and bans books, letters, or poems."
+      },
+      {
+        "term": "Whisper",
+        "pronunciation": "WIS-pur",
+        "def": "Speaking softly so spies or secret-police informers could not overhear."
+      }
+    ],
+    "extract": "Frost coated the tall red-brick wall of Kresty Prison beside the frozen Neva River. Before dawn each morning during Stalin’s Great Terror, hundreds of women stamped their boots in silence along the pavement. Among them stood the famous Leningrad poet Anna Akhmatova, waiting for any tiny word about her arrested son, Lev.\n\nNobody dared shout or argue with the guards. If the small wooden hatch slid open and a clerk took your parcel of sugar and wool socks, it meant your loved one was still alive inside. If the hatch slammed shut without a word, a prisoner had vanished into the northern Gulag—or worse.\n\nFor seventeen harsh months, Akhmatova returned to that line. One freezing afternoon, a woman standing behind her with lips turned blue from the wind recognised the poet’s face. Everyone in that queue spoke only in whispers. Leaning close to Akhmatova’s ear, the stranger asked a single fragile question: could she ever put this suffering into words?\n\nAkhmatova looked down the silent line of waiting mothers and answered simply that she could. Writing poems down on paper was far too dangerous, because NKVD officers raided flats at midnight. Instead, Akhmatova composed her verses in her head, whispered them line by line to a few trusted friends, and burned every scrap of paper in an ashtray. Through sheer human memory, their witness outlived Stalin’s police state.",
+    "parent_discussion": [
+      {
+        "question": "What did it mean if the prison clerk accepted a mother’s parcel through the wooden hatch?",
+        "answer": "It was the only clue that her arrested son or husband was still alive inside Kresty Prison."
+      },
+      {
+        "question": "Why did Anna Akhmatova burn every scrap of paper after sharing her lines with trusted friends?",
+        "answer": "Because NKVD midnight flat raids could get both the poet and her friends arrested or shot for possessing critical verses."
+      },
+      {
+        "question": "How does this true story show quiet human courage during the Great Terror?",
+        "answer": "Refusing to forget the victims kept historical truth alive even when newspapers censored every word."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Why did Anna Akhmatova stand outside Leningrad’s Kresty Prison for seventeen months?",
+        "options": [
+          "Waiting for news of her son",
+          "Applying for a factory job",
+          "Teaching a night school class",
+          "Buying cheap winter bread"
+        ],
+        "correctIndex": 0,
+        "feedback": "Akhmatova queued outside Kresty Prison waiting for news and passing parcels for her arrested son, Lev."
+      },
+      {
+        "question": "How did Akhmatova keep her poems safe from NKVD midnight searches?",
+        "options": [
+          "Friends memorised every line",
+          "She mailed them to Moscow",
+          "She hid them in the Metro",
+          "She printed them in Pravda"
+        ],
+        "correctIndex": 0,
+        "feedback": "Trusted friends memorised the poems by heart while paper scraps were burned in an ashtray."
+      },
+      {
+        "question": "What did the freezing woman in the queue ask Akhmatova in a whisper?",
+        "options": [
+          "Whether she could describe this",
+          "Where the nearest train left",
+          "When the dam would open",
+          "Who won the Civil War"
+        ],
+        "correctIndex": 0,
+        "feedback": "The stranger asked if the poet could record what the waiting mothers were enduring."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why did Anna Akhmatova rely on human memory rather than paper notebooks during the Great Terror?",
+      "answer": "NKVD raids searched homes for written criticism, so trusted friends memorised her poems by heart."
+    },
+    "studio_audio": "/audio/reading/russia_china_revolutions/r1.mp3",
+    "studio_voice_label": "Studio Female Historian · Storied History",
+    "audio_file": "/audio/reading/russia_china_revolutions/r1.mp3"
+  },
+  {
+    "lesson_index": 2,
+    "lesson_id": "l3_qing_fall_mao_1949",
+    "lesson_label": "Enquiry 3",
+    "short_tab_title": "3. Rickshaw Incident",
+    "literary_mode": "verbatim_literature",
+    "provenance_tier": "adapted_primary",
+    "source_type": "verbatim_literature",
+    "source_type_label": "Classic Short Story · Beijing (Lu Xun, 1920)",
+    "is_primary": true,
+    "is_adapted": true,
+    "book_title": "“An Incident”: A Dusty Morning in 1917 Beijing",
+    "author": "Lu Xun · Public Domain May Fourth Classic (1920)",
+    "provenance_note": "Public-domain adaptation of Lu Xun’s celebrated 1920 short story “An Incident” (Yi Jian Xiaoshi), written at the height of the May Fourth Movement.",
+    "author_context": "Lu Xun (1881–1936) was China’s greatest modern writer of the May Fourth era. Disillusioned by warlord politics after 1911, he used short, plain-spoken stories to urge educated citizens to see the dignity of ordinary working people.",
+    "cover_image": "/images/russia_china_revolutions/rcr_l3_may_fourth_1919.jpg",
+    "cover_caption": "Beijing university students during the May Fourth era when Lu Xun wrote his sharp social stories (Public Domain).",
+    "vocabVault": [
+      {
+        "term": "Rickshaw",
+        "pronunciation": "RIK-shaw",
+        "def": "A light two-wheeled carriage pulled on foot through city streets by a runner."
+      },
+      {
+        "term": "North Wind",
+        "pronunciation": "NORTH WIND",
+        "def": "The biting dusty winter breeze sweeping down into Beijing."
+      },
+      {
+        "term": "Conscience",
+        "pronunciation": "KON-shuns",
+        "def": "A person’s inner sense of what is right and honourable to do."
+      },
+      {
+        "term": "May Fourth",
+        "pronunciation": "MAY FORTH",
+        "def": "The 1919 cultural awakening demanding plain modern writing and social justice."
+      }
+    ],
+    "extract": "Six years had passed since the 1911 revolution, and noisy politicians still quarrelled over Beijing while winter dust blew down every lane. One freezing morning, a fierce north wind swept the street clear of stray rubbish as I hired a rickshaw to carry me to the South Gate.\n\nNear the gate, the shaft of our cart brushed lightly against an old woman in a ragged padded coat crossing the road. She stumbled and fell slowly to the cobbles. I knew she was scarcely hurt, and nobody else had seen it happen. “Keep going,” I told the puller impatiently. “She is only pretending—do not make trouble for yourself.”\n\nThe rickshaw man ignored me completely. Gently setting down the wooden shafts, he walked back, helped the trembling woman to her feet, and asked softly if she felt any pain. Hearing she had bruised her knee, he took her arm and guided her step by step straight toward the local police post to make sure she got help.\n\nA sudden feeling of shame washed over me as I stood alone in the wind. That dusty figure in a patched jacket suddenly towered higher in my eyes than all the proud speeches I had read in books. Reaching into my pocket, I left a handful of copper coins for him—yet I knew no coin could buy the quiet decency he had shown me.",
+    "parent_discussion": [
+      {
+        "question": "How did the educated passenger’s reaction to the fallen woman differ from the poor rickshaw puller’s?",
+        "answer": "The passenger urged the puller to hurry away and avoid trouble, whereas the puller stopped immediately to help her."
+      },
+      {
+        "question": "Why did the dusty rickshaw man suddenly “tower higher” in the narrator’s eyes at the end?",
+        "answer": "His quiet honesty and kindness exposed the selfishness of educated elites who talked of reform without caring for poor neighbours."
+      },
+      {
+        "question": "Why did May Fourth readers love Lu Xun’s plain-spoken stories so deeply?",
+        "answer": "Writing in everyday speech instead of stiff imperial prose challenged old class snobbery and woke up a new generation."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "What did the impatient passenger tell the rickshaw puller to do after the old woman fell?",
+        "options": [
+          "Keep going and ignore her",
+          "Call a doctor immediately",
+          "Carry her to the palace",
+          "Pay the police fine first"
+        ],
+        "correctIndex": 0,
+        "feedback": "The passenger told the puller to keep running and avoid making trouble for himself."
+      },
+      {
+        "question": "Where did the rickshaw man carefully guide the bruised woman?",
+        "options": [
+          "To the local police post",
+          "To the Shanghai docks",
+          "To the university gate",
+          "To the railway station"
+        ],
+        "correctIndex": 0,
+        "feedback": "Putting down his shafts, he took her arm and walked her to the police post to ensure she was helped."
+      },
+      {
+        "question": "What feeling washed over the educated narrator at the end of Lu Xun’s story?",
+        "options": [
+          "Deep personal shame",
+          "Anger at the cold wind",
+          "Pride in warlord politics",
+          "Joy at saving money"
+        ],
+        "correctIndex": 0,
+        "feedback": "The poor runner’s decency shamed the narrator’s selfish impatience."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "What social message was Lu Xun sending to educated Chinese readers in his 1920 story “An Incident”?",
+      "answer": "That true moral strength lay in ordinary working people’s decency, not in selfish elites’ speeches."
+    },
+    "studio_audio": "/audio/reading/russia_china_revolutions/r2.mp3",
+    "studio_voice_label": "Studio Male Historian · Classic Literature",
+    "audio_file": "/audio/reading/russia_china_revolutions/r2.mp3"
+  },
+  {
+    "lesson_index": 3,
+    "lesson_id": "l4_red_china_great_leap",
+    "lesson_label": "Enquiry 4",
+    "short_tab_title": "4. Night Class & Clinic",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Rural China (1950–1956)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "Chalk on the Wooden Door: Night Classes and Village Clinics in 1950s China",
+    "author": "HistoryStep · Grounded in Early PRC Literacy & Health Records",
+    "provenance_note": "100% original factual micro-history grounded in documented 1950s Chinese rural literacy campaigns, simplified characters, and public health vaccination drives.",
+    "author_context": "In 1949, eight out of ten people in China could not read a single sign, and simple infections killed millions of infants. Before the tragedy of the Great Leap Forward, grassroots night schools and clinics reshaped daily village life.",
+    "cover_image": "/images/russia_china_revolutions/rcr_l4_literacy_booklets_1951.jpg",
+    "cover_caption": "Workers and children crowded around illustrated reading booklets in Shanghai, 1951 (Public Domain).",
+    "vocabVault": [
+      {
+        "term": "Simplified",
+        "pronunciation": "SIM-plih-fyde",
+        "def": "Written with fewer brush strokes so everyday people could learn characters faster."
+      },
+      {
+        "term": "Vaccination",
+        "pronunciation": "vak-sih-NAY-shun",
+        "def": "A medical jab protecting children and adults from deadly diseases like smallpox."
+      },
+      {
+        "term": "Stethoscope",
+        "pronunciation": "STETH-uh-skohp",
+        "def": "A medical tool used to listen carefully to a patient’s heart and lungs."
+      },
+      {
+        "term": "Illiteracy",
+        "pronunciation": "ih-LIT-ur-uh-see",
+        "def": "Being unable to read or write everyday words."
+      }
+    ],
+    "extract": "White chalk marks began appearing on barn doors, wooden ploughs, and water buckets across rural Chinese villages after 1949. Beside each everyday object, young literacy volunteers wrote its simplified Chinese character in neat, bold strokes. A farmer walking out to harness an ox at sunrise could practise reading the word for “plough” before touching the handle.\n\nAfter sunset, kerosene lamps flickered inside mud-brick courtyards where women and elders sat on low stools with thin paper primers. Many rural mothers had never owned a pencil in their lives. Encouraged by the 1950 Marriage Law and night classes, they traced their own names for the first time. Soon they could sign 1953 voter cards and read letters without paying a village scribe.\n\nJust down the lane, mobile health teams arrived carrying tin boxes packed with glass vials and cotton swabs. For centuries, smallpox, cholera, and dirty well water had taken countless children before their fifth birthday. Young rural medics showed families how to boil drinking water, clear standing pools, and line up for free vaccinations.\n\nWithin one generation, basic clinics and night classrooms helped double average life expectancy across China. Those genuine early gains explain why millions of villagers initially trusted Beijing. That trust made the sudden tragedy of the 1958 Great Leap famine all the harder to bear.",
+    "parent_discussion": [
+      {
+        "question": "Why did literacy volunteers chalk Chinese characters directly onto barn doors, ploughs, and buckets?",
+        "answer": "Linking simple printed words to everyday farm objects helped busy adults learn to read during their daily work."
+      },
+      {
+        "question": "Why was learning to sign her own name so meaningful for a rural woman in the early 1950s?",
+        "answer": "It gave her independence to claim new legal rights, cast a 1953 ballot, and read letters without relying on a paid scribe."
+      },
+      {
+        "question": "How does knowing about these real early gains help us understand people’s shock during the 1958 Great Leap famine?",
+        "answer": "Because early clinics and schools had built real hope and trust before reckless Great Leap orders destroyed village harvests."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Where did 1950s literacy volunteers chalk simple Chinese characters so busy farmers could practise?",
+        "options": [
+          "On barn doors and ploughs",
+          "Inside Shanghai banks",
+          "On imperial palace walls",
+          "Along Siberian railways"
+        ],
+        "correctIndex": 0,
+        "feedback": "Labelling everyday tools, doors, and buckets let working adults learn characters throughout the day."
+      },
+      {
+        "question": "What major health step did mobile village medical teams bring in tin boxes?",
+        "options": [
+          "Free vaccinations and clean water",
+          "Expensive surgical theatres",
+          "Foreign factory steel",
+          "Backyard clay furnaces"
+        ],
+        "correctIndex": 0,
+        "feedback": "Boiled water habits and mass vaccination drives slashed deadly childhood infections."
+      },
+      {
+        "question": "What happened to average life expectancy across China over the three decades after 1949?",
+        "options": [
+          "It roughly doubled",
+          "It fell by half",
+          "It stayed unchanged",
+          "It dropped in cities"
+        ],
+        "correctIndex": 0,
+        "feedback": "Basic hygiene, vaccinations, and clinics helped double average life expectancy despite the Great Leap tragedy."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why did 1950s night schools and mobile vaccine clinics matter so much to rural Chinese families?",
+      "answer": "They helped millions learn to read their own names and slashed deadly diseases like smallpox and cholera."
+    },
+    "studio_audio": "/audio/reading/russia_china_revolutions/r3.mp3",
+    "studio_voice_label": "Studio Female Historian · Storied History",
+    "audio_file": "/audio/reading/russia_china_revolutions/r3.mp3"
+  },
+  {
+    "lesson_index": 4,
+    "lesson_id": "l5_cultural_revolution_youth",
+    "lesson_label": "Enquiry 5",
+    "short_tab_title": "5. The Tin Trunk",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · China’s Xiaxiang Generation (1968–1977)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "Books in the Tin Trunk: China’s Sent-Down Youth on the Frontier",
+    "author": "HistoryStep · Grounded in Documented Zhiqing Oral Histories",
+    "provenance_note": "100% original factual micro-history grounded in verified historical records of China’s 1968–1977 xiaxiang (“sent-down youth”) generation.",
+    "author_context": "Starting in December 1968, roughly seventeen million urban secondary-school students were put on trains to remote villages in Heilongjiang, Shaanxi, and Yunnan—carrying bright Honour Certificates in one hand and quiet doubts in their hearts.",
+    "cover_image": "/images/russia_china_revolutions/rcr_l5_xiaxiang_cert.jpg",
+    "cover_caption": "Hangzhou cloth xiaxiang Honour Certificate quoting Chairman Mao, c. 1969 (CC BY-SA 4.0).",
+    "vocabVault": [
+      {
+        "term": "Frontier",
+        "pronunciation": "FRUN-teer",
+        "def": "Remote borderland far away from major coastal cities."
+      },
+      {
+        "term": "Re-education",
+        "pronunciation": "ree-ed-yoo-KAY-shun",
+        "def": "The official slogan claiming city teens needed rural farm labour to learn peasant values."
+      },
+      {
+        "term": "Kerosene",
+        "pronunciation": "KER-uh-seen",
+        "def": "Lamp oil burned for light inside villages without electricity."
+      },
+      {
+        "term": "Disillusioned",
+        "pronunciation": "dis-ih-LOO-zhund",
+        "def": "Realising that glowing promises and slogans did not match reality."
+      }
+    ],
+    "extract": "Brass gongs clanged along station platforms in Beijing, Shanghai, and Hangzhou during the winter of 1968. Banners painted in red urged educated teenagers to march proudly “up to the mountains and down to the villages.” Yet the moment steam whistles shrieked and wooden carriages jerked north toward Heilongjiang or west into Shaanxi, cheering gave way to quiet sobs through frost-rimmed windows.\n\nStepping down onto frozen dirt tracks days later, city sixteen-year-olds met a China that glossy 1966 posters had never painted. Many mountain villages had zero electricity, bare clay sleeping platforms, and families eating thin millet porridge through winter snow. Hands used to fountain pens soon blistered raw hauling manure baskets and cutting ice.\n\nYet learning never completely died. Beneath rough cotton quilts inside crowded dormitories, sent-down youths kept battered tin trunks hiding banned maths textbooks, foreign novels, and dog-eared notebooks. After twelve hours in the fields, students huddled around smoky kerosene lamps sharing a single copy of a physics book or swapping handwritten poems copied page by page.\n\nThose harsh years changed China’s future in an unexpected way. Seeing genuine village poverty shattered blind faith in Cultural Revolution slogans. Mao died in 1976, and universities reopened entrance exams in late 1977. Over five million eager learners—many straight from those frontier villages—rushed into exam halls clutching pencils and ready to rebuild.",
+    "parent_discussion": [
+      {
+        "question": "What sharp contrast appeared on railway platforms in 1968 when sent-down youths departed?",
+        "answer": "Loud gongs and red patriotic banners celebrated the move, yet families wept quietly as trains pulled away."
+      },
+      {
+        "question": "Why did sent-down teenagers secretly share battered maths textbooks and novels by kerosene lamps?",
+        "answer": "Official schools were closed, yet young people refused to give up their hunger for real education."
+      },
+      {
+        "question": "How did the 1977 reopening of university entrance exams show the resilience of the xiaxiang generation?",
+        "answer": "Over five million applicants rushed to sit the exams immediately, showing how deeply they valued learning."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Roughly how many urban teenagers were sent to remote farms under xiaxiang from 1968?",
+        "options": [
+          "Seventeen million",
+          "One million",
+          "Three million",
+          "Forty million"
+        ],
+        "correctIndex": 0,
+        "feedback": "Roughly seventeen million city youths were relocated to rural frontier villages across China."
+      },
+      {
+        "question": "What did many sent-down teenagers keep hidden inside tin trunks to read at night?",
+        "options": [
+          "Maths textbooks and novels",
+          "Enamel badges and gongs",
+          "Backyard iron tools",
+          "Imperial dragon robes"
+        ],
+        "correctIndex": 0,
+        "feedback": "Students secretly shared battered textbooks and notebooks around smoky kerosene lamps after field work."
+      },
+      {
+        "question": "What major change arrived in late 1977 after Mao’s death and the arrest of the Gang of Four?",
+        "options": [
+          "University exams reopened",
+          "Red Guards marched again",
+          "Communes doubled in size",
+          "Schools closed for ten years"
+        ],
+        "correctIndex": 0,
+        "feedback": "Reopening university entrance exams in 1977 drew over five million eager candidates."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why did living in remote frontier villages unexpectedly undermine Cultural Revolution propaganda?",
+      "answer": "Seeing genuine rural poverty firsthand broke young people’s blind belief in glowing official slogans."
+    },
+    "studio_audio": "/audio/reading/russia_china_revolutions/r4.mp3",
+    "studio_voice_label": "Studio Male Historian · Storied History",
+    "audio_file": "/audio/reading/russia_china_revolutions/r4.mp3"
+  },
+  {
+    "lesson_index": 5,
+    "lesson_id": "l6_comparing_revolutions_1900_1976",
+    "lesson_label": "Enquiry 6",
+    "short_tab_title": "6. Petrograd Awakes",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "adapted_primary",
+    "source_type": "intimate_eyewitness",
+    "source_type_label": "Journalist’s Dispatch · Petrograd (John Reed, 1919)",
+    "is_primary": true,
+    "is_adapted": true,
+    "book_title": "“All Russia Was Learning to Read”: John Reed Watches Petrograd (1917)",
+    "author": "John Reed · Adapted From Ten Days That Shook the World (Public Domain, 1919)",
+    "provenance_note": "Public-domain eyewitness adaptation from American journalist John Reed’s 1919 book Ten Days That Shook the World, observing Petrograd’s street energy in autumn 1917.",
+    "author_context": "American reporter John Reed walked Petrograd’s misty avenues in autumn 1917. Though sympathetic to the Bolsheviks, his eyewitness notebook captures the fierce debate and hunger for knowledge gripping ordinary soldiers and factory workers.",
+    "cover_image": "/images/russia_china_revolutions/rcr_unit_cover_petrograd_1917.jpg",
+    "cover_caption": "Crowds marching through snowy Petrograd carrying political banners in 1917 (Public Domain).",
+    "vocabVault": [
+      {
+        "term": "Pamphlet",
+        "pronunciation": "PAM-flit",
+        "def": "A thin, cheap printed booklet spreading political arguments fast."
+      },
+      {
+        "term": "Tramcar",
+        "pronunciation": "TRAM-kar",
+        "def": "An electric street railway carriage carrying city commuters."
+      },
+      {
+        "term": "Bias",
+        "pronunciation": "BYE-us",
+        "def": "A writer’s personal viewpoint or political leaning shaping what they highlight."
+      },
+      {
+        "term": "Dispatch",
+        "pronunciation": "dis-PACH",
+        "def": "An eyewitness report sent back by a journalist from a major event."
+      }
+    ],
+    "extract": "Across the muddy streets of Petrograd in autumn 1917, a sharp electric fever hung in the damp air. On every street corner, crowds huddled round glowing fires arguing late into the night. Soldiers in grey coats stood beside shawled mill women and students waving wet papers. Factory shifts ended early so workers could hurry to crowded halls and listen to fiery speeches.\n\nAll Russia seemed to be learning to read at once. People read politics, history, and economics because they wanted to know why the war dragged on and why bread queues grew so long. In every town and along the trenches, each group printed its own lively paper. Cheap pamphlets poured from presses and vanished into eager hands within hours.\n\nWe rode crowded tramcars where riders argued over land and peace louder than the clanging bell. Even soldiers who could not read asked comrades to read handbills aloud under flickering streetlamps. People told for centuries simply to bow and obey were now debating who should run mills, courts, and armies.\n\nLate into the freezing night, boots crunched over wet cobbles outside the brightly lit Smolny Institute as trucks rattled past carrying stacks of fresh handbills. Nobody in those crowded Petrograd streets knew what winter would bring, yet everyone felt the old world cracking open beneath their feet.",
+    "parent_discussion": [
+      {
+        "question": "What astonished John Reed about ordinary soldiers and workers in Petrograd during autumn 1917?",
+        "answer": "Their intense hunger to read newspapers and pamphlets and debate politics openly on every street corner."
+      },
+      {
+        "question": "Why should historians notice John Reed’s own political leaning when reading his book?",
+        "answer": "Because he admired the Bolsheviks, his account highlights thrilling popular energy while saying far less about later censorship."
+      },
+      {
+        "question": "How does Reed’s eyewitness scene connect to the debate between the Traditional View and the Modern View?",
+        "answer": "It shows genuine popular agency from below in 1917 before single-party rulers later shut down free street debates."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "What did John Reed observe ordinary Petrograd citizens buying and reading eagerly in autumn 1917?",
+        "options": [
+          "Political papers and pamphlets",
+          "Royal palace novels",
+          "Imperial tax ledgers",
+          "Foreign travel maps"
+        ],
+        "correctIndex": 0,
+        "feedback": "Hundreds of thousands of cheap political pamphlets and newspapers disappeared into eager hands."
+      },
+      {
+        "question": "How did illiterate peasant soldiers follow the street-corner debates Reed witnessed?",
+        "options": [
+          "Comrades read handbills aloud",
+          "Officers mailed them radios",
+          "Newspapers printed only maps",
+          "Trams played recorded speeches"
+        ],
+        "correctIndex": 0,
+        "feedback": "Soldiers who could not read asked literate comrades to read pamphlets aloud beneath streetlamps."
+      },
+      {
+        "question": "Which brightly lit building did Reed watch trucks carrying fresh handbills rattle past late at night?",
+        "options": [
+          "The Smolny Institute",
+          "The Winter Palace",
+          "The Moscow Metro",
+          "The Kremlin Hall"
+        ],
+        "correctIndex": 0,
+        "feedback": "Trucks loaded with handbills rattled past the brightly lit Smolny Institute late into the freezing night."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "What crucial irony does John Reed’s 1917 eyewitness dispatch highlight when we look ahead to Stalin’s 1930s?",
+      "answer": "Free street debates and rival papers thrived in 1917 before single-party rule later silenced independent voices."
+    },
+    "studio_audio": "/audio/reading/russia_china_revolutions/r5.mp3",
+    "studio_voice_label": "Studio Female Historian · Archival Reading",
+    "audio_file": "/audio/reading/russia_china_revolutions/r5.mp3"
+  }
+]
