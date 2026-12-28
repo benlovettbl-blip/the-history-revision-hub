@@ -24518,5 +24518,1391 @@
         "text": "Dated 1962 right after the Great Chinese Famine, this small slip captures a shared tension across Soviet Russia and Mao’s China: giant steel targets alongside tightly rationed kitchens."
       }
     ]
+  },
+  "kmb_01": {
+    "hash": "0a37f394fffc86c7",
+    "engine": "gemini_studio",
+    "durationSec": 48.53,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "486aa891b100",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "a5f26a88b8e0",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "1c289b6c159b",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "1571a1d54b5c",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Jagged Red Split",
+        "startSec": 0,
+        "endSec": 11.27,
+        "scale": 2.1,
+        "originX": 66,
+        "originY": 46,
+        "spotlight": {
+          "xPct": 65,
+          "yPct": 45,
+          "rxPct": 12,
+          "ryPct": 14,
+          "delaySec": 0.8,
+          "holdSec": 3.4
+        },
+        "text": "A sharp diagonal crack slices straight through this silver disc, revealing bright red mounting cloth beneath a face worn soft by centuries in Cornish earth."
+      },
+      {
+        "id": "b2",
+        "label": "Helmet and Sceptre",
+        "startSec": 11.92,
+        "endSec": 23.5,
+        "scale": 2.2,
+        "originX": 54,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Follow the hammered outline above the nose: a pointed royal helmet ringed with tiny dots, paired with a slim staff held upright beside his cheek."
+      },
+      {
+        "id": "b3",
+        "label": "Danish Rule in English Coin",
+        "startSec": 24.15,
+        "endSec": 37.06,
+        "scale": 2.1,
+        "originX": 74,
+        "originY": 26,
+        "spotlight": null,
+        "text": "Stamped letters around the outer edge name Cnut—a Scandinavian conqueror who ruled England from 1016 by trusting skilled local moneyers rather than wrecking their workshops."
+      },
+      {
+        "id": "b4",
+        "label": "Measured Beside a Ruler",
+        "startSec": 37.71,
+        "endSec": 48.01,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Set beside a millimetre bar, barely eighteen millimetres of scarred metal overturn the old myth that Viking leaders brought only smoke and ruin."
+      }
+    ]
+  },
+  "kmb_02": {
+    "hash": "a257eadfe102f45f",
+    "engine": "gemini_studio",
+    "durationSec": 53.41,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "b5e225a13dc8",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "21e17130dee3",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "6652f5b4d73c",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "7c763d2a3095",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Norman Arches in Honey Stone",
+        "startSec": 0,
+        "endSec": 14.13,
+        "scale": 2.1,
+        "originX": 35,
+        "originY": 66,
+        "spotlight": {
+          "xPct": 35,
+          "yPct": 72,
+          "rxPct": 9,
+          "ryPct": 13,
+          "delaySec": 0.8,
+          "holdSec": 3.4
+        },
+        "text": "Carved ribs curve cleanly around this rounded twelfth-century doorway, cut from pricey limestone when nearly every ordinary home nearby stood built of timber and mud."
+      },
+      {
+        "id": "b2",
+        "label": "Upstairs Hall Windows",
+        "startSec": 14.78,
+        "endSec": 27.9,
+        "scale": 2.15,
+        "originX": 43,
+        "originY": 34,
+        "spotlight": null,
+        "text": "High above the cobbled slope, matching semicircular arches frame the upper rooms where wealthy merchant families entertained guests, stored strongboxes, and taught their children."
+      },
+      {
+        "id": "b3",
+        "label": "Names Still on the Street",
+        "startSec": 28.55,
+        "endSec": 41.19,
+        "scale": 2,
+        "originX": 76,
+        "originY": 68,
+        "spotlight": null,
+        "text": "Right next door, crisp white letters over a dark door still read Jews Court, marking neighbours who traded across Lincoln for generations before royal banishment."
+      },
+      {
+        "id": "b4",
+        "label": "Permanence Under Modern Cars",
+        "startSec": 41.84,
+        "endSec": 52.89,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Modern shoppers pass these walls daily, yet solid medieval masonry quietly preserves a community that kings tried to erase in 1290."
+      }
+    ]
+  },
+  "kmb_03": {
+    "hash": "bdcf7519071dec70",
+    "engine": "gemini_studio",
+    "durationSec": 47.92,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "412c27f29346",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "054750ddadb3",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "75bd71bfee75",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "e6dfdd2a99ae",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Glass Towers Beside Pale Stone",
+        "startSec": 0,
+        "endSec": 10.19,
+        "scale": 1.9,
+        "originX": 84,
+        "originY": 34,
+        "spotlight": null,
+        "text": "Mirrored office towers crowd right behind these pale walls, squeezing a quiet sanctuary into the beating financial heart of London."
+      },
+      {
+        "id": "b2",
+        "label": "Slender Spire and Stone Cross",
+        "startSec": 10.84,
+        "endSec": 23.89,
+        "scale": 2,
+        "originX": 44,
+        "originY": 22,
+        "spotlight": null,
+        "text": "A sharp dark spire rises above a recessed cross and heraldic crests, rebuilt in smooth Portland blocks after wartime firebombs flattened the medieval church."
+      },
+      {
+        "id": "b3",
+        "label": "Bench by the Old Gate",
+        "startSec": 24.54,
+        "endSec": 35.94,
+        "scale": 2.1,
+        "originX": 46,
+        "originY": 79,
+        "spotlight": null,
+        "text": "Office workers eat lunch by the entrance where Dutch and Flemish Protestants first gathered under royal charter in 1550, escaping violent religious wars overseas."
+      },
+      {
+        "id": "b4",
+        "label": "Five Centuries in One Corner",
+        "startSec": 36.59,
+        "endSec": 47.4,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Protected by Tudor parchment and stubborn survival, this narrow plot shows how newcomers wove themselves permanently into London life."
+      }
+    ]
+  },
+  "kmb_04": {
+    "hash": "12294079b2d2144d",
+    "engine": "gemini_studio",
+    "durationSec": 48.46,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "d63c04ea969c",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "8bdd1b93bb6a",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "af495ffa1958",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "bb62dec29dd0",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Miniature Beast Beneath the Bust",
+        "startSec": 0,
+        "endSec": 10.82,
+        "scale": 2.6,
+        "originX": 29,
+        "originY": 85,
+        "spotlight": {
+          "xPct": 29,
+          "yPct": 86,
+          "rxPct": 5,
+          "ryPct": 7,
+          "delaySec": 0.8,
+          "holdSec": 3.5
+        },
+        "text": "Tucked neatly beneath the flowing curls sits a microscopic elephant carrying a square castle—the trading stamp of the Royal African Company."
+      },
+      {
+        "id": "b2",
+        "label": "Latin Power Around the Rim",
+        "startSec": 11.47,
+        "endSec": 23.93,
+        "scale": 2.05,
+        "originX": 25,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Around the monarch’s profile, crisp Latin lettering announces James the Second by the grace of God, linking the British throne directly to Atlantic commerce."
+      },
+      {
+        "id": "b3",
+        "label": "Four Shields and Split Date",
+        "startSec": 24.58,
+        "endSec": 36.86,
+        "scale": 2.05,
+        "originX": 75,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Flip the yellow metal over and crossed sceptres bind four royal shields beneath the split date 1686, paid out in everyday rents and tavern bills."
+      },
+      {
+        "id": "b4",
+        "label": "People Behind the Gold",
+        "startSec": 37.51,
+        "endSec": 47.94,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "The same sea lanes that carried West African ore to London also brought Black sailors, servants, and writers into Georgian British streets."
+      }
+    ]
+  },
+  "kmb_05": {
+    "hash": "9051b209257bad4a",
+    "engine": "gemini_studio",
+    "durationSec": 47.77,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "b6d837182294",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "eb4d467bcafa",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "cb2d78583ca3",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "11f56446fd5c",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "White Letters on Cobalt Blue",
+        "startSec": 0,
+        "endSec": 11.97,
+        "scale": 2.2,
+        "originX": 50,
+        "originY": 46,
+        "spotlight": {
+          "xPct": 50,
+          "yPct": 46,
+          "rxPct": 14,
+          "ryPct": 19,
+          "delaySec": 0.8,
+          "holdSec": 3.4
+        },
+        "text": "Bold white capitals cut cleanly against London soot, honouring nannies and nursemaids from Asia who lodged behind this front door between nineteen hundred and nineteen twenty-one."
+      },
+      {
+        "id": "b2",
+        "label": "Victorian Brick and Plaster Trim",
+        "startSec": 12.62,
+        "endSec": 23.99,
+        "scale": 1.9,
+        "originX": 86,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Ornate white brackets and weathered yellow brickwork frame an ordinary Hackney terrace that once doubled as an emergency lifeline for women stranded far from home."
+      },
+      {
+        "id": "b3",
+        "label": "Broken Sea Promises",
+        "startSec": 24.64,
+        "endSec": 36.55,
+        "scale": 2,
+        "originX": 50,
+        "originY": 55,
+        "spotlight": null,
+        "text": "Hired in India or South-East Asia to nurse colonial children aboard steamships, many ayahs found themselves dismissed on British docks with no return ticket."
+      },
+      {
+        "id": "b4",
+        "label": "Remembered on the Street",
+        "startSec": 37.2,
+        "endSec": 47.25,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Parliamentary records rarely named Asian domestic workers, yet this ceramic disc puts their resilience back onto Hackney’s public map."
+      }
+    ]
+  },
+  "kmb_06": {
+    "hash": "d3dcc6acab666e9f",
+    "engine": "gemini_studio",
+    "durationSec": 51.41,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "725a506806b2",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "6bbd8ef44649",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "e7c7cf92b9dd",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "a719383d91ab",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Blue Circle on Dark Brick",
+        "startSec": 0,
+        "endSec": 12.31,
+        "scale": 2.4,
+        "originX": 45,
+        "originY": 39,
+        "spotlight": {
+          "xPct": 45,
+          "yPct": 39,
+          "rxPct": 4.5,
+          "ryPct": 5.5,
+          "delaySec": 0.8,
+          "holdSec": 3.4
+        },
+        "text": "High beside the red-brick corner hangs a blue disc naming Anna Maria Garthwaite, a clergyman’s daughter who drew dazzling floral silks inside these walls."
+      },
+      {
+        "id": "b2",
+        "label": "Tall Panes for Daylight",
+        "startSec": 12.96,
+        "endSec": 26.39,
+        "scale": 2,
+        "originX": 24,
+        "originY": 34,
+        "spotlight": null,
+        "text": "Wide multi-pane windows flood the upper rooms with crisp northern light, built so artists and neighbouring French Protestant weavers could judge every shimmering thread."
+      },
+      {
+        "id": "b3",
+        "label": "Down the Narrow Lane",
+        "startSec": 27.04,
+        "endSec": 39.09,
+        "scale": 2.1,
+        "originX": 74,
+        "originY": 61,
+        "spotlight": null,
+        "text": "Glance past the street sign toward the pale white stone of Christ Church, anchoring a neighbourhood shaped by Huguenot, Irish, Jewish, and Bengali arrivals."
+      },
+      {
+        "id": "b4",
+        "label": "Collaboration Over Division",
+        "startSec": 39.74,
+        "endSec": 50.89,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "When an English designer worked hand in glove with French refugees from 1728, Spitalfields proved newcomers could reinvent British craft."
+      }
+    ]
+  },
+  "scw_01": {
+    "hash": "ddb749a8faf87a88",
+    "engine": "gemini_studio",
+    "durationSec": 52.75,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "e7c352e1479d",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "4d87380c8f1e",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "d9fb18e28173",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "4f02b421f947",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Two Scratched Letters",
+        "startSec": 0,
+        "endSec": 13.68,
+        "scale": 2.3,
+        "originX": 42,
+        "originY": 85,
+        "spotlight": {
+          "xPct": 41,
+          "yPct": 85,
+          "rxPct": 7,
+          "ryPct": 8,
+          "delaySec": 0.8,
+          "holdSec": 3.4
+        },
+        "text": "Carved roughly across the dark wooden butt stand two pale capital letters, M and H—not a royal crest, just an infantryman claiming his own gear."
+      },
+      {
+        "id": "b2",
+        "label": "Braided Rope in Iron Jaws",
+        "startSec": 14.33,
+        "endSec": 27.12,
+        "scale": 2.2,
+        "originX": 27,
+        "originY": 29,
+        "spotlight": null,
+        "text": "Higher up, a curved iron serpentine clamps a braided hemp cord kept smouldering at both ends so pulling the trigger dropped fire straight into priming powder."
+      },
+      {
+        "id": "b3",
+        "label": "Curved Horn Flask",
+        "startSec": 27.77,
+        "endSec": 40.99,
+        "scale": 2.1,
+        "originX": 71,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Beside the barrel hangs a curved powder flask fitted with a metal spout, pouring measured explosive charges while rain, sparks, and panic threatened every reload."
+      },
+      {
+        "id": "b4",
+        "label": "War in Ordinary Hands",
+        "startSec": 41.64,
+        "endSec": 52.23,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Clumsy, smoky, and slow, weapons like this turned English ploughmen and apprentices into drilled soldiers during the 1640s."
+      }
+    ]
+  },
+  "scw_02": {
+    "hash": "8bfd640675cecf3c",
+    "engine": "gemini_studio",
+    "durationSec": 45.9,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "c8e2e7bf1cab",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "a88250c13da7",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "32090936fb16",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "66f7eb3ab374",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Eaten Clean Through",
+        "startSec": 0,
+        "endSec": 11.59,
+        "scale": 2.2,
+        "originX": 48,
+        "originY": 69,
+        "spotlight": {
+          "xPct": 48,
+          "yPct": 69,
+          "rxPct": 14,
+          "ryPct": 9,
+          "delaySec": 0.8,
+          "holdSec": 3.4
+        },
+        "text": "A jagged gap punched through the rusty iron bowl shows how thin everyday wartime armour became once Parliament needed thousands of helmets fast."
+      },
+      {
+        "id": "b2",
+        "label": "Welded Down the Middle",
+        "startSec": 12.24,
+        "endSec": 23.7,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Running straight across the crown, a raised central ridge joins two hammered halves cheaply, deflecting downward sword blows without needing a master court armourer."
+      },
+      {
+        "id": "b3",
+        "label": "Open Face and Rivet Hole",
+        "startSec": 24.35,
+        "endSec": 35,
+        "scale": 2.15,
+        "originX": 22,
+        "originY": 47,
+        "spotlight": null,
+        "text": "Notice the small rivet hole pierced into the pointed peak where a sliding nose bar bolted on, leaving a rider’s eyes and ears free to hear commands."
+      },
+      {
+        "id": "b4",
+        "label": "Merit Over Family Crests",
+        "startSec": 35.65,
+        "endSec": 45.38,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Plain iron pots dressed Cromwell’s cavalry alike, proving disciplined drill could defeat royalist riders proud of noble blood."
+      }
+    ]
+  },
+  "scw_03": {
+    "hash": "3a9d1a8f30871f5f",
+    "engine": "gemini_studio",
+    "durationSec": 51.57,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "32b69a911bcf",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "89579e0891d0",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "0d9eb30075a8",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "e5fd9576f267",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Bold Type in a Patterned Frame",
+        "startSec": 0,
+        "endSec": 12.5,
+        "scale": 2,
+        "originX": 50,
+        "originY": 14,
+        "spotlight": null,
+        "text": "Framed inside crisp printer’s flowers, bold capitals announce The Souldiers Pocket Bible, trimmed down for men who could never march carrying a heavy church volume."
+      },
+      {
+        "id": "b2",
+        "label": "Before, In, and After Battle",
+        "startSec": 13.15,
+        "endSec": 26.38,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Scan the middle lines promising scripture for a soldier before he fight, in the fight, and after the fight during what the printer calls this miserable time of war."
+      },
+      {
+        "id": "b3",
+        "label": "Handwritten Ink Date",
+        "startSec": 27.03,
+        "endSec": 41,
+        "scale": 2.3,
+        "originX": 38,
+        "originY": 91,
+        "spotlight": {
+          "xPct": 24,
+          "yPct": 92,
+          "rxPct": 14,
+          "ryPct": 6,
+          "delaySec": 0.8,
+          "holdSec": 3.5
+        },
+        "text": "Down in the bottom-left corner, dark seventeenth-century ink adds August third beside 1643, jotted by London collector George Thomason the exact day it hit the streets."
+      },
+      {
+        "id": "b4",
+        "label": "An Army That Debated Politics",
+        "startSec": 41.65,
+        "endSec": 51.05,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Troops taught to read their own conscience on the march soon demanded a say in how England itself should be governed."
+      }
+    ]
+  },
+  "scw_04": {
+    "hash": "9911b8d486d7c186",
+    "engine": "gemini_studio",
+    "durationSec": 49,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "a2519b33c756",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "20eebd04ba16",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "5102b96b0a21",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "7b1b4f2b102d",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Pistol Smoke Over Flames",
+        "startSec": 0,
+        "endSec": 11.23,
+        "scale": 2.15,
+        "originX": 78,
+        "originY": 26,
+        "spotlight": {
+          "xPct": 82,
+          "yPct": 30,
+          "rxPct": 14,
+          "ryPct": 15,
+          "delaySec": 0.8,
+          "holdSec": 3.4
+        },
+        "text": "Sparks burst straight from an outstretched pistol toward rooftops engulfed in jagged flames, labelled Brimidgham in stark black woodcut ink."
+      },
+      {
+        "id": "b2",
+        "label": "Plumed Cavalier and Halberd",
+        "startSec": 11.88,
+        "endSec": 24.13,
+        "scale": 2,
+        "originX": 38,
+        "originY": 26,
+        "spotlight": null,
+        "text": "Seated high on a rearing charger, King Charles’s nephew Prince Rupert grips a sharp poleaxe beneath a plumed hat while peaceful Daventry sits untouched behind him."
+      },
+      {
+        "id": "b3",
+        "label": "The Poodle Beneath the Hooves",
+        "startSec": 24.78,
+        "endSec": 37.22,
+        "scale": 2.3,
+        "originX": 70,
+        "originY": 85,
+        "spotlight": {
+          "xPct": 71,
+          "yPct": 84,
+          "rxPct": 18,
+          "ryPct": 13,
+          "delaySec": 0.8,
+          "holdSec": 3.5
+        },
+        "text": "Trotting fiercely under the horse’s raised hooves is Boye, Rupert’s real white poodle, smeared by hostile Parliamentarian pamphlets as a bulletproof witch’s spirit."
+      },
+      {
+        "id": "b4",
+        "label": "Fear Sold by the Penny",
+        "startSec": 37.87,
+        "endSec": 48.48,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Cheap wartime prints taught terrified readers to spot demonic magic behind everyday animals years before Matthew Hopkins arrived in East Anglia."
+      }
+    ]
+  },
+  "scw_05": {
+    "hash": "bd00b8062eb5d81d",
+    "engine": "gemini_studio",
+    "durationSec": 52.52,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "a8f423035e4e",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "c050f2bfa7c1",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "3a48f12d4439",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "131ddef8ca7b",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "The Hat That Stayed On",
+        "startSec": 0,
+        "endSec": 12.73,
+        "scale": 2.1,
+        "originX": 44,
+        "originY": 22,
+        "spotlight": {
+          "xPct": 44,
+          "yPct": 21,
+          "rxPct": 16,
+          "ryPct": 13,
+          "delaySec": 0.8,
+          "holdSec": 3.4
+        },
+        "text": "A tall black brim frames pale tired eyes staring straight out of the dark. Removing your hat admitted a court sat above you, so Charles kept his on."
+      },
+      {
+        "id": "b2",
+        "label": "Blue Satin Over Black Mourning",
+        "startSec": 13.38,
+        "endSec": 26.13,
+        "scale": 2.1,
+        "originX": 48,
+        "originY": 45,
+        "spotlight": null,
+        "text": "Over heavy black wool shines the pale blue Garter sash, a gold medallion, and the silver star stitched onto his sleeve, insisting he remained England’s lawful king."
+      },
+      {
+        "id": "b3",
+        "label": "Paper Gripped on Red Velvet",
+        "startSec": 26.78,
+        "endSec": 39.58,
+        "scale": 2.2,
+        "originX": 41,
+        "originY": 75,
+        "spotlight": null,
+        "text": "Resting on a crimson velvet armchair, his right hand clutches folded white notes questioning by what legal right Parliament dared put its sovereign on trial."
+      },
+      {
+        "id": "b4",
+        "label": "Ten Days Before the Scaffold",
+        "startSec": 40.23,
+        "endSec": 52,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Painted from swift Westminster Hall sketches in January 1649, this quiet portrait captures monarchy colliding head-on with Parliamentary law."
+      }
+    ]
+  },
+  "scw_06": {
+    "hash": "2b32e3a23a551ed3",
+    "engine": "gemini_studio",
+    "durationSec": 47.36,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "beab0d440584",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "cd93229458b6",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "90468793b3a1",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "4794f478a3df",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Two Equal Crowns",
+        "startSec": 0,
+        "endSec": 11.46,
+        "scale": 2.1,
+        "originX": 80,
+        "originY": 16,
+        "spotlight": null,
+        "text": "Winged angels hoist Mary’s crowned portrait on the upper right, matched across the top corner by William’s—two joint sovereigns sharing one British throne."
+      },
+      {
+        "id": "b2",
+        "label": "Swearing on the Bible",
+        "startSec": 12.11,
+        "endSec": 23.98,
+        "scale": 2.3,
+        "originX": 17,
+        "originY": 57,
+        "spotlight": {
+          "xPct": 17,
+          "yPct": 57,
+          "rxPct": 13,
+          "ryPct": 11,
+          "delaySec": 0.8,
+          "holdSec": 3.4
+        },
+        "text": "In the small middle-left panel, the royal pair kneel under a canopy to swear a brand-new oath, promising openly to rule by statutes agreed in Parliament."
+      },
+      {
+        "id": "b3",
+        "label": "Packed Abbey Floor",
+        "startSec": 24.63,
+        "endSec": 36.9,
+        "scale": 2,
+        "originX": 50,
+        "originY": 47,
+        "spotlight": null,
+        "text": "At the centre, crowds surge inside Westminster Abbey in April 1689 as pikemen clear the aisle for a spectacle broadcast across Europe in Dutch print."
+      },
+      {
+        "id": "b4",
+        "label": "From Divine Right to Consent",
+        "startSec": 37.55,
+        "endSec": 46.84,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Numbered rows of officials parade across the bottom frieze, sealing a settlement where kingship answered finally to written law."
+      }
+    ]
+  },
+  "mlw_01": {
+    "hash": "4589c2d44174b74c",
+    "engine": "gemini_studio",
+    "durationSec": 47.65,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "261d998a00ed",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "81b3ec0b3ca2",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "c15f8516213c",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "60175aa7b40b",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Terracotta Red on Stone",
+        "startSec": 0,
+        "endSec": 11.84,
+        "scale": 2.35,
+        "originX": 83,
+        "originY": 48,
+        "spotlight": {
+          "xPct": 83,
+          "yPct": 48,
+          "rxPct": 9,
+          "ryPct": 8,
+          "delaySec": 0.8,
+          "holdSec": 3.4
+        },
+        "text": "Warm terracotta pigment still clings to the carved ox’s muzzle and brow, shattering the dull grey image many people carry of medieval church stone."
+      },
+      {
+        "id": "b2",
+        "label": "Weary Mother and Watchful Father",
+        "startSec": 12.49,
+        "endSec": 24.38,
+        "scale": 2,
+        "originX": 42,
+        "originY": 32,
+        "spotlight": null,
+        "text": "Mary rests her cheek softly on one palm beneath parted stone curtains, while bearded Joseph watches calmly over faint gilded dots behind his shoulders."
+      },
+      {
+        "id": "b3",
+        "label": "Midwife at the Wooden Crib",
+        "startSec": 25.03,
+        "endSec": 36.52,
+        "scale": 2.05,
+        "originX": 44,
+        "originY": 75,
+        "spotlight": null,
+        "text": "Down below, a hooded midwife tends the swaddled infant tucked inside a four-posted cradle, bringing sacred scenes into homely fifteenth-century detail."
+      },
+      {
+        "id": "b4",
+        "label": "Midlands Craft Across Europe",
+        "startSec": 37.17,
+        "endSec": 47.13,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Quarried near Nottingham and shipped by sea, vibrant painted reliefs like this turned ordinary local altars into living colour."
+      }
+    ]
+  },
+  "mlw_02": {
+    "hash": "8662fe0c9a5d7888",
+    "engine": "gemini_studio",
+    "durationSec": 47.63,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "0f6a0ebec42a",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "9341b4b6215e",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "ab4d6429bb38",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "f5c2c83cc99d",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Skeleton Inside the Gold Letter",
+        "startSec": 0,
+        "endSec": 10.72,
+        "scale": 2.45,
+        "originX": 26,
+        "originY": 56,
+        "spotlight": {
+          "xPct": 26,
+          "yPct": 56,
+          "rxPct": 9,
+          "ryPct": 7,
+          "delaySec": 0.8,
+          "holdSec": 3.5
+        },
+        "text": "A grinning shrouded skeleton peers directly out of a crimson-and-gold capital R, launching the Latin plea for eternal rest."
+      },
+      {
+        "id": "b2",
+        "label": "Tapers on a Chequered Floor",
+        "startSec": 11.37,
+        "endSec": 22.8,
+        "scale": 2,
+        "originX": 35,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Just above, tall golden candles flicker around a white-crossed coffin on blue-and-white tiles while hooded mourners kneel before the Gothic choir."
+      },
+      {
+        "id": "b3",
+        "label": "A Songbird in the Margin",
+        "startSec": 23.45,
+        "endSec": 35.55,
+        "scale": 2.3,
+        "originX": 10,
+        "originY": 57,
+        "spotlight": null,
+        "text": "Yet step one inch left and a plump brown songbird perches among swirling blue leaves and pink berries, weaving living warmth right beside grief."
+      },
+      {
+        "id": "b4",
+        "label": "Private Faith at the Hearth",
+        "startSec": 36.2,
+        "endSec": 47.11,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Treasured and bequeathed by mothers and daughters, hand-painted prayer volumes turned ordinary households into quiet classrooms of reading and remembrance."
+      }
+    ]
+  },
+  "mlw_03": {
+    "hash": "8a0e21e687b2535f",
+    "engine": "gemini_studio",
+    "durationSec": 47.92,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "6f76e7732ef1",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "7fb63c2d50ac",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "bad5fdb1dcbb",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "4ea839592b32",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Iron-Gall Ink on Creased Skin",
+        "startSec": 0,
+        "endSec": 10.79,
+        "scale": 2,
+        "originX": 52,
+        "originY": 54,
+        "spotlight": {
+          "xPct": 54,
+          "yPct": 56,
+          "rxPct": 26,
+          "ryPct": 12,
+          "delaySec": 0.8,
+          "holdSec": 3.4
+        },
+        "text": "Bold dark strokes on the second line spell Owynus princeps Wall, claiming the title Prince of Wales in formal Latin diplomacy."
+      },
+      {
+        "id": "b2",
+        "label": "Vertical Travel Folds",
+        "startSec": 11.44,
+        "endSec": 25.68,
+        "scale": 1.85,
+        "originX": 22,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Faint vertical creases slice down the pale calfskin where messengers folded the sealed letter tight for its risky sea crossing from Gwynedd to Paris in 1406."
+      },
+      {
+        "id": "b3",
+        "label": "A Vision Beyond Battlefield Aid",
+        "startSec": 26.33,
+        "endSec": 36.63,
+        "scale": 2,
+        "originX": 60,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Writing directly to France’s king, Glyndŵr mapped out more than armies, laying plans for Welsh bishops, Welsh law, and two new universities."
+      },
+      {
+        "id": "b4",
+        "label": "Carefully Filed by Royal Clerks",
+        "startSec": 37.28,
+        "endSec": 47.4,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "English troops crushed the rising within a decade, yet French filing clerks kept Wales’s international voice legible six hundred years on."
+      }
+    ]
+  },
+  "mlw_04": {
+    "hash": "4f6a41dab5442cd9",
+    "engine": "gemini_studio",
+    "durationSec": 52.5,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "9035a3f2e87d",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "3cf186ea3341",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "4c48078808e0",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "9cdfd5b8459c",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Four-Sided Needle Taper",
+        "startSec": 0,
+        "endSec": 13.52,
+        "scale": 2.2,
+        "originX": 74,
+        "originY": 49,
+        "spotlight": {
+          "xPct": 76,
+          "yPct": 49,
+          "rxPct": 17,
+          "ryPct": 10,
+          "delaySec": 0.8,
+          "holdSec": 3.4
+        },
+        "text": "Four sleek bevelled faces narrow smoothly to a dark steel-grey needle, engineered to punch straight between chainmail rings under ferocious draw weight."
+      },
+      {
+        "id": "b2",
+        "label": "Hammered Iron Socket",
+        "startSec": 14.17,
+        "endSec": 25.8,
+        "scale": 2.15,
+        "originX": 33,
+        "originY": 51,
+        "spotlight": null,
+        "text": "Tiny forge pits mark the hollow cone hammered tight around a smooth wooden shaft—quick, repeatable smithing designed for thousands of arrows at once."
+      },
+      {
+        "id": "b3",
+        "label": "Cheap Supply Over Knightly Pride",
+        "startSec": 26.45,
+        "endSec": 40.71,
+        "scale": 1.9,
+        "originX": 52,
+        "originY": 50,
+        "spotlight": null,
+        "text": "While a nobleman’s fitted steel suit cost years of estate rent, barrels of iron spikes cost mere pence and armed disciplined Welsh and English bowmen at Agincourt in 1415."
+      },
+      {
+        "id": "b4",
+        "label": "Changing the Balance of War",
+        "startSec": 41.36,
+        "endSec": 51.98,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Resting quietly on rough wool, this plain spike explains how royal logistics and wage-earning foot soldiers reshaped medieval combat."
+      }
+    ]
+  },
+  "mlw_05": {
+    "hash": "6964f85e967f9b3b",
+    "engine": "gemini_studio",
+    "durationSec": 51.91,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "388ee52b6abe",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "145f32f6be6f",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "151cc4501a56",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "e8585b8dc0b8",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Bristled Animal at the Clasp",
+        "startSec": 0,
+        "endSec": 12.99,
+        "scale": 2.3,
+        "originX": 46,
+        "originY": 51,
+        "spotlight": {
+          "xPct": 46,
+          "yPct": 50,
+          "rxPct": 10,
+          "ryPct": 13,
+          "delaySec": 0.8,
+          "holdSec": 3.5
+        },
+        "text": "Crouched right at the centre of the carved chest hangs a miniature bristled boar, cut into cream stone in 1483 while Richard the Third still wore the crown."
+      },
+      {
+        "id": "b2",
+        "label": "Suns and Roses Around the Neck",
+        "startSec": 13.64,
+        "endSec": 25.11,
+        "scale": 2.05,
+        "originX": 20,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Radiant suns and sculpted roses alternate down the thick livery chain, announcing a Derbyshire gentleman’s sworn allegiance to the House of York."
+      },
+      {
+        "id": "b3",
+        "label": "Praying Hands Above the Badge",
+        "startSec": 25.76,
+        "endSec": 36.99,
+        "scale": 2,
+        "originX": 74,
+        "originY": 32,
+        "spotlight": null,
+        "text": "Massive alabaster hands rise in prayer immediately above the pendant, showing a supporter content to carry his king’s personal symbol into eternity."
+      },
+      {
+        "id": "b4",
+        "label": "Reading Past Tudor Plays",
+        "startSec": 37.64,
+        "endSec": 51.39,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Victors rewrote Richard after 1485 as a tyrant despised by all, yet solid parish sculpture catches genuine fifteenth-century loyalty frozen in stone."
+      }
+    ]
+  },
+  "mlw_06": {
+    "hash": "c0e4b971f438d3a4",
+    "engine": "gemini_studio",
+    "durationSec": 54.78,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "e18bf2cf66aa",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "5e5cbf1de401",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "b20e59c32fab",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "87c26c7f0073",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Deep Blue Sapphire From Afar",
+        "startSec": 0,
+        "endSec": 11.95,
+        "scale": 2.35,
+        "originX": 50,
+        "originY": 34,
+        "spotlight": {
+          "xPct": 50,
+          "yPct": 33,
+          "rxPct": 12,
+          "ryPct": 10,
+          "delaySec": 0.8,
+          "holdSec": 3.5
+        },
+        "text": "Glowing inside a finely beaded gold frame sits a giant cabochon sapphire, carried along distant Asian trade routes before reaching northern Yorkshire."
+      },
+      {
+        "id": "b2",
+        "label": "Engraved Trinity in Fine Gold",
+        "startSec": 12.6,
+        "endSec": 26.57,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 57,
+        "spotlight": null,
+        "text": "Beneath the stone, razor-fine lines depict bearded God the Father cradling the crucified Christ amid delicate leafy boughs, once sliding open to hold sacred relics."
+      },
+      {
+        "id": "b3",
+        "label": "Words Wrapping Four Edges",
+        "startSec": 27.22,
+        "endSec": 40.22,
+        "scale": 2.1,
+        "originX": 70,
+        "originY": 64,
+        "spotlight": null,
+        "text": "Crisp black-letter script races around the diamond rim, blending solemn Latin liturgy with ancient protective charms whispered during dangerous births and sudden illness."
+      },
+      {
+        "id": "b4",
+        "label": "Every Thread in One Treasure",
+        "startSec": 40.87,
+        "endSec": 54.26,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Dropped near a Yorkist stronghold in the late 1400s, this gleaming diamond ties long-distance trade, women’s survival, lived belief, and northern power together."
+      }
+    ]
   }
 }

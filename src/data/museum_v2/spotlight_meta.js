@@ -23,40 +23,40 @@ export const MUSEUM_SPOTLIGHT_META = {
     "hook": "A 10-gram lead flywheel found across English fields—marking women’s hidden wool labour."
   },
   "kmb_01": {
-    "hook": "Struck for Danish-born King Cnut (r. 1016–1035), this silver penny proves Scandinavian influence ran far deeper than 793 coastal raids."
+    "hook": "Why does an English silver penny struck before 1066 carry a Danish king’s portrait?"
   },
   "kmb_02": {
-    "hook": "Standing on Steep Hill in Lincoln, Jew’s House and neighbouring Jew’s Court are among England’s oldest surviving stone townhouses (c. 1170)."
+    "hook": "Why do two of the oldest surviving stone houses in England still bear the name of Lincoln’s medieval Jewish community?"
   },
   "kmb_03": {
-    "hook": "First granted by young King Edward VI in 1550 as a sanctuary for Dutch and Flemish Protestants fleeing religious persecution, the Dutch Church at Austin Friars still serves congregations inside the City of London today."
+    "hook": "How did a 1550 royal charter for Protestant refugees plant a Dutch church right inside London’s modern financial district?"
   },
   "kmb_04": {
-    "hook": "Named after West Africa’s Guinea coast, this 1686 gold coin carries the tiny elephant-and-castle emblem of the Royal African Company—headed by James II himself."
+    "hook": "What does a tiny elephant stamped beneath King James II’s portrait reveal about the hidden ties linking Britain and West Africa?"
   },
   "kmb_05": {
-    "hook": "Mounted on a Hackney brick wall, this English Heritage blue plaque marks the Ayahs’ Home (1900–1921)."
+    "hook": "Why did South Asian nannies travelling with British families end up needing a shelter in East London?"
   },
   "kmb_06": {
-    "hook": "On the corner of Princelet Street and Wilkes Street in Spitalfields stands the home of English silk designer Anna Maria Garthwaite (1688–1763)."
+    "hook": "How did an English designer living on a Huguenot street turn London’s East End into Europe’s silk capital?"
   },
   "scw_01": {
-    "hook": "Fired with glowing slow-match beside an open horn of black powder, this matchlock musket puts an ordinary soldier’s daily danger straight into our hands."
+    "hook": "Why did an ordinary seventeenth-century foot soldier scratch the letters “MH” into his clumsy matchlock stock?"
   },
   "scw_02": {
-    "hook": "Known as a “lobster-tail” pot because overlapping iron plates fanned across the back of the neck, this helmet guarded Civil War cavalry against sabre cuts."
+    "hook": "How did a cheap, rusty iron pot helmet help Parliament’s ordinary tradesmen outfight royalist gentlemen?"
   },
   "scw_03": {
-    "hook": "Printed in London in August 1643, The Souldiers Pocket Bible condensed fighting scripture into sixteen light pages tucked right inside a redcoat’s pocket."
+    "hook": "Why did Parliamentary troopers button a sixteen-page booklet of hand-picked Bible verses inside their coats?"
   },
   "scw_04": {
-    "hook": "In 1643 Parliamentarian pamphlets turned Prince Rupert’s dog Boye into a sinister “familiar” protecting his master from bullets."
+    "hook": "Why did a 1643 news pamphlet draw Prince Rupert’s pet poodle trotting straight into a burning English town?"
   },
   "scw_05": {
-    "hook": "Edward Bower sketched Charles I directly from life during his January 1649 trial inside Westminster Hall."
+    "hook": "Why did King Charles I refuse to take off his tall black hat throughout his entire trial in Westminster Hall?"
   },
   "scw_06": {
-    "hook": "Printed in Amsterdam after William of Orange sailed across the Channel, Romeyn de Hooghe’s etching celebrates an unprecedented joint coronation on 11 April 1689."
+    "hook": "Why did England crown two monarchs side by side in 1689—and make them swear a brand-new oath?"
   },
   "mwc_01": {
     "hook": "Why Fatimid market inspectors checked gold coins with fragile green glass."

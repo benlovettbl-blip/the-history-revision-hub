@@ -37,6 +37,7 @@ import { KS2_STONE_TO_IRON_AGE_CURATED } from './ks2_stone_to_iron_age.js';
 import { KS2_VICTORIAN_BRITAIN_CURATED } from './ks2_victorian_britain.js';
 import { KS2_WW2_CURATED } from './ks2_ww2.js';
 import { KS3_LOCAL_HISTORY_DETECTIVE_CURATED } from './ks3_local_history_detective.js';
+import { KS3_MIGRATION_BRITAIN_CURATED } from './ks3_migration_britain.js';
 import { MAOS_CHINA_CURATED } from './maos_china.js';
 import { MEDIEVAL_ENGLAND_CURATED } from './medieval_england.js';
 import { MEDIEVAL_LIVES_AND_WARS_CURATED } from './medieval_lives_and_wars.js';
@@ -54,6 +55,7 @@ import { RUSSIA_CHINA_REVOLUTIONS_CURATED } from './russia_china_revolutions.js'
 import { RUSSIA_SOVIET_UNION_CURATED } from './russia_soviet_union.js';
 import { SECOND_BRITISH_EMPIRE_CURATED } from './second_british_empire.js';
 import { SPAIN_NEW_WORLD_CURATED } from './spain_new_world.js';
+import { STUARTS_CIVIL_WAR_CURATED } from './stuarts_civil_war.js';
 import { THE_SHOAH_CURATED } from './the_shoah.js';
 import { US_CIVIL_RIGHTS_CURATED } from './us_civil_rights.js';
 import { WARFARE_BRITISH_SOCIETY_CURATED } from './warfare_british_society.js';
@@ -95,6 +97,7 @@ export const ALL_UNIT_CURATED = {
   ...KS2_VICTORIAN_BRITAIN_CURATED,
   ...KS2_WW2_CURATED,
   ...KS3_LOCAL_HISTORY_DETECTIVE_CURATED,
+  ...KS3_MIGRATION_BRITAIN_CURATED,
   ...MAOS_CHINA_CURATED,
   ...MEDIEVAL_ENGLAND_CURATED,
   ...MEDIEVAL_LIVES_AND_WARS_CURATED,
@@ -112,6 +115,7 @@ export const ALL_UNIT_CURATED = {
   ...RUSSIA_SOVIET_UNION_CURATED,
   ...SECOND_BRITISH_EMPIRE_CURATED,
   ...SPAIN_NEW_WORLD_CURATED,
+  ...STUARTS_CIVIL_WAR_CURATED,
   ...THE_SHOAH_CURATED,
   ...US_CIVIL_RIGHTS_CURATED,
   ...WARFARE_BRITISH_SOCIETY_CURATED,

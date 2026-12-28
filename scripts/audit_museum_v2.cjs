@@ -14,6 +14,9 @@
  *  5. Strict KS2 safeguarding isolation (lessons & connected links)
  *  6. Solemn exhibit protections (zero connected, zero incoming links, empty hideLabelPrompt)
  *  7. Zero third-party tile, font, or CDN URLs in museum_v2 runtime/data modules
+ *  8. Cross-board shared Museum bridge validation
+ *  9. 6/6 in-lesson plate wiring across canonical & bridged Museum units
+ * 10. 100% curated V2 coverage & 100% Gemini Studio Audio Close-Look coverage (local or R2)
  */
 
 const fs = require('fs');
@@ -100,6 +103,9 @@ async function main() {
   const bridgeMod = await import(
     pathToFileURL(path.join(ROOT, 'src', 'data', 'museum_v2', 'cross_board_bridges.js')).href
   );
+  const audioMod = await import(
+    pathToFileURL(path.join(ROOT, 'src', 'data', 'museum_v2', 'audio_close_looks.js')).href
+  );
   const ks1Mod = await import(
     pathToFileURL(path.join(ROOT, 'src', 'utils', 'ks1_mode.js')).href
   );
@@ -109,6 +115,7 @@ async function main() {
 
   const { MUSEUM_V2_CURATED, getMuseumV2Exhibits } = pilotMod;
   const { CROSS_BOARD_MUSEUM_BRIDGES } = bridgeMod;
+  const { MUSEUM_V2_AUDIO_CLOSE_LOOKS } = audioMod;
   const { isKs1UnitId } = ks1Mod;
   const { isKs2UnitId } = ks2Mod;
 
@@ -428,6 +435,42 @@ async function main() {
     }
   }
 
+  // Gate 10: Enforce 100% Curated V2 & 100% Gemini Studio Audio Close-Look Coverage
+  const specsPath = path.join(ROOT, 'data', 'museum_v2_tours_specs.json');
+  const specsData = fs.existsSync(specsPath) ? JSON.parse(fs.readFileSync(specsPath, 'utf8')) : { tours: [] };
+  const specIds = new Set((specsData.tours || []).map((t) => t.id));
+  const r2ManifestPath = path.join(ROOT, 'data', 'r2_audio_sync_manifest.json');
+  const r2Manifest = fs.existsSync(r2ManifestPath) ? JSON.parse(fs.readFileSync(r2ManifestPath, 'utf8')) : {};
+  const r2Files = r2Manifest.files || r2Manifest || {};
+  let audioOkCount = 0;
+
+  for (const ex of allExhibits) {
+    let ok = true;
+    if (!ex.isCuratedV2) {
+      errors.push(`[${ex.id}] Exhibit is running on V1 fallback (missing Museum V2 sidecar curation)`);
+      ok = false;
+    }
+    if (!specIds.has(ex.id)) {
+      errors.push(`[${ex.id}] Missing tour spec in data/museum_v2_tours_specs.json`);
+      ok = false;
+    }
+    const tour = MUSEUM_V2_AUDIO_CLOSE_LOOKS[ex.id];
+    if (!tour || !ex.storyTour || !Array.isArray(tour.beats) || tour.beats.length < 2 || !(tour.durationSec > 5)) {
+      errors.push(`[${ex.id}] Missing or invalid Audio Close-Look entry in audio_close_looks.js`);
+      ok = false;
+    } else if (tour.engine !== 'gemini_studio') {
+      errors.push(`[${ex.id}] Audio Close-Look engine is "${tour.engine}", expected "gemini_studio"`);
+      ok = false;
+    }
+    const localMp3 = path.join(ROOT, 'public', 'audio', 'museum_tours', `${ex.id}.mp3`);
+    const r2Key = `audio/museum_tours/${ex.id}.mp3`;
+    if (!fs.existsSync(localMp3) && !r2Files[r2Key]) {
+      errors.push(`[${ex.id}] Audio Close-Look MP3 missing locally and from data/r2_audio_sync_manifest.json`);
+      ok = false;
+    }
+    if (ok) audioOkCount++;
+  }
+
   if (warnings.length > 0) {
     console.warn('\nWarnings:');
     warnings.forEach((w) => console.warn(`  - ${w}`));
@@ -440,7 +483,7 @@ async function main() {
   }
 
   console.log(
-    `\nPASS: All ${curatedExhibits.length} curated exhibits, ${bridgeUnitIds.length} cross-board bridges, and ${wiredInLessonSlots}/${totalInLessonSlots} in-lesson Museum deep-link slots passed Museum V2 guardrails (0 errors).`
+    `\nPASS: All ${curatedExhibits.length} curated exhibits, ${audioOkCount}/${allExhibits.length} Gemini Studio Audio Close-Looks, ${bridgeUnitIds.length} cross-board bridges, and ${wiredInLessonSlots}/${totalInLessonSlots} in-lesson Museum deep-link slots passed Museum V2 guardrails (0 errors).`
   );
 }
 
