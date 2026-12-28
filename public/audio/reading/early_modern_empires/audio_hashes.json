@@ -1,0 +1,53 @@
+{
+  "unitId": "early_modern_empires",
+  "clips": {
+    "r1": {
+      "hash": "349503d157cdcf03957cd41f",
+      "bytes": 311853,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Storied History",
+      "words": 198,
+      "updatedAt": "2026-12-28T02:26:31.946Z"
+    },
+    "r3": {
+      "hash": "d2926faacb21284f09dd313c",
+      "bytes": 329805,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Archival Reading",
+      "words": 210,
+      "updatedAt": "2026-12-28T02:26:32.570Z"
+    },
+    "r0": {
+      "hash": "666f9d3e62a67e044e0c4f6f",
+      "bytes": 328749,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Archival Reading",
+      "words": 201,
+      "updatedAt": "2026-12-28T02:26:35.648Z"
+    },
+    "r2": {
+      "hash": "8646c298d1f23c54a916df5d",
+      "bytes": 377325,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Storied History",
+      "words": 205,
+      "updatedAt": "2026-12-28T02:26:36.258Z"
+    },
+    "r5": {
+      "hash": "c69b7a048436b7d7a3319a9c",
+      "bytes": 441741,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Classic Literature",
+      "words": 261,
+      "updatedAt": "2026-12-28T02:26:37.809Z"
+    },
+    "r4": {
+      "hash": "fe42d8f83b9162abe73422ca",
+      "bytes": 388557,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Storied History",
+      "words": 197,
+      "updatedAt": "2026-12-28T02:26:40.455Z"
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "clips": {
+    "l1_ottoman_empire_suleiman_sA": {
+      "hash": "de24a4f660a68d5b",
+      "bytes": 107373,
+      "voiceKey": "male_historian",
+      "badge": "Ottoman Cast-Bronze Great Bombar…",
+      "updatedAt": "2026-12-28T02:23:46.205Z"
+    },
+    "l1_ottoman_empire_suleiman_sC": {
+      "hash": "5a535cea67b80835",
+      "bytes": 89805,
+      "voiceKey": "male_historian",
+      "badge": "Rabbi Eliyahu Capsali on the 149…",
+      "updatedAt": "2026-12-28T02:23:46.438Z"
+    },
+    "l1_ottoman_empire_suleiman_sE": {
+      "hash": "2899eedc96c6a070",
+      "bytes": 101229,
+      "voiceKey": "male_historian",
+      "badge": "Hurrem Sultan Writes to Suleiman…",
+      "updatedAt": "2026-12-28T02:23:46.684Z"
+    },
+    "l2_mughal_india_akbar_nur_jahan_sA": {
+      "hash": "094f372a46053070",
+      "bytes": 96525,
+      "voiceKey": "male_historian",
+      "badge": "Babur Describes the Battle of Pa…",
+      "updatedAt": "2026-12-28T02:23:47.190Z"
+    },
+    "l2_mughal_india_akbar_nur_jahan_sC": {
+      "hash": "19371aafe283e395",
+      "bytes": 89037,
+      "voiceKey": "male_historian",
+      "badge": "Abu’l-Fazl Explains Akbar’s Poli…",
+      "updatedAt": "2026-12-28T02:23:47.440Z"
+    },
+    "l2_mughal_india_akbar_nur_jahan_sE": {
+      "hash": "a123f47ef5efb915",
+      "bytes": 95757,
+      "voiceKey": "male_historian",
+      "badge": "French Doctor François Bernier o…",
+      "updatedAt": "2026-12-28T02:23:47.683Z"
+    },
+    "l3_ming_qing_china_silver_sA": {
+      "hash": "2321f73b21c6fad4",
+      "bytes": 91149,
+      "voiceKey": "male_historian",
+      "badge": "Admiral Zheng He’s Stele at Chan…",
+      "updatedAt": "2026-12-28T02:23:48.441Z"
+    },
+    "l3_ming_qing_china_silver_sC": {
+      "hash": "74b68f02fef6d02d",
+      "bytes": 82029,
+      "voiceKey": "male_historian",
+      "badge": "Ming Official Liu Daxia Defends…",
+      "updatedAt": "2026-12-28T02:23:48.699Z"
+    },
+    "l3_ming_qing_china_silver_sE": {
+      "hash": "6bf4dd1bc4b42a52",
+      "bytes": 82221,
+      "voiceKey": "male_historian",
+      "badge": "The Kangxi Emperor With Astronom…",
+      "updatedAt": "2026-12-28T02:23:48.958Z"
+    },
+    "l4_renaissance_print_science_sA": {
+      "hash": "99fce90b64175ed8",
+      "bytes": 97773,
+      "voiceKey": "male_historian",
+      "badge": "Ibn al-Haytham’s Book of Optics…",
+      "updatedAt": "2026-12-28T02:23:49.799Z"
+    },
+    "l4_renaissance_print_science_sC": {
+      "hash": "d3f0339cedb48dea",
+      "bytes": 88269,
+      "voiceKey": "male_historian",
+      "badge": "Galileo’s Moon Sketches in Sider…",
+      "updatedAt": "2026-12-28T02:23:50.110Z"
+    },
+    "l4_renaissance_print_science_sE": {
+      "hash": "67237d757c2730f6",
+      "bytes": 88461,
+      "voiceKey": "male_historian",
+      "badge": "Maria Sibylla Merian’s Suriname…",
+      "updatedAt": "2026-12-28T02:23:50.377Z"
+    },
+    "l1_ottoman_empire_suleiman_sB": {
+      "hash": "964776b61688ca55",
+      "bytes": 98157,
+      "voiceKey": "female_historian",
+      "badge": "Gentile Bellini’s Portrait of Su…",
+      "updatedAt": "2026-12-28T02:23:52.209Z"
+    },
+    "l1_ottoman_empire_suleiman_sD": {
+      "hash": "8fae4aab2aaf0e51",
+      "bytes": 89613,
+      "voiceKey": "female_historian",
+      "badge": "Janissaries and Chained Cannons…",
+      "updatedAt": "2026-12-28T02:23:52.483Z"
+    },
+    "l2_mughal_india_akbar_nur_jahan_sB": {
+      "hash": "37a97055c2f9ebb2",
+      "bytes": 84429,
+      "voiceKey": "female_historian",
+      "badge": "Abu’l-Fazl Presenting the Akbarn…",
+      "updatedAt": "2026-12-28T02:23:52.747Z"
+    },
+    "l2_mughal_india_akbar_nur_jahan_sD": {
+      "hash": "bb2f090ee1014c7d",
+      "bytes": 72237,
+      "voiceKey": "female_historian",
+      "badge": "Silver Rupee Coin Struck in the…",
+      "updatedAt": "2026-12-28T02:23:53.014Z"
+    },
+    "l3_ming_qing_china_silver_sB": {
+      "hash": "e55111c30ac5c8da",
+      "bytes": 81357,
+      "voiceKey": "female_historian",
+      "badge": "Translator Ma Huan Describes Cal…",
+      "updatedAt": "2026-12-28T02:23:53.276Z"
+    },
+    "l3_ming_qing_china_silver_sD": {
+      "hash": "33a7e2e5faf991e9",
+      "bytes": 86157,
+      "voiceKey": "female_historian",
+      "badge": "Ming Blue-and-White Lotus Porcel…",
+      "updatedAt": "2026-12-28T02:23:53.541Z"
+    },
+    "l4_renaissance_print_science_sB": {
+      "hash": "25dccb4407bbbc5b",
+      "bytes": 92013,
+      "voiceKey": "female_historian",
+      "badge": "Nicolaus Copernicus Defends His…",
+      "updatedAt": "2026-12-28T02:23:53.808Z"
+    },
+    "l4_renaissance_print_science_sD": {
+      "hash": "1b04fb161acd8f03",
+      "bytes": 115149,
+      "voiceKey": "female_historian",
+      "badge": "Title Page of Isaac Newton’s Pri…",
+      "updatedAt": "2026-12-28T02:23:54.222Z"
+    },
+    "l5_aztec_inca_spanish_conquest_sA": {
+      "hash": "ee694892019fc855",
+      "bytes": 85197,
+      "voiceKey": "male_historian",
+      "badge": "Bernal Díaz del Castillo Sees Te…",
+      "updatedAt": "2026-12-28T02:23:56.466Z"
+    },
+    "l5_aztec_inca_spanish_conquest_sC": {
+      "hash": "c5d0b144cb442a45",
+      "bytes": 71085,
+      "voiceKey": "male_historian",
+      "badge": "Smallpox in Tenochtitlán (c. 1577)",
+      "updatedAt": "2026-12-28T02:23:56.709Z"
+    },
+    "l5_aztec_inca_spanish_conquest_sE": {
+      "hash": "b8ef88abd78cf344",
+      "bytes": 79341,
+      "voiceKey": "male_historian",
+      "badge": "Friar Domingo de Santo Tomás Con…",
+      "updatedAt": "2026-12-28T02:23:56.975Z"
+    },
+    "l6_early_modern_global_comparison_sA": {
+      "hash": "b5e04d0f1c0074ff",
+      "bytes": 84045,
+      "voiceKey": "male_historian",
+      "badge": "Seventeenth-Century Spanish Silv…",
+      "updatedAt": "2026-12-28T02:23:57.515Z"
+    },
+    "l6_early_modern_global_comparison_sC": {
+      "hash": "fc2a43ada36f097a",
+      "bytes": 92973,
+      "voiceKey": "male_historian",
+      "badge": "Summary of the Traditional Euroc…",
+      "updatedAt": "2026-12-28T02:23:57.897Z"
+    },
+    "l6_early_modern_global_comparison_sE": {
+      "hash": "33f88abd2a0c267a",
+      "bytes": 105549,
+      "voiceKey": "male_historian",
+      "badge": "Sanjay Subrahmanyam on Connected…",
+      "updatedAt": "2026-12-28T02:23:58.267Z"
+    },
+    "l5_aztec_inca_spanish_conquest_sB": {
+      "hash": "1f73402c99c3f2b1",
+      "bytes": 91437,
+      "voiceKey": "female_historian",
+      "badge": "Malintzin (c. 1552)",
+      "updatedAt": "2026-12-28T02:24:01.157Z"
+    },
+    "l5_aztec_inca_spanish_conquest_sD": {
+      "hash": "0e107e358b4324e2",
+      "bytes": 80205,
+      "voiceKey": "female_historian",
+      "badge": "Guaman Poma’s Inca Accountant Wi…",
+      "updatedAt": "2026-12-28T02:24:01.396Z"
+    },
+    "l6_early_modern_global_comparison_sB": {
+      "hash": "2a9b87d1d6a1d584",
+      "bytes": 101709,
+      "voiceKey": "female_historian",
+      "badge": "Abraham Ortelius’s Theatrum Orbi…",
+      "updatedAt": "2026-12-28T02:24:01.658Z"
+    },
+    "l6_early_modern_global_comparison_sD": {
+      "hash": "68a294c8beba9422",
+      "bytes": 124845,
+      "voiceKey": "female_historian",
+      "badge": "Kenneth Pomeranz’s Great Diverge…",
+      "updatedAt": "2026-12-28T02:24:01.957Z"
+    }
+  }
+}

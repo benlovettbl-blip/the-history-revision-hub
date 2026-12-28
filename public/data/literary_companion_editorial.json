@@ -2245,5 +2245,76 @@
     "coverPullQuote": "“If we aim on purpose to beggar Central Europe, vengeance, I dare predict, will not limp.”",
     "coverPullAttribution": "John Maynard Keynes · 1919",
     "coverHook": "Green gas at dusk, Somme whistles, censored sepoy letters, Canary Girls, and Keynes walking out."
+  },
+  "early_modern_empires": {
+    "tone": "ks3",
+    "eraSceneSetter": "Read secret palace letters from Istanbul, ride elephant-back with Empress Nur Jahan in Malwa, welcome a giraffe from East Africa in Nanjing, peer through Galileo’s icy Padua spyglass, open Guaman Poma’s 1,200-page protest for the Andes, and hear Atlantic sailors measure island fruit against Persian Ormus.",
+    "coverHighlights": [
+      "Hurrem Sultan guards Topkapi politics in urgent letters to Suleiman",
+      "Empress Nur Jahan brings down four tigers with six steady musket shots",
+      "A live giraffe from Malindi steps down Nanjing’s stone harbour avenue",
+      "Andean nobleman Guaman Poma carries 398 protest drawings into Lima"
+    ],
+    "stories": [
+      {
+        "teaser": "While Suleiman rides far across distant frontiers, Hurrem Sultan sends silk shirts—and sharp court warnings—from Topkapi.",
+        "printCredit": "Topkapi Palace Letters · Adapted c. 1530s",
+        "sceneLead": "In her sealed letters across the empire, Hurrem blended warm family care with alert political counsel.",
+        "sparkSummary": "Personal palace letters reveal female political influence that battle chronicles rarely mention.",
+        "coverQuote": "“Do not **withhold your letters**... keep close guard around your tent.”",
+        "coverSpeaker": "Hurrem Sultan · Topkapi, c. 1530s"
+      },
+      {
+        "teaser": "Perched inside a swaying wooden howdah in 1617, Empress Nur Jahan lifts a heavy matchlock against four prowling tigers.",
+        "printCredit": "Tuzuk-i-Jahangiri Memoir · 1617",
+        "sceneLead": "Aiming a matchlock from a shifting elephant tested veteran soldiers, yet Nur Jahan never missed once.",
+        "sparkSummary": "The same steady nerve soon stamped silver rupees in Patna with Nur Jahan’s imperial title.",
+        "coverQuote": "Six sharp shots rang out—**not one bullet** missed its mark.",
+        "coverSpeaker": "Malwa Royal Tour · 1617"
+      },
+      {
+        "teaser": "Crowds pack Nanjing’s river gates in 1414 as a spotted passenger taller than two horses steps ashore from Africa.",
+        "printCredit": "Shen Du’s Scroll & Ming Records · 1414",
+        "sceneLead": "Voyaging from Malindi via Bengal aboard Ming junks, a live giraffe stunned the Yongle court.",
+        "sparkSummary": "One peaceful diplomatic gift proved African and Asian ports were knitted together long before 1498.",
+        "coverQuote": "Ministers gasped at a **gentle qilin** walking into Nanjing.",
+        "coverSpeaker": "Ming Imperial Court · 1414"
+      },
+      {
+        "teaser": "Standing in his freezing Padua garden in January 1610, Galileo spots four tiny bright moons circling Jupiter.",
+        "printCredit": "Galileo’s Sidereus Nuncius · 1610",
+        "sceneLead": "Night after frosty night, shifting points of light shattered the ancient belief that everything orbited Earth.",
+        "sparkSummary": "Rushing his sketches to a Venice printer let scholars across Europe verify the sky themselves.",
+        "coverQuote": "“My breath caught... **fixed stars** could never jump overnight!”",
+        "coverSpeaker": "Galileo Galilei · Padua, 1610"
+      },
+      {
+        "teaser": "At eighty years old, Andean nobleman Felipe Guaman Poma walks into Lima carrying nearly twelve hundred handwritten pages.",
+        "printCredit": "El primer nueva corónica · 1615",
+        "sceneLead": "Thirty years of ink and 398 drawings defended Inca khipu order and exposed Potosí’s brutal mita mines.",
+        "sparkSummary": "Rediscovered in Denmark in 1908, his manuscript preserves an unforgettable Indigenous eyewitness protest.",
+        "coverQuote": "Thirty years of **bold black ink** defended Andean memory.",
+        "coverSpeaker": "Felipe Guaman Poma · Lima, 1615"
+      },
+      {
+        "teaser": "In 1681 verse, Andrew Marvell imagines English sailors rowing toward Bermuda—comparing island fruit to Asian Ormus.",
+        "printCredit": "Andrew Marvell · Published 1681",
+        "sceneLead": "Even while celebrating Atlantic voyages, seventeenth-century English poetry still measured luxury by Asian ports.",
+        "sparkSummary": "Marvell’s lines weave the Persian Gulf, Ottoman Lebanon, and the Americas into one connected world.",
+        "coverQuote": "“Jewels more rich than **Ormus** show’s... beyond the Mexique Bay.”",
+        "coverSpeaker": "Andrew Marvell · 1681"
+      }
+    ],
+    "coverStyle": "museum_gold",
+    "coverFocalPos": "50% 35%",
+    "coverHighlightPages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "coverPullQuote": "“Four small worlds were circling Jupiter just as our Moon circles Earth.”",
+    "coverPullAttribution": "Galileo Galilei · Sidereus Nuncius, 1610",
+    "coverHook": "Topkapi letters, an empress’s hunt, Malindi’s giraffe, Galileo’s moons, Guaman Poma’s drawings, and Marvell’s verse."
   }
 }

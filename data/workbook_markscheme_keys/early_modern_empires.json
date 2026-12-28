@@ -1,0 +1,211 @@
+{
+  "unitId": "early_modern_empires",
+  "version": "1.0",
+  "lessons": {
+    "l1_ottoman_empire_suleiman": {
+      "step1Heading": "Step 1 • Connect Three Linked Causes of Ottoman Strength (Teacher Answer Key)",
+      "tableCols": [
+        "Causal Step",
+        "Expected Pupil Evidence & Causal Link"
+      ],
+      "tableRows": [
+        [
+          "1. Expansion & Sea Trade (1453–1526)",
+          "Mehmed II used giant bronze cannons and warships hauled overland to take Constantinople on 29 May 1453; Janissaries crushed Hungary at Mohács (1526) while Admiral Barbarossa secured Mediterranean sea routes."
+        ],
+        [
+          "2. Governing Diverse Faiths (Institutions)",
+          "The devshirme levy trained salaried officials and elite Janissaries on merit, while the millet system let Christian and Jewish communities keep local courts in exchange for taxes and welcomed 1492 Sephardic refugees."
+        ],
+        [
+          "3. Written Law & Imperial Court (1520–1566)",
+          "Suleiman the Lawgiver issued written Kanun codes curbing corrupt judges, Hurrem Sultan advised on palace diplomacy and wrote to foreign kings, and chief architect Mimar Sinan built mosques, schools, and soup kitchens."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "What If Test",
+          "prompt": "If Ottoman sultans had forced every subject to convert instead of tolerating faiths, how might their empire have fared?",
+          "answer": "Forcing conversion across majority-Christian Balkan and multi-faith Middle Eastern provinces would have provoked costly rebellions, draining tax silver and troops unlike Europe’s devastating sixteenth-century wars of religion."
+        },
+        {
+          "code": "Q2",
+          "label": "Primary Voice — Rabbi Eliyahu Capsali (1523)",
+          "prompt": "How did welcoming expelled Spanish Jews strengthen Ottoman cities and trade?",
+          "answer": "Expelled 1492 Sephardic refugees brought skilled doctors, Hebrew printing presses, textile weavers, and Mediterranean merchant networks into Salonika and Istanbul, enriching Ottoman cities while Spain lost vital expertise."
+        }
+      ]
+    },
+    "l2_mughal_india_akbar_nur_jahan": {
+      "step1Heading": "Step 1 & 2 • Blank Outline Map Pins & 3-Pillar Significance Matrix (Teacher Answer Key)",
+      "tableCols": [
+        "Map Site / Pillar",
+        "Expected Location & Supporting Evidence"
+      ],
+      "tableRows": [
+        [
+          "5 Map Locations",
+          "Panipat (north of Delhi, 1526 victory); Fatehpur Sikri (just west of Agra, Ibadat Khana hall); Agra (Yamuna River heartland, Taj Mahal); Surat (Gujarat west-coast port); Dhaka (Bengal delta, fine muslin weaving)."
+        ],
+        [
+          "Inclusive Rule & Governance (Score 5/5)",
+          "Akbar abolished the jizya tax in 1564, appointed Hindu Rajput mansabdars, welcomed Muslim, Hindu, Jain, Zoroastrian, and Jesuit thinkers at Fatehpur Sikri under Sulh-i-kul, and backed Todar Mal’s fair ten-year land survey."
+        ],
+        [
+          "Empress Nur Jahan’s Power (Score 4–5/5)",
+          "Issued sealed imperial farmans in her own name, stamped silver rupees bearing her title at Patna, shot four tigers with six shots in 1617, and rode on elephant-back in 1626 to rescue Emperor Jahangir."
+        ],
+        [
+          "Global Output & Splendour (Score 5/5)",
+          "Mughal workshops produced roughly a quarter of global output (~25%), exporting Dhaka’s “woven wind” muslin, silk, and indigo through Surat in exchange for world silver that funded Shah Jahan’s Taj Mahal."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 3",
+          "label": "Overall Judgement",
+          "prompt": "Explain how stable multi-faith governance and textile wealth reinforced each other across Mughal India before 1658.",
+          "answer": "Fair land taxes and religious peace under Sulh-i-kul kept roads, harvests, and 100 million subjects stable—allowing weavers in Bengal and merchants in Surat to thrive and draw global silver into Mughal cities long before British rule."
+        }
+      ]
+    },
+    "l3_ming_qing_china_silver": {
+      "step1Heading": "Step 1 • Living Graph Plots: China’s Outward Global Reach (Teacher Answer Key)",
+      "tableCols": [
+        "Dated Turning Point",
+        "Suggested Plot (0–10) & Proof"
+      ],
+      "tableRows": [
+        [
+          "1405–33 • Zheng He Fleets",
+          "Score ~9: Over 200 ocean junks sailed seven expeditions to Melaka, Calicut, and Malindi in East Africa, bringing giraffes back to Nanjing."
+        ],
+        [
+          "1449–77 • Northern Shift",
+          "Score ~3: Costs of Beijing, the Grand Canal, and border defence ended state fleets after 1433; the 1449 Mongol capture sealed Great Wall rebuilding and hidden voyage logs in 1477."
+        ],
+        [
+          "1580s • Silver Tax",
+          "Score ~8: The Single Whip silver tax pulled Japanese and Peruvian silver (via Manila galleons) straight into China to buy Jingdezhen porcelain, silk, and tea."
+        ],
+        [
+          "1644–1722 • Kangxi Era",
+          "Score ~7: Manchu Qing rulers expanded across Inner Asia and Taiwan while welcoming Jesuit astronomers and cartographers at court."
+        ],
+        [
+          "1750 • Port Rules",
+          "Score ~6: Qing officials managed European merchants confidently at Guangzhou on China’s own terms while leading world tea and porcelain exports."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "Biggest Drop",
+          "prompt": "Where did you plot the sharpest drop on your graph, and which pressures drove Ming officials to look north?",
+          "answer": "The sharpest drop falls between 1433 and 1477: rebuilding Beijing’s Forbidden City, maintaining the Grand Canal, and facing northern Mongol raids (especially the 1449 Tumu shock) made expensive state ocean fleets a lower priority than the Great Wall."
+        },
+        {
+          "code": "Q2",
+          "label": "Continuity of Trade — Zheng He Stele (1431)",
+          "prompt": "Explain why your graph does NOT stay flat at zero after 1433—which global goods and flows kept China central?",
+          "answer": "Even without imperial treasure fleets, China never isolated itself: the 1580s Single Whip silver tax and unmatched world demand for Jingdezhen porcelain, silk, and tea kept global silver pouring into Chinese ports."
+        }
+      ]
+    },
+    "l4_renaissance_print_science": {
+      "step1Heading": "Step 1 • Three Widening Shockwaves & Two-Column Audit (Teacher Answer Key)",
+      "tableCols": [
+        "Shockwave / Audit Side",
+        "Expected Pupil Evidence"
+      ],
+      "tableRows": [
+        [
+          "Wave 1 • 1450–1572: Printing & Shared Texts",
+          "Gutenberg’s movable metal type in Mainz cut book prices across 200 towns (20 million books by 1500), spreading classical Greek manuscripts alongside Arabic science such as Ibn al-Haytham’s printed Book of Optics (1572) and Ibn Sina’s Canon of Medicine."
+        ],
+        [
+          "Wave 2 • 1543–1633: Challenging Ancient Claims",
+          "Exact printed woodcuts let Vesalius correct ancient anatomy (1543), Copernicus publish a Sun-centred universe (1543), and Galileo circulate 1610 Moon craters and Jupiter’s four moons despite his 1633 Roman trial."
+        ],
+        [
+          "Wave 3 • 1660–1705: Proof by Experiment",
+          "London’s Royal Society (“Take nobody’s word for it”), Isaac Newton’s Principia (1687) uniting gravity and motion, and Maria Sibylla Merian’s 1705 Suriname fieldwork locked in empirical testing."
+        ],
+        [
+          "Print vs Testing Audit",
+          "Print side: cheap mass copies, exact diagrams, ideas surviving censorship across borders. Testing side: direct human dissections, telescopic logs, repeatable experiments, fieldwork replacing blind trust in old books."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 2",
+          "label": "Weigh the Longest-Lasting Change",
+          "prompt": "Which consequence reshaped European knowledge more deeply—cheap mass printing, or the empirical habit of testing every claim?",
+          "answer": "Both reinforced each other: printing made rapid sharing and cross-checking possible across borders, yet the empirical method transformed knowledge most deeply because it permanently replaced blind acceptance of ancient authority with testable evidence."
+        }
+      ]
+    },
+    "l5_aztec_inca_spanish_conquest": {
+      "step1Heading": "Step 1 • Lienzo de Tlaxcala Source Halo (Teacher Answer Key)",
+      "tableCols": [
+        "Visual Clue",
+        "Expected Pupil Observation & Meaning"
+      ],
+      "tableRows": [
+        [
+          "Q1 • Feathered Nobles (Left)",
+          "Tlaxcalan lords wear proud feathered crests and white cloaks; resenting Aztec tribute demands, tens of thousands of Tlaxcalan warriors joined the campaign against Tenochtitlán."
+        ],
+        [
+          "Q2 • Bottom Edge Supplies",
+          "Trussed deer, birds, and food piles show Tlaxcala generously hosting and supplying Cortés’s expedition—painted in the 1550s to claim Spanish royal tax exemptions and privileges."
+        ],
+        [
+          "Q3 • Standing Woman (Right)",
+          "Malintzin (Doña Marina) stands upright and points actively beside Cortés; her command of Maya and Nahuatl made diplomatic alliances and intelligence possible."
+        ],
+        [
+          "Q4 • Seated Leader",
+          "Hernán Cortés sits opposite Indigenous lords of equal size rather than towering alone—challenging Spanish boasts of a tiny lone band conquering an empire single-handed."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 2",
+          "label": "Contrast Indigenous Codices With Spanish Letters",
+          "prompt": "What does this Tlaxcalan painting reveal about the fall of Tenochtitlán that Spanish conqueror letters tried to downplay?",
+          "answer": "Spanish letters credited tiny bands of steel-armoured conquistadors, whereas the Lienzo de Tlaxcala proves Malintzin’s diplomacy, tens of thousands of Tlaxcalan allies, and devastating 1520 smallpox epidemics were decisive—alongside Indigenous protest voices like Guaman Poma in the Andes."
+        }
+      ]
+    },
+    "l6_early_modern_global_comparison": {
+      "step1Heading": "Step 1 • Audit Eurocentric vs Modern Global Views (Teacher Answer Key)",
+      "tableCols": [
+        "Check",
+        "View 1 • Traditional Eurocentric",
+        "View 2 • Modern Global (Pomeranz & Subrahmanyam)"
+      ],
+      "tableRows": [
+        [
+          "Best Fact Chosen",
+          "Columbus’s 1492 crossing, Gutenberg’s printing press, Galileo and Newton’s science, Ortelius’s world atlas, and growing Dutch and English ocean shipping.",
+          "Qing China and Mughal India producing over 50% of world output in 1700, Potosí silver flowing through Manila into Asian workshops, and Europe’s scientific debt to Arabic and Asian learning."
+        ],
+        [
+          "Key Fact Left Out",
+          "Leaves out Ottoman three-continent stability, Mughal Dhaka muslin, Qing China’s 200 million people, and why American silver refused to stay inside Europe.",
+          "Must still acknowledge Europe’s growing command of Atlantic and Pacific shipping lanes, naval finance, and scientific societies that mattered increasingly after 1750."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 2",
+          "label": "Weighing Both Views for 1700",
+          "prompt": "Which interpretation gives a truer judgement of the world in 1700, and why must historians avoid reading 1850 backwards?",
+          "answer": "The Modern Global View gives a far truer picture of 1700: reading Britain’s later 1850 industrial empire backwards into 1700 hides the clear economic reality that Qing China and Mughal India still led global manufacturing while European ships carried silver to buy Asian goods."
+        }
+      ]
+    }
+  }
+}

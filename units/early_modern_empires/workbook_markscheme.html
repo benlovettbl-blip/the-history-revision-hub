@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Copy — Gunpowder &amp; Oceanic Empires (c. 1450–1750)</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+    * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
+    .p1-cover-wrap { --p1-s: 1; display: flex; flex-direction: column; }
+    .p1-cover-wrap .banner { background: linear-gradient(135deg, #9a3412 0%, #0f172a 100%); color: #ffffff; padding: calc(14px * var(--p1-s)) calc(18px * var(--p1-s)); border-radius: 9px; margin-bottom: calc(10px * var(--p1-s)); }
+    .p1-cover-wrap .banner-eyebrow { font-size: calc(8.0pt * var(--p1-s)); text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800; }
+    .p1-cover-wrap .banner h1 { margin: calc(4px * var(--p1-s)) 0 calc(3px * var(--p1-s)) 0; font-size: calc(15.2pt * var(--p1-s)); line-height: 1.22; }
+    .p1-cover-wrap .banner-sub { font-size: calc(9.2pt * var(--p1-s)); color: #f8fafc; line-height: 1.34; }
+    .overview-map-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .overview-intro { font-size: calc(9.1pt * var(--p1-s)); line-height: 1.38; color: #334155; margin-bottom: calc(7px * var(--p1-s)); }
+    .p1-progression-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(6px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill-row { margin-bottom: calc(4px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .spec-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .q-title { font-size: calc(11.0pt * var(--p1-s)); }
+    .p1-cover-wrap .cf-compact-box { font-size: calc(8.4pt * var(--p1-s)); line-height: 1.32; padding: calc(5px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .level-table { font-size: calc(8.8pt * var(--p1-s)); line-height: 1.32; }
+    .p1-cover-wrap .level-table th, .p1-cover-wrap .level-table td { padding: calc(3.6px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .p1-footer { margin-top: calc(4px * var(--p1-s)); padding-top: calc(5px * var(--p1-s)); border-top: 1px solid #cbd5e1; font-size: calc(7.8pt * var(--p1-s)); color: #64748b; text-align: center; line-height: 1.3; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 4px; }
+    .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 3px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 6px; margin-top: 6px; }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.79rem; font-weight: 800; color: #9a3412; text-transform: uppercase; margin-bottom: 2px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #fff7ed; color: #9a3412; border: 1px solid #fed7aa; padding: 1px 6px; border-radius: 4px; font-size: 0.70rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.4pt; color: #0f172a; margin-bottom: 4px; line-height: 1.32; }
+    .step1-caption { font-size: 0.75rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 2px 0 2px 0; break-after: avoid; page-break-after: avoid; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.36; margin-bottom: 5px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #9a3412; border-radius: 5px; padding: 5px 8px; margin-bottom: 4px; font-size: 9.0pt; line-height: 1.34; break-inside: avoid; page-break-inside: avoid; }
+    .recto-q-answer:last-child { margin-bottom: 0; }
+    .recto-q-head { margin-bottom: 2px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-prompt { color: #475569; font-weight: 600; }
+    .recto-q-body { color: #1e293b; }
+    .key-ans-tag { display: inline-block; background: #fff7ed; color: #9a3412; border: 1px solid #fed7aa; font-size: 0.68rem; font-weight: 800; padding: 0 5px; border-radius: 3px; margin-right: 5px; text-transform: uppercase; letter-spacing: 0.02em; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 5px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.34; margin-top: 6px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #9a3412; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #9a3412; border-radius: 5px; padding: 5px 8px; margin: 0 0 5px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #9a3412; margin-bottom: 2px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.38; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 9.0pt; line-height: 1.32; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 3.5px 6px; text-align: left; vertical-align: top; }
+    .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
+    .print-btn { background: #9a3412; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0; background: #ffffff; max-width: none; }
+      .p1-cover-wrap { page-break-after: avoid; break-after: avoid; }
+      .enquiry-card { break-before: page; page-break-before: always; border: none; padding: 0; margin: 0; border-radius: 0; }
+      .overview-map-card, .p1-progression-card { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap, .step1-caption { break-after: avoid; page-break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+    <a href="/?unit=early_modern_empires&view=lessons" style="color: #9a3412; text-decoration: none; font-weight: 700; font-size: 0.9rem;">&larr; Back to Gunpowder &amp; Oceanic Empires (c. 1450–1750) Hub</a>
+    <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
+  </div>
+  
+    <div class="p1-cover-wrap">
+      <div class="banner">
+        <div class="banner-eyebrow">
+          HistoryStep &bull; Page-Matched Year 8 Teacher Copy &amp; Tiered WAGOLLs
+        </div>
+        <h1>
+          Gunpowder &amp; Oceanic Empires (c. 1450–1750) — Pupil Workbook Teacher Copy
+        </h1>
+        <div class="banner-sub">
+          Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
+        </div>
+      </div>
+
+      <div class="q-card overview-map-card">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Whole-Unit At-a-Glance Map</span>
+          <span class="spec-pill">Year 8 &bull; 6 Enquiries</span>
+        </div>
+        <div class="overview-intro">
+          <strong>How to Use This Teacher Copy:</strong> Each enquiry starts on a clean page and matches the printed pupil workbook spread numbers, giving you <strong>bolded 2-second scan anchors</strong> across the 5-Stage Crib, Right-Page Answer Key, and multi-paragraph Top-Band WAGOLL.
+        </div>
+        <table class="level-table" style="margin-top: 0;">
+          <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+          <tbody>
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 1: The Ottoman Empire &amp; Suleiman the Magnificent (1453–1566)</td>
+          <td>In 1453, Mehmed II dragged bronze cannons against Constantinople and hauled ships overland past the chain.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 2: Mughal India: Babur, Akbar &amp; Nur Jahan (1526–1658)</td>
+          <td>In <strong>April 1526</strong>, Babur marched from Kabul to Panipat against Ibrahim Lodi’s army and war elephants.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 3: Ming &amp; Qing China: Zheng He, Forbidden City &amp; Silver (1405–1750)</td>
+          <td>From 1405 to 1433, Admiral Zheng He led seven Ming voyages from Nanjing to Calicut and Malindi.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 4: Printing Press, Renaissance &amp; Scientific Revolution (1450–1705)</td>
+          <td>Around 1450 in Mainz, Johannes Gutenberg paired oil ink, a screw press, and metal <strong>movable type</strong>.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 5: Aztec &amp; Inca Worlds and Spanish Conquest (1492–1615)</td>
+          <td>In <strong>1519</strong>, Tenochtitlán held over two hundred thousand people fed by floating <strong>chinampas</strong> gardens.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 6: Ruling Diverse Worlds: Why Europe Was Not Yet Number One (1450–1750)</td>
+          <td>Asian land empires governed varied faiths through Ottoman millets, Mughal Sulh-i-kul, and Qing civil exams.</td>
+        </tr></tbody>
+        </table>
+      </div>
+
+      <div class="q-card p1-progression-card" style="border-color: #0284c7;">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #0284c7;">KS3 5-Band Progression &amp; Marking Key</span>
+          <span class="spec-pill">Back Cover &amp; Live Marking Reference</span>
+        </div>
+        <div class="q-title" style="margin-bottom: calc(5px * var(--p1-s, 1));">5-Band Progression Descriptors &amp; Centrefold Map</div>
+        
+        <table class="level-table">
+          <thead><tr><th style="width: 19%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+            <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+            <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured analytical paragraphs with accurate evidence.</td></tr>
+            <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+            <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p1-footer">
+        HistoryStep &bull; Gunpowder &amp; Oceanic Empires (c. 1450–1750) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
+      </div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 2–3</span>
+        <span class="spec-pill">Enquiry 1 of 6 &bull; Year 8</span>
+      </div>
+      <div class="q-title">Enquiry 1: The Ottoman Empire &amp; Suleiman the Magnificent (1453–1566)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> Why did Ottoman rule expand across three continents and endure for centuries?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 2 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Mehmed II capture Constantinople and why did it matter?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In 1453, Mehmed II dragged bronze cannons against Constantinople and hauled ships overland past the chain.</li><li>Ottoman troops broke through on <strong>29 May 1453</strong>, turning Hagia Sophia into a grand mosque.</li><li>Making the city, known in Turkish as Istanbul, his seat gave sultans Europe’s Asian trade bridge.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did the devshirme and millet system balance control with diversity?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Through the forced <strong>devshirme</strong> levy, agents trained Balkan Christian boys as <strong>Janissaries</strong> or palace clerks.</li><li>Under the <strong>millet system</strong>, Orthodox, Armenian, and Jewish groups kept local churches and family courts.</li><li><strong>Sultan</strong> Bayezid II welcomed expelled Spanish Jews into Salonika and Istanbul after 1492.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Suleiman win victories abroad yet earn the name Lawgiver?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Suleiman I defeated Hungary at Mohács in <strong>1526</strong> and took Baghdad in <strong>1534</strong> while Barbarossa ruled seas.</li><li>Heavy autumn rains halted his siege outside Vienna in <strong>1529</strong>, marking the western limit.</li><li>His own people named him Lawgiver because his written <strong>Kanun</strong> codes curbed unfair taxes and judges.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Hurrem Sultan shape Istanbul politics and public life?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Rising from enslaved rank, Hurrem <strong>Sultan</strong> became Suleiman’s legal wife and close palace adviser.</li><li>While Suleiman campaigned abroad, she sent letters tracking court rivals and Istanbul plague news.</li><li>She built free soup kitchens and hospitals and wrote straight to King Sigismund of Poland.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Ottoman rule endure across three continents for centuries?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1555</strong>, envoy Ogier de Busbecq marvelled that Ottoman officials rose through skill rather than birth.</li><li>Builder Mimar Sinan raised the Süleymaniye Mosque beside free colleges, kitchens, and care wards.</li><li>Gunpowder, sea trade, <strong>Kanun</strong> law, and millet rule kept Ottoman power standing for four centuries.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 3 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">CAUSAL WEB • THREE CONTINENTS &amp; GOVERNANCE</span>
+        </div>
+        <div class="stem-line">Connect three linked causes showing how artillery, religious toleration, and written law built lasting power.</div>
+      </div>
+      
+      <div class="step1-caption">Step 1 • Connect Three Linked Causes of Ottoman Strength (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Causal Step</th><th>Expected Pupil Evidence &amp; Causal Link</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1. Expansion &amp; Sea Trade (1453–1526)</td><td>Mehmed II used giant bronze cannons and warships hauled overland to take Constantinople on <strong>29 May 1453</strong>; <strong>Janissaries</strong> crushed Hungary at Mohács (<strong>1526</strong>) while Admiral Barbarossa secured Mediterranean sea routes.</td></tr>
+<tr><td style="font-weight: 700;">2. Governing Diverse Faiths (Institutions)</td><td>The devshirme levy trained salaried officials and elite <strong>Janissaries</strong> on merit, while the <strong>millet system</strong> let Christian and Jewish communities keep local courts in exchange for taxes and welcomed 1492 Sephardic refugees.</td></tr>
+<tr><td style="font-weight: 700;">3. Written Law &amp; Imperial Court (1520–1566)</td><td>Suleiman the Lawgiver issued written <strong>Kanun</strong> codes curbing corrupt judges, Hurrem <strong>Sultan</strong> advised on palace diplomacy and wrote to foreign kings, and chief architect Mimar Sinan built mosques, schools, and soup kitchens.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q1</span>
+          <strong>What If Test</strong>
+          <span class="recto-q-prompt">&mdash; If Ottoman sultans had forced every subject to convert instead of tolerating faiths, how might their empire have fared?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Forcing conversion across majority-Christian Balkan and multi-faith Middle Eastern provinces would have provoked costly rebellions, draining tax silver and troops unlike Europe’s devastating sixteenth-century wars of religion.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q2</span>
+          <strong>Primary Voice — Rabbi Eliyahu Capsali (1523)</strong>
+          <span class="recto-q-prompt">&mdash; How did welcoming expelled Spanish Jews strengthen Ottoman cities and trade?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Expelled 1492 Sephardic refugees brought skilled doctors, Hebrew printing presses, textile weavers, and Mediterranean merchant networks into Salonika and Istanbul, enriching Ottoman cities while Spain lost vital expertise.</div>
+      </div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Causation • Why Ottoman Rule Expanded and Endured (1453–1566)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Why did Ottoman rule expand across three continents and endure for centuries?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Ottoman rule expanded swiftly across Europe, Asia, and North Africa because sultans combined heavy gunpowder weapons with disciplined organisation. In 1453, Mehmed II’s bronze cannons broke Constantinople’s walls and secured the vital trade strait of Istanbul. Under Suleiman I, salaried Janissary infantry won the Battle of Mohács in 1526 while Admiral Barbarossa commanded Mediterranean sea lanes.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Just as importantly, smart governance made that empire last for centuries. Rather than crushing rival faiths, the millet system let Christian and Jewish communities run local courts in return for taxes, and Bayezid II welcomed Jewish refugees expelled from Spain in 1492. Paired with Suleiman’s written Kanun laws, Hurrem Sultan’s palace counsel, and promotion by skill, this system kept Ottoman rule stable for generations.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Building · Emerging)</th>
+              <th style="width: 33%;">Developing (Developing · Expected)</th>
+              <th style="width: 34%;">Mastery (Mastery · Greater Depth)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Names one or two Ottoman strengths (such as cannons or Janissaries) descriptively without linking military conquest to stable multi-faith governance.</td>
+              <td>Explains how artillery victories, the devshirme levy, and millet toleration worked together, supported by dated facts like 1453 and 1526.</td>
+              <td><strong>Weighs military expansion against Kanun law, Hurrem Sultan’s diplomacy, and millet stability to reach a sustained judgement on why Ottoman rule endured for centuries.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why did cannons and Janissary muskets defeat older castles and feudal knights?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 4–5</span>
+        <span class="spec-pill">Enquiry 2 of 6 &bull; Year 8</span>
+      </div>
+      <div class="q-title">Enquiry 2: Mughal India: Babur, Akbar &amp; Nur Jahan (1526–1658)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> What made Mughal India one of the wealthiest and most significant empires of the early modern world?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 4 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Babur defeat Ibrahim Lodi’s larger army at Panipat in 1526?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>April 1526</strong>, Babur marched from Kabul to Panipat against Ibrahim Lodi’s army and war elephants.</li><li>Babur tied seven hundred carts together to shelter matchlock gunners and Ottoman-style bronze cannons.</li><li>Loud blasts panicked Lodi’s elephants and founded the Mughal Empire across north India.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Akbar and Todar Mal win trust across a diverse empire?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Akbar took power at thirteen in <strong>1556</strong>, promoted Hindu mansabdars, and ended the <strong>jizya</strong> tax in <strong>1564</strong>.</li><li>At Fatehpur Sikri, his <strong>Ibadat Khana</strong> hall hosted multi-faith debates under <strong>Sulh-i-kul</strong>.</li><li>Finance chief Raja Todar Mal measured farm fields so cash taxes stayed fair and steady.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What made Mughal India produce roughly a quarter of world output?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Over one hundred million Mughal subjects produced roughly a quarter of total world output.</li><li>Dhaka weavers spun fine cotton <strong>muslin</strong> while Gujarat’s port of Surat exported dyed cloth and silk.</li><li>Foreign buyers brought silver chests because Europe made little Mughal buyers wanted.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What actions proved Nur Jahan ruled openly beside Emperor Jahangir?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>As Emperor Jahangir grew weak, Empress Nur Jahan stepped openly into imperial leadership.</li><li>She signed royal farmans with her own seal and struck silver rupees naming her at Patna.</li><li>When rebel chiefs captured Jahangir in <strong>1626</strong>, Nur Jahan rode a war elephant out to free him.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why was Mughal India so significant before British rule?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>After Mumtaz Mahal died in <strong>1631</strong>, twenty thousand workers spent decades raising Agra’s marble Taj Mahal.</li><li>Although grand building stretched taxes, Mughal India stayed mighty when Aurangzeb took power in <strong>1658</strong>.</li><li>For over a century before British control, Mughal rulers set trade terms and led world wealth.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 5 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">GEO-SIGNIFICANCE LAB • 1526–1658</span>
+        </div>
+        <div class="stem-line">Plot Panipat, Fatehpur Sikri, Agra, Surat, and Dhaka on the blank outline map, then score and prove three pillars of Mughal significance out of 5.</div>
+      </div>
+      
+      <div class="step1-caption">Step 1 &amp; 2 • Blank Outline Map Pins &amp; 3-Pillar Significance Matrix (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Map Site / Pillar</th><th>Expected Location &amp; Supporting Evidence</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">5 Map Locations</td><td>Panipat (north of Delhi, <strong>1526</strong> victory); Fatehpur Sikri (just west of Agra, <strong>Ibadat Khana</strong> hall); Agra (Yamuna River heartland, Taj Mahal); Surat (Gujarat west-coast port); Dhaka (Bengal delta, fine <strong>muslin</strong> weaving).</td></tr>
+<tr><td style="font-weight: 700;">Inclusive Rule &amp; Governance (Score 5/5)</td><td>Akbar abolished the <strong>jizya</strong> tax in <strong>1564</strong>, appointed Hindu Rajput mansabdars, welcomed Muslim, Hindu, Jain, Zoroastrian, and Jesuit thinkers at Fatehpur Sikri under <strong>Sulh-i-kul</strong>, and backed Todar Mal’s fair ten-year land survey.</td></tr>
+<tr><td style="font-weight: 700;">Empress Nur Jahan’s Power (Score 4–5/5)</td><td>Issued sealed imperial farmans in her own name, stamped silver rupees bearing her title at Patna, shot four tigers with six shots in <strong>1617</strong>, and rode on elephant-back in <strong>1626</strong> to rescue Emperor Jahangir.</td></tr>
+<tr><td style="font-weight: 700;">Global Output &amp; Splendour (Score 5/5)</td><td>Mughal workshops produced roughly a quarter of global output (~25%), exporting Dhaka’s “woven wind” <strong>muslin</strong>, silk, and indigo through Surat in exchange for world silver that funded Shah Jahan’s Taj Mahal.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Step 3</span>
+          <strong>Overall Judgement</strong>
+          <span class="recto-q-prompt">&mdash; Explain how stable multi-faith governance and textile wealth reinforced each other across Mughal India before 1658.</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Fair land taxes and religious peace under <strong>Sulh-i-kul</strong> kept roads, harvests, and 100 million subjects stable—allowing weavers in Bengal and merchants in Surat to thrive and draw global silver into Mughal cities long before British rule.</div>
+      </div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Significance • Why Mughal India Was a Global Powerhouse (1526–1658)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">What made Mughal India one of the wealthiest and most significant empires of the early modern world?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Mughal India became one of the most significant early modern empires because its rulers matched gunpowder strength with inclusive governance. After Babur’s 1526 cannon victory at Panipat, Emperor Akbar abolished the jizya tax in 1564, promoted Hindu mansabdar commanders, and welcomed interfaith debate at Fatehpur Sikri under Sulh-i-kul. Later, Empress Nur Jahan broke gender boundaries by issuing sealed farmans and minting silver rupees in her own name.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>This stable rule powered extraordinary global wealth. With Raja Todar Mal’s fair land taxes and peaceful roads, over one hundred million subjects produced roughly a quarter of the world’s output. Fine muslin from Dhaka and printed cottons from Surat drew foreign silver into India, funding masterpieces like Shah Jahan’s Taj Mahal long before European companies held power there.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Building · Emerging)</th>
+              <th style="width: 33%;">Developing (Developing · Expected)</th>
+              <th style="width: 34%;">Mastery (Mastery · Greater Depth)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Describes Mughal wealth or a famous ruler such as Akbar or Shah Jahan with limited explanation of global significance.</td>
+              <td>Explains Mughal significance using dated proof—Sulh-i-kul, jizya abolition (1564), Nur Jahan’s coins, and Indian textile exports.</td>
+              <td><strong>Connects inclusive multi-faith rule, Nur Jahan’s co-sovereignty, and ~25% of world output into a sharp global judgement before British rule.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why was Akbar’s abolition of jizya in 1564 just as vital as Babur’s cannons in 1526?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 6–7</span>
+        <span class="spec-pill">Enquiry 3 of 6 &bull; Year 8</span>
+      </div>
+      <div class="q-title">Enquiry 3: Ming &amp; Qing China: Zheng He, Forbidden City &amp; Silver (1405–1750)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> How far did China shift from outward sea voyages to a closed land empire between 1405 and 1750?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 6 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What made Zheng He’s 1405–1433 voyages to Calicut and Africa remarkable?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>From 1405 to 1433, Admiral Zheng He led seven Ming voyages from Nanjing to Calicut and Malindi.</li><li>Rather than seizing colonies, Zheng He traded Chinese silk and bowls for pepper and royal ties.</li><li>In 1414 and 1415, Bengal and Malindi gifts brought live giraffes to China, proving wide sea reach.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Ming officials halt treasure fleets and focus north after 1433?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Building Beijing’s <strong>Forbidden City</strong> and border costs halted Zheng He’s sea fleets after 1433.</li><li>Sixteen years later, Mongol horsemen captured a Ming emperor in 1449, sealing the inward shift.</li><li>Officials hid Zheng He’s ship logs around 1477 and poured silver into rebuilding the Great Wall.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did the Single Whip Reform tie Ming China to global silver flows?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In the 1580s, the <strong>Single Whip Reform</strong> combined local dues into one tax paid in silver.</li><li>Lacking enough domestic mines, China drew silver from Japan and Spanish Peru through Manila.</li><li>Jingdezhen’s blue-and-white <strong>porcelain</strong>, silk, and tea kept China central to world trade.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did the Kangxi Emperor strengthen and expand Qing China?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Crop failures and revolts ended Ming rule in <strong>1644</strong>, letting <strong>Manchu</strong> armies found the Qing Dynasty.</li><li>The Kangxi Emperor won Han scholars over by keeping Confucian exams and welcoming Jesuit astronomy.</li><li>Under Kangxi and Qianlong, Qing armies expanded across Inner Asia, doubling China’s territory.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why is calling Qing China a closed land too simple by 1750?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>By <strong>1750</strong>, state fleets had ended and Qing officials regulated foreign ships through Guangzhou.</li><li>Beijing focused on Inner Asian borders and steady harvests for over two hundred million people.</li><li>Global demand for tea, silk, and <strong>porcelain</strong> still drew silver in on China’s own terms.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 7 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">LIVING GRAPH • OUTWARD LINKS VS INWARD FOCUS</span>
+        </div>
+        <div class="stem-line">Plot five turning points from 0 (Closed/Inward) to 10 (Bold Global Reach), then annotate each point with proof.</div>
+      </div>
+      
+      <div class="step1-caption">Step 1 • Living Graph Plots: China’s Outward Global Reach (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Dated Turning Point</th><th>Suggested Plot (0–10) &amp; Proof</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1405–33 • Zheng He Fleets</td><td>Score ~9: Over 200 ocean junks sailed seven expeditions to Melaka, Calicut, and Malindi in East Africa, bringing giraffes back to Nanjing.</td></tr>
+<tr><td style="font-weight: 700;">1449–77 • Northern Shift</td><td>Score ~3: Costs of Beijing, the Grand Canal, and border defence ended state fleets after 1433; the 1449 Mongol capture sealed Great Wall rebuilding and hidden voyage logs in 1477.</td></tr>
+<tr><td style="font-weight: 700;">1580s • Silver Tax</td><td>Score ~8: The Single Whip silver tax pulled Japanese and Peruvian silver (via Manila galleons) straight into China to buy Jingdezhen <strong>porcelain</strong>, silk, and tea.</td></tr>
+<tr><td style="font-weight: 700;">1644–1722 • Kangxi Era</td><td>Score ~7: <strong>Manchu</strong> Qing rulers expanded across Inner Asia and Taiwan while welcoming Jesuit astronomers and cartographers at court.</td></tr>
+<tr><td style="font-weight: 700;">1750 • Port Rules</td><td>Score ~6: Qing officials managed European merchants confidently at Guangzhou on China’s own terms while leading world tea and <strong>porcelain</strong> exports.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q1</span>
+          <strong>Biggest Drop</strong>
+          <span class="recto-q-prompt">&mdash; Where did you plot the sharpest drop on your graph, and which pressures drove Ming officials to look north?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>The sharpest drop falls between 1433 and 1477: rebuilding Beijing’s <strong>Forbidden City</strong>, maintaining the Grand Canal, and facing northern Mongol raids (especially the 1449 Tumu shock) made expensive state ocean fleets a lower priority than the Great Wall.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q2</span>
+          <strong>Continuity of Trade — Zheng He Stele (1431)</strong>
+          <span class="recto-q-prompt">&mdash; Explain why your graph does NOT stay flat at zero after 1433—which global goods and flows kept China central?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Even without imperial treasure fleets, China never isolated itself: the 1580s Single Whip silver tax and unmatched world demand for Jingdezhen <strong>porcelain</strong>, silk, and tea kept global silver pouring into Chinese ports.</div>
+      </div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Change &amp; Continuity • China’s Shift From Sea Fleets to Land Empire (1405–1750)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">How far did China shift from outward sea voyages to a closed land empire between 1405 and 1750?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Between 1405 and 1750, China made a clear shift away from state-funded ocean voyages toward continental security. Under the Yongle Emperor, Admiral Zheng He led seven huge treasure fleets to Calicut and Malindi. After 1433, however, building Beijing’s Forbidden City and guarding northern borders against Mongol raids led Ming officials to scrap the fleets, while later Manchu Qing emperors focused on expanding across Mongolia, Tibet, and Xinjiang and steering Western ships to Guangzhou.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Yet China never became an isolated hermit kingdom. In the 1580s, the Single Whip Reform required taxes in silver, turning China into the magnet for Japanese and Peruvian silver via Manila. Jingdezhen’s blue-and-white porcelain, silk, and tea remained the world’s most sought-after exports, while Emperor Kangxi welcomed Jesuit astronomy. Overall, China stopped sailing state armadas, yet still shaped global trade on its own confident terms.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Building · Emerging)</th>
+              <th style="width: 33%;">Developing (Developing · Expected)</th>
+              <th style="width: 34%;">Mastery (Mastery · Greater Depth)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Describes Zheng He’s voyages stopping after 1433 and assumes China simply closed itself off from the world.</td>
+              <td>Balances the end of Ming sea fleets and Great Wall rebuilding against continuing silver, porcelain, and tea trade.</td>
+              <td><strong>Evaluates both change and continuity across Ming and Qing rule, proving that Single Whip silver demand and Kangxi’s expansion kept China central to world trade.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why did Beijing value the Great Wall over Indian Ocean prestige?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 8–9</span>
+        <span class="spec-pill">Enquiry 4 of 6 &bull; Year 8</span>
+      </div>
+      <div class="q-title">Enquiry 4: Printing Press, Renaissance &amp; Scientific Revolution (1450–1705)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> What were the most far-reaching consequences of the printing press and shared global scholarship for European knowledge?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 8 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Gutenberg’s movable type press slash book costs by 1500?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Around 1450 in Mainz, Johannes Gutenberg paired oil ink, a screw press, and metal <strong>movable type</strong>.</li><li>Europe’s short alphabet made casting metal letters fast, building on earlier Chinese and Korean printing.</li><li>By <strong>1500</strong>, over two hundred towns had printed roughly twenty million affordable identical books.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Muslim and Greek scholars feed Europe’s Renaissance?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>After 1453, Greek texts reached Italy alongside Latin works saved in Baghdad, Cairo, and Córdoba.</li><li>In <strong>1572</strong>, Basel presses printed Ibn al-Haytham’s Book of Optics, guiding European glass makers.</li><li>Doctors read Ibn Sina and al-Khwarizmi’s maths, proving Europe stood on Greek and Muslim shoulders.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What ancient beliefs did Vesalius and Copernicus challenge in 1543?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1543</strong>, Andreas Vesalius printed drawings from real dissections that corrected ancient Roman medicine.</li><li>That same year, Nicolaus Copernicus printed On the Revolutions, proposing a sun-centred <strong>heliocentric</strong> sky.</li><li>Hundreds of printed copies crossed borders at once, stopping any ruler from silencing debate.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What did Galileo see in 1610 and why did the Inquisition try him?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In winter <strong>1610</strong>, Galileo aimed a spyglass skyward, sketching Moon craters and four moons of Jupiter.</li><li>Fearing conflict with the Bible, the Roman <strong>Inquisition</strong> put him under lifelong house arrest in <strong>1633</strong>.</li><li>Dutch print shops kept Galileo’s discoveries circulating freely across Europe.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did the Royal Society, Newton, and Merian transform science?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>London’s <strong>Royal Society</strong> backed the <strong>empirical method</strong> and licensed Isaac Newton’s <strong>1687</strong> Principia on gravity.</li><li>Naturalist Maria Sibylla Merian sailed to Suriname in <strong>1699</strong> and painted live caterpillars and moths.</li><li>Shared books and direct tests replaced blind trust in old books with real observation.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 9 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">CONSEQUENCE SHOCKWAVE • 1450–1705</span>
+        </div>
+        <div class="stem-line">Trace three widening consequences (1450–1705), weigh print against testing, and judge which change lasted longest.</div>
+      </div>
+      
+      <div class="step1-caption">Step 1 • Three Widening Shockwaves &amp; Two-Column Audit (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Shockwave / Audit Side</th><th>Expected Pupil Evidence</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Wave 1 • 1450–1572: Printing &amp; Shared Texts</td><td>Gutenberg’s movable metal type in Mainz cut book prices across 200 towns (20 million books by <strong>1500</strong>), spreading classical Greek manuscripts alongside Arabic science such as Ibn al-Haytham’s printed Book of Optics (<strong>1572</strong>) and Ibn Sina’s Canon of Medicine.</td></tr>
+<tr><td style="font-weight: 700;">Wave 2 • 1543–1633: Challenging Ancient Claims</td><td>Exact printed woodcuts let Vesalius correct ancient anatomy (<strong>1543</strong>), Copernicus publish a Sun-centred universe (<strong>1543</strong>), and Galileo circulate <strong>1610</strong> Moon craters and Jupiter’s four moons despite his 1633 Roman trial.</td></tr>
+<tr><td style="font-weight: 700;">Wave 3 • 1660–1705: Proof by Experiment</td><td>London’s <strong>Royal Society</strong> (“Take nobody’s word for it”), Isaac Newton’s Principia (<strong>1687</strong>) uniting gravity and motion, and Maria Sibylla Merian’s <strong>1705</strong> Suriname fieldwork locked in empirical testing.</td></tr>
+<tr><td style="font-weight: 700;">Print vs Testing Audit</td><td>Print side: cheap mass copies, exact diagrams, ideas surviving censorship across borders. Testing side: direct human dissections, telescopic logs, repeatable experiments, fieldwork replacing blind trust in old books.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Step 2</span>
+          <strong>Weigh the Longest-Lasting Change</strong>
+          <span class="recto-q-prompt">&mdash; Which consequence reshaped European knowledge more deeply—cheap mass printing, or the empirical habit of testing every claim?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Both reinforced each other: printing made rapid sharing and cross-checking possible across borders, yet the <strong>empirical method</strong> transformed knowledge most deeply because it permanently replaced blind acceptance of ancient authority with testable evidence.</div>
+      </div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Consequence • How Printing and Shared Scholarship Reshaped Knowledge (1450–1705)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">What were the most far-reaching consequences of the printing press and shared global scholarship for European knowledge?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>One immediate consequence of Gutenberg’s movable type press was a dramatic explosion in shared knowledge across Europe. By 1500, printers had produced roughly twenty million affordable books, spreading Greek manuscripts and Islamic breakthroughs such as Ibn al-Haytham’s Book of Optics (printed 1572). Because identical woodcuts and star charts crossed borders rapidly, Vesalius could disprove ancient anatomy and Copernicus could print his heliocentric model in 1543, followed by Galileo’s 1610 Moon sketches.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>In the long term, this print network permanently established the empirical method. Even when the Roman Inquisition placed Galileo under house arrest in 1633, smuggled editions kept debate alive in Holland and England. By 1660, London’s Royal Society promoted repeatable experiments, backing Isaac Newton’s 1687 Principia on universal gravity while Maria Sibylla Merian’s 1705 Suriname engravings proved direct observation mattered more than blindly trusting old books.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Building · Emerging)</th>
+              <th style="width: 33%;">Developing (Developing · Expected)</th>
+              <th style="width: 34%;">Mastery (Mastery · Greater Depth)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Lists Gutenberg’s printing press or Galileo’s telescope without tracing how print and shared learning changed scientific proof.</td>
+              <td>Explains how cheap printed books spread Greek and Arabic texts and helped Vesalius, Copernicus, and Galileo challenge older claims.</td>
+              <td><strong>Weighs mass printing against the empirical method (Royal Society, Newton 1687, Merian 1705) while crediting Islamic and Asian foundations.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why was cheap rag paper from the Islamic world just as necessary as Gutenberg’s metal letters?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 10–11</span>
+        <span class="spec-pill">Enquiry 5 of 6 &bull; Year 8</span>
+      </div>
+      <div class="q-title">Enquiry 5: Aztec &amp; Inca Worlds and Spanish Conquest (1492–1615)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> What can Indigenous codices, khipu cords, and Spanish letters reveal about why Aztec and Inca empires fell and what survived?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 10 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What proved the skill of Mexica and Inca builders before 1519?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1519</strong>, Tenochtitlán held over two hundred thousand people fed by floating <strong>chinampas</strong> gardens.</li><li>Across the Andes, the Inca Empire of Tawantinsuyu linked ten million people around Cusco.</li><li>Inca builders fitted giant quake-proof rocks at Sacsayhuamán without mortar, horses, or wheels.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Tenochtitlán fall in 1521 rather than to Spanish troops alone?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Native painted books disprove conquest by Spaniards alone: enslaved Nahua woman Malintzin guided diplomacy.</li><li>Tens of thousands of Tlaxcalan troops joined Cortés to overthrow harsh Aztec tribute demands.</li><li>In autumn <strong>1520</strong>, a fierce <strong>smallpox</strong> plague paralysed Tenochtitlán before its fall in <strong>August 1521</strong>.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did smallpox and civil war aid Pizarro—and how did Incas resist?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Smallpox</strong> reached the Andes around <strong>1527</strong>, killing Huayna Capac and sparking civil war over the throne.</li><li>Pizarro seized Atahualpa at Cajamarca in <strong>1532</strong>, took vast ransom, and still killed him in <strong>1533</strong>.</li><li>Manco Inca besieged Cusco in <strong>1536</strong> and free Inca resistance survived in mountain woods until <strong>1572</strong>.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Nahua, Tlaxcalan, and Andean peoples preserve their own voices?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Nahua elders painted the Florentine <strong>Codex</strong> in Nahuatl while Tlaxcalans painted the Lienzo de Tlaxcala.</li><li>Across the Andes, Inca clerks kept tying coloured <strong>khipu</strong> cords to record village tribute.</li><li>Around <strong>1615</strong>, Felipe Guaman Poma drew a long protest book for Spain’s king defending Andean skill.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Potosí silver and the Columbian Exchange reshape the world?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>After silver veins opened inside Potosí’s Cerro Rico in <strong>1545</strong>, Spain forced harsh mita mining.</li><li>Thousands of Andean miners endured cave-ins and toxic fumes to dig silver for global trade.</li><li>Meanwhile, the <strong>Columbian Exchange</strong> spread American crops worldwide while Old World plagues struck the Americas.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 11 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">SOURCE HALO • LIENZO DE TLAXCALA (C. 1552)</span>
+        </div>
+        <div class="stem-line">Inspect the four callouts around this Indigenous codex painting, then contrast it with Spanish letters.</div>
+      </div>
+      
+      <div class="step1-caption">Step 1 • Lienzo de Tlaxcala Source Halo (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Visual Clue</th><th>Expected Pupil Observation &amp; Meaning</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Q1 • Feathered Nobles (Left)</td><td>Tlaxcalan lords wear proud feathered crests and white cloaks; resenting Aztec tribute demands, tens of thousands of Tlaxcalan warriors joined the campaign against Tenochtitlán.</td></tr>
+<tr><td style="font-weight: 700;">Q2 • Bottom Edge Supplies</td><td>Trussed deer, birds, and food piles show Tlaxcala generously hosting and supplying Cortés’s expedition—painted in the 1550s to claim Spanish royal tax exemptions and privileges.</td></tr>
+<tr><td style="font-weight: 700;">Q3 • Standing Woman (Right)</td><td>Malintzin (Doña Marina) stands upright and points actively beside Cortés; her command of Maya and Nahuatl made diplomatic alliances and intelligence possible.</td></tr>
+<tr><td style="font-weight: 700;">Q4 • Seated Leader</td><td>Hernán Cortés sits opposite Indigenous lords of equal size rather than towering alone—challenging Spanish boasts of a tiny lone band conquering an empire single-handed.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Step 2</span>
+          <strong>Contrast Indigenous Codices With Spanish Letters</strong>
+          <span class="recto-q-prompt">&mdash; What does this Tlaxcalan painting reveal about the fall of Tenochtitlán that Spanish conqueror letters tried to downplay?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Spanish letters credited tiny bands of steel-armoured conquistadors, whereas the Lienzo de Tlaxcala proves Malintzin’s diplomacy, tens of thousands of Tlaxcalan allies, and devastating <strong>1520</strong> <strong>smallpox</strong> epidemics were decisive—alongside Indigenous protest voices like Guaman Poma in the Andes.</div>
+      </div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Evidential Enquiry • What Indigenous &amp; Spanish Sources Reveal (1492–1615)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">What can Indigenous codices, khipu cords, and Spanish letters reveal about why Aztec and Inca empires fell and what survived?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Comparing Indigenous codices with Spanish letters reveals why the old myth of a few hundred Spanish soldiers conquering Mexico and Peru alone is false. Bernal Díaz’s own awe confirms Tenochtitlán’s vast urban planning and chinampas before 1519. Crucially, the Lienzo de Tlaxcala highlights Malintzin’s skilled diplomacy and tens of thousands of Tlaxcalan allies, while Book XII of the Florentine Codex documents how smallpox devastated Tenochtitlán in 1520—just as the same epidemic sparked the Inca civil war before Cajamarca in 1532.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>At the same time, surviving Andean objects and protest letters prove Indigenous identity and criticism endured after conquest. Knotted khipu cords and Guaman Poma’s 1615 drawing defended Inca administrative skill directly before Spain’s king, while Manco Inca’s resistance held out for decades. Alongside Friar Santo Tomás’s 1550 condemnation of Potosí’s forced mita mines as “a mouth of hell,” these combined sources reveal both the tragedy of conquest and the resilience of Indigenous voices.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Building · Emerging)</th>
+              <th style="width: 33%;">Developing (Developing · Expected)</th>
+              <th style="width: 34%;">Mastery (Mastery · Greater Depth)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Repeats Spanish claims about guns or horses without testing Indigenous visual records or weighing smallpox and alliances.</td>
+              <td>Combines Indigenous codices (Lienzo de Tlaxcala, Florentine Codex) and khipu evidence with Spanish letters to explain both conquest and survival.</td>
+              <td><strong>Cross-examines provenance and perspective across Malintzin’s diplomacy, Tlaxcalan allies, smallpox, Potosí mita labour, and Guaman Poma’s 1615 protest.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> What made Mexica chinampas and Inca stonework so remarkable?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 12–13</span>
+        <span class="spec-pill">Enquiry 6 of 6 &bull; Year 8</span>
+      </div>
+      <div class="q-title">Enquiry 6: Ruling Diverse Worlds: Why Europe Was Not Yet Number One (1450–1750)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> Why do modern historians reject the traditional view that Europe already dominated world wealth and power by 1700?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 12 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Ottoman, Akbar, Qing, and Spanish rulers govern varied faiths?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Asian land empires governed varied faiths through Ottoman millets, Mughal Sulh-i-kul, and Qing civil exams.</li><li>By contrast, Spanish sea rule imposed missionary Catholicism and forced mita mine labour.</li><li>Even Madrid relied on Tlaxcalan allies and local lords, showing every empire mixed force with deals.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Potosí silver keep flowing through Europe straight to Asia?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Potosí pieces of eight sailed on Manila galleons or crossed the Atlantic to European ports.</li><li>Silver rarely stayed in Europe because Asian buyers wanted almost no European wool or iron.</li><li>Traders shipped chests of silver to Surat, Dhaka, and Guangzhou for muslin, silk, tea, and porcelain.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did European writers claim Europe already led the world?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>On his <strong>1570</strong> atlas title page, Abraham Ortelius placed crowned Europe above Asia, Africa, and America.</li><li>Older Eurocentric writers pointed to Atlantic ships, Gutenberg’s press, Galileo, and Newton.</li><li>Reading history backwards from <strong>1850</strong> led them to assume Europe had already passed Asia in <strong>1700</strong>.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Pomeranz and Subrahmanyam challenge older views for 1700?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>2000</strong>, Kenneth Pomeranz showed Qing China and Mughal India made over half of world output in <strong>1700</strong>.</li><li>Pomeranz argued Europe pulled ahead only after <strong>1750</strong> using cheap British coal and American land.</li><li>Sanjay Subrahmanyam’s <strong>Connected Histories</strong> showed Europe relied on Arabic optics, Asian paper, and Andean silver.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why is the Modern Global View stronger for judging world power in 1700?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>The Traditional View spots real European seeds yet mixes up <strong>1850</strong> power with <strong>1700</strong> facts.</li><li>In <strong>1700</strong>, Istanbul stayed resilient, Mughal looms led textiles, and Qing China set Asian trade terms.</li><li>Modern global history gives the stronger verdict: Europe was not yet number one in <strong>1700</strong>.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 13 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">HISTORIAN AUDIT • 1450–1750 INTERPRETATIONS</span>
+        </div>
+        <div class="stem-line">Compare what the Traditional Eurocentric View and Modern Global Historians choose to highlight—and what each leaves out.</div>
+      </div>
+      
+      <div class="step1-caption">Step 1 • Audit Eurocentric vs Modern Global Views (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Check</th><th>View 1 • Traditional Eurocentric</th><th>View 2 • Modern Global (Pomeranz &amp; Subrahmanyam)</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Best Fact Chosen</td><td>Columbus’s 1492 crossing, Gutenberg’s printing press, Galileo and Newton’s science, Ortelius’s world atlas, and growing Dutch and English ocean shipping.</td><td>Qing China and Mughal India producing over 50% of world output in <strong>1700</strong>, Potosí silver flowing through Manila into Asian workshops, and Europe’s scientific debt to Arabic and Asian learning.</td></tr>
+<tr><td style="font-weight: 700;">Key Fact Left Out</td><td>Leaves out Ottoman three-continent stability, Mughal Dhaka muslin, Qing China’s 200 million people, and why American silver refused to stay inside Europe.</td><td>Must still acknowledge Europe’s growing command of Atlantic and Pacific shipping lanes, naval finance, and scientific societies that mattered increasingly after <strong>1750</strong>.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Step 2</span>
+          <strong>Weighing Both Views for 1700</strong>
+          <span class="recto-q-prompt">&mdash; Which interpretation gives a truer judgement of the world in 1700, and why must historians avoid reading 1850 backwards?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>The Modern Global View gives a far truer picture of <strong>1700</strong>: reading Britain’s later <strong>1850</strong> industrial empire backwards into <strong>1700</strong> hides the clear economic reality that Qing China and Mughal India still led global manufacturing while European ships carried silver to buy Asian goods.</div>
+      </div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Historical Interpretations • Why Historians Reject Eurocentrism for 1700</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Why do modern historians reject the traditional view that Europe already dominated world wealth and power by 1700?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Supporters of the Traditional Eurocentric View argued Europe already dominated the globe after 1492 because they focused narrowly on European ocean voyages, American silver mines, Gutenberg’s printing press, and Newton’s science. Just as Abraham Ortelius placed crowned Europe atop his 1570 world atlas, nineteenth-century writers read Britain’s later 1850 empire backwards into 1700, overlooking how Ottoman millets, Mughal Sulh-i-kul, and Qing governance held giant Asian realms together.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Modern global historians reject that claim because economic evidence for 1700 tells a far different story. In The Great Divergence (2000), Kenneth Pomeranz proved that Qing China and Mughal India together still produced over half of total world output, forcing European merchants to ship Potosí pieces of eight aboard Manila galleons just to buy Indian muslin, Chinese tea, and Jingdezhen porcelain. Alongside Sanjay Subrahmanyam’s Connected Histories—showing how Europe relied on Arabic optics and Asian paper—modern scholarship proves Europe was not yet number one in 1700.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Building · Emerging)</th>
+              <th style="width: 33%;">Developing (Developing · Expected)</th>
+              <th style="width: 34%;">Mastery (Mastery · Greater Depth)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Summarises one side of the 1700 debate without explaining why historians disagree or testing evidence from multiple empires.</td>
+              <td>Compares Traditional Eurocentric claims against Modern Global evidence (Qing China, Mughal India, silver flows) with clear examples.</td>
+              <td><strong>Critiques hindsight (reading 1850 backwards into 1700), weighing European shipping links against Asian manufacturing leadership (&gt;50% world output).</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> What did millet rule, Sulh-i-kul, and Qing civil exams have in common?</div>
+    </div>
+  <script>
+    window.__autoFitPage1 = function () {
+      var wrap = document.querySelector('.p1-cover-wrap');
+      if (!wrap) return { p1Scale: 1, p1Height: 0 };
+      var chosen = 0.74;
+      for (var s = 1.18; s >= 0.74; s -= 0.015) {
+        wrap.style.setProperty('--p1-s', s.toFixed(3));
+        var h = wrap.getBoundingClientRect().height;
+        if (h <= 1010) {
+          chosen = s;
+          break;
+        }
+      }
+      wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+      var finalH = Math.round(wrap.getBoundingClientRect().height);
+      wrap.dataset.p1Scale = chosen.toFixed(3);
+      wrap.dataset.p1Height = String(finalH);
+      return { p1Scale: Number(chosen.toFixed(3)), p1Height: finalH };
+    };
+    window.addEventListener('beforeprint', window.__autoFitPage1);
+  </script>
+</body>
+</html>

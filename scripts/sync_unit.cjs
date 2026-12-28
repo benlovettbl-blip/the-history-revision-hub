@@ -750,6 +750,13 @@ async function runSync(preferDataJs = false) {
           cwd: ROOT_DIR,
         });
       }
+      if (unitId === 'early_modern_empires') {
+        console.log(`\n📚 Compiling 16-page Core KS3 v2 pupil workbook for [early_modern_empires]...`);
+        execSync(`node scripts/render_early_modern_empires_workbook.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
       if (unitId === 'us_civil_rights') {
         console.log(`\n📚 Compiling 20-page Core KS3 v2 pupil workbook for [us_civil_rights]...`);
         execSync(`node scripts/render_us_civil_rights_workbook.cjs`, {

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "clips": {
+    "l1_ottoman_empire_suleiman_prologue": {
+      "hash": "9eee49ca9497f573",
+      "bytes": 81933,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-28T02:23:45.939Z"
+    },
+    "l2_mughal_india_akbar_nur_jahan_prologue": {
+      "hash": "5c289e7a156f5e02",
+      "bytes": 92301,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-28T02:23:46.940Z"
+    },
+    "l3_ming_qing_china_silver_prologue": {
+      "hash": "b521038ccc7b7bbd",
+      "bytes": 82509,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-28T02:23:48.145Z"
+    },
+    "l4_renaissance_print_science_prologue": {
+      "hash": "617b17b8603aa766",
+      "bytes": 83757,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-28T02:23:49.211Z"
+    },
+    "l5_aztec_inca_spanish_conquest_prologue": {
+      "hash": "40aaca6ff947a75f",
+      "bytes": 93741,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-28T02:23:56.204Z"
+    },
+    "l6_early_modern_global_comparison_prologue": {
+      "hash": "53a3a9207d58d8b9",
+      "bytes": 85869,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-28T02:23:57.248Z"
+    }
+  }
+}

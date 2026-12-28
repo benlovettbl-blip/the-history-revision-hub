@@ -42,6 +42,7 @@ const ALL_KS3_UNITS = [
   { id: 'ks3_migration_britain', year: 'Year 7', accent: '#1e3a5f', light: '#f8fafc', border: '#cbd5e1', label: 'Migration to Britain Through Time (c. AD 43–1905)' },
   { id: 'monarchy_religion_power', year: 'Year 8', accent: '#6d28d9', light: '#f5f3ff', border: '#ddd6fe', label: 'Crown, Church, or Parliament?' },
   { id: 'stuarts_civil_war', year: 'Year 8', accent: '#7f1d1d', light: '#fef2f2', border: '#fecaca', label: 'A World Turned Upside Down: Stuarts, Civil War, Witchcraft & 1689 (1603–1689)' },
+  { id: 'early_modern_empires', year: 'Year 8', accent: '#9a3412', light: '#fff7ed', border: '#fed7aa', label: 'Gunpowder & Oceanic Empires (c. 1450–1750)' },
   { id: 'ks3_local_history_detective', year: 'KS3 (Y7–9)', accent: '#0369a1', light: '#f0f9ff', border: '#bae6fd', label: 'Local History Detective Toolkit (AD 43–Present)' },
   { id: 'first_british_empire', year: 'Year 8', accent: '#991b1b', light: '#fef2f2', border: '#fecaca', label: 'The First British Empire (1600–1838)' },
   { id: 'industrialisation_and_empire', year: 'Year 8', accent: '#b45309', light: '#fffbeb', border: '#fde68a', label: 'The Industrial Revolution (1750–1872)' },

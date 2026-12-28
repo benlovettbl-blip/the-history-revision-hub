@@ -22490,5 +22490,127 @@
         "Outcome (1485–1517): Uniting Both Roses — Uniting Both Roses"
       ]
     }
+  ],
+  "early_modern_empires": [
+    {
+      "unit": "early_modern_empires",
+      "lessonId": "l1_ottoman_empire_suleiman",
+      "slug": "early_modern_empires_l01_visual_story_sheet",
+      "title": "Why did Ottoman rule expand across three continents and endure for centuries? (1453–1566)",
+      "topic": "Enquiry 1: The Ottoman Empire & Suleiman the Magnificent (1453–1566)",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/early_modern_empires/eme_l1_constantinople_1453.jpg",
+      "interactiveUrl": "/units/early_modern_empires/visual_sheets/lesson_01_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1453–1566): Cannon Smoke Over Constantinople — Cannon Smoke Over Constantinople",
+        "Stage 2 (1453–1566): Devshirme, Janissaries & Millets — Devshirme, Janissaries & Millets",
+        "Stage 3 (1453–1566): Suleiman the Lawgiver’s Empire — Suleiman the Lawgiver’s Empire",
+        "Stage 4 (1453–1566): Hurrem Sultan Inside Topkapi Palace — Hurrem Sultan Inside Topkapi Palace",
+        "Stage 5 (1453–1566): Domes, Merit, and Enduring Power — Domes, Merit, and Enduring Power",
+        "Big Verdict (1453–1566): Outcome: Three-Continent Power — Outcome: Three-Continent Power"
+      ]
+    },
+    {
+      "unit": "early_modern_empires",
+      "lessonId": "l2_mughal_india_akbar_nur_jahan",
+      "slug": "early_modern_empires_l02_visual_story_sheet",
+      "title": "What made Mughal India one of the wealthiest and most significant empires of the early modern world? (1526–1658)",
+      "topic": "Enquiry 2: Mughal India: Babur, Akbar & Nur Jahan (1526–1658)",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/early_modern_empires/eme_l2_taj_mahal_agra.jpg",
+      "interactiveUrl": "/units/early_modern_empires/visual_sheets/lesson_02_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1526–1658): Babur’s Cannons at Panipat — Babur’s Cannons at Panipat",
+        "Stage 2 (1526–1658): Akbar, Todar Mal, and Sulh-i-kul — Akbar, Todar Mal, and Sulh-i-kul",
+        "Stage 3 (1526–1658): A Quarter of the World’s Wealth — A Quarter of the World’s Wealth",
+        "Stage 4 (1526–1658): Empress Nur Jahan’s Sovereignty — Empress Nur Jahan’s Sovereignty",
+        "Stage 5 (1526–1658): Shah Jahan & Global Significance — Shah Jahan & Global Significance",
+        "Big Verdict (1526–1658): Outcome: 25% of World Output — Outcome: 25% of World Output"
+      ]
+    },
+    {
+      "unit": "early_modern_empires",
+      "lessonId": "l3_ming_qing_china_silver",
+      "slug": "early_modern_empires_l03_visual_story_sheet",
+      "title": "How far did China shift from outward sea voyages to a closed land empire between 1405 and 1750? (1405–1750)",
+      "topic": "Enquiry 3: Ming & Qing China: Zheng He, Forbidden City & Silver (1405–1750)",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/early_modern_empires/eme_l3_forbidden_city_hall.jpg",
+      "interactiveUrl": "/units/early_modern_empires/visual_sheets/lesson_03_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1405–1750): Zheng He’s Giant Treasure Fleets — Zheng He’s Giant Treasure Fleets",
+        "Stage 2 (1405–1750): The Maritime Turn and Forbidden City — The Maritime Turn and Forbidden City",
+        "Stage 3 (1405–1750): Silver, Porcelain & Single Whip — Silver, Porcelain & Single Whip",
+        "Stage 4 (1405–1750): Manchu Qing & Emperor Kangxi — Manchu Qing & Emperor Kangxi",
+        "Stage 5 (1405–1750): Change & Continuity in China — Change & Continuity in China",
+        "Big Verdict (1405–1750): Outcome: China’s Silver Gravity — Outcome: China’s Silver Gravity"
+      ]
+    },
+    {
+      "unit": "early_modern_empires",
+      "lessonId": "l4_renaissance_print_science",
+      "slug": "early_modern_empires_l04_visual_story_sheet",
+      "title": "What were the most far-reaching consequences of the printing press and shared global scholarship for European knowledge? (1450–1705)",
+      "topic": "Enquiry 4: Printing Press, Renaissance & Scientific Revolution (1450–1705)",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/early_modern_empires/eme_l4_gutenberg_bible.jpg",
+      "interactiveUrl": "/units/early_modern_empires/visual_sheets/lesson_04_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1450–1705): Metal Letters in Mainz — Metal Letters in Mainz",
+        "Stage 2 (1450–1705): Islamic & Greek Scientific Debt — Islamic & Greek Scientific Debt",
+        "Stage 3 (1450–1705): Print Shatters Old Skies (1543) — Print Shatters Old Skies (1543)",
+        "Stage 4 (1450–1705): Galileo’s Telescope & Trial — Galileo’s Telescope & Trial",
+        "Stage 5 (1450–1705): Merian, Newton & Empirical Proof — Merian, Newton & Empirical Proof",
+        "Big Verdict (1450–1705): Outcome: Empirical Proof Wins — Outcome: Empirical Proof Wins"
+      ]
+    },
+    {
+      "unit": "early_modern_empires",
+      "lessonId": "l5_aztec_inca_spanish_conquest",
+      "slug": "early_modern_empires_l05_visual_story_sheet",
+      "title": "What can Indigenous codices, khipu cords, and Spanish letters reveal about why Aztec and Inca empires fell and what survived? (1492–1615)",
+      "topic": "Enquiry 5: Aztec & Inca Worlds and Spanish Conquest (1492–1615)",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/early_modern_empires/eme_l5_sacsayhuaman_cusco.jpg",
+      "interactiveUrl": "/units/early_modern_empires/visual_sheets/lesson_05_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1492–1615): Tenochtitlán & Inca Andes — Tenochtitlán & Inca Andes",
+        "Stage 2 (1492–1615): Malintzin, Allies & Smallpox — Malintzin, Allies & Smallpox",
+        "Stage 3 (1492–1615): Civil War, Cajamarca, and Resistance — Civil War, Cajamarca, and Resistance",
+        "Stage 4 (1492–1615): Khipu Cords and Surviving Voices — Khipu Cords and Surviving Voices",
+        "Stage 5 (1492–1615): Potosí Silver & Global Exchange — Potosí Silver & Global Exchange",
+        "Big Verdict (1492–1615): Outcome: Global Silver & Loss — Outcome: Global Silver & Loss"
+      ]
+    },
+    {
+      "unit": "early_modern_empires",
+      "lessonId": "l6_early_modern_global_comparison",
+      "slug": "early_modern_empires_l06_visual_story_sheet",
+      "title": "Why do modern historians reject the traditional view that Europe already dominated world wealth and power by 1700? (1450–1750)",
+      "topic": "Enquiry 6: Ruling Diverse Worlds: Why Europe Was Not Yet Number One (1450–1750)",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/early_modern_empires/eme_l6_manila_galleon_goods.jpg",
+      "interactiveUrl": "/units/early_modern_empires/visual_sheets/lesson_06_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1450–1750): Ruling Diverse Imperial Peoples — Ruling Diverse Imperial Peoples",
+        "Stage 2 (1450–1750): One Silver Coin Around the World — One Silver Coin Around the World",
+        "Stage 3 (1450–1750): The Traditional Eurocentric View — The Traditional Eurocentric View",
+        "Stage 4 (1450–1750): The Modern Global View — The Modern Global View",
+        "Stage 5 (1450–1750): Weighing Both Views of 1700 — Weighing Both Views of 1700",
+        "Big Verdict (1450–1750): Outcome: Asia Led in 1700 — Outcome: Asia Led in 1700"
+      ]
+    }
   ]
 }

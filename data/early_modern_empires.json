@@ -315,7 +315,9 @@
           "evidential_move": "Infers imperial engineering skill from a surviving bronze siege weapon",
           "story_bridge": "Pairs with Stage 1’s siege of Constantinople.",
           "src": "/images/early_modern_empires/eme_l1_dardanelles_cannon.png",
-          "image": "/images/early_modern_empires/eme_l1_dardanelles_cannon.png"
+          "image": "/images/early_modern_empires/eme_l1_dardanelles_cannon.png",
+          "studio_audio": "/audio/sources/early_modern_empires/l1_ottoman_empire_suleiman_sA.mp3",
+          "studio_voice_label": "Ottoman Cast-Bronze Great Bombar…"
         },
         {
           "id": "l1_eme_src_b",
@@ -338,7 +340,9 @@
           "evidential_move": "Connects visual patronage to Mediterranean diplomacy and imperial image",
           "story_bridge": "Illustrates Mehmed II’s vision of Istanbul in Stage 1.",
           "src": "/images/early_modern_empires/eme_l1_mehmed_ii_bellini.jpg",
-          "image": "/images/early_modern_empires/eme_l1_mehmed_ii_bellini.jpg"
+          "image": "/images/early_modern_empires/eme_l1_mehmed_ii_bellini.jpg",
+          "studio_audio": "/audio/sources/early_modern_empires/l1_ottoman_empire_suleiman_sB.mp3",
+          "studio_voice_label": "Gentile Bellini’s Portrait of Su…"
         },
         {
           "id": "l1_eme_src_c",
@@ -359,7 +363,9 @@
           },
           "target_stage": 2,
           "evidential_move": "Contrasts Ottoman millet inclusion with contemporary European persecution",
-          "story_bridge": "Grounds the 1492 Sephardic refuge in Stage 2."
+          "story_bridge": "Grounds the 1492 Sephardic refuge in Stage 2.",
+          "studio_audio": "/audio/sources/early_modern_empires/l1_ottoman_empire_suleiman_sC.mp3",
+          "studio_voice_label": "Rabbi Eliyahu Capsali on the 149…"
         },
         {
           "id": "l1_eme_src_d",
@@ -382,7 +388,9 @@
           "evidential_move": "Extracts tactical gunpowder evidence directly from an Ottoman court manuscript",
           "story_bridge": "Supports Stage 3’s Battle of Mohács.",
           "src": "/images/early_modern_empires/eme_l1_mohacs_miniature.jpg",
-          "image": "/images/early_modern_empires/eme_l1_mohacs_miniature.jpg"
+          "image": "/images/early_modern_empires/eme_l1_mohacs_miniature.jpg",
+          "studio_audio": "/audio/sources/early_modern_empires/l1_ottoman_empire_suleiman_sD.mp3",
+          "studio_voice_label": "Janissaries and Chained Cannons…"
         },
         {
           "id": "l1_eme_src_e",
@@ -403,7 +411,9 @@
           },
           "target_stage": 4,
           "evidential_move": "Uses female palace correspondence to prove political agency inside Topkapi",
-          "story_bridge": "Grounds Hurrem Sultan’s influence in Stage 4."
+          "story_bridge": "Grounds Hurrem Sultan’s influence in Stage 4.",
+          "studio_audio": "/audio/sources/early_modern_empires/l1_ottoman_empire_suleiman_sE.mp3",
+          "studio_voice_label": "Hurrem Sultan Writes to Suleiman…"
         }
       ],
       "comprehension": [
@@ -552,15 +562,21 @@
           "model_tiers": {
             "tier_building": {
               "title": "Building",
-              "text": "Mehmed II used giant bronze cannons to capture Constantinople in 1453, and Janissaries helped Suleiman win battles like Mohács in 1526. Ottoman rule also lasted because the millet system let Christians and Jews worship peacefully."
+              "text": "Mehmed II used giant bronze cannons to capture Constantinople in 1453, and Janissaries helped Suleiman win battles like Mohács in 1526. Ottoman rule also lasted because the millet system let Christians and Jews worship peacefully.",
+              "level": "Building · Emerging",
+              "verdict": "Names one or two Ottoman strengths (such as cannons or Janissaries) descriptively without linking military conquest to stable multi-faith governance."
             },
             "tier_developing": {
               "title": "Developing",
-              "text": "Ottoman armies expanded fast using bronze cannons in 1453, paid Janissary musketeers at Mohács in 1526, and Barbarossa’s fleets. To hold three continents together, sultans used the millet system for different faiths, welcomed 1492 refugees, and enforced Suleiman’s Kanun laws."
+              "text": "Ottoman armies expanded fast using bronze cannons in 1453, paid Janissary musketeers at Mohács in 1526, and Barbarossa’s fleets. To hold three continents together, sultans used the millet system for different faiths, welcomed 1492 refugees, and enforced Suleiman’s Kanun laws.",
+              "level": "Developing · Expected",
+              "verdict": "Explains how artillery victories, the devshirme levy, and millet toleration worked together, supported by dated facts like 1453 and 1526."
             },
             "tier_top": {
               "title": "Top Model ★",
-              "text": "Ottoman rule expanded swiftly across Europe, Asia, and North Africa because sultans combined heavy gunpowder weapons with disciplined organisation. In 1453, Mehmed II’s bronze cannons broke Constantinople’s walls and secured the vital trade strait of Istanbul. Under Suleiman I, salaried Janissary infantry won the Battle of Mohács in 1526 while Admiral Barbarossa commanded Mediterranean sea lanes.\n\nJust as importantly, smart governance made that empire last for centuries. Rather than crushing rival faiths, the millet system let Christian and Jewish communities run local courts in return for taxes, and Bayezid II welcomed Jewish refugees expelled from Spain in 1492. Paired with Suleiman’s written Kanun laws, Hurrem Sultan’s palace counsel, and promotion by skill, this system kept Ottoman rule stable for generations."
+              "text": "Ottoman rule expanded swiftly across Europe, Asia, and North Africa because sultans combined heavy gunpowder weapons with disciplined organisation. In 1453, Mehmed II’s bronze cannons broke Constantinople’s walls and secured the vital trade strait of Istanbul. Under Suleiman I, salaried Janissary infantry won the Battle of Mohács in 1526 while Admiral Barbarossa commanded Mediterranean sea lanes.\n\nJust as importantly, smart governance made that empire last for centuries. Rather than crushing rival faiths, the millet system let Christian and Jewish communities run local courts in return for taxes, and Bayezid II welcomed Jewish refugees expelled from Spain in 1492. Paired with Suleiman’s written Kanun laws, Hurrem Sultan’s palace counsel, and promotion by skill, this system kept Ottoman rule stable for generations.",
+              "level": "Mastery · Greater Depth",
+              "verdict": "Weighs military expansion against Kanun law, Hurrem Sultan’s diplomacy, and millet stability to reach a sustained judgement on why Ottoman rule endured for centuries."
             }
           }
         }
@@ -574,26 +590,26 @@
         "canvasPrompt": "Write one clear cause inside each box and label the arrow linking each step to the next:",
         "milestones": [
           {
-            "title": "1453–1526 • Cannons & Sea Trade",
+            "title": "1. Expansion & Sea Trade",
             "date": "1453–1526",
-            "label": "Cannons & Sea Trade",
-            "prompt": "How did 1453 and Mohács drive growth?"
+            "label": "Expansion & Sea Trade",
+            "prompt": "How did gunpowder sieges, disciplined troops, and sea routes widen Ottoman borders?"
           },
           {
-            "title": "Governance • Devshirme & Millets",
-            "date": "Governance",
-            "label": "Devshirme & Millets",
-            "prompt": "How did Istanbul manage diverse faiths?"
+            "title": "2. Governing Diverse Faiths",
+            "date": "Institutions",
+            "label": "Governing Diverse Faiths",
+            "prompt": "How did Ottoman officials manage Christian, Jewish, and Muslim subjects across provinces?"
           },
           {
-            "title": "1520–1566 • Kanun, Merit & Palace",
+            "title": "3. Written Law & Imperial Court",
             "date": "1520–1566",
-            "label": "Kanun, Merit & Palace",
-            "prompt": "Why did law and skill sustain stability?"
+            "label": "Written Law & Imperial Court",
+            "prompt": "How did royal law codes, court advisers, and public buildings keep the empire stable?"
           }
         ],
         "step2Heading": "Step 2 • What If Test",
-        "counterfactualPrompt": "If Ottoman sultans had forced every subject to convert instead of using the millet system, how might their empire have fared?",
+        "counterfactualPrompt": "If Ottoman sultans had forced every subject to convert instead of tolerating faiths, how might their empire have fared?",
         "bottomSource": {
           "heading": "Primary Voice • Rabbi Eliyahu Capsali (1523)",
           "extract": "“Sultan Bayezid... declared that none of his officials should dare turn away or expel the Jews, but rather welcome them warmly.”",
@@ -625,7 +641,8 @@
           "answer": "Hauled ships overland on logs",
           "explanation": "Ottoman crews dragged wooden galleys overland on greased logs into the Golden Horn.",
           "q": "How did Mehmed II move Ottoman warships past the harbour chain in 1453?",
-          "a": "Hauled ships overland on logs"
+          "a": "Hauled ships overland on logs",
+          "tier": "causal"
         },
         {
           "question": "What name did Turkish speakers increasingly use for Mehmed II’s bustling imperial capital?",
@@ -794,7 +811,8 @@
           "answer": "Funded kitchens and hospitals",
           "explanation": "Hurrem endowed soup kitchens, schools, and hospitals from Istanbul to Jerusalem and wrote to foreign kings.",
           "q": "How did Hurrem Sultan shape Ottoman public life beyond Topkapi Palace?",
-          "a": "Funded kitchens and hospitals"
+          "a": "Funded kitchens and hospitals",
+          "tier": "causal"
         },
         {
           "question": "Which European king received direct diplomatic letters from Hurrem Sultan?",
@@ -833,7 +851,8 @@
           "answer": "Officials rose through ability",
           "explanation": "Busbecq noted that Ottoman posts rewarded skill and merit rather than aristocratic birth alone.",
           "q": "What amazed Habsburg envoy Ogier de Busbecq inside an Ottoman camp in 1555?",
-          "a": "Officials rose through ability"
+          "a": "Officials rose through ability",
+          "tier": "schema"
         },
         {
           "question": "Which Italian artist travelled to Istanbul in 1480 to paint Sultan Mehmed II?",
@@ -846,7 +865,8 @@
           "answer": "Gentile Bellini",
           "explanation": "Venetian painter Gentile Bellini painted Mehmed II beneath a Renaissance arch with six crowns.",
           "q": "Which Italian artist travelled to Istanbul in 1480 to paint Sultan Mehmed II?",
-          "a": "Gentile Bellini"
+          "a": "Gentile Bellini",
+          "tier": "schema"
         },
         {
           "question": "Why was the 1464 Dardanelles bronze cannon cast in two interlocking pieces?",
@@ -859,46 +879,120 @@
           "answer": "To ease heavy overland transport",
           "explanation": "Screwing the two bronze barrels together let teams haul seventeen tonnes of artillery over rough roads.",
           "q": "Why was the 1464 Dardanelles bronze cannon cast in two interlocking pieces?",
-          "a": "To ease heavy overland transport"
+          "a": "To ease heavy overland transport",
+          "tier": "schema"
         }
       ],
       "visual_story_sheet": {
-        "title": "Enquiry 1: The Ottoman Empire & Suleiman the Magnificent (1453–1566)",
-        "enquiry": "Why did Ottoman rule expand across three continents and endure for centuries?",
-        "takeaway": "Gunpowder, meritocracy, law, and toleration sustained centuries of power.",
+        "num": "01",
+        "slug": "early_modern_empires_l01_visual_story_sheet",
+        "ktBadge": "Year 8 • Enquiry 1",
+        "datesBadge": "1453–1566",
+        "topicLabel": "Enquiry 1: The Ottoman Empire & Suleiman the Magnificent (1453–1566)",
+        "title": "Why did Ottoman rule expand across three continents and endure for centuries?",
+        "spokenTitle": "Why did Ottoman rule expand across three continents and endure for centuries?",
+        "thumbUrl": "/images/early_modern_empires/eme_l1_constantinople_1453.jpg",
+        "provenanceNote": "Wikimedia Commons, Metropolitan Museum of Art, Walters Art Museum, Rijksmuseum & Natural Earth GIS (Zero AI Imagery).",
+        "bridges": [
+          "1453 Siege",
+          "Millet Rule",
+          "Mohács 1526",
+          "Kanun & Court",
+          "Lasting Power"
+        ],
         "cards": [
           {
-            "stage": 1,
+            "badge": "Stage 1",
             "heading": "Cannon Smoke Over Constantinople",
+            "date": "1453–1566",
             "img": "/images/early_modern_empires/eme_l1_constantinople_1453.jpg",
-            "html": "<p>Bronze cannons and dragged warships won Istanbul in May 1453.</p>"
+            "mode": "cover",
+            "stat": "Cannon Smoke Over Constantinople",
+            "html": "Bronze cannons and dragged warships won Istanbul in May 1453.",
+            "spoken": "Bronze cannons and dragged warships won Istanbul in May 1453.",
+            "paired_prose_hash": "8f2e43865b",
+            "connective": "How did Mehmed II capture Constantinople and why did it matter?"
           },
           {
-            "stage": 2,
-            "heading": "Devshirme, Janissaries, and Millet Rule",
+            "badge": "Stage 2",
+            "heading": "Devshirme, Janissaries & Millets",
+            "date": "1453–1566",
             "img": "/images/early_modern_empires/eme_l1_mehmed_ii_bellini.jpg",
-            "html": "<p>Salaried Janissaries and self-governing religious millets steadied rule.</p>"
+            "mode": "cover",
+            "stat": "Devshirme, Janissaries & Millets",
+            "html": "Salaried Janissaries and self-governing religious millets steadied rule.",
+            "spoken": "Salaried Janissaries and self-governing religious millets steadied rule.",
+            "paired_prose_hash": "df38214b79",
+            "connective": "How did the devshirme and millet system balance control with diversity?"
           },
           {
-            "stage": 3,
-            "heading": "Suleiman the Lawgiver Across Three Continents",
+            "badge": "Stage 3",
+            "heading": "Suleiman the Lawgiver’s Empire",
+            "date": "1453–1566",
             "img": "/images/early_modern_empires/eme_l1_mohacs_miniature.jpg",
-            "html": "<p>Victories at Mohács and Baghdad paired with written Kanun justice.</p>"
+            "mode": "cover",
+            "stat": "Suleiman the Lawgiver’s Empire",
+            "html": "Victories at Mohács and Baghdad paired with written Kanun justice.",
+            "spoken": "Victories at Mohács and Baghdad paired with written Kanun justice.",
+            "paired_prose_hash": "8a9a343c78",
+            "connective": "Why did Suleiman win victories abroad yet earn the name Lawgiver?"
           },
           {
-            "stage": 4,
+            "badge": "Stage 4",
             "heading": "Hurrem Sultan Inside Topkapi Palace",
+            "date": "1453–1566",
             "img": "/images/early_modern_empires/eme_l1_suleiman_portrait.jpg",
-            "html": "<p>Hurrem advised Suleiman, funded charities, and wrote to foreign kings.</p>"
+            "mode": "cover",
+            "stat": "Hurrem Sultan Inside Topkapi Palace",
+            "html": "Hurrem advised Suleiman, funded charities, and wrote to foreign kings.",
+            "spoken": "Hurrem advised Suleiman, funded charities, and wrote to foreign kings.",
+            "paired_prose_hash": "46c6d1de1b",
+            "connective": "How did Hurrem Sultan shape Istanbul politics and public life?"
           },
           {
-            "stage": 5,
+            "badge": "Stage 5",
             "heading": "Domes, Merit, and Enduring Power",
+            "date": "1453–1566",
             "img": "/images/early_modern_empires/eme_l1_suleymaniye_mosque.jpg",
-            "html": "<p>Gunpowder, meritocracy, law, and toleration sustained centuries of power.</p>"
+            "mode": "cover",
+            "stat": "Domes, Merit, and Enduring Power",
+            "html": "Gunpowder, meritocracy, law, and toleration sustained centuries of power.",
+            "spoken": "Gunpowder, meritocracy, law, and toleration sustained centuries of power.",
+            "paired_prose_hash": "6f463ba0a9",
+            "connective": "Why did Ottoman rule endure across three continents for centuries?"
+          },
+          {
+            "badge": "Big Verdict",
+            "heading": "Outcome: Three-Continent Power",
+            "date": "1453–1566",
+            "img": "/images/early_modern_empires/maps/eme_l1_ottoman_mediterranean_1453_1566.svg",
+            "mode": "contain",
+            "stat": "Outcome: Three-Continent Power",
+            "html": "Gunpowder, meritocracy, law, and toleration sustained centuries of power.",
+            "spoken": "Gunpowder, meritocracy, law, and toleration sustained centuries of power.",
+            "paired_prose_hash": "6f463ba0a9",
+            "connective": "Why did Ottoman rule expand across three continents and endure for centuries?"
+          }
+        ],
+        "takeaway": "Gunpowder, meritocracy, law, and toleration sustained centuries of power.",
+        "spokenTakeaway": "Gunpowder, meritocracy, law, and toleration sustained centuries of power.",
+        "vocab": [
+          {
+            "term": "Sultan",
+            "def": "The supreme Muslim monarch and military leader of the Ottoman Empire."
+          },
+          {
+            "term": "Devshirme",
+            "def": "An Ottoman royal levy taking Christian boys from Balkan villages to train as elite soldiers or state clerks."
+          },
+          {
+            "term": "Janissaries",
+            "def": "Full-time, paid elite infantry loyal directly to the Sultan and trained in disciplined gunpowder warfare."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/early_modern_empires/l1_ottoman_empire_suleiman_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l2_mughal_india_akbar_nur_jahan",
@@ -1197,7 +1291,9 @@
           },
           "target_stage": 1,
           "evidential_move": "Traces military knowledge transfer from Istanbul to northern India",
-          "story_bridge": "Directly supports Babur’s Panipat victory in Stage 1."
+          "story_bridge": "Directly supports Babur’s Panipat victory in Stage 1.",
+          "studio_audio": "/audio/sources/early_modern_empires/l2_mughal_india_akbar_nur_jahan_sA.mp3",
+          "studio_voice_label": "Babur Describes the Battle of Pa…"
         },
         {
           "id": "l2_eme_src_b",
@@ -1220,7 +1316,9 @@
           "evidential_move": "Interprets court patronage and visual messaging inside Mughal painting",
           "story_bridge": "Pairs with Akbar’s inclusive court in Stage 2.",
           "src": "/images/early_modern_empires/eme_l2_akbarnama_abul_fazl.jpg",
-          "image": "/images/early_modern_empires/eme_l2_akbarnama_abul_fazl.jpg"
+          "image": "/images/early_modern_empires/eme_l2_akbarnama_abul_fazl.jpg",
+          "studio_audio": "/audio/sources/early_modern_empires/l2_mughal_india_akbar_nur_jahan_sB.mp3",
+          "studio_voice_label": "Abu’l-Fazl Presenting the Akbarn…"
         },
         {
           "id": "l2_eme_src_c",
@@ -1241,7 +1339,9 @@
           },
           "target_stage": 3,
           "evidential_move": "Links interfaith toleration directly to tax stability and imperial loyalty",
-          "story_bridge": "Reinforces Stage 2 and Stage 3’s peaceful prosperity."
+          "story_bridge": "Reinforces Stage 2 and Stage 3’s peaceful prosperity.",
+          "studio_audio": "/audio/sources/early_modern_empires/l2_mughal_india_akbar_nur_jahan_sC.mp3",
+          "studio_voice_label": "Abu’l-Fazl Explains Akbar’s Poli…"
         },
         {
           "id": "l2_eme_src_d",
@@ -1264,7 +1364,9 @@
           "evidential_move": "Uses numismatic sovereignty evidence to verify female co-rule",
           "story_bridge": "Directly verifies Nur Jahan’s sovereign power in Stage 4.",
           "src": "/images/early_modern_empires/eme_l2_nur_jahan_coin.jpg",
-          "image": "/images/early_modern_empires/eme_l2_nur_jahan_coin.jpg"
+          "image": "/images/early_modern_empires/eme_l2_nur_jahan_coin.jpg",
+          "studio_audio": "/audio/sources/early_modern_empires/l2_mughal_india_akbar_nur_jahan_sD.mp3",
+          "studio_voice_label": "Silver Rupee Coin Struck in the…"
         },
         {
           "id": "l2_eme_src_e",
@@ -1285,7 +1387,9 @@
           },
           "target_stage": 5,
           "evidential_move": "Uses eyewitness economic observation to establish Mughal global primacy",
-          "story_bridge": "Connects Stage 3 and Stage 5 directly to global wealth."
+          "story_bridge": "Connects Stage 3 and Stage 5 directly to global wealth.",
+          "studio_audio": "/audio/sources/early_modern_empires/l2_mughal_india_akbar_nur_jahan_sE.mp3",
+          "studio_voice_label": "French Doctor François Bernier o…"
         }
       ],
       "comprehension": [
@@ -1434,15 +1538,21 @@
           "model_tiers": {
             "tier_building": {
               "title": "Building",
-              "text": "Akbar ended the jizya tax in 1564 and encouraged religious debate at Fatehpur Sikri, while Nur Jahan minted coins in her own name. Mughal India also made fine muslin cloth and built the Taj Mahal."
+              "text": "Akbar ended the jizya tax in 1564 and encouraged religious debate at Fatehpur Sikri, while Nur Jahan minted coins in her own name. Mughal India also made fine muslin cloth and built the Taj Mahal.",
+              "level": "Building · Emerging",
+              "verdict": "Describes Mughal wealth or a famous ruler such as Akbar or Shah Jahan with limited explanation of global significance."
             },
             "tier_developing": {
               "title": "Developing",
-              "text": "Mughal India was significant because Akbar used Sulh-i-kul and Todar Mal’s taxes to unite Hindus and Muslims, and Nur Jahan ruled through farmans and coins. Its workshops in Dhaka and Surat produced a quarter of world output and funded the Taj Mahal."
+              "text": "Mughal India was significant because Akbar used Sulh-i-kul and Todar Mal’s taxes to unite Hindus and Muslims, and Nur Jahan ruled through farmans and coins. Its workshops in Dhaka and Surat produced a quarter of world output and funded the Taj Mahal.",
+              "level": "Developing · Expected",
+              "verdict": "Explains Mughal significance using dated proof—Sulh-i-kul, jizya abolition (1564), Nur Jahan’s coins, and Indian textile exports."
             },
             "tier_top": {
               "title": "Top Model ★",
-              "text": "Mughal India became one of the most significant early modern empires because its rulers matched gunpowder strength with inclusive governance. After Babur’s 1526 cannon victory at Panipat, Emperor Akbar abolished the jizya tax in 1564, promoted Hindu mansabdar commanders, and welcomed interfaith debate at Fatehpur Sikri under Sulh-i-kul. Later, Empress Nur Jahan broke gender boundaries by issuing sealed farmans and minting silver rupees in her own name.\n\nThis stable rule powered extraordinary global wealth. With Raja Todar Mal’s fair land taxes and peaceful roads, over one hundred million subjects produced roughly a quarter of the world’s output. Fine muslin from Dhaka and printed cottons from Surat drew foreign silver into India, funding masterpieces like Shah Jahan’s Taj Mahal long before European companies held power there."
+              "text": "Mughal India became one of the most significant early modern empires because its rulers matched gunpowder strength with inclusive governance. After Babur’s 1526 cannon victory at Panipat, Emperor Akbar abolished the jizya tax in 1564, promoted Hindu mansabdar commanders, and welcomed interfaith debate at Fatehpur Sikri under Sulh-i-kul. Later, Empress Nur Jahan broke gender boundaries by issuing sealed farmans and minting silver rupees in her own name.\n\nThis stable rule powered extraordinary global wealth. With Raja Todar Mal’s fair land taxes and peaceful roads, over one hundred million subjects produced roughly a quarter of the world’s output. Fine muslin from Dhaka and printed cottons from Surat drew foreign silver into India, funding masterpieces like Shah Jahan’s Taj Mahal long before European companies held power there.",
+              "level": "Mastery · Greater Depth",
+              "verdict": "Connects inclusive multi-faith rule, Nur Jahan’s co-sovereignty, and ~25% of world output into a sharp global judgement before British rule."
             }
           }
         }
@@ -1453,19 +1563,19 @@
         "title": "Map & Measure Mughal India’s Global Significance",
         "svg_url": "/images/early_modern_empires/maps/eme_l2_mughal_blank_outline_mono.svg",
         "cornellBridge": "Plot Panipat, Fatehpur Sikri, Agra, Surat, and Dhaka on the blank outline map using your Lesson Notes.",
-        "question": "Pin Panipat, Fatehpur Sikri, Agra, Surat, and Dhaka on the blank map, then score each pillar of Mughal significance out of 5 with proof.",
+        "question": "Plot Panipat, Fatehpur Sikri, Agra, Surat, and Dhaka on the blank outline map, then score and prove three pillars of Mughal significance out of 5.",
         "significanceRows": [
           {
-            "criterion": "Inclusive Rule & Sulh-i-kul",
-            "prompt": "Score /5 + proof from jizya abolition (1564), Fatehpur Sikri, and Todar Mal"
+            "criterion": "Inclusive Rule & Governance",
+            "prompt": "Score /5 + give two pieces of proof showing how Akbar governed a multi-faith empire."
           },
           {
-            "criterion": "Nur Jahan’s Sovereign Leadership",
-            "prompt": "Score /5 + proof from farmans, Patna silver rupees, and 1619–1626 actions"
+            "criterion": "Empress Nur Jahan’s Power",
+            "prompt": "Score /5 + give two pieces of proof showing how Nur Jahan exercised real imperial sovereignty."
           },
           {
-            "criterion": "Textiles, Trade & Architecture",
-            "prompt": "Score /5 + proof from Dhaka muslin, Surat port, ~25% world output, and Taj Mahal"
+            "criterion": "Global Output & Splendour",
+            "prompt": "Score /5 + give two pieces of proof showing Mughal India’s economic and cultural significance."
           }
         ]
       },
@@ -1494,7 +1604,8 @@
           "answer": "Tied seven hundred carts together",
           "explanation": "Chained ox-carts shielded Babur’s artillery and matchlock troops from Lodi’s war elephants.",
           "q": "How did Babur protect his matchlock gunners during the Battle of Panipat?",
-          "a": "Tied seven hundred carts together"
+          "a": "Tied seven hundred carts together",
+          "tier": "causal"
         },
         {
           "question": "What is the name of Emperor Babur’s famous lively royal memoir?",
@@ -1598,7 +1709,8 @@
           "answer": "Over 100 million people",
           "explanation": "Mughal India’s population exceeded all of Western Europe combined.",
           "q": "Roughly how many people lived under Mughal rule by the early 1600s?",
-          "a": "Over 100 million people"
+          "a": "Over 100 million people",
+          "tier": "causal"
         },
         {
           "question": "Approximately what share of total world economic output did Mughal India produce?",
@@ -1689,7 +1801,8 @@
           "answer": "Led troops on elephant-back",
           "explanation": "Nur Jahan personally marched out riding a war elephant to rescue her husband.",
           "q": "How did Nur Jahan respond in 1626 when rebel generals captured Emperor Jahangir?",
-          "a": "Led troops on elephant-back"
+          "a": "Led troops on elephant-back",
+          "tier": "causal"
         },
         {
           "question": "For whom did Emperor Shah Jahan commission the white marble Taj Mahal in Agra?",
@@ -1702,7 +1815,8 @@
           "answer": "His wife Mumtaz Mahal",
           "explanation": "After Mumtaz Mahal died in 1631, Shah Jahan commissioned the Taj Mahal as her mausoleum.",
           "q": "For whom did Emperor Shah Jahan commission the white marble Taj Mahal in Agra?",
-          "a": "His wife Mumtaz Mahal"
+          "a": "His wife Mumtaz Mahal",
+          "tier": "schema"
         },
         {
           "question": "Who wrote the famous royal chronicle known as the Akbarnama?",
@@ -1715,7 +1829,8 @@
           "answer": "Abu’l-Fazl",
           "explanation": "Court historian Abu’l-Fazl recorded Akbar’s reign and Sulh-i-kul policy in the Akbarnama.",
           "q": "Who wrote the famous royal chronicle known as the Akbarnama?",
-          "a": "Abu’l-Fazl"
+          "a": "Abu’l-Fazl",
+          "tier": "schema"
         },
         {
           "question": "What did French doctor François Bernier observe about European trade with Mughal Bengal?",
@@ -1728,46 +1843,120 @@
           "answer": "Foreign ships sought Indian cloth",
           "explanation": "Bernier recorded Dutch, English, and Arab ships competing to export Bengal’s fine silk and cotton.",
           "q": "What did French doctor François Bernier observe about European trade with Mughal Bengal?",
-          "a": "Foreign ships sought Indian cloth"
+          "a": "Foreign ships sought Indian cloth",
+          "tier": "schema"
         }
       ],
       "visual_story_sheet": {
-        "title": "Enquiry 2: Mughal India: Babur, Akbar & Nur Jahan (1526–1658)",
-        "enquiry": "What made Mughal India one of the wealthiest and most significant empires of the early modern world?",
-        "takeaway": "The Taj Mahal crowned an empire anchoring 25% of global output.",
+        "num": "02",
+        "slug": "early_modern_empires_l02_visual_story_sheet",
+        "ktBadge": "Year 8 • Enquiry 2",
+        "datesBadge": "1526–1658",
+        "topicLabel": "Enquiry 2: Mughal India: Babur, Akbar & Nur Jahan (1526–1658)",
+        "title": "What made Mughal India one of the wealthiest and most significant empires of the early modern world?",
+        "spokenTitle": "What made Mughal India one of the wealthiest and most significant empires of the early modern world?",
+        "thumbUrl": "/images/early_modern_empires/eme_l2_taj_mahal_agra.jpg",
+        "provenanceNote": "Wikimedia Commons, Metropolitan Museum of Art, Walters Art Museum, Rijksmuseum & Natural Earth GIS (Zero AI Imagery).",
+        "bridges": [
+          "Panipat 1526",
+          "Sulh-i-kul",
+          "Global Output",
+          "Nur Jahan",
+          "Peak Wealth"
+        ],
         "cards": [
           {
-            "stage": 1,
+            "badge": "Stage 1",
             "heading": "Babur’s Cannons at Panipat",
+            "date": "1526–1658",
             "img": "/images/early_modern_empires/eme_l2_babur_panipat.jpg",
-            "html": "<p>Chained carts and bronze cannons founded Mughal rule in 1526.</p>"
+            "mode": "cover",
+            "stat": "Babur’s Cannons at Panipat",
+            "html": "Chained carts and bronze cannons founded Mughal rule in 1526.",
+            "spoken": "Chained carts and bronze cannons founded Mughal rule in 1526.",
+            "paired_prose_hash": "359109318f",
+            "connective": "How did Babur defeat Ibrahim Lodi’s larger army at Panipat in 1526?"
           },
           {
-            "stage": 2,
+            "badge": "Stage 2",
             "heading": "Akbar, Todar Mal, and Sulh-i-kul",
+            "date": "1526–1658",
             "img": "/images/early_modern_empires/eme_l2_akbar_fatehpur.jpg",
-            "html": "<p>Ending jizya, interfaith debate, and fair land taxes built stability.</p>"
+            "mode": "cover",
+            "stat": "Akbar, Todar Mal, and Sulh-i-kul",
+            "html": "Ending jizya, interfaith debate, and fair land taxes built stability.",
+            "spoken": "Ending jizya, interfaith debate, and fair land taxes built stability.",
+            "paired_prose_hash": "fe7fb1a600",
+            "connective": "How did Akbar and Todar Mal win trust across a diverse empire?"
           },
           {
-            "stage": 3,
+            "badge": "Stage 3",
             "heading": "A Quarter of the World’s Wealth",
+            "date": "1526–1658",
             "img": "/images/early_modern_empires/maps/eme_l2_mughal_india_1526_1658.svg",
-            "html": "<p>Dhaka muslin and Surat textiles drew global silver to Indian ports.</p>"
+            "mode": "contain",
+            "stat": "A Quarter of the World’s Wealth",
+            "html": "Dhaka muslin and Surat textiles drew global silver to Indian ports.",
+            "spoken": "Dhaka muslin and Surat textiles drew global silver to Indian ports.",
+            "paired_prose_hash": "cd5ff514bc",
+            "connective": "What made Mughal India produce roughly a quarter of world output?"
           },
           {
-            "stage": 4,
+            "badge": "Stage 4",
             "heading": "Empress Nur Jahan’s Sovereignty",
+            "date": "1526–1658",
             "img": "/images/early_modern_empires/eme_l2_nur_jahan_portrait.jpg",
-            "html": "<p>Nur Jahan issued royal farmans, minted coins, and defended Jahangir.</p>"
+            "mode": "cover",
+            "stat": "Empress Nur Jahan’s Sovereignty",
+            "html": "Nur Jahan issued royal farmans, minted coins, and defended Jahangir.",
+            "spoken": "Nur Jahan issued royal farmans, minted coins, and defended Jahangir.",
+            "paired_prose_hash": "f0ebc23d1a",
+            "connective": "What actions proved Nur Jahan ruled openly beside Emperor Jahangir?"
           },
           {
-            "stage": 5,
-            "heading": "Shah Jahan’s Peak and Global Significance",
+            "badge": "Stage 5",
+            "heading": "Shah Jahan & Global Significance",
+            "date": "1526–1658",
             "img": "/images/early_modern_empires/eme_l2_taj_mahal_agra.jpg",
-            "html": "<p>The Taj Mahal crowned an empire anchoring 25% of global output.</p>"
+            "mode": "cover",
+            "stat": "Shah Jahan & Global Significance",
+            "html": "The Taj Mahal crowned an empire anchoring 25% of global output.",
+            "spoken": "The Taj Mahal crowned an empire anchoring 25% of global output.",
+            "paired_prose_hash": "38ca571639",
+            "connective": "Why was Mughal India so significant before British rule?"
+          },
+          {
+            "badge": "Big Verdict",
+            "heading": "Outcome: 25% of World Output",
+            "date": "1526–1658",
+            "img": "/images/early_modern_empires/eme_l2_akbarnama_abul_fazl.jpg",
+            "mode": "cover",
+            "stat": "Outcome: 25% of World Output",
+            "html": "The Taj Mahal crowned an empire anchoring 25% of global output.",
+            "spoken": "The Taj Mahal crowned an empire anchoring 25% of global output.",
+            "paired_prose_hash": "38ca571639",
+            "connective": "What made Mughal India one of the wealthiest and most significant empires of the early modern world?"
+          }
+        ],
+        "takeaway": "The Taj Mahal crowned an empire anchoring 25% of global output.",
+        "spokenTakeaway": "The Taj Mahal crowned an empire anchoring 25% of global output.",
+        "vocab": [
+          {
+            "term": "Sulh-i-kul",
+            "def": "Emperor Akbar’s guiding state policy meaning “peace with all,” welcoming respectful debate across faiths."
+          },
+          {
+            "term": "Jizya",
+            "def": "A traditional head tax paid by non-Muslim subjects, which Emperor Akbar abolished in 1564 to win Hindu trust."
+          },
+          {
+            "term": "Ibadat Khana",
+            "def": "The “House of Worship” built by Akbar at Fatehpur Sikri where Muslim, Hindu, Jain, Zoroastrian, and Christian scholars debated."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/early_modern_empires/l2_mughal_india_akbar_nur_jahan_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l3_ming_qing_china_silver",
@@ -2061,7 +2250,9 @@
           },
           "target_stage": 1,
           "evidential_move": "Weighs official diplomatic self-presentation on a Ming monument",
-          "story_bridge": "Grounds Stage 1’s seven treasure voyages."
+          "story_bridge": "Grounds Stage 1’s seven treasure voyages.",
+          "studio_audio": "/audio/sources/early_modern_empires/l3_ming_qing_china_silver_sA.mp3",
+          "studio_voice_label": "Admiral Zheng He’s Stele at Chan…"
         },
         {
           "id": "l3_eme_src_b",
@@ -2082,7 +2273,9 @@
           },
           "target_stage": 1,
           "evidential_move": "Uses an eyewitness Ming travelogue to prove thriving pre-European sea trade",
-          "story_bridge": "Supports Stage 1’s Indian Ocean network."
+          "story_bridge": "Supports Stage 1’s Indian Ocean network.",
+          "studio_audio": "/audio/sources/early_modern_empires/l3_ming_qing_china_silver_sB.mp3",
+          "studio_voice_label": "Translator Ma Huan Describes Cal…"
         },
         {
           "id": "l3_eme_src_c",
@@ -2103,7 +2296,9 @@
           },
           "target_stage": 2,
           "evidential_move": "Explains the internal Ming fiscal and strategic reasoning behind the 1433 shift",
-          "story_bridge": "Directly explains Stage 2’s maritime turn."
+          "story_bridge": "Directly explains Stage 2’s maritime turn.",
+          "studio_audio": "/audio/sources/early_modern_empires/l3_ming_qing_china_silver_sC.mp3",
+          "studio_voice_label": "Ming Official Liu Daxia Defends…"
         },
         {
           "id": "l3_eme_src_d",
@@ -2126,7 +2321,9 @@
           "evidential_move": "Uses material culture to prove deep economic continuity after 1433",
           "story_bridge": "Grounds Stage 3’s Jingdezhen kilns and global silver trade.",
           "src": "/images/early_modern_empires/eme_l3_ming_porcelain_jar.jpg",
-          "image": "/images/early_modern_empires/eme_l3_ming_porcelain_jar.jpg"
+          "image": "/images/early_modern_empires/eme_l3_ming_porcelain_jar.jpg",
+          "studio_audio": "/audio/sources/early_modern_empires/l3_ming_qing_china_silver_sD.mp3",
+          "studio_voice_label": "Ming Blue-and-White Lotus Porcel…"
         },
         {
           "id": "l3_eme_src_e",
@@ -2149,7 +2346,9 @@
           "evidential_move": "Evaluates cross-cultural scientific exchange at the Qing court",
           "story_bridge": "Pairs with Stage 4’s Kangxi Emperor.",
           "src": "/images/early_modern_empires/eme_l3_kangxi_astronomers.jpg",
-          "image": "/images/early_modern_empires/eme_l3_kangxi_astronomers.jpg"
+          "image": "/images/early_modern_empires/eme_l3_kangxi_astronomers.jpg",
+          "studio_audio": "/audio/sources/early_modern_empires/l3_ming_qing_china_silver_sE.mp3",
+          "studio_voice_label": "The Kangxi Emperor With Astronom…"
         }
       ],
       "comprehension": [
@@ -2298,15 +2497,21 @@
           "model_tiers": {
             "tier_building": {
               "title": "Building",
-              "text": "China stopped Zheng He’s sea voyages after 1433 to save silver for the Forbidden City and northern border. However, China still traded porcelain, tea, and silk for foreign silver."
+              "text": "China stopped Zheng He’s sea voyages after 1433 to save silver for the Forbidden City and northern border. However, China still traded porcelain, tea, and silk for foreign silver.",
+              "level": "Building · Emerging",
+              "verdict": "Describes Zheng He’s voyages stopping after 1433 and assumes China simply closed itself off from the world."
             },
             "tier_developing": {
               "title": "Developing",
-              "text": "State sea policy changed sharply after 1433 when Ming officials ended Zheng He’s fleets to guard northern borders, and Qing rulers expanded inland while regulating trade at Guangzhou. Still, the Single Whip silver tax and Jingdezhen porcelain kept China central to global trade."
+              "text": "State sea policy changed sharply after 1433 when Ming officials ended Zheng He’s fleets to guard northern borders, and Qing rulers expanded inland while regulating trade at Guangzhou. Still, the Single Whip silver tax and Jingdezhen porcelain kept China central to global trade.",
+              "level": "Developing · Expected",
+              "verdict": "Balances the end of Ming sea fleets and Great Wall rebuilding against continuing silver, porcelain, and tea trade."
             },
             "tier_top": {
               "title": "Top Model ★",
-              "text": "Between 1405 and 1750, China made a clear shift away from state-funded ocean voyages toward continental security. Under the Yongle Emperor, Admiral Zheng He led seven huge treasure fleets to Calicut and Malindi. After 1433, however, building Beijing’s Forbidden City and guarding northern borders against Mongol raids led Ming officials to scrap the fleets, while later Manchu Qing emperors focused on expanding across Mongolia, Tibet, and Xinjiang and steering Western ships to Guangzhou.\n\nYet China never became an isolated hermit kingdom. In the 1580s, the Single Whip Reform required taxes in silver, turning China into the magnet for Japanese and Peruvian silver via Manila. Jingdezhen’s blue-and-white porcelain, silk, and tea remained the world’s most sought-after exports, while Emperor Kangxi welcomed Jesuit astronomy. Overall, China stopped sailing state armadas, yet still shaped global trade on its own confident terms."
+              "text": "Between 1405 and 1750, China made a clear shift away from state-funded ocean voyages toward continental security. Under the Yongle Emperor, Admiral Zheng He led seven huge treasure fleets to Calicut and Malindi. After 1433, however, building Beijing’s Forbidden City and guarding northern borders against Mongol raids led Ming officials to scrap the fleets, while later Manchu Qing emperors focused on expanding across Mongolia, Tibet, and Xinjiang and steering Western ships to Guangzhou.\n\nYet China never became an isolated hermit kingdom. In the 1580s, the Single Whip Reform required taxes in silver, turning China into the magnet for Japanese and Peruvian silver via Manila. Jingdezhen’s blue-and-white porcelain, silk, and tea remained the world’s most sought-after exports, while Emperor Kangxi welcomed Jesuit astronomy. Overall, China stopped sailing state armadas, yet still shaped global trade on its own confident terms.",
+              "level": "Mastery · Greater Depth",
+              "verdict": "Evaluates both change and continuity across Ming and Qing rule, proving that Single Whip silver demand and Kangxi’s expansion kept China central to world trade."
             }
           }
         }
@@ -2325,19 +2530,19 @@
           },
           {
             "date": "1449–77",
-            "label": "Great Wall & Logs Hidden"
+            "label": "Northern Shift"
           },
           {
             "date": "1580s",
-            "label": "Single Whip Silver Boom"
+            "label": "Silver Tax"
           },
           {
             "date": "1644–1722",
-            "label": "Kangxi & Inner Asia"
+            "label": "Kangxi Era"
           },
           {
             "date": "1750",
-            "label": "Guangzhou Trade Rules"
+            "label": "Port Rules"
           }
         ],
         "bottomSource": {
@@ -2527,7 +2732,8 @@
           "answer": "Kept Confucian civil exams",
           "explanation": "Kangxi respected Confucian scholarship, toured the south, and ruled in both Manchu and Chinese.",
           "q": "How did the Kangxi Emperor win over Han Chinese scholars after the Qing takeover?",
-          "a": "Kept Confucian civil exams"
+          "a": "Kept Confucian civil exams",
+          "tier": "causal"
         },
         {
           "question": "Which Western visitors shared geometry and astronomy with the Kangxi Emperor?",
@@ -2579,7 +2785,8 @@
           "answer": "Over 200 million people",
           "explanation": "Peaceful harvests and steady farming helped Qing China’s population pass 200 million.",
           "q": "Roughly how many people lived inside Qing China by 1750?",
-          "a": "Over 200 million people"
+          "a": "Over 200 million people",
+          "tier": "schema"
         },
         {
           "question": "Which three Chinese exports remained the world’s most prized goods in 1750?",
@@ -2592,7 +2799,8 @@
           "answer": "Tea, silk, and porcelain",
           "explanation": "Foreign merchants paid steady chests of silver for Chinese tea, raw silk, and porcelain.",
           "q": "Which three Chinese exports remained the world’s most prized goods in 1750?",
-          "a": "Tea, silk, and porcelain"
+          "a": "Tea, silk, and porcelain",
+          "tier": "schema"
         },
         {
           "question": "Why do modern historians reject calling Ming and Qing China “isolated”?",
@@ -2605,46 +2813,120 @@
           "answer": "Global silver fed its economy",
           "explanation": "Ending state voyages changed naval policy, yet China stayed at the heart of global silver and craft trade.",
           "q": "Why do modern historians reject calling Ming and Qing China “isolated”?",
-          "a": "Global silver fed its economy"
+          "a": "Global silver fed its economy",
+          "tier": "schema"
         }
       ],
       "visual_story_sheet": {
-        "title": "Enquiry 3: Ming & Qing China: Zheng He, Forbidden City & Silver (1405–1750)",
-        "enquiry": "How far did China shift from outward sea voyages to a closed land empire between 1405 and 1750?",
-        "takeaway": "State fleets stopped, yet Chinese workshops still anchored global trade.",
+        "num": "03",
+        "slug": "early_modern_empires_l03_visual_story_sheet",
+        "ktBadge": "Year 8 • Enquiry 3",
+        "datesBadge": "1405–1750",
+        "topicLabel": "Enquiry 3: Ming & Qing China: Zheng He, Forbidden City & Silver (1405–1750)",
+        "title": "How far did China shift from outward sea voyages to a closed land empire between 1405 and 1750?",
+        "spokenTitle": "How far did China shift from outward sea voyages to a closed land empire between 1405 and 1750?",
+        "thumbUrl": "/images/early_modern_empires/eme_l3_forbidden_city_hall.jpg",
+        "provenanceNote": "Wikimedia Commons, Metropolitan Museum of Art, Walters Art Museum, Rijksmuseum & Natural Earth GIS (Zero AI Imagery).",
+        "bridges": [
+          "Zheng He",
+          "1433 Turn",
+          "Single Whip",
+          "Manchu Qing",
+          "Global Centre"
+        ],
         "cards": [
           {
-            "stage": 1,
+            "badge": "Stage 1",
             "heading": "Zheng He’s Giant Treasure Fleets",
+            "date": "1405–1750",
             "img": "/images/early_modern_empires/eme_l3_zheng_he_giraffe.jpg",
-            "html": "<p>Seven Ming voyages linked Nanjing to India and East Africa (1405–33).</p>"
+            "mode": "cover",
+            "stat": "Zheng He’s Giant Treasure Fleets",
+            "html": "Seven Ming voyages linked Nanjing to India and East Africa (1405–33).",
+            "spoken": "Seven Ming voyages linked Nanjing to India and East Africa (1405–33).",
+            "paired_prose_hash": "fbedc5a6e6",
+            "connective": "What made Zheng He’s 1405–1433 voyages to Calicut and Africa remarkable?"
           },
           {
-            "stage": 2,
+            "badge": "Stage 2",
             "heading": "The Maritime Turn and Forbidden City",
+            "date": "1405–1750",
             "img": "/images/early_modern_empires/eme_l3_forbidden_city_hall.jpg",
-            "html": "<p>Border threats and Beijing’s costs ended costly state sea expeditions.</p>"
+            "mode": "cover",
+            "stat": "The Maritime Turn and Forbidden City",
+            "html": "Border threats and Beijing’s costs ended costly state sea expeditions.",
+            "spoken": "Border threats and Beijing’s costs ended costly state sea expeditions.",
+            "paired_prose_hash": "f4753f9b51",
+            "connective": "Why did Ming officials halt treasure fleets and focus north after 1433?"
           },
           {
-            "stage": 3,
-            "heading": "Silver, Porcelain, and Single Whip Tax",
+            "badge": "Stage 3",
+            "heading": "Silver, Porcelain & Single Whip",
+            "date": "1405–1750",
             "img": "/images/early_modern_empires/eme_l3_ming_porcelain_jar.jpg",
-            "html": "<p>Silver taxes pulled Japanese and Andean silver in for porcelain and tea.</p>"
+            "mode": "cover",
+            "stat": "Silver, Porcelain & Single Whip",
+            "html": "Silver taxes pulled Japanese and Andean silver in for porcelain and tea.",
+            "spoken": "Silver taxes pulled Japanese and Andean silver in for porcelain and tea.",
+            "paired_prose_hash": "035b1e018b",
+            "connective": "How did the Single Whip Reform tie Ming China to global silver flows?"
           },
           {
-            "stage": 4,
-            "heading": "Manchu Conquest and the Kangxi Emperor",
+            "badge": "Stage 4",
+            "heading": "Manchu Qing & Emperor Kangxi",
+            "date": "1405–1750",
             "img": "/images/early_modern_empires/eme_l3_kangxi_emperor.jpg",
-            "html": "<p>Kangxi kept Confucian exams while doubling China’s Inner Asian lands.</p>"
+            "mode": "cover",
+            "stat": "Manchu Qing & Emperor Kangxi",
+            "html": "Kangxi kept Confucian exams while doubling China’s Inner Asian lands.",
+            "spoken": "Kangxi kept Confucian exams while doubling China’s Inner Asian lands.",
+            "paired_prose_hash": "749f249d9d",
+            "connective": "How did the Kangxi Emperor strengthen and expand Qing China?"
           },
           {
-            "stage": 5,
-            "heading": "Change and Continuity in China’s Role",
+            "badge": "Stage 5",
+            "heading": "Change & Continuity in China",
+            "date": "1405–1750",
             "img": "/images/early_modern_empires/eme_l3_kangxi_astronomers.jpg",
-            "html": "<p>State fleets stopped, yet Chinese workshops still anchored global trade.</p>"
+            "mode": "cover",
+            "stat": "Change & Continuity in China",
+            "html": "State fleets stopped, yet Chinese workshops still anchored global trade.",
+            "spoken": "State fleets stopped, yet Chinese workshops still anchored global trade.",
+            "paired_prose_hash": "db73572fec",
+            "connective": "Why is calling Qing China a closed land too simple by 1750?"
+          },
+          {
+            "badge": "Big Verdict",
+            "heading": "Outcome: China’s Silver Gravity",
+            "date": "1405–1750",
+            "img": "/images/early_modern_empires/maps/eme_l3_ming_qing_maritime_silver_1405_1750.svg",
+            "mode": "contain",
+            "stat": "Outcome: China’s Silver Gravity",
+            "html": "State fleets stopped, yet Chinese workshops still anchored global trade.",
+            "spoken": "State fleets stopped, yet Chinese workshops still anchored global trade.",
+            "paired_prose_hash": "db73572fec",
+            "connective": "How far did China shift from outward sea voyages to a closed land empire between 1405 and 1750?"
+          }
+        ],
+        "takeaway": "State fleets stopped, yet Chinese workshops still anchored global trade.",
+        "spokenTakeaway": "State fleets stopped, yet Chinese workshops still anchored global trade.",
+        "vocab": [
+          {
+            "term": "Treasure Fleet",
+            "def": "Giant Ming wooden warships and cargo junks led by Admiral Zheng He across the Indian Ocean between 1405 and 1433."
+          },
+          {
+            "term": "Forbidden City",
+            "def": "The vast walled imperial palace complex built in Beijing from 1406 as the political heart of Ming and Qing rule."
+          },
+          {
+            "term": "Single Whip Reform",
+            "def": "A late-1500s Ming tax change requiring peasants and merchants to pay all land taxes in silver rather than grain or labour."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/early_modern_empires/l3_ming_qing_china_silver_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l4_renaissance_print_science",
@@ -2939,7 +3221,9 @@
           "evidential_move": "Uses a 1572 European imprint to verify direct debt to Islamic science",
           "story_bridge": "Directly grounds Stage 2’s Mediterranean scholarly bridge.",
           "src": "/images/early_modern_empires/eme_l4_ibn_al_haytham_optics.jpg",
-          "image": "/images/early_modern_empires/eme_l4_ibn_al_haytham_optics.jpg"
+          "image": "/images/early_modern_empires/eme_l4_ibn_al_haytham_optics.jpg",
+          "studio_audio": "/audio/sources/early_modern_empires/l4_renaissance_print_science_sA.mp3",
+          "studio_voice_label": "Ibn al-Haytham’s Book of Optics…"
         },
         {
           "id": "l4_eme_src_b",
@@ -2960,7 +3244,9 @@
           },
           "target_stage": 3,
           "evidential_move": "Explains why new astronomical models met intense cultural resistance",
-          "story_bridge": "Pairs with Stage 3’s 1543 turning point."
+          "story_bridge": "Pairs with Stage 3’s 1543 turning point.",
+          "studio_audio": "/audio/sources/early_modern_empires/l4_renaissance_print_science_sB.mp3",
+          "studio_voice_label": "Nicolaus Copernicus Defends His…"
         },
         {
           "id": "l4_eme_src_c",
@@ -2983,7 +3269,9 @@
           "evidential_move": "Analyses how reproducible visual print changed scientific proof",
           "story_bridge": "Grounds Stage 4’s telescope breakthrough.",
           "src": "/images/early_modern_empires/eme_l4_galileo_moon.png",
-          "image": "/images/early_modern_empires/eme_l4_galileo_moon.png"
+          "image": "/images/early_modern_empires/eme_l4_galileo_moon.png",
+          "studio_audio": "/audio/sources/early_modern_empires/l4_renaissance_print_science_sC.mp3",
+          "studio_voice_label": "Galileo’s Moon Sketches in Sider…"
         },
         {
           "id": "l4_eme_src_d",
@@ -3006,7 +3294,9 @@
           "evidential_move": "Connects scientific institutions and print licensing to Newton’s gravity laws",
           "story_bridge": "Supports Stage 5’s Royal Society and Newton.",
           "src": "/images/early_modern_empires/eme_l4_newton_principia.png",
-          "image": "/images/early_modern_empires/eme_l4_newton_principia.png"
+          "image": "/images/early_modern_empires/eme_l4_newton_principia.png",
+          "studio_audio": "/audio/sources/early_modern_empires/l4_renaissance_print_science_sD.mp3",
+          "studio_voice_label": "Title Page of Isaac Newton’s Pri…"
         },
         {
           "id": "l4_eme_src_e",
@@ -3029,7 +3319,9 @@
           "evidential_move": "Foregrounds female empirical fieldwork and global ecological knowledge",
           "story_bridge": "Grounds Stage 5’s empirical revolution.",
           "src": "/images/early_modern_empires/eme_l4_merian_butterfly.jpg",
-          "image": "/images/early_modern_empires/eme_l4_merian_butterfly.jpg"
+          "image": "/images/early_modern_empires/eme_l4_merian_butterfly.jpg",
+          "studio_audio": "/audio/sources/early_modern_empires/l4_renaissance_print_science_sE.mp3",
+          "studio_voice_label": "Maria Sibylla Merian’s Suriname…"
         }
       ],
       "comprehension": [
@@ -3139,7 +3431,7 @@
           "type": "extended_writing",
           "disciplinary_focus": "consequence",
           "tariff": "Enquiry Writing • Consequence (2 Paragraphs • KS3)",
-          "title": "Consequence • How Printing and Shared Scholarship Reshaped Knowledge (1450–1687)",
+          "title": "Consequence • How Printing and Shared Scholarship Reshaped Knowledge (1450–1705)",
           "question": "What were the most far-reaching consequences of the printing press and shared global scholarship for European knowledge?",
           "topic": "Printing Press, Renaissance & Scientific Revolution (1450–1687)",
           "scaffolding": {
@@ -3178,15 +3470,21 @@
           "model_tiers": {
             "tier_building": {
               "title": "Building",
-              "text": "Gutenberg’s printing press made books cheap so ideas by Ibn al-Haytham, Copernicus, and Galileo spread fast. Later, the Royal Society published Isaac Newton’s book on gravity and Maria Sibylla Merian drew real insects."
+              "text": "Gutenberg’s printing press made books cheap so ideas by Ibn al-Haytham, Copernicus, and Galileo spread fast. Later, the Royal Society published Isaac Newton’s book on gravity and Maria Sibylla Merian drew real insects.",
+              "level": "Building · Emerging",
+              "verdict": "Lists Gutenberg’s printing press or Galileo’s telescope without tracing how print and shared learning changed scientific proof."
             },
             "tier_developing": {
               "title": "Developing",
-              "text": "Printing twenty million books by 1500 spread Arabic optics and let Vesalius, Copernicus, and Galileo challenge ancient errors with exact diagrams. Even after Galileo’s 1633 trial, printed books survived and helped the Royal Society, Newton, and Merian build experiment-based science."
+              "text": "Printing twenty million books by 1500 spread Arabic optics and let Vesalius, Copernicus, and Galileo challenge ancient errors with exact diagrams. Even after Galileo’s 1633 trial, printed books survived and helped the Royal Society, Newton, and Merian build experiment-based science.",
+              "level": "Developing · Expected",
+              "verdict": "Explains how cheap printed books spread Greek and Arabic texts and helped Vesalius, Copernicus, and Galileo challenge older claims."
             },
             "tier_top": {
               "title": "Top Model ★",
-              "text": "One immediate consequence of Gutenberg’s movable type press was a dramatic explosion in shared knowledge across Europe. By 1500, printers had produced roughly twenty million affordable books, spreading Greek manuscripts and Islamic breakthroughs such as Ibn al-Haytham’s Book of Optics (printed 1572). Because identical woodcuts and star charts crossed borders rapidly, Vesalius could disprove ancient anatomy and Copernicus could print his heliocentric model in 1543, followed by Galileo’s 1610 Moon sketches.\n\nIn the long term, this print network permanently established the empirical method. Even when the Roman Inquisition placed Galileo under house arrest in 1633, smuggled editions kept debate alive in Holland and England. By 1660, London’s Royal Society promoted repeatable experiments, backing Isaac Newton’s 1687 Principia on universal gravity while Maria Sibylla Merian’s 1705 Suriname engravings proved direct observation mattered more than blindly trusting old books."
+              "text": "One immediate consequence of Gutenberg’s movable type press was a dramatic explosion in shared knowledge across Europe. By 1500, printers had produced roughly twenty million affordable books, spreading Greek manuscripts and Islamic breakthroughs such as Ibn al-Haytham’s Book of Optics (printed 1572). Because identical woodcuts and star charts crossed borders rapidly, Vesalius could disprove ancient anatomy and Copernicus could print his heliocentric model in 1543, followed by Galileo’s 1610 Moon sketches.\n\nIn the long term, this print network permanently established the empirical method. Even when the Roman Inquisition placed Galileo under house arrest in 1633, smuggled editions kept debate alive in Holland and England. By 1660, London’s Royal Society promoted repeatable experiments, backing Isaac Newton’s 1687 Principia on universal gravity while Maria Sibylla Merian’s 1705 Suriname engravings proved direct observation mattered more than blindly trusting old books.",
+              "level": "Mastery · Greater Depth",
+              "verdict": "Weighs mass printing against the empirical method (Royal Society, Newton 1687, Merian 1705) while crediting Islamic and Asian foundations."
             }
           }
         }
@@ -3195,33 +3493,33 @@
         "archetype": "consequence_shockwave_audit",
         "kicker": "Consequence Shockwave • 1450–1705",
         "title": "How Did Print and Shared Scholarship Shake European Knowledge?",
-        "cornellBridge": "Trace three widening shockwaves from Mainz’s press and Arabic texts to Galileo’s trial and Newton’s Principia.",
-        "question": "Complete both shockwave columns and weigh which consequence transformed European knowledge most deeply.",
+        "cornellBridge": "Trace three widening consequences showing how cheap printing, shared scholarship, and experiment reshaped knowledge.",
+        "question": "Trace three widening consequences (1450–1705), weigh print against testing, and judge which change lasted longest.",
         "splitColumns": [
           {
-            "heading": "Print & Shared Texts (1450–1633)",
-            "prompt": "Explain how Gutenberg’s press, Ibn al-Haytham’s optics, Copernicus, and Galileo shook old beliefs:"
+            "heading": "Why Print Mattered Most",
+            "prompt": "Give two consequences driven directly by fast, affordable printing:"
           },
           {
-            "heading": "Empirical Science (1660–1705)",
-            "prompt": "Explain how the Royal Society, Newton’s Principia, and Maria Sibylla Merian locked in direct testing:"
+            "heading": "Why Testing Mattered Most",
+            "prompt": "Give two consequences driven by direct observation and experiment:"
           }
         ],
         "rings": [
           {
-            "ring": "Ring 1 • 1450–1572: Mainz Press & Islamic/Greek Texts",
-            "prompt": "Twenty million books spread Greek scrolls and Ibn al-Haytham’s optics cheaply."
+            "ring": "Wave 1 • 1450–1572: Printing & Shared Texts",
+            "prompt": "How did cheaper printed books multiply classical and Islamic scholarship across towns?"
           },
           {
-            "ring": "Ring 2 • 1543–1633: Vesalius, Copernicus & Galileo",
-            "prompt": "Exact printed drawings overturned old anatomy and Earth-centred skies."
+            "ring": "Wave 2 • 1543–1633: Challenging Ancient Claims",
+            "prompt": "How did exact printed drawings and observations overturn older beliefs about the body and sky?"
           },
           {
-            "ring": "Ring 3 • 1660–1705: Royal Society, Newton & Merian",
-            "prompt": "Repeatable experiments, gravity laws, and fieldwork built modern science."
+            "ring": "Wave 3 • 1660–1705: Proof by Experiment",
+            "prompt": "How did scientific societies, universal laws, and fieldwork change what counted as proof?"
           }
         ],
-        "verdictPrompt": "Explain which consequence lasted longest—cheap mass printing, or the new habit of testing claims with experiments and observation."
+        "verdictPrompt": "Which consequence reshaped European knowledge more deeply—cheap mass printing, or the empirical habit of testing every claim?"
       },
       "quiz": [
         {
@@ -3248,7 +3546,8 @@
           "answer": "Twenty million books",
           "explanation": "Over two hundred European towns ran presses, turning out roughly twenty million books by 1500.",
           "q": "Roughly how many printed books had European print shops produced by 1500?",
-          "a": "Twenty million books"
+          "a": "Twenty million books",
+          "tier": "causal"
         },
         {
           "question": "Which earlier regions had already pioneered printing and rag paper before Gutenberg?",
@@ -3365,7 +3664,8 @@
           "answer": "The Starry Messenger",
           "explanation": "Sidereus Nuncius (The Starry Messenger) sold out within days in Venice in March 1610.",
           "q": "What was the title of Galileo’s famous 1610 printed book showing his Moon sketches?",
-          "a": "The Starry Messenger"
+          "a": "The Starry Messenger",
+          "tier": "causal"
         },
         {
           "question": "What did Galileo’s 1610 drawings of the Moon prove to European readers?",
@@ -3404,7 +3704,8 @@
           "answer": "Printed copies reached Holland",
           "explanation": "Protestant Dutch printers published Galileo’s works freely beyond Rome’s reach.",
           "q": "How did Galileo’s banned ideas keep spreading across Europe after 1633?",
-          "a": "Printed copies reached Holland"
+          "a": "Printed copies reached Holland",
+          "tier": "causal"
         },
         {
           "question": "In what year was London’s Royal Society founded to test scientific experiments?",
@@ -3456,7 +3757,8 @@
           "answer": "Samuel Pepys",
           "explanation": "Samuel Pepys’s name appears right across the 1687 title page as President of the Royal Society.",
           "q": "Which famous diarist signed the printing approval on Newton’s 1687 Principia as Royal Society President?",
-          "a": "Samuel Pepys"
+          "a": "Samuel Pepys",
+          "tier": "schema"
         },
         {
           "question": "Where did German naturalist Maria Sibylla Merian sail in 1699 to paint live insects?",
@@ -3469,7 +3771,8 @@
           "answer": "Suriname in South America",
           "explanation": "At age fifty-two, Merian sailed from Amsterdam to Suriname and published her 1705 masterpiece.",
           "q": "Where did German naturalist Maria Sibylla Merian sail in 1699 to paint live insects?",
-          "a": "Suriname in South America"
+          "a": "Suriname in South America",
+          "tier": "schema"
         },
         {
           "question": "What biological truth did Maria Sibylla Merian’s printed plates help prove?",
@@ -3482,46 +3785,120 @@
           "answer": "Insects grow by metamorphosis",
           "explanation": "Merian’s detailed plates showed caterpillars transforming through cocoons into moths and butterflies rather than appearing from mud.",
           "q": "What biological truth did Maria Sibylla Merian’s printed plates help prove?",
-          "a": "Insects grow by metamorphosis"
+          "a": "Insects grow by metamorphosis",
+          "tier": "schema"
         }
       ],
       "visual_story_sheet": {
-        "title": "Enquiry 4: Printing Press, Renaissance & Scientific Revolution (1450–1705)",
-        "enquiry": "What were the most far-reaching consequences of the printing press and shared global scholarship for European knowledge?",
-        "takeaway": "Experiments, gravity laws, and fieldwork built modern scientific method.",
+        "num": "04",
+        "slug": "early_modern_empires_l04_visual_story_sheet",
+        "ktBadge": "Year 8 • Enquiry 4",
+        "datesBadge": "1450–1705",
+        "topicLabel": "Enquiry 4: Printing Press, Renaissance & Scientific Revolution (1450–1705)",
+        "title": "What were the most far-reaching consequences of the printing press and shared global scholarship for European knowledge?",
+        "spokenTitle": "What were the most far-reaching consequences of the printing press and shared global scholarship for European knowledge?",
+        "thumbUrl": "/images/early_modern_empires/eme_l4_gutenberg_bible.jpg",
+        "provenanceNote": "Wikimedia Commons, Metropolitan Museum of Art, Walters Art Museum, Rijksmuseum & Natural Earth GIS (Zero AI Imagery).",
+        "bridges": [
+          "Mainz Press",
+          "Shared Texts",
+          "1543 Proofs",
+          "1610 Moons",
+          "New Science"
+        ],
         "cards": [
           {
-            "stage": 1,
+            "badge": "Stage 1",
             "heading": "Metal Letters in Mainz",
+            "date": "1450–1705",
             "img": "/images/early_modern_empires/eme_l4_gutenberg_bible.jpg",
-            "html": "<p>Gutenberg’s press produced twenty million identical books by 1500.</p>"
+            "mode": "cover",
+            "stat": "Metal Letters in Mainz",
+            "html": "Gutenberg’s press produced twenty million identical books by 1500.",
+            "spoken": "Gutenberg’s press produced twenty million identical books by 1500.",
+            "paired_prose_hash": "7b28ed89f8",
+            "connective": "Why did Gutenberg’s movable type press slash book costs by 1500?"
           },
           {
-            "stage": 2,
-            "heading": "Shared Debt to Islamic and Greek Learning",
+            "badge": "Stage 2",
+            "heading": "Islamic & Greek Scientific Debt",
+            "date": "1450–1705",
             "img": "/images/early_modern_empires/eme_l4_ibn_al_haytham_optics.jpg",
-            "html": "<p>Printed Ibn al-Haytham optics and Greek texts fed European thinkers.</p>"
+            "mode": "cover",
+            "stat": "Islamic & Greek Scientific Debt",
+            "html": "Printed Ibn al-Haytham optics and Greek texts fed European thinkers.",
+            "spoken": "Printed Ibn al-Haytham optics and Greek texts fed European thinkers.",
+            "paired_prose_hash": "d1fe2b6ed2",
+            "connective": "How did Muslim and Greek scholars feed Europe’s Renaissance?"
           },
           {
-            "stage": 3,
+            "badge": "Stage 3",
             "heading": "Print Shatters Old Skies (1543)",
+            "date": "1450–1705",
             "img": "/images/early_modern_empires/eme_l4_printing_workshop.jpg",
-            "html": "<p>Vesalius mapped real bodies while Copernicus placed the Sun centrally.</p>"
+            "mode": "cover",
+            "stat": "Print Shatters Old Skies (1543)",
+            "html": "Vesalius mapped real bodies while Copernicus placed the Sun centrally.",
+            "spoken": "Vesalius mapped real bodies while Copernicus placed the Sun centrally.",
+            "paired_prose_hash": "63b0ec5fc0",
+            "connective": "What ancient beliefs did Vesalius and Copernicus challenge in 1543?"
           },
           {
-            "stage": 4,
-            "heading": "Galileo’s Telescope and the Roman Trial",
+            "badge": "Stage 4",
+            "heading": "Galileo’s Telescope & Trial",
+            "date": "1450–1705",
             "img": "/images/early_modern_empires/eme_l4_galileo_moon.png",
-            "html": "<p>Moon drawings spread widely even after the 1633 Roman Inquisition trial.</p>"
+            "mode": "cover",
+            "stat": "Galileo’s Telescope & Trial",
+            "html": "Moon drawings spread widely even after the 1633 Roman Inquisition trial.",
+            "spoken": "Moon drawings spread widely even after the 1633 Roman Inquisition trial.",
+            "paired_prose_hash": "d7697ccecd",
+            "connective": "What did Galileo see in 1610 and why did the Inquisition try him?"
           },
           {
-            "stage": 5,
-            "heading": "Merian, Newton, and the Empirical Revolution",
+            "badge": "Stage 5",
+            "heading": "Merian, Newton & Empirical Proof",
+            "date": "1450–1705",
             "img": "/images/early_modern_empires/eme_l4_newton_principia.png",
-            "html": "<p>Experiments, gravity laws, and fieldwork built modern scientific method.</p>"
+            "mode": "cover",
+            "stat": "Merian, Newton & Empirical Proof",
+            "html": "Experiments, gravity laws, and fieldwork built modern scientific method.",
+            "spoken": "Experiments, gravity laws, and fieldwork built modern scientific method.",
+            "paired_prose_hash": "4bfbbc63c7",
+            "connective": "How did the Royal Society, Newton, and Merian transform science?"
+          },
+          {
+            "badge": "Big Verdict",
+            "heading": "Outcome: Empirical Proof Wins",
+            "date": "1450–1705",
+            "img": "/images/early_modern_empires/maps/eme_l4_print_science_networks_1450_1687.svg",
+            "mode": "contain",
+            "stat": "Outcome: Empirical Proof Wins",
+            "html": "Experiments, gravity laws, and fieldwork built modern scientific method.",
+            "spoken": "Experiments, gravity laws, and fieldwork built modern scientific method.",
+            "paired_prose_hash": "4bfbbc63c7",
+            "connective": "What were the most far-reaching consequences of the printing press and shared global scholarship for European knowledge?"
+          }
+        ],
+        "takeaway": "Experiments, gravity laws, and fieldwork built modern scientific method.",
+        "spokenTakeaway": "Experiments, gravity laws, and fieldwork built modern scientific method.",
+        "vocab": [
+          {
+            "term": "Movable Type",
+            "def": "Reusable metal letters arranged in frames, inked, and pressed onto paper to print hundreds of identical pages fast."
+          },
+          {
+            "term": "Renaissance",
+            "def": "A cultural revival starting in Italy (c. 1350–1600) inspired by ancient Greek, Roman, and Islamic art and learning."
+          },
+          {
+            "term": "Heliocentric",
+            "def": "The sun-centred model of the universe arguing that Earth and the planets orbit around the Sun."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/early_modern_empires/l4_renaissance_print_science_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l5_aztec_inca_spanish_conquest",
@@ -3818,7 +4195,9 @@
           },
           "target_stage": 1,
           "evidential_move": "Uses hostile eyewitness amazement to verify Mexica urban sophistication",
-          "story_bridge": "Directly supports Stage 1’s description of Tenochtitlán."
+          "story_bridge": "Directly supports Stage 1’s description of Tenochtitlán.",
+          "studio_audio": "/audio/sources/early_modern_empires/l5_aztec_inca_spanish_conquest_sA.mp3",
+          "studio_voice_label": "Bernal Díaz del Castillo Sees Te…"
         },
         {
           "id": "l5_eme_src_b",
@@ -3841,7 +4220,9 @@
           "evidential_move": "Analyses Indigenous visual authorship and diplomatic self-advocacy",
           "story_bridge": "Centrepiece Source Halo paired with Stage 2.",
           "src": "/images/early_modern_empires/eme_l5_malintzin_codex.jpg",
-          "image": "/images/early_modern_empires/eme_l5_malintzin_codex.jpg"
+          "image": "/images/early_modern_empires/eme_l5_malintzin_codex.jpg",
+          "studio_audio": "/audio/sources/early_modern_empires/l5_aztec_inca_spanish_conquest_sB.mp3",
+          "studio_voice_label": "Malintzin (c. 1552)"
         },
         {
           "id": "l5_eme_src_c",
@@ -3864,7 +4245,9 @@
           "evidential_move": "Uses Indigenous Nahua visual testimony to weigh epidemic impact and humanity",
           "story_bridge": "Directly grounds smallpox’s role in Stage 2.",
           "src": "/images/early_modern_empires/eme_l5_florentine_codex_smallpox.jpg",
-          "image": "/images/early_modern_empires/eme_l5_florentine_codex_smallpox.jpg"
+          "image": "/images/early_modern_empires/eme_l5_florentine_codex_smallpox.jpg",
+          "studio_audio": "/audio/sources/early_modern_empires/l5_aztec_inca_spanish_conquest_sC.mp3",
+          "studio_voice_label": "Smallpox in Tenochtitlán (c. 1577)"
         },
         {
           "id": "l5_eme_src_d",
@@ -3887,7 +4270,9 @@
           "evidential_move": "Evaluates Andean visual protest and survival of Indigenous record-keeping",
           "story_bridge": "Grounds Stage 4’s khipu cords and Guaman Poma.",
           "src": "/images/early_modern_empires/eme_l5_guaman_poma_khipu.png",
-          "image": "/images/early_modern_empires/eme_l5_guaman_poma_khipu.png"
+          "image": "/images/early_modern_empires/eme_l5_guaman_poma_khipu.png",
+          "studio_audio": "/audio/sources/early_modern_empires/l5_aztec_inca_spanish_conquest_sD.mp3",
+          "studio_voice_label": "Guaman Poma’s Inca Accountant Wi…"
         },
         {
           "id": "l5_eme_src_e",
@@ -3908,7 +4293,9 @@
           },
           "target_stage": 5,
           "evidential_move": "Links eyewitness colonial criticism to global economic consequences",
-          "story_bridge": "Grounds Stage 5’s Potosí mita silver mines."
+          "story_bridge": "Grounds Stage 5’s Potosí mita silver mines.",
+          "studio_audio": "/audio/sources/early_modern_empires/l5_aztec_inca_spanish_conquest_sE.mp3",
+          "studio_voice_label": "Friar Domingo de Santo Tomás Con…"
         }
       ],
       "comprehension": [
@@ -4018,7 +4405,7 @@
           "type": "extended_writing",
           "disciplinary_focus": "evidence",
           "tariff": "Enquiry Writing • Evidential Enquiry (2 Paragraphs • KS3)",
-          "title": "Evidential Enquiry • What Indigenous & Spanish Sources Reveal (1492–1550)",
+          "title": "Evidential Enquiry • What Indigenous & Spanish Sources Reveal (1492–1615)",
           "question": "What can Indigenous codices, khipu cords, and Spanish letters reveal about why Aztec and Inca empires fell and what survived?",
           "topic": "Aztec & Inca Worlds and Spanish Conquest (1492–1550)",
           "scaffolding": {
@@ -4057,15 +4444,21 @@
           "model_tiers": {
             "tier_building": {
               "title": "Building",
-              "text": "The Lienzo de Tlaxcala shows Malintzin and Tlaxcalan allies helping Cortés, and the Florentine Codex shows smallpox hurting Tenochtitlán. Khipu cords and Guaman Poma’s drawings show Inca knowledge survived even under harsh Potosí mining."
+              "text": "The Lienzo de Tlaxcala shows Malintzin and Tlaxcalan allies helping Cortés, and the Florentine Codex shows smallpox hurting Tenochtitlán. Khipu cords and Guaman Poma’s drawings show Inca knowledge survived even under harsh Potosí mining.",
+              "level": "Building · Emerging",
+              "verdict": "Repeats Spanish claims about guns or horses without testing Indigenous visual records or weighing smallpox and alliances."
             },
             "tier_developing": {
               "title": "Developing",
-              "text": "Indigenous sources disprove the myth of Spanish conquest alone: the Lienzo de Tlaxcala shows Tlaxcalan armies and Malintzin’s diplomacy, while the Florentine Codex records smallpox in 1520. Meanwhile, khipu cords, Guaman Poma’s 1615 drawing, and Santo Tomás’s Potosí letter reveal Indigenous survival and the brutality of forced mita silver."
+              "text": "Indigenous sources disprove the myth of Spanish conquest alone: the Lienzo de Tlaxcala shows Tlaxcalan armies and Malintzin’s diplomacy, while the Florentine Codex records smallpox in 1520. Meanwhile, khipu cords, Guaman Poma’s 1615 drawing, and Santo Tomás’s Potosí letter reveal Indigenous survival and the brutality of forced mita silver.",
+              "level": "Developing · Expected",
+              "verdict": "Combines Indigenous codices (Lienzo de Tlaxcala, Florentine Codex) and khipu evidence with Spanish letters to explain both conquest and survival."
             },
             "tier_top": {
               "title": "Top Model ★",
-              "text": "Comparing Indigenous codices with Spanish letters reveals why the old myth of a few hundred Spanish soldiers conquering Mexico and Peru alone is false. Bernal Díaz’s own awe confirms Tenochtitlán’s vast urban planning and chinampas before 1519. Crucially, the Lienzo de Tlaxcala highlights Malintzin’s skilled diplomacy and tens of thousands of Tlaxcalan allies, while Book XII of the Florentine Codex documents how smallpox devastated Tenochtitlán in 1520—just as the same epidemic sparked the Inca civil war before Cajamarca in 1532.\n\nAt the same time, surviving Andean objects and protest letters prove Indigenous identity and criticism endured after conquest. Knotted khipu cords and Guaman Poma’s 1615 drawing defended Inca administrative skill directly before Spain’s king, while Manco Inca’s resistance held out for decades. Alongside Friar Santo Tomás’s 1550 condemnation of Potosí’s forced mita mines as “a mouth of hell,” these combined sources reveal both the tragedy of conquest and the resilience of Indigenous voices."
+              "text": "Comparing Indigenous codices with Spanish letters reveals why the old myth of a few hundred Spanish soldiers conquering Mexico and Peru alone is false. Bernal Díaz’s own awe confirms Tenochtitlán’s vast urban planning and chinampas before 1519. Crucially, the Lienzo de Tlaxcala highlights Malintzin’s skilled diplomacy and tens of thousands of Tlaxcalan allies, while Book XII of the Florentine Codex documents how smallpox devastated Tenochtitlán in 1520—just as the same epidemic sparked the Inca civil war before Cajamarca in 1532.\n\nAt the same time, surviving Andean objects and protest letters prove Indigenous identity and criticism endured after conquest. Knotted khipu cords and Guaman Poma’s 1615 drawing defended Inca administrative skill directly before Spain’s king, while Manco Inca’s resistance held out for decades. Alongside Friar Santo Tomás’s 1550 condemnation of Potosí’s forced mita mines as “a mouth of hell,” these combined sources reveal both the tragedy of conquest and the resilience of Indigenous voices.",
+              "level": "Mastery · Greater Depth",
+              "verdict": "Cross-examines provenance and perspective across Malintzin’s diplomacy, Tlaxcalan allies, smallpox, Potosí mita labour, and Guaman Poma’s 1615 protest."
             }
           }
         }
@@ -4080,27 +4473,27 @@
         "hotspots": [
           {
             "num": 1,
-            "xPct": 83,
-            "yPct": 45,
-            "label": "Malintzin pointing"
+            "xPct": 44,
+            "yPct": 44,
+            "label": "Feathered Nobles (Left)"
           },
           {
             "num": 2,
-            "xPct": 68,
-            "yPct": 48,
-            "label": "Cortés seated"
+            "xPct": 48,
+            "yPct": 84,
+            "label": "Bottom Edge Supplies"
           },
           {
             "num": 3,
-            "xPct": 44,
-            "yPct": 44,
-            "label": "Tlaxcalan lords"
+            "xPct": 83,
+            "yPct": 45,
+            "label": "Standing Woman (Right)"
           },
           {
             "num": 4,
-            "xPct": 48,
-            "yPct": 84,
-            "label": "Diplomatic gifts"
+            "xPct": 68,
+            "yPct": 48,
+            "label": "Seated Leader"
           }
         ],
         "closingPrompt": "What does this Tlaxcalan painting reveal about the fall of Tenochtitlán that Spanish conqueror letters tried to downplay?"
@@ -4286,7 +4679,8 @@
           "answer": "Knotted cotton khipu cords",
           "explanation": "Coloured khipu cords tracked exact numbers and tribute across the Andes.",
           "q": "How did Inca accountants record taxes, populations, and storehouse goods without paper?",
-          "a": "Knotted cotton khipu cords"
+          "a": "Knotted cotton khipu cords",
+          "tier": "causal"
         },
         {
           "question": "Which Andean nobleman sent a 1,200-page illustrated protest letter to King Philip III around 1615?",
@@ -4338,7 +4732,8 @@
           "answer": "Forced miners suffered brutal deaths",
           "explanation": "Santo Tomás condemned the harsh underground conditions, cold, and injustice inflicted on Andean miners.",
           "q": "Why did Spanish friar Domingo de Santo Tomás call Potosí “a mouth of hell” in 1550?",
-          "a": "Forced miners suffered brutal deaths"
+          "a": "Forced miners suffered brutal deaths",
+          "tier": "schema"
         },
         {
           "question": "Which Spanish soldier wrote in awe that Tenochtitlán rivalled Rome and Constantinople?",
@@ -4351,7 +4746,8 @@
           "answer": "Bernal Díaz del Castillo",
           "explanation": "Bernal Díaz’s eyewitness account confirms Tenochtitlán’s vast markets and clean causeways.",
           "q": "Which Spanish soldier wrote in awe that Tenochtitlán rivalled Rome and Constantinople?",
-          "a": "Bernal Díaz del Castillo"
+          "a": "Bernal Díaz del Castillo",
+          "tier": "schema"
         },
         {
           "question": "Which American food crops reshaped diets in Europe, Africa, and China via the Columbian Exchange?",
@@ -4364,46 +4760,120 @@
           "answer": "Potatoes, maize, and tomatoes",
           "explanation": "American crops like potatoes and maize boosted harvests and populations across Afro-Eurasia.",
           "q": "Which American food crops reshaped diets in Europe, Africa, and China via the Columbian Exchange?",
-          "a": "Potatoes, maize, and tomatoes"
+          "a": "Potatoes, maize, and tomatoes",
+          "tier": "schema"
         }
       ],
       "visual_story_sheet": {
-        "title": "Enquiry 5: Aztec & Inca Worlds and Spanish Conquest (1492–1615)",
-        "enquiry": "What can Indigenous codices, khipu cords, and Spanish letters reveal about why Aztec and Inca empires fell and what survived?",
-        "takeaway": "Forced mita silver and New World crops transformed global diets and trade.",
+        "num": "05",
+        "slug": "early_modern_empires_l05_visual_story_sheet",
+        "ktBadge": "Year 8 • Enquiry 5",
+        "datesBadge": "1492–1615",
+        "topicLabel": "Enquiry 5: Aztec & Inca Worlds and Spanish Conquest (1492–1615)",
+        "title": "What can Indigenous codices, khipu cords, and Spanish letters reveal about why Aztec and Inca empires fell and what survived?",
+        "spokenTitle": "What can Indigenous codices, khipu cords, and Spanish letters reveal about why Aztec and Inca empires fell and what survived?",
+        "thumbUrl": "/images/early_modern_empires/eme_l5_sacsayhuaman_cusco.jpg",
+        "provenanceNote": "Wikimedia Commons, Metropolitan Museum of Art, Walters Art Museum, Rijksmuseum & Natural Earth GIS (Zero AI Imagery).",
+        "bridges": [
+          "Two Empires",
+          "Allies & Pox",
+          "Andes Fall",
+          "Potosí Silver",
+          "Mixed Voices"
+        ],
         "cards": [
           {
-            "stage": 1,
-            "heading": "Tenochtitlán and Tawantinsuyu Before Conquest",
+            "badge": "Stage 1",
+            "heading": "Tenochtitlán & Inca Andes",
+            "date": "1492–1615",
             "img": "/images/early_modern_empires/eme_l5_florentine_codex_metal.png",
-            "html": "<p>Chinampas gardens, stone highways, and tight masonry dazzled outsiders.</p>"
+            "mode": "cover",
+            "stat": "Tenochtitlán & Inca Andes",
+            "html": "Chinampas gardens, stone highways, and tight masonry dazzled outsiders.",
+            "spoken": "Chinampas gardens, stone highways, and tight masonry dazzled outsiders.",
+            "paired_prose_hash": "6a34342f6d",
+            "connective": "What proved the skill of Mexica and Inca builders before 1519?"
           },
           {
-            "stage": 2,
-            "heading": "Malintzin, Tlaxcalan Allies, and Smallpox",
+            "badge": "Stage 2",
+            "heading": "Malintzin, Allies & Smallpox",
+            "date": "1492–1615",
             "img": "/images/early_modern_empires/eme_l5_malintzin_codex.jpg",
-            "html": "<p>Indigenous allies, Malintzin’s diplomacy, and smallpox broke Tenochtitlán.</p>"
+            "mode": "cover",
+            "stat": "Malintzin, Allies & Smallpox",
+            "html": "Indigenous allies, Malintzin’s diplomacy, and smallpox broke Tenochtitlán.",
+            "spoken": "Indigenous allies, Malintzin’s diplomacy, and smallpox broke Tenochtitlán.",
+            "paired_prose_hash": "49ee1c746f",
+            "connective": "Why did Tenochtitlán fall in 1521 rather than to Spanish troops alone?"
           },
           {
-            "stage": 3,
+            "badge": "Stage 3",
             "heading": "Civil War, Cajamarca, and Resistance",
+            "date": "1492–1615",
             "img": "/images/early_modern_empires/eme_l5_sacsayhuaman_cusco.jpg",
-            "html": "<p>Inca civil war aided Pizarro, yet Manco Inca fought back fiercely.</p>"
+            "mode": "cover",
+            "stat": "Civil War, Cajamarca, and Resistance",
+            "html": "Inca civil war aided Pizarro, yet Manco Inca fought back fiercely.",
+            "spoken": "Inca civil war aided Pizarro, yet Manco Inca fought back fiercely.",
+            "paired_prose_hash": "5d95b49aef",
+            "connective": "How did smallpox and civil war aid Pizarro—and how did Incas resist?"
           },
           {
-            "stage": 4,
+            "badge": "Stage 4",
             "heading": "Khipu Cords and Surviving Voices",
+            "date": "1492–1615",
             "img": "/images/early_modern_empires/eme_l5_guaman_poma_khipu.png",
-            "html": "<p>Indigenous paintings and knotted cords preserved memory and protest.</p>"
+            "mode": "cover",
+            "stat": "Khipu Cords and Surviving Voices",
+            "html": "Indigenous paintings and knotted cords preserved memory and protest.",
+            "spoken": "Indigenous paintings and knotted cords preserved memory and protest.",
+            "paired_prose_hash": "bc5ca5d865",
+            "connective": "How did Nahua, Tlaxcalan, and Andean peoples preserve their own voices?"
           },
           {
-            "stage": 5,
-            "heading": "Potosí Silver and the Columbian Exchange",
+            "badge": "Stage 5",
+            "heading": "Potosí Silver & Global Exchange",
+            "date": "1492–1615",
             "img": "/images/early_modern_empires/eme_l6_piece_of_eight.jpg",
-            "html": "<p>Forced mita silver and New World crops transformed global diets and trade.</p>"
+            "mode": "cover",
+            "stat": "Potosí Silver & Global Exchange",
+            "html": "Forced mita silver and New World crops transformed global diets and trade.",
+            "spoken": "Forced mita silver and New World crops transformed global diets and trade.",
+            "paired_prose_hash": "89a45c052e",
+            "connective": "How did Potosí silver and the Columbian Exchange reshape the world?"
+          },
+          {
+            "badge": "Big Verdict",
+            "heading": "Outcome: Global Silver & Loss",
+            "date": "1492–1615",
+            "img": "/images/early_modern_empires/maps/eme_l5_americas_silver_exchange_1492_1550.svg",
+            "mode": "contain",
+            "stat": "Outcome: Global Silver & Loss",
+            "html": "Forced mita silver and New World crops transformed global diets and trade.",
+            "spoken": "Forced mita silver and New World crops transformed global diets and trade.",
+            "paired_prose_hash": "89a45c052e",
+            "connective": "What can Indigenous codices, khipu cords, and Spanish letters reveal about why Aztec and Inca empires fell and what survived?"
+          }
+        ],
+        "takeaway": "Forced mita silver and New World crops transformed global diets and trade.",
+        "spokenTakeaway": "Forced mita silver and New World crops transformed global diets and trade.",
+        "vocab": [
+          {
+            "term": "Chinampas",
+            "def": "Fertile floating garden islands built by Mexica (Aztec) engineers in Lake Texcoco to feed Tenochtitlán’s huge population."
+          },
+          {
+            "term": "Codex",
+            "def": "An illustrated folding book or manuscript painted by Indigenous Nahua or Tlaxcalan artists recording history, taxes, and events."
+          },
+          {
+            "term": "Khipu",
+            "def": "Coloured knotted cotton or camelid-wool cords used by Inca accountants to record numbers, taxes, and messages without writing."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/early_modern_empires/l5_aztec_inca_spanish_conquest_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l6_early_modern_global_comparison",
@@ -4698,7 +5168,9 @@
           "evidential_move": "Uses world currency to trace economic balance between Europe, Americas, and Asia",
           "story_bridge": "Grounds Stage 2’s global silver loop.",
           "src": "/images/early_modern_empires/eme_l6_piece_of_eight.jpg",
-          "image": "/images/early_modern_empires/eme_l6_piece_of_eight.jpg"
+          "image": "/images/early_modern_empires/eme_l6_piece_of_eight.jpg",
+          "studio_audio": "/audio/sources/early_modern_empires/l6_early_modern_global_comparison_sA.mp3",
+          "studio_voice_label": "Seventeenth-Century Spanish Silv…"
         },
         {
           "id": "l6_eme_src_b",
@@ -4721,7 +5193,9 @@
           "evidential_move": "Interrogates early modern Eurocentric iconography against economic facts",
           "story_bridge": "Directly illustrates Stage 3’s Traditional Eurocentric outlook.",
           "src": "/images/early_modern_empires/eme_l6_ortelius_titlepage.jpg",
-          "image": "/images/early_modern_empires/eme_l6_ortelius_titlepage.jpg"
+          "image": "/images/early_modern_empires/eme_l6_ortelius_titlepage.jpg",
+          "studio_audio": "/audio/sources/early_modern_empires/l6_early_modern_global_comparison_sB.mp3",
+          "studio_voice_label": "Abraham Ortelius’s Theatrum Orbi…"
         },
         {
           "id": "l6_eme_src_c",
@@ -4742,7 +5216,9 @@
           },
           "target_stage": 3,
           "evidential_move": "Identifies selective evidence inside the Traditional Eurocentric interpretation",
-          "story_bridge": "Anchors Interpretation 1 for the Page 13 Historian Audit."
+          "story_bridge": "Anchors Interpretation 1 for the Page 13 Historian Audit.",
+          "studio_audio": "/audio/sources/early_modern_empires/l6_early_modern_global_comparison_sC.mp3",
+          "studio_voice_label": "Summary of the Traditional Euroc…"
         },
         {
           "id": "l6_eme_src_d",
@@ -4763,7 +5239,9 @@
           },
           "target_stage": 4,
           "evidential_move": "Evaluates modern comparative economic historiography (Pomeranz 2000)",
-          "story_bridge": "Anchors Interpretation 2 for the Page 13 Historian Audit."
+          "story_bridge": "Anchors Interpretation 2 for the Page 13 Historian Audit.",
+          "studio_audio": "/audio/sources/early_modern_empires/l6_early_modern_global_comparison_sD.mp3",
+          "studio_voice_label": "Kenneth Pomeranz’s Great Diverge…"
         },
         {
           "id": "l6_eme_src_e",
@@ -4784,7 +5262,9 @@
           },
           "target_stage": 5,
           "evidential_move": "Synthesises cross-imperial connections across all six enquiries",
-          "story_bridge": "Grounds Stage 5’s final global synthesis."
+          "story_bridge": "Grounds Stage 5’s final global synthesis.",
+          "studio_audio": "/audio/sources/early_modern_empires/l6_early_modern_global_comparison_sE.mp3",
+          "studio_voice_label": "Sanjay Subrahmanyam on Connected…"
         }
       ],
       "comprehension": [
@@ -4933,15 +5413,21 @@
           "model_tiers": {
             "tier_building": {
               "title": "Building",
-              "text": "The Traditional View looked mainly at European ships, printing, and science, just like Ortelius’s atlas. Modern historians like Kenneth Pomeranz disagree because China and Mughal India still made over half of world output in 1700."
+              "text": "The Traditional View looked mainly at European ships, printing, and science, just like Ortelius’s atlas. Modern historians like Kenneth Pomeranz disagree because China and Mughal India still made over half of world output in 1700.",
+              "level": "Building · Emerging",
+              "verdict": "Summarises one side of the 1700 debate without explaining why historians disagree or testing evidence from multiple empires."
             },
             "tier_developing": {
               "title": "Developing",
-              "text": "Older Eurocentric historians focused on Atlantic voyages, print, and Newton while forgetting later 1850 empires did not exist in 1700. Kenneth Pomeranz showed China and India held over half of global output in 1700, absorbing Spanish silver for silk and muslin, while Sanjay Subrahmanyam highlighted connected global borrowing."
+              "text": "Older Eurocentric historians focused on Atlantic voyages, print, and Newton while forgetting later 1850 empires did not exist in 1700. Kenneth Pomeranz showed China and India held over half of global output in 1700, absorbing Spanish silver for silk and muslin, while Sanjay Subrahmanyam highlighted connected global borrowing.",
+              "level": "Developing · Expected",
+              "verdict": "Compares Traditional Eurocentric claims against Modern Global evidence (Qing China, Mughal India, silver flows) with clear examples."
             },
             "tier_top": {
               "title": "Top Model ★",
-              "text": "Supporters of the Traditional Eurocentric View argued Europe already dominated the globe after 1492 because they focused narrowly on European ocean voyages, American silver mines, Gutenberg’s printing press, and Newton’s science. Just as Abraham Ortelius placed crowned Europe atop his 1570 world atlas, nineteenth-century writers read Britain’s later 1850 empire backwards into 1700, overlooking how Ottoman millets, Mughal Sulh-i-kul, and Qing governance held giant Asian realms together.\n\nModern global historians reject that claim because economic evidence for 1700 tells a far different story. In The Great Divergence (2000), Kenneth Pomeranz proved that Qing China and Mughal India together still produced over half of total world output, forcing European merchants to ship Potosí pieces of eight aboard Manila galleons just to buy Indian muslin, Chinese tea, and Jingdezhen porcelain. Alongside Sanjay Subrahmanyam’s Connected Histories—showing how Europe relied on Arabic optics and Asian paper—modern scholarship proves Europe was not yet number one in 1700."
+              "text": "Supporters of the Traditional Eurocentric View argued Europe already dominated the globe after 1492 because they focused narrowly on European ocean voyages, American silver mines, Gutenberg’s printing press, and Newton’s science. Just as Abraham Ortelius placed crowned Europe atop his 1570 world atlas, nineteenth-century writers read Britain’s later 1850 empire backwards into 1700, overlooking how Ottoman millets, Mughal Sulh-i-kul, and Qing governance held giant Asian realms together.\n\nModern global historians reject that claim because economic evidence for 1700 tells a far different story. In The Great Divergence (2000), Kenneth Pomeranz proved that Qing China and Mughal India together still produced over half of total world output, forcing European merchants to ship Potosí pieces of eight aboard Manila galleons just to buy Indian muslin, Chinese tea, and Jingdezhen porcelain. Alongside Sanjay Subrahmanyam’s Connected Histories—showing how Europe relied on Arabic optics and Asian paper—modern scholarship proves Europe was not yet number one in 1700.",
+              "level": "Mastery · Greater Depth",
+              "verdict": "Critiques hindsight (reading 1850 backwards into 1700), weighing European shipping links against Asian manufacturing leadership (>50% world output)."
             }
           }
         }
@@ -4967,7 +5453,7 @@
         "colHeaders": [
           "Check",
           "View 1 • Eurocentric",
-          "View 2 • Global (Pomeranz)"
+          "View 2 • Global (Pomeranz & Subrahmanyam)"
         ],
         "auditRows": [
           {
@@ -5009,7 +5495,8 @@
           "answer": "Imposed Catholic rule and mita",
           "explanation": "Madrid backed missionary Catholicism and forced mita mining rather than multi-faith millet deals.",
           "q": "How did Spanish rule in the Americas differ sharply from Ottoman millet or Mughal Sulh-i-kul deals?",
-          "a": "Imposed Catholic rule and mita"
+          "a": "Imposed Catholic rule and mita",
+          "tier": "causal"
         },
         {
           "question": "What was a Spanish silver “piece of eight” minted at Potosí or Mexico?",
@@ -5048,7 +5535,8 @@
           "answer": "Europe paid Asia for textiles",
           "explanation": "Asian buyers wanted few European goods, so merchants paid silver for muslin, silk, tea, and porcelain.",
           "q": "Why did chests of American silver rarely stay inside Europe during the 1600s?",
-          "a": "Europe paid Asia for textiles"
+          "a": "Europe paid Asia for textiles",
+          "tier": "causal"
         },
         {
           "question": "Which Antwerp mapmaker placed crowned Europe atop his famous 1570 world atlas title page?",
@@ -5217,7 +5705,8 @@
           "answer": "To verify the silver’s purity",
           "explanation": "Trusted chopmarks showed silver pieces of eight were genuine currency across Asian markets.",
           "q": "Why did Chinese and Indian merchants stamp small “chopmarks” onto Spanish pieces of eight?",
-          "a": "To verify the silver’s purity"
+          "a": "To verify the silver’s purity",
+          "tier": "schema"
         },
         {
           "question": "What key strength DID European states already hold in 1700 despite Asia’s bigger workshops?",
@@ -5230,7 +5719,8 @@
           "answer": "Wide Atlantic and Pacific sea lanes",
           "explanation": "European ships ran key oceanic trade corridors even while Asian land empires led manufacturing.",
           "q": "What key strength DID European states already hold in 1700 despite Asia’s bigger workshops?",
-          "a": "Wide Atlantic and Pacific sea lanes"
+          "a": "Wide Atlantic and Pacific sea lanes",
+          "tier": "schema"
         },
         {
           "question": "What is the strongest balanced verdict on global power in 1700?",
@@ -5243,46 +5733,120 @@
           "answer": "A multi-centred world led by Asia",
           "explanation": "In 1700, Istanbul, Agra, and Beijing remained mighty global centres alongside Europe’s sea empires.",
           "q": "What is the strongest balanced verdict on global power in 1700?",
-          "a": "A multi-centred world led by Asia"
+          "a": "A multi-centred world led by Asia",
+          "tier": "schema"
         }
       ],
       "visual_story_sheet": {
-        "title": "Enquiry 6: Ruling Diverse Worlds: Why Europe Was Not Yet Number One (1450–1750)",
-        "enquiry": "Why do modern historians reject the traditional view that Europe already dominated world wealth and power by 1700?",
-        "takeaway": "Europe ran key sea lanes, yet Asia led global wealth until after 1750.",
+        "num": "06",
+        "slug": "early_modern_empires_l06_visual_story_sheet",
+        "ktBadge": "Year 8 • Enquiry 6",
+        "datesBadge": "1450–1750",
+        "topicLabel": "Enquiry 6: Ruling Diverse Worlds: Why Europe Was Not Yet Number One (1450–1750)",
+        "title": "Why do modern historians reject the traditional view that Europe already dominated world wealth and power by 1700?",
+        "spokenTitle": "Why do modern historians reject the traditional view that Europe already dominated world wealth and power by 1700?",
+        "thumbUrl": "/images/early_modern_empires/eme_l6_manila_galleon_goods.jpg",
+        "provenanceNote": "Wikimedia Commons, Metropolitan Museum of Art, Walters Art Museum, Rijksmuseum & Natural Earth GIS (Zero AI Imagery).",
+        "bridges": [
+          "Shared Tools",
+          "Silver Flow",
+          "Old View",
+          "Modern View",
+          "1700 Verdict"
+        ],
         "cards": [
           {
-            "stage": 1,
-            "heading": "Ruling Diverse Peoples Across Empires",
+            "badge": "Stage 1",
+            "heading": "Ruling Diverse Imperial Peoples",
+            "date": "1450–1750",
             "img": "/images/early_modern_empires/maps/eme_era_atlas_early_modern_empires_1450_1750.svg",
-            "html": "<p>Asian land empires mixed military force with flexible religious and exam deals.</p>"
+            "mode": "contain",
+            "stat": "Ruling Diverse Imperial Peoples",
+            "html": "Asian land empires mixed military force with flexible religious and exam deals.",
+            "spoken": "Asian land empires mixed military force with flexible religious and exam deals.",
+            "paired_prose_hash": "09e107cb0d",
+            "connective": "How did Ottoman, Akbar, Qing, and Spanish rulers govern varied faiths?"
           },
           {
-            "stage": 2,
+            "badge": "Stage 2",
             "heading": "One Silver Coin Around the World",
+            "date": "1450–1750",
             "img": "/images/early_modern_empires/eme_l6_piece_of_eight.jpg",
-            "html": "<p>Potosí pieces of eight flowed to Surat and Guangzhou for Asian goods.</p>"
+            "mode": "cover",
+            "stat": "One Silver Coin Around the World",
+            "html": "Potosí pieces of eight flowed to Surat and Guangzhou for Asian goods.",
+            "spoken": "Potosí pieces of eight flowed to Surat and Guangzhou for Asian goods.",
+            "paired_prose_hash": "f6514dedfc",
+            "connective": "Why did Potosí silver keep flowing through Europe straight to Asia?"
           },
           {
-            "stage": 3,
+            "badge": "Stage 3",
             "heading": "The Traditional Eurocentric View",
+            "date": "1450–1750",
             "img": "/images/early_modern_empires/eme_l6_ortelius_titlepage.jpg",
-            "html": "<p>Ortelius and older textbooks claimed Europe led straight after 1492.</p>"
+            "mode": "cover",
+            "stat": "The Traditional Eurocentric View",
+            "html": "Ortelius and older textbooks claimed Europe led straight after 1492.",
+            "spoken": "Ortelius and older textbooks claimed Europe led straight after 1492.",
+            "paired_prose_hash": "c2e175ce5b",
+            "connective": "Why did European writers claim Europe already led the world?"
           },
           {
-            "stage": 4,
+            "badge": "Stage 4",
             "heading": "The Modern Global View",
+            "date": "1450–1750",
             "img": "/images/early_modern_empires/eme_l6_manila_galleon_goods.jpg",
-            "html": "<p>Pomeranz and Subrahmanyam proved Asia held over half of output in 1700.</p>"
+            "mode": "cover",
+            "stat": "The Modern Global View",
+            "html": "Pomeranz and Subrahmanyam proved Asia held over half of output in 1700.",
+            "spoken": "Pomeranz and Subrahmanyam proved Asia held over half of output in 1700.",
+            "paired_prose_hash": "0ad0c288e1",
+            "connective": "How did Pomeranz and Subrahmanyam challenge older views for 1700?"
           },
           {
-            "stage": 5,
-            "heading": "Weighing Both Interpretations for 1700",
+            "badge": "Stage 5",
+            "heading": "Weighing Both Views of 1700",
+            "date": "1450–1750",
             "img": "/images/early_modern_empires/eme_l2_nur_jahan_coin.jpg",
-            "html": "<p>Europe ran key sea lanes, yet Asia led global wealth until after 1750.</p>"
+            "mode": "cover",
+            "stat": "Weighing Both Views of 1700",
+            "html": "Europe ran key sea lanes, yet Asia led global wealth until after 1750.",
+            "spoken": "Europe ran key sea lanes, yet Asia led global wealth until after 1750.",
+            "paired_prose_hash": "c1b52df391",
+            "connective": "Why is the Modern Global View stronger for judging world power in 1700?"
+          },
+          {
+            "badge": "Big Verdict",
+            "heading": "Outcome: Asia Led in 1700",
+            "date": "1450–1750",
+            "img": "/images/early_modern_empires/eme_l3_ming_porcelain_jar.jpg",
+            "mode": "cover",
+            "stat": "Outcome: Asia Led in 1700",
+            "html": "Europe ran key sea lanes, yet Asia led global wealth until after 1750.",
+            "spoken": "Europe ran key sea lanes, yet Asia led global wealth until after 1750.",
+            "paired_prose_hash": "c1b52df391",
+            "connective": "Why do modern historians reject the traditional view that Europe already dominated world wealth and power by 1700?"
+          }
+        ],
+        "takeaway": "Europe ran key sea lanes, yet Asia led global wealth until after 1750.",
+        "spokenTakeaway": "Europe ran key sea lanes, yet Asia led global wealth until after 1750.",
+        "vocab": [
+          {
+            "term": "Eurocentrism",
+            "def": "A habit of telling world history as if Europe was always the main driver of wealth, science, and power."
+          },
+          {
+            "term": "Great Divergence",
+            "def": "Historian Kenneth Pomeranz’s term for the later shift—after 1750—when Western Europe finally pulled ahead of Asia’s economies."
+          },
+          {
+            "term": "Connected Histories",
+            "def": "Historian Sanjay Subrahmanyam’s idea that early modern empires shaped one another through shared silver, crops, guns, and books."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/early_modern_empires/l6_early_modern_global_comparison_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ],
   "guided_reading": [
@@ -5380,7 +5944,7 @@
         "answer": "She shared family and plague news while warning Suleiman about ambitious court rivals."
       },
       "studio_audio": "/audio/reading/early_modern_empires/r0.mp3",
-      "studio_voice_label": "Studio Female Historian · Palace Letter",
+      "studio_voice_label": "Studio Female Historian · Archival Reading",
       "audio_file": "/audio/reading/early_modern_empires/r0.mp3"
     },
     {
@@ -5477,7 +6041,7 @@
         "answer": "She killed four tigers with six steady shots from a swaying elephant howdah without missing once."
       },
       "studio_audio": "/audio/reading/early_modern_empires/r1.mp3",
-      "studio_voice_label": "Studio Male Historian · True Story",
+      "studio_voice_label": "Studio Male Historian · Storied History",
       "audio_file": "/audio/reading/early_modern_empires/r1.mp3"
     },
     {
@@ -5574,7 +6138,7 @@
         "answer": "Ministers linked it to the lucky mythical qilin, showcasing China’s peaceful reach to East Africa."
       },
       "studio_audio": "/audio/reading/early_modern_empires/r2.mp3",
-      "studio_voice_label": "Studio Female Historian · True Story",
+      "studio_voice_label": "Studio Female Historian · Storied History",
       "audio_file": "/audio/reading/early_modern_empires/r2.mp3"
     },
     {
@@ -5671,7 +6235,7 @@
         "answer": "He tracked four tiny moons moving nightly in orbit around the planet Jupiter."
       },
       "studio_audio": "/audio/reading/early_modern_empires/r3.mp3",
-      "studio_voice_label": "Studio Male Historian · Scientific Journal",
+      "studio_voice_label": "Studio Male Historian · Archival Reading",
       "audio_file": "/audio/reading/early_modern_empires/r3.mp3"
     },
     {
@@ -5768,7 +6332,7 @@
         "answer": "To prove Inca administrative skill with khipu cords and expose colonial mita abuses visually."
       },
       "studio_audio": "/audio/reading/early_modern_empires/r4.mp3",
-      "studio_voice_label": "Studio Female Historian · True Story",
+      "studio_voice_label": "Studio Female Historian · Storied History",
       "audio_file": "/audio/reading/early_modern_empires/r4.mp3"
     },
     {
@@ -5865,7 +6429,7 @@
         "answer": "Even Atlantic voyagers measured luxury against rich Asian and Ottoman trade centres in a connected globe."
       },
       "studio_audio": "/audio/reading/early_modern_empires/r5.mp3",
-      "studio_voice_label": "Studio Male Historian · Classic Verse",
+      "studio_voice_label": "Studio Male Historian · Classic Literature",
       "audio_file": "/audio/reading/early_modern_empires/r5.mp3"
     }
   ],

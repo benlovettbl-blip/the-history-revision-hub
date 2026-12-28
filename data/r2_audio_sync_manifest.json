@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-27T19:45:42.180Z",
+  "updatedAt": "2026-12-28T02:42:49.039Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -283509,6 +283509,825 @@
       "bytes": 539565,
       "mtimeMs": 1798399814087,
       "uploadedAt": "2026-12-27T19:31:06.869Z"
+    },
+    "audio/lessons/early_modern_empires/l1_ottoman_empire_suleiman_b3.mp3": {
+      "sha256": "d3515dd1139ba81c6650548e157ca9bb535fb9a801a10eca6b1a48c0b014031a",
+      "md5": "7d349c3f15e791aea94119cacf845e59",
+      "bytes": 190797,
+      "mtimeMs": 1798424959791,
+      "uploadedAt": "2026-12-28T02:42:48.058Z"
+    },
+    "audio/lessons/early_modern_empires/l3_ming_qing_china_silver_b3.mp3": {
+      "sha256": "9d9bdd5a43a384e822a47821dc5187c45fdf22cae1bb2d1fc363c76a40b76a2d",
+      "md5": "b1d433f5cafafd0a6f276a7e6ffa74f2",
+      "bytes": 153837,
+      "mtimeMs": 1798424963291,
+      "uploadedAt": "2026-12-28T02:42:48.061Z"
+    },
+    "audio/lessons/early_modern_empires/l1_ottoman_empire_suleiman_b2.mp3": {
+      "sha256": "c748e33a9fc677536a3a9b1ed887ca6d3e4b08a33bf5253280a196913e9a8df7",
+      "md5": "107857f4cacf5aca418c2539fa5b13f9",
+      "bytes": 177837,
+      "mtimeMs": 1798424959421,
+      "uploadedAt": "2026-12-28T02:42:48.074Z"
+    },
+    "audio/lessons/early_modern_empires/l3_ming_qing_china_silver_b2.mp3": {
+      "sha256": "309b80065434401efcd7916fdb7d16c6f5314322398e58dc190749eafeb355c4",
+      "md5": "e7a337e906796c6f0a1b202892d60172",
+      "bytes": 164781,
+      "mtimeMs": 1798424962969,
+      "uploadedAt": "2026-12-28T02:42:48.087Z"
+    },
+    "audio/lessons/early_modern_empires/l1_ottoman_empire_suleiman_b5.mp3": {
+      "sha256": "4438c60f6cf20d932d47ed7a2f924948d44a80ce7bddf3a68931755646d039da",
+      "md5": "d625d0eaf8bb5e6b667eb5fac7a1d542",
+      "bytes": 183405,
+      "mtimeMs": 1798424960476,
+      "uploadedAt": "2026-12-28T02:42:48.090Z"
+    },
+    "audio/lessons/early_modern_empires/l2_mughal_india_akbar_nur_jahan_prologue.mp3": {
+      "sha256": "31c5a2183a8db9b8195b95d1a01e8dea792da6037c6e4cdb06003784223873bd",
+      "md5": "1b30a710475da436d0ef36399cd236fb",
+      "bytes": 92301,
+      "mtimeMs": 1798424626940,
+      "uploadedAt": "2026-12-28T02:42:48.093Z"
+    },
+    "audio/lessons/early_modern_empires/l2_mughal_india_akbar_nur_jahan_b1.mp3": {
+      "sha256": "3140bf74ac55f71d6c02e03db6e1ccc3d98fff46b2c971597da96fb2d5dca076",
+      "md5": "8b929162532a867b0eb990202128fbf3",
+      "bytes": 165933,
+      "mtimeMs": 1798424960824,
+      "uploadedAt": "2026-12-28T02:42:48.099Z"
+    },
+    "audio/lessons/early_modern_empires/l3_ming_qing_china_silver_b1.mp3": {
+      "sha256": "89d8a54e98bc5ee2ba196dbfcdb8366ed2a377dd8e49c7cc8cc27e717c1f8767",
+      "md5": "00f6fcd3368e24fde7a02fb5a16bd72d",
+      "bytes": 188397,
+      "mtimeMs": 1798424962646,
+      "uploadedAt": "2026-12-28T02:42:48.109Z"
+    },
+    "audio/lessons/early_modern_empires/l1_ottoman_empire_suleiman_b4.mp3": {
+      "sha256": "786429f410dffa2bb1acc71c8994a7274910b738d98797ceb59ffddbe00515cd",
+      "md5": "c9226d92e157614e8084bef4a9fa7777",
+      "bytes": 168717,
+      "mtimeMs": 1798424960122,
+      "uploadedAt": "2026-12-28T02:42:48.111Z"
+    },
+    "audio/lessons/early_modern_empires/l2_mughal_india_akbar_nur_jahan_b4.mp3": {
+      "sha256": "218c96b0085d3ce122910d790025e01ec636a1a53a72ef86016d80bbfce2f3a3",
+      "md5": "ea55695436c87d8717797d5cd223ae4f",
+      "bytes": 179085,
+      "mtimeMs": 1798424961888,
+      "uploadedAt": "2026-12-28T02:42:48.115Z"
+    },
+    "audio/lessons/early_modern_empires/l1_ottoman_empire_suleiman_b1.mp3": {
+      "sha256": "f86ea6a73d292817c42003c0c2314871fb60ad568739a96cdcbd9854e66a0ef0",
+      "md5": "b9d35dbc9e49300d99993255e88d3964",
+      "bytes": 169293,
+      "mtimeMs": 1798424959090,
+      "uploadedAt": "2026-12-28T02:42:48.126Z"
+    },
+    "audio/lessons/early_modern_empires/l3_ming_qing_china_silver_b4.mp3": {
+      "sha256": "82e620fe82c824cbe6e88550979ecfa0c7897d2aadf7fbcadcd9b4aa8425a87f",
+      "md5": "d2abfb26fb36fb133c1da407a14c3782",
+      "bytes": 169869,
+      "mtimeMs": 1798424963622,
+      "uploadedAt": "2026-12-28T02:42:48.130Z"
+    },
+    "audio/lessons/early_modern_empires/l2_mughal_india_akbar_nur_jahan_b2.mp3": {
+      "sha256": "8a839aa5aa16bcb448c9c761d93ac83f9501c350dea12a96fa7d98bbbbeb867a",
+      "md5": "5816fc24f22fc4ccb05e9b74b036fec3",
+      "bytes": 198189,
+      "mtimeMs": 1798424961219,
+      "uploadedAt": "2026-12-28T02:42:48.144Z"
+    },
+    "audio/lessons/early_modern_empires/l1_ottoman_empire_suleiman_prologue.mp3": {
+      "sha256": "8a94cd2b451d6e1d223623fd7dffc06bdd1d69de053a744ce4dbb18435d98e6d",
+      "md5": "dd8343185425c433a3ef0c1e63a8f0f5",
+      "bytes": 81933,
+      "mtimeMs": 1798424625928,
+      "uploadedAt": "2026-12-28T02:42:48.149Z"
+    },
+    "audio/lessons/early_modern_empires/l2_mughal_india_akbar_nur_jahan_b3.mp3": {
+      "sha256": "f09b6020d322b7e7b2b72342e60ccaba22a29b5880fbbd4e8da4a7aba940a7cd",
+      "md5": "1964750236f53ff87a0f756e27da0104",
+      "bytes": 168621,
+      "mtimeMs": 1798424961558,
+      "uploadedAt": "2026-12-28T02:42:48.155Z"
+    },
+    "audio/lessons/early_modern_empires/l2_mughal_india_akbar_nur_jahan_b5.mp3": {
+      "sha256": "930792e59f0a74eeaa4521f947c37c45cc73860a84ecfaa1d82a85d2e3211747",
+      "md5": "4f550be3f56e279c1d176a1fbebe19d6",
+      "bytes": 199245,
+      "mtimeMs": 1798424962291,
+      "uploadedAt": "2026-12-28T02:42:48.164Z"
+    },
+    "audio/lessons/early_modern_empires/l3_ming_qing_china_silver_prologue.mp3": {
+      "sha256": "ebab5cf512ef222405060a915e7a8589cb525dba0925957c2de632bd9d41fe37",
+      "md5": "87d348241f5cfefd6cb3a0967b539c40",
+      "bytes": 82509,
+      "mtimeMs": 1798424628142,
+      "uploadedAt": "2026-12-28T02:42:48.196Z"
+    },
+    "audio/lessons/early_modern_empires/l4_renaissance_print_science_b4.mp3": {
+      "sha256": "c63d2aa0fc89fd253023a38a66bfe5debae795008dd5714ff2a29d7fde54eda7",
+      "md5": "335fc5f8e1170d14a2d844fd87abdc23",
+      "bytes": 162861,
+      "mtimeMs": 1798424949928,
+      "uploadedAt": "2026-12-28T02:42:48.198Z"
+    },
+    "audio/lessons/early_modern_empires/l4_renaissance_print_science_b1.mp3": {
+      "sha256": "72e713f25ce5c705474af05472b881cef3c7fff2acbb2bd57be77b2069853f24",
+      "md5": "04cfc449f164d7e0cb968dc610c60ac3",
+      "bytes": 174861,
+      "mtimeMs": 1798424948844,
+      "uploadedAt": "2026-12-28T02:42:48.199Z"
+    },
+    "audio/lessons/early_modern_empires/l4_renaissance_print_science_b2.mp3": {
+      "sha256": "552889d4fe71e3fa3717601570aadda0aca72c0640f120a4fe7691f53e791c09",
+      "md5": "e9a8ddf87f089c3c322fb77fddefd95d",
+      "bytes": 160749,
+      "mtimeMs": 1798424949229,
+      "uploadedAt": "2026-12-28T02:42:48.204Z"
+    },
+    "audio/lessons/early_modern_empires/l4_renaissance_print_science_b3.mp3": {
+      "sha256": "2afd52206a6dfe7b686114699ffce5169d7f584ee3d4b3aaa2106c507d214896",
+      "md5": "bd4663c4f0c25847afd6e720a58d871e",
+      "bytes": 158253,
+      "mtimeMs": 1798424949599,
+      "uploadedAt": "2026-12-28T02:42:48.208Z"
+    },
+    "audio/lessons/early_modern_empires/l4_renaissance_print_science_b5.mp3": {
+      "sha256": "33f481d6d9d8416f72ae31fb9a6eb2feccf92fb72704e7877af8c2f708c7f716",
+      "md5": "610f8c6d0ba7c0271f2009121cde1339",
+      "bytes": 199341,
+      "mtimeMs": 1798424950308,
+      "uploadedAt": "2026-12-28T02:42:48.224Z"
+    },
+    "audio/lessons/early_modern_empires/l5_aztec_inca_spanish_conquest_b1.mp3": {
+      "sha256": "28cdec137ed4961560907a683e22ebf1374aa095c540cd8bfef9616b87e042ea",
+      "md5": "c338b126cde404f944ebd2743b234309",
+      "bytes": 183117,
+      "mtimeMs": 1798424950664,
+      "uploadedAt": "2026-12-28T02:42:48.243Z"
+    },
+    "audio/lessons/early_modern_empires/l4_renaissance_print_science_prologue.mp3": {
+      "sha256": "36714c4cb5da8008124bf639e0d5bf3eb686cea8c7a39d127ba8be9e2585369d",
+      "md5": "cde7ef2e1f7d91bdbd37d701351bc550",
+      "bytes": 83757,
+      "mtimeMs": 1798424629212,
+      "uploadedAt": "2026-12-28T02:42:48.247Z"
+    },
+    "audio/lessons/early_modern_empires/l3_ming_qing_china_silver_b5.mp3": {
+      "sha256": "d1b6545c25236f418fde547df2d59eea2d22205ef5db6e0c450dd3bb1484e22b",
+      "md5": "1291c6ffa5a4e85804206016178c2d18",
+      "bytes": 193581,
+      "mtimeMs": 1798424963991,
+      "uploadedAt": "2026-12-28T02:42:48.256Z"
+    },
+    "audio/lessons/early_modern_empires/l5_aztec_inca_spanish_conquest_prologue.mp3": {
+      "sha256": "714302e563e886379e8f1ad0df6a1dd422d7f5d8a484d349b2dd2c8f7b07d4e4",
+      "md5": "fe7729b1d59afe33205e7bb2336dae71",
+      "bytes": 93741,
+      "mtimeMs": 1798424636207,
+      "uploadedAt": "2026-12-28T02:42:48.258Z"
+    },
+    "audio/lessons/early_modern_empires/l5_aztec_inca_spanish_conquest_b2.mp3": {
+      "sha256": "a4872b3254f0e2c0e0efe2eff2014ef213ec3ee2ca6fca2a026547100d99cd60",
+      "md5": "49f8e5632f820ecb912b65730192730c",
+      "bytes": 178701,
+      "mtimeMs": 1798424951016,
+      "uploadedAt": "2026-12-28T02:42:48.285Z"
+    },
+    "audio/lessons/early_modern_empires/l6_early_modern_global_comparison_b4.mp3": {
+      "sha256": "fdc09c2e3cc22e332536039942afc1f4f2cc6af01b4dbcba986dd46877375931",
+      "md5": "0ab65a6024871f94c4606f104597841f",
+      "bytes": 182157,
+      "mtimeMs": 1798424953471,
+      "uploadedAt": "2026-12-28T02:42:48.303Z"
+    },
+    "audio/lessons/early_modern_empires/l6_early_modern_global_comparison_b2.mp3": {
+      "sha256": "f6fcb49597ac7dd40433c3138df7721cda7be75b7e8f0edce75ef61e51488b01",
+      "md5": "ee865eeb118a114ccd7d18b7f2cb5ed3",
+      "bytes": 177357,
+      "mtimeMs": 1798424952771,
+      "uploadedAt": "2026-12-28T02:42:48.304Z"
+    },
+    "audio/lessons/early_modern_empires/l5_aztec_inca_spanish_conquest_b3.mp3": {
+      "sha256": "42b81e079d88e039d290ae32bf81af475facf002906b8c39da95fc74ef99b678",
+      "md5": "de7e758fbaf86408bc922bc31122de78",
+      "bytes": 189549,
+      "mtimeMs": 1798424951374,
+      "uploadedAt": "2026-12-28T02:42:48.317Z"
+    },
+    "audio/lessons/early_modern_empires/l6_early_modern_global_comparison_b1.mp3": {
+      "sha256": "e30ca74cc31029f324e2c91f34a75c706304b0cb7bc2f3d91217cc13b3fac4c1",
+      "md5": "38e0e1ba32b920464300b526ffa80aa2",
+      "bytes": 169773,
+      "mtimeMs": 1798424952436,
+      "uploadedAt": "2026-12-28T02:42:48.318Z"
+    },
+    "audio/lessons/early_modern_empires/l6_early_modern_global_comparison_prologue.mp3": {
+      "sha256": "111ba9ac74657edf5018b0fcf5f462e6b783e15f32ac3065755df3bf1c522c65",
+      "md5": "e99ee84545de5c3d1d5d184fdf2a05ae",
+      "bytes": 85869,
+      "mtimeMs": 1798424637250,
+      "uploadedAt": "2026-12-28T02:42:48.325Z"
+    },
+    "audio/lessons/early_modern_empires/timings.json": {
+      "sha256": "4c15835d2a85c7640aee7cac9fc321887c9ef00673c8d966746d3cfd4289869a",
+      "md5": "f3b0ce035e6a27f7b163659651dc576d",
+      "bytes": 12359,
+      "mtimeMs": 1798424966898,
+      "uploadedAt": "2026-12-28T02:42:48.329Z"
+    },
+    "audio/lessons/early_modern_empires/l6_early_modern_global_comparison_b3.mp3": {
+      "sha256": "5245f9dc0457894e97fb2194c45332c4936e2a1183c9b04adbf122ac95429167",
+      "md5": "d77d9401cfe6282536d15a496d337b6a",
+      "bytes": 173997,
+      "mtimeMs": 1798424953123,
+      "uploadedAt": "2026-12-28T02:42:48.331Z"
+    },
+    "audio/reading/early_modern_empires/r0.mp3": {
+      "sha256": "1c07a8ec88da0d25ecb2f85f832235fd1c8e5bb21368687aa09b5f50982268e5",
+      "md5": "43825b02c7070b31765915729f6ba40d",
+      "bytes": 328749,
+      "mtimeMs": 1798424795637,
+      "uploadedAt": "2026-12-28T02:42:48.332Z"
+    },
+    "audio/lessons/early_modern_empires/l5_aztec_inca_spanish_conquest_b5.mp3": {
+      "sha256": "ba047069d87b732abda5593aefd550d0f8a2e3b0ad02cdaf133acb3ff51c4d15",
+      "md5": "0584cfc562b270dc598b8703f7c79d42",
+      "bytes": 198381,
+      "mtimeMs": 1798424952106,
+      "uploadedAt": "2026-12-28T02:42:48.345Z"
+    },
+    "audio/lessons/early_modern_empires/l6_early_modern_global_comparison_b5.mp3": {
+      "sha256": "8f5cb614a521ff54db0bacdec65d2a7a0442503412ce5b13dbc812cd75874758",
+      "md5": "8637ee0d9036108020ebce6eb9909d35",
+      "bytes": 182637,
+      "mtimeMs": 1798424953832,
+      "uploadedAt": "2026-12-28T02:42:48.352Z"
+    },
+    "audio/reading/early_modern_empires/r3.mp3": {
+      "sha256": "cbf010c8e76abe7a566f78393b5b8e35ac834dd7d4657e5cf9a98a439185f457",
+      "md5": "f6d215eab891b6088bfb44d853f1f5e3",
+      "bytes": 329805,
+      "mtimeMs": 1798424792557,
+      "uploadedAt": "2026-12-28T02:42:48.376Z"
+    },
+    "audio/lessons/early_modern_empires/l5_aztec_inca_spanish_conquest_b4.mp3": {
+      "sha256": "9a5a1dc9a01ab5306d5d870824af4835796471ae01bd4a07d670ca990af109f2",
+      "md5": "414d0da3263d13025e21472a5d6e18d6",
+      "bytes": 173037,
+      "mtimeMs": 1798424951721,
+      "uploadedAt": "2026-12-28T02:42:48.377Z"
+    },
+    "audio/reading/early_modern_empires/r4.mp3": {
+      "sha256": "aef35a81253a1e91f8631c30237c1664e84bea56d407d8f343d4fdef4ad0aec4",
+      "md5": "2979a7e9aecb8667ed06cb34fb1b5828",
+      "bytes": 388557,
+      "mtimeMs": 1798424800440,
+      "uploadedAt": "2026-12-28T02:42:48.386Z"
+    },
+    "audio/reading/early_modern_empires/r1.mp3": {
+      "sha256": "eb7e03a234a92d82aa163eb9d608dfb793e7f506632b22556db16851adb8d270",
+      "md5": "aa1a3d8e29f44dcd0a0fd73ee1551f63",
+      "bytes": 311853,
+      "mtimeMs": 1798424791936,
+      "uploadedAt": "2026-12-28T02:42:48.405Z"
+    },
+    "audio/sources/early_modern_empires/l1_ottoman_empire_suleiman_sA.mp3": {
+      "sha256": "83ec0970270d81a470f0ad7ae8cea93e2f88ce16874f4a393b5b9ff7590e91d2",
+      "md5": "5443c6b421b88201afcb5688b41e3fb6",
+      "bytes": 107373,
+      "mtimeMs": 1798424626206,
+      "uploadedAt": "2026-12-28T02:42:48.421Z"
+    },
+    "audio/reading/early_modern_empires/r2.mp3": {
+      "sha256": "01c4f9118a5f824718b77bc31d1ecd8d95790ea72070b295b63a3d666582655d",
+      "md5": "c99537f078d6c7d838a90772a0d269b6",
+      "bytes": 377325,
+      "mtimeMs": 1798424796235,
+      "uploadedAt": "2026-12-28T02:42:48.422Z"
+    },
+    "audio/sources/early_modern_empires/l2_mughal_india_akbar_nur_jahan_sB.mp3": {
+      "sha256": "ab7815ac191ce5de335e3b40f216ee3caed5d9cbf66afac42d1d887659ba3b2f",
+      "md5": "eb0a3cc4ffbe4b7df7d26edb4edb9e17",
+      "bytes": 84429,
+      "mtimeMs": 1798424632747,
+      "uploadedAt": "2026-12-28T02:42:48.439Z"
+    },
+    "audio/sources/early_modern_empires/l2_mughal_india_akbar_nur_jahan_sA.mp3": {
+      "sha256": "5c255d98f17f72ea05fb3770e8a3083560a490f3e165ad1bf093a8ce666d9418",
+      "md5": "b40531b760d485c4cf89f91387c81aa2",
+      "bytes": 96525,
+      "mtimeMs": 1798424627184,
+      "uploadedAt": "2026-12-28T02:42:48.444Z"
+    },
+    "audio/sources/early_modern_empires/l2_mughal_india_akbar_nur_jahan_sC.mp3": {
+      "sha256": "23226e75baf10115bba398961cfc04b91daa33fc4d4a7645c89889262bfbfbd9",
+      "md5": "2692e02eac30a1aefcb39dd4cbc2a256",
+      "bytes": 89037,
+      "mtimeMs": 1798424627439,
+      "uploadedAt": "2026-12-28T02:42:48.466Z"
+    },
+    "audio/sources/early_modern_empires/l1_ottoman_empire_suleiman_sD.mp3": {
+      "sha256": "b32db4f62f6c81d43727b910f42064988679b23d3dab6100350ade67c5181d98",
+      "md5": "dfcb37b4cf52aba8797bacc590656336",
+      "bytes": 89613,
+      "mtimeMs": 1798424632485,
+      "uploadedAt": "2026-12-28T02:42:48.467Z"
+    },
+    "audio/sources/early_modern_empires/l1_ottoman_empire_suleiman_sC.mp3": {
+      "sha256": "367db7ed555cc236165658bbcc9136be4f8766acdc0c5ee5aa3b15f1f74068a9",
+      "md5": "f2394599fc3c0128c7364271453fa3e6",
+      "bytes": 89805,
+      "mtimeMs": 1798424626440,
+      "uploadedAt": "2026-12-28T02:42:48.469Z"
+    },
+    "audio/reading/early_modern_empires/r5.mp3": {
+      "sha256": "7dd5fc72865522553ca2dc56cef5ac35e39904d880bf10c0a9d08b0b1752c8a1",
+      "md5": "3bac66ffa2b8157f43e4f55a2fc0cfce",
+      "bytes": 441741,
+      "mtimeMs": 1798424797801,
+      "uploadedAt": "2026-12-28T02:42:48.472Z"
+    },
+    "audio/reading/early_modern_empires/timings.json": {
+      "sha256": "7d4df7eb4b76c1059f831f8f009f1dd731c87b138c1c0930866853e55298903f",
+      "md5": "cc4511bd38cc969386147094110eecb5",
+      "bytes": 3917,
+      "mtimeMs": 1798424801126,
+      "uploadedAt": "2026-12-28T02:42:48.477Z"
+    },
+    "audio/sources/early_modern_empires/l1_ottoman_empire_suleiman_sB.mp3": {
+      "sha256": "2f08ef4d9da42690f7cbda1cc7bec43560800cc42a733ed244bb9657f9b6c85a",
+      "md5": "100ee90daa7ebe4844e8ced42f8261c5",
+      "bytes": 98157,
+      "mtimeMs": 1798424632209,
+      "uploadedAt": "2026-12-28T02:42:48.481Z"
+    },
+    "audio/sources/early_modern_empires/l2_mughal_india_akbar_nur_jahan_sD.mp3": {
+      "sha256": "59d47339ab7aa87c206c963362cb49421ff871d1a69056c983fc3a93ce04316a",
+      "md5": "1225d9f4b326aa0ea9e1433f8aa62e1c",
+      "bytes": 72237,
+      "mtimeMs": 1798424633013,
+      "uploadedAt": "2026-12-28T02:42:48.483Z"
+    },
+    "audio/sources/early_modern_empires/l3_ming_qing_china_silver_sB.mp3": {
+      "sha256": "12abc6974b2b1d4883856fe0f01751ab787443ffa2557de12802917aa39da51d",
+      "md5": "15d0e56ff1b4359e235a1b9a13987274",
+      "bytes": 81357,
+      "mtimeMs": 1798424633278,
+      "uploadedAt": "2026-12-28T02:42:48.484Z"
+    },
+    "audio/sources/early_modern_empires/l2_mughal_india_akbar_nur_jahan_sE.mp3": {
+      "sha256": "dbef8ae6b4b566af39de79dd8986288555375451b67f6a0b922c362d54568836",
+      "md5": "b80e1b576a14859b01eb753e6b7b03f6",
+      "bytes": 95757,
+      "mtimeMs": 1798424627684,
+      "uploadedAt": "2026-12-28T02:42:48.489Z"
+    },
+    "audio/sources/early_modern_empires/l1_ottoman_empire_suleiman_sE.mp3": {
+      "sha256": "27a5e16208e683e66e3b6a0fc6e94b6e8d90b612cfed9e00a5fd5ef4bd56608d",
+      "md5": "58a5f9d56906317ffa9830cdba098cd7",
+      "bytes": 101229,
+      "mtimeMs": 1798424626686,
+      "uploadedAt": "2026-12-28T02:42:48.491Z"
+    },
+    "audio/sources/early_modern_empires/l3_ming_qing_china_silver_sA.mp3": {
+      "sha256": "0c8b755266c1c05caa0901a437e5038d0f430c24c68b16e25a66e12676adcaf2",
+      "md5": "a745e53f0d79b242f6cb52fde95027ff",
+      "bytes": 91149,
+      "mtimeMs": 1798424628439,
+      "uploadedAt": "2026-12-28T02:42:48.493Z"
+    },
+    "audio/sources/early_modern_empires/l3_ming_qing_china_silver_sC.mp3": {
+      "sha256": "26a7ed41a61a882f6be3045c13f09c15f7abca79c8b67bf71ab496be576aa0da",
+      "md5": "73e03ed4cb28bbddf9b07b4de0185fa2",
+      "bytes": 82029,
+      "mtimeMs": 1798424628700,
+      "uploadedAt": "2026-12-28T02:42:48.530Z"
+    },
+    "audio/sources/early_modern_empires/l3_ming_qing_china_silver_sD.mp3": {
+      "sha256": "77940b6780749d611928605425912a5bfe23b43c853a28cdd11ca706eab3202b",
+      "md5": "8ceb6b383084a1f2955d0782425790b0",
+      "bytes": 86157,
+      "mtimeMs": 1798424633541,
+      "uploadedAt": "2026-12-28T02:42:48.551Z"
+    },
+    "audio/sources/early_modern_empires/l4_renaissance_print_science_sB.mp3": {
+      "sha256": "a11add5ffccb0e5954228e294ab1635202f2e32d5359a0d2a704e02dc4c041cb",
+      "md5": "e48876bc6e961a8caaa67c95305cf33f",
+      "bytes": 92013,
+      "mtimeMs": 1798424633810,
+      "uploadedAt": "2026-12-28T02:42:48.557Z"
+    },
+    "audio/sources/early_modern_empires/l3_ming_qing_china_silver_sE.mp3": {
+      "sha256": "0a9149ca39742e35230d457d685eba1d85902069d3d49e9b47304fd64a5f41d5",
+      "md5": "c2536a8541f66ecda9d8d66b5d030fe6",
+      "bytes": 82221,
+      "mtimeMs": 1798424628948,
+      "uploadedAt": "2026-12-28T02:42:48.559Z"
+    },
+    "audio/sources/early_modern_empires/l4_renaissance_print_science_sA.mp3": {
+      "sha256": "3c1ded9deefec70ea9dc8097d771e3dad56ce557b479a5c3c9fd3606ef0aee3b",
+      "md5": "191ff72089b3fa2881bb5860924e8c7c",
+      "bytes": 97773,
+      "mtimeMs": 1798424629794,
+      "uploadedAt": "2026-12-28T02:42:48.571Z"
+    },
+    "audio/sources/early_modern_empires/l4_renaissance_print_science_sE.mp3": {
+      "sha256": "63f8441667154bed9da48c0d6588d7296ff2f004a1a78c15aa2e9dc75b7a508c",
+      "md5": "dc8871f259792af4339246dd6f3a0def",
+      "bytes": 88461,
+      "mtimeMs": 1798424630377,
+      "uploadedAt": "2026-12-28T02:42:48.576Z"
+    },
+    "audio/sources/early_modern_empires/l5_aztec_inca_spanish_conquest_sD.mp3": {
+      "sha256": "ec9cb9ef06353024dd71497080d3ecfefcea20db7aa74600b298273754602202",
+      "md5": "a4c07dfe6af48c18a304ad977ba7264a",
+      "bytes": 80205,
+      "mtimeMs": 1798424641399,
+      "uploadedAt": "2026-12-28T02:42:48.591Z"
+    },
+    "audio/sources/early_modern_empires/l5_aztec_inca_spanish_conquest_sA.mp3": {
+      "sha256": "d87bd60fe84b272a0049f3614229236486950b640295bfaac00e2a411eca98df",
+      "md5": "189e17c7b98bc4b31b13aa54874fc733",
+      "bytes": 85197,
+      "mtimeMs": 1798424636465,
+      "uploadedAt": "2026-12-28T02:42:48.595Z"
+    },
+    "audio/sources/early_modern_empires/l4_renaissance_print_science_sD.mp3": {
+      "sha256": "0bc6a402f4e4b754da5a5bfd9751cc374130c7a6bba30453b7dc7cf6e3b1356c",
+      "md5": "9c9bb5582506b60ffe7a3d79bc55263d",
+      "bytes": 115149,
+      "mtimeMs": 1798424634222,
+      "uploadedAt": "2026-12-28T02:42:48.596Z"
+    },
+    "audio/sources/early_modern_empires/l6_early_modern_global_comparison_sC.mp3": {
+      "sha256": "d04003250ddc0fbdac68e4cbf596decc6e86bfb8062bb43aadf1db2d316bf950",
+      "md5": "f52064f57ff8ea7added595614d1369f",
+      "bytes": 92973,
+      "mtimeMs": 1798424637868,
+      "uploadedAt": "2026-12-28T02:42:48.608Z"
+    },
+    "audio/sources/early_modern_empires/l5_aztec_inca_spanish_conquest_sC.mp3": {
+      "sha256": "b1a579bfc85524d7cd786f2a6dab4d2e9c9a9f2baa96cbce0fb0f3d49dcd5999",
+      "md5": "f54cf1a60095401c973dca92b895c5a5",
+      "bytes": 71085,
+      "mtimeMs": 1798424636711,
+      "uploadedAt": "2026-12-28T02:42:48.617Z"
+    },
+    "audio/sources/early_modern_empires/l4_renaissance_print_science_sC.mp3": {
+      "sha256": "623b8f53a2b07ec707483cbf65aad2ba8d32fa468d50f0ffcb6e2f9981cdc872",
+      "md5": "bd72da316c8de8c81a29be7397747953",
+      "bytes": 88269,
+      "mtimeMs": 1798424630111,
+      "uploadedAt": "2026-12-28T02:42:48.622Z"
+    },
+    "audio/sources/early_modern_empires/l6_early_modern_global_comparison_sA.mp3": {
+      "sha256": "d8f35b4fa44092da2034a0da743646444f2b3f60541df9294d8c4929feb8f359",
+      "md5": "1ce713de0b102754c66c0e95d890c25d",
+      "bytes": 84045,
+      "mtimeMs": 1798424637515,
+      "uploadedAt": "2026-12-28T02:42:48.625Z"
+    },
+    "audio/sources/early_modern_empires/l6_early_modern_global_comparison_sB.mp3": {
+      "sha256": "b19869c2a460aa0eadf10253883ff7f9a7e8649f9793e09e2aed4b9ae0f39d27",
+      "md5": "2320cff74e749f240f80469d9ff8a7c2",
+      "bytes": 101709,
+      "mtimeMs": 1798424641660,
+      "uploadedAt": "2026-12-28T02:42:48.628Z"
+    },
+    "audio/sources/early_modern_empires/l5_aztec_inca_spanish_conquest_sE.mp3": {
+      "sha256": "7f45d17de57cc22def29bd6ecb7343ad51200abbf7c4aad8411e71ff509df4ca",
+      "md5": "44df67741ba025ca548ae4edea9db981",
+      "bytes": 79341,
+      "mtimeMs": 1798424636977,
+      "uploadedAt": "2026-12-28T02:42:48.629Z"
+    },
+    "audio/sources/early_modern_empires/timings.json": {
+      "sha256": "f9b67e79eba5570337f673acb84782566e8cac650c45d5bbab94909015286766",
+      "md5": "ce516444cef924780a68e00c214dd3b9",
+      "bytes": 5526,
+      "mtimeMs": 1798424644462,
+      "uploadedAt": "2026-12-28T02:42:48.657Z"
+    },
+    "audio/sources/early_modern_empires/l6_early_modern_global_comparison_sD.mp3": {
+      "sha256": "bb7585236f2e539b3b1d2be76a986044a11271c95018e31ebb2a3b0858c408ed",
+      "md5": "427c24b163a415b18f94f11f52eb4139",
+      "bytes": 124845,
+      "mtimeMs": 1798424641959,
+      "uploadedAt": "2026-12-28T02:42:48.666Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l01_s2.mp3": {
+      "sha256": "17edf52ffa06658cebdf7e5431ed19c535f32293faedf31d775f1b9be180b654",
+      "md5": "3ae84d3f3683f634636f1c078ea7a103",
+      "bytes": 47085,
+      "mtimeMs": 1798424502487,
+      "uploadedAt": "2026-12-28T02:42:48.694Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l01_s1.mp3": {
+      "sha256": "a0f5170ad55dea04e3c7aa8b57febb8b5b5983fc78fd373271282428ce1be105",
+      "md5": "cb10f05d4382b6afec28303a15baf760",
+      "bytes": 51405,
+      "mtimeMs": 1798424502282,
+      "uploadedAt": "2026-12-28T02:42:48.695Z"
+    },
+    "audio/sources/early_modern_empires/l6_early_modern_global_comparison_sE.mp3": {
+      "sha256": "b972884f58164bb3e508b3bded228e5d73b182230e045ba3e63859a5de148c57",
+      "md5": "775c9483fe8a0dc4f2f0d163e369a48d",
+      "bytes": 105549,
+      "mtimeMs": 1798424638265,
+      "uploadedAt": "2026-12-28T02:42:48.705Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l01_s5.mp3": {
+      "sha256": "5c2e87c6944f79365b1622bf925f9d10e97ab544670467703b588c876a1b325d",
+      "md5": "d5a60aa7e464c4a441c37e811973f331",
+      "bytes": 49485,
+      "mtimeMs": 1798424503034,
+      "uploadedAt": "2026-12-28T02:42:48.706Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l01_s3.mp3": {
+      "sha256": "83f41bfce8def553f027b1a95d36834e0fb2ccd29cd13b157c1a6858094e33a3",
+      "md5": "e1d258db2bc8c50f0a1306c6491ebc14",
+      "bytes": 50157,
+      "mtimeMs": 1798424502670,
+      "uploadedAt": "2026-12-28T02:42:48.710Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l01_s6.mp3": {
+      "sha256": "b5dbd39e437506fb6e031f98d93054880023a6dc8406dc791d898ab063655e73",
+      "md5": "4217d587a4edb1262d2ba519ebfaecb0",
+      "bytes": 53037,
+      "mtimeMs": 1798424503233,
+      "uploadedAt": "2026-12-28T02:42:48.722Z"
+    },
+    "audio/sources/early_modern_empires/l5_aztec_inca_spanish_conquest_sB.mp3": {
+      "sha256": "885f08f5231c79fb3bad6c13720579774689deb1c7c5bec7e9b156cfcfb152f7",
+      "md5": "d1538d7f6fb4b7045b70189e38261f2a",
+      "bytes": 91437,
+      "mtimeMs": 1798424641154,
+      "uploadedAt": "2026-12-28T02:42:48.731Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l02_s1.mp3": {
+      "sha256": "58b792f85fa324bb990057fd1aa4273106b81efef7a827ad1e390b6ad0bfa07c",
+      "md5": "1faa5efcda2d7ea24739d58a38aea961",
+      "bytes": 54189,
+      "mtimeMs": 1798424503604,
+      "uploadedAt": "2026-12-28T02:42:48.731Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l02_s4.mp3": {
+      "sha256": "add73fe96d1d307b5ede7cfde9f3d7f49a361e57a7e2a0c46800cae57f43bd03",
+      "md5": "b60772347dadbcae3f487aba95e7c8d3",
+      "bytes": 49101,
+      "mtimeMs": 1798424504172,
+      "uploadedAt": "2026-12-28T02:42:48.742Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l01_takeaway.mp3": {
+      "sha256": "26e1f921256d74b284adc9be952ae25de8b81bc1821d639e1b34d05d2b9d76ed",
+      "md5": "6097829e492d1b55ea972a74f730e7ef",
+      "bytes": 27501,
+      "mtimeMs": 1798424503380,
+      "uploadedAt": "2026-12-28T02:42:48.747Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l02_s2.mp3": {
+      "sha256": "751ef6df699f6a4a4327b051e77bf1604a3f9f6f4d8e493f4394e75b136481ad",
+      "md5": "30534a829fe83eba475e07654fac6160",
+      "bytes": 52845,
+      "mtimeMs": 1798424503801,
+      "uploadedAt": "2026-12-28T02:42:48.753Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l02_s5.mp3": {
+      "sha256": "f93298d072220634e063306e0f5b551a4bef1c64c2f04f264de97dfd55693401",
+      "md5": "acc37234eeec0264aa1222b921ff2fe7",
+      "bytes": 50157,
+      "mtimeMs": 1798424504373,
+      "uploadedAt": "2026-12-28T02:42:48.756Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l02_s3.mp3": {
+      "sha256": "19cc5fb696911cedfef4bc09c4d3d58e4faeddf17f19135e372391dc2945cf3e",
+      "md5": "2ab1c310c9e6e844afd121f81670e560",
+      "bytes": 49101,
+      "mtimeMs": 1798424503984,
+      "uploadedAt": "2026-12-28T02:42:48.757Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l01_s4.mp3": {
+      "sha256": "f795044ae78b68114f9a36396c162844fff17fab8f92c25ba4c1fa410be4c1e8",
+      "md5": "2dab8a8afe9ac120885c49eaf82f6718",
+      "bytes": 48813,
+      "mtimeMs": 1798424502851,
+      "uploadedAt": "2026-12-28T02:42:48.759Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l02_takeaway.mp3": {
+      "sha256": "f6bfc5290ad8dfcacc3bad0ed8473107fb9d0e25551a5926ad4f9527066ff93a",
+      "md5": "128c02168e8293e0b717c8745fb65bab",
+      "bytes": 27885,
+      "mtimeMs": 1798424504741,
+      "uploadedAt": "2026-12-28T02:42:48.787Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l02_s6.mp3": {
+      "sha256": "2ca15b2db46713777ad870d6e2b0bdc37dfb000eb55588e4807c172c8a2f4a39",
+      "md5": "378cdf4884d6667e6300b17eaf4a6aa7",
+      "bytes": 54189,
+      "mtimeMs": 1798424504582,
+      "uploadedAt": "2026-12-28T02:42:48.818Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l03_s2.mp3": {
+      "sha256": "08f7ef1c9453aa4fb946c34f674d03fffbadd7541309f470291897bf474f1418",
+      "md5": "1330a94b3a81cbca76dbdf965e671ed7",
+      "bytes": 50157,
+      "mtimeMs": 1798424493138,
+      "uploadedAt": "2026-12-28T02:42:48.825Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l03_s1.mp3": {
+      "sha256": "9381c7e0e46d7219985d230fc0952fbb53ef0547073dc8a848aeb829ca6a8fb8",
+      "md5": "44e24998cbe8609ea83980ca2bf95b1f",
+      "bytes": 63885,
+      "mtimeMs": 1798424504942,
+      "uploadedAt": "2026-12-28T02:42:48.848Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l03_s3.mp3": {
+      "sha256": "8dd6425333ea1066e2c2ee1cfddf86e8e4bf7018f122fea0c3adf0ab986f02f1",
+      "md5": "62881dea97db71ae12e93db7a4ff1c6b",
+      "bytes": 52557,
+      "mtimeMs": 1798424493339,
+      "uploadedAt": "2026-12-28T02:42:48.849Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l03_takeaway.mp3": {
+      "sha256": "a8141b916f8298596f0d671632b7d7259b3db5c08c160b97fb2ac13e635a480f",
+      "md5": "c7eb69aae02bcb829f48513437fc5268",
+      "bytes": 24909,
+      "mtimeMs": 1798424494092,
+      "uploadedAt": "2026-12-28T02:42:48.851Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l03_s4.mp3": {
+      "sha256": "5ffbf0cdbe9314670dcbe9ca18a4aeebc50034b50d586730d43e646dc2ea2b03",
+      "md5": "cf8e7e4cc4b780b7a196dfc05c0089fa",
+      "bytes": 44013,
+      "mtimeMs": 1798424493517,
+      "uploadedAt": "2026-12-28T02:42:48.854Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l04_s3.mp3": {
+      "sha256": "e136853e9e3890d2fad9dacd0077b39dcab3b79fa7620f9483b695907cdaefe2",
+      "md5": "26a7a2a8ab4e7b1724f08f8924cf5686",
+      "bytes": 48813,
+      "mtimeMs": 1798424494674,
+      "uploadedAt": "2026-12-28T02:42:48.868Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l04_s2.mp3": {
+      "sha256": "2771e78ded1ddbe9d574305ac722f6aa8fa2bdee3c2c1ff2a01672bfc02863ff",
+      "md5": "557029fe43e3c37b2b64f022b9bffe11",
+      "bytes": 45549,
+      "mtimeMs": 1798424494485,
+      "uploadedAt": "2026-12-28T02:42:48.869Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l04_s1.mp3": {
+      "sha256": "c8cc462f81a7abb6735b57100d6e1b51edd102c6d9b72995030d1e0a7d3cf700",
+      "md5": "70e869e829506437fa2fba97182dcf16",
+      "bytes": 49581,
+      "mtimeMs": 1798424494286,
+      "uploadedAt": "2026-12-28T02:42:48.870Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l03_s6.mp3": {
+      "sha256": "a1897016c342db29cf77620ada144f84bb4b82a99b22cb7caa18a5bbf6558dfa",
+      "md5": "544a8558d08b704ce91084a132b2c50a",
+      "bytes": 65229,
+      "mtimeMs": 1798424493931,
+      "uploadedAt": "2026-12-28T02:42:48.871Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l04_s6.mp3": {
+      "sha256": "2ed05cbf33de93642a765684f2a82a66a1effeb3579442f95ce25f1a00202b83",
+      "md5": "c8b0b2b583a98a62a05b78b81f8352a7",
+      "bytes": 59565,
+      "mtimeMs": 1798424495257,
+      "uploadedAt": "2026-12-28T02:42:48.872Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l04_s4.mp3": {
+      "sha256": "9193c9ad158438a0953c1a970cb8272fad4fc04bc66165d51d792a87e9f1600c",
+      "md5": "03cc5d515f85cacac5732dbc0ed0165b",
+      "bytes": 54861,
+      "mtimeMs": 1798424494874,
+      "uploadedAt": "2026-12-28T02:42:48.876Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l03_s5.mp3": {
+      "sha256": "2831f6ee2d6f39b23e2e1cfd88b12d829c388ebf06b16c23e8e8746f7b1c0d86",
+      "md5": "800155972c0b2df99ea415e8e101e130",
+      "bytes": 53133,
+      "mtimeMs": 1798424493716,
+      "uploadedAt": "2026-12-28T02:42:48.879Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l05_s1.mp3": {
+      "sha256": "c36a7e8bc4c4fd220f2cd4895c22990fa4d7dedcd73c2cf2577673fe0bde9457",
+      "md5": "cce1fd84aa367ef62071b608f18eda36",
+      "bytes": 50637,
+      "mtimeMs": 1798424495619,
+      "uploadedAt": "2026-12-28T02:42:48.889Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l04_takeaway.mp3": {
+      "sha256": "fbc765a48b422eadea41e5b0d22a532598724629258b8eb04adbd4cd216a50be",
+      "md5": "98e2f2f2f1b1bc14c0125449473a706c",
+      "bytes": 25677,
+      "mtimeMs": 1798424495416,
+      "uploadedAt": "2026-12-28T02:42:48.914Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l05_s2.mp3": {
+      "sha256": "38dbccafda092b4c74b649c52a7f050b3de9fd873a87a188554d7af96c609560",
+      "md5": "d618e086d61aa34e96216823f2dd243a",
+      "bytes": 55821,
+      "mtimeMs": 1798424495813,
+      "uploadedAt": "2026-12-28T02:42:48.937Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l05_s6.mp3": {
+      "sha256": "0fba489c548d681f03578bb504da3e21184bf7e8d036dbf039f2baf5f45fd06b",
+      "md5": "57571c81c61ca6fe8accca2aec25282a",
+      "bytes": 69933,
+      "mtimeMs": 1798424496673,
+      "uploadedAt": "2026-12-28T02:42:48.959Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l05_s5.mp3": {
+      "sha256": "7ad26797530a87dbc42e99bd634dcec177e9ab5fb1d19a7e691a6817280d9a21",
+      "md5": "0a1b5ef9de624ba8938c40fb621cf4a3",
+      "bytes": 48429,
+      "mtimeMs": 1798424496467,
+      "uploadedAt": "2026-12-28T02:42:48.963Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l05_takeaway.mp3": {
+      "sha256": "498b5b89b43bfca9b2587e9e0be9604a118b7b9e0814db89896199c32eb83583",
+      "md5": "4550a121be9e3ce5cf37d2e07b01c930",
+      "bytes": 27309,
+      "mtimeMs": 1798424496848,
+      "uploadedAt": "2026-12-28T02:42:48.964Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l05_s4.mp3": {
+      "sha256": "5e50959fdfa1a008ce5be50d8432cf80d32739454643bdfa5400c55c3b3424ee",
+      "md5": "ee449332f5736a4a767af5ec1604defb",
+      "bytes": 49101,
+      "mtimeMs": 1798424496271,
+      "uploadedAt": "2026-12-28T02:42:48.970Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l06_s1.mp3": {
+      "sha256": "2985c9f4730b17b41089856fb7553215f99e49b0f73d1e3a3720761693e7fa93",
+      "md5": "68797b887ccee1753c036baf52d0c0b9",
+      "bytes": 51405,
+      "mtimeMs": 1798424497042,
+      "uploadedAt": "2026-12-28T02:42:48.975Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l06_takeaway.mp3": {
+      "sha256": "e37080e1801529214cc28c4891594d0fddafe879c6a078816a16e1efc96508eb",
+      "md5": "7e0075f8886cd9c1bb281d5022f1093a",
+      "bytes": 31053,
+      "mtimeMs": 1798424498250,
+      "uploadedAt": "2026-12-28T02:42:48.979Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l04_s5.mp3": {
+      "sha256": "146b318cd666cc8bb7fd69893c5d329a12a821ffc9557510fa74d5e1ee9d5c35",
+      "md5": "479205edbb12e306dc815df6885b195f",
+      "bytes": 51789,
+      "mtimeMs": 1798424495055,
+      "uploadedAt": "2026-12-28T02:42:48.981Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l05_s3.mp3": {
+      "sha256": "41efccd9ed7e1d9732d5fe0c0dfbbaf160e6b99675bc95dc1436600fb3ceb194",
+      "md5": "d3c7ab5cb5aed0f90c1ce55fc5ca177e",
+      "bytes": 53805,
+      "mtimeMs": 1798424496061,
+      "uploadedAt": "2026-12-28T02:42:48.987Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l06_s3.mp3": {
+      "sha256": "26742a254c7526080d06d7f9d760cf80b0d0bab3ebdc3fd36c4cccf9bd5c732d",
+      "md5": "aa68cbda55c4e55ead7bff91ca60b7d9",
+      "bytes": 45741,
+      "mtimeMs": 1798424497413,
+      "uploadedAt": "2026-12-28T02:42:49.001Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l06_s4.mp3": {
+      "sha256": "42cdac42dfe4a0feb8b103aee498c270da304202ced206f5b1e4258c452d31b0",
+      "md5": "db7cedf9fdad0bdf5c2889ca0faa2a14",
+      "bytes": 52845,
+      "mtimeMs": 1798424497596,
+      "uploadedAt": "2026-12-28T02:42:49.002Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l06_s6.mp3": {
+      "sha256": "d255f3671d26afffb26da75277e91f373baf394b95c0e2e7e30ec31f28b33e70",
+      "md5": "e4e240a9d3ab0fb2786616a5d618bb51",
+      "bytes": 66861,
+      "mtimeMs": 1798424498073,
+      "uploadedAt": "2026-12-28T02:42:49.024Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l06_s2.mp3": {
+      "sha256": "bc7e3c5e44fc4b70b9f21f9192acea6c543bab7f2bc861a90e4e3e5411fd22ee",
+      "md5": "d9cdaebd6951a3f474169b0b2790a77b",
+      "bytes": 45069,
+      "mtimeMs": 1798424497229,
+      "uploadedAt": "2026-12-28T02:42:49.035Z"
+    },
+    "audio/visual_sheets/early_modern_empires/l06_s5.mp3": {
+      "sha256": "46b6c6a1633aa4569e14f222dd7d5cae59178b2765b9dc2a7e8a301ce5659af3",
+      "md5": "31f294600df62317d99d0d3796f8af11",
+      "bytes": 53229,
+      "mtimeMs": 1798424497832,
+      "uploadedAt": "2026-12-28T02:42:49.039Z"
     }
   }
 }

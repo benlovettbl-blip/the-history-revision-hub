@@ -304,15 +304,21 @@ const maps = [];
 // =========================================================================
 {
   const W = 680, H = 265;
-  const proj = d3Geo.geoMercator().fitExtent([[14, 10], [W - 14, H - 10]], geoBox(64, 13, 95, 36.2));
+  const proj = d3Geo.geoMercator()
+    .fitExtent([[12, 8], [W - 12, H - 8]], geoBox(56, 4.5, 104, 37.5))
+    .clipExtent([[-2, -2], [W + 2, H + 2]]);
   const pathGen = d3Geo.geoPath(proj);
-  const keepNames = new Set(['India', 'Pakistan', 'Bangladesh', 'Afghanistan', 'Nepal', 'Bhutan', 'Sri Lanka', 'Myanmar', 'China', 'Iran', 'Tajikistan', 'Oman']);
   const paths = worldFC.features
-    .filter((f) => keepNames.has((f.properties && f.properties.name) || ''))
-    .map((f) => `<path d="${cleanPath(pathGen(f))}" fill="#ffffff" stroke="#000000" stroke-width="1.05" stroke-linejoin="round"/>`)
+    .filter((f) => ((f.properties && f.properties.name) || '') !== 'Antarctica')
+    .map((f) => {
+      const d = cleanPath(pathGen(f));
+      if (!d) return '';
+      return `<path d="${d}" fill="none" stroke="#000000" stroke-width="0.95" stroke-linejoin="round"/>`;
+    })
+    .filter(Boolean)
     .join('\n  ');
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" preserveAspectRatio="xMidYMid slice">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" preserveAspectRatio="xMidYMid meet">
   <rect x="0" y="0" width="${W}" height="${H}" fill="#ffffff"/>
   ${paths}
 </svg>`;

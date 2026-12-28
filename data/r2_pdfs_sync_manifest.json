@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-28T01:13:26.574Z",
+  "updatedAt": "2026-12-28T02:42:53.764Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -6976,11 +6976,11 @@
       "uploadedAt": "2026-12-26T16:50:54.260Z"
     },
     "pdfs/master_provenance_copyright_register.pdf": {
-      "sha256": "77bb99d96d9db816bceff90ab87f9d6401e9b49eb5a8e24ad0a3b276f07c4867",
-      "md5": "8e3d9d2e44b8f8ff558fe0c2d9130481",
-      "bytes": 33466677,
-      "mtimeMs": 1798131497761,
-      "uploadedAt": "2026-12-24T16:59:28.932Z"
+      "sha256": "8b3535f5763c3b294a4c3bc2d877f6c7199516bd12793c5f5b07f0f6249881cf",
+      "md5": "aa92c89c451f322e266ae790bc4a2148",
+      "bytes": 34337685,
+      "mtimeMs": 1798424739116,
+      "uploadedAt": "2026-12-28T02:42:53.764Z"
     },
     "pdfs/medieval_england/medieval_england_lesson_03_workbook.pdf": {
       "sha256": "4ef50d68377eafa94299eedbdf4d56ceaa5f39640e204241e4d8db76e43207ac",
@@ -18398,6 +18398,104 @@
       "bytes": 20674280,
       "mtimeMs": 1798411684193,
       "uploadedAt": "2026-12-28T01:13:26.574Z"
+    },
+    "pdfs/early_modern_empires_retrieval_answer_key.pdf": {
+      "sha256": "8d3b5ca21389ad7113f7e59967456311c514d0f39ebd28b261bf4b6a3956254a",
+      "md5": "3f2d20c5205a7f84970887f880b8ee5e",
+      "bytes": 362964,
+      "mtimeMs": 1798425584030,
+      "uploadedAt": "2026-12-28T02:42:50.249Z"
+    },
+    "pdfs/early_modern_empires/early_modern_empires_lesson_02_workbook.pdf": {
+      "sha256": "d890ceccc3cf87ca576fd98f37434f334712d6ca5bf335c843eac2f63abb98b9",
+      "md5": "647f2525af90275a2517770dc938add8",
+      "bytes": 589503,
+      "mtimeMs": 1798425696655,
+      "uploadedAt": "2026-12-28T02:42:50.255Z"
+    },
+    "pdfs/early_modern_empires_retrieval_companion.pdf": {
+      "sha256": "6a02b876587a72c466a995423f787e83440c10a739898221860acc6c1f6295b4",
+      "md5": "afc7e4914dc2a63dc08537b3afbcbe54",
+      "bytes": 1270758,
+      "mtimeMs": 1798425582797,
+      "uploadedAt": "2026-12-28T02:42:50.308Z"
+    },
+    "pdfs/early_modern_empires/early_modern_empires_lesson_01_workbook.pdf": {
+      "sha256": "61101b43020fa62493029efdcb54eb3bcb0d3ef44b3e152eb91de5ba3b2ee5c3",
+      "md5": "feae8dfaaa1dec16318a93b143a7a985",
+      "bytes": 614135,
+      "mtimeMs": 1798425696066,
+      "uploadedAt": "2026-12-28T02:42:50.329Z"
+    },
+    "pdfs/early_modern_empires_pupil_workbook_markscheme.pdf": {
+      "sha256": "8d0f12de0528479f9a27ed19c99b2368ce3caf01a2e8580dc8f014b2bc0e683c",
+      "md5": "78fb64bf8320a9394e81248b1064e8b5",
+      "bytes": 1094778,
+      "mtimeMs": 1798425700414,
+      "uploadedAt": "2026-12-28T02:42:50.339Z"
+    },
+    "pdfs/early_modern_empires/early_modern_empires_lesson_04_workbook.pdf": {
+      "sha256": "cd13f89de0521f0266bafa9e776b26a30478a01ed5653854adea398e6610112e",
+      "md5": "01a853c701247f7ab049327dc76f3ffe",
+      "bytes": 488870,
+      "mtimeMs": 1798425697287,
+      "uploadedAt": "2026-12-28T02:42:50.394Z"
+    },
+    "pdfs/early_modern_empires/early_modern_empires_lesson_03_workbook.pdf": {
+      "sha256": "2137c23157ca6753eefd6eb3584ef6fd9f5e57aeb105c9b5b5d569e679071765",
+      "md5": "8675523bb543a9d3cca4daf9aa37ce09",
+      "bytes": 591172,
+      "mtimeMs": 1798425696995,
+      "uploadedAt": "2026-12-28T02:42:50.451Z"
+    },
+    "pdfs/early_modern_empires_literary_companion.pdf": {
+      "sha256": "ce46893f9ab63b0c630f1f21afab37c19e8ed248ab97c254d31b0571b787edb1",
+      "md5": "84113ea65949701836aef84f110a567a",
+      "bytes": 2161670,
+      "mtimeMs": 1798424603556,
+      "uploadedAt": "2026-12-28T02:42:50.588Z"
+    },
+    "pdfs/early_modern_empires/early_modern_empires_lesson_06_workbook.pdf": {
+      "sha256": "dbcd2068f4c3c9ac5544eb66194047cd1ac0f1e2f0e2b5c2f3c8a52f37cdd280",
+      "md5": "9929fb9d9fd9a58dd5a200f5e17aa84d",
+      "bytes": 559365,
+      "mtimeMs": 1798425697919,
+      "uploadedAt": "2026-12-28T02:42:50.589Z"
+    },
+    "pdfs/early_modern_empires/early_modern_empires_lesson_05_workbook.pdf": {
+      "sha256": "bd18a09b799e51ee08ea2a536bf47c2f9bfd7f746929c2a784d813349f262d80",
+      "md5": "8b78fa8e38a28c7566529b85bfaf1d62",
+      "bytes": 942294,
+      "mtimeMs": 1798425697599,
+      "uploadedAt": "2026-12-28T02:42:50.589Z"
+    },
+    "pdfs/early_modern_empires_textbook.pdf": {
+      "sha256": "4dd4a4e4c49f2379503d575e95aab7b97f572e70a0ac33653b887258ef4bd972",
+      "md5": "ba33f92fa8fd003c8c6f9c442d559655",
+      "bytes": 2987208,
+      "mtimeMs": 1798425711069,
+      "uploadedAt": "2026-12-28T02:42:50.590Z"
+    },
+    "pdfs/early_modern_empires_pupil_workbook.pdf": {
+      "sha256": "a7b9f05cf3e62950bb2f5d9c9a55a4ade79ce62ceca6b9243b0ead8a656650ce",
+      "md5": "20654d37cd4839f4bb59cff786c818f5",
+      "bytes": 3405762,
+      "mtimeMs": 1798425694421,
+      "uploadedAt": "2026-12-28T02:42:50.590Z"
+    },
+    "pdfs/early_modern_empires/early_modern_empires_source_bibliography.pdf": {
+      "sha256": "2e3f8d938d1c7dd5d528a519ce4a314359dd4ae3be5f703d1266a47fa1e1e7f3",
+      "md5": "13e0363bbfa1b5459c58f841afff329d",
+      "bytes": 550292,
+      "mtimeMs": 1798424740470,
+      "uploadedAt": "2026-12-28T02:42:50.591Z"
+    },
+    "pdfs/early_modern_empires/early_modern_empires_pupil_workbook.pdf": {
+      "sha256": "a7b9f05cf3e62950bb2f5d9c9a55a4ade79ce62ceca6b9243b0ead8a656650ce",
+      "md5": "20654d37cd4839f4bb59cff786c818f5",
+      "bytes": 3405762,
+      "mtimeMs": 1798425694421,
+      "uploadedAt": "2026-12-28T02:42:50.750Z"
     }
   }
 }

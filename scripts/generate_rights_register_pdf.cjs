@@ -2464,6 +2464,7 @@ async function renderRegister() {
     'pre_1066_britain',
     'medieval_lives_and_wars',
     'stuarts_civil_war',
+    'early_modern_empires',
     'ks3_local_history_detective',
     'age_of_revolutions',
     'us_civil_rights',

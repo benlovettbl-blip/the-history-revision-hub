@@ -476,6 +476,7 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   medieval_world_connected: 'female_historian',
   ks3_migration_britain: 'male_historian',
   stuarts_civil_war: 'female_historian',
+  early_modern_empires: 'male_historian',
   ks3_local_history_detective: 'male_historian',
   age_of_revolutions: 'female_historian',
   us_civil_rights: 'male_historian',

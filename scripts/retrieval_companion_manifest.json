@@ -546,6 +546,27 @@
       "minQuestionPt": 9.2,
       "minAnswerPt": 8.9
     },
+    "early_modern_empires": {
+      "unit": "early_modern_empires",
+      "variant": "main",
+      "stage": "ks3",
+      "title": "Gunpowder & Oceanic Empires",
+      "pdf": "pdfs/early_modern_empires_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/early_modern_empires_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/early_modern_empires/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/early_modern_empires/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
+      "lessons": 6,
+      "questions": 70,
+      "throwbacks": 10,
+      "schemaQuestions": 17,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10,
+      "minAnswerPt": 9.8
+    },
     "edexcel_medicine": {
       "unit": "edexcel_medicine",
       "variant": "main",
@@ -1751,5 +1772,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-27T19:23:59.593Z"
+  "generatedAt": "2026-12-28T02:39:44.261Z"
 }

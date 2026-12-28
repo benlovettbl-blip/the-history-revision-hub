@@ -1,0 +1,186 @@
+{
+  "unitId": "early_modern_empires",
+  "voiceKey": "male_historian",
+  "blocks": {
+    "l4_renaissance_print_science_b1": {
+      "hash": "aea8d4c58637263b",
+      "bytes": 174861,
+      "words": 90,
+      "updatedAt": "2026-12-28T02:29:08.855Z"
+    },
+    "l4_renaissance_print_science_b2": {
+      "hash": "28f2009093f754ae",
+      "bytes": 160749,
+      "words": 84,
+      "updatedAt": "2026-12-28T02:29:09.242Z"
+    },
+    "l4_renaissance_print_science_b3": {
+      "hash": "1c7494bda949419d",
+      "bytes": 158253,
+      "words": 82,
+      "updatedAt": "2026-12-28T02:29:09.608Z"
+    },
+    "l4_renaissance_print_science_b4": {
+      "hash": "b74cd1947fe64f93",
+      "bytes": 162861,
+      "words": 90,
+      "updatedAt": "2026-12-28T02:29:09.938Z"
+    },
+    "l4_renaissance_print_science_b5": {
+      "hash": "1df2671ef6b10161",
+      "bytes": 199341,
+      "words": 93,
+      "updatedAt": "2026-12-28T02:29:10.316Z"
+    },
+    "l5_aztec_inca_spanish_conquest_b1": {
+      "hash": "6aaf483e0b589542",
+      "bytes": 183117,
+      "words": 94,
+      "updatedAt": "2026-12-28T02:29:10.671Z"
+    },
+    "l5_aztec_inca_spanish_conquest_b2": {
+      "hash": "356b9e8c9768edeb",
+      "bytes": 178701,
+      "words": 90,
+      "updatedAt": "2026-12-28T02:29:11.027Z"
+    },
+    "l5_aztec_inca_spanish_conquest_b3": {
+      "hash": "9b2978a43b33eb2a",
+      "bytes": 189549,
+      "words": 95,
+      "updatedAt": "2026-12-28T02:29:11.396Z"
+    },
+    "l5_aztec_inca_spanish_conquest_b4": {
+      "hash": "37a350946cb88a10",
+      "bytes": 173037,
+      "words": 92,
+      "updatedAt": "2026-12-28T02:29:11.732Z"
+    },
+    "l5_aztec_inca_spanish_conquest_b5": {
+      "hash": "c802fe8dc88c894f",
+      "bytes": 198381,
+      "words": 95,
+      "updatedAt": "2026-12-28T02:29:12.114Z"
+    },
+    "l6_early_modern_global_comparison_b1": {
+      "hash": "b67269aa5ff1df8c",
+      "bytes": 169773,
+      "words": 92,
+      "updatedAt": "2026-12-28T02:29:12.445Z"
+    },
+    "l6_early_modern_global_comparison_b2": {
+      "hash": "690dec0e7249474d",
+      "bytes": 177357,
+      "words": 100,
+      "updatedAt": "2026-12-28T02:29:12.778Z"
+    },
+    "l6_early_modern_global_comparison_b3": {
+      "hash": "7583f1e943b73ec7",
+      "bytes": 173997,
+      "words": 84,
+      "updatedAt": "2026-12-28T02:29:13.137Z"
+    },
+    "l6_early_modern_global_comparison_b4": {
+      "hash": "e0af8062faf5b9a9",
+      "bytes": 182157,
+      "words": 92,
+      "updatedAt": "2026-12-28T02:29:13.493Z"
+    },
+    "l6_early_modern_global_comparison_b5": {
+      "hash": "c5c463e289190296",
+      "bytes": 182637,
+      "words": 95,
+      "updatedAt": "2026-12-28T02:29:13.844Z"
+    },
+    "l1_ottoman_empire_suleiman_b1": {
+      "hash": "be7818e1ff1310f3",
+      "bytes": 169293,
+      "words": 94,
+      "updatedAt": "2026-12-28T02:29:19.100Z"
+    },
+    "l1_ottoman_empire_suleiman_b2": {
+      "hash": "6b6ae5ccb49576a8",
+      "bytes": 177837,
+      "words": 95,
+      "updatedAt": "2026-12-28T02:29:19.443Z"
+    },
+    "l1_ottoman_empire_suleiman_b3": {
+      "hash": "9ddce46c0240cf2e",
+      "bytes": 190797,
+      "words": 89,
+      "updatedAt": "2026-12-28T02:29:19.801Z"
+    },
+    "l1_ottoman_empire_suleiman_b4": {
+      "hash": "f13a9e7ccd0e0e77",
+      "bytes": 168717,
+      "words": 98,
+      "updatedAt": "2026-12-28T02:29:20.144Z"
+    },
+    "l1_ottoman_empire_suleiman_b5": {
+      "hash": "8eff9bd74ecd9bba",
+      "bytes": 183405,
+      "words": 94,
+      "updatedAt": "2026-12-28T02:29:20.494Z"
+    },
+    "l2_mughal_india_akbar_nur_jahan_b1": {
+      "hash": "7d852b27b728182d",
+      "bytes": 165933,
+      "words": 88,
+      "updatedAt": "2026-12-28T02:29:20.838Z"
+    },
+    "l2_mughal_india_akbar_nur_jahan_b2": {
+      "hash": "7bb76293cd2eeeb1",
+      "bytes": 198189,
+      "words": 97,
+      "updatedAt": "2026-12-28T02:29:21.234Z"
+    },
+    "l2_mughal_india_akbar_nur_jahan_b3": {
+      "hash": "b97fe8615fb81049",
+      "bytes": 168621,
+      "words": 91,
+      "updatedAt": "2026-12-28T02:29:21.566Z"
+    },
+    "l2_mughal_india_akbar_nur_jahan_b4": {
+      "hash": "365063ebb52f11de",
+      "bytes": 179085,
+      "words": 99,
+      "updatedAt": "2026-12-28T02:29:21.906Z"
+    },
+    "l2_mughal_india_akbar_nur_jahan_b5": {
+      "hash": "25a759f4c3efd1de",
+      "bytes": 199245,
+      "words": 99,
+      "updatedAt": "2026-12-28T02:29:22.300Z"
+    },
+    "l3_ming_qing_china_silver_b1": {
+      "hash": "b99e293c35f6dbb3",
+      "bytes": 188397,
+      "words": 101,
+      "updatedAt": "2026-12-28T02:29:22.653Z"
+    },
+    "l3_ming_qing_china_silver_b2": {
+      "hash": "2de916b76a2998b6",
+      "bytes": 164781,
+      "words": 81,
+      "updatedAt": "2026-12-28T02:29:22.977Z"
+    },
+    "l3_ming_qing_china_silver_b3": {
+      "hash": "43e88d5beba8d49b",
+      "bytes": 153837,
+      "words": 91,
+      "updatedAt": "2026-12-28T02:29:23.309Z"
+    },
+    "l3_ming_qing_china_silver_b4": {
+      "hash": "4a359cb225d6c716",
+      "bytes": 169869,
+      "words": 80,
+      "updatedAt": "2026-12-28T02:29:23.640Z"
+    },
+    "l3_ming_qing_china_silver_b5": {
+      "hash": "76c4f5a9169f042a",
+      "bytes": 193581,
+      "words": 99,
+      "updatedAt": "2026-12-28T02:29:24.000Z"
+    }
+  }
+}

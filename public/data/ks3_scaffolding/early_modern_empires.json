@@ -59,8 +59,8 @@
           {
             "id": "panipat",
             "num": 1,
-            "x": 315.8,
-            "y": 87.1,
+            "x": 319.0,
+            "y": 75.3,
             "label": "Panipat (1526)",
             "group": "primary",
             "stageRef": "[2.1]",
@@ -72,8 +72,8 @@
           {
             "id": "fatehpur_sikri",
             "num": 2,
-            "x": 322.5,
-            "y": 111.9,
+            "x": 323.8,
+            "y": 93.4,
             "label": "Fatehpur Sikri",
             "group": "secondary",
             "stageRef": "[2.2]",
@@ -85,8 +85,8 @@
           {
             "id": "agra",
             "num": 3,
-            "x": 325.8,
-            "y": 111,
+            "x": 326.2,
+            "y": 92.7,
             "label": "Agra Capital",
             "group": "primary",
             "stageRef": "[2.4–2.5]",
@@ -98,8 +98,8 @@
           {
             "id": "surat",
             "num": 4,
-            "x": 276.6,
-            "y": 173.7,
+            "x": 290.4,
+            "y": 138.3,
             "label": "Surat Port",
             "group": "secondary",
             "stageRef": "[2.3]",
@@ -111,8 +111,8 @@
           {
             "id": "dhaka",
             "num": 5,
-            "x": 443.7,
-            "y": 146.5,
+            "x": 412.0,
+            "y": 118.5,
             "label": "Dhaka (Bengal)",
             "group": "primary",
             "stageRef": "[2.3]",
@@ -223,39 +223,39 @@
       "hotspots": [
         {
           "num": 1,
-          "xPct": 83,
-          "yPct": 45,
-          "label": "Malintzin pointing",
-          "stageRef": "[5.2]",
-          "hint": "Look at the tall woman standing beside Cortés and pointing actively.",
-          "check": "Malintzin stands upright at the visual heart of negotiations, proving her Maya and Nahuatl diplomacy shaped every alliance."
-        },
-        {
-          "num": 2,
-          "xPct": 68,
-          "yPct": 48,
-          "label": "Cortés seated",
-          "stageRef": "[5.2]",
-          "hint": "Compare Cortés’s size and posture with the Indigenous leaders facing him.",
-          "check": "Cortés sits opposite equal negotiating lords rather than towering alone as a sole conqueror."
-        },
-        {
-          "num": 3,
           "xPct": 44,
           "yPct": 44,
-          "label": "Tlaxcalan lords",
+          "label": "Feathered Nobles (Left)",
           "stageRef": "[5.2]",
           "hint": "Notice the feathered crests and white cloaks of the Indigenous leaders on the left.",
           "check": "Proud Tlaxcalan nobles choose a strategic alliance against Aztec tribute—showing tens of thousands of Indigenous warriors made conquest possible."
         },
         {
-          "num": 4,
+          "num": 2,
           "xPct": 48,
           "yPct": 84,
-          "label": "Diplomatic gifts",
+          "label": "Bottom Edge Supplies",
           "stageRef": "[5.2, 5.4]",
           "hint": "Look along the bottom edge at the trussed deer, birds, and food piles.",
           "check": "Generous diplomatic supplies show Tlaxcala hosting and sustaining Cortés’s expedition, painted later to secure Spanish royal tax rights."
+        },
+        {
+          "num": 3,
+          "xPct": 83,
+          "yPct": 45,
+          "label": "Standing Woman (Right)",
+          "stageRef": "[5.2]",
+          "hint": "Look at the tall woman standing beside Cortés and pointing actively.",
+          "check": "Malintzin stands upright at the visual heart of negotiations, proving her Maya and Nahuatl diplomacy shaped every alliance."
+        },
+        {
+          "num": 4,
+          "xPct": 68,
+          "yPct": 48,
+          "label": "Seated Leader",
+          "stageRef": "[5.2]",
+          "hint": "Compare Cortés’s size and posture with the Indigenous leaders facing him.",
+          "check": "Cortés sits opposite equal negotiating lords rather than towering alone as a sole conqueror."
         }
       ],
       "prompts": [

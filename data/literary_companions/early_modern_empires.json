@@ -93,7 +93,7 @@
       "answer": "She shared family and plague news while warning Suleiman about ambitious court rivals."
     },
     "studio_audio": "/audio/reading/early_modern_empires/r0.mp3",
-    "studio_voice_label": "Studio Female Historian · Palace Letter",
+    "studio_voice_label": "Studio Female Historian · Archival Reading",
     "audio_file": "/audio/reading/early_modern_empires/r0.mp3"
   },
   {
@@ -190,7 +190,7 @@
       "answer": "She killed four tigers with six steady shots from a swaying elephant howdah without missing once."
     },
     "studio_audio": "/audio/reading/early_modern_empires/r1.mp3",
-    "studio_voice_label": "Studio Male Historian · True Story",
+    "studio_voice_label": "Studio Male Historian · Storied History",
     "audio_file": "/audio/reading/early_modern_empires/r1.mp3"
   },
   {
@@ -287,7 +287,7 @@
       "answer": "Ministers linked it to the lucky mythical qilin, showcasing China’s peaceful reach to East Africa."
     },
     "studio_audio": "/audio/reading/early_modern_empires/r2.mp3",
-    "studio_voice_label": "Studio Female Historian · True Story",
+    "studio_voice_label": "Studio Female Historian · Storied History",
     "audio_file": "/audio/reading/early_modern_empires/r2.mp3"
   },
   {
@@ -384,7 +384,7 @@
       "answer": "He tracked four tiny moons moving nightly in orbit around the planet Jupiter."
     },
     "studio_audio": "/audio/reading/early_modern_empires/r3.mp3",
-    "studio_voice_label": "Studio Male Historian · Scientific Journal",
+    "studio_voice_label": "Studio Male Historian · Archival Reading",
     "audio_file": "/audio/reading/early_modern_empires/r3.mp3"
   },
   {
@@ -481,7 +481,7 @@
       "answer": "To prove Inca administrative skill with khipu cords and expose colonial mita abuses visually."
     },
     "studio_audio": "/audio/reading/early_modern_empires/r4.mp3",
-    "studio_voice_label": "Studio Female Historian · True Story",
+    "studio_voice_label": "Studio Female Historian · Storied History",
     "audio_file": "/audio/reading/early_modern_empires/r4.mp3"
   },
   {
@@ -578,7 +578,7 @@
       "answer": "Even Atlantic voyagers measured luxury against rich Asian and Ottoman trade centres in a connected globe."
     },
     "studio_audio": "/audio/reading/early_modern_empires/r5.mp3",
-    "studio_voice_label": "Studio Male Historian · Classic Verse",
+    "studio_voice_label": "Studio Male Historian · Classic Literature",
     "audio_file": "/audio/reading/early_modern_empires/r5.mp3"
   }
 ]
