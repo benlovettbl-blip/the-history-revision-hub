@@ -15,7 +15,7 @@
  *          - Enq 2 (p. 5):  Consequence Shockwave Audit (1928–1939) + Two-Column Comparison + Verdict
  *          - Enq 3 (p. 7):  Living Graph (China’s National Unity 1911–1949) + Step 2 Written Questions + May 4th QR
  *          - Enq 4 (p. 9):  100% Blank Mono d3-geo China Outline Map + 3-Pillar Significance Matrix
- *          - Enq 5 (p. 11): Centrepiece Source Halo (1966 Mao Sunlight Poster, borderless) + QR + Open Lines
+ *          - Enq 5 (p. 11): Centrepiece Source Halo (1966 Mao Sunshine Poster, borderless) + QR + Open Lines
  *          - Enq 6 (p. 13): Historians' Extract Audit (Traditional View vs Modern View on Russia & China)
  *  - Page 14: Unexpected Museum Finale (6 unseen commercial-cleared relics + spoiler-free Find #6 clues)
  *  - Page 15: Single Open Unlabelled Response & Notes Page (30 × 8.5mm lines)

@@ -81,10 +81,10 @@ export const RUSSIA_CHINA_REVOLUTIONS_STANDOFFS = {
     subtitle: 'The Cultural Revolution: Red Guards, Propaganda & Youth (1966–1976)',
     roleA: {
       name: 'What Official Sources Reveal Case',
-      title: '1966 Mao Sunlight Poster & Zhiqing Honour Certificates',
+      title: '1966 Mao Sunshine Poster & Zhiqing Honour Certificates',
       objective: 'Explain how historians still value official posters and Hangzhou honour certificates as vital evidence of Mao’s personality cult and how the state framed youth duty.',
       starter: '&ldquo;Historians never throw away propaganda posters or honour certificates because they expose the exact ideals and pressure the state aimed at youth by...&rdquo;',
-      keyTerms: ['Mao Sunlight Poster', 'Personality Cult', 'Hangzhou Certificate', 'Little Red Book'],
+      keyTerms: ['Mao Sunshine Poster', 'Personality Cult', 'Hangzhou Certificate', 'Little Red Book'],
     },
     roleB: {
       name: 'What Eyewitness & Street Evidence Exposes Case',

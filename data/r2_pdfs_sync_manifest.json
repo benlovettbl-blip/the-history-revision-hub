@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-28T12:49:11.586Z",
+  "updatedAt": "2026-12-28T13:17:08.697Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -11897,39 +11897,39 @@
       "uploadedAt": "2026-12-28T03:09:11.849Z"
     },
     "pdfs/whole_school_curriculum_overview.pdf": {
-      "sha256": "059cc11e0e29af6a029d14e9ca1aa108c0b070e300c366556b6b820c556f9484",
-      "md5": "bc43b82961f10024c90a55065ba411f0",
+      "sha256": "963b6259e714113fc80cf9fd0f9d4ce6bb398e29068dcd70c4664c5ad0458591",
+      "md5": "a66723ba7cb1ea6b763bdc76cb6b539f",
       "bytes": 339448,
-      "mtimeMs": 1798459516457,
-      "uploadedAt": "2026-12-28T12:05:41.967Z"
+      "mtimeMs": 1798463778003,
+      "uploadedAt": "2026-12-28T13:17:08.338Z"
     },
     "pdfs/year_10_sow.pdf": {
-      "sha256": "b34f72b06da3c09609e7b78f8e9ff0baa79a4cf23f5746abea249227ea182edf",
-      "md5": "27bfcc96423e3d39c919fdf780957845",
+      "sha256": "1e751845c70cd2daec6c4cb18cd3315fd1e1e7a3f11737ea280a128e2f7cabb0",
+      "md5": "a547b8b86cf4551cbfe54d5de8582046",
       "bytes": 1470019,
-      "mtimeMs": 1798459524958,
-      "uploadedAt": "2026-12-28T12:05:42.155Z"
+      "mtimeMs": 1798463786592,
+      "uploadedAt": "2026-12-28T13:17:08.441Z"
     },
     "pdfs/year_11_sow.pdf": {
-      "sha256": "7e745736ea19b7b399cc520b259997e38d56aaf919cd3f7bb3579b56bea24b26",
-      "md5": "9d18c6e6aa3a1f39a6b4560e8cb141f4",
+      "sha256": "fd804fb483427c70d50cd1c3fc8a0065818546a54f95ef1ad2d318c5e02595d5",
+      "md5": "2f000022f64ab0b698de0995208fdb31",
       "bytes": 1682300,
-      "mtimeMs": 1798459527094,
-      "uploadedAt": "2026-12-28T12:05:42.051Z"
+      "mtimeMs": 1798463788737,
+      "uploadedAt": "2026-12-28T13:17:08.513Z"
     },
     "pdfs/year_7_sow.pdf": {
-      "sha256": "8c02963281438d0bb718782ea70909f2d223cd18c034c5c1878e4363a0847171",
-      "md5": "d0b7b959d36d657a70a9b635935343db",
+      "sha256": "a967e43171a708db98edc351ea2130876d7abda21002e170a3813e34f8ff7f09",
+      "md5": "1afbe558cb0bf9ee41dce1f8f1afa0ec",
       "bytes": 1120007,
-      "mtimeMs": 1798459518463,
-      "uploadedAt": "2026-12-28T12:05:41.961Z"
+      "mtimeMs": 1798463780024,
+      "uploadedAt": "2026-12-28T13:17:08.472Z"
     },
     "pdfs/year_8_sow.pdf": {
-      "sha256": "11695d82903acbed28f31739b01b365272218e9b3bf6bec0da12ffe2c6954916",
-      "md5": "9bd4b2f05967fae7271965c0646ce673",
+      "sha256": "c54e68f84b5d426103a415316066e4ae2d09df3f993fac00dc6c1feaebfd450d",
+      "md5": "77dcd854a477ea531bcc8d8a388790e7",
       "bytes": 1318573,
-      "mtimeMs": 1798459520345,
-      "uploadedAt": "2026-12-28T12:05:42.138Z"
+      "mtimeMs": 1798463782017,
+      "uploadedAt": "2026-12-28T13:17:08.587Z"
     },
     "pdfs/year11_usa_overdue_booster.pdf": {
       "sha256": "ce69e5c59be33e680023d738c2e710d9477908fb33f59f626a6ddeed7b5ba5ee",
@@ -11946,11 +11946,11 @@
       "uploadedAt": "2026-12-09T23:56:01.411Z"
     },
     "pdfs/year_9_sow.pdf": {
-      "sha256": "52d2adcc09186ce106254b65fb9099438181530ef38925733826651933462ca6",
-      "md5": "a8b6d396c77a0eecfe0ec5b1bf26e5d1",
+      "sha256": "465bfcb1e47e784a13706514ec3dca611fbbf0bc2f5292a56c2862c9b15a079e",
+      "md5": "f59778f2ee0530c3f3a45fd7a2b1d815",
       "bytes": 1505766,
-      "mtimeMs": 1798459522805,
-      "uploadedAt": "2026-12-28T12:05:41.996Z"
+      "mtimeMs": 1798463784460,
+      "uploadedAt": "2026-12-28T13:17:08.561Z"
     },
     "pdfs/mocks/maos_china/maos_china_mock_kt3.pdf": {
       "sha256": "9cf075ab82883b89317fd301be7ffeedb84e8558515ba1f8ee4d71eb3e73dc5b",
@@ -18540,60 +18540,60 @@
       "uploadedAt": "2026-12-28T12:04:29.951Z"
     },
     "pdfs/russia_china_revolutions/russia_china_revolutions_lesson_02_workbook.pdf": {
-      "sha256": "49611ce9775d5fb1bdddb8ca8f3ba91057cdbcfe88019b199aa91f67737a82c4",
-      "md5": "63782c03bb89b83a07816c92ff8b0b7c",
+      "sha256": "882e41c25565ddfeddb46376dfddbe57f8ae9c610e2ce35b76534dfa9c846dda",
+      "md5": "5666cd07842724fc25cf6cd2f3d66e7b",
       "bytes": 489404,
-      "mtimeMs": 1798459352245,
-      "uploadedAt": "2026-12-28T12:04:29.964Z"
+      "mtimeMs": 1798463755598,
+      "uploadedAt": "2026-12-28T13:17:08.101Z"
     },
     "pdfs/russia_china_revolutions/russia_china_revolutions_lesson_01_workbook.pdf": {
-      "sha256": "74271f863df6c080672bb8de82d2821fd06c773f066265e40b86cb52ee65bc80",
-      "md5": "75b26a02e513170cb7fb6f76234fa697",
+      "sha256": "37aacf52580116076c4f1b3864117642728740f436bec244c1f3b2daadc67cdf",
+      "md5": "7f6e666fecaa8d66f786844a23c5275a",
       "bytes": 619805,
-      "mtimeMs": 1798459351856,
-      "uploadedAt": "2026-12-28T12:04:30.024Z"
+      "mtimeMs": 1798463755313,
+      "uploadedAt": "2026-12-28T13:17:08.076Z"
     },
     "pdfs/russia_china_revolutions/russia_china_revolutions_lesson_04_workbook.pdf": {
-      "sha256": "63e1d4990e6ab3600b881ab18a33f7c1e3a5b95824e7577b66c79464cd81a896",
-      "md5": "1db98ac3b54e454a985f36293f27d07c",
-      "bytes": 589328,
-      "mtimeMs": 1798459353063,
-      "uploadedAt": "2026-12-28T12:04:30.038Z"
+      "sha256": "2b3662cc788736a4c9c21ac9933236e7560d1e576193eb54331f202be49100f5",
+      "md5": "39a901d2607179abdbc98945923f3549",
+      "bytes": 589327,
+      "mtimeMs": 1798463756386,
+      "uploadedAt": "2026-12-28T13:17:08.150Z"
     },
     "pdfs/russia_china_revolutions/russia_china_revolutions_lesson_03_workbook.pdf": {
-      "sha256": "fdc4897529de71d4b8a91bcfc744bc654d52c7954d8db1bec5ffc71966aea165",
-      "md5": "358435e9c4639ebca43fb25de4e371b1",
+      "sha256": "3600c3795d45119f6c35d81fd36c8552fc544a06b695d9c972c31479fbd4e76d",
+      "md5": "8cffabd536e18a24cd62454686823d9a",
       "bytes": 600820,
-      "mtimeMs": 1798459352688,
-      "uploadedAt": "2026-12-28T12:04:30.046Z"
+      "mtimeMs": 1798463755932,
+      "uploadedAt": "2026-12-28T13:17:08.090Z"
     },
     "pdfs/russia_china_revolutions/russia_china_revolutions_lesson_06_workbook.pdf": {
-      "sha256": "164fb48dd26e98aff71d2fcfb593d16912f5ad27b31f02ecfc6dc062741b4968",
-      "md5": "1dd039157348f15beae371c27e97485a",
+      "sha256": "494d8815fa3bf0c6cdeef61e8c8b60871baa2c2de156c208b0446e783e7b3462",
+      "md5": "0b4846b630283ef6f5e0cf56f4ddf4c0",
       "bytes": 568493,
-      "mtimeMs": 1798459353890,
-      "uploadedAt": "2026-12-28T12:04:30.105Z"
+      "mtimeMs": 1798463757577,
+      "uploadedAt": "2026-12-28T13:17:08.135Z"
     },
     "pdfs/russia_china_revolutions/russia_china_revolutions_lesson_05_workbook.pdf": {
-      "sha256": "cf6e90e4091932311bcf40a08f5320d3e3fc268a8a4561204262cacc9cdf6b7f",
-      "md5": "c0532e2fd32f0055dbb9df1ec1983c9a",
-      "bytes": 1179586,
-      "mtimeMs": 1798459353479,
-      "uploadedAt": "2026-12-28T12:04:30.181Z"
+      "sha256": "6fc6d4085f322bae6b928e5a5909fec5be4e3d15716264a445f578c5f86c7976",
+      "md5": "321e29f39d6a51ffc1d6ef9c83171333",
+      "bytes": 1179585,
+      "mtimeMs": 1798463757020,
+      "uploadedAt": "2026-12-28T13:17:08.181Z"
     },
     "pdfs/russia_china_revolutions_textbook.pdf": {
-      "sha256": "ea8bef7bed508579cbb4bcefc1ae6fc0c7fd09674a676fd45535cf10fb1fc2f0",
-      "md5": "84bc4c15e28b074a9270ba41b164b394",
+      "sha256": "c304190f97671f4bd84a90902b249919c0b83855226d3f6509676f80289e6438",
+      "md5": "8d828eafc2bba13e9deab6a0d1cba957",
       "bytes": 2948699,
-      "mtimeMs": 1798459539957,
-      "uploadedAt": "2026-12-28T12:05:42.142Z"
+      "mtimeMs": 1798463802897,
+      "uploadedAt": "2026-12-28T13:17:08.263Z"
     },
     "pdfs/russia_china_revolutions/russia_china_revolutions_source_bibliography.pdf": {
-      "sha256": "03c1f7fba135a47b4e107338f1cd333a7d1b835b8b3e07ec24d8a0af26de6480",
-      "md5": "2fe1456e48445a4e5649f6b8ccf8ee64",
-      "bytes": 718805,
-      "mtimeMs": 1798462120398,
-      "uploadedAt": "2026-12-28T12:49:11.586Z"
+      "sha256": "22982e000b0d4a13872ced5545688fcdd8ce1f56b822d860d87a46aabf2c5a3a",
+      "md5": "8e07019343110190d522511b73aa567e",
+      "bytes": 718842,
+      "mtimeMs": 1798463647109,
+      "uploadedAt": "2026-12-28T13:17:08.279Z"
     },
     "pdfs/history_praise_postcards_series1.pdf": {
       "sha256": "57cd09d6975e24ef9ca244823df76e4bcb7724ee5d0e8ce78d004555fd1ae2cd",
@@ -18603,18 +18603,18 @@
       "uploadedAt": "2026-12-28T12:04:30.254Z"
     },
     "pdfs/russia_china_revolutions_pupil_workbook.pdf": {
-      "sha256": "3a89c5c23e28be744cace18fa7676212662bffbb4650cf1144594b5cdbf9957d",
-      "md5": "c19c5809ce5950bfe091692ae7ce2798",
+      "sha256": "7722144ec410c6282b8b731bab0b7926e07337d8619c6987d2e8df1fa32a1969",
+      "md5": "5624a3e1d7ccf1879cd57ffc2cf975bd",
       "bytes": 3243087,
-      "mtimeMs": 1798459350466,
-      "uploadedAt": "2026-12-28T12:04:30.261Z"
+      "mtimeMs": 1798463754087,
+      "uploadedAt": "2026-12-28T13:17:08.326Z"
     },
     "pdfs/russia_china_revolutions/russia_china_revolutions_pupil_workbook.pdf": {
-      "sha256": "3a89c5c23e28be744cace18fa7676212662bffbb4650cf1144594b5cdbf9957d",
-      "md5": "c19c5809ce5950bfe091692ae7ce2798",
+      "sha256": "7722144ec410c6282b8b731bab0b7926e07337d8619c6987d2e8df1fa32a1969",
+      "md5": "5624a3e1d7ccf1879cd57ffc2cf975bd",
       "bytes": 3243087,
-      "mtimeMs": 1798459350466,
-      "uploadedAt": "2026-12-28T12:04:30.420Z"
+      "mtimeMs": 1798463754087,
+      "uploadedAt": "2026-12-28T13:17:08.697Z"
     }
   }
 }

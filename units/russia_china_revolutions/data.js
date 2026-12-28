@@ -1745,7 +1745,7 @@ window.UNIT_DATA = {
           },
           {
             "ring": "Wave 2 • 1929–1933: Rural Shockwave",
-            "prompt": "How did forced kolkhozy and grain quotas devastate Ukraine and Kazakhstan?"
+            "prompt": "How did forced collective farms and grain quotas devastate rural villages?"
           },
           {
             "ring": "Wave 3 • 1934–1939: Political & Social Shockwave",
@@ -2136,11 +2136,11 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Big Verdict",
-            "heading": "Outcome: Industrial Power at Grim Co",
+            "heading": "Outcome: Steel Power at Grim Cost",
             "date": "1918–1939",
             "img": "/images/russia_china_revolutions/rcr_l2_civil_war_poster.jpg",
             "mode": "cover",
-            "stat": "Outcome: Industrial Power at Grim Co",
+            "stat": "Outcome: Steel Power at Grim Cost",
             "html": "Heavy industry and literacy rose alongside terror, shortages, and immense loss.",
             "spoken": "Heavy industry and literacy rose alongside terror, shortages, and immense loss.",
             "paired_prose_hash": "2df941e7c0",
@@ -3909,11 +3909,11 @@ window.UNIT_DATA = {
           },
           {
             "criterion": "Literacy, Health & Industry",
-            "prompt": "Score /5 + give two pieces of proof showing how 1950–1957 schooling, clinics, and Anshan raised living standards."
+            "prompt": "Score /5 + give two pieces of proof showing how 1950–1957 schooling, clinics, and industry raised living standards."
           },
           {
             "criterion": "Great Leap & 1959 Lushan",
-            "prompt": "Score /5 + give two pieces of proof explaining why communes, furnaces, and silencing Peng Dehuai caused mass famine."
+            "prompt": "Score /5 + give two pieces of proof explaining why Great Leap policies led to mass famine."
           }
         ]
       },
@@ -4986,27 +4986,27 @@ window.UNIT_DATA = {
         "hotspots": [
           {
             "num": 1,
-            "xPct": 68,
-            "yPct": 24,
-            "label": "Radiant Mao as Sun (Top Right)"
+            "xPct": 24,
+            "yPct": 22,
+            "label": "Top-Left Lettering"
           },
           {
             "num": 2,
-            "xPct": 24,
-            "yPct": 24,
-            "label": "Bold Red Slogan (Top Left)"
+            "xPct": 32,
+            "yPct": 58,
+            "label": "Wall of Red Flags"
           },
           {
             "num": 3,
-            "xPct": 38,
-            "yPct": 50,
-            "label": "Crimson Flag Wave (Middle)"
+            "xPct": 63,
+            "yPct": 30,
+            "label": "Giant Smiling Face"
           },
           {
             "num": 4,
-            "xPct": 54,
+            "xPct": 50,
             "yPct": 78,
-            "label": "Marchers & Little Red Books (Bottom)"
+            "label": "Marching Crowd Below"
           }
         ],
         "closingPrompt": "Why is Source A still valuable historical evidence once we cross-examine it with dazibao photos and sent-down youth testimony?"
@@ -5783,7 +5783,7 @@ window.UNIT_DATA = {
           "title": "Source A (Soviet Monument): Vera Mukhina’s “Worker and Kolkhoz Woman” (1937)",
           "text": "Giant stainless-steel Soviet sculpture created by artist Vera Mukhina for the 1937 Paris International Exhibition. A male factory worker lifts a hammer while a female collective farmer raises a sickle together as both stride forward into the future.",
           "content": "Giant stainless-steel Soviet sculpture created by artist Vera Mukhina for the 1937 Paris International Exhibition. A male factory worker lifts a hammer while a female collective farmer raises a sickle together as both stride forward into the future.",
-          "citation": "Vera Mukhina, Worker and Kolkhoz Woman (1937), Moscow (CC0 photograph).",
+          "citation": "Vera Mukhina, Worker and Kolkhoz Woman (1937), Moscow (CC BY 4.0).",
           "question_badge": "Spotting Purpose",
           "question": "What ideal image of Soviet society did Vera Mukhina’s 1937 sculpture project to the world?",
           "model_answer": "Showing a male factory worker and female farm worker striding side by side promised heroic unity, gender equality, and industrial progress—masking the 1937 Great Terror happening at home.",
