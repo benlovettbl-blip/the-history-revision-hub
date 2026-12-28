@@ -1106,7 +1106,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           border: '#0284c7',
           image: '/images/british_america/cover_british_america.jpg',
           bgPos: 'center 35%',
-          enquiry: 'How did immigration, Atlantic trade, piracy suppression, slavery, and revolts shape British North America to 1741?',
+          enquiry: 'How did growing Atlantic trade, new settlers, and plantation slavery shape Britain’s colonies by 1741?',
         },
         {
           id: 'KT2',
@@ -1116,7 +1116,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           border: '#d97706',
           image: '/images/british_america/l09_banner_quebec_1759.jpg',
           bgPos: 'center 35%',
-          enquiry: 'How did religious revival, Enlightenment ideas, imperial war, Pontiac, and the Sugar Act disrupt colonial loyalty?',
+          enquiry: 'Why did new ideas, war with France, and frontier clashes shake colonial loyalty after 1742?',
         },
         {
           id: 'KT3',
@@ -1126,7 +1126,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           border: '#b91c1c',
           image: '/images/british_america/l15_banner_yorktown_1781.jpg',
           bgPos: 'center 35%',
-          enquiry: 'How did tax resistance escalate into independence, Saratoga, Yorktown, and Loyalist exile by 1783?',
+          enquiry: 'How did bitter clashes over British taxes turn loyal subjects into revolutionaries by 1783?',
         },
       ];
     } else if (

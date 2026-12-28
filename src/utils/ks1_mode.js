@@ -99,9 +99,21 @@ export function translateKs1SourceBadge(rawBadge) {
   return b.length <= 20 ? b : 'Real Clue';
 }
 
-export function extractKs1ShortHook(rawText, maxWords = 28) {
+export function extractKs1ShortHook(rawText, maxWords = 55) {
   const clean = String(rawText || '').replace(/\s+/g, ' ').trim();
   if (!clean) return '';
   const words = clean.split(/\s+/);
-  return words.length > maxWords ? words.slice(0, maxWords).join(' ') + '…' : clean;
+  if (words.length <= maxWords) return clean;
+  // Sentence-aware trimming so KS1 children never see broken mid-clause "…" cutoffs
+  const sentences = clean.match(/[^.!?]+[.!?]+/g) || [clean];
+  const picked = [];
+  let count = 0;
+  for (const s of sentences) {
+    const trimmed = s.trim();
+    const w = trimmed.split(/\s+/).filter(Boolean).length;
+    if (picked.length > 0 && count + w > maxWords) break;
+    picked.push(trimmed);
+    count += w;
+  }
+  return picked.join(' ');
 }

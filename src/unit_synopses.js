@@ -590,13 +590,16 @@ export const unitSynopses = {
     era: 'Early 20th Century • Paper 1B Wider World Depth',
     specCode: 'AQA 8145/1B/A',
     examBoard: 'AQA GCSE (9–1)',
-    summary: 'Investigate the alliance system, naval race, Balkan crises, and July 1914 trigger that plunged Europe into total war, the deadlock on the Western and Eastern Fronts, and how Allied offensives, blockade, and German revolution ended the conflict in November 1918.',
+    synopsis:
+      'By 1914, rival empires had built vast armies, raced for battleships, and tied themselves into tangled alliances. When an assassin struck in Sarajevo, a regional quarrel exploded into world war. Germany’s gamble for a quick victory stalled in France, locking millions into four years of mud, poison gas, and attrition from Verdun and the Somme to Gallipoli. Only Russia’s collapse, American entry, a starving German home front, and Allied breakthroughs in 1918 finally forced the November Armistice.',
+    summary:
+      'Investigate the alliance system, naval race, Balkan crises, and July 1914 trigger that plunged Europe into total war, the deadlock on the Western and Eastern Fronts, and how Allied offensives, blockade, and German revolution ended the conflict in November 1918.',
     keyEnquiries: [
       'Why did Europe’s alliance system and Moroccan/Balkan crises turn Sarajevo into a world war?',
       'Why did the Schlieffen Plan fail and lock the Western Front into trench stalemate?',
       'How did battles of attrition at Verdun, the Somme, Passchendaele, and Gallipoli shape the war?',
-      'Why did Russia’s collapse, US entry, the 1918 Spring Offensive, and the Hundred Days bring Armistice?'
-    ]
+      'Why did Russia’s collapse, US entry, the 1918 Spring Offensive, and the Hundred Days bring Armistice?',
+    ],
   },
   aqa_conflict_interwar: {
     period: '1918 – 1939 (AQA 8145/1B/B)',
@@ -1099,12 +1102,28 @@ export const unitSynopses = {
 };
 
 /**
- * Crisp, uniform 2-sentence desktop/mobile Home-tab hooks (30–46 words) for every KS2, KS3 & GCSE unit.
- * Preserves the full literary `synopsis` above for print textbooks and teacher guides while keeping
- * every unit Home tab concise, scannable, and visually uniform.
+ * Age-calibrated "back-of-the-book" narrative blurbs for every unit Home tab:
+ *   - KS1 (Ages 5–7): 35–48w warm, sensory 2–3 sentence invitations (sentence-safe, zero cutoffs)
+ *   - KS2 (Ages 7–11): 40–47w upright 2-sentence hooks (word-locked to Studio MP3s in /audio/home_hooks/)
+ *   - KS3 (Ages 11–14): 85–110w vivid "Big Story" opening paragraphs (4–5 sentences)
+ *   - GCSE / OCR / IGCSE (Ages 14–16): 68–86w punchy, dramatic book blurbs (3–4 sentences)
  */
 export const UNIT_HOME_HOOKS = {
-  // === KEY STAGE 2 ===
+  // === KEY STAGE 1 ===
+  ks1_toys_homes_seaside:
+    'Step inside living memory to see what childhood looked like when Grandma and Grandad were six! Compare wooden dolls and tin robots with today’s toys, peek inside kitchens with rotary phones, and pack your bucket for an old British seaside pier.',
+  ks1_local_history_doorstep:
+    'Put on your history detective eyes right outside the school gate! Spot secret royal letters on red postboxes, peek inside an 1894 classroom where children wrote on stone slates, and trace how horse carts gave way to steam trains and red buses.',
+  ks1_castles_and_monarchs:
+    'Travel back nearly a thousand years from grassy castle hills and tall stone towers to sparkling crowns and bright modern palaces! Warm up beside a roaring castle kitchen hearth, join a medieval feast, and meet famous British queens and kings up to today.',
+  ks1_great_fire_of_london:
+    'One windy night in September 1666, a tiny spark in a Pudding Lane bakery set London’s crowded wooden streets ablaze. Read Samuel Pepys’s secret diary, pass leather water buckets down the lane, and watch London rise again in strong red brick and stone.',
+  ks1_nurses_who_changed_history:
+    'In the 1850s, two brave women travelled far from home to care for sick and wounded soldiers. Walk the hospital wards beside Florence Nightingale and her glowing lamp, then cross the sea from Jamaica to Mary Seacole’s warm, welcoming British Hotel.',
+  ks1_pioneers_flight_exploration:
+    'For centuries people stared up at the clouds and dreamed of flying. Watch a hot-air balloon float over France, count twelve thrilling seconds with the Wright brothers, soar beside trailblazing pilots Bessie Coleman and Amelia Earhart, and leave footprints on the Moon!',
+
+  // === KEY STAGE 2 (Word-locked to Studio TTS audio in public/audio/home_hooks/) ===
   ks2_romans:
     "How did the mighty Roman Empire conquer Britain and change life on our island forever? Step inside Iron Age hillforts before Emperor Claudius's army lands in AD 43, witness Queen Boudicca's fiery rebellion, and explore Hadrian's Wall, steam baths, and Roman roads.",
   ks2_ww2:
@@ -1130,119 +1149,151 @@ export const UNIT_HOME_HOOKS = {
   ks2_local_history_detective:
     'How can we become real history detectives and uncover two thousand years of hidden clues outside our own school gates? Crack place-name endings, compare 1880s street maps, read real 1881 Census pages and Victorian School Logbooks, and research your local War Memorial.',
 
-  // === KEY STAGE 3 ===
-  medieval_england:
-    'Follow England’s violent transformation from the 1066 Norman Conquest through feudalism, castles, and royal clashes with the Church. Track how Magna Carta, the Black Death, and the Peasants’ Revolt challenged unchecked power.',
-  water_and_sanitation:
-    'Trace two thousand years of Britain’s battle against filth and waterborne disease, from Roman aqueducts to medieval lead conduits. Discover how John Snow and Joseph Bazalgette defeated cholera and rebuilt London from the sewers up.',
-  monarchy_religion_power:
-    'Explore how Henry VIII’s Break with Rome, the Spanish Armada, and the Gunpowder Plot plunged Britain into religious conflict. Follow Charles I’s clash with Parliament through civil war, regicide, and the 1689 Bill of Rights.',
-  first_british_empire:
-    'Investigate how chartered trade monopolies seized power in Mughal Bengal while Britain built an Atlantic plantation empire on chattel slavery. Follow fierce resistance from Queen Nanny, Haiti, and Sam Sharpe through to 1838 emancipation.',
-  industrialisation_and_empire:
-    'Discover how steam engines, iron furnaces, and cotton mills turned Britain into the “Workshop of the World” at a steep cost in child labour and urban slums. Follow ordinary workers—from Peterloo to the Chartists and the 1872 Secret Ballot—fighting for rights and the vote.',
-  second_british_empire:
-    'Examine how ironclad naval power and industrial wealth enabled Britain to rule a quarter of humanity across India and Africa—and how post-war debt, Gandhi’s mass campaigns, Suez 1956, and Africa’s Wind of Change dismantled that empire into the Commonwealth by 1965.',
-  australia:
-    'Look beyond the colonial myth of terra nullius to explore 65,000 years of First Nations custodianship before the 1788 First Fleet. Trace convict transportation, Frontier Wars resistance, the Eureka Stockade, and 1901 Federation.',
-  great_war:
-    'Trace how German unification, imperial rivalry, the Dreadnought arms race, and rival alliances turned Europe into a powder keg. Follow the thirty-day July Crisis after Sarajevo that pulled the continent into total war.',
-  great_war_part2:
-    'Follow the Great War from 1914 enlistment to industrial trench warfare on the Western Front and the Somme. Examine the global sacrifice of Empire troops, life on the Home Front, and the bitter 1919 peace at Versailles.',
-  interwar_ww2:
-    'Trace the rise of Mussolini, Stalin, and Hitler out of 1920s crisis, the fierce debate over appeasement, and Britain’s 1940 survival in the skies and Blitz shelters. Connect El Alamein, Stalingrad, the Atlantic, and D-Day alongside millions of Commonwealth soldiers and the solemn 1945 atomic aftermath.',
-  ks3_migration_britain:
-    'Journey from Roman frontier soldiers on Hadrian’s Wall and Viking Jorvik through medieval Jewish and Flemish England, Black Tudors, Huguenot silk weavers, Equiano, Sancho, South Asian Ayahs and Lascars, Irish Famine arrivals, East End Jewish refuge, and the 1905 Aliens Act.',
-  stuarts_civil_war:
-    'Explore Stuart Britain and Ireland from the 1603 Union of the Crowns and Gunpowder Plot through Scottish, Irish, and English rebellions, Levellers and Diggers, the 1645–1647 witchcraft trials, Cromwell’s rule, the Plague and Great Fire, and the 1689 Bill of Rights.',
-  ks3_local_history_detective:
-    'Investigate five real UK regional exemplars — Milton Keynes, Dundee, Belfast, Cardiff’s Butetown, and Bristol alongside Edinburgh — to master map regression, census record linkage, war memorials, critical oral history, and contested public memory on your own town’s doorstep.',
+  // === KEY STAGE 3 (85–110 words: immersive "Big Story" book blurbs, <= 25w/sentence) ===
   pre_1066_britain:
-    'Learn chronology, provenance, inference, interpretations, and significance inside real early British history — from the Battersea Shield, Bath curse tablets, and Offa’s gold dinar to Æthelflæd’s Mercia, Cnut’s North Sea Empire, and Emma of Normandy’s England on 5 January 1066.',
+    'History did not suddenly start in 1066. For a thousand years beforehand, Britain was a meeting place of Iron Age warriors, Roman settlers, rival kingdoms, and daring sea-raiders. Beneath its soil lie gleaming bronze shields, scratched Roman curse tablets, and an Anglo-Saxon gold coin copied straight from Baghdad. Meet fierce leaders like Alfred the Great, his daughter Æthelflæd, the Viking king Cnut, and the shrewd Queen Emma of Normandy. Learn to read buried clues and competing accounts like a real historian—and discover why England became Europe’s richest prize.',
+  medieval_england:
+    'On a blood-soaked hillside in Sussex in 1066, an arrow and a cavalry charge changed England forever. Within months, William the Conqueror’s stone castles towered over rebellious villages, and royal clerks counted every ox and acre in the Domesday Book. Yet medieval kings rarely ruled unchallenged. An archbishop was cut down inside Canterbury Cathedral, and rebel barons cornered King John to seal Magna Carta. When a deadly plague wiped out a third of England, angry villagers rose too—forging four turbulent centuries of conflict over power.',
+  medieval_lives_and_wars:
+    'Medieval Britain was far more than knights in shining armour. In bustling villages, seasonal church festivals shaped daily life. Meanwhile, bold women like Eleanor of Aquitaine, Margery Kempe, and Margaret Paston ran estates, wrote letters, and stood their ground in a man’s world. Across Britain’s borders, English kings clashed fiercely with Welsh and Scottish leaders determined to defend their own laws and crowns. Abroad, English archers fought in France beside the story of Joan of Arc. At home, civil war ended at Bosworth Field, where modern archaeology still challenges Tudor myths.',
   medieval_world_connected:
-    'Journey from Abbasid Baghdad, Fatimid Cairo, and Umayyad Córdoba across monsoon Indian Ocean sea lanes and Mongol highways to Mansa Musa’s Mali, Great Zimbabwe, and Benin—testing chronicles against manuscripts, coins, and maps to see why Western Europe sat on the outer edge before 1500.',
+    'Five hundred years ago, Western Europe was not the centre of the world—it sat quietly on the outer edge. Wealth, science, and power pulsed through the bustling libraries of Baghdad, Cairo, and Córdoba, where scholars wrote on cheap paper long before Europe caught up. Across Silk Road highways and monsoon sea lanes, caravans and sailing ships carried silk, spices, diplomats, and ideas from China all the way to England. South of the Sahara, Mali’s emperor Mansa Musa dazzled Egypt with his gold while Great Zimbabwe and Benin built thriving kingdoms. Open the map wider, and medieval history looks completely different.',
+  water_and_sanitation:
+    'Why did it take Britain nearly two thousand years to get clean drinking water? Roman engineers brought steaming public baths and stone aqueducts to Britain. Yet when their empire vanished, medieval towns slid back into open cesspits and filthy rivers. Centuries later, Britain’s booming industrial cities grew so crowded and polluted that cholera swept through working-class streets like wildfire. In 1858, the River Thames smelled so foul that Parliament hung bleach-soaked curtains over its windows. Meet the determined doctors and engineers—like John Snow and Joseph Bazalgette—who finally cracked the secret of disease and rebuilt Britain underground.',
+  monarchy_religion_power:
+    'Between 1517 and 1689, crowns fell, churches split, and Britain tore itself apart over one explosive question: who had the right to rule? Henry VIII’s break with Rome sparked generations of deadly religious swings. Elizabeth I gambled on a fragile compromise and faced down Spain’s vast Armada in the Channel. Yet the fiercest storm was still to come. When King Charles I insisted he answered only to God, England erupted into bloody civil war and put its monarch on trial. By 1689, the Bill of Rights gave Parliament the upper hand for good.',
+  stuarts_civil_war:
+    'In 1603, a Scottish king travelled south to wear England’s crown, hoping to unite three stubbornly different kingdoms. Instead, the century ahead turned the world upside down. Plotters packed gunpowder beneath Parliament, while rebellions exploded across Scotland and Ireland. Soon England plunged into bitter civil war, ending with King Charles I executed outside his own palace. Amid the chaos, ordinary soldiers, radical thinkers, and London women demanded unheard-of rights, while fear sparked brutal witchcraft trials in eastern villages. From Oliver Cromwell’s fiercely debated republic to plague, fire, and 1689, watch modern Britain take shape.',
+  first_british_empire:
+    'How did a small island build a global empire—and who paid the price? Armed British merchant ships began by chasing spices and silks, until the East India Company seized tax power over millions in Mughal Bengal. Across the Atlantic, Britain’s wealth grew on sugar and tobacco plantations powered by the brutal kidnap and enslavement of millions of Africans. Yet enslaved people never accepted bondage quietly. From Queen Nanny’s mountain warriors in Jamaica to the Haitian Revolution and Caribbean uprisings, fierce resistance collided with British abolition campaigns. Freedom came in 1838—alongside a shocking £20 million payout to former slaveholders.',
+  industrialisation_and_empire:
+    'In a single century, roaring steam engines, glowing iron furnaces, and towering cotton mills turned a farming island into the “Workshop of the World”. Railways shrank the map and made factory owners rich, yet Britain’s industrial miracle carried a brutal human price. Small children crawled under thundering looms, cholera stalked cramped slum streets, and desperate handloom weavers smashed machines to save their livelihoods. When crowds marched peacefully for fair wages and the vote, cavalry charged them at Peterloo. Meet the stubborn working men and women who organised, petitioned, and fought until ordinary people finally won a voice in Parliament.',
   age_of_revolutions:
-    'From 1789 Paris streets and Haiti’s 1794 emancipation decree through Napoleon’s Code Civil, 1830–1848 barricades, and the 1832 “male person” bar, follow Suffragists and Suffragettes across sixty years of marches, prison force-feeding, and wartime shell factories until equal voting passed in 1928.',
+    'In 1789, hungry crowds in Paris stormed the Bastille and shook every throne in Europe. Soon the call for liberty crossed the ocean, inspiring enslaved people in Haiti to win freedom as Napoleon’s armies redrew Europe. Across the nineteenth century, street barricades toppled kings abroad as British reformers pushed nervously for wider voting rights—yet Parliament still shut women out completely. Refusing to stay silent, Suffragists marched with banners while Suffragettes risked arrest and hunger strikes to force the issue. After wartime factories proved women’s indispensable power, equal voting rights were finally won in 1928.',
+  second_british_empire:
+    'By 1900, British maps were splashed red across every continent, ruled by Royal Navy warships, railways, and colonial officials governing a quarter of humanity. Yet imperial power never went unchallenged. In India, British trade devastated local weavers and sparked the huge 1857 uprising, while European rivals raced to carve up Africa with devastating new weapons. Two world wars then left Britain deeply in debt as anti-colonial movements surged from India to Kenya and Ghana. Within twenty dramatic years of 1945—through Gandhi’s peaceful defiance, Partition, the Suez Crisis, and Africa’s “Wind of Change”—the world’s largest empire came crashing down.',
+  australia:
+    'For sixty-five thousand years, First Nations peoples sustained the world’s oldest living culture across Australia, managing the land with fire, ceremony, and intricate songlines. Everything shattered in 1788 when eleven British convict ships dropped anchor in Sydney Cove, claiming an inhabited continent as empty land. What followed was a fierce collision of worlds. Convicts laboured under harsh penal discipline while warriors like Pemulwuy led stubborn resistance along expanding frontiers, and deadly violence tore through Van Diemen’s Land. From gold-rush miners rebelling at the Eureka Stockade to Federation in 1901, confront a story of invasion, conflict, and unbroken Indigenous survival.',
+  ks3_migration_britain:
+    'Long before the *Empire Windrush* docked in 1948, Britain was shaped by waves of newcomers arriving across nearly two thousand years. North African Roman soldiers guarded Hadrian’s Wall, medieval Jewish and Flemish communities built vital trades, and Black Tudors like trumpeter John Blanke served at court. Later came French Huguenot weavers fleeing persecution, Black Georgian writers fighting slavery, and South Asian sailors and nannies. Irish families escaping famine and Jewish refugees soon built new lives in Britain’s cities. Along the way, test one urgent question: how welcoming—or hostile—has Britain truly been?',
+  great_war:
+    'How did a single morning in Sarajevo pull an entire continent into catastrophe? For forty years before 1914, Europe’s great powers played a dangerous game of pride and fear. Newly united Germany hungered for empire, Britain raced to outbuild the Kaiser’s Dreadnought battleships, and rival military alliances locked nations together like dominoes. Meanwhile, nationalist tensions simmered across the Balkans like a fuse waiting for a spark. When a nineteen-year-old assassin fired two shots on 28 June 1914, kings and diplomats had thirty tense days to step back. Instead, they marched millions straight into total war.',
+  great_war_part2:
+    'In August 1914, millions of young men cheered as they signed up for an adventure they promised would be “over by Christmas”. Within months, barbed wire, poison gas, and machine guns had turned northern France into a muddy nightmare of trench stalemate. Beyond the Western Front, soldiers from India, Africa, the Caribbean, and across the Empire fought and died on forgotten battlefields worldwide. Back in Britain, women took over farms and shell factories while rationing and strict laws reshaped daily life. When the guns finally fell silent in 1918, a bitter peace at Versailles left Europe exhausted—and deeply unstable.',
+  interwar_ww2:
+    'The peace of 1919 barely lasted twenty years. As economic crisis shattered fragile democracies, ruthless dictators seized Italy, the Soviet Union, and Germany. Agonising debates over appeasement ended when war erupted again in 1939. After the narrow escape at Dunkirk, Britain endured nightly Blitz bombs while fighter pilots fought for survival overhead. Yet victory was never Britain’s alone. Millions of soldiers and workers from India, Africa, the Caribbean, and the Commonwealth helped turn the tide alongside Stalingrad, El Alamein, and D-Day. Then the atomic bombs of 1945 ushered in a terrifying new age.',
   the_shoah:
-    'Begin with vibrant pre-war European Jewish life before tracing how Nazi racial laws stripped citizens of rights and led to industrial mass murder. Confront the Warsaw Ghetto, Auschwitz-Birkenau, armed resistance, rescue, and post-war justice.',
+    'Before 1939, over nine million Jewish people lived in diverse communities across Europe, speaking dozens of languages and enriching its art, science, and daily life. Under Adolf Hitler, the Nazi state systematically stripped German Jews of their rights, citizenship, and safety. Using the cover of the Second World War, the regime then pursued the total murder of European Jewry. Through ghettos, mass shootings in the east, and extermination camps such as Auschwitz-Birkenau, six million Jewish men, women, and children were murdered. Confront how complicity, indifference, rescue, and courageous resistance unfolded—and why remembering what was lost still matters.',
   cold_war:
-    'Track the forty-five-year ideological standoff between the USA and USSR, from the Berlin Airlift and proxy wars to the Cuban Missile Crisis. Discover how deterrence, the Berlin Wall, and Gorbachev’s reforms ended the Cold War.',
-  post_war_britain:
-    'Trace a century of democratic transformation from the Suffragettes and the 1948 NHS to Windrush, the Bristol Bus Boycott, and CND nuclear protests. Investigate how grassroots strikes and direct action—at Ford Dagenham, London Pride, Grunwick, the Miners’ Strike, and DAN—drove equal pay, LGBTQ+, and disability rights.',
+    'Before the rubble of 1945 had cooled, the two victorious superpowers—the capitalist United States and communist Soviet Union—turned from allies into bitter rivals. Instead of fighting directly, they split Europe in two, raced to build nuclear arsenals, and clashed in bloody proxy wars across Korea and Vietnam. For thirteen terrifying days in 1962, missiles in Cuba brought humanity to the edge of nuclear extinction. Four decades of espionage, propaganda, and standoff never triggered a third world war. Instead, they ended with cheering crowds hammering down the Berlin Wall in 1989.',
   us_civil_rights:
-    'Trace how grassroots courage and legal victories broke Southern Jim Crow segregation from Brown v. Board (1954) and Montgomery (1955) to Birmingham, Selma, Malcolm X, Black Power, and Britain’s 1963 Bristol Bus Boycott.',
+    'In 1954, Black Americans in the Southern states still faced segregated schools, separate bus seats, and deadly violence if they tried to vote. Over fourteen extraordinary years, ordinary citizens—including schoolchildren, students, and bus passengers—challenged that system head-on. A year-long bus boycott in Montgomery, lunch-counter sit-ins, Freedom Rides, and marches in Birmingham and Selma forced federal civil rights and voting laws. Meanwhile, Malcolm X and Black Power challenged northern inequality too. Their courage even leaped across the Atlantic, inspiring campaigners in Bristol to break Britain’s own colour bar in 1963.',
+  post_war_britain:
+    'Modern Britain did not become fairer by accident—ordinary people had to march, strike, and argue for almost every right we take for granted today. Begin with Suffragettes fighting for the vote, then watch a battered post-war nation build the free NHS in 1948. That same summer, Caribbean pioneers stepped ashore from the *Empire Windrush*. When racism shut doors, campaigners in Bristol boycotted buses to win anti-discrimination laws. From anti-nuclear protests under Cold War skies to Ford Dagenham equal-pay strikers, early Pride marches, and disability activists, discover how grassroots courage reshaped British life.',
+  ks3_local_history_detective:
+    'National history does not only happen in royal palaces or Parliament—it is written right across the streets, bricks, and graveyards of your own town. Become a local history detective by peeling back old maps in Milton Keynes. Step behind Victorian front doors through census pages and school logbooks in Dundee, and walk the bomb-scarred streets of wartime Belfast. Test spoken memories against council minutes in Cardiff’s Tiger Bay, then join fierce debates over public statues in Bristol and Edinburgh. Master the tools of real historians, and put them to work on your own doorstep.',
 
-  // === GCSE (EDEXCEL, AQA, OCR) ===
+  // === GCSE — EDEXCEL (68–86 words: crisp, dramatic book blurbs, <= 28w/sentence) ===
   crime_punishment:
-    'Trace a thousand years of British justice from Anglo-Saxon wergild and trial by ordeal to Robert Peel’s police, Pentonville, and DNA profiling. Includes a street-level Historic Environment study of Victorian Whitechapel (c1870–c1900).',
+    'What turns an ordinary act into a crime—and who gets to decide the punishment? Across a thousand years, Britain moved from Anglo-Saxon horn-blasts and red-hot iron trials to medieval forest laws, Tudor heresy burnings, and seventeenth-century witch-hunts. Gradually, the bloody gallows gave way to Robert Peel’s police, strict Victorian prisons, and modern DNA profiling. Finally, step into the gaslit rookeries of Victorian Whitechapel, where poverty, migration, and police rivalry collided in 1888.',
   edexcel_medicine:
-    'Follow nearly eight centuries (c1250–present) from medieval humoral theory and Renaissance anatomy to germ theory, penicillin, and DNA. Includes a frontline Historic Environment investigation into surgery and evacuation on the Western Front.',
-  russia_soviet_union:
-    'Follow Russia from the 1917 overthrow of Tsar Nicholas II and the Bolshevik Revolution through Civil War, War Communism, and Lenin’s NEP to Stalin’s Five-Year Plans, forced collectivisation, Great Terror, and everyday Soviet life through 1941.',
-  maos_china:
-    'Trace China from the 1945–49 Civil War and the 1949 founding of the People’s Republic through land reform, Hundred Flowers, the Great Leap Forward famine, the Red Guard Cultural Revolution, and transformations in women’s status, schools, healthcare, and faith through 1976.',
-  weimar_nazi_germany:
-    'Trace Germany’s fragile Weimar democracy from Versailles and hyperinflation through its Golden Age to the 1929 Depression. Examine how Hitler dismantled democracy and reshaped German life through terror, propaganda, and conformity.',
-  eee:
-    'Follow Elizabeth I’s thirty-year battle to secure her throne against religious division, financial strain, and Catholic plots around Mary Queen of Scots. Trace Walsingham’s spies, English privateers, and the 1588 defeat of the Spanish Armada.',
-  aqa_germany:
-    'Trace fifty-five years of German upheaval from Kaiser Wilhelm II’s empire through World War One and the Weimar Republic. Examine how Depression brought Hitler to power and how terror, propaganda, war, and resistance shaped life under Nazi rule.',
-  aqa_america_opportunity:
-    'Trace America’s sharp contrasts of wealth, crisis, and protest from the Roaring Twenties ‘Boom’, Prohibition, and the Great Depression to the New Deal, post-war suburbs, McCarthyism, Civil Rights, Black Power, the Great Society, and 1970s feminism.',
-  aqa_conflict_ww1:
-    'Investigate the origins, stalemate, and ending of the First World War (1894–1918). Test pre-1914 alliances, the Anglo-German naval race, Balkan crises, trench warfare at Verdun, the Somme, Passchendaele and Gallipoli, US entry, the 1918 Spring Offensive, the Hundred Days, and the Armistice.',
-  aqa_conflict_interwar:
-    'Explore the twenty-one years between the 1918 Armistice and the outbreak of World War Two. Test the Treaty of Versailles, the League of Nations’ 1930s collapse, Hitler’s aggressive foreign policy, appeasement, and the Nazi-Soviet Pact.',
-  aqa_cold_war:
-    'Trace twenty-seven years from Yalta, Potsdam, Hiroshima, and the Berlin Airlift through China 1949, Korea, Vietnam, the Space Race, Hungary, the U-2 Crisis, the Berlin Wall, Cuba, Prague 1968, Soviet dissidents, and May 1972 SALT I Détente.',
-  aqa_conflict_asia:
-    'Trace twenty-five years of Cold War conflict across Korea and Vietnam—from the 38th parallel, Inchon, Chinese intervention, MacArthur’s dismissal, and Panmunjom through Dien Bien Phu, the Gulf of Tonkin, Vietcong guerrilla war, the Tet Offensive, My Lai, Vietnamisation, Kent State, the Paris Accords, and the 1975 Fall of Saigon.',
-  aqa_health_people:
-    'Trace a thousand years of British medicine, surgery, and public health—from medieval humours, Islamic scholarship, and the Black Death through Jenner’s vaccine, Germ Theory, and John Snow to penicillin and the 1948 NHS.',
-  aqa_power_people:
-    'Trace 850 years of British democracy, protest, and rights—from Magna Carta, Simon de Montfort, and the 1381 Peasants’ Revolt through the English Civil War, Chartism, Tolpuddle, and the Suffragettes to Dagenham Equal Pay and Brixton 1981.',
-  aqa_migration_empires:
-    'Trace 1,200 years of migration, empire, and British identity—from Viking raids, Cnut, 1066, and the Hundred Years’ War through sugar plantations, US independence, Huguenots, India 1857, and Africa to Decolonisation, Empire Windrush, Grunwick, and Europe.',
-  aqa_elizabethan_england:
-    'Examine Elizabeth I’s court, Parliament, gentry ‘Golden Age’, Shakespeare’s theatre, 1601 Poor Law, voyages, Catholic plots, Mary Stuart, and the 1588 Armada—plus full interactive 2027, 2028 & 2029 Historic Environment site packs.',
-  aqa_norman_england:
-    'Trace 1066 claimants, Stamford Bridge, Hastings, castles, Harrying of the North, and William II Rufus (c1066–c1100) alongside feudalism, Domesday Book, peasant continuity, Lanfranc, Anselm, and Cluniac monasticism—plus 2027, 2028 & 2029 Historic Environment site packs.',
+    'For centuries, doctors bled feverish patients, blamed bad smells for plague, and trusted ancient Greek books over their own eyes. Across nearly eight hundred years, watch stubborn superstition collide with daring breakthroughs—from Renaissance anatomists defying Church bans to germ theory, safe anaesthetics, penicillin, and the discovery of DNA. Then climb down into the rain-soaked trenches of the Western Front, where stretcher-bearers, nurses, and surgeons raced to invent modern trauma medicine under German shellfire.',
   migrants_britain:
-    'Trace twelve centuries of migration shaping Britain’s cities, economy, and identity—from Viking York and Huguenot Spitalfields to Irish Liverpool and Bristol’s Bus Boycott. Includes a Historic Environment study of post-war Notting Hill (c1948–c1970).',
+    'Britain has always been a crossroads. Across twelve centuries, conquerors, refugees, sailors, and workers—from Viking York and medieval Jewish merchants to Huguenot weavers, Irish dockers, and East African Asians—rebuilt their lives here. Some found opportunity and reshaped British trade, language, and law; others met suspicion, riots, and harsh new border controls. Zoom right into post-war Notting Hill, where Caribbean newcomers answered slum landlords and street racism with community solidarity, steelbands, Carnival, and bold legal resistance.',
   warfare_british_society:
-    'Trace eight centuries of war and society—from Falkirk and Agincourt longbows, Cromwell’s New Model Army, Waterloo, Balaclava, and Cardwell’s reforms to the Somme, Conscientious Objectors, and Iraq (2003)—alongside London in the Second World War (1939–45).',
-  henry_viii_ministers:
-    'Investigate how Henry VIII and two common-born chief ministers—Cardinal Wolsey and Thomas Cromwell—rebuilt the English state. Track the Great Matter, the Break with Rome, the Dissolution of the Monasteries, and the Pilgrimage of Grace.',
-  richard_and_john:
-    'Compare the crusading glory and massive ransom of Richard the Lionheart with King John’s fiscal exactions, loss of Normandy, Papal Interdict, defeat at Bouvines, Magna Carta at Runnymede, and the First Barons’ War.',
+    'Eight hundred years ago, an English battle was decided by wooden longbows and armoured knights charging across muddy fields. By the twentieth century, industrial war meant barbed wire, radar, nuclear dread, and precision airstrikes—dragging civilians into the front line as never before. Track how changing weapons and recruitment transformed who fought and who paid the price, from Agincourt and Waterloo to the Somme and Iraq. Then step into wartime London, where Tube shelters, blackouts, and V-rockets tested civilian survival during the Blitz.',
   anglo_saxon_norman:
-    'Follow England’s transformation from Edward the Confessor’s wealthy shires to William the Conqueror’s castle-studded feudal kingdom. Examine 1066, the Harrying of the North, Norman Church reform, the Domesday Book, and the 1088 crisis.',
-  american_west:
-    'Explore the collision between Plains Indigenous ways of life and relentless US westward expansion across sixty years. Trace the Oregon Trail, railroads, cattle barons, homesteaders, Little Bighorn, and the closure of the frontier.',
+    'In January 1066, England was one of Europe’s richest, best-run kingdoms—yet King Edward the Confessor died without an heir. Within months, three bloody battles left a foreign duke wearing the English crown. To hold his prize, William the Conqueror built castles across the shires and starved the rebellious north into submission. He replaced nearly every English lord and recorded the land in the Domesday Book—forging Norman England in twenty-eight dramatic years.',
+  richard_and_john:
+    'Two brothers inherited the same vast empire, yet history remembers them as opposites. Richard the Lionheart spent almost his entire reign overseas, winning glory against Saladin on crusade before a colossal ransom drained England dry. When his younger brother John took the throne, he stayed home—and still lost Normandy, clashed with the Pope, and squeezed his barons with relentless taxes. By 1215, furious rebels cornered John at Runnymede, forcing him to seal Magna Carta and sparking civil war across England.',
+  henry_viii_ministers:
+    'When a dazzling eighteen-year-old Henry VIII took the throne in 1509, few imagined he would tear England away from Rome. Behind his boldest gambles stood two brilliant, low-born ministers. Cardinal Wolsey ran the kingdom like a second king until he failed to win Henry’s divorce. Thomas Cromwell then shattered the Pope’s authority, dissolved the monasteries, and crushed northern rebellion. Yet serving an impatient Tudor monarch was deadly—and neither minister survived his master’s sudden fury.',
+  eee:
+    'In 1558, a twenty-five-year-old queen inherited a bankrupt, religiously divided island ringed by hostile Catholic superpowers. Many doubted an unmarried woman could survive a year on the throne. Stalked by plots around Mary, Queen of Scots, Elizabeth I relied on a fragile religious settlement, Sir Francis Walsingham’s ruthless spies, and daring sea-dog privateers. Thirty tense years of plotting, poverty, and ocean voyages built to one dramatic climax: facing down Spain’s mighty Armada in 1588.',
   spain_new_world:
-    'Trace Spain’s expansion from Columbus’s 1492 crossing to the silver mines of Potosí and Zacatecas. Weigh Taino, Aztec, and Inca perspectives alongside Cortés, Pizarro, Las Casas’s New Laws, and the price revolution in Spain.',
+    'In 1492, three small Spanish ships sailed west hunting for Asian spices—and collided with a world Europe never knew existed. Within sixty years, a handful of ambitious conquistadors allied with local rivals, carried deadly diseases, and toppled the mighty Aztec and Inca empires. Mountains of Bolivian silver made Spain Europe’s richest superpower while devastating Indigenous societies and expanding transatlantic slavery. Weigh conquistador ambition against fierce Indigenous resistance and critics like Bartolomé de las Casas who demanded justice.',
   british_america:
-    'Trace seventy years from colonial settlement, piracy, Stono, and Fort Mose through the Great Awakening, French and Indian War, Pontiac, taxes, Saratoga, Yorktown, and the uneven aftermath for slavery, Indigenous nations, and Loyalists.',
+    'In 1713, Britain’s coastal colonies proudly toasted the Crown—growing rich on Atlantic trade, new settlers, and plantation slavery. Beyond their frontier stood French forts, Spanish Florida, and powerful Indigenous nations. When Britain crushed France in 1763, victory unexpectedly lit the fuse. Saddled with war debt, London tried to police the frontier and tax the colonies, turning protest into bloodshed and revolution. By 1783, thirteen colonies won independence while Canada stayed loyal—leaving a stark paradox over liberty, slavery, and Indigenous lands.',
+  american_west:
+    'Across the vast Great Plains, Lakota, Cheyenne, and other Indigenous nations built thriving lives around the buffalo and sacred lands they believed no one could own. Then came covered wagons, gold-seekers, transcontinental railways, cattle barons, and homesteaders racing to fence the grass. Broken treaties sparked bitter frontier wars, from the shocking Indigenous victory at Little Bighorn to the tragedy at Wounded Knee. Within sixty years, railroads, barbed wire, and the destruction of the buffalo closed the American frontier forever.',
   gcse_cold_war:
-    'Follow the breakdown of the wartime Grand Alliance into forty-five years of superpower tension across Berlin, Hungary, Cuba, and Prague. Trace 1970s Détente, Afghanistan, Gorbachev’s “New Thinking”, and the 1989–91 Soviet collapse.',
+    'Only one thing united the capitalist United States and the communist Soviet Union in 1941: defeating Nazi Germany. The moment Hitler fell, their wartime alliance cracked into a forty-five-year standoff. Concrete split Berlin, and missiles in Cuba pushed the planet to the brink of nuclear war. Tanks crushed hope in Hungary and Prague, while Détente briefly cooled tensions before war in Afghanistan froze them again. Then Mikhail Gorbachev’s bold reforms peacefully ended the Soviet Union itself.',
   cme_new:
-    'Trace fifty years of conflict and diplomacy across the British Mandate’s end, the 1948 War, Suez, the Six-Day War, and Yom Kippur. Follow Palestinian displacement, Lebanon, the First Intifada, Camp David, and the Oslo Accords.',
+    'Wartime promises made to two peoples over the same narrow strip of land ignited one of the twentieth century’s deepest conflicts. When Britain withdrew from Palestine in 1948, the birth of Israel triggered war and mass Palestinian displacement. Decades of fierce rivalry followed across the Suez Canal, the lightning Six-Day War, and the shock of Yom Kippur. Amid bloodshed, hijackings, and the First Intifada, step inside the fragile bids for peace—from Camp David to the Oslo Accords.',
+  weimar_nazi_germany:
+    'Born out of defeat and street revolution in 1918, Germany’s new Weimar Republic looked doomed—battered by Versailles, extremist uprisings, and worthless banknotes hauled in wheelbarrows. Against the odds, it recovered into a vibrant era of modern art, cinema, and democracy, until the 1929 Wall Street Crash threw millions out of work. Exploiting fear and anger, Adolf Hitler dismantled democracy from within, turning Europe’s freest republic into a ruthless Nazi police state built on terror, propaganda, and persecution.',
+  russia_soviet_union:
+    'In early 1917, freezing bread queues and wartime disasters toppled a 300-year-old Tsarist dynasty in days. By autumn, Lenin’s Bolsheviks had seized power, plunging Russia into a brutal Civil War before rebuilding a new communist state. After Lenin’s death, Joseph Stalin outmanoeuvred his rivals and remade the Soviet Union by iron force. Collective farms triggered devastating famine while breakneck industrial plans built vast factories—all under a fearful police state of NKVD purges, show trials, and total loyalty to Stalin.',
+  maos_china:
+    'After years of civil war, Mao Zedong stood in Beijing in 1949 and declared a new Communist China, promising land to peasants and equality to women. Early victories quickly collided with staggering ambition. Mao’s Great Leap Forward pushed backyard furnaces and giant communes so far that catastrophic famine claimed tens of millions of lives. Determined to crush his rivals, Mao later unleashed millions of teenage Red Guards in the Cultural Revolution—plunging schools, families, and the entire nation into decade-long turmoil.',
   usa:
-    'Investigate two simultaneous struggles that tore mid-century America apart: the Black Civil Rights movement from Brown v. Topeka to Black Power, and US escalation, guerrilla war, and mass anti-war protest over Vietnam (1954–75).',
+    'Between 1954 and 1975, the world’s richest superpower fought two fierce battles for its own soul. At home, Black Americans braved police dogs, fire hoses, and segregation laws, moving from Martin Luther King’s peaceful marches to Malcolm X and Black Power. Simultaneously, half a million American troops fought a brutal jungle war in Vietnam against elusive guerrillas. As televised bloodshed sparked riots and campus protests back home, both struggles transformed America forever.',
+
+  // === GCSE — AQA ===
+  aqa_germany:
+    'In 1890, Kaiser Wilhelm II ruled a booming, ambitious empire obsessed with warships and military glory—yet one world war later, his throne was gone. Out of defeat rose Germany’s daring Weimar democracy, surviving hyperinflation before the Great Depression tore it apart. Exploiting mass despair, Adolf Hitler built a Nazi dictatorship grounded in propaganda, secret police terror, and racial persecution. His ambition dragged Germany into a catastrophic second war that ended in ruin and courageous hidden resistance.',
+  aqa_america_opportunity:
+    'In the roaring 1920s, jazz records, skyscrapers, and affordable cars made America look like the land of endless opportunity. Yet millions of farmers, Black Americans, and immigrants were locked out by prejudice and poverty. Then the 1929 Wall Street Crash shattered the dream, forcing President Roosevelt to reinvent government through the New Deal. After wartime recovery brought suburban wealth, civil rights activists, Black Power leaders, and feminists fought to make American equality real.',
+  aqa_conflict_ww1:
+    'By 1914, rival empires had built vast armies, raced for battleships, and tied themselves into tangled alliances. When an assassin struck in Sarajevo, a regional quarrel exploded into world war. Germany’s gamble for a quick victory stalled in France, locking millions into four years of mud, poison gas, and attrition from Verdun and the Somme to Gallipoli. Only Russia’s collapse, American entry, a starving German home front, and Allied breakthroughs in 1918 finally forced the November Armistice.',
+  aqa_conflict_interwar:
+    'When the guns fell silent in November 1918, exhausted leaders met in Paris vowing to prevent another world war. Yet the bitter compromises of Versailles and a toothless League of Nations crumbled under the shock of the Great Depression. As Japan invaded Manchuria and Italy seized Abyssinia, Adolf Hitler tore up the peace treaty piece by piece—gambling that Britain and France would choose appeasement over battle. By September 1939, after the shocking Nazi–Soviet Pact, Europe marched to war again.',
+  aqa_cold_war:
+    'Fresh from defeating Hitler together in 1945, the United States and Soviet Union quickly split the world into two suspicious, nuclear-armed camps. From the Berlin Airlift to communist China, wars in Korea and Vietnam, and the Space Race, superpower rivalry touched every continent. Concrete walls divided Berlin, tanks crushed protests in Hungary and Prague, and missiles in Cuba nearly sparked catastrophe. By 1972, both sides cautiously stepped toward Détente.',
+  aqa_conflict_asia:
+    'Cold War rivalries did not stay cold in Asia—they exploded into two brutal, generation-defining wars. In 1950, North Korea’s sudden invasion pulled American and UN troops into a seesaw struggle against China that froze into a bitter mountain stalemate. Soon after, the United States stepped into Vietnam to halt communism, pouring half a million troops and vast airpower against resilient Vietcong guerrillas. Televised horrors like the Tet Offensive and My Lai split America at home, ending in withdrawal and Saigon’s fall.',
+  aqa_health_people:
+    'A thousand years ago, medieval healers bled patients to balance bodily humours and watched helplessly as the Black Death swept across Britain. Step by step, daring individuals challenged ancient dogma—from Renaissance anatomists and Edward Jenner’s smallpox vaccine to Louis Pasteur’s germ theory, safe surgery, and sewers that conquered cholera. Alongside wartime breakthroughs and penicillin, changing beliefs about government responsibility transformed medicine from a privilege for the rich into Aneurin Bevan’s free National Health Service in 1948.',
+  aqa_power_people:
+    'For over eight hundred years, ordinary people in Britain have asked an awkward question: why should the few rule the many? When rebel barons cornered King John over Magna Carta and medieval peasants marched on London, they began a long, turbulent push for representation and rights. From civil war and regicide to Chartist petitions, anti-slavery boycotts, Suffragette protests, striking workers, and post-war racial-equality campaigns, discover how protest slowly reshaped British democracy.',
+  aqa_migration_empires:
+    'Few nations have been shaped so deeply by arriving and leaving as Britain. Across twelve centuries, Viking raiders, Norman conquerors, and medieval wars forged early English identity before Tudor ships carried trade, colonists, and the horrors of slavery across the Atlantic. Later, Britain built a vast global empire across India and Africa while welcoming refugees from Europe and beyond. As empire unravelled after 1945, arrivals like the Windrush generation and debates over Europe continually redefined what it meant to be British.',
+  aqa_elizabethan_england:
+    'Behind the glittering portraits and roaring crowds at Shakespeare’s Globe lay a queen walking a political tightrope. Across her final thirty-five years, Elizabeth I juggled ambitious courtiers, a restless Parliament, and surging poverty while refusing to marry or name an heir. At home and abroad, Puritan critics, Catholic plots around Mary, Queen of Scots, and Spain’s vast Armada threatened everything she had built. Decide whether her reign was truly a “Golden Age” or an era of constant peril.',
+  aqa_norman_england:
+    'One autumn afternoon in 1066 turned England upside down. After crushing Harold Godwinson at Hastings, Duke William of Normandy faced fierce English rebellions. He answered with hundreds of timber castles, a devastated northern countryside, and a sweeping takeover of estates recorded in the Domesday Book. Vast stone cathedrals and French-speaking lords remade government, law, and the Church. Yet many village peasants kept ploughing the same stubborn strips of mud—revealing dramatic upheaval beside surprising continuity.',
+
+  // === GCSE — OCR ANCIENT HISTORY ===
   ocr_persian_empire:
-    'Follow four Achaemenid kings—Cyrus, Cambyses, Darius, and Xerxes—who built the ancient world’s first multi-continental empire. Test Herodotus against Persian inscriptions and archaeology from Babylon and Persepolis to Marathon and Salamis.',
+    'Out of the rugged highlands of southern Iran, four Persian kings built the ancient world’s first multi-continental superpower, stretching from Egypt and the Aegean to the Indus Valley. Watch Cyrus the Great topple Babylon while honouring local gods, and test Greek rumours of Cambyses II’s “madness” against Egyptian inscriptions. Ride Darius I’s Royal Road past Persepolis before Xerxes I bridges the sea to invade Greece—where Thermopylae and Salamis wrote legends historians still put on trial.',
   ocr_alexander:
-    'Follow Alexander the Great from Pella and Mieza across Granicus, Tyre, and Gaugamela to the edge of India and his mysterious death in Babylon. Weigh Plutarch, Arrian, and Diodorus against coins, mosaics, and Babylonian records.',
+    'Crowned king of Macedon at twenty, Alexander III crossed into Asia convinced that heroes and gods ran in his blood. Within a decade, he toppled the mighty Persian Empire before dying mysteriously in Babylon at thirty-two. Was he a brilliant visionary uniting East and West, or a ruthless, paranoid conqueror who murdered friends and burned Persepolis? Put ancient biographers like Plutarch and Arrian on the witness stand alongside coins, mosaics, and Babylonian diaries to decide.',
   ocr_foundations_of_rome:
-    'Discover how Iron Age huts above the Tiber grew into a fiercely Republican city-state of consuls, tribunes, and bronze laws. Test Livy’s legends of Rome’s kings and early Republic directly against Palatine and Etruscan archaeology.',
+    'How did thatched Iron Age huts beside the marshy Tiber grow into a fierce Republic ruled by consuls, tribunes, and bronze laws? Later Roman writers told thrilling tales of Trojan exiles, wolf-suckled twins, and cruel Etruscan kings overthrown in 509 BC. Yet buried post-holes, tombs, and inscriptions often tell a messier story. Test Rome’s founding myths against real archaeology, and watch ordinary Roman citizens go on military strike to win protection from patricians.',
   ocr_cleopatra:
-    'Look beyond hostile Roman propaganda to weigh Cleopatra VII as scholar, strategist, and Egyptian ruler. Compare Plutarch, Virgil, and Dio against Dendera reliefs and Alexandrian coins through Caesar, Mark Antony, and Actium.',
+    'Brilliant scholar, fluent in nine languages, living goddess to millions of Egyptians—and public enemy number one in Rome. Fighting her own brother for Egypt’s throne, Cleopatra VII gambled on daring alliances first with Julius Caesar and then with Mark Antony. Her goal was simple: keep Egypt independent against Rome’s rising power. After defeat at Actium, her enemy Octavian blackened her reputation for centuries. Compare hostile Roman poems against Cleopatra’s temples and silver coins to uncover the real queen.',
+
+  // === CAMBRIDGE IGCSE ===
+  cie_20c_core:
+    'Twice in one century, world leaders tried to build lasting global peace—and watched fear and ideology tear it apart. After the First World War, the bitter Treaty of Versailles and a weak League of Nations failed to stop Adolf Hitler marching Europe back to war in 1939. After 1945, the victorious superpowers froze into a Cold War fought through crises in Berlin, Cuba, Korea, and Vietnam. Only in 1989 did Eastern Europe peacefully break free.',
+  cie_germany:
+    'Defeated and bankrupt in 1918, Germany gambled on an ambitious new democracy that survived hyperinflation and armed uprisings to flourish in the mid-1920s. Then the Great Depression shattered faith in politicians and opened the door for Adolf Hitler. Within months of becoming Chancellor in 1933, the Nazis replaced freedom with secret police, relentless propaganda, and escalating persecution culminating in the Holocaust. From courageous underground resistance to total war collapse in 1945, confront how dictatorship reshaped every corner of German life.',
+  cie_russia:
+    'In 1905, unarmed protesters marching to the Winter Palace were gunned down in the snow—cracking three centuries of Tsarist autocracy. Twelve years later, catastrophic war and hunger sparked twin revolutions in 1917, handing Russia to Lenin’s Bolsheviks and brutal Civil War. Out of the chaos rose Joseph Stalin, who built an industrial giant at a horrific human price. Forced collectivisation, devastating famine, Gulag camps, and terrifying purges reshaped Soviet life through 1941.',
+  cie_usa:
+    'In the 1920s, assembly lines churned out millions of Model T cars while jazz, cinema, and stock-market fortunes promised endless American prosperity. Yet beneath the glitter ran fierce divisions: Prohibition fuelled gangster empires, farmers struggled, and the Ku Klux Klan spread intolerance. When Wall Street crashed in October 1929, banks collapsed, dust storms buried farms, and millions joined breadlines. Watch President Franklin Roosevelt’s bold New Deal battle both economic ruin and fierce political critics to rebuild American hope before 1941.',
+  cie_ww1:
+    'Germany promised its soldiers a lightning six-week victory in August 1914. Instead, the war stalled on the River Marne, locking Europe into four years of mud, barbed wire, and slaughter from Verdun to the Somme and Passchendaele. Beyond France, battles raged across the Eastern Front, Gallipoli, imperial battlefields, and the high seas while rationing and blockades gripped civilians at home. After Russia collapsed and America entered the fight, exhaustion and revolution finally forced the 1918 Armistice.',
+
+  // === EDEXCEL IGCSE ===
+  igcse_edexcel_germany:
+    'Out of defeat and revolution in 1918 rose Germany’s fragile Weimar Republic, surviving Versailles and hyperinflation before blossoming briefly in the Golden Twenties. When the Great Depression struck, Adolf Hitler exploited despair to seize power and dismantle democracy in months. Through secret police, propaganda, youth movements, and ruthless persecution, the Nazis remade German life before plunging Europe into war. Wartime opposition, the horrors of the Final Solution, and total collapse followed by May 1945.',
+  igcse_edexcel_cold_war:
+    'Even before Nazi Germany surrendered in 1945, deep suspicion divided the United States and the Soviet Union at Tehran, Yalta, and Potsdam. Soon an Iron Curtain split Europe, and the Berlin Airlift, NATO, and a terrifying nuclear arms race locked both superpowers into permanent confrontation. Tanks crushed uprisings in Hungary and Prague, concrete sealed off West Berlin, and missiles in Cuba brought the world to the brink. Only in 1972 did China diplomacy and SALT I open Détente.',
+  igcse_edexcel_ussr:
+    'When Lenin died in 1924, few tipped the quiet party organiser Joseph Stalin to outsmart Leon Trotsky and seize supreme power. Once in charge, Stalin forced millions of peasants onto collective farms—sparking terrible famine—while breakneck Five-Year Plans forged an industrial superpower. Terror kept the system locked down through show trials, secret police, and Siberian labour camps. Then came Hitler’s 1941 invasion, turning Stalin’s dictatorship into a desperate fight for survival at Stalingrad before total victory left the USSR a global superpower.',
+  igcse_edexcel_usa:
+    'During the Roaring Twenties, cheap credit, Model T cars, jazz, and Hollywood cinema made America look unstoppable. Yet beneath the boom lay struggling farms, racial violence, Prohibition gangsters, and harsh limits on immigrants. Everything shattered in October 1929 when the Wall Street Crash triggered mass unemployment, shantytowns, and Dust Bowl ruin. Elected on a promise of action, President Roosevelt launched bold New Deal agencies—sparking fierce clashes with the Supreme Court and rival critics right up to 1941.',
+  igcse_edexcel_medicine:
+    'In 1848, British doctors still blamed deadly cholera outbreaks on foul air, operated without pain relief, and watched patients die of routine infections. Over one astonishing century, pioneers overturned everything. Florence Nightingale rebuilt nursing, John Snow tracked cholera to one street pump, and Pasteur, Koch, and Lister proved invisible germs caused disease. Paired with First World War surgery, penicillin, and bold public health reforms, those breakthroughs culminated in the launch of the free NHS in 1948.',
+  igcse_edexcel_ww1:
+    'For a decade before 1914, rival alliances, a fierce Anglo-German battleship race, and flashpoints in Morocco and the Balkans turned Europe into a tinderbox. Two pistol shots in Sarajevo finally lit the fuse. Germany’s gamble for swift victory failed on the Marne, locking armies into four gruelling years of trench warfare from Verdun and the Somme to Gallipoli and the sea. Starved by naval blockade and battered by fresh American troops in 1918, Germany finally mutinied and surrendered in November.',
 };
 
 /**
- * Abbreviation-safe concise hook extractor (fallback when a unit lacks an explicit `home_hook`).
+ * Abbreviation-safe sentence-preserving blurb extractor (fallback when a unit lacks an explicit `home_hook`).
  */
-function extractConciseHomeHook(rawText, maxSentences = 2, maxWords = 46) {
+function extractConciseHomeHook(rawText, maxSentences = 5, maxWords = 115) {
   const clean = String(rawText || '')
     .replace(/\s+/g, ' ')
     .trim();
@@ -1261,17 +1312,11 @@ function extractConciseHomeHook(rawText, maxSentences = 2, maxWords = 46) {
     wordsSoFar += w;
     if (picked.length >= maxSentences) break;
   }
-  const result = picked.join(' ');
-  const resultWords = result.split(/\s+/).filter(Boolean);
-  if (resultWords.length > maxWords + 8) {
-    return `${resultWords.slice(0, maxWords).join(' ').replace(/[,;:—–-]+$/, '')}…`;
-  }
-  return result;
+  return picked.join(' ');
 }
 
 /**
- * Renders the Uniform Unit Overview Card component across KS2, KS3, and GCSE.
- * Every unit displays a concise 2-sentence hook (<= 46 words).
+ * Renders the Unit Home "The Big Story" Blurb Card across KS1, KS2, KS3, and GCSE/IGCSE.
  * @param {Object} data - The unit data object
  * @param {string} [unitId] - The identifier of the active unit
  * @returns {string} HTML string for the synopsis card
@@ -1298,11 +1343,11 @@ export function renderUnitSynopsis(data, unitId) {
 
   const period = data?.period || config?.period || '';
   const periodBadge = period
-    ? `<span class="archival-shelfmark-stamp" style="font-size: 0.74rem; color: #475569; border-color: #cbd5e1; background: #ffffff;">${period}</span>`
+    ? `<span class="archival-shelfmark-stamp unit-synopsis-period">${period}</span>`
     : '';
 
   if (isKs1UnitId(effectiveUnitId, data)) {
-    const shortHook = extractKs1ShortHook(explicitHook || fullSynopsisText, 30);
+    const shortHook = extractKs1ShortHook(explicitHook || fullSynopsisText, 55);
     return `
       <div class="unit-synopsis-card ks1-synopsis-card" style="background:#FDF8EE;border:2px solid #fdba74;border-left:6px solid #c2410c;border-radius:16px;padding:18px 22px;margin-bottom:20px;font-family:'Lexend',sans-serif;">
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:8px;">
@@ -1341,19 +1386,33 @@ export function renderUnitSynopsis(data, unitId) {
     `;
   }
 
-  const conciseHook = explicitHook || extractConciseHomeHook(fullSynopsisText, 2, 46);
+  const conciseHook = explicitHook || extractConciseHomeHook(fullSynopsisText, 5, 115);
+  const safeDomId = String(effectiveUnitId || 'unit').replace(/[^a-z0-9_-]/gi, '');
 
   return `
-    <div class="unit-synopsis-card uniform-home-overview" style="background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%); border: 1.5px solid #e2e8f0; border-left: 5px solid #1e3a8a; border-radius: 10px; padding: 15px 20px; margin-bottom: 22px; box-shadow: 0 2px 8px rgba(15,23,42,0.03);">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; flex-wrap: wrap; gap: 8px;">
-        <div style="display: flex; align-items: center; gap: 8px;">
-          <span style="background: rgba(30, 58, 138, 0.08); border: 1px solid rgba(30, 58, 138, 0.22); color: #1e3a8a; font-family: 'Inter', system-ui, sans-serif; font-size: 0.7rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; padding: 2.5px 8px; border-radius: 5px;">Unit Overview</span>
+    <div class="unit-synopsis-card uniform-home-overview">
+      <div class="unit-synopsis-header">
+        <div class="unit-synopsis-badge-row">
+          <span class="unit-synopsis-badge">
+            <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+            <span>The Big Story</span>
+          </span>
         </div>
         ${periodBadge}
       </div>
-      <p style="font-family: 'Inter', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.55; color: #1e293b; margin: 0; font-weight: 500;">
+      <p class="unit-synopsis-text" id="unit-synopsis-text-${safeDomId}">
         ${conciseHook.replace(/\*([^*]+)\*/g, '<em>$1</em>')}
       </p>
+      <button
+        type="button"
+        class="unit-synopsis-more-btn no-print"
+        aria-expanded="false"
+        aria-controls="unit-synopsis-text-${safeDomId}"
+        onclick="const card=this.closest('.uniform-home-overview'); if(!card) return; const open=card.classList.toggle('is-expanded'); this.setAttribute('aria-expanded', open ? 'true' : 'false'); const lbl=this.querySelector('span'); if(lbl) lbl.textContent = open ? 'Show less' : 'Read full story';"
+      >
+        <span>Read full story</span>
+        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+      </button>
     </div>
   `;
 }
