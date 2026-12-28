@@ -279,7 +279,7 @@
           "text": "As bread prices soared and emergency paper notes lost value, factory workers armed themselves. Detachments like the Vulkan Factory Red Guards drilled with rifles and wheeled machine guns. By autumn, real force in Petrograd lay with the Soviet.",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
-          "ttsText": "As bread prices soared and emergency paper notes lost value, factory workers armed themselves. Detachments like the Vulkan Factory Red Guards drilled with rifles and wheeled machine guns. By autumn, real force in Petrograd lay with the Soviet.",
+          "ttsText": "As bread prices soared and emergency paper notes lost value, factory workers armed themselves. Detachments like the Vulcan Factory Red Guards drilled with rifles and wheeled machine guns. By autumn, real force in Petrograd lay with the Soviet.",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy"
         },
         {
@@ -1343,10 +1343,10 @@
           "originY": 40,
           "driftScale": 1.13,
           "graphicIdx": 3,
-          "text": "Ordered to overtake Britain’s steel output, millions of farmers built clay backyard furnaces. Families chopped down forests for fuel and melted iron ploughs and cooking woks. The result was brittle, unusable metal while ripe grain rotted unharvested in the fields.",
+          "text": "When ordered to overtake Britain’s steel output, millions of farmers built clay backyard furnaces. Families chopped down forests for fuel and melted iron ploughs and cooking woks. The result was brittle, unusable metal while ripe grain rotted unharvested in the fields.",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
-          "ttsText": "Ordered to overtake Britain’s steel output, millions of farmers built clay backyard furnaces. Families chopped down forests for fuel and melted iron ploughs and cooking woks. The result was brittle, unusable metal while ripe grain rotted unharvested in the fields.",
+          "ttsText": "When ordered to overtake Britain’s steel output, millions of farmers built clay backyard furnaces. Families chopped down forests for fuel and melted iron ploughs and cooking woks. The result was brittle, unusable metal while ripe grain rotted unharvested in the fields.",
           "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction"
         },
         {
@@ -1575,7 +1575,7 @@
               "body": "**State certificates pushed obedience**, whereas oral histories speak after 1976."
             },
             {
-              "kicker": "WHAT'S MISSING",
+              "kicker": "WHAT’S MISSING",
               "title": "Hidden Rural Shock",
               "body": "**Crossing posters with zhiqing memoirs** reveals lost schooling and disillusionment."
             }
@@ -1693,7 +1693,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Sent-Down Youth, 1968",
+          "label": "6. Sent-Down Youth (1964 photo)",
           "image": "/images/russia_china_revolutions/rcr_l5_sent_down_youth.jpg",
           "scale": 1.54,
           "originX": 48,
@@ -1793,7 +1793,7 @@
         "hookQuestion": "Why do historians disagree over whether Russia and China’s revolutions came from above or below?",
         "hookSub": "Cities vs countryside, Stalin & Mao compared, Traditional View (Pipes & Dikötter) vs Modern View (Fitzpatrick, Figes & Mitter).",
         "sourceLabel": "Key Evidence",
-        "provenance": "Young Soviet women raising floral boughs on Red Square, Moscow, 1930s (Public Domain)",
+        "provenance": "May Day Demonstration on Red Square (late 1930s) — Naum Granovsky / Glavarkhiv Moskvy (Mos.ru, CC BY 4.0, Wikimedia Commons)",
         "image": "/images/russia_china_revolutions/rcr_l6_banner_mayday_parade.jpg"
       },
       "graphics": [

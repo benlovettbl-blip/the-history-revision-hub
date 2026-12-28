@@ -436,6 +436,31 @@ const repoHomepages = [
     domain: 'le.ac.uk',
   },
   {
+    match: /Musée des Arts et Métiers|Arts et Métiers/i,
+    url: 'https://www.arts-et-metiers.net',
+    domain: 'arts-et-metiers.net',
+  },
+  {
+    match: /Internet Archive|archive\.org/i,
+    url: 'https://archive.org',
+    domain: 'archive.org',
+  },
+  {
+    match: /HistoryStep/i,
+    url: 'https://historystep.co.uk',
+    domain: 'historystep.co.uk',
+  },
+  {
+    match: /Thomas Fisher|University of Toronto/i,
+    url: 'https://fisher.library.utoronto.ca',
+    domain: 'fisher.library.utoronto.ca',
+  },
+  {
+    match: /Museum of Political History of Russia|Glavarkhiv|Mos\.ru|Russian State Archive|Xinhua/i,
+    url: 'https://commons.wikimedia.org',
+    domain: 'commons.wikimedia.org',
+  },
+  {
     match: /Wikimedia Commons/i,
     url: 'https://commons.wikimedia.org',
     domain: 'commons.wikimedia.org',
@@ -448,7 +473,7 @@ function resolveRepo(repoStr) {
       return entry;
     }
   }
-  return { url: 'https://www.nationalarchives.gov.uk', domain: 'nationalarchives.gov.uk' };
+  return { url: 'https://commons.wikimedia.org', domain: 'commons.wikimedia.org' };
 }
 
 function buildHtml(targetUnitId = null) {

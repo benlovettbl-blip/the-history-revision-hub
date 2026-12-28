@@ -23,6 +23,8 @@ fs.mkdirSync(RENDERS_DIR, { recursive: true });
 
 const topo50m = JSON.parse(fs.readFileSync(path.join(ROOT, 'node_modules', 'world-atlas', 'countries-50m.json'), 'utf8'));
 const worldFC = rewindForD3(topojson.feature(topo50m, topo50m.objects.countries));
+const land50m = JSON.parse(fs.readFileSync(path.join(ROOT, 'node_modules', 'world-atlas', 'land-50m.json'), 'utf8'));
+const landFC = rewindForD3(topojson.feature(land50m, land50m.objects.land));
 
 function esc(s) {
   return String(s || '')
@@ -178,7 +180,7 @@ const maps = [];
   const focus = new Set(['Turkey', 'Egypt', 'Iraq', 'Greece', 'India', 'Pakistan', 'Bangladesh', 'China', 'Mexico', 'Peru', 'Bolivia', 'Spain', 'Italy', 'Germany', 'United Kingdom']);
   const body = `
     ${renderWorldBase(proj, focus, '#efe4cc', '#e5dfd2')}
-    <path d="${curveBetween(proj, [-65.75, -19.58], [-5.98, 37.39], -52)}" fill="none" stroke="#1d4ed8" stroke-width="2.6" stroke-dasharray="7 4" marker-end="url(#arrBlue)"/>
+    <path d="${polylinePath(proj, [[-65.75, -19.58], [-58.4, -34.6], [-40.0, -24.0], [-28.0, -4.0], [-30.0, 22.0], [-5.98, 37.39]])}" fill="none" stroke="#1d4ed8" stroke-width="2.6" stroke-dasharray="7 4" marker-end="url(#arrBlue)"/>
     <path d="${polylinePath(proj, [[-99.9, 16.86], [-115, 16.2], [-126, 15.8]])}" fill="none" stroke="#0f766e" stroke-width="2.6" marker-end="url(#arrTeal)"/>
     <path d="${polylinePath(proj, [[150, 15.6], [136, 15.2], [122.2, 14.7]])}" fill="none" stroke="#0f766e" stroke-width="2.6" marker-end="url(#arrTeal)"/>
     <path d="${polylinePath(proj, [[121.8, 31.2], [120.5, 23.8], [113.5, 21.5], [104.2, 1.5], [96.5, 5.5], [75.78, 11.25]])}" fill="none" stroke="#b45309" stroke-width="2.6" marker-end="url(#arrAmber)"/>
@@ -227,7 +229,7 @@ const maps = [];
     <path d="${curveBetween(proj, [28.97, 41.01], [16.37, 48.21], -22)}" fill="none" stroke="#991b1b" stroke-width="2.6" marker-end="url(#arrRed)"/>
     <path d="${curveBetween(proj, [28.97, 41.01], [31.23, 30.04], 24)}" fill="none" stroke="#b45309" stroke-width="2.6" marker-end="url(#arrAmber)"/>
     <path d="${curveBetween(proj, [28.97, 41.01], [44.36, 33.31], -16)}" fill="none" stroke="#b45309" stroke-width="2.4" stroke-dasharray="6 4" marker-end="url(#arrAmber)"/>
-    <path d="${curveBetween(proj, [28.97, 41.01], [3.05, 36.75], 36)}" fill="none" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="6 4" marker-end="url(#arrTeal)"/>
+    <path d="${polylinePath(proj, [[28.97, 41.01], [25.6, 37.8], [21.0, 35.6], [14.5, 35.4], [8.5, 37.6], [3.05, 36.75]])}" fill="none" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="6 4" marker-end="url(#arrTeal)"/>
     ${regionLabel(proj, 17, 35.5, 'MEDITERRANEAN SEA', { color: '#477096', italic: true, fontSize: 11.5, halo: '#dce8f2' })}
     ${regionLabel(proj, 34.5, 43.3, 'BLACK SEA', { color: '#477096', italic: true, fontSize: 11, halo: '#dce8f2' })}
     ${pinSvg(proj, 28.97, 41.01, 'Constantinople / Istanbul', { fill: '#991b1b', anchor: 'start', dx: 10, dy: -6, sub: 'Conquered 1453' })}
@@ -300,27 +302,34 @@ const maps = [];
 }
 
 // =========================================================================
-// MAP 2B: L2 BLANK OUTLINE MONO MAP (680×265) — ZERO BOXES, DOTS OR LABELS!
+// MAP 2B: L2 BLANK OUTLINE MONO MAP (680×265) — ZOOMED SOUTH ASIA, COASTLINES ONLY (ZERO 1947 PARTITION LINES!)
 // =========================================================================
 {
   const W = 680, H = 265;
   const proj = d3Geo.geoMercator()
-    .fitExtent([[12, 8], [W - 12, H - 8]], geoBox(56, 4.5, 104, 37.5))
+    .fitExtent([[48, 8], [W - 48, H - 8]], geoBox(64, 10, 96, 36.5))
     .clipExtent([[-2, -2], [W + 2, H + 2]]);
   const pathGen = d3Geo.geoPath(proj);
-  const paths = worldFC.features
-    .filter((f) => ((f.properties && f.properties.name) || '') !== 'Antarctica')
+  const paths = landFC.features
     .map((f) => {
       const d = cleanPath(pathGen(f));
       if (!d) return '';
-      return `<path d="${d}" fill="none" stroke="#000000" stroke-width="0.95" stroke-linejoin="round"/>`;
+      return `<path d="${d}" fill="none" stroke="#000000" stroke-width="1.05" stroke-linejoin="round"/>`;
     })
     .filter(Boolean)
     .join('\n  ');
+  // Subtle natural river references (Indus + Ganges) for classroom orientation (zero labels/dots!)
+  const indus = cleanPath(pathGen({ type: 'LineString', coordinates: [[79.0, 32.0], [74.8, 34.8], [72.2, 32.5], [70.5, 29.0], [68.4, 25.5], [67.4, 24.0]] }));
+  const ganges = cleanPath(pathGen({ type: 'LineString', coordinates: [[78.9, 30.9], [78.1, 29.8], [80.3, 26.5], [83.0, 25.3], [86.0, 25.2], [89.5, 24.2], [90.6, 22.3]] }));
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" preserveAspectRatio="xMidYMid meet">
+  <defs><clipPath id="eme-map-clip"><rect x="0" y="0" width="${W}" height="${H}"/></clipPath></defs>
   <rect x="0" y="0" width="${W}" height="${H}" fill="#ffffff"/>
+  <g clip-path="url(#eme-map-clip)">
   ${paths}
+  <path d="${indus}" fill="none" stroke="#64748b" stroke-width="0.6" stroke-dasharray="3 2"/>
+  <path d="${ganges}" fill="none" stroke="#64748b" stroke-width="0.6" stroke-dasharray="3 2"/>
+  </g>
 </svg>`;
   fs.writeFileSync(path.join(OUT_DIR, 'eme_l2_mughal_blank_outline_mono.svg'), svg, 'utf8');
   const pts = [
@@ -329,6 +338,7 @@ const maps = [];
     ['agra', 78.01, 27.18],
     ['surat', 72.83, 21.17],
     ['dhaka', 90.41, 23.81],
+    ['kabul', 69.17, 34.52],
   ];
   console.log('📍 L2 Blank mono map exact pin coords (viewBox 0 0 680 265):');
   for (const [id, lon, lat] of pts) {
@@ -409,7 +419,7 @@ const maps = [];
     W,
     svg: frameSvg({
       W, H, mapTop, footerH,
-      title: 'Printing Presses, Shared Scholarship & Scientific Networks (1450–1687)',
+      title: 'Printing Presses, Shared Scholarship & Scientific Networks (1450–1705)',
       subtitle: 'How Arabic optics, Greek manuscripts, movable type, and printed books carried new science across Europe',
       legendItems: [
         { x: 24, type: 'line', color: '#0f766e', label: 'Arabic & Greek scholarship flow' },

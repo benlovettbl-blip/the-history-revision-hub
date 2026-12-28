@@ -369,7 +369,7 @@
         "hookQuestion": "What made Mughal India one of the wealthiest and most significant empires of the early modern world?",
         "hookSub": "Babur’s Panipat cannons, Akbar’s Sulh-i-kul toleration, Bengal muslins, Empress Nur Jahan’s coins, and the Taj Mahal.",
         "sourceLabel": "Key Evidence",
-        "provenance": "Taj Mahal & Mughal gardens, Agra (CC BY-SA)",
+        "provenance": "Taj Mahal & Mughal gardens, Agra — Diego Delso (CC BY-SA 3.0, Wikimedia Commons)",
         "image": "/images/early_modern_empires/eme_l2_taj_mahal_agra.jpg"
       },
       "graphics": [
@@ -605,7 +605,7 @@
           "text": "At Fatehpur Sikri, Akbar invited Muslim, Hindu, Jain, Zoroastrian, and Jesuit thinkers to debate openly. Historian Abu’l-Fazl recorded this vision in the Akbarnama, showing how toleration built real stability.",
           "ttsText": "At fah-teh-POOR SEEK-ree, Akbar invited Muslim, Hindu, Jain, Zor-oh-AS-tree-un, and Jesuit thinkers to debate openly. Historian ah-bool FAH-zull recorded this vision in the ak-bar-NAH-mah, showing how toleration built real stability.",
           "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction",
-          "graphicIdx": 2
+          "graphicIdx": 1
         },
         {
           "id": "b4",
@@ -618,9 +618,9 @@
           "originY": 48,
           "driftScale": 1.12,
           "text": "Finance minister Todar Mal measured soil quality carefully and lowered taxes when rains failed. Booming farms and Bengal muslin workshops generated roughly a quarter of global output. French doctor François Bernier was astonished.",
-          "ttsText": "Finance minister TOH-dar Mahl measured soil quality carefully and lowered taxes when rains failed. Booming farms and Bengal muslin workshops generated roughly a quarter of global output. French doctor Frahn-SWAH Bair-NYAY was astonished.",
+          "ttsText": "Finance minister TOH-dar Mahl measured soil quality carefully and lowered taxes when rains failed. Booming farms and Bengal cotton MUZ-lin workshops generated roughly a quarter of global output. French doctor Frahn-SWAH Bair-NYAY was astonished.",
           "style": "lively, clear, warm early-30s modern British male history podcaster speaking crisply at an engaging revision pace (150–160 WPM)",
-          "graphicIdx": 3
+          "graphicIdx": 2
         },
         {
           "id": "b5",
@@ -635,7 +635,7 @@
           "text": "When Emperor Jahangir grew ill, Empress Nur Jahan stepped forward as co-ruler. She signed royal farmans, backed merchant ships, shot four tigers in Malwa in 1617, and struck Patna silver rupees bearing her own name.",
           "ttsText": "When Emperor jah-hahn-GEER grew ill, Empress NOOR jah-HAHN stepped forward as co-ruler. She signed royal far-MAHNS, backed merchant ships, shot four tigers in MAHL-wah in sixteen seventeen, and struck Patna silver rupees bearing her own name.",
           "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction",
-          "graphicIdx": 4
+          "graphicIdx": 3
         },
         {
           "id": "b6",
@@ -724,7 +724,7 @@
         "hookQuestion": "How far did China shift from outward sea voyages to a closed land empire between 1405 and 1750?",
         "hookSub": "Zheng He’s seven voyages, Beijing’s Forbidden City, Jingdezhen porcelain, Single Whip silver taxes, and Kangxi.",
         "sourceLabel": "Key Evidence",
-        "provenance": "Hall of Supreme Harmony, Forbidden City, Beijing (CC BY-SA)",
+        "provenance": "Hall of Supreme Harmony, Forbidden City, Beijing — Marcin Białek (CC BY-SA 4.0, Wikimedia Commons)",
         "image": "/images/early_modern_empires/eme_l3_forbidden_city_hall.jpg"
       },
       "graphics": [
@@ -746,7 +746,7 @@
             {
               "label": "2 · MALINDI 1415",
               "title": "East African Giraffe",
-              "sub": "Diplomatic gifts reached **Beijing’s Ming court**",
+              "sub": "Diplomatic gifts reached **Nanjing’s Ming court**",
               "tone": "blue"
             }
           ]
@@ -943,7 +943,7 @@
           "originY": 44,
           "driftScale": 1.12,
           "text": "Then Ming priorities shifted inland. Rebuilding Beijing’s Forbidden City and the Grand Canal drained state funds. After Mongol raids hit hard in 1449, officials like Liu Daxia hid fleet logs to protect northern borders.",
-          "ttsText": "Then Ming priorities shifted inland. Rebuilding Beijing’s Forbidden City and the Grand Canal drained state funds. After Mongol raids hit hard in fourteen forty-nine, officials like Lyoo dah-SHAH hid fleet logs to protect northern borders.",
+          "ttsText": "Then Ming priorities shifted inland. Rebuilding Beijing’s Forbidden City and the Grand Canal drained state funds. After Mongol raids hit hard in fourteen forty-nine, officials like Lee-oo Dah-shyah hid fleet logs to protect northern borders.",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "graphicIdx": 1
         },
@@ -975,7 +975,7 @@
           "text": "Under the Single Whip tax reform, Ming peasants paid state taxes in silver. Because China held limited mines, it pulled silver from Japan and Spanish America via Manila in return for silk, tea, and porcelain.",
           "ttsText": "Under the Single Whip tax reform, Ming peasants paid state taxes in silver. Because China held limited mines, it pulled silver from Japan and Spanish America via Mah-NILL-ah in return for silk, tea, and porcelain.",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
-          "graphicIdx": 3
+          "graphicIdx": 2
         },
         {
           "id": "b5",
@@ -987,10 +987,10 @@
           "originX": 48,
           "originY": 56,
           "driftScale": 1.13,
-          "text": "After 1644, Manchu Qing rulers took Beijing and expanded China’s land borders across Inner Asia. The Kangxi Emperor studied maps and star instruments with Chinese and Jesuit astronomers while setting strict Canton trade rules.",
-          "ttsText": "After sixteen forty-four, Man-CHOO Ching rulers took Beijing and expanded China’s land borders across Inner Asia. The Kahng-SHEE Emperor studied maps and star instruments with Chinese and Jesuit astronomers while setting strict Canton trade rules.",
+          "text": "After 1644, Manchu Qing rulers took Beijing and expanded China’s land borders across Inner Asia. The Kangxi Emperor studied maps and star instruments with Chinese and Jesuit astronomers, while later Qing emperors tightened Canton port rules on China’s own terms.",
+          "ttsText": "After sixteen forty-four, Man-CHOO Ching rulers took Beijing and expanded China’s land borders across Inner Asia. The Kahng-SHEE Emperor studied maps and star instruments with Chinese and Jesuit astronomers, while later Ching emperors tightened Canton port rules on China’s own terms.",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
-          "graphicIdx": 4
+          "graphicIdx": 3
         },
         {
           "id": "b6",
@@ -1077,7 +1077,7 @@
         "hookQuestion": "What were the most far-reaching consequences of the printing press and shared global scholarship for European knowledge?",
         "hookSub": "Gutenberg’s press, Ibn al-Haytham’s Optics, Copernicus, Galileo’s Moon sketches, Newton’s Principia, and Merian.",
         "sourceLabel": "Key Evidence",
-        "provenance": "Open Gutenberg Bible printed in Mainz, c. 1455 (Public Domain / CC BY)",
+        "provenance": "Open Gutenberg Bible, Lenox Copy (NYPL) — NYC Wanderer / Kevin Eng (CC BY-SA 2.0, Wikimedia Commons)",
         "image": "/images/early_modern_empires/eme_l4_gutenberg_bible.jpg"
       },
       "graphics": [
@@ -1313,7 +1313,7 @@
           "text": "Instrument makers built on that same bridge. In 1569, Flemish craftsmen engraved gilt-brass astrolabes using sky geometry honed in Baghdad and Córdoba. Shared maths and instruments sharpened every new observation.",
           "ttsText": "Instrument makers built on that same bridge. In fifteen sixty-nine, Flemish craftsmen engraved gilt-brass astrolabes using sky geometry honed in Baghdad and KOR-doh-bah. Shared maths and instruments sharpened every new observation.",
           "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction",
-          "graphicIdx": 2
+          "graphicIdx": 1
         },
         {
           "id": "b4",
@@ -1328,7 +1328,7 @@
           "text": "In 1543, two printed books shook ancient authority at once. Nicolaus Copernicus placed the Sun at the centre of orbits. Meanwhile, Andreas Vesalius used real human dissections to correct ancient Roman anatomy.",
           "ttsText": "In fifteen forty-three, two printed books shook ancient authority at once. Nee-koh-LOW-us koh-PER-nih-kus placed the Sun at the centre of orbits. Meanwhile, Ahn-DRAY-us veh-SAY-lee-us used real human dissections to correct ancient Roman anatomy.",
           "style": "lively, clear, warm early-30s modern British male history podcaster speaking crisply at an engaging revision pace (150–160 WPM)",
-          "graphicIdx": 3
+          "graphicIdx": 2
         },
         {
           "id": "b5",
@@ -1343,7 +1343,7 @@
           "text": "In 1610, Galileo pointed a telescope upward and printed five Moon sketches showing jagged craters plus four moons circling Jupiter. Rome placed him under house arrest in 1633, yet Dutch presses kept printing his work.",
           "ttsText": "In sixteen ten, Gal-ih-LAY-oh pointed a telescope upward and printed five Moon sketches showing jagged craters plus four moons circling Jupiter. Rome placed him under house arrest in sixteen thirty-three, yet Dutch presses kept printing his work.",
           "style": "warm, crisp, expressive early-30s Scottish British history podcaster speaking at an engaging revision pace (150–160 WPM) with sparkling diction",
-          "graphicIdx": 4
+          "graphicIdx": 3
         },
         {
           "id": "b6",
@@ -1433,7 +1433,7 @@
         "hookQuestion": "What can Indigenous codices, khipu cords, and Spanish letters reveal about why Aztec and Inca empires fell and what survived?",
         "hookSub": "Tenochtitlán and Cusco, Malintzin and Tlaxcala, 1520 smallpox, Guaman Poma’s khipu, and Potosí silver.",
         "sourceLabel": "Key Evidence",
-        "provenance": "Sacsayhuamán megalithic stonework, Cusco, Peru (CC BY-SA)",
+        "provenance": "Sacsayhuamán megalithic stonework, Cusco, Peru — Diego Delso (CC BY-SA 4.0, Wikimedia Commons)",
         "image": "/images/early_modern_empires/eme_l5_sacsayhuaman_cusco.jpg"
       },
       "graphics": [
@@ -1593,10 +1593,10 @@
           "opts": [
             "Because no silver ore was ever found in the Andes",
             "Because Spanish soldiers refused to dig tunnels",
-            "Because forced Indigenous mita labourers suffered terrible death rates underground"
+            "Because coerced Indigenous miners faced brutal conditions underground"
           ],
           "ans": 2,
-          "fb": "Forced mita mining in today’s Bolivia inflicted brutal conditions and mercury poisoning while enriching global trade."
+          "fb": "Spain opened Potosí in 1545; coerced labour — later formalised as the mita draft in 1573 — inflicted deadly conditions and mercury poisoning."
         },
         {
           "q": "How did Felipe Guaman Poma de Ayala preserve Andean memory around 1615?",
@@ -1669,7 +1669,7 @@
           "text": "Then an unseen killer struck. Nahua elders recorded in the Florentine Codex how smallpox swept Tenochtitlán in autumn 1520, leaving families too sick to find food or water. Disease soon raced south ahead of Pizarro.",
           "ttsText": "Then an unseen killer struck. NAH-wah elders recorded in the Florentine Codex how smallpox swept teh-noch-teet-LAHN in autumn fifteen twenty, leaving families too sick to find food or water. Disease soon raced south ahead of Pee-ZAH-roh.",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
-          "graphicIdx": 2
+          "graphicIdx": 1
         },
         {
           "id": "b4",
@@ -1684,7 +1684,7 @@
           "text": "Epidemic and royal civil war split the Inca before Pizarro captured Atahualpa at Cajamarca in 1532. Yet Andean resistance held out for forty years, while knotted khipu cords kept tracking harvests and local records.",
           "ttsText": "Epidemic and royal civil war split the Inca before Pee-ZAH-roh captured ah-tah-WAHL-pah at kah-hah-MAR-kah in fifteen thirty-two. Yet Andean resistance held out for forty years, while knotted KEE-poo cords kept tracking harvests and local records.",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
-          "graphicIdx": 3
+          "graphicIdx": 2
         },
         {
           "id": "b5",
@@ -1701,7 +1701,7 @@
           "text": "Around 1615, Andean nobleman Felipe Guaman Poma sent twelve hundred illustrated pages condemning colonial abuses to Spain’s king. Paired carved wooden keros, Quechua speech, and Nahuatl books proved Indigenous life survived.",
           "ttsText": "Around sixteen fifteen, Andean nobleman Feh-LEE-peh Gwah-MAHN POH-mah sent twelve hundred illustrated pages condemning colonial abuses to Spain’s king. Paired carved wooden KEH-rohs, KETCH-wah speech, and NAH-waht-ul books proved Indigenous life survived.",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
-          "graphicIdx": 4
+          "graphicIdx": 3
         },
         {
           "id": "b6",
@@ -1781,7 +1781,7 @@
     {
       "lessonId": "l6_early_modern_global_comparison",
       "num": "06",
-      "shortTitle": "Why Europe Was Not Yet #1",
+      "shortTitle": "Why Europe Was Not Yet Number One",
       "label": "Ruling Diverse Worlds: Why Europe Was Not Yet Number One (1450–1750)",
       "takeaway": "Modern historians like Kenneth Pomeranz and Sanjay Subrahmanyam reject old Eurocentric views: in 1700 Asian empires still led world output, pulling American silver east across connected oceans.",
       "cover": {
@@ -1790,7 +1790,7 @@
         "hookQuestion": "Why do modern historians reject the traditional view that Europe already dominated world wealth and power by 1700?",
         "hookSub": "Spanish Pieces of Eight, Manila galleons, Ortelius’s 1570 atlas, Kenneth Pomeranz, and Sanjay Subrahmanyam.",
         "sourceLabel": "Key Evidence",
-        "provenance": "Asian silk, painted fan, and lacquerware from the Manila Galleon trade (CC BY-SA)",
+        "provenance": "Manila Galleon San Diego (1600) cargo — AlejandroLinaresGarcia (CC BY-SA 4.0, Wikimedia Commons)",
         "image": "/images/early_modern_empires/eme_l6_manila_galleon_goods.jpg"
       },
       "graphics": [

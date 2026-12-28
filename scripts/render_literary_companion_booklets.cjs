@@ -3079,20 +3079,47 @@ function buildClientAutoFitAndSchoolScript() {
 
             // Fallback safety down-step if even minPt=11.4 slightly overflowed a very tall 269w+5-whisper story
             if (chosen === null) {
-              for (var fStep = 1; fStep <= 10; fStep++) {
-                var downPt = minPt - fStep * 0.25;
-                if (downPt < 10.6) break;
-                prose.style.fontSize = downPt.toFixed(2) + 'pt';
-                prose.style.lineHeight = '1.42';
-                if (artFrame) artFrame.style.height = '29mm';
-                for (var wi0 = 0; wi0 < whispers.length; wi0++) {
-                  whispers[wi0].style.fontSize = '7.75pt';
-                  whispers[wi0].style.padding = '2px 0';
+              if (stanzas.length >= 4) {
+                for (var vStep = 1; vStep <= 14; vStep++) {
+                  var vPt = Math.max(9.4, minPt - vStep * 0.16);
+                  var vLh = Math.max(1.18, 1.40 - vStep * 0.018);
+                  if (prose) {
+                    prose.style.fontSize = vPt.toFixed(2) + 'pt';
+                    prose.style.lineHeight = vLh.toFixed(2);
+                  }
+                  if (canvas) canvas.style.padding = '5px 10px';
+                  if (artFrame) artFrame.style.height = '28mm';
+                  for (var vs = 0; vs < stanzas.length; vs++) {
+                    stanzas[vs].style.padding = '2px 8px';
+                    stanzas[vs].style.marginBottom = vs === stanzas.length - 1 ? '0px' : '3px';
+                  }
+                  for (var vw = 0; vw < whispers.length; vw++) {
+                    whispers[vw].style.fontSize = '7.6pt';
+                    whispers[vw].style.padding = '1.5px 0';
+                  }
+                  var vClr = ftr.getBoundingClientRect().top - sMain.lastElementChild.getBoundingClientRect().bottom;
+                  var vHoriz = !prose || prose.scrollWidth <= prose.clientWidth + 1;
+                  if (page.scrollHeight <= page.clientHeight + 1 && vClr >= 7 && vHoriz) {
+                    chosen = -vStep;
+                    break;
+                  }
                 }
-                var clr0 = ftr.getBoundingClientRect().top - sMain.lastElementChild.getBoundingClientRect().bottom;
-                if (page.scrollHeight <= page.clientHeight + 1 && clr0 >= 5) {
-                  chosen = -fStep;
-                  break;
+              } else {
+                for (var fStep = 1; fStep <= 10; fStep++) {
+                  var downPt = minPt - fStep * 0.25;
+                  if (downPt < 10.6) break;
+                  prose.style.fontSize = downPt.toFixed(2) + 'pt';
+                  prose.style.lineHeight = '1.42';
+                  if (artFrame) artFrame.style.height = '29mm';
+                  for (var wi0 = 0; wi0 < whispers.length; wi0++) {
+                    whispers[wi0].style.fontSize = '7.75pt';
+                    whispers[wi0].style.padding = '2px 0';
+                  }
+                  var clr0 = ftr.getBoundingClientRect().top - sMain.lastElementChild.getBoundingClientRect().bottom;
+                  if (page.scrollHeight <= page.clientHeight + 1 && clr0 >= 5) {
+                    chosen = -fStep;
+                    break;
+                  }
                 }
               }
             }

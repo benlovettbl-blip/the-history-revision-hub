@@ -57,10 +57,23 @@
         "viewBox": "0 0 680 265",
         "pins": [
           {
-            "id": "panipat",
+            "id": "kabul",
             "num": 1,
-            "x": 319.0,
-            "y": 75.3,
+            "x": 247.7,
+            "y": 28.7,
+            "label": "Kabul (Babur’s Base)",
+            "group": "secondary",
+            "stageRef": "[2.1]",
+            "hint": "Check [2.1]: Where did Babur launch his 1526 campaign into northern India?",
+            "check": "From Kabul, Babur crossed the mountain passes into northern India to face Ibrahim Lodi.",
+            "mapLabel": "Kabul",
+            "labelPos": "left"
+          },
+          {
+            "id": "panipat",
+            "num": 2,
+            "x": 314.1,
+            "y": 80.3,
             "label": "Panipat (1526)",
             "group": "primary",
             "stageRef": "[2.1]",
@@ -70,36 +83,23 @@
             "labelPos": "right"
           },
           {
-            "id": "fatehpur_sikri",
-            "num": 2,
-            "x": 323.8,
-            "y": 93.4,
-            "label": "Fatehpur Sikri",
-            "group": "secondary",
-            "stageRef": "[2.2]",
-            "hint": "Check [2.2]: What hall did Akbar build here for open debates?",
-            "check": "The Ibadat Khana hosted Muslim, Hindu, Jain, Zoroastrian, and Jesuit thinkers under Sulh-i-kul.",
-            "mapLabel": "Fatehpur Sikri",
-            "labelPos": "left"
-          },
-          {
             "id": "agra",
             "num": 3,
-            "x": 326.2,
-            "y": 92.7,
-            "label": "Agra Capital",
+            "x": 323,
+            "y": 101.7,
+            "label": "Agra & Fatehpur Sikri",
             "group": "primary",
-            "stageRef": "[2.4–2.5]",
-            "hint": "Check [2.4–2.5]: Link Nur Jahan’s court and Shah Jahan’s monument.",
-            "check": "Imperial heartland where Nur Jahan ruled as co-sovereign and Shah Jahan raised the white marble Taj Mahal.",
-            "mapLabel": "Agra",
+            "stageRef": "[2.2, 2.4–2.5]",
+            "hint": "Check [2.2, 2.4–2.5]: Name Akbar’s debate hall, Nur Jahan’s court, and Shah Jahan’s marble tomb here.",
+            "check": "Fatehpur Sikri hosted Muslim, Hindu, Jain, Zoroastrian, and Jesuit debates; nearby Agra saw Nur Jahan rule and the Taj Mahal rise.",
+            "mapLabel": "Agra & Fatehpur",
             "labelPos": "right"
           },
           {
             "id": "surat",
             "num": 4,
-            "x": 290.4,
-            "y": 138.3,
+            "x": 278.9,
+            "y": 157.9,
             "label": "Surat Port",
             "group": "secondary",
             "stageRef": "[2.3]",
@@ -111,8 +111,8 @@
           {
             "id": "dhaka",
             "num": 5,
-            "x": 412.0,
-            "y": 118.5,
+            "x": 428.8,
+            "y": 133.6,
             "label": "Dhaka (Bengal)",
             "group": "primary",
             "stageRef": "[2.3]",
@@ -179,6 +179,12 @@
         }
       ],
       "prompts": [
+        {
+          "id": "q1",
+          "stageRef": "[3.2]",
+          "hint": "Check [3.2]: What northern shock in 1449 pulled Ming funds inland from sea fleets?",
+          "check": "Mongol raids captured a Ming emperor in 1449, shifting silver toward Beijing, the Grand Canal, and the Great Wall."
+        },
         {
           "id": "closingPrompt",
           "stageRef": "[3.3, 3.5]",

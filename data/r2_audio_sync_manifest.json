@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-28T12:35:49.339Z",
+  "updatedAt": "2026-12-28T16:59:53.395Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -284512,11 +284512,11 @@
       "uploadedAt": "2026-12-28T03:09:07.924Z"
     },
     "audio/visual_sheets/early_modern_empires/l03_cinema.mp3": {
-      "sha256": "afe93b41c1732c0988b7b1fa1edbc08bffb061a09341114394ec23598df1bc43",
-      "md5": "cc1e9162af777f03c525547f2998b5ee",
-      "bytes": 1595853,
-      "mtimeMs": 1798428264596,
-      "uploadedAt": "2026-12-28T03:24:46.082Z"
+      "sha256": "9cfbbbd339a5056ef7d09a0868f253e59247ce9a7c7f14d58f93d720f349172f",
+      "md5": "676e54166525558f3708927b36801e71",
+      "bytes": 1630701,
+      "mtimeMs": 1798476299372,
+      "uploadedAt": "2026-12-28T16:45:00.447Z"
     },
     "audio/visual_sheets/early_modern_empires/l06_cinema.mp3": {
       "sha256": "b403238f7610798c39d07fae388b4e96bd6db599ddbac5857d19185abf98c198",
@@ -284533,11 +284533,11 @@
       "uploadedAt": "2026-12-28T03:09:07.974Z"
     },
     "audio/visual_sheets/early_modern_empires/l02_cinema.mp3": {
-      "sha256": "c9883d3029b8f5df9722d17200fffdf2bb3e34711bd549b1eaeefd091e545258",
-      "md5": "86dadc788aa2acd765910ed2e8cff45e",
-      "bytes": 1577709,
-      "mtimeMs": 1798427126688,
-      "uploadedAt": "2026-12-28T03:09:07.975Z"
+      "sha256": "a6f20184d398543566636130fc66ff9cec13fe917a47f8e4de2855ffd49fbd72",
+      "md5": "e08630cba64363749afe1915f5b57535",
+      "bytes": 1580589,
+      "mtimeMs": 1798476294408,
+      "uploadedAt": "2026-12-28T16:45:00.497Z"
     },
     "audio/lessons/russia_china_revolutions/l2_civil_war_stalin_terror_b2.mp3": {
       "sha256": "3a351ce449ce46e496769f8dcd458820a0873107b2fba833dd8a6f076541d762",
@@ -285492,11 +285492,11 @@
       "uploadedAt": "2026-12-28T12:31:22.540Z"
     },
     "audio/source_tours/rcr_l5_src_a.mp3": {
-      "sha256": "8fdcde32bab753686f968c0e2178f44cfb7c4a8c051c30bd6cfa3df1a4857c1f",
-      "md5": "e395cd25c24cf0b433b67390209a7e45",
-      "bytes": 225597,
-      "mtimeMs": 1798460635534,
-      "uploadedAt": "2026-12-28T12:31:22.551Z"
+      "sha256": "04e0d732306e671e277d45d56bc546f5279b8b22e82a5990a3a00021d6876826",
+      "md5": "7e182b99da44bd058a7ef175da93d65b",
+      "bytes": 237549,
+      "mtimeMs": 1798476429674,
+      "uploadedAt": "2026-12-28T16:59:53.395Z"
     },
     "audio/source_tours/rcr_l4_src_b.mp3": {
       "sha256": "598ddc112f30cd382544906e3f13279e3a80c2c1da911091ea56e71bcd346af1",
@@ -285530,21 +285530,21 @@
       "sha256": "5087f63600b4df58a0b124236b0ebcfd122333567c7604273c31fe55cf3a697b",
       "md5": "c994c4bf1f6c9a790780db1c4e99b07f",
       "bytes": 1175661,
-      "mtimeMs": 1798460920877,
+      "mtimeMs": 1798462109212,
       "uploadedAt": "2026-12-28T12:31:22.640Z"
     },
     "audio/visual_sheets/russia_china_revolutions/l01_cinema.mp3": {
-      "sha256": "a4dd728ec61e99a4fb50549283683ed25a925fe32cc4606f4a548a2bfb66a833",
-      "md5": "83340ecd08ca260babd0ef79f7ca1adf",
-      "bytes": 1717677,
-      "mtimeMs": 1798461348319,
-      "uploadedAt": "2026-12-28T12:35:49.339Z"
+      "sha256": "126b9c1aa45abddede8936bfb654a2573a03007a4113ece4f04c7e1b2e9d0810",
+      "md5": "c949a146c99d5fcb4b66d32fadf3c4f3",
+      "bytes": 1713933,
+      "mtimeMs": 1798476417151,
+      "uploadedAt": "2026-12-28T16:47:03.625Z"
     },
     "audio/source_tours/rcr_unit_cover_score.mp3": {
       "sha256": "40e4fd9f7e5878e8092f3144a543e369b4d56ca239ba5cef01d64a45db5f03d2",
       "md5": "b205b9ba11f9eb6df66cad7b6c6b56d7",
       "bytes": 1763623,
-      "mtimeMs": 1798460928456,
+      "mtimeMs": 1798462116697,
       "uploadedAt": "2026-12-28T12:31:22.717Z"
     },
     "audio/visual_sheets/russia_china_revolutions/l02_cinema.mp3": {
@@ -285569,11 +285569,11 @@
       "uploadedAt": "2026-12-28T12:33:18.480Z"
     },
     "audio/visual_sheets/russia_china_revolutions/l04_cinema.mp3": {
-      "sha256": "5272439faf69fd3a70ce5dd0feaf39a883430de621d1a443055feac28ff4212a",
-      "md5": "a5b87e4e6fdf4b6821a93a3237c98a7e",
-      "bytes": 1826253,
-      "mtimeMs": 1798461072511,
-      "uploadedAt": "2026-12-28T12:31:22.792Z"
+      "sha256": "f19937b73870f791a922e5f8cee10107e50e431bfa685a995aec5cec4adc95ce",
+      "md5": "669a0cdbe15884aa19199e1be29bcbc3",
+      "bytes": 1827405,
+      "mtimeMs": 1798476422516,
+      "uploadedAt": "2026-12-28T16:47:03.651Z"
     },
     "audio/visual_sheets/russia_china_revolutions/l05_cinema.mp3": {
       "sha256": "ab5c40901ac630ccc713d96089b9e01112124448270d6979c39b86626370dd17",

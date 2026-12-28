@@ -297,7 +297,7 @@
           "graphicIdx": 4,
           "graphicPart": null,
           "startSec": 74,
-          "durSec": 15.35,
+          "durSec": 15.05,
           "isPullBack": false,
           "scale": 1.54,
           "driftScale": 1.13,
@@ -315,7 +315,7 @@
           "sourceMeta": "",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 89.35,
+          "startSec": 89.05,
           "durSec": 17.24,
           "isPullBack": false,
           "scale": 1.54,
@@ -334,7 +334,7 @@
           "sourceMeta": "",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 106.6,
+          "startSec": 106.3,
           "durSec": 11.86,
           "isPullBack": false,
           "scale": 1.12,
@@ -367,7 +367,7 @@
           "sourceMeta": "",
           "graphicIdx": 6,
           "graphicPart": null,
-          "startSec": 118.46,
+          "startSec": 118.16,
           "durSec": 12.38,
           "isPullBack": true,
           "scale": 1,
@@ -386,7 +386,7 @@
           "sourceMeta": "",
           "graphicIdx": 6,
           "graphicPart": null,
-          "startSec": 130.83,
+          "startSec": 130.53,
           "durSec": 12.22,
           "isPullBack": true,
           "scale": 1,
@@ -396,8 +396,8 @@
           "subtitle": "Seizing Petrograd was only the beginning. Next, confront civil war, Stalin’s giant steel cities, the Ukrainian Holodomor, and the midnight arrests of the Great Terror."
         }
       ],
-      "audio": "/audio/visual_sheets/russia_china_revolutions/l01_cinema.mp3?v=57601e8d",
-      "durationSec": 143.1
+      "audio": "/audio/visual_sheets/russia_china_revolutions/l01_cinema.mp3?v=a878a40d",
+      "durationSec": 142.8
     },
     {
       "lessonId": "l2_civil_war_stalin_terror",
@@ -714,7 +714,7 @@
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_china_revolutions/rcr_l2_moscow_metro_1935.jpg",
           "sourceTag": "",
-          "sourceMeta": "",
+          "sourceMeta": "CC BY 4.0",
           "graphicIdx": 4,
           "graphicPart": null,
           "startSec": 95.59,
@@ -1493,13 +1493,13 @@
           "graphicIdx": 3,
           "graphicPart": null,
           "startSec": 79.09,
-          "durSec": 18.05,
+          "durSec": 18.16,
           "isPullBack": false,
           "scale": 1.54,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 40,
-          "subtitle": "Ordered to overtake Britain’s steel output, millions of farmers built clay backyard furnaces. Families chopped down forests for fuel and melted iron ploughs and cooking woks. The result was brittle, unusable metal while ripe grain rotted unharvested in the fields."
+          "subtitle": "When ordered to overtake Britain’s steel output, millions of farmers built clay backyard furnaces. Families chopped down forests for fuel and melted iron ploughs and cooking woks. The result was brittle, unusable metal while ripe grain rotted unharvested in the fields."
         },
         {
           "id": "b6",
@@ -1511,7 +1511,7 @@
           "sourceMeta": "CC BY-SA 4.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 97.14,
+          "startSec": 97.25,
           "durSec": 16.68,
           "isPullBack": false,
           "scale": 1.54,
@@ -1535,7 +1535,7 @@
           "sourceMeta": "",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 113.82,
+          "startSec": 113.93,
           "durSec": 11.72,
           "isPullBack": false,
           "scale": 1.12,
@@ -1568,7 +1568,7 @@
           "sourceMeta": "",
           "graphicIdx": 6,
           "graphicPart": null,
-          "startSec": 125.54,
+          "startSec": 125.65,
           "durSec": 11.88,
           "isPullBack": true,
           "scale": 1,
@@ -1587,7 +1587,7 @@
           "sourceMeta": "",
           "graphicIdx": 6,
           "graphicPart": null,
-          "startSec": 137.42,
+          "startSec": 137.53,
           "durSec": 14.67,
           "isPullBack": true,
           "scale": 1,
@@ -1597,8 +1597,8 @@
           "subtitle": "Pragmatic rivals stepped in to rescue China’s farms by 1962, leaving Mao furious on the sidelines. Next, watch Mao strike back by unleashing teenage Red Guards in 1966."
         }
       ],
-      "audio": "/audio/visual_sheets/russia_china_revolutions/l04_cinema.mp3?v=a116c7ef",
-      "durationSec": 152.1
+      "audio": "/audio/visual_sheets/russia_china_revolutions/l04_cinema.mp3?v=4888f1b1",
+      "durationSec": 152.2
     },
     {
       "lessonId": "l5_cultural_revolution_youth",
@@ -1749,7 +1749,7 @@
               "body": "**State certificates pushed obedience**, whereas oral histories speak after 1976."
             },
             {
-              "kicker": "WHAT'S MISSING",
+              "kicker": "WHAT’S MISSING",
               "title": "Hidden Rural Shock",
               "body": "**Crossing posters with zhiqing memoirs** reveals lost schooling and disillusionment."
             }
@@ -1886,7 +1886,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Sent-Down Youth, 1968",
+          "label": "6. Sent-Down Youth (1964 photo)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/russia_china_revolutions/rcr_l5_sent_down_youth.jpg",
@@ -2009,7 +2009,7 @@
         "hookQuestion": "Why do historians disagree over whether Russia and China’s revolutions came from above or below?",
         "hookSub": "Cities vs countryside, Stalin & Mao compared, Traditional View (Pipes & Dikötter) vs Modern View (Fitzpatrick, Figes & Mitter).",
         "sourceLabel": "Key Evidence",
-        "provenance": "Young Soviet women raising floral boughs on Red Square, Moscow, 1930s (Public Domain)",
+        "provenance": "May Day Demonstration on Red Square (late 1930s) — Naum Granovsky / Glavarkhiv Moskvy (Mos.ru, CC BY 4.0, Wikimedia Commons)",
         "image": "/images/russia_china_revolutions/rcr_l6_banner_mayday_parade.jpg"
       },
       "graphics": [
@@ -2193,7 +2193,7 @@
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/russia_china_revolutions/rcr_l6_banner_mayday_parade.jpg",
           "sourceTag": "",
-          "sourceMeta": "",
+          "sourceMeta": "CC BY 4.0",
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
@@ -2359,7 +2359,7 @@
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_china_revolutions/rcr_l6_banner_mayday_parade.jpg",
           "sourceTag": "",
-          "sourceMeta": "",
+          "sourceMeta": "CC BY 4.0",
           "graphicIdx": 6,
           "graphicPart": null,
           "startSec": 118.46,
@@ -2378,7 +2378,7 @@
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/russia_china_revolutions/rcr_l6_banner_mayday_parade.jpg",
           "sourceTag": "",
-          "sourceMeta": "",
+          "sourceMeta": "CC BY 4.0",
           "graphicIdx": 6,
           "graphicPart": null,
           "startSec": 129.67,

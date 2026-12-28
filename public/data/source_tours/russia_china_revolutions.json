@@ -883,7 +883,7 @@
       "image": "/images/russia_china_revolutions/rcr_l4_sparrow_poster_1958.jpg",
       "audio": "/audio/source_tours/rcr_l4_src_c.mp3",
       "audioHash": "432aedc925b7c3d2",
-      "credit": "Chinese Four Pests campaign poster “Everyone Come Strike the Sparrows”, 1958 (CC BY-SA 4.0)",
+      "credit": "Chinese Four Pests campaign poster “Everyone Come Strike the Sparrows”, 1958 (Public Domain)",
       "durationSec": 37.7,
       "beats": [
         {
@@ -973,9 +973,9 @@
       "eyebrow": "STATE PROPAGANDA • c. 1966",
       "image": "/images/russia_china_revolutions/rcr_l5_sunshine_poster.jpg",
       "audio": "/audio/source_tours/rcr_l5_src_a.mp3",
-      "audioHash": "7e7feb9ace2c807a",
+      "audioHash": "f9fade9d625771f0",
       "credit": "Cultural Revolution state poster “The Sunshine of Mao Zedong Thought Illuminates the Road of the Great Proletarian Cultural Revolution”, c. 1966 · Thomas Fisher Rare Book Library, University of Toronto (CC BY 2.0)",
-      "durationSec": 37.5,
+      "durationSec": 39.5,
       "beats": [
         {
           "id": "b1",
@@ -988,17 +988,17 @@
         },
         {
           "id": "b2",
-          "label": "2. Every Hand Holding Red",
-          "startSec": 12.3,
+          "label": "2. Every Hand Holding Quotations",
+          "startSec": 12.9,
           "scale": 1.78,
           "originX": 52,
           "originY": 78,
-          "subtitle": "Drop to the lower edge: workers, a green-uniformed soldier, and ethnic minority citizens march in spotless lockstep, every smiling figure clutching a Little Red Book."
+          "subtitle": "Drop to the lower edge: workers, a green-uniformed soldier, and ethnic minority citizens march in spotless lockstep, every smiling figure clutching a white-covered quotation booklet."
         },
         {
           "id": "b3",
           "label": "3. Reading What Propaganda Conceals",
-          "startSec": 24.1,
+          "startSec": 25.4,
           "scale": 1.06,
           "originX": 50,
           "originY": 50,
@@ -1065,7 +1065,7 @@
       "image": "/images/russia_china_revolutions/rcr_l6_banner_mayday_parade.jpg",
       "audio": "/audio/source_tours/rcr_l6_banner.mp3",
       "audioHash": "738fd8f6fef7c765",
-      "credit": "Young Soviet women marching with floral branches on Red Square, Moscow, 1930s (Public Domain)",
+      "credit": "May Day Demonstration on Red Square (late 1930s) — Naum Granovsky / Glavarkhiv Moskvy (Mos.ru, CC BY 4.0, Wikimedia Commons)",
       "durationSec": 34,
       "beats": [
         {

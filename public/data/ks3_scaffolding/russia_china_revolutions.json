@@ -75,7 +75,19 @@
       ],
       "prompts": [
         {
-          "id": "verdictPrompt",
+          "id": "split_0",
+          "stageRef": "[2.2, 2.5]",
+          "hint": "Check [2.2, 2.5]: Name two concrete industrial or social projects built under Stalin.",
+          "check": "Magnitogorsk steelworks, the DnieproGES hydro-electric dam, the Moscow Metro, mass literacy drives, and women entering technical professions."
+        },
+        {
+          "id": "split_1",
+          "stageRef": "[2.3–2.4]",
+          "hint": "Check [2.3–2.4]: Pair rural famine deaths with secret-police terror and camps.",
+          "check": "Forced collectivisation triggered the 1932–1933 Ukrainian Holodomor (nearly four million deaths), while the Great Terror executed over 700,000 and filled Gulag camps."
+        },
+        {
+          "id": "verdict",
           "stageRef": "[2.3–2.5]",
           "hint": "Weigh heavy industrial growth against famine and midnight arrests.",
           "check": "Industrial factories and schools transformed Soviet cities, yet the Holodomor famine and Great Terror scarred families for generations at a staggering human price."
@@ -113,7 +125,7 @@
       ],
       "prompts": [
         {
-          "id": "closingPrompt",
+          "id": "bottomSource",
           "stageRef": "[3.1, 3.4–3.5]",
           "hint": "Link warlord chaos and Japanese invasion to why the curve rose only in 1949.",
           "check": "Decades of warlord division and Japanese invasion battered Nationalist zones, letting the peasant-backed PLA unify mainland China in 1949 while poverty and single-party power endured."
@@ -260,7 +272,7 @@
       ],
       "prompts": [
         {
-          "id": "closingPrompt",
+          "id": "closing",
           "stageRef": "[5.3, 5.5]",
           "hint": "Contrast what propaganda reveals about Mao’s aims with what Sources B, C, and E expose.",
           "check": "Source A is valuable evidence of the state’s personality cult and idealised message, while street photos and xiaxiang memoirs expose the chaos and lost schooling hidden behind it."
@@ -293,7 +305,7 @@
       },
       "prompts": [
         {
-          "id": "verdictPrompt",
+          "id": "verdict",
           "stageRef": "[6.5]",
           "hint": "Explain why evidence selection drives disagreement and how both forces worked together.",
           "check": "Historians disagree because state archives highlight cruelty from above while diaries and factory records show agency from below; both forces combined to shape Russia and China."

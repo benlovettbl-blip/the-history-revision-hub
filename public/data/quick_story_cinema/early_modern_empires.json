@@ -411,7 +411,7 @@
         "hookQuestion": "What made Mughal India one of the wealthiest and most significant empires of the early modern world?",
         "hookSub": "Babur’s Panipat cannons, Akbar’s Sulh-i-kul toleration, Bengal muslins, Empress Nur Jahan’s coins, and the Taj Mahal.",
         "sourceLabel": "Key Evidence",
-        "provenance": "Taj Mahal & Mughal gardens, Agra (CC BY-SA)",
+        "provenance": "Taj Mahal & Mughal gardens, Agra — Diego Delso (CC BY-SA 3.0, Wikimedia Commons)",
         "image": "/images/early_modern_empires/eme_l2_taj_mahal_agra.jpg"
       },
       "graphics": [
@@ -653,7 +653,7 @@
           "image": "/images/early_modern_empires/eme_l2_akbarnama_abul_fazl.jpg",
           "sourceTag": "",
           "sourceMeta": "",
-          "graphicIdx": 2,
+          "graphicIdx": 1,
           "graphicPart": null,
           "startSec": 37.63,
           "durSec": 15.26,
@@ -672,10 +672,10 @@
           "image": "/images/early_modern_empires/maps/eme_l2_mughal_india_1526_1658.webp",
           "sourceTag": "",
           "sourceMeta": "",
-          "graphicIdx": 3,
+          "graphicIdx": 2,
           "graphicPart": null,
           "startSec": 52.89,
-          "durSec": 13.91,
+          "durSec": 14.16,
           "isPullBack": false,
           "scale": 1.38,
           "driftScale": 1.12,
@@ -691,9 +691,9 @@
           "image": "/images/early_modern_empires/eme_l2_nur_jahan_coin.jpg",
           "sourceTag": "",
           "sourceMeta": "CC BY-SA 3.0",
-          "graphicIdx": 4,
+          "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 66.8,
+          "startSec": 67.05,
           "durSec": 15.59,
           "isPullBack": false,
           "scale": 1.52,
@@ -712,7 +712,7 @@
           "sourceMeta": "",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 82.39,
+          "startSec": 82.64,
           "durSec": 12.24,
           "isPullBack": false,
           "scale": 1.48,
@@ -731,7 +731,7 @@
           "sourceMeta": "",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 94.63,
+          "startSec": 94.88,
           "durSec": 11.55,
           "isPullBack": false,
           "scale": 1.12,
@@ -764,7 +764,7 @@
           "sourceMeta": "CC BY-SA 3.0",
           "graphicIdx": 6,
           "graphicPart": null,
-          "startSec": 106.18,
+          "startSec": 106.43,
           "durSec": 11.59,
           "isPullBack": true,
           "scale": 1,
@@ -783,7 +783,7 @@
           "sourceMeta": "CC BY-SA 3.0",
           "graphicIdx": 6,
           "graphicPart": null,
-          "startSec": 117.77,
+          "startSec": 118.02,
           "durSec": 13.62,
           "isPullBack": true,
           "scale": 1,
@@ -793,8 +793,8 @@
           "subtitle": "Yet even Mughal workshops shared the global stage with an eastern neighbour. Next, head to Ming and Qing China, where giant treasure fleets stopped sailing while global silver poured in."
         }
       ],
-      "audio": "/audio/visual_sheets/early_modern_empires/l02_cinema.mp3?v=2014398e",
-      "durationSec": 131.4
+      "audio": "/audio/visual_sheets/early_modern_empires/l02_cinema.mp3?v=2cd64a6f",
+      "durationSec": 131.7
     },
     {
       "lessonId": "l3_ming_qing_china_silver",
@@ -808,7 +808,7 @@
         "hookQuestion": "How far did China shift from outward sea voyages to a closed land empire between 1405 and 1750?",
         "hookSub": "Zheng He’s seven voyages, Beijing’s Forbidden City, Jingdezhen porcelain, Single Whip silver taxes, and Kangxi.",
         "sourceLabel": "Key Evidence",
-        "provenance": "Hall of Supreme Harmony, Forbidden City, Beijing (CC BY-SA)",
+        "provenance": "Hall of Supreme Harmony, Forbidden City, Beijing — Marcin Białek (CC BY-SA 4.0, Wikimedia Commons)",
         "image": "/images/early_modern_empires/eme_l3_forbidden_city_hall.jpg"
       },
       "graphics": [
@@ -830,7 +830,7 @@
             {
               "label": "2 · MALINDI 1415",
               "title": "East African Giraffe",
-              "sub": "Diplomatic gifts reached **Beijing’s Ming court**",
+              "sub": "Diplomatic gifts reached **Nanjing’s Ming court**",
               "tone": "blue"
             }
           ]
@@ -1034,7 +1034,7 @@
           "graphicIdx": 1,
           "graphicPart": null,
           "startSec": 27.9,
-          "durSec": 14.64,
+          "durSec": 15.23,
           "isPullBack": false,
           "scale": 1.38,
           "driftScale": 1.12,
@@ -1052,7 +1052,7 @@
           "sourceMeta": "CC BY-SA 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 42.54,
+          "startSec": 43.13,
           "durSec": 13.11,
           "isPullBack": false,
           "scale": 1.52,
@@ -1069,9 +1069,9 @@
           "image": "/images/early_modern_empires/museum/eme_mus_ming_porcelain_vase.jpg",
           "sourceTag": "",
           "sourceMeta": "",
-          "graphicIdx": 3,
+          "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 55.65,
+          "startSec": 56.24,
           "durSec": 12.91,
           "isPullBack": false,
           "scale": 1.5,
@@ -1088,16 +1088,16 @@
           "image": "/images/early_modern_empires/eme_l3_kangxi_astronomers.jpg",
           "sourceTag": "",
           "sourceMeta": "",
-          "graphicIdx": 4,
+          "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 68.56,
-          "durSec": 15.55,
+          "startSec": 69.15,
+          "durSec": 17.85,
           "isPullBack": false,
           "scale": 1.52,
           "driftScale": 1.13,
           "originX": 48,
           "originY": 56,
-          "subtitle": "After 1644, Manchu Qing rulers took Beijing and expanded China’s land borders across Inner Asia. The Kangxi Emperor studied maps and star instruments with Chinese and Jesuit astronomers while setting strict Canton trade rules."
+          "subtitle": "After 1644, Manchu Qing rulers took Beijing and expanded China’s land borders across Inner Asia. The Kangxi Emperor studied maps and star instruments with Chinese and Jesuit astronomers, while later Qing emperors tightened Canton port rules on China’s own terms."
         },
         {
           "id": "b6",
@@ -1109,7 +1109,7 @@
           "sourceMeta": "",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 84.11,
+          "startSec": 87,
           "durSec": 13.53,
           "isPullBack": false,
           "scale": 1.48,
@@ -1128,7 +1128,7 @@
           "sourceMeta": "",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 97.64,
+          "startSec": 100.53,
           "durSec": 10.69,
           "isPullBack": false,
           "scale": 1.12,
@@ -1161,7 +1161,7 @@
           "sourceMeta": "CC BY-SA 4.0",
           "graphicIdx": 6,
           "graphicPart": null,
-          "startSec": 108.33,
+          "startSec": 111.22,
           "durSec": 11.32,
           "isPullBack": true,
           "scale": 1,
@@ -1180,7 +1180,7 @@
           "sourceMeta": "CC BY-SA 4.0",
           "graphicIdx": 6,
           "graphicPart": null,
-          "startSec": 119.65,
+          "startSec": 122.54,
           "durSec": 13.26,
           "isPullBack": true,
           "scale": 1,
@@ -1190,8 +1190,8 @@
           "subtitle": "Meanwhile, far to the west, tiny metal letters were reshaping how Europe shared discoveries. Next, trace how printing presses and Islamic science sparked Europe’s Scientific Revolution."
         }
       ],
-      "audio": "/audio/visual_sheets/early_modern_empires/l03_cinema.mp3?v=28e0326b",
-      "durationSec": 132.9
+      "audio": "/audio/visual_sheets/early_modern_empires/l03_cinema.mp3?v=bc01fd07",
+      "durationSec": 135.8
     },
     {
       "lessonId": "l4_renaissance_print_science",
@@ -1205,7 +1205,7 @@
         "hookQuestion": "What were the most far-reaching consequences of the printing press and shared global scholarship for European knowledge?",
         "hookSub": "Gutenberg’s press, Ibn al-Haytham’s Optics, Copernicus, Galileo’s Moon sketches, Newton’s Principia, and Merian.",
         "sourceLabel": "Key Evidence",
-        "provenance": "Open Gutenberg Bible printed in Mainz, c. 1455 (Public Domain / CC BY)",
+        "provenance": "Open Gutenberg Bible, Lenox Copy (NYPL) — NYC Wanderer / Kevin Eng (CC BY-SA 2.0, Wikimedia Commons)",
         "image": "/images/early_modern_empires/eme_l4_gutenberg_bible.jpg"
       },
       "graphics": [
@@ -1447,7 +1447,7 @@
           "image": "/images/early_modern_empires/museum/eme_mus_arsenius_astrolabe.jpg",
           "sourceTag": "",
           "sourceMeta": "CC BY-SA 3.0",
-          "graphicIdx": 2,
+          "graphicIdx": 1,
           "graphicPart": null,
           "startSec": 40.69,
           "durSec": 16.21,
@@ -1466,7 +1466,7 @@
           "image": "/images/early_modern_empires/maps/eme_l4_print_science_networks_1450_1687.webp",
           "sourceTag": "",
           "sourceMeta": "",
-          "graphicIdx": 3,
+          "graphicIdx": 2,
           "graphicPart": null,
           "startSec": 56.9,
           "durSec": 13.74,
@@ -1485,7 +1485,7 @@
           "image": "/images/early_modern_empires/eme_l4_galileo_moon.png",
           "sourceTag": "",
           "sourceMeta": "",
-          "graphicIdx": 4,
+          "graphicIdx": 3,
           "graphicPart": null,
           "startSec": 70.64,
           "durSec": 16.57,
@@ -1607,7 +1607,7 @@
         "hookQuestion": "What can Indigenous codices, khipu cords, and Spanish letters reveal about why Aztec and Inca empires fell and what survived?",
         "hookSub": "Tenochtitlán and Cusco, Malintzin and Tlaxcala, 1520 smallpox, Guaman Poma’s khipu, and Potosí silver.",
         "sourceLabel": "Key Evidence",
-        "provenance": "Sacsayhuamán megalithic stonework, Cusco, Peru (CC BY-SA)",
+        "provenance": "Sacsayhuamán megalithic stonework, Cusco, Peru — Diego Delso (CC BY-SA 4.0, Wikimedia Commons)",
         "image": "/images/early_modern_empires/eme_l5_sacsayhuaman_cusco.jpg"
       },
       "graphics": [
@@ -1767,10 +1767,10 @@
           "opts": [
             "Because no silver ore was ever found in the Andes",
             "Because Spanish soldiers refused to dig tunnels",
-            "Because forced Indigenous mita labourers suffered terrible death rates underground"
+            "Because coerced Indigenous miners faced brutal conditions underground"
           ],
           "ans": 2,
-          "fb": "Forced mita mining in today’s Bolivia inflicted brutal conditions and mercury poisoning while enriching global trade."
+          "fb": "Spain opened Potosí in 1545; coerced labour — later formalised as the mita draft in 1573 — inflicted deadly conditions and mercury poisoning."
         },
         {
           "q": "How did Felipe Guaman Poma de Ayala preserve Andean memory around 1615?",
@@ -1849,7 +1849,7 @@
           "image": "/images/early_modern_empires/eme_l5_florentine_codex_smallpox.jpg",
           "sourceTag": "",
           "sourceMeta": "",
-          "graphicIdx": 2,
+          "graphicIdx": 1,
           "graphicPart": null,
           "startSec": 41.84,
           "durSec": 14.2,
@@ -1868,7 +1868,7 @@
           "image": "/images/early_modern_empires/eme_l5_inca_khipu.jpg",
           "sourceTag": "",
           "sourceMeta": "CC BY-SA 3.0",
-          "graphicIdx": 3,
+          "graphicIdx": 2,
           "graphicPart": null,
           "startSec": 56.04,
           "durSec": 15.62,
@@ -1887,7 +1887,7 @@
           "image": "/images/early_modern_empires/eme_l5_guaman_poma_khipu.png",
           "sourceTag": "",
           "sourceMeta": "",
-          "graphicIdx": 4,
+          "graphicIdx": 3,
           "graphicPart": null,
           "startSec": 71.67,
           "durSec": 15.76,
@@ -2000,7 +2000,7 @@
     {
       "lessonId": "l6_early_modern_global_comparison",
       "num": "06",
-      "shortTitle": "Why Europe Was Not Yet #1",
+      "shortTitle": "Why Europe Was Not Yet Number One",
       "label": "Ruling Diverse Worlds: Why Europe Was Not Yet Number One (1450–1750)",
       "takeaway": "Modern historians like Kenneth Pomeranz and Sanjay Subrahmanyam reject old Eurocentric views: in 1700 Asian empires still led world output, pulling American silver east across connected oceans.",
       "cover": {
@@ -2009,7 +2009,7 @@
         "hookQuestion": "Why do modern historians reject the traditional view that Europe already dominated world wealth and power by 1700?",
         "hookSub": "Spanish Pieces of Eight, Manila galleons, Ortelius’s 1570 atlas, Kenneth Pomeranz, and Sanjay Subrahmanyam.",
         "sourceLabel": "Key Evidence",
-        "provenance": "Asian silk, painted fan, and lacquerware from the Manila Galleon trade (CC BY-SA)",
+        "provenance": "Manila Galleon San Diego (1600) cargo — AlejandroLinaresGarcia (CC BY-SA 4.0, Wikimedia Commons)",
         "image": "/images/early_modern_empires/eme_l6_manila_galleon_goods.jpg"
       },
       "graphics": [

@@ -44,7 +44,7 @@ window.UNIT_DATA = {
         "is_baseline": true,
         "items": [
           {
-            "question": "Which 1789 European revolution toppled an absolute king and spread ideas of rights and republics?",
+            "question": "Which 1789 upheaval in France toppled an absolute king and spread ideas of rights and republics?",
             "answer": "The French Revolution",
             "explanation": "The French Revolution ended Bourbon absolute monarchy and inspired later nineteenth- and twentieth-century revolutionaries."
           },
@@ -249,7 +249,8 @@ window.UNIT_DATA = {
           "isReversed": false,
           "image": "/images/russia_china_revolutions/rcr_l1_womens_day_petrograd.jpg",
           "image_alt": "Women workers marching down a Petrograd street beneath a banner during the February 1917 strikes",
-          "caption": "Women demonstrators marching through Petrograd in early 1917 holding banners demanding food and workers’ rights (Public Domain)."
+          "caption": "Women demonstrators marching through Petrograd in early 1917 holding banners demanding food and workers’ rights (Public Domain).",
+          "date": "Feb 1917"
         },
         {
           "act": 4,
@@ -497,7 +498,8 @@ window.UNIT_DATA = {
           "questionHeading": "How did Petrograd women workers and mutinous troops end Romanov rule?",
           "step": 3,
           "heading": "How did Petrograd women workers and mutinous troops end Romanov rule?",
-          "prose_hash": "17b5fffde2"
+          "prose_hash": "17b5fffde2",
+          "date": "Feb 1917"
         },
         {
           "stage": 4,
@@ -670,9 +672,9 @@ window.UNIT_DATA = {
           "question": "Who led the unarmed workers’ march to the Winter Palace in January 1905?",
           "options": [
             "Father Georgy Gapon",
-            "Commander Leon Trotsky",
-            "Mystic Grigori Rasputin",
-            "General Lavr Kornilov"
+            "Leon Trotsky",
+            "Grigori Rasputin",
+            "Lavr Kornilov"
           ],
           "answer": "Father Georgy Gapon",
           "explanation": "Father Georgy Gapon led peaceful workers carrying icons and a petition on 22 January 1905.",
@@ -771,7 +773,7 @@ window.UNIT_DATA = {
         },
         {
           "stage": 2,
-          "tier": "schema",
+          "tier": "recall",
           "question": "Which controversial mystic damaged the royal family’s reputation in Petrograd during the war?",
           "options": [
             "Alexander Kerensky",
@@ -1154,18 +1156,18 @@ window.UNIT_DATA = {
             "explanation": "Over two hundred thousand strikers crowded Nevsky Prospekt within forty-eight hours."
           },
           {
+            "stage": 4,
+            "tier": "recall",
+            "question": "Which Soviet decree gave the Petrograd Soviet real control over city soldiers?",
+            "answer": "Order Number One",
+            "explanation": "Order Number One directed troops to obey ministers only when their orders matched the Petrograd Soviet."
+          },
+          {
             "stage": 5,
             "tier": "recall",
             "question": "Who directed Red Guards to occupy Petrograd’s bridges, stations, and telegraph offices in October 1917?",
             "answer": "Leon Trotsky",
             "explanation": "Leon Trotsky planned the swift overnight seizure of Petrograd’s strategic junctions."
-          },
-          {
-            "stage": 2,
-            "tier": "schema",
-            "question": "Which controversial mystic damaged the royal family’s reputation in Petrograd during the war?",
-            "answer": "Grigori Rasputin",
-            "explanation": "Rumours about Tsarina Alexandra and Grigori Rasputin outraged nobles and ordinary Russians alike."
           },
           {
             "stage": 4,
@@ -1356,7 +1358,7 @@ window.UNIT_DATA = {
           "isReversed": false,
           "image": "/images/russia_china_revolutions/rcr_l2_moscow_metro_1935.jpg",
           "image_alt": "Archival 1938 photograph of the bronze-sculptured marble arches inside Moscow’s Revolution Square Metro station",
-          "caption": "Archival 1938 photograph of Moscow’s Ploshchad Revolyutsii (Revolution Square) Metro hall, showcasing Stalinist public architecture (CC BY 4.0).",
+          "caption": "Archival 1938 photograph of Moscow’s Ploshchad Revolyutsii (Revolution Square) Metro hall — Glavarkhiv Moskvy (Mos.ru, CC BY 4.0).",
           "concept_widget": {
             "layout": "scale",
             "placement": "post_stage_5",
@@ -1393,7 +1395,7 @@ window.UNIT_DATA = {
               "label": "Moscow Metro",
               "image": "/images/russia_china_revolutions/rcr_l2_moscow_metro_1935.jpg",
               "image_alt": "Archival 1938 photograph of the bronze-sculptured marble arches inside Moscow’s Revolution Square Metro station",
-              "caption": "Archival 1938 photograph of Moscow’s Ploshchad Revolyutsii (Revolution Square) Metro hall, showcasing Stalinist public architecture (CC BY 4.0)."
+              "caption": "Archival 1938 photograph of Moscow’s Ploshchad Revolyutsii (Revolution Square) Metro hall — Glavarkhiv Moskvy (Mos.ru, CC BY 4.0)."
             },
             {
               "label": "Bread Ration Card",
@@ -1735,7 +1737,7 @@ window.UNIT_DATA = {
           },
           {
             "heading": "Human & Rural Costs",
-            "prompt": "Give two severe costs inflicted by collectivisation, terror, or camps:"
+            "prompt": "Give two severe costs inflicted by collectivisation, terror, or prison camps:"
           }
         ],
         "rings": [
@@ -1752,7 +1754,7 @@ window.UNIT_DATA = {
             "prompt": "How did the Great Terror, Gulag, and new schooling reshape daily Soviet life?"
           }
         ],
-        "verdictPrompt": "Which consequence shaped ordinary Soviet families most deeply by 1939—new factories and schools, rural famine, or secret-police fear?"
+        "verdictPrompt": "Which consequence shaped ordinary Soviet families most deeply by 1939—new factories and schools, collectivisation or terror, or secret-police fear?"
       },
       "quiz": [
         {
@@ -2788,7 +2790,7 @@ window.UNIT_DATA = {
           "model_tiers": {
             "tier_building": {
               "title": "Building",
-              "text": "China changed a lot between 1900 and 1949 because the Qing emperor stepped down in 1911 and Mao Zedong created a Communist country in 1949. However, warlords and war with Japan meant life stayed very hard for peasants.",
+              "text": "China changed a lot between 1900 and 1949 because the 1911 revolution forced the Qing emperor to step down in 1912 and Mao Zedong created a Communist country in 1949. However, warlords and war with Japan meant life stayed very hard for peasants.",
               "level": "Building · Emerging",
               "verdict": "Notes the shift from empire to Communism and wartime hardship simply without tracking turning points like 1919 or the Long March."
             },
@@ -2936,7 +2938,7 @@ window.UNIT_DATA = {
         {
           "stage": 2,
           "tier": "recall",
-          "question": "What was the Chinese name of Sun Yat-sen and Chiang Kai-shek’s Nationalist Party?",
+          "question": "What was the Chinese name of China’s Nationalist Party, later led by Chiang Kai-shek?",
           "options": [
             "Boxers",
             "Guomindang",
@@ -2965,7 +2967,7 @@ window.UNIT_DATA = {
         },
         {
           "stage": 3,
-          "tier": "schema",
+          "tier": "recall",
           "question": "Which social group did Mao Zedong see as the driving force of China’s revolution?",
           "options": [
             "Rural peasants",
@@ -3044,9 +3046,9 @@ window.UNIT_DATA = {
           "question": "To which inland city did Chiang Kai-shek’s Nationalist government retreat after losing Nanjing?",
           "options": [
             "Chongqing",
-            "Ruijin town",
-            "Yan’an base",
-            "Shenyang city"
+            "Ruijin",
+            "Yan’an",
+            "Shenyang"
           ],
           "answer": "Chongqing",
           "explanation": "Following bitter defeats at Shanghai and Nanjing, Chiang’s capital moved deep inland to Chongqing.",
@@ -3321,6 +3323,13 @@ window.UNIT_DATA = {
           {
             "stage": 3,
             "tier": "recall",
+            "question": "Which social group did Mao Zedong see as the driving force of China’s revolution?",
+            "answer": "Rural peasants",
+            "explanation": "Unlike Lenin’s urban focus, Mao built Communist bases among China’s vast rural peasantry."
+          },
+          {
+            "stage": 3,
+            "tier": "recall",
             "question": "Roughly how many miles did the Red Army trek during the 1934–1935 Long March?",
             "answer": "Six thousand miles",
             "explanation": "Surviving fighters marched roughly six thousand miles from Jiangxi to northern Shaanxi."
@@ -3345,13 +3354,6 @@ window.UNIT_DATA = {
             "question": "What name was given to the Communist armed force that won the 1946–1949 Civil War?",
             "answer": "People’s Liberation Army",
             "explanation": "Peasant logistics and disciplined leadership carried the People’s Liberation Army (PLA) to victory."
-          },
-          {
-            "stage": 3,
-            "tier": "schema",
-            "question": "Which social group did Mao Zedong see as the driving force of China’s revolution?",
-            "answer": "Rural peasants",
-            "explanation": "Unlike Lenin’s urban focus, Mao built Communist bases among China’s vast rural peasantry."
           },
           {
             "stage": 5,
@@ -3915,7 +3917,8 @@ window.UNIT_DATA = {
             "criterion": "Great Leap & 1959 Lushan",
             "prompt": "Score /5 + give two pieces of proof explaining why Great Leap policies led to mass famine."
           }
-        ]
+        ],
+        "verdictPrompt": "Why must historians weigh both 1950–1957 social reforms and the 1958–1962 famine together when judging this turning point?"
       },
       "quiz": [
         {
@@ -3965,7 +3968,7 @@ window.UNIT_DATA = {
         },
         {
           "stage": 1,
-          "tier": "schema",
+          "tier": "recall",
           "question": "Roughly how many landlords were killed during violent village land tribunals?",
           "options": [
             "Ten thousand",
@@ -4191,7 +4194,7 @@ window.UNIT_DATA = {
         {
           "stage": 5,
           "tier": "recall",
-          "question": "What did Liu Shaoqi and Deng Xiaoping shut down from 1961 alongside importing foreign grain?",
+          "question": "What did practical Communist leaders shut down from 1961 alongside importing foreign grain?",
           "options": [
             "Village literacy schools",
             "Commune dining halls",
@@ -4206,7 +4209,7 @@ window.UNIT_DATA = {
         {
           "stage": 5,
           "tier": "schema",
-          "question": "What political consequence followed Liu Shaoqi and Deng Xiaoping’s practical recovery after 1961?",
+          "question": "What political consequence followed those practical recovery policies after 1961?",
           "options": [
             "Landlords regained their estates",
             "China held free multi-party votes",
@@ -4401,6 +4404,13 @@ window.UNIT_DATA = {
             "explanation": "Impatient with steady growth, Mao launched the Great Leap Forward in 1958."
           },
           {
+            "stage": 3,
+            "tier": "recall",
+            "question": "Which country’s steel output did Mao vow China would overtake within fifteen years?",
+            "answer": "Britain",
+            "explanation": "Mao urged China to overtake Britain’s steel production in fifteen years through mass mobilisation."
+          },
+          {
             "stage": 5,
             "tier": "recall",
             "question": "Which two practical Communist leaders stepped in from 1961 to end famine policies?",
@@ -4415,13 +4425,6 @@ window.UNIT_DATA = {
             "explanation": "Peasants melted woks and ploughs into useless scrap iron while autumn grain rotted unharvested."
           },
           {
-            "stage": 1,
-            "tier": "schema",
-            "question": "Roughly how many landlords were killed during violent village land tribunals?",
-            "answer": "One million",
-            "explanation": "Land reform broke rural elite power permanently while killing roughly one million landlords."
-          },
-          {
             "stage": 2,
             "tier": "schema",
             "question": "How did clean-water drives and mass vaccinations affect Chinese life expectancy over three decades?",
@@ -4431,7 +4434,7 @@ window.UNIT_DATA = {
           {
             "stage": 5,
             "tier": "schema",
-            "question": "What political consequence followed Liu Shaoqi and Deng Xiaoping’s practical recovery after 1961?",
+            "question": "What political consequence followed those practical recovery policies after 1961?",
             "answer": "A sharp rift with Mao Zedong",
             "explanation": "As practical leaders steered recovery, Mao feared losing ideological control and prepared to strike back."
           }
@@ -4616,7 +4619,7 @@ window.UNIT_DATA = {
           "isReversed": true,
           "image": "/images/russia_china_revolutions/rcr_l5_sent_down_youth.jpg",
           "image_alt": "Archival publicity photograph of smiling urban Chinese youths carrying spades and farm tools along a dirt mountain track",
-          "caption": "Official publicity photograph portraying urban youths marching cheerfully to countryside farms under the xiaxiang movement (Public Domain)."
+          "caption": "Official publicity photograph (1964 early xiaxiang campaign) portraying urban youths marching cheerfully to countryside farms (Public Domain)."
         },
         {
           "act": 5,
@@ -4666,7 +4669,7 @@ window.UNIT_DATA = {
           "citation": "Chinese Cultural Revolution propaganda poster, “The Sunlight of Mao Zedong Thought Illuminates the Path of the Great Proletarian Cultural Revolution”, c. 1966 (CC BY 2.0 archival scan).",
           "question_badge": "Spotting Purpose",
           "question": "Which two visual details in this poster reveal how the state built a personality cult around Mao Zedong?",
-          "model_answer": "Drawing Mao’s giant smiling head radiating golden sunbeams makes him appear godlike, while every marcher below clutches a Little Red Book in spotless unity.",
+          "model_answer": "Drawing Mao’s giant smiling head radiating golden sunbeams makes him appear godlike, while every marcher below clutches a white-covered quotation booklet in spotless unity.",
           "source_context": "Artists who failed to paint Mao glowing warmly or used dull colours risked harsh public denunciation.",
           "context": "Artists who failed to paint Mao glowing warmly or used dull colours risked harsh public denunciation.",
           "type": "visual",
@@ -4951,13 +4954,13 @@ window.UNIT_DATA = {
               "Official Cultural Revolution posters and certificates are valuable evidence because they reveal how Mao’s state...",
               "However, street photographs, dazibao walls, and eyewitness testimony expose a harsher reality hidden by propaganda, showing..."
             ],
-            "model_answer": "Official state posters and certificates reveal exactly how Mao Zedong’s regime tried to shape young people’s beliefs during the Cultural Revolution. In Source A’s 1966 poster, Mao’s giant glowing head radiates golden sunbeams above smiling workers, soldiers, and minority citizens clutching Little Red Books in spotless unity. Similarly, the Hangzhou cloth Honour Certificate (Source D) quotes Mao to frame the xiaxiang relocation of seventeen million teenagers to remote Heilongjiang farms as a glorious patriotic duty. While neither source gives an honest account of daily suffering, both are highly useful evidence of the intense personality cult and political pressure placed on families.\n\nCross-examining those official images against street photographs and personal memories exposes the turmoil hidden behind the smiles. Documentary photographs from 1966 and 1967 show teenage Red Guards ripping down traditional Beijing shop signs to smash the Four Olds (Source B) and anxious crowds packing handwritten dazibao accusation walls (Source C). Likewise, sent-down youth testimony (Source E) describes weeping mothers at railway stations, locked schoolbooks, blistered hands, and harsh rural poverty that quietly broke young people’s faith in slogans. Only by comparing propaganda with street and eyewitness evidence can historians reconstruct both the power and the human cost of 1966–1976."
+            "model_answer": "Official state posters and certificates reveal exactly how Mao Zedong’s regime tried to shape young people’s beliefs during the Cultural Revolution. In Source A’s 1966 poster, Mao’s giant glowing head radiates golden sunbeams above smiling workers, soldiers, and minority citizens clutching white quotation booklets in spotless unity. Similarly, the Hangzhou cloth Honour Certificate (Source D) quotes Mao to frame the xiaxiang relocation of seventeen million teenagers to remote Heilongjiang farms as a glorious patriotic duty. While neither source gives an honest account of daily suffering, both are highly useful evidence of the intense personality cult and political pressure placed on families.\n\nCross-examining those official images against street photographs and personal memories exposes the turmoil hidden behind the smiles. Documentary photographs from 1966 and 1967 show teenage Red Guards ripping down traditional Beijing shop signs to smash the Four Olds (Source B) and anxious crowds packing handwritten dazibao accusation walls (Source C). Likewise, sent-down youth testimony (Source E) describes weeping mothers at railway stations, locked schoolbooks, blistered hands, and harsh rural poverty that quietly broke young people’s faith in slogans. Only by comparing propaganda with street and eyewitness evidence can historians reconstruct both the power and the human cost of 1966–1976."
           },
-          "model_answer": "Official state posters and certificates reveal exactly how Mao Zedong’s regime tried to shape young people’s beliefs during the Cultural Revolution. In Source A’s 1966 poster, Mao’s giant glowing head radiates golden sunbeams above smiling workers, soldiers, and minority citizens clutching Little Red Books in spotless unity. Similarly, the Hangzhou cloth Honour Certificate (Source D) quotes Mao to frame the xiaxiang relocation of seventeen million teenagers to remote Heilongjiang farms as a glorious patriotic duty. While neither source gives an honest account of daily suffering, both are highly useful evidence of the intense personality cult and political pressure placed on families.\n\nCross-examining those official images against street photographs and personal memories exposes the turmoil hidden behind the smiles. Documentary photographs from 1966 and 1967 show teenage Red Guards ripping down traditional Beijing shop signs to smash the Four Olds (Source B) and anxious crowds packing handwritten dazibao accusation walls (Source C). Likewise, sent-down youth testimony (Source E) describes weeping mothers at railway stations, locked schoolbooks, blistered hands, and harsh rural poverty that quietly broke young people’s faith in slogans. Only by comparing propaganda with street and eyewitness evidence can historians reconstruct both the power and the human cost of 1966–1976.",
+          "model_answer": "Official state posters and certificates reveal exactly how Mao Zedong’s regime tried to shape young people’s beliefs during the Cultural Revolution. In Source A’s 1966 poster, Mao’s giant glowing head radiates golden sunbeams above smiling workers, soldiers, and minority citizens clutching white quotation booklets in spotless unity. Similarly, the Hangzhou cloth Honour Certificate (Source D) quotes Mao to frame the xiaxiang relocation of seventeen million teenagers to remote Heilongjiang farms as a glorious patriotic duty. While neither source gives an honest account of daily suffering, both are highly useful evidence of the intense personality cult and political pressure placed on families.\n\nCross-examining those official images against street photographs and personal memories exposes the turmoil hidden behind the smiles. Documentary photographs from 1966 and 1967 show teenage Red Guards ripping down traditional Beijing shop signs to smash the Four Olds (Source B) and anxious crowds packing handwritten dazibao accusation walls (Source C). Likewise, sent-down youth testimony (Source E) describes weeping mothers at railway stations, locked schoolbooks, blistered hands, and harsh rural poverty that quietly broke young people’s faith in slogans. Only by comparing propaganda with street and eyewitness evidence can historians reconstruct both the power and the human cost of 1966–1976.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
-              "text": "State posters show everyone smiling and holding Mao’s Little Red Book, which proves the government used propaganda. Eyewitness accounts show that schools closed and teenagers were sent to hard farm work.",
+              "text": "State posters show everyone smiling and holding white quotation booklets, which proves the government used propaganda. Eyewitness accounts show that schools closed and teenagers were sent to hard farm work.",
               "level": "Building · Emerging",
               "verdict": "Spots the basic contrast between posters and eyewitnesses without citing specific visual details or explaining why biased posters remain useful."
             },
@@ -4969,7 +4972,7 @@ window.UNIT_DATA = {
             },
             "tier_top": {
               "title": "Top Model ★",
-              "text": "Official state posters and certificates reveal exactly how Mao Zedong’s regime tried to shape young people’s beliefs during the Cultural Revolution. In Source A’s 1966 poster, Mao’s giant glowing head radiates golden sunbeams above smiling workers, soldiers, and minority citizens clutching Little Red Books in spotless unity. Similarly, the Hangzhou cloth Honour Certificate (Source D) quotes Mao to frame the xiaxiang relocation of seventeen million teenagers to remote Heilongjiang farms as a glorious patriotic duty. While neither source gives an honest account of daily suffering, both are highly useful evidence of the intense personality cult and political pressure placed on families.\n\nCross-examining those official images against street photographs and personal memories exposes the turmoil hidden behind the smiles. Documentary photographs from 1966 and 1967 show teenage Red Guards ripping down traditional Beijing shop signs to smash the Four Olds (Source B) and anxious crowds packing handwritten dazibao accusation walls (Source C). Likewise, sent-down youth testimony (Source E) describes weeping mothers at railway stations, locked schoolbooks, blistered hands, and harsh rural poverty that quietly broke young people’s faith in slogans. Only by comparing propaganda with street and eyewitness evidence can historians reconstruct both the power and the human cost of 1966–1976.",
+              "text": "Official state posters and certificates reveal exactly how Mao Zedong’s regime tried to shape young people’s beliefs during the Cultural Revolution. In Source A’s 1966 poster, Mao’s giant glowing head radiates golden sunbeams above smiling workers, soldiers, and minority citizens clutching white quotation booklets in spotless unity. Similarly, the Hangzhou cloth Honour Certificate (Source D) quotes Mao to frame the xiaxiang relocation of seventeen million teenagers to remote Heilongjiang farms as a glorious patriotic duty. While neither source gives an honest account of daily suffering, both are highly useful evidence of the intense personality cult and political pressure placed on families.\n\nCross-examining those official images against street photographs and personal memories exposes the turmoil hidden behind the smiles. Documentary photographs from 1966 and 1967 show teenage Red Guards ripping down traditional Beijing shop signs to smash the Four Olds (Source B) and anxious crowds packing handwritten dazibao accusation walls (Source C). Likewise, sent-down youth testimony (Source E) describes weeping mothers at railway stations, locked schoolbooks, blistered hands, and harsh rural poverty that quietly broke young people’s faith in slogans. Only by comparing propaganda with street and eyewitness evidence can historians reconstruct both the power and the human cost of 1966–1976.",
               "level": "Mastery · Greater Depth",
               "verdict": "Weighs provenance, purpose, and visual details across five sources to demonstrate genuine evidential mastery."
             }
@@ -5009,7 +5012,8 @@ window.UNIT_DATA = {
             "label": "Marching Crowd Below"
           }
         ],
-        "closingPrompt": "Why is Source A still valuable historical evidence once we cross-examine it with dazibao photos and sent-down youth testimony?"
+        "closingQuestion": "Why is this 1966 poster still valuable historical evidence once we cross-examine it with street photographs and sent-down youth accounts?",
+        "tourId": "rcr_l5_src_a"
       },
       "quiz": [
         {
@@ -5227,9 +5231,9 @@ window.UNIT_DATA = {
           "tier": "recall",
           "question": "Which distant regions received millions of urban sent-down youths from 1968?",
           "options": [
-            "Taiwan, Hong Kong, and Macau ports",
-            "Ukraine, Siberia, and Moscow towns",
-            "Shanghai, Wuhan, and Nanjing cities",
+            "Taiwan, Hong Kong, and Macau",
+            "Ukraine, Siberia, and Moscow",
+            "Shanghai, Wuhan, and Nanjing",
             "Heilongjiang, Shaanxi, and Yunnan"
           ],
           "answer": "Heilongjiang, Shaanxi, and Yunnan",
@@ -5446,7 +5450,7 @@ window.UNIT_DATA = {
       "banner_image": "/images/russia_china_revolutions/rcr_l6_banner_mayday_parade.jpg",
       "hero_image": "/images/russia_china_revolutions/rcr_l6_banner_mayday_parade.jpg",
       "banner_position": "center 25%",
-      "banner_caption": "Young Soviet women raising flowers during a May Day parade in Moscow’s Red Square during the 1930s (CC BY 4.0).",
+      "banner_caption": "Young Soviet women raising flowers during a May Day parade in Moscow’s Red Square during the late 1930s — Naum Granovsky / Glavarkhiv Moskvy (Mos.ru, CC BY 4.0).",
       "enquiry": "Why do historians disagree over whether Russia and China’s revolutions came from above or below?",
       "enquiry_question": "Why do historians disagree over whether Russia and China’s revolutions came from above or below?",
       "enquiryQuestion": "Why do historians disagree over whether Russia and China’s revolutions came from above or below?",
@@ -6316,10 +6320,10 @@ window.UNIT_DATA = {
           "tier": "recall",
           "question": "Which historian pioneered The Modern View by studying everyday Soviet workers and schooling?",
           "options": [
-            "NKVD chief Nikolai Yezhov",
-            "Historian Richard Pipes",
+            "Nikolai Yezhov",
+            "Richard Pipes",
             "Sheila Fitzpatrick",
-            "Historian Frank Dikötter"
+            "Frank Dikötter"
           ],
           "answer": "Sheila Fitzpatrick",
           "explanation": "Sheila Fitzpatrick showed how young Soviet workers, women, and students pursued education and mobility.",

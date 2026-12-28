@@ -379,7 +379,7 @@ const EME_CONFIG = {
       alt: 'White marble dome and reflecting pool of the Taj Mahal built under Mughal Emperor Shah Jahan at Agra',
       pos: 'center 42%',
     },
-    creditLine: 'F. Zonaro, Mehmed II at Constantinople (PD) • Taj Mahal, Agra (CC BY-SA)',
+    creditLine: 'F. Zonaro, Mehmed II (PD) • Taj Mahal, Agra — Diego Delso (CC BY-SA 3.0)',
   },
 
   workedStage1Model: [
@@ -393,21 +393,21 @@ const EME_CONFIG = {
     },
     {
       cue: 'City name?',
-      note: 'Official Kostantiniyye; everyday Turkish “Istanbul”',
+      note: 'Made imperial capital; Turkish speech called it “Istanbul”',
     },
   ],
 
   customTaskBody: renderEmeCustomTaskBody,
 
   backCover: {
-    yearLabel: 'KEY STAGE 3 · YEAR 8 GLOBAL STUDY • c. 1450–1750',
+    yearLabel: 'KS3 · YEAR 8 • c. 1450–1750 • PROGRESS & HOME READ-ALOUD',
     anchorDates: [
       { date: '1405–1433', event: 'Admiral Zheng He leads seven Ming treasure fleets across the Indian Ocean' },
       { date: '1450 & 1453', event: 'Gutenberg’s press in Mainz (c. 1450) & Mehmed II takes Constantinople (1453)' },
       { date: '1492 & 1521', event: 'Ottoman welcome to Spanish Jews (1492) & fall of Tenochtitlán (1521)' },
       { date: '1526 & 1545', event: 'Battles of Panipat & Mohács (1526) & silver rush at Potosí begins (1545)' },
       { date: '1564–1627', event: 'Akbar abolishes jizya (1564), Galileo’s moons (1610) & Nur Jahan co-rules' },
-      { date: '1687–1700', event: 'Newton’s Principia (1687); Qing China & Mughal India hold >50% world output' },
+      { date: '1687–1700', event: 'Newton’s Principia (1687); Asian manufacturing >50% (~47% of global GDP)' },
     ],
   },
 };

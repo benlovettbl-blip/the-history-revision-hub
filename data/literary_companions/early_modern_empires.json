@@ -15,7 +15,7 @@
     "provenance_note": "Composite adaptation into clear Year 8 English blending themes from several surviving sixteenth-century Topkapi Palace letters of Hurrem Sultan.",
     "author_context": "While Sultan Suleiman led armies far across Hungary and Iraq, his wife Hurrem Sultan managed family news, city stability, and court politics from Istanbul.",
     "cover_image": "/images/early_modern_empires/eme_l1_suleymaniye_mosque.jpg",
-    "cover_caption": "Marble courtyard arches of Istanbul’s Süleymaniye Mosque built during Suleiman and Hurrem’s era.",
+    "cover_caption": "Marble courtyard arches of Istanbul’s Süleymaniye Mosque — Moonik (CC BY-SA 3.0, Wikimedia Commons).",
     "vocabVault": [
       {
         "term": "Topkapi",
@@ -80,11 +80,11 @@
         "question": "Who did Hurrem warn Suleiman to watch carefully?",
         "options": [
           "Venetian sea captains",
-          "Ambitious courtiers",
           "Balkan village farmers",
+          "Ambitious courtiers",
           "Polish royal messengers"
         ],
-        "correctIndex": 1,
+        "correctIndex": 2,
         "feedback": "Hurrem acted as Suleiman’s trusted eyes in Istanbul, warning him about ambitious courtiers."
       }
     ],
@@ -125,9 +125,9 @@
         "def": "A heavy early musket fired using a slow-burning cord."
       },
       {
-        "term": "Rupee",
-        "pronunciation": "roo-PEE",
-        "def": "The heavy silver coin used across the Mughal Empire."
+        "term": "Rupees",
+        "pronunciation": "roo-PEEZ",
+        "def": "Heavy silver coins stamped with royal titles across the Mughal Empire."
       },
       {
         "term": "Mint",
@@ -154,23 +154,23 @@
       {
         "question": "How many shots did Nur Jahan need to kill all four tigers in 1617?",
         "options": [
-          "Six shots",
           "Two shots",
+          "Six shots",
           "Twelve shots",
           "Twenty shots"
         ],
-        "correctIndex": 0,
+        "correctIndex": 1,
         "feedback": "Jahangir’s memoir records she fired six shots—two single shots plus two shots each on the other two."
       },
       {
         "question": "Where do we know the exact details of Nur Jahan’s 1617 hunt from?",
         "options": [
-          "Emperor Jahangir’s diary",
           "An English sea logbook",
           "A Portuguese poem",
+          "Emperor Jahangir’s diary",
           "An Ottoman peace treaty"
         ],
-        "correctIndex": 0,
+        "correctIndex": 2,
         "feedback": "Jahangir recorded the event proudly in his own memoir, the Tuzuk-i-Jahangiri."
       },
       {
@@ -209,27 +209,27 @@
     "provenance_note": "Original true narrative grounded in Ming Veritable Records and court scholar Shen Du’s 1414 poem on the giraffe scroll.",
     "author_context": "During Admiral Zheng He’s fourth Indian Ocean expedition, envoys from Bengal and Malindi in East Africa brought an extraordinary creature across thousands of ocean miles to Ming China.",
     "cover_image": "/images/early_modern_empires/eme_l3_zheng_he_giraffe.jpg",
-    "cover_caption": "Ming dynasty silk painting of the giraffe and attendant presented to the Yongle Emperor (Public Domain).",
+    "cover_caption": "Qing dynasty silk painting by Chen Zhang after Shen Du’s 1414 giraffe scroll (National Museum of China, Public Domain).",
     "vocabVault": [
       {
         "term": "Qilin",
-        "pronunciation": "chee-LIN",
-        "def": "A mythical gentle beast in Chinese lore said to appear only under a wise ruler."
+        "pronunciation": "CHEE-lin",
+        "def": "A mythical gentle creature in Chinese legend believed to appear under wise rulers."
       },
       {
-        "term": "Junk",
-        "pronunciation": "JUNGK",
-        "def": "A sturdy Chinese ocean vessel built with watertight compartments and ribbed sails."
+        "term": "Envoys",
+        "pronunciation": "EN-voyz",
+        "def": "Official messengers or diplomats sent from one ruler’s court to another."
       },
       {
-        "term": "Envoy",
-        "pronunciation": "EN-voy",
-        "def": "An official diplomat sent by one ruler to greet another kingdom."
+        "term": "Halter",
+        "pronunciation": "HAWL-tuh",
+        "def": "A simple woven strap fitted around an animal’s head to lead it gently."
       },
       {
-        "term": "Scroll",
-        "pronunciation": "SKROHL",
-        "def": "A long painted silk roll unrolled carefully for viewing at court."
+        "term": "Silk",
+        "pronunciation": "SILK",
+        "def": "Fine shimmering cloth woven in China and prized for royal scrolls and robes."
       }
     ],
     "extract": "Crowds packed the wide stone gates of Nanjing in autumn 1414, craning their necks toward the busy river harbour. Down the avenue stepped a gentle creature taller than two horses stacked together. Its long brown-spotted neck swayed peacefully beside a bearded attendant holding a simple woven cloth halter.\n\nNo one in Ming China had ever seen a live giraffe before. Gifted first to Bengal from Malindi in East Africa, this giraffe arrived with Bengal’s envoys in 1414. One year later, Malindi’s own diplomats sailed to China with a second giraffe. Both survived months aboard sturdy wooden Ming ships fed on leaves and grain.\n\nWhen the creature bowed its long head inside the imperial palace courtyard, delighted ministers gasped in amazement. In Somali, the animal’s name sounded remarkably close to “qilin,” the mythical gentle beast that Chinese legends claimed appeared only during the reign of a truly wise emperor. Court painter Shen Du swiftly captured its spotted coat on golden silk.\n\nThe Yongle Emperor tried to look modest, yet he knew the gift carried immense diplomatic power. One peaceful animal walking through Nanjing proved China’s treasure fleets had knitted Bengal and East African ports straight into Beijing’s world—decades before any European ship rounded Africa’s tip.",
@@ -251,12 +251,12 @@
       {
         "question": "From which East African coast did the 1414 giraffe originate before reaching China?",
         "options": [
-          "Malindi on the Swahili Coast",
           "Algiers in North Africa",
           "Cairo beside the Nile",
+          "Malindi on the Swahili Coast",
           "Cape Town in the south"
         ],
-        "correctIndex": 0,
+        "correctIndex": 2,
         "feedback": "Malindi’s traders connected East Africa to Bengal and Zheng He’s Ming voyages."
       },
       {
@@ -273,12 +273,12 @@
       {
         "question": "What mythical creature did Ming courtiers believe the giraffe resembled?",
         "options": [
-          "A gentle qilin",
           "A sea dragon",
+          "A gentle qilin",
           "A golden phoenix",
           "A mountain tiger"
         ],
-        "correctIndex": 0,
+        "correctIndex": 1,
         "feedback": "Its Somali name sounded close to qilin, a lucky sign of wise rule."
       }
     ],
@@ -310,23 +310,23 @@
     "vocabVault": [
       {
         "term": "Spyglass",
-        "pronunciation": "SPY-glahs",
-        "def": "An early name for a brass-and-glass telescope tube."
+        "pronunciation": "SPY-glahss",
+        "def": "An early handheld telescope fitted with curved glass lenses."
       },
       {
-        "term": "Crater",
-        "pronunciation": "KRAY-tuh",
-        "def": "A bowl-shaped hollow casting dark shadows across the Moon’s face."
+        "term": "Fixed stars",
+        "pronunciation": "FIKST starz",
+        "def": "Distant stars that appear to stay in the exact same pattern every night."
       },
       {
-        "term": "Orbit",
-        "pronunciation": "OR-bit",
-        "def": "The curved path one heavenly body travels around another."
+        "term": "Jupiter",
+        "pronunciation": "JOO-pih-tuh",
+        "def": "The largest planet in our solar system, orbited by four bright moons Galileo tracked."
       },
       {
         "term": "Venice",
         "pronunciation": "VEN-iss",
-        "def": "The bustling Italian port whose print shops rushed Galileo’s book out."
+        "def": "A busy Italian port famous for skilled book printers and glassmakers."
       }
     ],
     "extract": "On the seventh day of January in 1610, at the first hour of night, I turned my new spyglass toward the bright planet Jupiter. Having ground sharper lenses than before, I noticed something no human eye had ever recorded. Three tiny, brilliant stars sat right beside Jupiter in a straight line—two to the east and one to the west.\n\nAt first I supposed them to be ordinary fixed stars. Yet the very next night, led by I know not what curiosity, I looked again. My breath caught in the frosty air. All three little stars now stood to the west of Jupiter! Fixed stars could never jump across the sky overnight.\n\nCloudy winter fog blocked my view on the ninth of January, leaving me pacing anxiously indoors. On the tenth, the sky cleared and two tiny moons shone east of Jupiter. By the eleventh one glowed twice as bright, and on the thirteenth a fourth tiny companion appeared.\n\nNo doubt remained. Four small worlds were circling Jupiter just as our Moon circles Earth. That proved ancient books were wrong to claim everything in heaven moved around Earth alone. I rushed my ink sketches straight to a Venice printer so every reader in Europe could see with their own eyes.",
@@ -370,12 +370,12 @@
       {
         "question": "Where did Galileo rush his drawings to be printed in March 1610?",
         "options": [
-          "Venice",
           "London",
           "Mainz",
+          "Venice",
           "Cairo"
         ],
-        "correctIndex": 0,
+        "correctIndex": 2,
         "feedback": "Venetian printers published Sidereus Nuncius and sold out five hundred copies in days."
       }
     ],
@@ -406,24 +406,24 @@
     "cover_caption": "Felipe Guaman Poma de Ayala’s c. 1615 pen drawing of the Inca Chief Treasurer holding a knotted khipu cord (Public Domain).",
     "vocabVault": [
       {
-        "term": "Chronicle",
-        "pronunciation": "KRON-ih-kul",
-        "def": "A detailed written history recording events, rulers, and customs."
+        "term": "Khipu",
+        "pronunciation": "KEE-poo",
+        "def": "Knotted Andean coloured cords used by Inca officials to record numbers and tribute."
       },
       {
-        "term": "Quipucamayoc",
-        "pronunciation": "kee-poo-kah-MY-ok",
-        "def": "A trained Inca accountant who kept exact records on knotted khipu cords."
+        "term": "Tawantinsuyu",
+        "pronunciation": "tah-wahn-teen-SOO-yoo",
+        "def": "The Indigenous Quechua name for the vast Inca Empire ruled from Cusco."
       },
       {
         "term": "Mita",
         "pronunciation": "MEE-tah",
-        "def": "Forced colonial labour sending Andean villagers down into Potosí’s silver tunnels."
+        "def": "Andean shared labour service turned by Spain into harsh forced silver-mine work."
       },
       {
-        "term": "Archive",
-        "pronunciation": "AR-kive",
-        "def": "A library or royal vault preserving historic manuscripts for centuries."
+        "term": "Quechua",
+        "pronunciation": "KETCH-wah",
+        "def": "The widely spoken Indigenous language of the Andes and Inca rulers."
       }
     ],
     "extract": "In February 1615, an eighty-year-old Andean nobleman named Felipe Guaman Poma de Ayala stepped along the dusty road into colonial Lima. Clutched safely against his coat lay a heavy wrapped bundle that had taken him nearly thirty years to finish. Inside sat almost twelve hundred handwritten pages and 398 bold black-ink drawings.\n\nGuaman Poma addressed his extraordinary book directly to King Philip III of Spain across the Atlantic Ocean. Page after page defended the dignity and skill of his ancestors. He drew the Inca royal treasurer holding a long knotted khipu cord beside a counting grid, proving Tawantinsuyu had run an orderly, well-fed empire long before Spanish ships arrived.\n\nThen his ink turned fiercely brave. In blunt Quechua and Spanish, Guaman Poma pictured greedy officials beating villagers and driving Andean families down into Potosí’s freezing mita silver tunnels. He urged the king to respect local Indigenous leaders and restore honest justice.\n\nNo record proves King Philip III ever read a single page. Somehow the precious bundle crossed the sea and lay forgotten inside the Royal Library of Denmark until a scholar rediscovered it in 1908. Three centuries late, Guaman Poma’s ink still speaks loudly for Andean memory.",
@@ -445,23 +445,23 @@
       {
         "question": "To which European monarch did Felipe Guaman Poma address his 1615 illustrated book?",
         "options": [
-          "King Philip III of Spain",
           "King James I of England",
           "Sultan Suleiman I",
+          "King Philip III of Spain",
           "Emperor Jahangir"
         ],
-        "correctIndex": 0,
+        "correctIndex": 2,
         "feedback": "Guaman Poma addressed his 1,200-page protest directly to King Philip III of Spain."
       },
       {
         "question": "How many bold black-ink drawings did Guaman Poma include inside his manuscript?",
         "options": [
-          "398 drawings",
           "12 drawings",
+          "398 drawings",
           "50 drawings",
           "1,000 drawings"
         ],
-        "correctIndex": 0,
+        "correctIndex": 1,
         "feedback": "He paired his Quechua and Spanish text with 398 vivid pen-and-ink illustrations."
       },
       {
@@ -518,9 +518,9 @@
         "def": "Seventeenth-century English name for the Gulf of Mexico near New Spain."
       },
       {
-        "term": "Pomegranates",
+        "term": "Pomgranates",
         "pronunciation": "POM-ih-gran-its",
-        "def": "Ruby-seeded fruits Marvell compared to Asian jewels from Ormus."
+        "def": "Ruby-seeded fruits (1681 spelling) Marvell compared to jewels from Ormus."
       }
     ],
     "extract": "<div class=\"reading-stanza\">Where the remote Bermudas ride<br>In th’ Oceans bosome unespy’d,<br>From a small Boat, that row’d along,<br>The listning Winds receiv’d this Song.<br>What should we do but sing his Praise<br>That led us through the watry Maze,<br>Unto an Isle so long unknown,<br>And yet far kinder than our own?</div>\n\n<div class=\"reading-stanza\">Where he the huge Sea-Monsters wracks,<br>That lift the Deep upon their Backs.<br>He lands us on a grassy Stage;<br>Safe from the Storms, and Prelat’s rage.<br>He gave us this eternal Spring,<br>Which here enamells every thing;<br>And sends the Fowl’s to us in care,<br>On daily Visits through the Air.</div>\n\n<div class=\"reading-stanza\">He hangs in shades the Orange bright,<br>Like golden Lamps in a green Night.<br>And does in the Pomgranates close,<br>Jewels more rich than Ormus show’s.<br>He makes the Figs our mouths to meet;<br>And throws the Melons at our feet.<br>But Apples plants of such a price,<br>No Tree could ever bear them twice.</div>\n\n<div class=\"reading-stanza\">With Cedars, chosen by his hand,<br>From Lebanon, he stores the Land.<br>And makes the hollow Seas, that roar,<br>Proclaime the Ambergris on shoar.<br>He cast (of which we rather boast)<br>The Gospels Pearl upon our Coast.<br>And in these Rocks for us did frame<br>A Temple, where to sound his Name.</div>\n\n<div class=\"reading-stanza\">Oh let our Voice his Praise exalt,<br>Till it arrive at Heavens Vault:<br>Which thence (perhaps) rebounding, may<br>Eccho beyond the Mexique Bay.<br>Thus sung they, in the English boat,<br>An holy and a chearful Note,<br>And all the way, to guide their Chime,<br>With falling Oars they kept the time.</div>",
@@ -553,23 +553,23 @@
       {
         "question": "Which rich Asian trade port does Marvell compare the pomegranate’s jewels against?",
         "options": [
-          "Ormus (Hormuz)",
           "Calicut",
           "Guangzhou",
+          "Ormus (Hormuz)",
           "Manila"
         ],
-        "correctIndex": 0,
+        "correctIndex": 2,
         "feedback": "He writes of “Jewels more rich than Ormus show’s,” referencing the famous Persian Gulf port."
       },
       {
         "question": "How did the sailors in the English boat keep rhythm as they sang?",
         "options": [
-          "With falling oars",
           "With bronze cannons",
+          "With falling oars",
           "With brass drums",
           "With church bells"
         ],
-        "correctIndex": 0,
+        "correctIndex": 1,
         "feedback": "The closing line reads: “With falling Oars they kept the time.”"
       }
     ],

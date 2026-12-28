@@ -52,10 +52,10 @@ async function buildGunpowderEmpiresMap() {
     [66.2, 25.4], [65.5, 30.2], [66.8, 34.0],
   ], 2);
 
-  // Zheng He Indian Ocean Treasure Fleet arc (Nanjing -> Malacca -> Calicut -> Aden -> Malindi)
+  // Zheng He Indian Ocean Treasure Fleet arc (Nanjing -> Malacca -> Calicut -> Arabian Sea -> off Somalia -> Malindi)
   const zhengHeArc = smoothOpenLine([
     [118.8, 32.0], [119.5, 24.5], [111.0, 14.0], [103.8, 1.3], [96.0, 5.5],
-    [80.2, 5.2], [75.8, 11.25], [64.0, 14.5], [45.0, 12.8], [40.1, -3.2],
+    [80.2, 5.2], [75.8, 11.25], [64.0, 13.5], [53.8, 9.8], [48.2, 1.5], [40.1, -3.2],
   ], 2);
 
   return m.render({
@@ -148,9 +148,9 @@ async function buildGlobalSilverMap() {
     demHillshadeBase64: demBase64,
     demOpacity: 0.44,
     territoriesSvg:
-      m.featureFill(newSpain, PAL.terracotta, 0.32, PAL.terracottaStroke, 0.85) +
-      m.featureFill(inca, PAL.terracotta, 0.32, PAL.terracottaStroke, 0.85) +
-      m.featureFill(ottoman, PAL.crimson, 0.34, PAL.crimsonStroke, 0.8) +
+      m.featureFill(newSpain, '#7c3aed', 0.28, '#5b21b6', 0.85) +
+      m.featureFill(inca, '#7c3aed', 0.28, '#5b21b6', 0.85) +
+      m.featureFill(ottoman, PAL.crimson, 0.36, PAL.crimsonStroke, 0.82) +
       m.featureFill(mughal, PAL.ochre, 0.40, PAL.ochreStroke, 0.85) +
       m.featureFill(ming, PAL.emerald, 0.40, PAL.emeraldStroke, 0.9),
     riversSvg: m.neRiversSvg({ bbox, maxScaleRank: 2, width: 1.0, opacity: 0.55 }),
@@ -161,7 +161,7 @@ async function buildGlobalSilverMap() {
       m.route(acapulcoOut, PAL.goldDash, 3.4, '5,4', 'arr-gold', false, true),
       m.regionText(-36.0, 22.0, 'Atlantic Ocean', { color: '#3b607a', fontSize: 18, italic: true, letterSpacing: 1.3, halo: false }),
       m.regionText(68.0, -14.0, 'Indian Ocean', { color: '#3b607a', fontSize: 18, italic: true, letterSpacing: 1.3, halo: false }),
-      m.pin(-99.13, 19.43, 'Tenochtitlán / Acapulco', -10, -40, { stroke: PAL.terracottaStroke, color: '#7d3620', dotColor: PAL.terracotta, fontSize: 13.5 }),
+      m.pin(-99.13, 19.43, 'Tenochtitlán / Acapulco', -10, -40, { stroke: '#5b21b6', color: '#4c1d95', dotColor: '#7c3aed', fontSize: 13.5 }),
       m.pin(-65.75, -19.59, 'Potosí Silver (1545)', -116, 18, { stroke: PAL.goldDash, color: '#6c4907', dotColor: PAL.ochre, fontSize: 13.8 }),
       m.pin(-5.98, 37.39, 'Seville & Print Hubs', 88, -28, { stroke: PAL.crimsonStroke, color: '#6b2016', dotColor: PAL.crimson, fontSize: 13.5 }),
       m.pin(-5.71, -15.96, 'St Helena (1613 Wreck)', 116, 18, { stroke: PAL.sapphireStroke, color: '#244568', dotColor: PAL.sapphire, fontSize: 13.2 }),
@@ -183,7 +183,7 @@ async function buildGlobalSilverMap() {
         { color: PAL.emerald, stroke: PAL.emeraldStroke, label: 'Ming–Qing China' },
         { color: PAL.ochre, stroke: PAL.ochreStroke, label: 'Mughal India' },
         { color: PAL.crimson, stroke: PAL.crimsonStroke, label: 'Ottoman Empire' },
-        { color: PAL.terracotta, stroke: PAL.terracottaStroke, label: 'Spanish Americas' },
+        { color: '#7c3aed', stroke: '#5b21b6', label: 'Spanish Americas' },
       ],
     }),
     compassPos: [1496, 132, 28],

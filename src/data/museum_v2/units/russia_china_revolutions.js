@@ -145,7 +145,7 @@ export const RUSSIA_CHINA_REVOLUTIONS_CURATED = {
 
   rcr_04: {
     id: 'rcr_04',
-    wing: 'Rights & Protest',
+    wing: 'Power & Protest',
     era: 'modern',
     eraLabel: 'Modern World',
     sortYear: 1951,
@@ -191,7 +191,7 @@ export const RUSSIA_CHINA_REVOLUTIONS_CURATED = {
 
   rcr_05: {
     id: 'rcr_05',
-    wing: 'Rights & Protest',
+    wing: 'Power & Protest',
     era: 'modern',
     eraLabel: 'Modern World',
     sortYear: 1968,
