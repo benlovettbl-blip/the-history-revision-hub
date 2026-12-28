@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "clips": {
+    "l3_qing_fall_mao_1949_sA": {
+      "hash": "deddc3316e46f1bc",
+      "bytes": 108717,
+      "voiceKey": "female_historian",
+      "badge": "Dr Sun Yat-sen (c. 1912)",
+      "updatedAt": "2026-12-28T11:39:34.888Z"
+    },
+    "l3_qing_fall_mao_1949_sC": {
+      "hash": "975b4d0f85ba9404",
+      "bytes": 72237,
+      "voiceKey": "female_historian",
+      "badge": "Red Army Survivors Gathering in…",
+      "updatedAt": "2026-12-28T11:39:35.108Z"
+    },
+    "l3_qing_fall_mao_1949_sE": {
+      "hash": "591104947d2544e2",
+      "bytes": 112077,
+      "voiceKey": "female_historian",
+      "badge": "The PLA’s Rules of Discipline &…",
+      "updatedAt": "2026-12-28T11:39:35.371Z"
+    },
+    "l4_red_china_great_leap_sA": {
+      "hash": "63712c13e0f753ec",
+      "bytes": 134637,
+      "voiceKey": "female_historian",
+      "badge": "The Marriage Law of the People’s…",
+      "updatedAt": "2026-12-28T11:39:35.895Z"
+    },
+    "l4_red_china_great_leap_sC": {
+      "hash": "b6b119d305b6ff7f",
+      "bytes": 84429,
+      "voiceKey": "female_historian",
+      "badge": "“Everyone Come Strike the Sparro…",
+      "updatedAt": "2026-12-28T11:39:36.126Z"
+    },
+    "l4_red_china_great_leap_sE": {
+      "hash": "f31b376eb033dbd1",
+      "bytes": 142317,
+      "voiceKey": "female_historian",
+      "badge": "Marshal Peng Dehuai’s Private Wa…",
+      "updatedAt": "2026-12-28T11:39:36.432Z"
+    },
+    "l4_red_china_great_leap_sD": {
+      "hash": "21dd78810c95f980",
+      "bytes": 81645,
+      "voiceKey": "male_historian",
+      "badge": "The Lushan Conference Assembly H…",
+      "updatedAt": "2026-12-28T11:39:39.977Z"
+    },
+    "l5_cultural_revolution_youth_sB": {
+      "hash": "290b03de5bfbf3f0",
+      "bytes": 64557,
+      "voiceKey": "male_historian",
+      "badge": "Red Guards Tearing Down a Beijin…",
+      "updatedAt": "2026-12-28T11:39:40.187Z"
+    },
+    "l5_cultural_revolution_youth_sD": {
+      "hash": "3cca50bbfb5e3b95",
+      "bytes": 84909,
+      "voiceKey": "male_historian",
+      "badge": "Hangzhou “Honour Certificate” fo…",
+      "updatedAt": "2026-12-28T11:39:40.416Z"
+    },
+    "l6_comparing_revolutions_1900_1976_sB": {
+      "hash": "2d09fc082eb0fd9a",
+      "bytes": 72909,
+      "voiceKey": "male_historian",
+      "badge": "Rural Mobile Medical Team (“Bare…",
+      "updatedAt": "2026-12-28T11:39:40.643Z"
+    },
+    "l6_comparing_revolutions_1900_1976_sD": {
+      "hash": "910e6154e02205c5",
+      "bytes": 120909,
+      "voiceKey": "male_historian",
+      "badge": "Social History & Ordinary Agency…",
+      "updatedAt": "2026-12-28T11:39:40.931Z"
+    },
+    "l1_tsarist_collapse_1917_sA": {
+      "hash": "def3a037b9f0429e",
+      "bytes": 104685,
+      "voiceKey": "male_historian",
+      "badge": "Father Georgy Gapon’s Petition t…",
+      "updatedAt": "2026-12-28T11:39:42.325Z"
+    },
+    "l1_tsarist_collapse_1917_sB": {
+      "hash": "f0f15df17f978a6d",
+      "bytes": 85293,
+      "voiceKey": "male_historian",
+      "badge": "“The Russian Tsars at Home” (1916)",
+      "updatedAt": "2026-12-28T11:39:42.565Z"
+    },
+    "l1_tsarist_collapse_1917_sD": {
+      "hash": "e63a8967083553c5",
+      "bytes": 62829,
+      "voiceKey": "male_historian",
+      "badge": "Soldiers’ and Workers’ Delegates…",
+      "updatedAt": "2026-12-28T11:39:42.777Z"
+    },
+    "l2_civil_war_stalin_terror_sB": {
+      "hash": "d78f54fc3f707530",
+      "bytes": 106317,
+      "voiceKey": "male_historian",
+      "badge": "Ukrainian Kolkhoz Collective Far…",
+      "updatedAt": "2026-12-28T11:39:43.059Z"
+    },
+    "l2_civil_war_stalin_terror_sD": {
+      "hash": "f8a13ff87e1d61cb",
+      "bytes": 104397,
+      "voiceKey": "male_historian",
+      "badge": "Stalin and NKVD Chief Nikolai Ye…",
+      "updatedAt": "2026-12-28T11:39:43.314Z"
+    },
+    "l3_qing_fall_mao_1949_sB": {
+      "hash": "fbe6ac5e4978a04b",
+      "bytes": 85101,
+      "voiceKey": "male_historian",
+      "badge": "Peking University Students’ Leaf…",
+      "updatedAt": "2026-12-28T11:39:43.541Z"
+    },
+    "l3_qing_fall_mao_1949_sD": {
+      "hash": "8294466e9b7a3328",
+      "bytes": 60045,
+      "voiceKey": "male_historian",
+      "badge": "Chinese Nationalist Soldiers Def…",
+      "updatedAt": "2026-12-28T11:39:43.739Z"
+    },
+    "l4_red_china_great_leap_sB": {
+      "hash": "3dcc93ee37b97d81",
+      "bytes": 73197,
+      "voiceKey": "male_historian",
+      "badge": "Shanghai Workers and Children Re…",
+      "updatedAt": "2026-12-28T11:39:43.970Z"
+    },
+    "l1_tsarist_collapse_1917_sC": {
+      "hash": "1651b6c8d449ed77",
+      "bytes": 129069,
+      "voiceKey": "female_historian",
+      "badge": "Vyborg District Women’s Walkout…",
+      "updatedAt": "2026-12-28T11:39:45.283Z"
+    },
+    "l1_tsarist_collapse_1917_sE": {
+      "hash": "d7d02ce479c3ab3c",
+      "bytes": 70125,
+      "voiceKey": "female_historian",
+      "badge": "Armed Red Guards of the Vulkan F…",
+      "updatedAt": "2026-12-28T11:39:45.496Z"
+    },
+    "l2_civil_war_stalin_terror_sA": {
+      "hash": "325623ca5a2e98d5",
+      "bytes": 70029,
+      "voiceKey": "female_historian",
+      "badge": "Dmitry Moor (1920)",
+      "updatedAt": "2026-12-28T11:39:45.957Z"
+    },
+    "l2_civil_war_stalin_terror_sC": {
+      "hash": "82de02fb5e87af2f",
+      "bytes": 128109,
+      "voiceKey": "female_historian",
+      "badge": "Ukrainian Villages During the 19…",
+      "updatedAt": "2026-12-28T11:39:46.246Z"
+    },
+    "l2_civil_war_stalin_terror_sE": {
+      "hash": "8056406fead42ae9",
+      "bytes": 153837,
+      "voiceKey": "female_historian",
+      "badge": "Anna Akhmatova’s Prison Queue &…",
+      "updatedAt": "2026-12-28T11:39:46.567Z"
+    },
+    "l5_cultural_revolution_youth_sA": {
+      "hash": "20b682229876ed84",
+      "bytes": 102957,
+      "voiceKey": "female_historian",
+      "badge": "“The Sunshine of Mao Zedong Thou…",
+      "updatedAt": "2026-12-28T11:39:47.217Z"
+    },
+    "l5_cultural_revolution_youth_sC": {
+      "hash": "36f3921f643b5cf6",
+      "bytes": 66957,
+      "voiceKey": "female_historian",
+      "badge": "Crowds Reading Dazibao Big-Chara…",
+      "updatedAt": "2026-12-28T11:39:47.422Z"
+    },
+    "l5_cultural_revolution_youth_sE": {
+      "hash": "611bf1e823558805",
+      "bytes": 159501,
+      "voiceKey": "female_historian",
+      "badge": "Sent-Down Youth Experiences in t…",
+      "updatedAt": "2026-12-28T11:39:47.759Z"
+    },
+    "l6_comparing_revolutions_1900_1976_sA": {
+      "hash": "4f20606169451d81",
+      "bytes": 90189,
+      "voiceKey": "female_historian",
+      "badge": "Vera Mukhina’s “Worker and Kolkh…",
+      "updatedAt": "2026-12-28T11:39:48.227Z"
+    },
+    "l6_comparing_revolutions_1900_1976_sC": {
+      "hash": "540e5aafd4e80298",
+      "bytes": 118797,
+      "voiceKey": "female_historian",
+      "badge": "Top-Down Party Control & State F…",
+      "updatedAt": "2026-12-28T11:39:48.522Z"
+    },
+    "l6_comparing_revolutions_1900_1976_sE": {
+      "hash": "4a4bd26ff1f07212",
+      "bytes": 139917,
+      "voiceKey": "female_historian",
+      "badge": "Ordinary Lives in Magnitogorsk (…",
+      "updatedAt": "2026-12-28T11:39:48.826Z"
+    }
+  }
+}

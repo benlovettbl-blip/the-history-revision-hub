@@ -480,6 +480,7 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   ks3_local_history_detective: 'male_historian',
   age_of_revolutions: 'female_historian',
   us_civil_rights: 'male_historian',
+  russia_china_revolutions: 'female_historian',
   ks2_stone_to_iron_age: 'male_historian',
   ks2_ancient_egypt: 'female_historian',
   ks2_ancient_greece: 'male_historian',

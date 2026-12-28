@@ -223,36 +223,36 @@
       "hotspots": [
         {
           "num": 1,
-          "xPct": 63,
-          "yPct": 30,
-          "label": "Radiant Mao as Sun",
-          "stageRef": "[5.3]",
-          "hint": "Look at Mao’s giant smiling head with golden rays streaming outwards.",
-          "check": "Painting Mao as a glowing sun built an intense personality cult showing him as an all-wise, almost godlike guide."
-        },
-        {
-          "num": 2,
           "xPct": 24,
           "yPct": 22,
-          "label": "Bold Red Slogan",
+          "label": "Top-Left Lettering",
           "stageRef": "[5.1, 5.3]",
           "hint": "Notice both Chinese characters and Pinyin letters printed in bold red.",
           "check": "The slogan claims Mao Zedong Thought lights the entire Cultural Revolution, using Pinyin so young and newly literate readers could chant it."
         },
         {
-          "num": 3,
+          "num": 2,
           "xPct": 32,
           "yPct": 58,
-          "label": "Crimson Flag Wave",
+          "label": "Wall of Red Flags",
           "stageRef": "[5.2–5.3]",
           "hint": "Look at the unbroken wall of waving red flags behind the crowd.",
           "check": "The towering sea of crimson flags creates a mood of unstoppable mass unity—hiding bitter rival Red Guard faction fights."
         },
         {
+          "num": 3,
+          "xPct": 63,
+          "yPct": 30,
+          "label": "Giant Smiling Face",
+          "stageRef": "[5.3]",
+          "hint": "Look at Mao’s giant smiling head with golden rays streaming outwards.",
+          "check": "Painting Mao as a glowing sun built an intense personality cult showing him as an all-wise, almost godlike guide."
+        },
+        {
           "num": 4,
           "xPct": 50,
           "yPct": 78,
-          "label": "Marchers & Quotation Books",
+          "label": "Marching Crowd Below",
           "stageRef": "[5.1, 5.4]",
           "hint": "Look closely at what every worker, soldier, and minority citizen clutches at chest height.",
           "check": "Every smiling figure clutches a white-covered quotation booklet in spotless order, concealing closed schools, dazibao fear, and 17 million sent-down teens."

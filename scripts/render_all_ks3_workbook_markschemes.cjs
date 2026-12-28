@@ -55,6 +55,7 @@ const ALL_KS3_UNITS = [
   { id: 'the_shoah', year: 'Year 9', accent: '#1e293b', light: '#f8fafc', border: '#cbd5e1', label: 'The Shoah (1933–1948)', solemn: true },
   { id: 'post_war_britain', year: 'Year 9', accent: '#1d4ed8', light: '#eff6ff', border: '#bfdbfe', label: 'Rights, Protest & Post-War Britain' },
   { id: 'us_civil_rights', year: 'Year 9', accent: '#1d4ed8', light: '#eff6ff', border: '#bfdbfe', label: 'US Civil Rights & Global Protest (1954–1968)' },
+  { id: 'russia_china_revolutions', year: 'Year 9', accent: '#991b1b', light: '#fef2f2', border: '#fecaca', label: 'Revolutions of the East: Russia & China (1900–1976)' },
   { id: 'cold_war', year: 'Year 9', accent: '#0f766e', light: '#f0fdfa', border: '#99f6e4', label: 'The Cold War & Global Flashpoints' },
 ];
 
@@ -795,7 +796,7 @@ function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers, rectoTeacherKeys
     const isFourPageSpread = pStart && pEnd && pEnd - pStart >= 3;
     const rectoPageLabel = pEnd ? (isFourPageSpread ? `Pages ${pStart + 2}–${pEnd}` : `Page ${pEnd}`) : '';
     const taskPageLabel = pInfo.writingPage
-      ? (pInfo.lessonPageCount === 2 ? `Pages ${pInfo.writingPage}–${pInfo.writingPage + 1}` : `Page ${pInfo.writingPage}`)
+      ? (pInfo.lessonPageCount === 2 && (!pInfo.unitPageCount || pInfo.writingPage + 1 < pInfo.unitPageCount) ? `Pages ${pInfo.writingPage}–${pInfo.writingPage + 1}` : `Page ${pInfo.writingPage}`)
       : (pEnd ? `Page ${pEnd}` : '');
 
     const subTitle = stripTags(lesson.title || '').replace(/^Enquiry\s+\d+\s*[:–-]\s*/i, '');

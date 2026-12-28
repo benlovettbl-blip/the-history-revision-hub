@@ -31,6 +31,7 @@ const CORE_V2_UNITS = [
   'post_war_britain',
   'second_british_empire',
   'us_civil_rights',
+  'russia_china_revolutions',
   'water_and_sanitation',
 ];
 

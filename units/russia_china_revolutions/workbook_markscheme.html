@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Copy — Revolutions of the East: Russia &amp; China (1900–1976)</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+    * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
+    .p1-cover-wrap { --p1-s: 1; display: flex; flex-direction: column; }
+    .p1-cover-wrap .banner { background: linear-gradient(135deg, #991b1b 0%, #0f172a 100%); color: #ffffff; padding: calc(14px * var(--p1-s)) calc(18px * var(--p1-s)); border-radius: 9px; margin-bottom: calc(10px * var(--p1-s)); }
+    .p1-cover-wrap .banner-eyebrow { font-size: calc(8.0pt * var(--p1-s)); text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800; }
+    .p1-cover-wrap .banner h1 { margin: calc(4px * var(--p1-s)) 0 calc(3px * var(--p1-s)) 0; font-size: calc(15.2pt * var(--p1-s)); line-height: 1.22; }
+    .p1-cover-wrap .banner-sub { font-size: calc(9.2pt * var(--p1-s)); color: #f8fafc; line-height: 1.34; }
+    .overview-map-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .overview-intro { font-size: calc(9.1pt * var(--p1-s)); line-height: 1.38; color: #334155; margin-bottom: calc(7px * var(--p1-s)); }
+    .p1-progression-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(6px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill-row { margin-bottom: calc(4px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .spec-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .q-title { font-size: calc(11.0pt * var(--p1-s)); }
+    .p1-cover-wrap .cf-compact-box { font-size: calc(8.4pt * var(--p1-s)); line-height: 1.32; padding: calc(5px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .level-table { font-size: calc(8.8pt * var(--p1-s)); line-height: 1.32; }
+    .p1-cover-wrap .level-table th, .p1-cover-wrap .level-table td { padding: calc(3.6px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .p1-footer { margin-top: calc(4px * var(--p1-s)); padding-top: calc(5px * var(--p1-s)); border-top: 1px solid #cbd5e1; font-size: calc(7.8pt * var(--p1-s)); color: #64748b; text-align: center; line-height: 1.3; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 4px; }
+    .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 3px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 6px; margin-top: 6px; }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.79rem; font-weight: 800; color: #991b1b; text-transform: uppercase; margin-bottom: 2px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; padding: 1px 6px; border-radius: 4px; font-size: 0.70rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.4pt; color: #0f172a; margin-bottom: 4px; line-height: 1.32; }
+    .step1-caption { font-size: 0.75rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 2px 0 2px 0; break-after: avoid; page-break-after: avoid; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.36; margin-bottom: 5px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #991b1b; border-radius: 5px; padding: 5px 8px; margin-bottom: 4px; font-size: 9.0pt; line-height: 1.34; break-inside: avoid; page-break-inside: avoid; }
+    .recto-q-answer:last-child { margin-bottom: 0; }
+    .recto-q-head { margin-bottom: 2px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-prompt { color: #475569; font-weight: 600; }
+    .recto-q-body { color: #1e293b; }
+    .key-ans-tag { display: inline-block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; font-size: 0.68rem; font-weight: 800; padding: 0 5px; border-radius: 3px; margin-right: 5px; text-transform: uppercase; letter-spacing: 0.02em; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 5px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.34; margin-top: 6px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #991b1b; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 5px 8px; margin: 0 0 5px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 2px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.38; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 9.0pt; line-height: 1.32; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 3.5px 6px; text-align: left; vertical-align: top; }
+    .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
+    .print-btn { background: #991b1b; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0; background: #ffffff; max-width: none; }
+      .p1-cover-wrap { page-break-after: avoid; break-after: avoid; }
+      .enquiry-card { break-before: page; page-break-before: always; border: none; padding: 0; margin: 0; border-radius: 0; }
+      .overview-map-card, .p1-progression-card { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap, .step1-caption { break-after: avoid; page-break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+    <a href="/?unit=russia_china_revolutions&view=lessons" style="color: #991b1b; text-decoration: none; font-weight: 700; font-size: 0.9rem;">&larr; Back to Revolutions of the East: Russia &amp; China (1900–1976) Hub</a>
+    <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
+  </div>
+  
+    <div class="p1-cover-wrap">
+      <div class="banner">
+        <div class="banner-eyebrow">
+          HistoryStep &bull; Page-Matched Year 9 Teacher Copy &amp; Tiered WAGOLLs
+        </div>
+        <h1>
+          Revolutions of the East: Russia &amp; China (1900–1976) — Pupil Workbook Teacher Copy
+        </h1>
+        <div class="banner-sub">
+          Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
+        </div>
+      </div>
+
+      <div class="q-card overview-map-card">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Whole-Unit At-a-Glance Map</span>
+          <span class="spec-pill">Year 9 &bull; 6 Enquiries</span>
+        </div>
+        <div class="overview-intro">
+          <strong>How to Use This Teacher Copy:</strong> Each enquiry starts on a clean page and matches the printed pupil workbook spread numbers, giving you <strong>bolded 2-second scan anchors</strong> across the 5-Stage Crib, Right-Page Answer Key, and multi-paragraph Top-Band WAGOLL.
+        </div>
+        <table class="level-table" style="margin-top: 0;">
+          <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+          <tbody>
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 1: Tsarist Collapse &amp; the Two Russian Revolutions (1900–1917)</td>
+          <td>On <strong>22 January 1905</strong>, troops fired on Father Gapon’s unarmed marchers outside the Winter Palace.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 2: Civil War, Stalin’s Terror &amp; Collectivisation (1918–1939)</td>
+          <td>From <strong>1918</strong> to <strong>1921</strong>, Trotsky’s <strong>Red Army</strong> defeated divided White armies by holding Moscow and railways.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 3: Fall of the Qing, Warlords &amp; Mao’s 1949 Revolution (1900–1949)</td>
+          <td>An <strong>October 1911</strong> army mutiny at Wuchang ended the <strong>Qing Dynasty</strong> and two thousand years of emperors.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 4: Building Red China: Reform, Women’s Rights &amp; the Great Leap Forward (1949–1962)</td>
+          <td>The <strong>June 1950</strong> <strong>Land Reform Law</strong> divided nearly half of China’s farmland among 300 million peasants.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 5: The Cultural Revolution: Red Guards, Propaganda &amp; Youth (1966–1976)</td>
+          <td>Sidelined after the famine, Mao feared leaders like Liu Shaoqi were drifting away from revolution.</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 6: Comparing Revolutions: Russia &amp; China in the Twentieth Century (1900–1976)</td>
+          <td>In <strong>1917</strong>, Lenin’s Bolsheviks seized Petrograd overnight before fighting a civil war across Russia.</td>
+        </tr></tbody>
+        </table>
+      </div>
+
+      <div class="q-card p1-progression-card" style="border-color: #0284c7;">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #0284c7;">KS3 5-Band Progression &amp; Marking Key</span>
+          <span class="spec-pill">Back Cover &amp; Live Marking Reference</span>
+        </div>
+        <div class="q-title" style="margin-bottom: calc(5px * var(--p1-s, 1));">5-Band Progression Descriptors &amp; Centrefold Map</div>
+        
+        <table class="level-table">
+          <thead><tr><th style="width: 19%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+            <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+            <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured analytical paragraphs with accurate evidence.</td></tr>
+            <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+            <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p1-footer">
+        HistoryStep &bull; Revolutions of the East: Russia &amp; China (1900–1976) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
+      </div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 2–3</span>
+        <span class="spec-pill">Enquiry 1 of 6 &bull; Year 9</span>
+      </div>
+      <div class="q-title">Enquiry 1: Tsarist Collapse &amp; the Two Russian Revolutions (1900–1917)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> Why did Tsarist rule collapse in 1917 and allow the Bolsheviks to seize power?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 2 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Bloody Sunday in 1905 shatter ordinary Russians’ trust in the Tsar?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>22 January 1905</strong>, troops fired on Father Gapon’s unarmed marchers outside the Winter Palace.</li><li>Eight in ten Russians were poor peasants, while factory workers faced harsh twelve-hour shifts.</li><li>Nicholas II promised an elected Duma yet curbed it, breaking popular faith in the Tsar.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did the First World War push Russia’s army and cities toward collapse?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Entering the First World War in <strong>1914</strong> left over five million Russian troops lost by late <strong>1916</strong>.</li><li>Taking command in <strong>1915</strong> left Nicholas II blamed for every defeat while Rasputin rumours spread.</li><li>Jammed railways, scarce coal, and quadrupled bread prices pushed Petrograd streets to breaking point.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Petrograd women workers and mutinous troops end Romanov rule?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Women textile workers walked out on International Women’s Day in <strong>February 1917</strong> demanding bread.</li><li>Over two hundred thousand strikers filled Petrograd before Volynsky soldiers mutinied against officers.</li><li>Cut off aboard his train at Pskov, Nicholas II abdicated, ending three centuries of Romanov rule.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Dual Power weaken the Provisional Government and aid Lenin?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>The unelected <strong>Provisional Government</strong> kept fighting the war and delayed peasant land reform.</li><li>The Petrograd <strong>Soviet</strong> held real troop loyalty through Order Number One across railways and barracks.</li><li>Lenin’s slogan Peace, Bread, and Land and blocking Kornilov’s coup armed Bolshevik Red Guards.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Trotsky’s Red Guards take Petrograd and why did Tsarism fall?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>On 24–<strong>25 October 1917</strong>, Trotsky’s Red Guards seized Petrograd’s bridges, stations, and telegraph offices.</li><li>A blank shot from cruiser Aurora signalled the Winter Palace takeover with barely any resistance.</li><li>Tsarism fell from war and hunger, while <strong>Bolsheviks</strong> captured a weakened Provisional cabinet.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 3 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">CAUSAL WEB • TWO REVOLUTIONS OF 1917</span>
+        </div>
+        <div class="stem-line">Connect three linked causal steps separating why the Tsar fell in February from how the Bolsheviks won in October.</div>
+      </div>
+      
+      <div class="step1-caption">Step 1 • Connect Three Linked Causes Behind Russia’s Two Revolutions (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Causal Step</th><th>Expected Pupil Evidence &amp; Causal Link</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1. Deep Cracks &amp; War Strain (1905–1916)</td><td>Shooting unarmed marchers on <strong>Bloody Sunday</strong> (<strong>22 January 1905</strong>) broke loyalty to Tsar Nicholas II; weak Duma promises failed, while five million First World War casualties, inflation, and Rasputin scandals crippled Tsarist authority.</td></tr>
+<tr><td style="font-weight: 700;">2. February Breakdown (Feb–Mar 1917)</td><td>On International Women’s Day (23 February Old Style / 8 March New Style <strong>1917</strong>), Petrograd women textile workers sparked mass bread strikes; the Volynsky regiment mutinied instead of shooting, forcing Nicholas II to abdicate at Pskov.</td></tr>
+<tr><td style="font-weight: 700;">3. Dual Power to October (Apr–Oct 1917)</td><td>Shared authority between the <strong>Provisional Government</strong> and Petrograd <strong>Soviet</strong> stalled reform; keeping Russia in the war and delaying land reform let Lenin’s “Peace, Bread, and Land” and Trotsky’s Red Guards seize Petrograd in <strong>October 1917</strong>.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q1</span>
+          <strong>What If Test</strong>
+          <span class="recto-q-prompt">&mdash; If the Provisional Government had left the war in spring 1917, could the Bolsheviks still have seized power?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Ending Russia’s costly war and granting peasant land in spring <strong>1917</strong> would have removed Lenin’s strongest appeal (“Peace, Bread, and Land”) and kept frontline garrisons loyal, making an October Bolshevik seizure far harder.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q2</span>
+          <strong>Primary Voice — St Petersburg Workers’ Petition (January 1905)</strong>
+          <span class="recto-q-prompt">&mdash; Why did firing on respectful marchers in 1905 leave lasting damage that returned in 1917?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Because marchers still called Nicholas II “Sire” and carried icons and royal portraits peacefully, opening fire shattered the myth of the caring “Little Father”—so when bread ran out in <strong>1917</strong>, neither workers nor soldiers stood by him.</div>
+      </div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 15 &bull; Causation • Why Tsarist Rule Collapsed and the Bolsheviks Seized Power (1900–1917)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Why did Tsarist rule collapse in 1917 and allow the Bolsheviks to seize power?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Tsarist rule collapsed in February 1917 because deep social grievances were shattered by the strain of the First World War. Ordinary Russians had already lost trust in Nicholas II after imperial troops shot peaceful marchers on Bloody Sunday in 1905 and the Tsar kept tight limits on the Duma. Between 1914 and 1916, over five million military casualties, jammed railways, Rasputin scandals, and soaring bread prices pushed Petrograd to breaking point. When women textile workers launched strikes on International Women’s Day and garrison regiments mutinied, Nicholas II lost armed control and had to abdicate at Pskov.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>The Bolsheviks then seized power in October 1917 because the temporary Provisional Government failed to solve those exact wartime crises. Sharing uneasy Dual Power with the Petrograd Soviet, ministers kept fighting an unpopular war and told peasants to wait for land reform. Returning from exile in April 1917, Lenin won growing urban and soldier backing with his clear promise of “Peace, Bread, and Land”. After armed Bolshevik Red Guards helped block General Kornilov’s coup in August, Trotsky directed them to capture Petrograd’s bridges, stations, and the Winter Palace with almost no resistance.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Building · Emerging)</th>
+              <th style="width: 33%;">Developing (Developing · Expected)</th>
+              <th style="width: 34%;">Mastery (Mastery · Greater Depth)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Identifies food shortages, war strain, and Lenin’s slogan descriptively without clearly separating the February collapse from the October seizure.</td>
+              <td>Explains both long-term and wartime causes accurately with dated detail (1905, February 1917, October 1917) and links Dual Power to Bolshevik success.</td>
+              <td><strong>Cleanly distinguishes why Tsarism fell in February from how Bolshevik organisation exploited Provisional Government mistakes to capture a hollowed-out state in October.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why did personal command at the Eastern Front leave Nicholas II with no one left to blame?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 4–5</span>
+        <span class="spec-pill">Enquiry 2 of 6 &bull; Year 9</span>
+      </div>
+      <div class="q-title">Enquiry 2: Civil War, Stalin’s Terror &amp; Collectivisation (1918–1939)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> What were the human and industrial consequences of Stalin’s drive to transform the Soviet Union?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 4 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did the Red Army win the Civil War and how did Stalin defeat rivals?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>From <strong>1918</strong> to <strong>1921</strong>, Trotsky’s <strong>Red Army</strong> defeated divided White armies by holding Moscow and railways.</li><li>After Lenin died in <strong>1924</strong>, Joseph Stalin used Party Secretary posts to build loyal backing.</li><li>Stalin isolated and exiled Trotsky, standing alone as Soviet leader by <strong>1928</strong>.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What did Stalin’s Five-Year Plans build and what remained scarce?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Stalin warned the USSR had ten years to catch foreign industry or face defeat.</li><li><strong>Five-Year Plans</strong> built Magnitogorsk steelworks in the Urals and Ukraine’s <strong>1932</strong> DnieproGES dam.</li><li>Heavy coal and steel output soared, yet boots, soap, and warm flats stayed desperately scarce.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did forced collectivisation lead to the 1932–1933 Ukrainian Holodomor?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>From <strong>1929</strong>, Stalin forced private peasant plots into state-run collective farms called kolkhozy.</li><li>Authorities deported better-off kulaks to Siberia while angry villagers slaughtered millions of cattle.</li><li>Harsh grain seizures and sealed borders killed nearly four million in Ukraine’s <strong>1932–1933</strong> <strong>Holodomor</strong>.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Stalin use Show Trials, the NKVD, and Gulag camps to spread fear?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>After Sergei Kirov’s <strong>1934</strong> murder, Stalin’s NKVD staged Moscow Show Trials against Old Bolsheviks.</li><li>Over seven hundred thousand people were shot during the <strong>Great Terror</strong> of <strong>1937–1938</strong>.</li><li>Millions entered Arctic and Siberian <strong>Gulag</strong> camps while families queued outside prisons in silence.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Stalin’s transformation leave both real gains and huge human cost?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Schools cut illiteracy sharply, and millions of women entered engineering, medicine, and skilled work.</li><li>Women still carried unpaid housework in cramped flats beside grand <strong>1935</strong> Moscow Metro halls.</li><li>Heavy industry helped build tanks later, yet cost millions of lives in famine and camps.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 5 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">CONSEQUENCE SHOCKWAVE • 1918–1939</span>
+        </div>
+        <div class="stem-line">Trace three widening consequences (1928–1939), weigh industrial gains against human cost, and judge which shaped families most deeply.</div>
+      </div>
+      
+      <div class="step1-caption">Step 1 • Three Widening Shockwaves &amp; Gains vs Costs Audit (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Shockwave / Audit Side</th><th>Expected Pupil Evidence</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Wave 1 • 1928–1939: Industrial Shockwave</td><td>Stalin’s <strong>Five-Year Plans</strong> built Magnitogorsk steelworks, the DnieproGES hydroelectric dam, and the Moscow Metro while tripling heavy industry, yet shoes, soap, clothing, and warm flats stayed desperately scarce.</td></tr>
+<tr><td style="font-weight: 700;">Wave 2 • 1929–1933: Rural Shockwave</td><td>Forced <strong>collectivisation</strong> into kolkhozy deported “kulak” families, sparked mass livestock slaughter, and drove grain seizures that caused the <strong>1932–1933</strong> Ukrainian <strong>Holodomor</strong> killing nearly four million people plus severe famine in Kazakhstan.</td></tr>
+<tr><td style="font-weight: 700;">Wave 3 • 1934–1939: Political &amp; Social Shockwave</td><td>Following Sergei Kirov’s <strong>1934</strong> murder, the <strong>Great Terror</strong> executed over <strong>700,000</strong> citizens and filled Arctic Gulag camps; meanwhile mass schooling slashed illiteracy while women carried a “double burden” of factory work and housework.</td></tr>
+<tr><td style="font-weight: 700;">Industrial Gains vs Human Costs Audit</td><td>Gains: Magnitogorsk steel, DnieproGES electricity, Moscow Metro, near-universal literacy, women engineers. Costs: <strong>Holodomor</strong> famine (~4m in Ukraine), dekulakisation deportations, <strong>700,000</strong>+ <strong>Great Terror</strong> executions, Gulag forced labour, midnight fear.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Step 2</span>
+          <strong>Overall Judgement</strong>
+          <span class="recto-q-prompt">&mdash; Which consequence shaped ordinary Soviet families most deeply by 1939—new factories and schools, rural famine, or secret-police fear?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Strong judgements weigh all three: heavy factories and schooling reshaped Soviet cities and helped survive later war, yet the <strong>Holodomor</strong> famine and <strong>Great Terror</strong> scarred rural and urban families for generations at a staggering human cost.</div>
+      </div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 15 &bull; Consequence • Industrial Gains &amp; Human Cost Under Stalin (1918–1939)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">What were the human and industrial consequences of Stalin’s drive to transform the Soviet Union?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Stalin’s drive to modernise the Soviet Union produced dramatic industrial and social consequences between 1928 and 1939. Determined to close the gap with foreign powers, the Five-Year Plans built massive heavy-industry projects such as the Urals steel city of Magnitogorsk, Ukraine’s DnieproGES hydroelectric dam in 1932, and ornate Moscow Metro halls. Literacy climbed sharply across towns and villages, and millions of women entered engineering, medicine, and factory work, even though flats stayed cramped and everyday clothes, soap, and boots remained scarce.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Yet those industrial gains came at an appalling human cost across both countryside and cities. Forced collectivisation into state kolkhozy saw kulaks deported and livestock slaughtered, while harsh grain seizures and sealed borders triggered the 1932–1933 Ukrainian Holodomor, killing nearly four million people in Ukraine alone. After Sergei Kirov’s murder in 1934, Stalin’s NKVD unleashed the Great Terror, staging Moscow Show Trials, shooting over seven hundred thousand citizens, and filling Arctic and Siberian Gulag labour camps with millions of prisoners.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Building · Emerging)</th>
+              <th style="width: 33%;">Developing (Developing · Expected)</th>
+              <th style="width: 34%;">Mastery (Mastery · Greater Depth)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Notes both factory growth and famine/camps simply, with limited specific dates, places, or explanation of how the policies linked.</td>
+              <td>Clearly explains both industrial modernisation and severe human losses using accurate dates, names, and figures.</td>
+              <td><strong>Weighs heavy industry, literacy, and women’s double burden against the Holodomor, NKVD Show Trials, and Gulag system with solemn precision.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why did control of Party appointments beat Trotsky’s fame as an orator?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 6–7</span>
+        <span class="spec-pill">Enquiry 3 of 6 &bull; Year 9</span>
+      </div>
+      <div class="q-title">Enquiry 3: Fall of the Qing, Warlords &amp; Mao’s 1949 Revolution (1900–1949)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> How far did China change from imperial dynasty to Communist republic between 1900 and 1949?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 6 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the Qing Dynasty collapse in 1911 and give way to warlords?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>An <strong>October 1911</strong> army mutiny at Wuchang ended the <strong>Qing Dynasty</strong> and two thousand years of emperors.</li><li>Sun Yat-sen became provisional president in <strong>1912</strong>, promising unity, democracy, and better livelihoods.</li><li>Lacking a loyal army, China broke apart under rival provincial warlords after <strong>1916</strong>.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1919 protests and 1927 split reshape Chinese politics?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>4 May 1919</strong>, three thousand Beijing students protested Versailles giving Shandong ports to Japan.</li><li>The <strong>May Fourth Movement</strong> energised both the Nationalist <strong>Guomindang</strong> and the new <strong>1921</strong> CCP.</li><li>In <strong>April 1927</strong>, Chiang Kai-shek massacred Shanghai Communists, splitting the two parties in blood.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Mao turn to peasants and how did the Long March make him leader?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Unlike Lenin, Mao Zedong built Communist strength among China’s rural peasantry in Jiangxi.</li><li>Surrounded in <strong>October 1934</strong>, <strong>86,000</strong> Red Army fighters trekked six thousand miles on the <strong>Long March</strong>.</li><li>Fewer than ten thousand reached caves at Yan’an, yet Mao emerged as undisputed leader.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1937–1945 war with Japan weaken the GMD and aid the CCP?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Japan launched full-scale war in <strong>July 1937</strong>, inflicting heavy Nationalist losses at Shanghai and Nanjing.</li><li>Inflation, corruption, and harsh conscription battered Chiang Kai-shek’s inland capital at Chongqing.</li><li>Disciplined Red Army soldiers paid fairly for food, multiplying CCP village membership twentyfold.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What changed by 1 October 1949 and what challenges remained?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Civil war resumed in <strong>1946</strong>, with peasants supplying the People’s Liberation Army against collapsing Nationalist zones.</li><li>Chiang fled to Taiwan, and Mao proclaimed the <strong>People’s Republic of China</strong> on <strong>1 October 1949</strong>.</li><li>Mainland unity returned after decades of war, though poverty and one-party power remained.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 7 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">LIVING GRAPH • NATIONAL UNITY &amp; CHANGE (1911–1949)</span>
+        </div>
+        <div class="stem-line">Plot five turning points from 0 (Fractured Chaos) to 10 (Unified &amp; Strong), then annotate each point with dated proof.</div>
+      </div>
+      
+      <div class="step1-caption">Step 1 • Living Graph Plots: China’s National Unity (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Dated Turning Point</th><th>Suggested Plot (0–10) &amp; Proof</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1911–12 • Xinhai Republic</td><td>Score ~7: The <strong>October 1911</strong> Wuchang Uprising ended over <strong>2,000</strong> years of imperial Qing rule; child emperor Puyi abdicated in <strong>February 1912</strong> as Sun Yat-sen proclaimed the Republic of China.</td></tr>
+<tr><td style="font-weight: 700;">1916–19 • Warlords &amp; May 4th</td><td>Score ~3: After Yuan Shikai’s death in <strong>1916</strong>, rival warlords carved up China; anger over the <strong>1919</strong> Versailles transfer of Shandong to Japan sparked the May Fourth student awakening.</td></tr>
+<tr><td style="font-weight: 700;">1927–35 • Split &amp; Long March</td><td>Score ~4: Chiang Kai-shek’s <strong>1927</strong> Shanghai purge split the GMD and CCP; Mao built rural peasant bases and survived the <strong>6,000</strong>-mile Long March (<strong>1934–35</strong>) to Yan’an.</td></tr>
+<tr><td style="font-weight: 700;">1937–45 • War With Japan</td><td>Score ~2: Full-scale Japanese invasion devastated Shanghai, Nanjing, and Nationalist cities while runaway inflation crippled the GMD, even as disciplined CCP village bases grew.</td></tr>
+<tr><td style="font-weight: 700;">Oct 1949 • PRC Founded</td><td>Score ~8: Backed by rural peasants and disciplined PLA troops, Mao proclaimed a unified <strong>People’s Republic of China</strong> in Beijing on <strong>1 October 1949</strong>, though poverty and one-party control remained.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q1</span>
+          <strong>Sharpest Drop &amp; 1919 Voice — Peking University Leaflet (4 May 1919)</strong>
+          <span class="recto-q-prompt">&mdash; Where did you plot the sharpest drops on your graph, and how does the 1919 student leaflet reflect anger at warlord weakness and foreign humiliation?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>The sharpest drops occur after <strong>1916</strong> (warlord fragmentation and the <strong>1919</strong> Versailles transfer of Shandong that triggered May Fourth protests demanding sovereignty and throwing out weak leaders) and in <strong>1937–45</strong>, when Japanese invasion shattered Nationalist cities.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q2</span>
+          <strong>Change &amp; Continuity</strong>
+          <span class="recto-q-prompt">&mdash; How did the 1949 Communist victory change mainland unity—and what deep challenges remained unresolved?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span><strong>October 1949</strong> finally ended decades of warlord division and foreign occupation under one unified mainland republic, yet deep rural poverty, low literacy, Taiwan’s separation, and single-party authority remained.</div>
+      </div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 15 &bull; Change &amp; Continuity • From Imperial Dynasty to Communist Republic (1900–1949)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">How far did China change from an imperial dynasty to a Communist republic between 1900 and 1949?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Between 1900 and 1949, China underwent a dramatic transformation in who ruled the country and how politics worked. The 1911 Xinhai Revolution starting at Wuchang toppled the Qing Dynasty and ended two thousand years of imperial emperors, briefly establishing Sun Yat-sen’s republic in 1912. In 1919, the May Fourth Movement mobilised young people against foreign interference and old Confucian hierarchies. After surviving the 1934–1935 Long March to Yan’an and winning northern peasant backing during the war against Japan, Mao Zedong proclaimed a unified People’s Republic of China on 1 October 1949.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Yet change was never smooth, and stubborn continuities ran beneath those revolutions. From 1916 through the 1940s, ordinary villagers endured relentless warfare as warlords, Chiang Kai-shek’s Guomindang, Japanese invaders, and Communist armies fought across the countryside. Even after Chiang fled to Taiwan in 1949 and national unity finally returned, deep rural poverty persisted and imperial rule had been replaced not by multi-party democracy, but by centralised single-party authority.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Building · Emerging)</th>
+              <th style="width: 33%;">Developing (Developing · Expected)</th>
+              <th style="width: 34%;">Mastery (Mastery · Greater Depth)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Notes the shift from empire to Communism and wartime hardship simply without tracking turning points like 1919 or the Long March.</td>
+              <td>Tracks both major political shifts and ongoing wartime instability across 1900–1949 with accurate dates and terms.</td>
+              <td><strong>Weighs sweeping ideological and national unification against enduring rural poverty and authoritarian governance across half a century.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> What changed in 1911–1912, and what remained fragile?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 8–9</span>
+        <span class="spec-pill">Enquiry 4 of 6 &bull; Year 9</span>
+      </div>
+      <div class="q-title">Enquiry 4: Building Red China: Reform, Women’s Rights &amp; the Great Leap Forward (1949–1962)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> What made 1949–1962 a significant turning point for social reform and human cost in China?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 8 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1950 Land Reform Law transform villages and party power?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>June 1950</strong> <strong>Land Reform Law</strong> divided nearly half of China’s farmland among 300 million peasants.</li><li>Speak bitterness village tribunals broke landlord power while killing roughly one million landlords.</li><li>Beijing ended runaway inflation while tightening strict single-party rule over press and politics.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What real social gains did Chinese women, learners, and workers see in 1950–57?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>May 1950</strong> <strong>Marriage Law</strong> banned arranged child marriages and gave women equal divorce rights.</li><li><strong>1953</strong> voter cards, simplified characters, night schools, and vaccines sharply lifted literacy and health.</li><li>China’s First Five-Year Plan expanded Anshan steelworks and opened the Wuhan Yangtze Bridge.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Mao create People’s Communes and the Four Pests drive in 1958?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1958</strong>, Mao launched the <strong>Great Leap Forward</strong> to overtake Britain’s steel output in fifteen years.</li><li>Giant <strong>People’s Communes</strong> merged up to <strong>50,000</strong> villagers into shared dining halls and state farms.</li><li>Wiping out sparrows in the Four Pests drive allowed locust swarms to devour grain harvests.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did backyard furnaces and silencing Peng Dehuai cause mass famine?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Peasants melted pots and ploughs in clay <strong>backyard furnaces</strong> into useless brittle iron while crops rotted.</li><li>At Lushan in <strong>July 1959</strong>, Mao purged Defence Minister Peng Dehuai for honestly warning of hunger.</li><li>False harvest boasts and harsh taxes caused the <strong>1959–1962</strong> <strong>Great Chinese Famine</strong> killing 30–45 million.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why was 1949–1962 such a significant turning point for modern China?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>From <strong>1961</strong>, Liu Shaoqi and Deng Xiaoping closed dining halls, allowed small family plots, and imported grain.</li><li>Village markets reopened and harvests slowly recovered across devastated rural provinces.</li><li><strong>1949–1962</strong> proved significant for both lasting social reforms and the tragic cost of unchecked rule.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 9 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">GEO-SIGNIFICANCE LAB • 1949–1962</span>
+        </div>
+        <div class="stem-line">Plot Beijing, Anshan, Henan, Lushan, and Shanghai on the blank outline map, then score and prove three pillars of 1949–1962 significance out of 5.</div>
+      </div>
+      
+      <div class="step1-caption">Step 1 &amp; 2 • Blank China Outline Map Pins &amp; 3-Pillar Significance Matrix (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Map Site / Pillar</th><th>Expected Location &amp; Supporting Evidence</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">5 Map Locations</td><td>Beijing (northern capital, <strong>1950</strong> Land &amp; Marriage Laws); Anshan (Liaoning/Manchuria steelworks, First Five-Year Plan); Henan (central China, first <strong>1958</strong> People’s Communes &amp; severe famine); Lushan (Jiangxi mountain resort, <strong>July 1959</strong> conference where Peng Dehuai warned Mao); Shanghai (east-coast port, 1951 mass literacy booklets &amp; night schools).</td></tr>
+<tr><td style="font-weight: 700;">1950 Land &amp; Marriage Laws (Score 5/5)</td><td>The <strong>June 1950</strong> <strong>Land Reform Law</strong> redistributed fields to roughly 300 million poor peasants (alongside violent landlord tribunals), while the <strong>May 1950</strong> Marriage Law outlawed arranged child marriages and gave women equal divorce and property rights.</td></tr>
+<tr><td style="font-weight: 700;">Literacy, Health &amp; Industry (Score 4/5)</td><td>Simplified Chinese characters and night classes cut illiteracy fast, clean water and free vaccinations doubled life expectancy over three decades, and Soviet-aided First Five-Year Plan projects expanded Anshan steel and the Wuhan Yangtze bridge.</td></tr>
+<tr><td style="font-weight: 700;">Great Leap &amp; 1959 Lushan (Score 5/5)</td><td>Forced <strong>People’s Communes</strong>, useless backyard furnaces melting farm tools, and the Four Pests sparrow campaign wrecked harvests; silencing Marshal Peng Dehuai at Lushan (<strong>July 1959</strong>) prolonged the <strong>Great Chinese Famine</strong> killing 30–45 million people.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Step 3</span>
+          <strong>Overall Judgement</strong>
+          <span class="recto-q-prompt">&mdash; Why must historians weigh both 1950–1957 social reforms and the 1958–1962 famine together when judging this turning point?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Looking only at <strong>1950–57</strong> misses the catastrophic human cost of unchecked one-man rule during the <strong>Great Leap Forward</strong>, while looking only at the famine misses why real gains in women’s rights, literacy, and vaccines first built mass rural hope.</div>
+      </div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 15 &bull; Significance • Social Transformation &amp; Human Cost in Red China (1949–1962)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">What made 1949–1962 such a significant turning point for both social reform and human cost in China?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>The years 1949 to 1957 marked a deeply significant turning point in everyday Chinese society. Under the June 1950 Land Reform Law, nearly half of China’s farmland passed to three hundred million poor peasants, breaking landlord dominance even though violent tribunals killed roughly a million people. At the same time, the May 1950 Marriage Law outlawed arranged child marriages and concubines while granting women equal divorce and land rights. Evening literacy classes, simplified characters, vaccines, and First Five-Year Plan projects like Anshan steelworks and the Wuhan Yangtze Bridge raised life expectancy and offered real hope.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Yet 1958 to 1962 became tragically significant for showing the lethal danger of unchecked one-man rule. Mao’s Great Leap Forward forced villages into giant People’s Communes, diverted farmers to melt useful tools in clay backyard furnaces, and triggered locust swarms by wiping out sparrows. When Defence Minister Peng Dehuai warned Mao at Lushan in July 1959, he was purged, leaving terrified cadres to report fake bumper harvests. Between 1959 and 1962, the Great Chinese Famine killed thirty to forty-five million people, forcing Liu Shaoqi and Deng Xiaoping to restore private family garden plots and leaving a lasting rift inside Beijing.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Building · Emerging)</th>
+              <th style="width: 33%;">Developing (Developing · Expected)</th>
+              <th style="width: 34%;">Mastery (Mastery · Greater Depth)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Notes both positive reforms and famine simply, without explaining why Lushan, communes, or 1950 land reform made the decade a decisive turning point.</td>
+              <td>Balances verified social breakthroughs against Great Leap Forward failures using accurate dates, laws, and figures.</td>
+              <td><strong>Evaluates both lasting social modernisation and the catastrophic political mechanism of the Great Famine, connecting 1962 recovery to China’s next crisis.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why did 1950–1957 reforms win real hope among many poor families and women?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 10–11</span>
+        <span class="spec-pill">Enquiry 5 of 6 &bull; Year 9</span>
+      </div>
+      <div class="q-title">Enquiry 5: The Cultural Revolution: Red Guards, Propaganda &amp; Youth (1966–1976)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> What can state posters, wall newspapers, and eyewitness accounts reveal about the Cultural Revolution?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 10 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Mao return in 1966 and appeal straight to China’s youth?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Sidelined after the famine, Mao feared leaders like Liu Shaoqi were drifting away from revolution.</li><li>In <strong>July 1966</strong>, photos of Mao swimming the Yangtze River at Wuhan signalled his comeback.</li><li>Mao urged youth to rebel as eleven million teens waved Little Red Books in Tiananmen Square.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Red Guards attack the Four Olds and elders across China?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Schools slammed shut as teenage <strong>Red Guards</strong> attacked the <strong>Four Olds</strong> across Chinese cities.</li><li>Youths smashed old shop signs, burned books, and ransacked the Temple of Confucius at Qufu.</li><li>Handwritten <strong>dazibao</strong> posters and public struggle sessions humiliated teachers, writers, and Liu Shaoqi.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did official state art differ from real life in cities like Shanghai?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Official posters painted Mao glowing like a sun above smiling workers, soldiers, and minority citizens.</li><li>Families hung Mao’s portrait indoors, wore enamel badges, and quoted the <strong>Little Red Book</strong> daily.</li><li>Eyewitness records expose rival Red Guard gun battles in Shanghai and Wuhan behind those smiles.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Mao send seventeen million city teens to remote farms in 1968?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>By <strong>1968</strong>, Mao ordered the army to disarm <strong>Red Guards</strong> and launched the <strong>xiaxiang</strong> campaign.</li><li>Roughly seventeen million urban teenagers were sent to distant farms in Heilongjiang, Shaanxi, and Yunnan.</li><li>Hard labour, lost university exams, and seeing village poverty quietly shattered faith in propaganda.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What does comparing posters and eyewitnesses reveal about 1966–1976?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Mao’s death in <strong>September 1976</strong> and arresting the Gang of Four ended ten years of turmoil.</li><li>Universities reopened entrance exams in <strong>1977</strong> for a scarred generation eager to study again.</li><li>Comparing posters and honour certificates with <strong>dazibao</strong> photos and memoirs exposes propaganda versus reality.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 11 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">SOURCE HALO • CULTURAL REVOLUTION POSTER (C. 1966)</span>
+        </div>
+        <div class="stem-line">Inspect the four callouts around this 1966 propaganda poster, then test its message against street photos and sent-down youth testimony.</div>
+      </div>
+      
+      <div class="step1-caption">Step 1 • 1966 Cultural Revolution Poster Source Halo (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Visual Clue</th><th>Expected Pupil Observation &amp; Meaning</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Q1 • Top-Left Lettering</td><td>Printing both Chinese characters and Pinyin letters ensured teenagers and newly literate citizens across China could read and chant the slogan that Mao Zedong Thought lit the <strong>Cultural Revolution</strong>.</td></tr>
+<tr><td style="font-weight: 700;">Q2 • Wall of Red Flags</td><td>The unbroken sea of crimson flags manufactures an image of unstoppable mass unity—deliberately concealing bitter rival Red Guard faction clashes on real city streets.</td></tr>
+<tr><td style="font-weight: 700;">Q3 • Giant Smiling Face</td><td>Painting Mao’s towering head with golden sunbeams built an intense personality cult portraying him as an all-wise, almost godlike guide above ordinary politics.</td></tr>
+<tr><td style="font-weight: 700;">Q4 • Marching Crowd Below</td><td>Every smiling worker, soldier, and minority citizen clutches a <strong>Little Red Book</strong> in spotless harmony, hiding closed schools, dazibao wall denunciations, smashed heritage, and 17 million sent-down teenagers (<strong>xiaxiang</strong>).</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Step 2</span>
+          <strong>Test Official Propaganda Against Eyewitness Records</strong>
+          <span class="recto-q-prompt">&mdash; Why is this 1966 poster still valuable historical evidence once we cross-examine it with street photographs and sent-down youth accounts?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Even though its cheerful harmony is staged propaganda, the poster is prime evidence of how Mao’s regime engineered a youth personality cult—while <strong>dazibao</strong> photographs and <strong>xiaxiang</strong> memoirs expose the fear, faction violence, and lost schooling hidden behind it.</div>
+      </div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 15 &bull; Evidential Enquiry • Propaganda &amp; Eyewitness Accounts of the Cultural Revolution (1966–1976)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">What can state posters, wall newspapers, and eyewitness accounts reveal about the Cultural Revolution?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Official state posters and certificates reveal exactly how Mao Zedong’s regime tried to shape young people’s beliefs during the Cultural Revolution. In Source A’s 1966 poster, Mao’s giant glowing head radiates golden sunbeams above smiling workers, soldiers, and minority citizens clutching Little Red Books in spotless unity. Similarly, the Hangzhou cloth Honour Certificate (Source D) quotes Mao to frame the xiaxiang relocation of seventeen million teenagers to remote Heilongjiang farms as a glorious patriotic duty. While neither source gives an honest account of daily suffering, both are highly useful evidence of the intense personality cult and political pressure placed on families.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Cross-examining those official images against street photographs and personal memories exposes the turmoil hidden behind the smiles. Documentary photographs from 1966 and 1967 show teenage Red Guards ripping down traditional Beijing shop signs to smash the Four Olds (Source B) and anxious crowds packing handwritten dazibao accusation walls (Source C). Likewise, sent-down youth testimony (Source E) describes weeping mothers at railway stations, locked schoolbooks, blistered hands, and harsh rural poverty that quietly broke young people’s faith in slogans. Only by comparing propaganda with street and eyewitness evidence can historians reconstruct both the power and the human cost of 1966–1976.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Building · Emerging)</th>
+              <th style="width: 33%;">Developing (Developing · Expected)</th>
+              <th style="width: 34%;">Mastery (Mastery · Greater Depth)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Spots the basic contrast between posters and eyewitnesses without citing specific visual details or explaining why biased posters remain useful.</td>
+              <td>Cites multiple sources cleanly to explain both what official propaganda reveals and what eyewitness evidence exposes.</td>
+              <td><strong>Weighs provenance, purpose, and visual details across five sources to demonstrate genuine evidential mastery.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why did Mao appeal straight to teenagers instead of working through senior party committees?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 12–13</span>
+        <span class="spec-pill">Enquiry 6 of 6 &bull; Year 9</span>
+      </div>
+      <div class="q-title">Enquiry 6: Comparing Revolutions: Russia &amp; China in the Twentieth Century (1900–1976)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> Why do historians disagree over whether Russia and China’s revolutions came from above or below?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 12 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Lenin’s 1917 urban takeover differ from Mao’s 1949 rural path?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1917</strong>, Lenin’s Bolsheviks seized Petrograd overnight before fighting a civil war across Russia.</li><li>Mao took the reverse path, spending twenty-two years building rural peasant bases after <strong>1927</strong>.</li><li>Only after surrounding cities from the countryside did the PLA march into Beijing in <strong>1949</strong>.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How were Stalin’s and Mao’s methods of ruling similar and different?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Stalin and Mao both built <strong>totalitarian</strong> one-party states, glowing personality cults, and command economies.</li><li>Forced collective farming caused man-made mass famines in both Ukraine and China.</li><li>Yet Stalin policed via secret NKVD bureaucracy while Mao unleashed teenage Red Guards against officials.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why do Traditional historians argue both revolutions were driven from above?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Historians holding <strong>The Traditional View</strong> stress how ruthless leaders drove both revolutions from above.</li><li>Richard Pipes viewed <strong>October 1917</strong> as an armed minority coup leading straight to Stalin’s police state.</li><li>Frank Dikötter used local Chinese archives to highlight Mao’s top-down force and famine toll.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How do Modern social historians challenge a purely top-down explanation?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Historians of <strong>The Modern View</strong> study everyday life to show ordinary <strong>agency</strong> from below.</li><li>Sheila Fitzpatrick and Orlando Figes highlighted Soviet workers, women, and wartime popular anger.</li><li>Rana Mitter showed May Fourth students, villagers, textile workers, and barefoot doctors shaped modern China.</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why do historians disagree and how did forces from above and below combine?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Historians disagree because state decrees and NKVD files highlight control from above.</li><li>Letters, factory records, and rural oral histories reveal ordinary people’s <strong>agency</strong> from below.</li><li>Popular fury enabled revolution, yet <strong>totalitarian</strong> states later turned it into industry beside tragedy.</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 13 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">HISTORIAN AUDIT • TRADITIONAL VIEW VS MODERN VIEW</span>
+        </div>
+        <div class="stem-line">Compare what the Traditional View and Modern Social Historians choose to highlight—and what each leaves out.</div>
+      </div>
+      
+      <div class="step1-caption">Step 1 • Audit Traditional View vs Modern View (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Check</th><th>View 1 • Traditional (From Above)</th><th>View 2 • Modern (From Below)</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Best Fact Chosen</td><td>Lenin’s overnight <strong>October 1917</strong> takeover, Stalin’s NKVD purges, Gulag camps, and Holodomor grain quotas, alongside Mao’s <strong>1959</strong> Lushan purge, Great Leap famine, and Cultural Revolution chaos.</td><td>Petrograd women’s <strong>1917</strong> bread strikes, China’s <strong>1919</strong> May Fourth students, peasant wheelbarrows aiding the PLA, Soviet women engineers, China’s <strong>1950</strong> Marriage Law, night schools, and barefoot doctors.</td></tr>
+<tr><td style="font-weight: 700;">Key Fact Left Out</td><td>Downplays real grassroots anger against Tsars and warlords plus genuine everyday <strong>agency</strong> as ordinary women, workers, and peasants pursued literacy, rights, and survival.</td><td>Must never minimise single-party censorship, NKVD execution lists, forced labour camps, or the tens of millions lost in state-driven famines across Ukraine and rural China.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Step 2</span>
+          <strong>Weighing Both Interpretations</strong>
+          <span class="recto-q-prompt">&mdash; Why do these historians disagree—and how did both top-down power and ordinary agency shape Russia and China?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Historians disagree because state decrees and police archives highlight ruthless control from above, whereas diaries, factory records, and oral histories reveal ordinary people’s <strong>agency</strong> from below; both forces collided to shape 20th-century Russia and China.</div>
+      </div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 15 &bull; Historical Interpretations • Power From Above vs Agency From Below (1900–1976)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Why do historians disagree over whether the Russian and Chinese revolutions were driven mainly from above or below?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Historians disagree over what drove the Russian and Chinese revolutions largely because they select different types of evidence. Scholars holding the Traditional View, such as Richard Pipes on Russia and Frank Dikötter on China, examine Kremlin decrees, NKVD files, and provincial famine quotas. That top-down evidence shows Lenin seizing Petrograd with an organised minority, Stalin imposing Five-Year Plans, collectivisation, and the 1932–1933 Holodomor through secret police, and Mao silencing critics at Lushan before unleashing Red Guards in 1966. From above, both regimes look like totalitarian command economies powered by personality cults and fear.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>By contrast, historians of the Modern View—including Sheila Fitzpatrick, Orlando Figes, and Rana Mitter—study factory records, diaries, and village oral histories to reveal ordinary people’s agency from below. In Russia, women textile workers and mutinous soldiers toppled Tsarism in February 1917, while millions of young citizens later chased Soviet engineering degrees and literacy. In China, May Fourth students (1919), peasants pushing wheelbarrows for the PLA, women using the 1950 Marriage Law, and rural barefoot doctors actively reshaped daily life. On balance, both lenses are essential: genuine popular fury opened the door to revolution, yet totalitarian leaders then captured and twisted that energy at terrible human cost.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Building · Emerging)</th>
+              <th style="width: 33%;">Developing (Developing · Expected)</th>
+              <th style="width: 34%;">Mastery (Mastery · Greater Depth)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Identifies the two broad viewpoints simply without naming historians, explaining evidence selection, or comparing Russia and China.</td>
+              <td>Contrasts both interpretations clearly using named historians and specific Russian and Chinese examples.</td>
+              <td><strong>Explains why interpretations diverge through evidence selection while comparing Russia and China and reaching a nuanced synthesis.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Were Stalin’s USSR and Mao’s China more similar or more different?</div>
+    </div>
+  <script>
+    window.__autoFitPage1 = function () {
+      var wrap = document.querySelector('.p1-cover-wrap');
+      if (!wrap) return { p1Scale: 1, p1Height: 0 };
+      var chosen = 0.74;
+      for (var s = 1.18; s >= 0.74; s -= 0.015) {
+        wrap.style.setProperty('--p1-s', s.toFixed(3));
+        var h = wrap.getBoundingClientRect().height;
+        if (h <= 1010) {
+          chosen = s;
+          break;
+        }
+      }
+      wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+      var finalH = Math.round(wrap.getBoundingClientRect().height);
+      wrap.dataset.p1Scale = chosen.toFixed(3);
+      wrap.dataset.p1Height = String(finalH);
+      return { p1Scale: Number(chosen.toFixed(3)), p1Height: finalH };
+    };
+    window.addEventListener('beforeprint', window.__autoFitPage1);
+  </script>
+</body>
+</html>

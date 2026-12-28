@@ -22654,5 +22654,151 @@
         "Big Verdict (1450–1750): Outcome: Asia Led in 1700 — Outcome: Asia Led in 1700"
       ]
     }
+  ],
+  "russia_china_revolutions": [
+    {
+      "unit": "russia_china_revolutions",
+      "lessonId": "l1_tsarist_collapse_1917",
+      "slug": "russia_china_revolutions_l01_visual_story_sheet",
+      "title": "Why did Tsarist rule collapse in 1917 and allow the Bolsheviks to seize power? (1900–1917)",
+      "topic": "Enquiry 1: Tsarist Collapse & the Two Russian Revolutions (1900–1917)",
+      "type": "visual_story_sheet",
+      "stepNum": 1,
+      "stepTotal": 6,
+      "lessonIndex": 0,
+      "ktBadge": "Year 9 • Enquiry 1",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/russia_china_revolutions/rcr_l1_petrograd_feb_1917.jpg",
+      "interactiveUrl": "/units/russia_china_revolutions/visual_sheets/lesson_01_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1900–1917): Bloody Sunday Cracks Autocracy — Bloody Sunday Cracks Autocracy",
+        "Stage 2 (1900–1917): War Breaks the Tsar’s Regime — War Breaks the Tsar’s Regime",
+        "Stage 3 (1900–1917): Women’s Day Sparks February 1917 — Women’s Day Sparks February 1917",
+        "Stage 4 (1900–1917): Dual Power and Lenin’s Slogan — Dual Power and Lenin’s Slogan",
+        "Stage 5 (1900–1917): The October Seizure of Petrograd — The October Seizure of Petrograd",
+        "Big Verdict (1900–1917): Outcome: Two Revolutions of 1917 — Outcome: Two Revolutions of 1917"
+      ]
+    },
+    {
+      "unit": "russia_china_revolutions",
+      "lessonId": "l2_civil_war_stalin_terror",
+      "slug": "russia_china_revolutions_l02_visual_story_sheet",
+      "title": "What were the human and industrial consequences of Stalin’s drive to transform the Soviet Union? (1918–1939)",
+      "topic": "Enquiry 2: Civil War, Stalin’s Terror & Collectivisation (1918–1939)",
+      "type": "visual_story_sheet",
+      "stepNum": 2,
+      "stepTotal": 6,
+      "lessonIndex": 1,
+      "ktBadge": "Year 9 • Enquiry 2",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/russia_china_revolutions/rcr_l2_dnieproges_dam.jpg",
+      "interactiveUrl": "/units/russia_china_revolutions/visual_sheets/lesson_02_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1918–1939): Civil War and Stalin’s Rise — Civil War and Stalin’s Rise",
+        "Stage 2 (1918–1939): Five-Year Plans and Heavy Industry — Five-Year Plans and Heavy Industry",
+        "Stage 3 (1918–1939): Collectivisation and the Holodomor — Collectivisation and the Holodomor",
+        "Stage 4 (1918–1939): The Great Terror and the Gulag — The Great Terror and the Gulag",
+        "Stage 5 (1918–1939): Daily Life in Stalin’s USSR — Daily Life in Stalin’s USSR",
+        "Big Verdict (1918–1939): Outcome: Industrial Power at Grim Co — Outcome: Industrial Power at Grim Co"
+      ]
+    },
+    {
+      "unit": "russia_china_revolutions",
+      "lessonId": "l3_qing_fall_mao_1949",
+      "slug": "russia_china_revolutions_l03_visual_story_sheet",
+      "title": "How far did China change from imperial dynasty to Communist republic between 1900 and 1949? (1900–1949)",
+      "topic": "Enquiry 3: Fall of the Qing, Warlords & Mao’s 1949 Revolution (1900–1949)",
+      "type": "visual_story_sheet",
+      "stepNum": 3,
+      "stepTotal": 6,
+      "lessonIndex": 2,
+      "ktBadge": "Year 9 • Enquiry 3",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/russia_china_revolutions/rcr_l3_banner_nanjing_1949.jpg",
+      "interactiveUrl": "/units/russia_china_revolutions/visual_sheets/lesson_03_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1900–1949): Fall of the Qing and 1911 Republic — Fall of the Qing and 1911 Republic",
+        "Stage 2 (1900–1949): May Fourth Youth and the 1927 Split — May Fourth Youth and the 1927 Split",
+        "Stage 3 (1900–1949): Peasant Bases and the Long March — Peasant Bases and the Long March",
+        "Stage 4 (1900–1949): War With Japan Reshapes Both Sides — War With Japan Reshapes Both Sides",
+        "Stage 5 (1900–1949): Civil War Victory and 1949 — Civil War Victory and 1949",
+        "Big Verdict (1900–1949): Outcome: From Qing Empire to PRC — Outcome: From Qing Empire to PRC"
+      ]
+    },
+    {
+      "unit": "russia_china_revolutions",
+      "lessonId": "l4_red_china_great_leap",
+      "slug": "russia_china_revolutions_l04_visual_story_sheet",
+      "title": "What made 1949–1962 a significant turning point for social reform and human cost in China? (1949–1962)",
+      "topic": "Enquiry 4: Building Red China: Reform, Women’s Rights & the Great Leap Forward (1949–1962)",
+      "type": "visual_story_sheet",
+      "stepNum": 4,
+      "stepTotal": 6,
+      "lessonIndex": 3,
+      "ktBadge": "Year 9 • Enquiry 4",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/russia_china_revolutions/rcr_l4_banner_anshan_steel_1953.jpg",
+      "interactiveUrl": "/units/russia_china_revolutions/visual_sheets/lesson_04_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1949–1962): Land Reform and One-Party Rule — Land Reform and One-Party Rule",
+        "Stage 2 (1949–1962): Women’s Rights, Literacy, Industry — Women’s Rights, Literacy, Industry",
+        "Stage 3 (1949–1962): The Great Leap and People’s Communes — The Great Leap and People’s Communes",
+        "Stage 4 (1949–1962): Furnaces, Lushan, and Mass Famine — Furnaces, Lushan, and Mass Famine",
+        "Stage 5 (1949–1962): Recovery and a Pivotal Decade — Recovery and a Pivotal Decade",
+        "Big Verdict (1949–1962): Outcome: Social Gains and Famine — Outcome: Social Gains and Famine"
+      ]
+    },
+    {
+      "unit": "russia_china_revolutions",
+      "lessonId": "l5_cultural_revolution_youth",
+      "slug": "russia_china_revolutions_l05_visual_story_sheet",
+      "title": "What can state posters, wall newspapers, and eyewitness accounts reveal about the Cultural Revolution? (1966–1976)",
+      "topic": "Enquiry 5: The Cultural Revolution: Red Guards, Propaganda & Youth (1966–1976)",
+      "type": "visual_story_sheet",
+      "stepNum": 5,
+      "stepTotal": 6,
+      "lessonIndex": 4,
+      "ktBadge": "Year 9 • Enquiry 5",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/russia_china_revolutions/rcr_l5_red_guards_mao_1966.jpg",
+      "interactiveUrl": "/units/russia_china_revolutions/visual_sheets/lesson_05_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1966–1976): Mao’s Return and the Yangtze Swim — Mao’s Return and the Yangtze Swim",
+        "Stage 2 (1966–1976): Red Guards, Four Olds, and Dazibao — Red Guards, Four Olds, and Dazibao",
+        "Stage 3 (1966–1976): Glowing Posters Versus Street Chaos — Glowing Posters Versus Street Chaos",
+        "Stage 4 (1966–1976): Sent-Down Youth and Xiaxiang — Sent-Down Youth and Xiaxiang",
+        "Stage 5 (1966–1976): Propaganda Versus Eyewitnesses — Propaganda Versus Eyewitnesses",
+        "Big Verdict (1966–1976): Outcome: Testing State Propaganda — Outcome: Testing State Propaganda"
+      ]
+    },
+    {
+      "unit": "russia_china_revolutions",
+      "lessonId": "l6_comparing_revolutions_1900_1976",
+      "slug": "russia_china_revolutions_l06_visual_story_sheet",
+      "title": "Why do historians disagree over whether Russia and China’s revolutions came from above or below? (1900–1976)",
+      "topic": "Enquiry 6: Comparing Revolutions: Russia & China in the Twentieth Century (1900–1976)",
+      "type": "visual_story_sheet",
+      "stepNum": 6,
+      "stepTotal": 6,
+      "lessonIndex": 5,
+      "ktBadge": "Year 9 • Enquiry 6",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/russia_china_revolutions/rcr_l6_banner_mayday_parade.jpg",
+      "interactiveUrl": "/units/russia_china_revolutions/visual_sheets/lesson_06_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1900–1976): Two Paths: Cities Versus Countryside — Two Paths: Cities Versus Countryside",
+        "Stage 2 (1900–1976): Stalin and Mao: Rule Compared — Stalin and Mao: Rule Compared",
+        "Stage 3 (1900–1976): Traditional View: Power From Above — Traditional View: Power From Above",
+        "Stage 4 (1900–1976): The Modern View: Agency From Below — The Modern View: Agency From Below",
+        "Stage 5 (1900–1976): Weighing Both Views Across 1900–1976 — Weighing Both Views Across 1900–1976",
+        "Big Verdict (1900–1976): Outcome: Two Revolutions Compared — Outcome: Two Revolutions Compared"
+      ]
+    }
   ]
 }

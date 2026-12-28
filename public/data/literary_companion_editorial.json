@@ -2316,5 +2316,76 @@
     "coverPullQuote": "“Four small worlds were circling Jupiter just as our Moon circles Earth.”",
     "coverPullAttribution": "Galileo Galilei · Sidereus Nuncius, 1610",
     "coverHook": "Topkapi letters, an empress’s hunt, Malindi’s giraffe, Galileo’s moons, Guaman Poma’s drawings, and Marvell’s verse."
+  },
+  "russia_china_revolutions": {
+    "tone": "ks3",
+    "eraSceneSetter": "Walk through deep January snow outside the Winter Palace, stand in sub-zero Leningrad silence with Anna Akhmatova, ride a dusty 1917 Beijing rickshaw with Lu Xun, trace white chalk letters on 1950s village barn doors, open a tin trunk of banned textbooks on China’s frontier, and watch Petrograd crowds argue beneath flickering streetlamps.",
+    "coverHighlights": [
+      "Factory mothers and workers walk through snow carrying a 1905 plea to the Tsar",
+      "Anna Akhmatova memorises secret poems across seventeen months outside Kresty Prison",
+      "Lu Xun watches a dusty Beijing rickshaw runner shame an impatient passenger",
+      "Sent-down teenagers hide battered maths books inside tin trunks on the frontier"
+    ],
+    "stories": [
+      {
+        "teaser": "In freezing January 1905 snow, unarmed St Petersburg workers and mothers carry crosses and royal portraits toward the Winter Palace.",
+        "printCredit": "St Petersburg Workers’ Petition · Adapted 1905",
+        "sceneLead": "Calling Nicholas II “Sire”, respectful families pleaded for an eight-hour day before soldiers opened fire.",
+        "sparkSummary": "Shooting loyal, unarmed petitioners shattered faith in the Tsar twelve years before 1917.",
+        "coverQuote": "“Two paths lie ahead: **freedom and justice**, or the grave.”",
+        "coverSpeaker": "Workers’ Petition · St Petersburg, 1905"
+      },
+      {
+        "teaser": "For seventeen freezing months outside Leningrad’s red-brick prison wall, poet Anna Akhmatova waits for news of her arrested son.",
+        "printCredit": "Leningrad Archival Memoirs · 1937–1939",
+        "sceneLead": "Speaking only in whispers, mothers watched a small wooden hatch to learn if loved ones still lived.",
+        "sparkSummary": "By trusting human memory instead of paper, Akhmatova’s witness outlived Stalin’s police state.",
+        "coverQuote": "Through **sheer human memory**, their witness outlived terror.",
+        "coverSpeaker": "Anna Akhmatova’s Vigil · Leningrad, 1937"
+      },
+      {
+        "teaser": "When an old woman stumbles on a windy Beijing cobble street, a poor rickshaw puller stops dead—shaming his educated passenger.",
+        "printCredit": "Lu Xun, “An Incident” · Public Domain, 1920",
+        "sceneLead": "Written during China’s May Fourth awakening, Lu Xun’s sharp tale contrasts elite slogans with working-class decency.",
+        "sparkSummary": "Plain everyday language turned short stories into a moral mirror for modern China.",
+        "coverQuote": "That dusty figure **towered higher** than proud speeches.",
+        "coverSpeaker": "Lu Xun · Beijing, 1920"
+      },
+      {
+        "teaser": "White chalk characters appear on village ploughs and barn doors as mobile health teams carry glass vaccine vials down mud lanes.",
+        "printCredit": "Early PRC Literacy & Health Records · 1950–1956",
+        "sceneLead": "Night schools taught rural women to trace their own names while boiled water and vaccines saved millions.",
+        "sparkSummary": "Real early 1950s gains built deep hope before the 1958 Great Leap famine struck.",
+        "coverQuote": "White chalk marks turned **ploughs and doors** into classrooms.",
+        "coverSpeaker": "Rural Night Classes · China, 1950s"
+      },
+      {
+        "teaser": "Beneath rough cotton quilts on China’s frozen frontier, sent-down city teenagers open tin trunks hiding dog-eared maths textbooks.",
+        "printCredit": "Documented Zhiqing Oral Histories · 1968–1977",
+        "sceneLead": "Even with urban schools shut for years, seventeen million sent-down youths refused to surrender learning.",
+        "sparkSummary": "Seeing real village poverty broke blind faith in Cultural Revolution slogans long before 1976.",
+        "coverQuote": "Inside battered **tin trunks**, learning refused to die.",
+        "coverSpeaker": "Sent-Down Youth · China, 1968–1977"
+      },
+      {
+        "teaser": "American journalist John Reed rides clanging autumn 1917 tramcars watching Petrograd soldiers and mill women devour pamphlets.",
+        "printCredit": "John Reed · Ten Days That Shook the World, 1919",
+        "sceneLead": "On every misty street corner, citizens once told simply to obey argued loudly over land, bread, and peace.",
+        "sparkSummary": "Reed’s dispatch captures thrilling 1917 street energy—and reminds historians to weigh a witness’s viewpoint.",
+        "coverQuote": "“All Russia seemed to be **learning to read** at once.”",
+        "coverSpeaker": "John Reed · Petrograd, 1917"
+      }
+    ],
+    "coverStyle": "poster_crimson",
+    "coverFocalPos": "50% 40%",
+    "coverHighlightPages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "coverPullQuote": "“All Russia seemed to be learning to read at once.”",
+    "coverPullAttribution": "John Reed · Petrograd, Autumn 1917",
+    "coverHook": "A snowy 1905 petition, Akhmatova’s prison vigil, Lu Xun’s rickshaw, chalk literacy, frontier tin trunks, and Petrograd 1917."
   }
 }

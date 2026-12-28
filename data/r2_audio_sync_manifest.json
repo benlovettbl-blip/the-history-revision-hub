@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-28T03:24:46.114Z",
+  "updatedAt": "2026-12-28T12:04:28.613Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -284538,6 +284538,825 @@
       "bytes": 1577709,
       "mtimeMs": 1798427126688,
       "uploadedAt": "2026-12-28T03:09:07.975Z"
+    },
+    "audio/lessons/russia_china_revolutions/l2_civil_war_stalin_terror_b2.mp3": {
+      "sha256": "3a351ce449ce46e496769f8dcd458820a0873107b2fba833dd8a6f076541d762",
+      "md5": "f00b22b2b7a4b2318e59c753963963f0",
+      "bytes": 191469,
+      "mtimeMs": 1798458384197,
+      "uploadedAt": "2026-12-28T12:04:27.448Z"
+    },
+    "audio/lessons/russia_china_revolutions/l1_tsarist_collapse_1917_b3.mp3": {
+      "sha256": "297217e72967cfb8354d47a4400e08ea3731088202f3f87f4d81c9b795b7734d",
+      "md5": "b0cf1bd046a29695d8a2fbfa4f32b236",
+      "bytes": 183405,
+      "mtimeMs": 1798458382713,
+      "uploadedAt": "2026-12-28T12:04:27.465Z"
+    },
+    "audio/lessons/russia_china_revolutions/l3_qing_fall_mao_1949_b2.mp3": {
+      "sha256": "b6bd23c9303b8ba636b9e6c2c7b3b12f1029ebae61a31bd96f3fd5e267076fbc",
+      "md5": "57434803c7b6634c4e307ab186cbfaf5",
+      "bytes": 183981,
+      "mtimeMs": 1798458386102,
+      "uploadedAt": "2026-12-28T12:04:27.470Z"
+    },
+    "audio/lessons/russia_china_revolutions/l2_civil_war_stalin_terror_b1.mp3": {
+      "sha256": "4e2eede7ee29855a03fac740ed910e9fa94aeb28a55082a53332f95d4c2e4bba",
+      "md5": "06c2f41112039766fbb6f12b09b395e7",
+      "bytes": 196173,
+      "mtimeMs": 1798458383838,
+      "uploadedAt": "2026-12-28T12:04:27.473Z"
+    },
+    "audio/lessons/russia_china_revolutions/l1_tsarist_collapse_1917_prologue.mp3": {
+      "sha256": "ffb09f6e5db7235230aaa06f77f4bb24a50c5e8ab71af4a1870cec58421d7156",
+      "md5": "09c119af40f0251700584df160548184",
+      "bytes": 81837,
+      "mtimeMs": 1798457984981,
+      "uploadedAt": "2026-12-28T12:04:27.486Z"
+    },
+    "audio/lessons/russia_china_revolutions/l3_qing_fall_mao_1949_b4.mp3": {
+      "sha256": "f8c3a5fedfb7d1380cb02898cd49db7e916af1716715349e2b18ee6bf241f468",
+      "md5": "d6826a1fbfb92aafb1a9dace4dfdd881",
+      "bytes": 190605,
+      "mtimeMs": 1798458386829,
+      "uploadedAt": "2026-12-28T12:04:27.491Z"
+    },
+    "audio/lessons/russia_china_revolutions/l1_tsarist_collapse_1917_b1.mp3": {
+      "sha256": "bf17bcf3cee27767fd39efd331865a98a1c761ee169faac9e3134feaf8385e8b",
+      "md5": "3a2bc643d82a5d0a1baf7ed26c91f3dc",
+      "bytes": 186957,
+      "mtimeMs": 1798458381919,
+      "uploadedAt": "2026-12-28T12:04:27.493Z"
+    },
+    "audio/lessons/russia_china_revolutions/l2_civil_war_stalin_terror_b4.mp3": {
+      "sha256": "a9a25570783ecfb6a9a3df65da8f33dcaf5b043ff329586b81601e68aa4ef7cf",
+      "md5": "ae8815f73f7f46be171ac6c3ced77833",
+      "bytes": 197709,
+      "mtimeMs": 1798458384997,
+      "uploadedAt": "2026-12-28T12:04:27.495Z"
+    },
+    "audio/lessons/russia_china_revolutions/l1_tsarist_collapse_1917_b5.mp3": {
+      "sha256": "5a52117a2d1c36f99baa657c67903d4786f55412dc0ef85eb9bf16179ffe1397",
+      "md5": "92bd8f695f95ada4e2305ed9b154669f",
+      "bytes": 177741,
+      "mtimeMs": 1798458383470,
+      "uploadedAt": "2026-12-28T12:04:27.511Z"
+    },
+    "audio/lessons/russia_china_revolutions/l1_tsarist_collapse_1917_b2.mp3": {
+      "sha256": "86415f5ecf1ca9695f91e7977341af206d0258fc2d3d3f67b8e5a901840234d9",
+      "md5": "4b61ed3527384ff6c9bd01d033381c16",
+      "bytes": 194349,
+      "mtimeMs": 1798458382324,
+      "uploadedAt": "2026-12-28T12:04:27.514Z"
+    },
+    "audio/lessons/russia_china_revolutions/l2_civil_war_stalin_terror_prologue.mp3": {
+      "sha256": "b5d039736e5afe8917eb0053e4c811e2707fdb5fd02568d4d663d49ca623c1cf",
+      "md5": "6452a61757f67ac6817f1dffb4d0ca45",
+      "bytes": 80877,
+      "mtimeMs": 1798457985726,
+      "uploadedAt": "2026-12-28T12:04:27.519Z"
+    },
+    "audio/lessons/russia_china_revolutions/l1_tsarist_collapse_1917_b4.mp3": {
+      "sha256": "d0c6b4196ceaf1effab50f688248b6a375e4161666f9dfaec25068c02dd590c1",
+      "md5": "4838cda90ed68daf1b2cccb4c4910ff4",
+      "bytes": 190797,
+      "mtimeMs": 1798458383125,
+      "uploadedAt": "2026-12-28T12:04:27.530Z"
+    },
+    "audio/lessons/russia_china_revolutions/l3_qing_fall_mao_1949_b3.mp3": {
+      "sha256": "57c8dcea8a34aeb00a769fd21762647837df2ebf338f4567a6fef898092f51a3",
+      "md5": "1b6f2d1ed6db250de1b69c4d961af813",
+      "bytes": 185517,
+      "mtimeMs": 1798458386451,
+      "uploadedAt": "2026-12-28T12:04:27.533Z"
+    },
+    "audio/lessons/russia_china_revolutions/l2_civil_war_stalin_terror_b3.mp3": {
+      "sha256": "9ea8a51bb47d3123b86be1c914a4ba022fc8159331d86480ba476244fe123604",
+      "md5": "14b39231f6cffe4e299ae326ac8ba73e",
+      "bytes": 201549,
+      "mtimeMs": 1798458384597,
+      "uploadedAt": "2026-12-28T12:04:27.546Z"
+    },
+    "audio/lessons/russia_china_revolutions/l3_qing_fall_mao_1949_b1.mp3": {
+      "sha256": "f609716a83a51c82d72f96d05fe692ec249cccdbea06608aab550e22832def22",
+      "md5": "cb7b36a6b867ddda6d2bf6166a9a2b57",
+      "bytes": 186957,
+      "mtimeMs": 1798458385756,
+      "uploadedAt": "2026-12-28T12:04:27.562Z"
+    },
+    "audio/lessons/russia_china_revolutions/l2_civil_war_stalin_terror_b5.mp3": {
+      "sha256": "5aeaff0742a55fbcbe2b008f9dd991ea5e5638254c3bf77a5dedcb4bb20d5050",
+      "md5": "505e553de390ea4d6b63a944504622b0",
+      "bytes": 174861,
+      "mtimeMs": 1798458385397,
+      "uploadedAt": "2026-12-28T12:04:27.564Z"
+    },
+    "audio/lessons/russia_china_revolutions/l3_qing_fall_mao_1949_prologue.mp3": {
+      "sha256": "d6022c1fb2aa394415306d03181437962dc252c828532c129c2e1b26b657db54",
+      "md5": "9c056376e39b4b267fe7087a4efa7af1",
+      "bytes": 87117,
+      "mtimeMs": 1798457986798,
+      "uploadedAt": "2026-12-28T12:04:27.602Z"
+    },
+    "audio/lessons/russia_china_revolutions/l4_red_china_great_leap_b1.mp3": {
+      "sha256": "e6da6da089ad70ae7274fdd2311f42d99691df33dd11ae3cd3b2458262f6c76a",
+      "md5": "ba6ec685f7bf47713356dd816bede018",
+      "bytes": 191181,
+      "mtimeMs": 1798458391925,
+      "uploadedAt": "2026-12-28T12:04:27.609Z"
+    },
+    "audio/lessons/russia_china_revolutions/l4_red_china_great_leap_b4.mp3": {
+      "sha256": "dc82b198358fc973eee5367212fdc2aa8cfe3c80b6c31df528f1ece4f339775e",
+      "md5": "e829f518c6b14a7d8c3cafea5be135c9",
+      "bytes": 186381,
+      "mtimeMs": 1798458393051,
+      "uploadedAt": "2026-12-28T12:04:27.631Z"
+    },
+    "audio/lessons/russia_china_revolutions/l4_red_china_great_leap_b2.mp3": {
+      "sha256": "37315c2b25993b797a35a7a1b5c7d38dc7344c6ba3d4866d277ac1ffe32b03f5",
+      "md5": "c8525eb22083b8ac7f4ee13da4024135",
+      "bytes": 210573,
+      "mtimeMs": 1798458392318,
+      "uploadedAt": "2026-12-28T12:04:27.635Z"
+    },
+    "audio/lessons/russia_china_revolutions/l3_qing_fall_mao_1949_b5.mp3": {
+      "sha256": "c55b97c593e17f0a9f11c7529ff7864cd9ad72f436a3cb74f3325d8d4c0f551a",
+      "md5": "cebe826cd48f3e9b48fbf7004d2fe9e5",
+      "bytes": 198957,
+      "mtimeMs": 1798458387205,
+      "uploadedAt": "2026-12-28T12:04:27.646Z"
+    },
+    "audio/lessons/russia_china_revolutions/l5_cultural_revolution_youth_b3.mp3": {
+      "sha256": "e0a4d01fc99a3f8e50ac2e0af97b55a5b3960bb38d31068808ec521405b84fc7",
+      "md5": "0b91edcfe0bcb9da70b7a9adf05bd2d5",
+      "bytes": 160845,
+      "mtimeMs": 1798458394475,
+      "uploadedAt": "2026-12-28T12:04:27.670Z"
+    },
+    "audio/lessons/russia_china_revolutions/l5_cultural_revolution_youth_b2.mp3": {
+      "sha256": "ce3bc7100010a01dfe11a4ed5c9a68528521667e92e87bf069c8f8776db062c8",
+      "md5": "c50eb1404d5cdbc05406cc8b169435e3",
+      "bytes": 178029,
+      "mtimeMs": 1798458394162,
+      "uploadedAt": "2026-12-28T12:04:27.672Z"
+    },
+    "audio/lessons/russia_china_revolutions/l4_red_china_great_leap_prologue.mp3": {
+      "sha256": "98770bc61add5850b9c6c13332bdaad568e0aa01f5ea0fe884348f463f81239e",
+      "md5": "10b3ab629907735002b4ccd051ac06d0",
+      "bytes": 73773,
+      "mtimeMs": 1798457975599,
+      "uploadedAt": "2026-12-28T12:04:27.683Z"
+    },
+    "audio/lessons/russia_china_revolutions/l4_red_china_great_leap_b5.mp3": {
+      "sha256": "6ec38804fd22e7e1d34766653ef6fbea7c2058a5d1acb519fcf386b557381a3f",
+      "md5": "b23c084099061dfa8f5cd3f08ac84cf4",
+      "bytes": 178893,
+      "mtimeMs": 1798458393426,
+      "uploadedAt": "2026-12-28T12:04:27.691Z"
+    },
+    "audio/lessons/russia_china_revolutions/l4_red_china_great_leap_b3.mp3": {
+      "sha256": "04b342403b0f2cc279f55d592cdf48383e8c817151302135b3fa4be8a2b390f9",
+      "md5": "9e8b8cea93ee80a5f3fb9f654f8f707e",
+      "bytes": 169965,
+      "mtimeMs": 1798458392666,
+      "uploadedAt": "2026-12-28T12:04:27.693Z"
+    },
+    "audio/lessons/russia_china_revolutions/l5_cultural_revolution_youth_b5.mp3": {
+      "sha256": "9a91b0349ea5c83b3d88c2c0e14a457121308cddcf0094e23d80ba92587c980b",
+      "md5": "e5eba8c7a3845a3e7dfff21a765d7db0",
+      "bytes": 197901,
+      "mtimeMs": 1798458395180,
+      "uploadedAt": "2026-12-28T12:04:27.700Z"
+    },
+    "audio/lessons/russia_china_revolutions/l6_comparing_revolutions_1900_1976_b2.mp3": {
+      "sha256": "2066ade39e971e85a471bb9b692b2e38578deafd34fd20ec0eb1c80b589b45b2",
+      "md5": "ebd42ee569c6fee1459ff361c6c060c7",
+      "bytes": 217581,
+      "mtimeMs": 1798458396016,
+      "uploadedAt": "2026-12-28T12:04:27.732Z"
+    },
+    "audio/lessons/russia_china_revolutions/l5_cultural_revolution_youth_prologue.mp3": {
+      "sha256": "bdf8fdbb82977f3ab5f4133b65da12fb59f479b56e29288cb5773903126a2b76",
+      "md5": "4e1e10619a64c6bd6732bb6982bb30a7",
+      "bytes": 75501,
+      "mtimeMs": 1798457976655,
+      "uploadedAt": "2026-12-28T12:04:27.734Z"
+    },
+    "audio/lessons/russia_china_revolutions/l6_comparing_revolutions_1900_1976_b1.mp3": {
+      "sha256": "a713310c1865a644e72d8746bb86675a00a2346bde3f3d879fe591629ccd5766",
+      "md5": "b8f1c922c6b50bc55670f3ea30d01e3c",
+      "bytes": 175341,
+      "mtimeMs": 1798458395540,
+      "uploadedAt": "2026-12-28T12:04:27.750Z"
+    },
+    "audio/lessons/russia_china_revolutions/l5_cultural_revolution_youth_b1.mp3": {
+      "sha256": "4b689c3b9bcfd9003727ed047090bd9f83fd8ccdc5bf61c5b454a1337cb21052",
+      "md5": "e77a3e9f92347ad08ae523279305e824",
+      "bytes": 163341,
+      "mtimeMs": 1798458393801,
+      "uploadedAt": "2026-12-28T12:04:27.755Z"
+    },
+    "audio/lessons/russia_china_revolutions/l6_comparing_revolutions_1900_1976_b4.mp3": {
+      "sha256": "2aab25d815f448ec3779f53d7335a0f316333860c9b31c2b10c1da17497c4665",
+      "md5": "23f4cc3ab6289a619fdc8cb44b78c0f1",
+      "bytes": 174381,
+      "mtimeMs": 1798458396752,
+      "uploadedAt": "2026-12-28T12:04:27.765Z"
+    },
+    "audio/lessons/russia_china_revolutions/l6_comparing_revolutions_1900_1976_b3.mp3": {
+      "sha256": "f6d947bd3f5aa5fca1fb008385a1b0d6b3131be4c8c6ceda98346f4b37b91da4",
+      "md5": "655f8fa02056904d87529c332a6ee9a8",
+      "bytes": 170157,
+      "mtimeMs": 1798458396384,
+      "uploadedAt": "2026-12-28T12:04:27.770Z"
+    },
+    "audio/lessons/russia_china_revolutions/l5_cultural_revolution_youth_b4.mp3": {
+      "sha256": "61ee77eb6fd06bbf466c93723139a6ba889076d47f76bb63f86b583ba3381ec3",
+      "md5": "69e9732e52f0f43dcdb24d3fa30acd20",
+      "bytes": 180525,
+      "mtimeMs": 1798458394825,
+      "uploadedAt": "2026-12-28T12:04:27.772Z"
+    },
+    "audio/lessons/russia_china_revolutions/l6_comparing_revolutions_1900_1976_b5.mp3": {
+      "sha256": "88a626e225eb13f6ee2db2691669e4c477a5aae31b8dbb18550f78aceed112cd",
+      "md5": "eb982f6b4d83b51db5887b532eac510a",
+      "bytes": 200397,
+      "mtimeMs": 1798458397129,
+      "uploadedAt": "2026-12-28T12:04:27.813Z"
+    },
+    "audio/lessons/russia_china_revolutions/timings.json": {
+      "sha256": "4b9eec466feb9c2c07c4e585cbc806979545e81b0007565e20daedd7954590bb",
+      "md5": "cebd79c5d23d3136ed86d95c19e1016c",
+      "bytes": 12028,
+      "mtimeMs": 1798458400052,
+      "uploadedAt": "2026-12-28T12:04:27.814Z"
+    },
+    "audio/lessons/russia_china_revolutions/l6_comparing_revolutions_1900_1976_prologue.mp3": {
+      "sha256": "90195788f3bbcf023ef56d6245d7531d353f49c8849eea6d7f00eb9daeb71424",
+      "md5": "2330c7bd71898a8b898439a532012459",
+      "bytes": 85389,
+      "mtimeMs": 1798457987986,
+      "uploadedAt": "2026-12-28T12:04:27.830Z"
+    },
+    "audio/reading/russia_china_revolutions/r2.mp3": {
+      "sha256": "8d88ac3a734ae0384187cce2bb43a87c8d5befc930e86c6cd24f67ca2ddec7d4",
+      "md5": "88d969566a0bdaa10eefdcec97008bd9",
+      "bytes": 328749,
+      "mtimeMs": 1798458156352,
+      "uploadedAt": "2026-12-28T12:04:27.854Z"
+    },
+    "audio/reading/russia_china_revolutions/timings.json": {
+      "sha256": "a4659f28051b1ee16b835a2d8e40871c7bf8c0e76f4046b4d237e61431c7c5cb",
+      "md5": "45e86781c37f9824eb651aabd1999d14",
+      "bytes": 3985,
+      "mtimeMs": 1798458165263,
+      "uploadedAt": "2026-12-28T12:04:27.856Z"
+    },
+    "audio/reading/russia_china_revolutions/r3.mp3": {
+      "sha256": "d30ec311f3c1ef37792570b5d7d79ad8a5df39901f06462003f92ec43c25c8fb",
+      "md5": "5a18e7cb60554421b88fb926a6220b1e",
+      "bytes": 372813,
+      "mtimeMs": 1798458162467,
+      "uploadedAt": "2026-12-28T12:04:27.861Z"
+    },
+    "audio/reading/russia_china_revolutions/r4.mp3": {
+      "sha256": "05a1b053c08328978af1da19ad6831441a19f106f5fb5cdbf2f8110fe45282d2",
+      "md5": "769495e2d0b1ee9a30c7df55144484eb",
+      "bytes": 433869,
+      "mtimeMs": 1798458163773,
+      "uploadedAt": "2026-12-28T12:04:27.862Z"
+    },
+    "audio/reading/russia_china_revolutions/r1.mp3": {
+      "sha256": "2bb60820153c7c6c5c45ef6a931b5e74322bb45702a2efeade643297ac8e9197",
+      "md5": "d9bab28cff6dda389cdd1b36e924dfbc",
+      "bytes": 385773,
+      "mtimeMs": 1798458161867,
+      "uploadedAt": "2026-12-28T12:04:27.864Z"
+    },
+    "audio/reading/russia_china_revolutions/r5.mp3": {
+      "sha256": "66bb9f8f262d689aa387229a0de22dc0b41a64a8305e4471cc650da2331d2391",
+      "md5": "dd8d2c6c910bc19fd818fec461ae994a",
+      "bytes": 375501,
+      "mtimeMs": 1798458164573,
+      "uploadedAt": "2026-12-28T12:04:27.869Z"
+    },
+    "audio/reading/russia_china_revolutions/r0.mp3": {
+      "sha256": "42f2fcca6dd024a0c2bdc38cded94c4a51d18d5cde8fee9053d830105e599251",
+      "md5": "6ba0b66ce1d2ae8e688bb1d457083fe4",
+      "bytes": 354285,
+      "mtimeMs": 1798458155809,
+      "uploadedAt": "2026-12-28T12:04:27.877Z"
+    },
+    "audio/sources/russia_china_revolutions/l1_tsarist_collapse_1917_sE.mp3": {
+      "sha256": "8b80286e07efe60eea27b4847bcbf520073b00ca22f276ceb305238880bc2267",
+      "md5": "500b63f0d92d0345c8487cb5c50c6397",
+      "bytes": 70125,
+      "mtimeMs": 1798457985486,
+      "uploadedAt": "2026-12-28T12:04:27.902Z"
+    },
+    "audio/sources/russia_china_revolutions/l1_tsarist_collapse_1917_sA.mp3": {
+      "sha256": "4e667b25ec7c44c07903f2867728e0f7473d2f641f1a753f4145dad70907f704",
+      "md5": "c650b9001427d04f7560caa34f1566c0",
+      "bytes": 104685,
+      "mtimeMs": 1798457982315,
+      "uploadedAt": "2026-12-28T12:04:27.906Z"
+    },
+    "audio/sources/russia_china_revolutions/l1_tsarist_collapse_1917_sB.mp3": {
+      "sha256": "912b5ecfef48f01e906f5bd600b107271aa1b39665e0978993cafc7ba732dee3",
+      "md5": "10ed4014392bfb18adbbf2645c77168e",
+      "bytes": 85293,
+      "mtimeMs": 1798457982556,
+      "uploadedAt": "2026-12-28T12:04:27.915Z"
+    },
+    "audio/sources/russia_china_revolutions/l2_civil_war_stalin_terror_sA.mp3": {
+      "sha256": "d7e2441920a03aa5caf03a167c8e1403d2e9dea5b0abf9d47aec94163e8e5d12",
+      "md5": "72eda464f650f6ba27230c5e5d345979",
+      "bytes": 70029,
+      "mtimeMs": 1798457985939,
+      "uploadedAt": "2026-12-28T12:04:27.923Z"
+    },
+    "audio/sources/russia_china_revolutions/l1_tsarist_collapse_1917_sD.mp3": {
+      "sha256": "75dca1d1eb0160b2a3f619b394b65f16ea0d357312ec5dbb92cef645e2477986",
+      "md5": "63ba4ab29f35d8460fe0c66d79289683",
+      "bytes": 62829,
+      "mtimeMs": 1798457982770,
+      "uploadedAt": "2026-12-28T12:04:27.927Z"
+    },
+    "audio/sources/russia_china_revolutions/l2_civil_war_stalin_terror_sC.mp3": {
+      "sha256": "8f99c42fe4f5763a4e7036c4aa0f4b58948ee279d3aadcd399454f5446a59c81",
+      "md5": "70ba0b58eeccd4eb3e8b12a10ac3261c",
+      "bytes": 128109,
+      "mtimeMs": 1798457986236,
+      "uploadedAt": "2026-12-28T12:04:27.952Z"
+    },
+    "audio/sources/russia_china_revolutions/l3_qing_fall_mao_1949_sC.mp3": {
+      "sha256": "504ff57aa2b6ba785058c8835f21b78e55bae9ed1224048f4a9728a4c6e532e0",
+      "md5": "5098c97fbd794fa514fe95d9ae032b1c",
+      "bytes": 72237,
+      "mtimeMs": 1798457975115,
+      "uploadedAt": "2026-12-28T12:04:27.967Z"
+    },
+    "audio/sources/russia_china_revolutions/l2_civil_war_stalin_terror_sB.mp3": {
+      "sha256": "92f777fa861932d96167839d95d765a448a7efd6c6c1a11e030e590d3048106c",
+      "md5": "e5a85f61d1b073a71fdad0fe79f85d70",
+      "bytes": 106317,
+      "mtimeMs": 1798457983042,
+      "uploadedAt": "2026-12-28T12:04:27.973Z"
+    },
+    "audio/sources/russia_china_revolutions/l2_civil_war_stalin_terror_sD.mp3": {
+      "sha256": "22c883c30167c9d66457a406f2d3268d18a4baa3ae6013f909530ce7d9710dac",
+      "md5": "fe7ec39e7ea7d61516c9a87f0ac76196",
+      "bytes": 104397,
+      "mtimeMs": 1798457983300,
+      "uploadedAt": "2026-12-28T12:04:27.977Z"
+    },
+    "audio/sources/russia_china_revolutions/l3_qing_fall_mao_1949_sD.mp3": {
+      "sha256": "71866678c981fd5d3d8b48f5d27f99225f841cec7af08565121228d7d4bc72b0",
+      "md5": "68aba992a0bcb10e09463aad4614a6b8",
+      "bytes": 60045,
+      "mtimeMs": 1798457983733,
+      "uploadedAt": "2026-12-28T12:04:28.001Z"
+    },
+    "audio/sources/russia_china_revolutions/l3_qing_fall_mao_1949_sB.mp3": {
+      "sha256": "4c18743402dab15e7981522a4ff1d5211c1e2232ba4c189966ead07820211ab5",
+      "md5": "a5e4dafadfde13ba00b720033690e7e2",
+      "bytes": 85101,
+      "mtimeMs": 1798457983523,
+      "uploadedAt": "2026-12-28T12:04:28.014Z"
+    },
+    "audio/sources/russia_china_revolutions/l2_civil_war_stalin_terror_sE.mp3": {
+      "sha256": "a61203e1fd3c2f9807606ad50a0204c92f644c2f1d7b0414a1d4d72ea5eee775",
+      "md5": "0dc6c27b7c50c3cd83496aaf656fc137",
+      "bytes": 153837,
+      "mtimeMs": 1798457986558,
+      "uploadedAt": "2026-12-28T12:04:28.015Z"
+    },
+    "audio/sources/russia_china_revolutions/l3_qing_fall_mao_1949_sA.mp3": {
+      "sha256": "51f509f7697ac802705268038f8a007989feeb7f8fab6d9aca6eae0fb3fb919d",
+      "md5": "64a329213e512ead947488c258624087",
+      "bytes": 108717,
+      "mtimeMs": 1798457974892,
+      "uploadedAt": "2026-12-28T12:04:28.030Z"
+    },
+    "audio/sources/russia_china_revolutions/l4_red_china_great_leap_sA.mp3": {
+      "sha256": "ac32bc2366c192c6309d4949512a949f6018d3b06316a9dacd2d3aec66361c0a",
+      "md5": "389ca13547ae6d62947ddd5c82588869",
+      "bytes": 134637,
+      "mtimeMs": 1798457975901,
+      "uploadedAt": "2026-12-28T12:04:28.037Z"
+    },
+    "audio/sources/russia_china_revolutions/l4_red_china_great_leap_sC.mp3": {
+      "sha256": "0c8307a79bb00c37bd72189edbaf59415f79d9b6226101e74b6a19953b464f0a",
+      "md5": "2e359b9f19bdfc5bf2d663ef30092002",
+      "bytes": 84429,
+      "mtimeMs": 1798457976127,
+      "uploadedAt": "2026-12-28T12:04:28.048Z"
+    },
+    "audio/sources/russia_china_revolutions/l1_tsarist_collapse_1917_sC.mp3": {
+      "sha256": "01471868990ec6711cf8478af99f2e5198e37b56dcdb1489e42d2589ef2d6895",
+      "md5": "93a01c67562a4c0175a86cb112022c82",
+      "bytes": 129069,
+      "mtimeMs": 1798457985271,
+      "uploadedAt": "2026-12-28T12:04:28.055Z"
+    },
+    "audio/sources/russia_china_revolutions/l3_qing_fall_mao_1949_sE.mp3": {
+      "sha256": "e70768d785ca7b6b43c5359b294af8f89e337f0a0acb39f19c9bb4ba67c90c12",
+      "md5": "d9f59d10d93fdb0db313ca3d800c221d",
+      "bytes": 112077,
+      "mtimeMs": 1798457975377,
+      "uploadedAt": "2026-12-28T12:04:28.066Z"
+    },
+    "audio/sources/russia_china_revolutions/l5_cultural_revolution_youth_sB.mp3": {
+      "sha256": "06eb52349e9879e3a3f4284e328949f802db64f9bbcfefd3a68f18475c54f600",
+      "md5": "b26da15b50d1d87155f3a64f1d6ecbc6",
+      "bytes": 64557,
+      "mtimeMs": 1798457980190,
+      "uploadedAt": "2026-12-28T12:04:28.074Z"
+    },
+    "audio/sources/russia_china_revolutions/l4_red_china_great_leap_sD.mp3": {
+      "sha256": "4c2b8acbf637e4e1610f66a9bd65154d99e906a99d27e977892b966df49a1d56",
+      "md5": "ce13d8bf846f4253631ac6083a9fe421",
+      "bytes": 81645,
+      "mtimeMs": 1798457979973,
+      "uploadedAt": "2026-12-28T12:04:28.081Z"
+    },
+    "audio/sources/russia_china_revolutions/l4_red_china_great_leap_sB.mp3": {
+      "sha256": "65f260969d6e6f79ba59348bd9aa3682967d5d4ab0344d3191d471eea60a743a",
+      "md5": "d307ffee500ee15ef5cc362efee3307d",
+      "bytes": 73197,
+      "mtimeMs": 1798457983959,
+      "uploadedAt": "2026-12-28T12:04:28.089Z"
+    },
+    "audio/sources/russia_china_revolutions/l5_cultural_revolution_youth_sA.mp3": {
+      "sha256": "0c9aec07ba53b2658a36f395fe68d2a0f3e3bbbe81c7226116934bc4e198edb4",
+      "md5": "86dc1be1b2651c6b5399bb5e1e3d2638",
+      "bytes": 102957,
+      "mtimeMs": 1798457987210,
+      "uploadedAt": "2026-12-28T12:04:28.090Z"
+    },
+    "audio/sources/russia_china_revolutions/l5_cultural_revolution_youth_sC.mp3": {
+      "sha256": "b34978d4c161ff8b0c7b93989d61a35d7afa720ed3647a94652cb742c773f5a0",
+      "md5": "a83bb77c9d28a8cab9e7dfe7e4131e76",
+      "bytes": 66957,
+      "mtimeMs": 1798457987416,
+      "uploadedAt": "2026-12-28T12:04:28.105Z"
+    },
+    "audio/sources/russia_china_revolutions/l5_cultural_revolution_youth_sE.mp3": {
+      "sha256": "a1840edc0869fa7a1e252928ed2f2e56b315ca6d70b0c8285a967271386322f4",
+      "md5": "37c0dd5804b674c423b3e22b49b92188",
+      "bytes": 159501,
+      "mtimeMs": 1798457987753,
+      "uploadedAt": "2026-12-28T12:04:28.126Z"
+    },
+    "audio/sources/russia_china_revolutions/l6_comparing_revolutions_1900_1976_sA.mp3": {
+      "sha256": "1232b799ed48a59da682e8a31d961cb2283be252f22752f58419403ea69a6967",
+      "md5": "97c17980e468e7d2020fbf0a38fdaa73",
+      "bytes": 90189,
+      "mtimeMs": 1798457988216,
+      "uploadedAt": "2026-12-28T12:04:28.136Z"
+    },
+    "audio/sources/russia_china_revolutions/l5_cultural_revolution_youth_sD.mp3": {
+      "sha256": "cdba688e742355d4a725f3a40898e24c31f2f250231a330cc28b0ad499887ddf",
+      "md5": "77ed691636cafb517f45fa64dafbac1d",
+      "bytes": 84909,
+      "mtimeMs": 1798457980418,
+      "uploadedAt": "2026-12-28T12:04:28.137Z"
+    },
+    "audio/sources/russia_china_revolutions/l6_comparing_revolutions_1900_1976_sB.mp3": {
+      "sha256": "8e61a3193eeb5c9bdc93df76d9f5c9fecb6191af34f6069b3f3e3c574794c8de",
+      "md5": "34b48726ecc4564de2a18369bb514044",
+      "bytes": 72909,
+      "mtimeMs": 1798457980635,
+      "uploadedAt": "2026-12-28T12:04:28.139Z"
+    },
+    "audio/sources/russia_china_revolutions/l6_comparing_revolutions_1900_1976_sC.mp3": {
+      "sha256": "d3e106a93f02c26d821f97cac56667ae34e7e75f21432930cf37655cd99f12a8",
+      "md5": "ff0764203bc17b080e5160ef9d4500ce",
+      "bytes": 118797,
+      "mtimeMs": 1798457988508,
+      "uploadedAt": "2026-12-28T12:04:28.161Z"
+    },
+    "audio/sources/russia_china_revolutions/l6_comparing_revolutions_1900_1976_sD.mp3": {
+      "sha256": "b3cd1ed1459c0caf576e9a12b83b32663cd035d3bcbfda17c681625e5412478f",
+      "md5": "d4d4d9906007ede6fd2913403efeb4c0",
+      "bytes": 120909,
+      "mtimeMs": 1798457980920,
+      "uploadedAt": "2026-12-28T12:04:28.191Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l01_s1.mp3": {
+      "sha256": "917fc1bdd83e039ac108ee9dcb686adb30d6b4cd587ce9f6adfd49b32fc87fb8",
+      "md5": "da114583ea3886a6183a7a4994f0b6c0",
+      "bytes": 56973,
+      "mtimeMs": 1798457862234,
+      "uploadedAt": "2026-12-28T12:04:28.195Z"
+    },
+    "audio/sources/russia_china_revolutions/timings.json": {
+      "sha256": "865c833f38c7a883b19cdc26e8af0330f636ee71ebcf05730922f877bfadaf85",
+      "md5": "022bf07663f37ff60bc5e46a6728c276",
+      "bytes": 5311,
+      "mtimeMs": 1798457991353,
+      "uploadedAt": "2026-12-28T12:04:28.207Z"
+    },
+    "audio/sources/russia_china_revolutions/l6_comparing_revolutions_1900_1976_sE.mp3": {
+      "sha256": "b22e48262583cfd8768f78f7c2136de81aecaccbdbf8623642f78841bcd458a0",
+      "md5": "6ac4a67cf761d63f66f7df86cbc36fac",
+      "bytes": 139917,
+      "mtimeMs": 1798457988812,
+      "uploadedAt": "2026-12-28T12:04:28.209Z"
+    },
+    "audio/sources/russia_china_revolutions/l4_red_china_great_leap_sE.mp3": {
+      "sha256": "e70ec1a339edbcea069333b668276331e58eafd9e273278de43a1eaa2a299b2b",
+      "md5": "e7566a29d8ddaa3b012d1aa7964a9d57",
+      "bytes": 142317,
+      "mtimeMs": 1798457976432,
+      "uploadedAt": "2026-12-28T12:04:28.233Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l02_s3.mp3": {
+      "sha256": "52b6869e19d3287142e4a47950133378f8adee3675f74077acd7963ea735c1e7",
+      "md5": "f908f768357d433b6dc11ce3151a8699",
+      "bytes": 62637,
+      "mtimeMs": 1798457863995,
+      "uploadedAt": "2026-12-28T12:04:28.249Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l01_s2.mp3": {
+      "sha256": "6f7e88722521644b2d9deb0c2f77a05cb72a744b40407ad20d4152367d4e69d3",
+      "md5": "6bcf103e67fd5af5b058bb4f61d51da7",
+      "bytes": 55437,
+      "mtimeMs": 1798457862418,
+      "uploadedAt": "2026-12-28T12:04:28.251Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l01_s6.mp3": {
+      "sha256": "a05ee9d007d85639abe8d5bb794fee0cd04df7cbc86c227922178a4444fb07bd",
+      "md5": "c5a077ad878c25367562e4e816414b0a",
+      "bytes": 56589,
+      "mtimeMs": 1798457863234,
+      "uploadedAt": "2026-12-28T12:04:28.252Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l02_s1.mp3": {
+      "sha256": "45493e87068a598286d6c4e9ee93bdc3b44ea91c89374a3b15540474703c66c3",
+      "md5": "51084981ef74ff9b8ce805ea298b089d",
+      "bytes": 53229,
+      "mtimeMs": 1798457863593,
+      "uploadedAt": "2026-12-28T12:04:28.259Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l01_s5.mp3": {
+      "sha256": "58fe721705b77c4d63a4a64fef62232ea2b996f197713957c09e12546a9fa255",
+      "md5": "ec156e1c747ae1f67df13d8cf8eb52b3",
+      "bytes": 56301,
+      "mtimeMs": 1798457863029,
+      "uploadedAt": "2026-12-28T12:04:28.260Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l01_s3.mp3": {
+      "sha256": "ea5aaef3ef78fdd71dff9d5f27f94247480f0cee535c9d3027dc458cc7669ec1",
+      "md5": "ed4a876be6234c28569bdfe352f59592",
+      "bytes": 54669,
+      "mtimeMs": 1798457862640,
+      "uploadedAt": "2026-12-28T12:04:28.263Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l02_s2.mp3": {
+      "sha256": "b083859202f4b68cf4fdded370fd0307ffb20f94a92655cb568be5af83f3f5e0",
+      "md5": "2972265706b3b09d2158d4a68ff6d4b9",
+      "bytes": 54861,
+      "mtimeMs": 1798457863798,
+      "uploadedAt": "2026-12-28T12:04:28.265Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l01_s4.mp3": {
+      "sha256": "5263b5f3a361b84bcdd744da79b89cfb5ebf88e6812ad8f8bb981b18131aaa60",
+      "md5": "c6474f42a9f40d1fcdf55fc3ec703f6c",
+      "bytes": 55437,
+      "mtimeMs": 1798457862842,
+      "uploadedAt": "2026-12-28T12:04:28.294Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l01_takeaway.mp3": {
+      "sha256": "9bb720be3b70a6364884999b182c975a9014fbc02b3df3ec352cbb2b8a7a9d66",
+      "md5": "8117edb73a18cbf8a9e7c7ad14b2d44c",
+      "bytes": 27117,
+      "mtimeMs": 1798457863401,
+      "uploadedAt": "2026-12-28T12:04:28.306Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l03_s2.mp3": {
+      "sha256": "846e4ca30799ac7541cc620f6f58185160139d32f7ea14ab3c1804dfb42e6763",
+      "md5": "c989521e3edfa0ec842c51cd2fa672a5",
+      "bytes": 64461,
+      "mtimeMs": 1798457859002,
+      "uploadedAt": "2026-12-28T12:04:28.328Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l02_s5.mp3": {
+      "sha256": "f853e938841567023f085453892cdb084868b2a533153026a91355bebf44ed58",
+      "md5": "2b4624cbbdd66801cd8c8ac480413606",
+      "bytes": 57933,
+      "mtimeMs": 1798457864422,
+      "uploadedAt": "2026-12-28T12:04:28.332Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l02_s6.mp3": {
+      "sha256": "d397f5656dd43ca2f352140b5dd991d8f08e632937bb61dbff20b9fa9e146c8a",
+      "md5": "eb729de27b1da5f63eaca8a0b34653b4",
+      "bytes": 61773,
+      "mtimeMs": 1798457864622,
+      "uploadedAt": "2026-12-28T12:04:28.338Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l03_s1.mp3": {
+      "sha256": "844c1e3394c54227fe2f72db231fb80f778b3c36dd3245b34245675adc83bd1d",
+      "md5": "d8d30b55b451cd7c031ce77136273a8d",
+      "bytes": 54477,
+      "mtimeMs": 1798457864993,
+      "uploadedAt": "2026-12-28T12:04:28.348Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l02_takeaway.mp3": {
+      "sha256": "b5deccf7186824f8ceab8802e9526414608eddc1b71e1f846a30e23b2ecb0931",
+      "md5": "0e4e0875b228430ab1fee0f2a8f577c7",
+      "bytes": 27981,
+      "mtimeMs": 1798457864791,
+      "uploadedAt": "2026-12-28T12:04:28.352Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l03_s6.mp3": {
+      "sha256": "ea5a564bd6a22d55810c7cb82f013f3da70f3b6f084472864def466d8d12738c",
+      "md5": "642f0acb10ed0c8373532d418e9b8621",
+      "bytes": 66957,
+      "mtimeMs": 1798457859859,
+      "uploadedAt": "2026-12-28T12:04:28.367Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l02_s4.mp3": {
+      "sha256": "74e5a8b3540259152907ec614f8469b4d5306c6a8911dd9fd88215a0fed9afcd",
+      "md5": "eaf6c2309665309ee9b35e2802c49580",
+      "bytes": 69453,
+      "mtimeMs": 1798457864210,
+      "uploadedAt": "2026-12-28T12:04:28.371Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l03_takeaway.mp3": {
+      "sha256": "51413815fc0f666add416dfb362378938fc164bad5b1a92d6106cae57ba9b1e0",
+      "md5": "e029671f2dfcf60a1a7c2044da43f1cb",
+      "bytes": 25389,
+      "mtimeMs": 1798457860021,
+      "uploadedAt": "2026-12-28T12:04:28.381Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l04_s1.mp3": {
+      "sha256": "3834daa4bd28c7cd1c6dccfd7d01517b54e1c1b4c9089f49e014343e31991417",
+      "md5": "d38aeb77b55e89b7a14b46db58936deb",
+      "bytes": 60909,
+      "mtimeMs": 1798457860225,
+      "uploadedAt": "2026-12-28T12:04:28.389Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l04_s3.mp3": {
+      "sha256": "e125f9f65b23e3f3b2788dc54bedb655c727069e3f5ab823cd2579fa4a5c719b",
+      "md5": "e787a689e3c8e1f16a70c6a48966767f",
+      "bytes": 61389,
+      "mtimeMs": 1798457860643,
+      "uploadedAt": "2026-12-28T12:04:28.398Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l03_s3.mp3": {
+      "sha256": "8292964aff380c3cede3aa060600f69f633795ae47d7dc2b532219f4adc75f4c",
+      "md5": "b1485c0a7350e80e243cbb1934020499",
+      "bytes": 51981,
+      "mtimeMs": 1798457859214,
+      "uploadedAt": "2026-12-28T12:04:28.408Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l03_s4.mp3": {
+      "sha256": "0e01d8903cc3c73518f86108189f147ba418fe15ca1cbcf36def0a50a9d6a890",
+      "md5": "eaf809b61a229049476d0dffd7d174e8",
+      "bytes": 75981,
+      "mtimeMs": 1798457859444,
+      "uploadedAt": "2026-12-28T12:04:28.419Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l04_s2.mp3": {
+      "sha256": "1a698b2247fd800e4adcf6e7c19bbd5e6ece4ce28871bf85230b5cdddfbc7424",
+      "md5": "43edbaf27e2d6d3d9d04e203e4d1c7f8",
+      "bytes": 75501,
+      "mtimeMs": 1798457860447,
+      "uploadedAt": "2026-12-28T12:04:28.433Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l04_s5.mp3": {
+      "sha256": "69670c6f343fc9acc9d8bbc1de9b0abb50ccf8bcf8e3ed258719305626ec4653",
+      "md5": "9311dbaac67990650dc4630a759d0eb9",
+      "bytes": 63597,
+      "mtimeMs": 1798457861059,
+      "uploadedAt": "2026-12-28T12:04:28.451Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l03_s5.mp3": {
+      "sha256": "e6fa7365b7f58db4a4b2cb37ccc81508ef1623ef2e7d58ce4a9a9671a1737798",
+      "md5": "e7c260471f9f32643a736d197eea748a",
+      "bytes": 54093,
+      "mtimeMs": 1798457859637,
+      "uploadedAt": "2026-12-28T12:04:28.455Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l05_s1.mp3": {
+      "sha256": "f2e79c1ae5d7b3b12cc4c9706af4de469c5e0d79d4bfe01b86f5853f114d5f2e",
+      "md5": "dec36e052c70b0d4c582a7541ce6fe08",
+      "bytes": 56205,
+      "mtimeMs": 1798457861649,
+      "uploadedAt": "2026-12-28T12:04:28.477Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l05_s3.mp3": {
+      "sha256": "8dbf9561bd730d8526ad2bec2d05fdf66d12d520a676a840b0bfe9f0e8e0c585",
+      "md5": "9f08ab5f7754998a4d691f54e7df74d2",
+      "bytes": 51789,
+      "mtimeMs": 1798457852438,
+      "uploadedAt": "2026-12-28T12:04:28.481Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l05_s2.mp3": {
+      "sha256": "5bb6e66a503100aa755527d3a135f9842205ae2492fda119bc18f7a5c5ef0ea1",
+      "md5": "e819665cde3a19485a946987161b312f",
+      "bytes": 55149,
+      "mtimeMs": 1798457861859,
+      "uploadedAt": "2026-12-28T12:04:28.482Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l04_s6.mp3": {
+      "sha256": "ce85eebf5ec3d5e82ad0bb2cb40dec1fdf324c376b65f441e043ab59f36a49bf",
+      "md5": "3501f63bbf4872d83b5f500d9c69ddb3",
+      "bytes": 79149,
+      "mtimeMs": 1798457861296,
+      "uploadedAt": "2026-12-28T12:04:28.483Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l04_s4.mp3": {
+      "sha256": "9d59093a6d3db622ed5879829e9d76133c16f8389bc6407e751ec4b0c277047d",
+      "md5": "850b38d380cc6461c37cc687379307da",
+      "bytes": 60237,
+      "mtimeMs": 1798457860842,
+      "uploadedAt": "2026-12-28T12:04:28.510Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l05_s5.mp3": {
+      "sha256": "5bb6ef6120e77525b1afb74fac7b06c8374786debd3bdbecd2b4f8bdcb1000fa",
+      "md5": "760bdfc31c18e24d992afeff5fc95d59",
+      "bytes": 66669,
+      "mtimeMs": 1798457852852,
+      "uploadedAt": "2026-12-28T12:04:28.515Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l04_takeaway.mp3": {
+      "sha256": "5de2669c1600b1b073459e216ceeba7c6fb09469ba06632e9541f1c61cf75190",
+      "md5": "cc924cd9da8af070dda91c5b05879d95",
+      "bytes": 31533,
+      "mtimeMs": 1798457861457,
+      "uploadedAt": "2026-12-28T12:04:28.527Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l05_s6.mp3": {
+      "sha256": "011a002e8fc2239c10c15551b9b2bed1f07665de02c9eff80de59c515795453a",
+      "md5": "8a7909170b4f7b8e1a7ba9905e4d83fa",
+      "bytes": 66957,
+      "mtimeMs": 1798457853059,
+      "uploadedAt": "2026-12-28T12:04:28.533Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l06_s1.mp3": {
+      "sha256": "8fb5e65c0df9b9ae7437f7c89d4ac9f6b7e087f12b5e82df305047f7bc58d420",
+      "md5": "926d67a54f619ec476f35c13ac1aa289",
+      "bytes": 67245,
+      "mtimeMs": 1798457853448,
+      "uploadedAt": "2026-12-28T12:04:28.537Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l06_s2.mp3": {
+      "sha256": "d8db7a7f8f33aa2fc2a6993d28a11d70f001afe362428babf77f820df0d4ec7d",
+      "md5": "34fb1cde1967f09733d65b3d8b3b6f87",
+      "bytes": 56109,
+      "mtimeMs": 1798457853650,
+      "uploadedAt": "2026-12-28T12:04:28.542Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l05_s4.mp3": {
+      "sha256": "e731901c207d50d00b3fc9efd5dcae3dbe7167164155851c571f6d4a6b969ce2",
+      "md5": "7ca00394e9bd9c0c8b2a6bb0415b7387",
+      "bytes": 59277,
+      "mtimeMs": 1798457852639,
+      "uploadedAt": "2026-12-28T12:04:28.549Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l06_s4.mp3": {
+      "sha256": "3788e6f86dd8d556d81a2d7b9316d67281ceac72bc6b2675ce1e22bb994df4ce",
+      "md5": "0d411268ce6210488d75af1057413d7b",
+      "bytes": 58029,
+      "mtimeMs": 1798457854043,
+      "uploadedAt": "2026-12-28T12:04:28.569Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l06_s6.mp3": {
+      "sha256": "f9aeb89208d2b4daee7e6bd2f4267e750eb7121931362f21ed0c87ffa70375af",
+      "md5": "058965aebd61a4d36b5139279851b054",
+      "bytes": 74445,
+      "mtimeMs": 1798457854470,
+      "uploadedAt": "2026-12-28T12:04:28.578Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l05_takeaway.mp3": {
+      "sha256": "2adb754f35ce79556471e6563fef65222a9222b8964e4988dda935970db47a24",
+      "md5": "a61dcb652fe4af733913b46279156b48",
+      "bytes": 33933,
+      "mtimeMs": 1798457853233,
+      "uploadedAt": "2026-12-28T12:04:28.592Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l06_s3.mp3": {
+      "sha256": "a6bd814a9409bd16fe1dc6175d9794f014497ac7a99d2bd1814e1715de450e93",
+      "md5": "178b89edbf2ec47d407ee0f08c9ee2d8",
+      "bytes": 51693,
+      "mtimeMs": 1798457853844,
+      "uploadedAt": "2026-12-28T12:04:28.605Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l06_takeaway.mp3": {
+      "sha256": "3ff4f8d2eb27b3f25ad272dd45ab91ac7720a156312b1f2a28a8aeff2a5bb183",
+      "md5": "03ce9001c9664a2484fa1a303a4cba5b",
+      "bytes": 35853,
+      "mtimeMs": 1798457854644,
+      "uploadedAt": "2026-12-28T12:04:28.605Z"
+    },
+    "audio/visual_sheets/russia_china_revolutions/l06_s5.mp3": {
+      "sha256": "f781324a993d1ff9f3b68800d762b33adc64b56d4181b83acab992c3cd874265",
+      "md5": "7f6f6c537090a385f7fcceea3396fb19",
+      "bytes": 62637,
+      "mtimeMs": 1798457854255,
+      "uploadedAt": "2026-12-28T12:04:28.613Z"
     }
   }
 }

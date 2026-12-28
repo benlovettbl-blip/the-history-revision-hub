@@ -64,6 +64,7 @@ export const KS2_KS3_GUIDED_READING_UNITS = [
   'post_war_britain',
   'age_of_revolutions',
   'us_civil_rights',
+  'russia_china_revolutions',
 ];
 
 function sha256(str) {
@@ -146,13 +147,13 @@ export function resolveGuidedReadingCast(unitId, idx, gr) {
 
   // Explicit female historical speakers / authors
   const femaleMatch =
-    /Marta Appel|Vita Sackville-West|Queen Elizabeth I|Emmeline Pankhurst|Lucy S\.\s*Dawidowicz|Sophie Scholl|Vera Löwyová|Hatshepsut|Cleopatra|Boudicca|Claudia Severa|Aethelflaed|Mariam al-Asturlabi|Lady Six Sky|Aphra Behn|Phillis Wheatley|Queen Nanny|Rani Lakshmibai|Vera Brittain|Jayaben Desai|Lubna of Córdoba|Anna Komnene|Setsuko|Ten Hours at the Palace|Underground Platforms|When Mali Turned Cairo|Hurrem Sultan|Tallest Passenger on the Ocean|Twelve Hundred Pages of Ink/i.test(
+    /Marta Appel|Vita Sackville-West|Queen Elizabeth I|Emmeline Pankhurst|Lucy S\.\s*Dawidowicz|Sophie Scholl|Vera Löwyová|Hatshepsut|Cleopatra|Boudicca|Claudia Severa|Aethelflaed|Mariam al-Asturlabi|Lady Six Sky|Aphra Behn|Phillis Wheatley|Queen Nanny|Rani Lakshmibai|Vera Brittain|Jayaben Desai|Lubna of Córdoba|Anna Komnene|Setsuko|Ten Hours at the Palace|Underground Platforms|When Mali Turned Cairo|Hurrem Sultan|Tallest Passenger on the Ocean|Twelve Hundred Pages of Ink|Anna Akhmatova|Chalk on the Wooden Door/i.test(
       authorAndTitle,
     );
 
   // Explicit male historical speakers / chroniclers / statesmen
   const maleMatch =
-    /Neville Chamberlain|Nicholas Winton|Edward R\.\s*Murrow|Alan Turing|Winston Churchill|William of Poitiers|Orderic Vitalis|Edward Grim|Roger of Wendover|Thomas Walsingham|John Ball|Geoffrey Chaucer|Robert Aske|Francis Bacon|Charles I|Philip Henry|John Locke|Frontinus|Edward III|Samuel Pepys|Michael Faraday|John Snow|Roy Porter|Thomas Roe|Robert Clive|Olaudah Equiano|Bryan Edwards|George Robert Twelves Hewes|Boston King|Daniel Defoe|Charles Dickens|William Blake|Robert Blincoe|Edwin Chadwick|Firoz Shah|Samuel Bamford|Adam Smith|William Bentinck|Rudyard Kipling|Henry Labouchère|E\.\s*D\.\s*Morel|John Clapham|Joseph Banks|Arthur Phillip|David Collins|Henry Reynolds|Banjo Paterson|Raffaello Carboni|Wilfred Owen|Siegfried Sassoon|Victor Klemperer|Emanuel Ringelblum|Hermann Friedrich Graebe|Mordechai Anielewicz|Richard Dimbleby|Primo Levi|William Beveridge|Lord Kitchener|Sam King|Paul Stephenson|Roy Hackett|Bertrand Russell|George F\.\s*Kennan|Harry S\.\s*Truman|Ernst Reuter|Robert F\.\s*Kennedy|Dwight D\.\s*Eisenhower|Mikhail Gorbachev|John Lewis Gaddis|Herodotus|Homer|Socrates|Pliny|Julius Caesar|Bede|Alcuin|Ibn Fadlan|Al-Khwarizmi|Haile Selassie|William Shakespeare|Ulric Cross|Sindbad|Richard Burton|Usama ibn Munqidh|Ibn Battuta|Galileo Galilei|Andrew Marvell|Four Tigers and a Silver Coin/i.test(
+    /Neville Chamberlain|Nicholas Winton|Edward R\.\s*Murrow|Alan Turing|Winston Churchill|William of Poitiers|Orderic Vitalis|Edward Grim|Roger of Wendover|Thomas Walsingham|John Ball|Geoffrey Chaucer|Robert Aske|Francis Bacon|Charles I|Philip Henry|John Locke|Frontinus|Edward III|Samuel Pepys|Michael Faraday|John Snow|Roy Porter|Thomas Roe|Robert Clive|Olaudah Equiano|Bryan Edwards|George Robert Twelves Hewes|Boston King|Daniel Defoe|Charles Dickens|William Blake|Robert Blincoe|Edwin Chadwick|Firoz Shah|Samuel Bamford|Adam Smith|William Bentinck|Rudyard Kipling|Henry Labouchère|E\.\s*D\.\s*Morel|John Clapham|Joseph Banks|Arthur Phillip|David Collins|Henry Reynolds|Banjo Paterson|Raffaello Carboni|Wilfred Owen|Siegfried Sassoon|Victor Klemperer|Emanuel Ringelblum|Hermann Friedrich Graebe|Mordechai Anielewicz|Richard Dimbleby|Primo Levi|William Beveridge|Lord Kitchener|Sam King|Paul Stephenson|Roy Hackett|Bertrand Russell|George F\.\s*Kennan|Harry S\.\s*Truman|Ernst Reuter|Robert F\.\s*Kennedy|Dwight D\.\s*Eisenhower|Mikhail Gorbachev|John Lewis Gaddis|Herodotus|Homer|Socrates|Pliny|Julius Caesar|Bede|Alcuin|Ibn Fadlan|Al-Khwarizmi|Haile Selassie|William Shakespeare|Ulric Cross|Sindbad|Richard Burton|Usama ibn Munqidh|Ibn Battuta|Galileo Galilei|Andrew Marvell|Four Tigers and a Silver Coin|Georgy Gapon|Lu Xun|John Reed/i.test(
       authorAndTitle,
     );
 

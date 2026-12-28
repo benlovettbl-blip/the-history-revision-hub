@@ -2468,6 +2468,7 @@ async function renderRegister() {
     'ks3_local_history_detective',
     'age_of_revolutions',
     'us_civil_rights',
+    'russia_china_revolutions',
     'step_into_ypres',
     'step_into_divided_berlin',
   ]) {

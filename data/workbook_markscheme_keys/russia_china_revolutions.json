@@ -1,0 +1,211 @@
+{
+  "unitId": "russia_china_revolutions",
+  "version": "1.0",
+  "lessons": {
+    "l1_tsarist_collapse_1917": {
+      "step1Heading": "Step 1 • Connect Three Linked Causes Behind Russia’s Two Revolutions (Teacher Answer Key)",
+      "tableCols": [
+        "Causal Step",
+        "Expected Pupil Evidence & Causal Link"
+      ],
+      "tableRows": [
+        [
+          "1. Deep Cracks & War Strain (1905–1916)",
+          "Shooting unarmed marchers on Bloody Sunday (22 January 1905) broke loyalty to Tsar Nicholas II; weak Duma promises failed, while five million First World War casualties, inflation, and Rasputin scandals crippled Tsarist authority."
+        ],
+        [
+          "2. February Breakdown (Feb–Mar 1917)",
+          "On International Women’s Day (23 February Old Style / 8 March New Style 1917), Petrograd women textile workers sparked mass bread strikes; the Volynsky regiment mutinied instead of shooting, forcing Nicholas II to abdicate at Pskov."
+        ],
+        [
+          "3. Dual Power to October (Apr–Oct 1917)",
+          "Shared authority between the Provisional Government and Petrograd Soviet stalled reform; keeping Russia in the war and delaying land reform let Lenin’s “Peace, Bread, and Land” and Trotsky’s Red Guards seize Petrograd in October 1917."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "What If Test",
+          "prompt": "If the Provisional Government had left the war in spring 1917, could the Bolsheviks still have seized power?",
+          "answer": "Ending Russia’s costly war and granting peasant land in spring 1917 would have removed Lenin’s strongest appeal (“Peace, Bread, and Land”) and kept frontline garrisons loyal, making an October Bolshevik seizure far harder."
+        },
+        {
+          "code": "Q2",
+          "label": "Primary Voice — St Petersburg Workers’ Petition (January 1905)",
+          "prompt": "Why did firing on respectful marchers in 1905 leave lasting damage that returned in 1917?",
+          "answer": "Because marchers still called Nicholas II “Sire” and carried icons and royal portraits peacefully, opening fire shattered the myth of the caring “Little Father”—so when bread ran out in 1917, neither workers nor soldiers stood by him."
+        }
+      ]
+    },
+    "l2_civil_war_stalin_terror": {
+      "step1Heading": "Step 1 • Three Widening Shockwaves & Gains vs Costs Audit (Teacher Answer Key)",
+      "tableCols": [
+        "Shockwave / Audit Side",
+        "Expected Pupil Evidence"
+      ],
+      "tableRows": [
+        [
+          "Wave 1 • 1928–1939: Industrial Shockwave",
+          "Stalin’s Five-Year Plans built Magnitogorsk steelworks, the DnieproGES hydroelectric dam, and the Moscow Metro while tripling heavy industry, yet shoes, soap, clothing, and warm flats stayed desperately scarce."
+        ],
+        [
+          "Wave 2 • 1929–1933: Rural Shockwave",
+          "Forced collectivisation into kolkhozy deported “kulak” families, sparked mass livestock slaughter, and drove grain seizures that caused the 1932–1933 Ukrainian Holodomor killing nearly four million people plus severe famine in Kazakhstan."
+        ],
+        [
+          "Wave 3 • 1934–1939: Political & Social Shockwave",
+          "Following Sergei Kirov’s 1934 murder, the Great Terror executed over 700,000 citizens and filled Arctic Gulag camps; meanwhile mass schooling slashed illiteracy while women carried a “double burden” of factory work and housework."
+        ],
+        [
+          "Industrial Gains vs Human Costs Audit",
+          "Gains: Magnitogorsk steel, DnieproGES electricity, Moscow Metro, near-universal literacy, women engineers. Costs: Holodomor famine (~4m in Ukraine), dekulakisation deportations, 700,000+ Great Terror executions, Gulag forced labour, midnight fear."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 2",
+          "label": "Overall Judgement",
+          "prompt": "Which consequence shaped ordinary Soviet families most deeply by 1939—new factories and schools, rural famine, or secret-police fear?",
+          "answer": "Strong judgements weigh all three: heavy factories and schooling reshaped Soviet cities and helped survive later war, yet the Holodomor famine and Great Terror scarred rural and urban families for generations at a staggering human cost."
+        }
+      ]
+    },
+    "l3_qing_fall_mao_1949": {
+      "step1Heading": "Step 1 • Living Graph Plots: China’s National Unity (Teacher Answer Key)",
+      "tableCols": [
+        "Dated Turning Point",
+        "Suggested Plot (0–10) & Proof"
+      ],
+      "tableRows": [
+        [
+          "1911–12 • Xinhai Republic",
+          "Score ~7: The October 1911 Wuchang Uprising ended over 2,000 years of imperial Qing rule; child emperor Puyi abdicated in February 1912 as Sun Yat-sen proclaimed the Republic of China."
+        ],
+        [
+          "1916–19 • Warlords & May 4th",
+          "Score ~3: After Yuan Shikai’s death in 1916, rival warlords carved up China; anger over the 1919 Versailles transfer of Shandong to Japan sparked the May Fourth student awakening."
+        ],
+        [
+          "1927–35 • Split & Long March",
+          "Score ~4: Chiang Kai-shek’s 1927 Shanghai purge split the GMD and CCP; Mao built rural peasant bases and survived the 6,000-mile Long March (1934–35) to Yan’an."
+        ],
+        [
+          "1937–45 • War With Japan",
+          "Score ~2: Full-scale Japanese invasion devastated Shanghai, Nanjing, and Nationalist cities while runaway inflation crippled the GMD, even as disciplined CCP village bases grew."
+        ],
+        [
+          "Oct 1949 • PRC Founded",
+          "Score ~8: Backed by rural peasants and disciplined PLA troops, Mao proclaimed a unified People’s Republic of China in Beijing on 1 October 1949, though poverty and one-party control remained."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "Sharpest Drop & 1919 Voice — Peking University Leaflet (4 May 1919)",
+          "prompt": "Where did you plot the sharpest drops on your graph, and how does the 1919 student leaflet reflect anger at warlord weakness and foreign humiliation?",
+          "answer": "The sharpest drops occur after 1916 (warlord fragmentation and the 1919 Versailles transfer of Shandong that triggered May Fourth protests demanding sovereignty and throwing out weak leaders) and in 1937–45, when Japanese invasion shattered Nationalist cities."
+        },
+        {
+          "code": "Q2",
+          "label": "Change & Continuity",
+          "prompt": "How did the 1949 Communist victory change mainland unity—and what deep challenges remained unresolved?",
+          "answer": "October 1949 finally ended decades of warlord division and foreign occupation under one unified mainland republic, yet deep rural poverty, low literacy, Taiwan’s separation, and single-party authority remained."
+        }
+      ]
+    },
+    "l4_red_china_great_leap": {
+      "step1Heading": "Step 1 & 2 • Blank China Outline Map Pins & 3-Pillar Significance Matrix (Teacher Answer Key)",
+      "tableCols": [
+        "Map Site / Pillar",
+        "Expected Location & Supporting Evidence"
+      ],
+      "tableRows": [
+        [
+          "5 Map Locations",
+          "Beijing (northern capital, 1950 Land & Marriage Laws); Anshan (Liaoning/Manchuria steelworks, First Five-Year Plan); Henan (central China, first 1958 People’s Communes & severe famine); Lushan (Jiangxi mountain resort, July 1959 conference where Peng Dehuai warned Mao); Shanghai (east-coast port, 1951 mass literacy booklets & night schools)."
+        ],
+        [
+          "1950 Land & Marriage Laws (Score 5/5)",
+          "The June 1950 Land Reform Law redistributed fields to roughly 300 million poor peasants (alongside violent landlord tribunals), while the May 1950 Marriage Law outlawed arranged child marriages and gave women equal divorce and property rights."
+        ],
+        [
+          "Literacy, Health & Industry (Score 4/5)",
+          "Simplified Chinese characters and night classes cut illiteracy fast, clean water and free vaccinations doubled life expectancy over three decades, and Soviet-aided First Five-Year Plan projects expanded Anshan steel and the Wuhan Yangtze bridge."
+        ],
+        [
+          "Great Leap & 1959 Lushan (Score 5/5)",
+          "Forced People’s Communes, useless backyard furnaces melting farm tools, and the Four Pests sparrow campaign wrecked harvests; silencing Marshal Peng Dehuai at Lushan (July 1959) prolonged the Great Chinese Famine killing 30–45 million people."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 3",
+          "label": "Overall Judgement",
+          "prompt": "Why must historians weigh both 1950–1957 social reforms and the 1958–1962 famine together when judging this turning point?",
+          "answer": "Looking only at 1950–57 misses the catastrophic human cost of unchecked one-man rule during the Great Leap Forward, while looking only at the famine misses why real gains in women’s rights, literacy, and vaccines first built mass rural hope."
+        }
+      ]
+    },
+    "l5_cultural_revolution_youth": {
+      "step1Heading": "Step 1 • 1966 Cultural Revolution Poster Source Halo (Teacher Answer Key)",
+      "tableCols": [
+        "Visual Clue",
+        "Expected Pupil Observation & Meaning"
+      ],
+      "tableRows": [
+        [
+          "Q1 • Top-Left Lettering",
+          "Printing both Chinese characters and Pinyin letters ensured teenagers and newly literate citizens across China could read and chant the slogan that Mao Zedong Thought lit the Cultural Revolution."
+        ],
+        [
+          "Q2 • Wall of Red Flags",
+          "The unbroken sea of crimson flags manufactures an image of unstoppable mass unity—deliberately concealing bitter rival Red Guard faction clashes on real city streets."
+        ],
+        [
+          "Q3 • Giant Smiling Face",
+          "Painting Mao’s towering head with golden sunbeams built an intense personality cult portraying him as an all-wise, almost godlike guide above ordinary politics."
+        ],
+        [
+          "Q4 • Marching Crowd Below",
+          "Every smiling worker, soldier, and minority citizen clutches a Little Red Book in spotless harmony, hiding closed schools, dazibao wall denunciations, smashed heritage, and 17 million sent-down teenagers (xiaxiang)."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 2",
+          "label": "Test Official Propaganda Against Eyewitness Records",
+          "prompt": "Why is this 1966 poster still valuable historical evidence once we cross-examine it with street photographs and sent-down youth accounts?",
+          "answer": "Even though its cheerful harmony is staged propaganda, the poster is prime evidence of how Mao’s regime engineered a youth personality cult—while dazibao photographs and xiaxiang memoirs expose the fear, faction violence, and lost schooling hidden behind it."
+        }
+      ]
+    },
+    "l6_comparing_revolutions_1900_1976": {
+      "step1Heading": "Step 1 • Audit Traditional View vs Modern View (Teacher Answer Key)",
+      "tableCols": [
+        "Check",
+        "View 1 • Traditional (From Above)",
+        "View 2 • Modern (From Below)"
+      ],
+      "tableRows": [
+        [
+          "Best Fact Chosen",
+          "Lenin’s overnight October 1917 takeover, Stalin’s NKVD purges, Gulag camps, and Holodomor grain quotas, alongside Mao’s 1959 Lushan purge, Great Leap famine, and Cultural Revolution chaos.",
+          "Petrograd women’s 1917 bread strikes, China’s 1919 May Fourth students, peasant wheelbarrows aiding the PLA, Soviet women engineers, China’s 1950 Marriage Law, night schools, and barefoot doctors."
+        ],
+        [
+          "Key Fact Left Out",
+          "Downplays real grassroots anger against Tsars and warlords plus genuine everyday agency as ordinary women, workers, and peasants pursued literacy, rights, and survival.",
+          "Must never minimise single-party censorship, NKVD execution lists, forced labour camps, or the tens of millions lost in state-driven famines across Ukraine and rural China."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 2",
+          "label": "Weighing Both Interpretations",
+          "prompt": "Why do these historians disagree—and how did both top-down power and ordinary agency shape Russia and China?",
+          "answer": "Historians disagree because state decrees and police archives highlight ruthless control from above, whereas diaries, factory records, and oral histories reveal ordinary people’s agency from below; both forces collided to shape 20th-century Russia and China."
+        }
+      ]
+    }
+  }
+}

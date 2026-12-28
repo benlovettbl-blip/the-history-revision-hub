@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "clips": {
+    "l4_red_china_great_leap_prologue": {
+      "hash": "961d182582ce0311",
+      "bytes": 73773,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-28T11:39:35.597Z"
+    },
+    "l5_cultural_revolution_youth_prologue": {
+      "hash": "6ef65a03bae00a14",
+      "bytes": 75501,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-28T11:39:36.654Z"
+    },
+    "l1_tsarist_collapse_1917_prologue": {
+      "hash": "dbd5089b225ba85e",
+      "bytes": 81837,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-28T11:39:44.993Z"
+    },
+    "l2_civil_war_stalin_terror_prologue": {
+      "hash": "276e58dbbad9119f",
+      "bytes": 80877,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-28T11:39:45.733Z"
+    },
+    "l3_qing_fall_mao_1949_prologue": {
+      "hash": "a89a16f740283bb8",
+      "bytes": 87117,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-28T11:39:46.814Z"
+    },
+    "l6_comparing_revolutions_1900_1976_prologue": {
+      "hash": "38b0e50855d8ff3c",
+      "bytes": 85389,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-28T11:39:47.994Z"
+    }
+  }
+}

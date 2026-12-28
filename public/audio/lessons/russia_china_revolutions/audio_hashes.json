@@ -1,0 +1,186 @@
+{
+  "unitId": "russia_china_revolutions",
+  "voiceKey": "female_historian",
+  "blocks": {
+    "l1_tsarist_collapse_1917_b1": {
+      "hash": "be3232f939869934",
+      "bytes": 186957,
+      "words": 92,
+      "updatedAt": "2026-12-28T11:46:21.928Z"
+    },
+    "l1_tsarist_collapse_1917_b2": {
+      "hash": "1b2255725bba13f7",
+      "bytes": 194349,
+      "words": 90,
+      "updatedAt": "2026-12-28T11:46:22.331Z"
+    },
+    "l1_tsarist_collapse_1917_b3": {
+      "hash": "f0ed7b9af35c3efe",
+      "bytes": 183405,
+      "words": 93,
+      "updatedAt": "2026-12-28T11:46:22.723Z"
+    },
+    "l1_tsarist_collapse_1917_b4": {
+      "hash": "f1863d7ba896c1aa",
+      "bytes": 190797,
+      "words": 97,
+      "updatedAt": "2026-12-28T11:46:23.133Z"
+    },
+    "l1_tsarist_collapse_1917_b5": {
+      "hash": "c3d240303931f962",
+      "bytes": 177741,
+      "words": 88,
+      "updatedAt": "2026-12-28T11:46:23.475Z"
+    },
+    "l2_civil_war_stalin_terror_b1": {
+      "hash": "eecc963dfda2302f",
+      "bytes": 196173,
+      "words": 94,
+      "updatedAt": "2026-12-28T11:46:23.850Z"
+    },
+    "l2_civil_war_stalin_terror_b2": {
+      "hash": "12e7ae3d2cca38d1",
+      "bytes": 191469,
+      "words": 87,
+      "updatedAt": "2026-12-28T11:46:24.201Z"
+    },
+    "l2_civil_war_stalin_terror_b3": {
+      "hash": "e2dfa66c2e8f1a21",
+      "bytes": 201549,
+      "words": 95,
+      "updatedAt": "2026-12-28T11:46:24.603Z"
+    },
+    "l2_civil_war_stalin_terror_b4": {
+      "hash": "eeb23e3c32e21c41",
+      "bytes": 197709,
+      "words": 87,
+      "updatedAt": "2026-12-28T11:46:25.004Z"
+    },
+    "l2_civil_war_stalin_terror_b5": {
+      "hash": "ca89b7502d30e611",
+      "bytes": 174861,
+      "words": 87,
+      "updatedAt": "2026-12-28T11:46:25.403Z"
+    },
+    "l3_qing_fall_mao_1949_b1": {
+      "hash": "d1a59eb09f76c6e3",
+      "bytes": 186957,
+      "words": 92,
+      "updatedAt": "2026-12-28T11:46:25.774Z"
+    },
+    "l3_qing_fall_mao_1949_b2": {
+      "hash": "d779119f686a8639",
+      "bytes": 183981,
+      "words": 98,
+      "updatedAt": "2026-12-28T11:46:26.120Z"
+    },
+    "l3_qing_fall_mao_1949_b3": {
+      "hash": "c9ac9d5c673a44ac",
+      "bytes": 185517,
+      "words": 94,
+      "updatedAt": "2026-12-28T11:46:26.459Z"
+    },
+    "l3_qing_fall_mao_1949_b4": {
+      "hash": "01788ab89071aaa0",
+      "bytes": 190605,
+      "words": 89,
+      "updatedAt": "2026-12-28T11:46:26.834Z"
+    },
+    "l3_qing_fall_mao_1949_b5": {
+      "hash": "0095fd7570b185a2",
+      "bytes": 198957,
+      "words": 92,
+      "updatedAt": "2026-12-28T11:46:27.213Z"
+    },
+    "l4_red_china_great_leap_b1": {
+      "hash": "d4241cebfbfc3afa",
+      "bytes": 191181,
+      "words": 87,
+      "updatedAt": "2026-12-28T11:46:31.941Z"
+    },
+    "l4_red_china_great_leap_b2": {
+      "hash": "7b7fe1c793e89703",
+      "bytes": 210573,
+      "words": 98,
+      "updatedAt": "2026-12-28T11:46:32.332Z"
+    },
+    "l4_red_china_great_leap_b3": {
+      "hash": "9bf9219558413eee",
+      "bytes": 169965,
+      "words": 93,
+      "updatedAt": "2026-12-28T11:46:32.674Z"
+    },
+    "l4_red_china_great_leap_b4": {
+      "hash": "06c68558e5d33211",
+      "bytes": 186381,
+      "words": 90,
+      "updatedAt": "2026-12-28T11:46:33.058Z"
+    },
+    "l4_red_china_great_leap_b5": {
+      "hash": "e9125db66973d1aa",
+      "bytes": 178893,
+      "words": 90,
+      "updatedAt": "2026-12-28T11:46:33.439Z"
+    },
+    "l5_cultural_revolution_youth_b1": {
+      "hash": "127a01595fa07ca2",
+      "bytes": 163341,
+      "words": 83,
+      "updatedAt": "2026-12-28T11:46:33.810Z"
+    },
+    "l5_cultural_revolution_youth_b2": {
+      "hash": "2dc9356ed3989e1a",
+      "bytes": 178029,
+      "words": 87,
+      "updatedAt": "2026-12-28T11:46:34.176Z"
+    },
+    "l5_cultural_revolution_youth_b3": {
+      "hash": "ab4dd47dc0711d7f",
+      "bytes": 160845,
+      "words": 84,
+      "updatedAt": "2026-12-28T11:46:34.493Z"
+    },
+    "l5_cultural_revolution_youth_b4": {
+      "hash": "e39a2f4705f641e6",
+      "bytes": 180525,
+      "words": 89,
+      "updatedAt": "2026-12-28T11:46:34.836Z"
+    },
+    "l5_cultural_revolution_youth_b5": {
+      "hash": "e3bfc65e775e4898",
+      "bytes": 197901,
+      "words": 94,
+      "updatedAt": "2026-12-28T11:46:35.196Z"
+    },
+    "l6_comparing_revolutions_1900_1976_b1": {
+      "hash": "23d7da487e6357b3",
+      "bytes": 175341,
+      "words": 85,
+      "updatedAt": "2026-12-28T11:46:35.546Z"
+    },
+    "l6_comparing_revolutions_1900_1976_b2": {
+      "hash": "a11c111839cdc0b8",
+      "bytes": 217581,
+      "words": 91,
+      "updatedAt": "2026-12-28T11:46:36.021Z"
+    },
+    "l6_comparing_revolutions_1900_1976_b3": {
+      "hash": "0fe66f989c6125da",
+      "bytes": 170157,
+      "words": 87,
+      "updatedAt": "2026-12-28T11:46:36.391Z"
+    },
+    "l6_comparing_revolutions_1900_1976_b4": {
+      "hash": "ea7701fefc18eec2",
+      "bytes": 174381,
+      "words": 87,
+      "updatedAt": "2026-12-28T11:46:36.759Z"
+    },
+    "l6_comparing_revolutions_1900_1976_b5": {
+      "hash": "2240b3688a74bdcc",
+      "bytes": 200397,
+      "words": 88,
+      "updatedAt": "2026-12-28T11:46:37.140Z"
+    }
+  }
+}

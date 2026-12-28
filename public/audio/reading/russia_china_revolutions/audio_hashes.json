@@ -1,0 +1,53 @@
+{
+  "unitId": "russia_china_revolutions",
+  "clips": {
+    "r0": {
+      "hash": "36f76be067b35f0548ffadde",
+      "bytes": 354285,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Archival Reading",
+      "words": 226,
+      "updatedAt": "2026-12-28T11:42:35.819Z"
+    },
+    "r2": {
+      "hash": "8c380c54cb8e6631d13d4a06",
+      "bytes": 328749,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Classic Literature",
+      "words": 231,
+      "updatedAt": "2026-12-28T11:42:36.363Z"
+    },
+    "r1": {
+      "hash": "112412a31e09dd437ebf69b7",
+      "bytes": 385773,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Storied History",
+      "words": 229,
+      "updatedAt": "2026-12-28T11:42:41.876Z"
+    },
+    "r3": {
+      "hash": "2b5c593c3140d398b407de88",
+      "bytes": 372813,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Storied History",
+      "words": 217,
+      "updatedAt": "2026-12-28T11:42:42.479Z"
+    },
+    "r4": {
+      "hash": "1a18d534c2debf6e73a684e4",
+      "bytes": 433869,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Storied History",
+      "words": 223,
+      "updatedAt": "2026-12-28T11:42:43.790Z"
+    },
+    "r5": {
+      "hash": "46eedbc1510f7f8382ea4656",
+      "bytes": 375501,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Archival Reading",
+      "words": 218,
+      "updatedAt": "2026-12-28T11:42:44.590Z"
+    }
+  }
+}

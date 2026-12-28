@@ -1531,6 +1531,27 @@
       "minQuestionPt": 9.6,
       "minAnswerPt": 9.2
     },
+    "russia_china_revolutions": {
+      "unit": "russia_china_revolutions",
+      "variant": "main",
+      "stage": "ks3",
+      "title": "Revolutions of the East: Russia & China",
+      "pdf": "pdfs/russia_china_revolutions_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/russia_china_revolutions_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/russia_china_revolutions/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/russia_china_revolutions/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
+      "lessons": 6,
+      "questions": 70,
+      "throwbacks": 10,
+      "schemaQuestions": 17,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10,
+      "minAnswerPt": 9.8
+    },
     "russia_soviet_union": {
       "unit": "russia_soviet_union",
       "variant": "main",
@@ -1772,5 +1793,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-28T02:39:44.261Z"
+  "generatedAt": "2026-12-28T12:03:26.748Z"
 }

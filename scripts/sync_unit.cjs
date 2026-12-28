@@ -764,6 +764,13 @@ async function runSync(preferDataJs = false) {
           cwd: ROOT_DIR,
         });
       }
+      if (unitId === 'russia_china_revolutions') {
+        console.log(`\n📚 Compiling 16-page Core KS3 v2 pupil workbook for [russia_china_revolutions]...`);
+        execSync(`node scripts/render_russia_china_revolutions_workbook.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
       if (unitId === 'cold_war') {
         console.log(`\n📚 Compiling pupil workbook for [cold_war]...`);
         execSync(`node scripts/render_cold_war_twopage_workbook.cjs`, {

@@ -48,6 +48,7 @@ const ACCENTS = {
   the_shoah: '#1e293b',
   post_war_britain: '#115e59',
   us_civil_rights: '#1d4ed8',
+  russia_china_revolutions: '#991b1b',
   cold_war: '#991b1b',
   // GCSE (only where the unit JSON colour is missing or too light)
   aqa_conflict_asia: '#1e3a5f',
@@ -85,6 +86,7 @@ const KS3_UNITS = new Set([
   'the_shoah',
   'post_war_britain',
   'us_civil_rights',
+  'russia_china_revolutions',
   'cold_war',
 ]);
 

@@ -1,0 +1,400 @@
+{
+  "l1_tsarist_collapse_1917_sA": {
+    "dur": 26.07,
+    "sentences": [
+      [
+        0.08,
+        1.58
+      ],
+      [
+        1.81,
+        11.96
+      ],
+      [
+        12.83,
+        18.74
+      ],
+      [
+        19.67,
+        25.64
+      ]
+    ]
+  },
+  "l1_tsarist_collapse_1917_sB": {
+    "dur": 21.23,
+    "sentences": [
+      [
+        0.08,
+        6.9
+      ],
+      [
+        7.66,
+        20.93
+      ]
+    ]
+  },
+  "l1_tsarist_collapse_1917_sC": {
+    "dur": 32.18,
+    "sentences": [
+      [
+        0.41,
+        18.56
+      ],
+      [
+        19.69,
+        31.22
+      ]
+    ]
+  },
+  "l1_tsarist_collapse_1917_sD": {
+    "dur": 15.6,
+    "sentences": [
+      [
+        0.08,
+        15.22
+      ]
+    ]
+  },
+  "l1_tsarist_collapse_1917_sE": {
+    "dur": 17.44,
+    "sentences": [
+      [
+        0.32,
+        17.14
+      ]
+    ]
+  },
+  "l2_civil_war_stalin_terror_sA": {
+    "dur": 17.4,
+    "sentences": [
+      [
+        0.08,
+        17.07
+      ]
+    ]
+  },
+  "l2_civil_war_stalin_terror_sB": {
+    "dur": 26.49,
+    "sentences": [
+      [
+        0.3,
+        18.99
+      ],
+      [
+        19.85,
+        26.07
+      ]
+    ]
+  },
+  "l2_civil_war_stalin_terror_sC": {
+    "dur": 31.94,
+    "sentences": [
+      [
+        0.08,
+        16.23
+      ],
+      [
+        17.1,
+        31.56
+      ]
+    ]
+  },
+  "l2_civil_war_stalin_terror_sD": {
+    "dur": 26.01,
+    "sentences": [
+      [
+        0.08,
+        15.32
+      ],
+      [
+        16.45,
+        25.73
+      ]
+    ]
+  },
+  "l2_civil_war_stalin_terror_sE": {
+    "dur": 38.35,
+    "sentences": [
+      [
+        0.08,
+        15.05
+      ],
+      [
+        15.74,
+        18.41
+      ],
+      [
+        19.27,
+        38.06
+      ]
+    ]
+  },
+  "l3_qing_fall_mao_1949_sA": {
+    "dur": 27.09,
+    "sentences": [
+      [
+        0.25,
+        10.03
+      ],
+      [
+        10.72,
+        26.77
+      ]
+    ]
+  },
+  "l3_qing_fall_mao_1949_sB": {
+    "dur": 21.18,
+    "sentences": [
+      [
+        0.29,
+        4.76
+      ],
+      [
+        5.42,
+        9.58
+      ],
+      [
+        10.46,
+        12.77
+      ],
+      [
+        13.51,
+        15.21
+      ],
+      [
+        15.57,
+        19.8
+      ]
+    ]
+  },
+  "l3_qing_fall_mao_1949_sC": {
+    "dur": 17.96,
+    "sentences": [
+      [
+        0.08,
+        17.67
+      ]
+    ]
+  },
+  "l3_qing_fall_mao_1949_sD": {
+    "dur": 14.92,
+    "sentences": [
+      [
+        0.08,
+        14.58
+      ]
+    ]
+  },
+  "l3_qing_fall_mao_1949_sE": {
+    "dur": 27.91,
+    "sentences": [
+      [
+        0.08,
+        1.39
+      ],
+      [
+        2.16,
+        4.31
+      ],
+      [
+        4.63,
+        6.55
+      ],
+      [
+        7.28,
+        9.13
+      ],
+      [
+        9.53,
+        11.76
+      ],
+      [
+        12.4,
+        13.97
+      ],
+      [
+        14.4,
+        16.36
+      ],
+      [
+        17.25,
+        27.62
+      ]
+    ]
+  },
+  "l4_red_china_great_leap_sA": {
+    "dur": 33.56,
+    "sentences": [
+      [
+        0.08,
+        10.59
+      ],
+      [
+        11.4,
+        22.91
+      ],
+      [
+        23.75,
+        33.22
+      ]
+    ]
+  },
+  "l4_red_china_great_leap_sB": {
+    "dur": 18.21,
+    "sentences": [
+      [
+        0.3,
+        17.21
+      ]
+    ]
+  },
+  "l4_red_china_great_leap_sC": {
+    "dur": 21,
+    "sentences": [
+      [
+        0.08,
+        20.71
+      ]
+    ]
+  },
+  "l4_red_china_great_leap_sD": {
+    "dur": 20.32,
+    "sentences": [
+      [
+        0.08,
+        20.02
+      ]
+    ]
+  },
+  "l4_red_china_great_leap_sE": {
+    "dur": 35.47,
+    "sentences": [
+      [
+        0.29,
+        17.72
+      ],
+      [
+        18.61,
+        35.17
+      ]
+    ]
+  },
+  "l5_cultural_revolution_youth_sA": {
+    "dur": 25.64,
+    "sentences": [
+      [
+        0.2,
+        25.32
+      ]
+    ]
+  },
+  "l5_cultural_revolution_youth_sB": {
+    "dur": 16.05,
+    "sentences": [
+      [
+        0.31,
+        15.71
+      ]
+    ]
+  },
+  "l5_cultural_revolution_youth_sC": {
+    "dur": 16.63,
+    "sentences": [
+      [
+        0.08,
+        16.14
+      ]
+    ]
+  },
+  "l5_cultural_revolution_youth_sD": {
+    "dur": 21.13,
+    "sentences": [
+      [
+        0.08,
+        9.62
+      ],
+      [
+        10.57,
+        20.84
+      ]
+    ]
+  },
+  "l5_cultural_revolution_youth_sE": {
+    "dur": 39.77,
+    "sentences": [
+      [
+        0.08,
+        11.98
+      ],
+      [
+        12.82,
+        22.13
+      ],
+      [
+        22.88,
+        39.48
+      ]
+    ]
+  },
+  "l6_comparing_revolutions_1900_1976_sA": {
+    "dur": 22.46,
+    "sentences": [
+      [
+        0.08,
+        10.49
+      ],
+      [
+        11.32,
+        21.72
+      ]
+    ]
+  },
+  "l6_comparing_revolutions_1900_1976_sB": {
+    "dur": 18.14,
+    "sentences": [
+      [
+        0.08,
+        17.84
+      ]
+    ]
+  },
+  "l6_comparing_revolutions_1900_1976_sC": {
+    "dur": 29.61,
+    "sentences": [
+      [
+        0.23,
+        11.9
+      ],
+      [
+        12.55,
+        29.3
+      ]
+    ]
+  },
+  "l6_comparing_revolutions_1900_1976_sD": {
+    "dur": 30.13,
+    "sentences": [
+      [
+        0.08,
+        6.91
+      ],
+      [
+        7.69,
+        29.79
+      ]
+    ]
+  },
+  "l6_comparing_revolutions_1900_1976_sE": {
+    "dur": 34.89,
+    "sentences": [
+      [
+        0.24,
+        14.81
+      ],
+      [
+        15.53,
+        34.58
+      ]
+    ]
+  }
+}
