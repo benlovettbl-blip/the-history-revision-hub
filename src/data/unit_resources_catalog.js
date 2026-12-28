@@ -2686,7 +2686,7 @@ export const UNIT_RESOURCES_CATALOG = {
       title: 'Gunpowder & Oceanic Empires Pupil Workbook',
       label: 'Pupil Workbook',
       pages: '16 Pages',
-      desc: 'Core KS3 Edition v2 workbook with 6 facing-page Lesson Notes & Deep Thinking Task spreads (Causal Web, Blank Mughal India Map, Change/Continuity Spectrum, Ripple Diagram, Lienzo de Tlaxcala Halo & Historian Interpretations Audit), Shared Write-Up, Unexpected Museum Finale, and Editorial Back Cover.',
+      desc: 'Core KS3 Edition v2 workbook with 6 facing-page Lesson Notes & Deep Thinking Task spreads (Ottoman Causal Web, Blank Mughal India Map, Ming/Qing Living Graph, Consequence Shockwave, Lienzo de Tlaxcala Halo & Historian Interpretations Audit), Unexpected Museum Finale, Open Unlabelled Notes & Extended Writing, and Editorial Back Cover.',
       htmlUrl: '/units/early_modern_empires/pupil_workbook.html',
       pdfUrl: '/pdfs/early_modern_empires_pupil_workbook.pdf',
       downloadName: 'KS3_Gunpowder_and_Oceanic_Empires_Pupil_Workbook.pdf',
@@ -2720,7 +2720,7 @@ export const UNIT_RESOURCES_CATALOG = {
     sourceBibliography: {
       title: 'Gunpowder & Oceanic Empires Source Bibliography & Rights Register',
       label: 'Source Bibliography',
-      pages: '6 Pages',
+      pages: '8 Pages',
       desc: 'Full archival provenance, museum accession IDs, and commercial-clearance register for all unit plates, GIS maps, and Museum V2 exhibits.',
       pdfUrl: '/pdfs/early_modern_empires/early_modern_empires_source_bibliography.pdf',
       downloadName: 'KS3_Gunpowder_and_Oceanic_Empires_Source_Bibliography.pdf',

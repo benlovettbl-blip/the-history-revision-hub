@@ -472,6 +472,24 @@ export const MUSEUM_SPOTLIGHT_META = {
   "mlw_06": {
     "hook": "How can one palm-sized gold pendant connect parish faith, women’s lives, distant trade, and Richard III?"
   },
+  "eme_01": {
+    "hook": "Why did Ottoman royal kilns turn quartz sand and cobalt into luminous public mosque walls?"
+  },
+  "eme_02": {
+    "hook": "Why did Mughal emperors commission curved daggers carved from imported Central Asian jade?"
+  },
+  "eme_03": {
+    "hook": "How did one porcelain kiln city keep China at the centre of global silver flows after 1433?"
+  },
+  "eme_04": {
+    "hook": "Why did a sixteenth-century Flemish brass sky computer rely on centuries of Islamic astronomy?"
+  },
+  "eme_05": {
+    "hook": "Why were Inca wooden drinking vessels always carved in identical pairs for shared toasts?"
+  },
+  "eme_06": {
+    "hook": "How does one broken porcelain cup from a 1613 Atlantic shipwreck overturn the myth of European dominance?"
+  },
   "ks2ww2_01": {
     "hook": "One folded card handed to every door in Britain in September 1939."
   },
