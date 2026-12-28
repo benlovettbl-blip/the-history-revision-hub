@@ -174,7 +174,7 @@ const IND_CONFIG = {
   totalPages: 16,
   dateRange: '1750–1872',
   unitTitle: 'The Industrial Revolution',
-  subtitle: 'Steam Power, Funtley Iron, Mill Children, Cholera Cities, Protest & Winning the Secret Ballot',
+  subtitle: 'Steam Power, Iron & Coal, Mill Children, Cholera Cities, Protest & Winning the Secret Ballot',
   versoKickerMeta: 'Key Stage 3 History • The Industrial Revolution (1750–1872)',
   overviewHeading: 'How Did Coal, Factories & Protest Remake Britain?',
   secondOverviewPara:

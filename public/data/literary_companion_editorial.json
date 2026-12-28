@@ -137,9 +137,9 @@
   },
   "cold_war": {
     "tone": "ks3",
-    "eraSceneSetter": "Step inside a snowbound Moscow embassy where a feverish diplomat types an 8,000-word warning—just days before Winston Churchill names an Iron Curtain across Europe. Across these seven pages you will read a president’s private diary on the dawn of the atomic age, join candy drops over blockaded Berlin, feel the stifling 50-degree heat inside a Soviet submarine moments from nuclear launch, compare a White House map with a doctor’s forest diary in Vietnam, and watch a fumbled press note crack the Berlin Wall open.",
+    "eraSceneSetter": "Step inside a snowbound Moscow embassy where a feverish diplomat types an 8,000-word warning—just days before Winston Churchill names an Iron Curtain across Europe. Across these seven pages you will read a coded telegram from New Mexico on the dawn of the atomic age, join candy drops over blockaded Berlin, feel the stifling 50-degree heat inside a Soviet submarine moments from nuclear launch, compare a White House map with a doctor’s forest diary in Vietnam, and watch a fumbled press note crack the Berlin Wall open.",
     "coverHighlights": [
-      "Truman’s private Potsdam diary meets a coded desert-fireball cable",
+      "A coded desert-fireball cable reaches Potsdam before Stalin’s quiet nod",
       "A US pilot drops chocolate on handkerchief parachutes over Berlin",
       "Inside submarine B-59, one officer’s quiet ‘No’ stops nuclear war",
       "A fumbled press conference sends East Berliners straight to the Wall"
@@ -154,12 +154,12 @@
         "coverSpeaker": "George Kennan · Moscow, 1946"
       },
       {
-        "teaser": "At Potsdam Palace, a brand-new American president scribbles private notes just hours after a secret desert fireball.",
-        "printCredit": "President Harry S. Truman · July 1945",
+        "teaser": "At Potsdam Palace, a brand-new American president receives a coded telegram from New Mexico—hours before facing Stalin.",
+        "printCredit": "Potsdam Records & Declassified Archives · July 1945",
         "sceneLead": "Between Yalta and Potsdam, Roosevelt died, Germany fell, and scientists tested the world’s first atomic bomb in New Mexico.",
         "sparkSummary": "Truman hinted at America’s new atomic weapon, yet Soviet spies had already told Stalin—triggering a fierce nuclear arms race.",
-        "coverQuote": "“Just spent two hours with Stalin—he looked me **straight in the eye** and spoke directly.”",
-        "coverSpeaker": "Harry S. Truman · Potsdam, 1945"
+        "coverQuote": "Truman assumed Stalin had missed the hint—unaware a Soviet spy inside Los Alamos had already **briefed Moscow**.",
+        "coverSpeaker": "Potsdam Conference · July 1945"
       },
       {
         "teaser": "With roads and power cut to 2.2 million Berliners, a young pilot promises to rock his wings and drop sweets.",
@@ -1495,12 +1495,12 @@
         "coverSpeaker": "Rabbi Marcus Melchior · Copenhagen"
       },
       {
-        "teaser": "A BBC reporter fights back tears recording the liberation of Bergen-Belsen—followed by Primo Levi’s warning on memory.",
-        "printCredit": "Richard Dimbleby (1945) & Primo Levi (1947)",
-        "sceneLead": "Facing silence and disbelief in London, Dimbleby insisted on plain truth—echoed by Auschwitz survivor Primo Levi after liberation.",
-        "sparkSummary": "Honest plain testimony from Dimbleby and Primo Levi guards against denial and reminds every generation not to look away.",
-        "coverQuote": "“It happened, therefore it can **happen again**: this is the core of what we have to say.”",
-        "coverSpeaker": "Primo Levi · Survivor Testimony"
+        "teaser": "British medics enter Bergen-Belsen in April 1945—followed by Justice Robert H. Jackson’s historic warning at Nuremberg.",
+        "printCredit": "British Medical Records & Justice R. H. Jackson · 1945",
+        "sceneLead": "Inside liberated Bergen-Belsen, Army medics fought typhus while film crews preserved evidence for the Nuremberg courtroom.",
+        "sparkSummary": "Careful liberation evidence and Nuremberg’s opening statement stand against denial and warn every generation not to look away.",
+        "coverQuote": "“Civilization cannot tolerate their being ignored, because it cannot survive their being **repeated**.”",
+        "coverSpeaker": "Justice R. H. Jackson · Nuremberg, 1945"
       }
     ],
     "coverStyle": "dispatch_cobalt",
@@ -1511,8 +1511,8 @@
       5,
       8
     ],
-    "coverPullQuote": "“It happened, therefore it can happen again: this is the core of what we have to say.”",
-    "coverPullAttribution": "Primo Levi · Survivor Testimony",
+    "coverPullQuote": "“Civilization cannot tolerate their being ignored, because it cannot survive their being repeated.”",
+    "coverPullAttribution": "Justice Robert H. Jackson · Nuremberg, 1945",
     "coverHook": "Before confronting Nazi persecution, these seven testimonies begin with life in 1930s Europe."
   },
   "us_civil_rights": {

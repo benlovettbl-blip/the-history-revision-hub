@@ -17,7 +17,7 @@
 
 | ID | Status | Scope / Asset | Condition | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **TTS-F01** | `⬜ OPTIONAL · FUTURE PROSE EXPANSION` | **`monarchy_religion_power`** (Optional 5 → 7 Lesson Expansion) | Only if/when the 5 → 7 lesson prose expansion is authored & signed off | Desk-copy freeze lifted `12 Dec 2026`. Current live 5-lesson Studio audio (`mrp_unit_cover` Overture + `5` Cold Opens + `7` sources) completed `12 Dec 2026`; optional expansion blueprint in `.agents/monarchy_religion_power_7_lesson_blueprint.md`. |
+| **TTS-F01** | `🗄️ RETIRED / SUPERSEDED (28 Dec 2026)` | **`monarchy_religion_power`** (Former 5 → 7 Lesson Expansion) | Permanently retired — do NOT run | Superseded by **`stuarts_civil_war` (`1603–1689`, 6L)** + **`medieval_lives_and_wars` L5 (`1485–1517` bridge)**. `monarchy_religion_power` stays permanently locked at 5L Core KS3 v2/v3 (`0` pending authored TTS jobs). Blueprint archived in `.agents/monarchy_religion_power_7_lesson_blueprint.md`. |
 
 ---
 

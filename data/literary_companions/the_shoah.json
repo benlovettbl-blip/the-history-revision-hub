@@ -641,17 +641,17 @@
     "lesson_index": 6,
     "lesson_id": "lesson_7",
     "lesson_label": "Enquiry 7",
-    "short_tab_title": "7. Dimbleby & Primo Levi",
-    "literary_mode": "intimate_eyewitness",
-    "provenance_tier": "verbatim_primary",
-    "source_type": "primary_testimony",
-    "source_type_label": "Liberation BBC Broadcast (1945) & Survivor Testimony",
-    "is_primary": true,
+    "short_tab_title": "7. Liberation & Nuremberg",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "micro_history",
+    "source_type_label": "Liberation Record & Nuremberg Opening (1945)",
+    "is_primary": false,
     "is_adapted": false,
-    "book_title": "Richard Dimbleby at Bergen-Belsen (April 1945) & Primo Levi’s Testament of Memory",
-    "author": "Richard Dimbleby (BBC Dispatch, April 1945) & Primo Levi (\"If This Is a Man\", 1947)",
-    "provenance_note": "Pairs BBC correspondent Richard Dimbleby’s verbatim April 1945 Bergen-Belsen dispatch with Auschwitz survivor Primo Levi’s warning on memory.",
-    "author_context": "As Soviet soldiers liberated Majdanek (July 1944) and Auschwitz (27 January 1945), and American and British troops entered Buchenwald, Dachau, and Bergen-Belsen in April 1945, the world confronted crimes Polish-Jewish lawyer Raphael Lemkin named 'genocide' in 1944. BBC reporter Richard Dimbleby wept recording his dispatch at Belsen—threatening to resign when London editors hesitated to broadcast it—while Auschwitz survivor Primo Levi wrote If This Is a Man (1947).",
+    "book_title": "Liberation at Bergen-Belsen & Justice at Nuremberg (1945–1946)",
+    "author": "HistoryStep (Grounded in 1945 British Medical Records & Justice Robert H. Jackson, IMT Nuremberg)",
+    "provenance_note": "Original solemn factual narrative grounded in British 11th Armoured Division medical records from Bergen-Belsen (April 1945) and US Chief Prosecutor Robert H. Jackson’s public-domain Nuremberg opening statement (21 November 1945).",
+    "author_context": "As Soviet soldiers liberated Majdanek (July 1944) and Auschwitz (27 January 1945), and American and British troops entered Buchenwald, Dachau, and Bergen-Belsen in April 1945, the world confronted crimes Polish-Jewish lawyer Raphael Lemkin named 'genocide' in 1944. British Army medical teams fought typhus and starvation at Bergen-Belsen while Allied film crews documented the evidence, leading directly to the historic 1945–1946 Nuremberg Trials.",
     "cover_image": "/images/the_shoah/shoah_gr6_holocaust_memorial_reichstag_2005.jpg",
     "cover_caption": "Aerial view of Peter Eisenman’s Memorial to the Murdered Jews of Europe (2,711 concrete stelae, opened 2005) in central Berlin, situated directly beside the Brandenburg Gate and the glass dome of the German Reichstag.",
     "vocabVault": [
@@ -666,9 +666,9 @@
         "def": "Polish-Jewish lawyer (who lost 49 relatives) who coined the legal word 'genocide' in 1944 and campaigned for the 1948 UN Genocide Convention."
       },
       {
-        "term": "Primo Levi",
-        "pronunciation": "PREE-moh LEH-vee",
-        "def": "Italian-Jewish chemist and Auschwitz survivor (1919–1987) whose memoir If This Is a Man warned future generations how hatred escalates."
+        "term": "Nuremberg Trials (1945–1946)",
+        "pronunciation": "NYOOR-em-burg",
+        "def": "Historic international courtroom proceedings where Allied judges prosecuted surviving Nazi leaders for war crimes and crimes against humanity."
       },
       {
         "term": "Displaced Persons (DPs)",
@@ -676,24 +676,24 @@
         "def": "Hundreds of thousands of liberated survivors living in Allied DP camps between 1945 and 1950 because their families and pre-war communities were gone."
       }
     ],
-    "extract": "In April 1945, BBC war correspondent Richard Dimbleby entered Bergen-Belsen concentration camp alongside British 11th Armoured Division medical teams. Fighting back tears, he spoke into his microphone.\n\n\"Here over an acre of ground lay dead and dying people. You could not see which was which, except perhaps by a convulsive movement, or the last hopeless look of a living eye looking out from a sunken socket. Babies had been born here, tiny wizened things that could not live. A mother, driven mad, screamed at a British sentry to give her milk for her child. This day at Belsen was the most horrible of my life. I must tell the exact truth of what I have seen with my own eyes, without a single word of exaggeration. No one in Britain or in the years to come must ever dare claim that these camps were wartime propaganda.\"\n\nLiberation did not instantly end the suffering. Nearly fourteen thousand prisoners died at Belsen even after British doctors arrived because typhus and starvation had wrecked their bodies. Across Europe, six million Jewish men, women, and children—including one and a half million children—had been murdered. Hundreds of thousands of lone survivors waited years in Displaced Persons camps because they had no homes or families left. Returning to Turin from Auschwitz, chemist Primo Levi wrote If This Is a Man in 1947. Later, he left humanity one enduring warning. \"It happened, therefore it can happen again: this is the core of what we have to say.\"",
+    "extract": "On 15 April 1945, British troops of the 11th Armoured Division drove through the gates of Bergen-Belsen in northern Germany. Inside the wire, soldiers found roughly 60,000 starving prisoners crowded in filthy huts without clean water, medicine, or enough food. Medical chief Brigadier Hugh Glyn Hughes sent urgent calls for field hospitals, blankets, and nursing teams. Reporters and Army film crews recorded every grim scene carefully, making sure no future liar could pretend the camps were only wartime rumours.\n\nLiberation brought relief, yet it could not instantly undo years of cruelty. Nearly fourteen thousand prisoners died at Bergen-Belsen even after British doctors arrived, because typhus and starvation had wrecked their bodies. Across Europe, six million Jewish men, women, and children had been murdered, including one and a half million children. Hundreds of thousands of lone survivors waited years in Displaced Persons camps because their homes and families were gone. A year earlier, in 1944, Polish-Jewish lawyer Raphael Lemkin had coined the word 'genocide' so the law could finally name this crime.\n\nIn November 1945, judges from four Allied nations opened the International Military Tribunal at Nuremberg. On 21 November, American Chief Prosecutor Robert H. Jackson rose to speak before the courtroom. \"The wrongs which we seek to condemn and punish have been so calculated, so malignant, and so devastating, that civilization cannot tolerate their being ignored, because it cannot survive their being repeated.\" Remembering the exact truth—and holding perpetrators to account—remains humanity’s strongest guard against denial.",
     "parent_discussion": [
       {
-        "question": "Entering Bergen-Belsen in April 1945 alongside British medical teams, why did BBC correspondent Richard Dimbleby insist on telling 'the exact truth... without a single word of exaggeration'?",
-        "answer": "Fighting back tears at the sight of dead and dying prisoners, Dimbleby wanted a plain, unexaggerated eyewitness record so no one in Britain or in the years to come could ever dare claim the camps were wartime propaganda."
+        "question": "When the British 11th Armoured Division entered Bergen-Belsen on 15 April 1945, what conditions did soldiers find—and why did Army film crews and reporters record every scene?",
+        "answer": "Soldiers found roughly 60,000 starving prisoners without clean water, medicine, or enough food; reporters and Army film crews recorded every grim scene carefully so no future liar could pretend the camps were only wartime rumours."
       },
       {
-        "question": "Why did liberation in April 1945 not bring a simple or instant end to suffering for survivors?",
-        "answer": "Nearly fourteen thousand prisoners still died at Belsen after British doctors arrived because typhus and starvation had wrecked their bodies, six million Jews (including one and a half million children) had been murdered, and hundreds of thousands of lone survivors waited years in Displaced Persons camps with no homes or families left."
+        "question": "Why did liberation not bring an instant end to suffering for survivors across Europe in 1945?",
+        "answer": "Nearly fourteen thousand prisoners still died at Bergen-Belsen after British doctors arrived due to typhus and starvation, six million Jews (including one and a half million children) had been murdered, and hundreds of thousands of lone survivors waited years in Displaced Persons camps with no homes or families left."
       },
       {
-        "question": "After surviving Auschwitz, chemist Primo Levi left one enduring warning: 'It happened, therefore it can happen again: this is the core of what we have to say.' Why is remembering the exact truth—as Dimbleby and Levi both urged—so important for every generation?",
-        "answer": "Remembering honestly that these crimes really happened guards against denial and reminds every new generation never to look away when hatred and persecution begin."
+        "question": "At Nuremberg on 21 November 1945, Robert H. Jackson warned that civilization cannot tolerate these wrongs being ignored because it 'cannot survive their being repeated.' Why does remembering exact truth matter alongside courtroom justice?",
+        "answer": "Accurate evidence and honest memory stand guard against denial and warn every generation to act early rather than ignore hatred and persecution."
       }
     ],
     "story_check": [
       {
-        "question": "Which Allied army liberated Bergen-Belsen in April 1945 when BBC reporter Richard Dimbleby recorded his dispatch?",
+        "question": "Which Allied unit liberated Bergen-Belsen on 15 April 1945, discovering roughly 60,000 starving prisoners?",
         "options": [
           "The British 11th Armoured Division",
           "The Soviet Red Army’s 1st Front",
@@ -701,21 +701,10 @@
           "United States Seventh Army troops"
         ],
         "correctIndex": 0,
-        "feedback": "British forces of the 11th Armoured Division entered Bergen-Belsen on 15 April 1945, accompanied by BBC correspondent Richard Dimbleby."
+        "feedback": "British forces of the 11th Armoured Division entered Bergen-Belsen on 15 April 1945, led medically by Brigadier Hugh Glyn Hughes."
       },
       {
-        "question": "Why did Dimbleby insist on speaking 'without a single word of exaggeration'?",
-        "options": [
-          "Because BBC editors limited wartime dispatches to short factual bulletins",
-          "Because Allied military censors banned reporters from naming camp locations",
-          "So no one could ever claim the camps were wartime propaganda",
-          "Because he feared emotional language would upset British radio listeners"
-        ],
-        "correctIndex": 2,
-        "feedback": "Dimbleby deliberately avoided exaggeration so his eyewitness testimony would stand forever against denial."
-      },
-      {
-        "question": "Why did nearly fourteen thousand prisoners still die at Bergen-Belsen even after British medical teams arrived in April 1945?",
+        "question": "Why did nearly fourteen thousand prisoners still die at Bergen-Belsen even after British doctors arrived in April 1945?",
         "options": [
           "British medical units arrived without emergency food or supplies",
           "Typhus and starvation had already wrecked their bodies",
@@ -724,17 +713,28 @@
         ],
         "correctIndex": 1,
         "feedback": "Liberation could not instantly undo years of abuse: typhus and starvation had already wrecked thousands of bodies, while hundreds of thousands of lone survivors waited years in Displaced Persons camps."
+      },
+      {
+        "question": "What warning did Chief Prosecutor Robert H. Jackson deliver at Nuremberg on 21 November 1945?",
+        "options": [
+          "That wartime film reels should be sealed away from future public view",
+          "That only lower-ranking soldiers should face trial in local German courts",
+          "That civilization cannot ignore these wrongs or survive them being repeated",
+          "That the camps had already been cleared safely before British troops arrived"
+        ],
+        "correctIndex": 2,
+        "feedback": "Robert H. Jackson warned that civilization cannot tolerate such calculated, devastating wrongs being ignored, because it cannot survive their being repeated."
       }
     ],
     "monday_cold_call": {
-      "question": "Why did BBC reporter Richard Dimbleby insist on telling 'the exact truth... without a single word of exaggeration' at Bergen-Belsen in April 1945, and what core warning did Primo Levi leave behind?",
-      "answer": "Dimbleby recorded plain eyewitness truth so no one could ever claim the camps were wartime propaganda, while Auschwitz survivor Primo Levi warned, 'It happened, therefore it can happen again: this is the core of what we have to say.'"
+      "question": "Why did British Army medical teams and film crews document Bergen-Belsen so carefully in April 1945—and what warning did Robert H. Jackson deliver at Nuremberg that November?",
+      "answer": "They recorded every detail so no future liar could pretend the camps were wartime rumours, and Jackson warned at Nuremberg that civilization cannot ignore such wrongs because it cannot survive their being repeated."
     },
     "hinge_question": "<strong>Think:</strong> Which lawyer coined the word \"genocide\" in 1944, and why is 27 January marked worldwide as Holocaust Memorial Day?<br><br><strong>Pair:</strong> What landmark legal principle did the 1945–1946 Nuremberg Trials establish whenever a perpetrator claimed \"I was only following orders\"?<br><br><strong>Share:</strong> Looking at the Berlin Memorial on the cover, why did modern democratic Germany place this memorial right beside its Parliament?",
     "questions": [
-      "Which concentration camp did British forces liberate on 15 April 1945 where Richard Dimbleby recorded his broadcast?",
-      "Why did Dimbleby say he had to tell \"the exact truth of what I have seen with my own eyes\"?",
-      "Who coined the legal term \"genocide\" in 1944, and what new offence was prosecuted at Nuremberg?"
+      "Which Allied division liberated Bergen-Belsen on 15 April 1945, and how many prisoners were found inside?",
+      "Why did nearly fourteen thousand prisoners still die at Bergen-Belsen after British doctors arrived?",
+      "Who coined the legal term \"genocide\" in 1944, and what did Robert H. Jackson warn at Nuremberg in November 1945?"
     ],
     "audio_file": "/audio/reading/the_shoah/r6.mp3",
     "studio_audio": "/audio/reading/the_shoah/r6.mp3",

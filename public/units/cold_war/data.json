@@ -13669,16 +13669,16 @@
       "lesson_index": 1,
       "lesson_id": "lesson_2",
       "lesson_label": "Enquiry 2",
-      "short_tab_title": "2. Truman’s Potsdam Diary",
-      "literary_mode": "intimate_eyewitness",
-      "provenance_tier": "verbatim_primary",
-      "source_type": "primary_diary",
-      "source_type_label": "Presidential Summit Diary (July 1945)",
-      "is_primary": true,
-      "is_adapted": true,
-      "book_title": "President Harry S. Truman’s Private Potsdam Diary: The Atomic Secret & Stalin’s Nod (July 1945)",
-      "author": "Harry S. Truman (Potsdam Diary, 17–25 July 1945 • Harry S. Truman Library)",
-      "provenance_note": "Authentic July 1945 Potsdam diary entries written by US President Harry S. Truman, framed with declassified Soviet intelligence context.",
+      "short_tab_title": "2. Potsdam’s Atomic Secret",
+      "literary_mode": "storied_micro_history",
+      "provenance_tier": "storied_micro_history",
+      "source_type": "micro_history",
+      "source_type_label": "True Historical Micro-Story (Potsdam, July 1945)",
+      "is_primary": false,
+      "is_adapted": false,
+      "book_title": "The Coded Cable & Stalin’s Nod: The Atomic Secret at Potsdam (July 1945)",
+      "author": "HistoryStep (True Historical Story • Potsdam Conference & Declassified Atomic Archives)",
+      "provenance_note": "Original true micro-history grounded in official July 1945 Potsdam Conference records and declassified US and Soviet atomic intelligence archives (no private diary quotations).",
       "author_context": "Between the Yalta summit (February 1945) and the Potsdam summit outside ruined Berlin (July–August 1945), everything changed. Nazi Germany lay defeated, Red Army troops occupied Poland, Franklin Roosevelt died, and blunt Vice President Harry S. Truman took office. Then, on 16 July 1945—the day before Potsdam opened—American scientists secretly detonated the world’s first atomic bomb in the New Mexico desert.",
       "cover_image": "/images/cold_war/potsdam_conference_1945.jpg",
       "cover_caption": "British Prime Minister Clement Attlee, US President Harry S. Truman, and Soviet Premier Joseph Stalin seated in wicker armchairs at Cecilienhof Palace during the Potsdam Conference (July–August 1945).",
@@ -13704,46 +13704,46 @@
           "def": "Feared chief of Stalin’s secret police (NKVD), placed in command of the crash Soviet nuclear weapons programme in 1945."
         }
       ],
-      "extract": "Inside Cecilienhof Palace at Potsdam in July 1945, new American President Harry S. Truman scribbled candid notes in his private diary.\n\n\"17 July 1945. Just spent two hours with Stalin. He walked in at noon, looked me straight in the eye, and spoke directly. Most of our sharp clashes already lie over Poland and German reparations. At Yalta, Stalin promised free elections across liberated Europe, yet in Warsaw his secret police have already set up a pro-Moscow regime.\n\n18 July 1945. Secretary of War Stimson handed me the coded cable from New Mexico. 'Operated on this morning. Results seem satisfactory and already exceed expectations.' Thirteen pounds of explosive turned a steel tower into gas and threw a fireball brighter than the midday sun forty thousand feet up. Believe Japs will fold up before Russia comes in!\n\n25 July 1945. We have discovered the most terrible bomb in the history of the world. Yesterday evening after our session I walked casually over to Stalin and mentioned that we had a new weapon of unusual destructive force. The Russian Premier showed no special interest. All he said was that he was glad to hear it and hoped we would make 'good use of it against the Japanese.'\"\n\nTruman thought Stalin had not grasped the hint. In fact, Soviet spy Klaus Fuchs inside Los Alamos had already briefed Moscow. Leaving the palace with stone-faced calm, Stalin ordered secret-police chief Lavrentiy Beria to build a Soviet atomic bomb at top speed.",
+      "extract": "In mid-July 1945, Allied leaders met inside Cecilienhof Palace at Potsdam, just outside ruined Berlin. New American President Harry S. Truman had stepped into the White House only three months earlier after Franklin Roosevelt died. Right from the opening talks, Truman and Soviet Premier Joseph Stalin clashed sharply over German reparations and the future of Poland. Back in February 1945 at Yalta, Stalin had promised free elections across liberated Europe. Yet by July, pro-Moscow officials and Soviet police already controlled Warsaw.\n\nOn 18 July, a secret coded telegram reached Truman from Secretary of War Henry Stimson in Washington. Two days earlier, at dawn on 16 July, American scientists had tested the world’s first atomic bomb in the New Mexico desert. Thirteen pounds of explosive had vapourised a steel tower and hurled a blinding fireball forty thousand feet into the sky. Suddenly Truman believed America held a decisive card. He hoped the weapon would force Japan to surrender before Soviet armies joined the Pacific war.\n\nOn the evening of 24 July, as the day’s talks wrapped up, Truman walked casually over to Stalin without an American interpreter. In a quiet voice, he remarked that America now possessed a new weapon of unusual destructive force. Stalin barely blinked. He replied calmly that he was glad to hear it and hoped America would make good use of it against Japan. Truman assumed the Soviet leader had missed the hint. He was wrong. Inside Los Alamos, Soviet spy Klaus Fuchs had already briefed Moscow. Leaving the palace with a stone-cold face, Stalin ordered secret-police chief Lavrentiy Beria that very night to build a Soviet atomic bomb at top speed.",
       "parent_discussion": [
         {
-          "question": "In Harry Truman’s 17 July 1945 diary entry at Potsdam, what two sharp clashes were already dividing him and Stalin—and what secret news arrived from New Mexico the very next day?",
-          "answer": "They were clashing over German reparations and Poland—where Stalin’s secret police had already set up a pro-Moscow regime despite promising free elections at Yalta—and on 18 July a coded cable announced that a thirteen-pound explosive had turned a steel tower into gas in a 40,000-foot fireball."
+          "question": "What two sharp issues divided Harry Truman and Joseph Stalin when the Potsdam summit opened in July 1945—and what secret news reached Truman on 18 July?",
+          "answer": "They clashed over German reparations and Poland—where pro-Moscow officials and Soviet police already controlled Warsaw despite Stalin’s Yalta promise of free elections—and on 18 July a coded telegram reported the successful Trinity atomic test in New Mexico, which vapourised a steel tower in a 40,000-foot fireball."
         },
         {
-          "question": "Why did Joseph Stalin show 'no special interest' when Truman casually mentioned America’s 'new weapon of unusual destructive force'—and what did Stalin do as soon as he left the palace?",
-          "answer": "Soviet spy Klaus Fuchs inside Los Alamos had already briefed Moscow; hiding his alarm behind stone-faced calm, Stalin left the palace and ordered secret-police chief Lavrentiy Beria to build a Soviet atomic bomb at top speed."
+          "question": "How did Joseph Stalin react when Truman casually mentioned America’s new weapon on 24 July 1945—and why was he not surprised?",
+          "answer": "Stalin barely blinked and replied calmly that he hoped America would make good use of it against Japan; he already knew because Soviet spy Klaus Fuchs inside Los Alamos had briefed Moscow, and that very night Stalin ordered secret-police chief Lavrentiy Beria to build a Soviet bomb at top speed."
         },
         {
-          "question": "Truman privately wrote, 'Believe Japs will fold up before Russia comes in!' while Stalin hid his reaction and secretly rushed to build his own bomb. When two allies keep huge secrets and spy on each other like this, what happens to trust between them?",
-          "answer": "Secrecy and spying replaced wartime cooperation with deep mistrust, turning a shared victory into a dangerous race to build ever more terrible weapons."
+          "question": "Both leaders hid huge secrets at Potsdam while smiling for photographers on the terrace. When wartime allies stop speaking honestly and start spying on each other, what happens to peace?",
+          "answer": "Secrecy and spying replace trust with fear and suspicion, turning shared victory over Nazi Germany into a dangerous race to build ever deadlier weapons."
         }
       ],
       "story_check": [
         {
-          "question": "What coded medical message arrived on Truman’s desk at Potsdam on 18 July 1945?",
+          "question": "What secret news reached President Truman in a coded telegram from Washington on 18 July 1945?",
           "options": [
             "Urgent word from London that Winston Churchill had fallen ill with pneumonia",
-            "A New Mexico cable showing the first atomic bomb test had succeeded",
+            "Report that the New Mexico atomic bomb test had succeeded at dawn on 16 July",
             "Secret confirmation from Tokyo that Japan was ready to surrender at once",
             "An intelligence warning that Soviet troops were blockading West Berlin"
           ],
           "correctIndex": 1,
-          "feedback": "The coded New Mexico cable ('Operated on this morning') reported that thirteen pounds of explosive had turned a steel tower into gas and thrown a blinding fireball 40,000 feet up."
+          "feedback": "Secretary of War Henry Stimson’s coded telegram reported the successful 16 July Trinity test, where thirteen pounds of explosive vapourised a steel tower in a 40,000-foot fireball."
         },
         {
-          "question": "How did Joseph Stalin react in person when Truman told him America possessed 'a new weapon of unusual destructive force'?",
+          "question": "How did Joseph Stalin react on 24 July 1945 when Truman mentioned America’s 'new weapon of unusual destructive force'?",
           "options": [
             "He stormed out of Cecilienhof Palace and threatened to end the summit",
             "He offered to withdraw Red Army forces from Poland within the week",
             "He admitted openly that Soviet spies were working inside Los Alamos",
-            "He showed no special interest and hoped it was used against Japan"
+            "He barely blinked and hoped America would make good use of it against Japan"
           ],
           "correctIndex": 3,
-          "feedback": "Stalin kept a cool poker face, nodded quietly, and that very night ordered Lavrentiy Beria to speed up the Soviet atomic bomb project."
+          "feedback": "Stalin kept a stone-cold face, replied calmly, and that very night ordered Lavrentiy Beria to rush the Soviet atomic bomb project."
         },
         {
-          "question": "Why was Stalin not surprised by Truman’s hint at Potsdam?",
+          "question": "Why was Stalin not surprised by Truman’s quiet hint at Potsdam?",
           "options": [
             "Spy Klaus Fuchs inside Los Alamos had already briefed Moscow",
             "American newspapers had accidentally leaked the test in June 1945",
@@ -13751,22 +13751,22 @@
             "British Prime Minister Clement Attlee had quietly warned him earlier"
           ],
           "correctIndex": 0,
-          "feedback": "Truman thought Stalin missed the hint, but Soviet spy Klaus Fuchs inside Los Alamos had already briefed Moscow about the bomb."
+          "feedback": "Truman assumed Stalin had missed the hint, unaware that Soviet spy Klaus Fuchs inside Los Alamos had already briefed Moscow."
         }
       ],
       "monday_cold_call": {
-        "question": "Why did Stalin nod so calmly when Truman mentioned a 'new weapon of unusual destructive force' at Potsdam, and what did Stalin order as soon as he left the palace?",
-        "answer": "Soviet spy Klaus Fuchs inside Los Alamos had already briefed Moscow about the atomic bomb, so Stalin kept stone-faced calm and ordered secret-police chief Lavrentiy Beria to build a Soviet bomb at top speed."
+        "question": "Why did Stalin barely blink when Truman mentioned a 'new weapon of unusual destructive force' at Potsdam on 24 July 1945, and what did Stalin order that very night?",
+        "answer": "Soviet spy Klaus Fuchs inside Los Alamos had already briefed Moscow about the atomic bomb, so Stalin stayed stone-faced and ordered secret-police chief Lavrentiy Beria to build a Soviet bomb at top speed."
       },
-      "hinge_question": "<strong>Think:</strong> Which promise made at Yalta in February 1945 had Stalin already broken in Poland by July 1945?<br><br><strong>Pair:</strong> Read Truman’s diary line \"Believe Japs will fold up before Russia comes in!\"—what does that reveal about Truman’s diplomatic calculations at Potsdam?<br><br><strong>Share:</strong> Why did Germany and Berlin—sitting deep inside the Soviet zone—get split into four occupation zones?",
+      "hinge_question": "<strong>Think:</strong> Which promise made at Yalta in February 1945 had Stalin already broken in Poland by July 1945?<br><br><strong>Pair:</strong> Why did Truman hope the atomic bomb would force Japan to surrender before Soviet armies joined the Pacific war?<br><br><strong>Share:</strong> Why did Germany and Berlin—sitting deep inside the Soviet zone—get split into four occupation zones?",
       "questions": [
-        "Which two issues did Truman note were already dividing the allies on 17 July 1945?",
-        "What coded message arrived from New Mexico on 18 July 1945, and what did it really mean?",
-        "Why did Stalin show 'no special interest' when Truman told him about the new weapon on 24 July?"
+        "Which two issues divided Truman and Stalin as the Potsdam summit opened in July 1945?",
+        "What did Secretary of War Henry Stimson’s coded telegram report on 18 July 1945?",
+        "Why did Stalin barely blink when Truman mentioned the new weapon on 24 July 1945?"
       ],
       "audio_file": "/audio/reading/cold_war/r1.mp3",
       "studio_audio": "/audio/reading/cold_war/r1.mp3",
-      "studio_voice_label": "Studio Male Historian · Archival Reading"
+      "studio_voice_label": "Studio Male Historian · Storied History"
     },
     {
       "lesson_index": 2,

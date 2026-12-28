@@ -1222,7 +1222,7 @@ function renderBackCover(configs) {
     'Hermann Graebe Affidavit',
     'Mordechai Anielewicz Letter',
     'White Rose & Danish Rescue',
-    'Dimbleby & Primo Levi',
+    'Liberation & Nuremberg',
   ];
   const enquiries = configs.map((cfg, idx) => ({
     lessonIndex: idx,
@@ -1248,7 +1248,7 @@ function renderBackCover(configs) {
     qrLabel: 'AUDIO',
     quizScoreSuffix: '',
     solemnAdvisoryBanner:
-      '<strong>Optional Family Co-Listening (Never Graded Homework):</strong> All 7 Studio MP3 readings are free &amp; ad-free with full transcripts. <strong>Content Advisory:</strong> Track 4 (Hermann Graebe affidavit) and Track 7 (Richard Dimbleby, Belsen 1945) describe mass murder and starvation—adult co-listening is advised; please avoid playing near younger siblings.',
+      '<strong>Optional Family Co-Listening (Never Graded Homework):</strong> All 7 Studio MP3 readings are free &amp; ad-free with full transcripts. <strong>Content Advisory:</strong> Track 4 (Hermann Graebe affidavit) and Track 7 (Liberation at Bergen-Belsen &amp; Nuremberg, 1945) describe mass murder and starvation—adult co-listening is advised; please avoid playing near younger siblings.',
     pastoralFooterNote:
       '<strong>Pastoral Signposting:</strong> Pausing or stepping away from any reading is always supported. Contact your Head of Year or school pastoral team (p. 34) if needed.',
     wwwLines: 1,

@@ -1,8 +1,8 @@
 # `monarchy_religion_power` — Approved 7-Lesson Expansion Blueprint (Option A)
 
-> **Status:** 🔒 **FROZEN IN CLASSROOM USE UNTIL TEACHING FINISHES (Target Holiday Upgrade: 24 December 2026)**
-> **User Sign-Off (27 Nov 2026):** **Option A Approved** — Expand `monarchy_religion_power` (*Crown, Church, or Parliament, 1517–1689*) from **5 lessons → 7 lessons** so that **4 dedicated Elizabethan lessons** pre-teach all **3 Key Topics of Pearson Edexcel GCSE Early Elizabethan England (`eee`, `1HI0/B4` — 20% of GCSE)** while giving the Stuart Civil War, Gunpowder Plot, Regicide, and 1689 Bill of Rights proper chronological breathing room.
-> **DO NOT EDIT `monarchy_religion_power` DATA, AUDIO, OR PRINTED BOOKLETS UNTIL CURRENT CLASSROOM TEACHING IS COMPLETE.**
+> **Status:** 🗄️ **RETIRED / SUPERSEDED (28 Dec 2026 — DO NOT PROPOSE REBUILD)**  
+> **Superseded By:** **`stuarts_civil_war` (`1603–1689`, 6 lessons)** now covers the entire planned Lessons 6–7 scope in far greater depth (Gunpowder Plot, Wars of the Three Kingdoms, Witchcraft, Cromwell in Ireland, Plague & Fire, 1689 Bill of Rights), and **`medieval_lives_and_wars` L5** closes the `1485–1517` bridge. **`monarchy_religion_power` is permanently locked and complete at 5 lessons (Core KS3 v2/v3, `$0` extra TTS)** — in Stage 3 Year 8 Book 2, pair `monarchy_religion_power` L1–L3 (Tudors) cleanly with `stuarts_civil_war` L1–L6 (and optional L5 capstone).  
+> *Original 27 Nov 2026 draft retained below for historical archive only.*
 
 ---
 

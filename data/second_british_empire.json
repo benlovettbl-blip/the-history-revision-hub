@@ -267,7 +267,7 @@
   "lessons": [
     {
       "id": "lesson_1",
-      "title": "Engines of Empire: Mercantilism, Naval Supremacy & Portsmouth Dockyard",
+      "title": "Engines of Empire: Mercantilism, Naval Supremacy & Royal Dockyards",
       "teacher_notes": {
         "primer": "This lesson investigates the dual engines of British imperial supremacy in the 19th century: commercial mercantilism (driven by corporate chartered monopolies like the East India Company) and state industrial naval power (centred at Portsmouth Royal Dockyard). Challenges pupils to evaluate whether the British Empire was built primarily on technological and commercial enterprise or on military force, gunboat diplomacy, and the deliberate de-industrialisation of colonised economies like India.",
         "delivery_plan": {
@@ -504,7 +504,7 @@
         }
       ],
       "causal_domino_spine": {
-        "title": "Engines of Empire: Mercantilism, Naval Supremacy & Portsmouth Dockyard",
+        "title": "Engines of Empire: Mercantilism, Naval Supremacy & Royal Dockyards",
         "subtitle": "Key Turning Points & Causal Dominoes (5-Stage Framework)",
         "stages": [
           {
@@ -1404,7 +1404,7 @@
           "lines": 3
         }
       },
-      "enquiry_question": "How did naval power and Portsmouth Dockyard sustain the British Empire?",
+      "enquiry_question": "How did naval power and industrial dockyards sustain the British Empire?",
       "workbook_stages": [
         {
           "step": 1,
@@ -1778,8 +1778,8 @@
       "hero_image": "/images/upgraded/ks3-empire-gw/sbe_l1_banner_british_fleet_portsmouth.jpg",
       "banner_position": "centre 45%",
       "card_image": "/images/ks3_sbe/sbe_l1_card_hms_victory_portsmouth.jpg",
-      "enquiry": "How did naval power and Portsmouth Dockyard sustain the British Empire?",
-      "enquiryQuestion": "How did naval power and Portsmouth Dockyard sustain the British Empire?",
+      "enquiry": "How did naval power and industrial dockyards sustain the British Empire?",
+      "enquiryQuestion": "How did naval power and industrial dockyards sustain the British Empire?",
       "banner_caption": "A View of Part of the British Fleet at Portsmouth (Royal Collection): Guarded by wooden battleships and later steam ironclads, Portsmouth Royal Dockyard served as the industrial nerve centre of Britain’s maritime empire.",
       "prologue_audio": "/audio/lessons/second_british_empire/lesson_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"

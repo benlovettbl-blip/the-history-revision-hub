@@ -2,12 +2,12 @@
   "unitId": "the_shoah",
   "clips": {
     "r6": {
-      "hash": "7664b50dac835022ebb4c8aa",
-      "bytes": 451820,
+      "hash": "8b2b2e3726a65948cbe1336d",
+      "bytes": 520269,
       "voiceKey": "male_historian",
       "badge": "Studio Male Historian · Shoah Archive",
       "words": 252,
-      "updatedAt": "2026-11-23T18:40:44.865Z"
+      "updatedAt": "2026-12-28T21:42:43.626Z"
     },
     "r1": {
       "hash": "fc0c5c70967b4993aeb809f1",

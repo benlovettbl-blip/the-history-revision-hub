@@ -690,7 +690,7 @@ const SOW_KS123 = {
     "enquiries": [
       {
         "num": 1,
-        "title": "Engines of Empire: Mercantilism, Naval Supremacy & Portsmouth Dockyard",
+        "title": "Engines of Empire: Mercantilism, Naval Supremacy & Royal Dockyards",
         "enquiryQuestion": "How did mercantilism, Portsmouth Royal Dockyard, and ironclad warships sustain Britain’s global maritime empire?",
         "disciplinaryFocus": "Causation & Strategic Infrastructure",
         "sources": "Walter Crane (Imperial Federation Map, 1886); HMS Warrior at Portsmouth (1860); Navigation Act (1660); Collingwood Trafalgar Dispatch (1805); 1889 Naval Defence Act",
