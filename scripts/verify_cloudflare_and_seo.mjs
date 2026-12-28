@@ -4,6 +4,7 @@ import {
   SEO_UNIT_ROUTES,
   SCHOOLS_SEO_PAGE,
   INTERNATIONAL_SEO_PAGE,
+  LIBRARY_HUB_SEO,
   ESCAPE_ROOMS_GALLERY_SEO,
   ESCAPE_ROOMS_CATALOG,
   RESEARCH_LABS_HUB_SEO,
@@ -36,9 +37,15 @@ function walk(dir) {
       totalFiles++;
       const size = fs.statSync(fullPath).size;
       if (size > MAX_ASSET) {
-        overAsset.push(`${path.relative(process.cwd(), fullPath)} (${(size / 1048576).toFixed(2)} MiB)`);
+        overAsset.push(
+          `${path.relative(process.cwd(), fullPath)} (${(size / 1048576).toFixed(2)} MiB)`,
+        );
       }
-      if (fullPath.includes(path.join('dist', 'assets')) && fullPath.endsWith('.js') && size > MAX_JS) {
+      if (
+        fullPath.includes(path.join('dist', 'assets')) &&
+        fullPath.endsWith('.js') &&
+        size > MAX_JS
+      ) {
         overJs.push(`${entry.name} (${(size / 1024).toFixed(1)} KiB)`);
       }
     }
@@ -66,8 +73,19 @@ if (headerPatterns.length > 100) {
     `dist/_headers has ${headerPatterns.length} rules — exceeds Cloudflare 100-rule maximum [code 100324]!`,
   );
 }
+for (const requiredSecHdr of [
+  'X-Content-Type-Options: nosniff',
+  'Referrer-Policy: strict-origin-when-cross-origin',
+  'X-Frame-Options: SAMEORIGIN',
+  'Permissions-Policy:',
+]) {
+  if (!headersTxt.includes(requiredSecHdr)) {
+    seoErrors.push(`Missing global security header in dist/_headers: ${requiredSecHdr}`);
+  }
+}
+const routeCachePatterns = headerPatterns.filter((p) => p !== '/*');
 const hasHeaderRule = (slug) =>
-  headerPatterns.some((pattern) => {
+  routeCachePatterns.some((pattern) => {
     const escaped = pattern.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*');
     const re = new RegExp(`^${escaped}$`);
     return re.test(`/${slug}/`) || re.test(`/${slug}`);
@@ -113,7 +131,9 @@ for (const route of SEO_UNIT_ROUTES) {
   const expectedCanonical = `${SITE_ORIGIN}/${route.slug}/`;
 
   if (!html.includes(`rel="canonical" href="${expectedCanonical}"`)) {
-    seoErrors.push(`Canonical mismatch on dist/${route.slug}/index.html (expected ${expectedCanonical})`);
+    seoErrors.push(
+      `Canonical mismatch on dist/${route.slug}/index.html (expected ${expectedCanonical})`,
+    );
   }
   if (!sitemap.includes(`<loc>${expectedCanonical}</loc>`)) {
     seoErrors.push(`Missing from dist/sitemap.xml: ${expectedCanonical}`);
@@ -166,7 +186,9 @@ if (!fs.existsSync(researchHubHtmlPath)) {
 } else {
   const rHubHtml = fs.readFileSync(researchHubHtmlPath, 'utf8');
   if (!rHubHtml.includes(`rel="canonical" href="${researchHubCanonical}"`)) {
-    seoErrors.push(`Canonical mismatch on dist/${RESEARCH_LABS_HUB_SEO.slug}/index.html (expected ${researchHubCanonical})`);
+    seoErrors.push(
+      `Canonical mismatch on dist/${RESEARCH_LABS_HUB_SEO.slug}/index.html (expected ${researchHubCanonical})`,
+    );
   }
 }
 if (!sitemap.includes(`<loc>${researchHubCanonical}</loc>`)) {
@@ -179,11 +201,15 @@ for (const lab of RESEARCH_LABS_SEO_PAGES) {
   const labHtmlPath = path.join(distDir, RESEARCH_LABS_HUB_SEO.slug, lab.labSlug, 'index.html');
   const labCanonical = `${SITE_ORIGIN}/${RESEARCH_LABS_HUB_SEO.slug}/${lab.labSlug}/`;
   if (!fs.existsSync(labHtmlPath)) {
-    seoErrors.push(`Missing static SEO page: dist/${RESEARCH_LABS_HUB_SEO.slug}/${lab.labSlug}/index.html`);
+    seoErrors.push(
+      `Missing static SEO page: dist/${RESEARCH_LABS_HUB_SEO.slug}/${lab.labSlug}/index.html`,
+    );
   } else {
     const labHtml = fs.readFileSync(labHtmlPath, 'utf8');
     if (!labHtml.includes(`rel="canonical" href="${labCanonical}"`)) {
-      seoErrors.push(`Canonical mismatch on dist/${RESEARCH_LABS_HUB_SEO.slug}/${lab.labSlug}/index.html (expected ${labCanonical})`);
+      seoErrors.push(
+        `Canonical mismatch on dist/${RESEARCH_LABS_HUB_SEO.slug}/${lab.labSlug}/index.html (expected ${labCanonical})`,
+      );
     }
   }
   if (!sitemap.includes(`<loc>${labCanonical}</loc>`)) {
@@ -191,7 +217,9 @@ for (const lab of RESEARCH_LABS_SEO_PAGES) {
   }
 }
 if (sitemap.includes(`<loc>${SITE_ORIGIN}/${RESEARCH_LABS_HUB_SEO.slug}/escape-rooms/</loc>`)) {
-  seoErrors.push(`Duplicate Escape Rooms URL found in dist/sitemap.xml (/research-labs/escape-rooms/)`);
+  seoErrors.push(
+    `Duplicate Escape Rooms URL found in dist/sitemap.xml (/research-labs/escape-rooms/)`,
+  );
 }
 
 // Verify /escape-rooms/ gallery + individual mission SEO pages
@@ -202,7 +230,9 @@ if (!fs.existsSync(escapeGalleryHtmlPath)) {
 } else {
   const eGalleryHtml = fs.readFileSync(escapeGalleryHtmlPath, 'utf8');
   if (!eGalleryHtml.includes(`rel="canonical" href="${escapeGalleryCanonical}"`)) {
-    seoErrors.push(`Canonical mismatch on dist/${ESCAPE_ROOMS_GALLERY_SEO.slug}/index.html (expected ${escapeGalleryCanonical})`);
+    seoErrors.push(
+      `Canonical mismatch on dist/${ESCAPE_ROOMS_GALLERY_SEO.slug}/index.html (expected ${escapeGalleryCanonical})`,
+    );
   }
 }
 if (!sitemap.includes(`<loc>${escapeGalleryCanonical}</loc>`)) {
@@ -215,16 +245,40 @@ for (const item of ESCAPE_ROOMS_CATALOG) {
   const itemHtmlPath = path.join(distDir, ESCAPE_ROOMS_GALLERY_SEO.slug, item.slug, 'index.html');
   const itemCanonical = `${SITE_ORIGIN}/${ESCAPE_ROOMS_GALLERY_SEO.slug}/${item.slug}/`;
   if (!fs.existsSync(itemHtmlPath)) {
-    seoErrors.push(`Missing static SEO page: dist/${ESCAPE_ROOMS_GALLERY_SEO.slug}/${item.slug}/index.html`);
+    seoErrors.push(
+      `Missing static SEO page: dist/${ESCAPE_ROOMS_GALLERY_SEO.slug}/${item.slug}/index.html`,
+    );
   } else {
     const itemHtml = fs.readFileSync(itemHtmlPath, 'utf8');
     if (!itemHtml.includes(`rel="canonical" href="${itemCanonical}"`)) {
-      seoErrors.push(`Canonical mismatch on dist/${ESCAPE_ROOMS_GALLERY_SEO.slug}/${item.slug}/index.html (expected ${itemCanonical})`);
+      seoErrors.push(
+        `Canonical mismatch on dist/${ESCAPE_ROOMS_GALLERY_SEO.slug}/${item.slug}/index.html (expected ${itemCanonical})`,
+      );
     }
   }
   if (!sitemap.includes(`<loc>${itemCanonical}</loc>`)) {
     seoErrors.push(`Missing from dist/sitemap.xml: ${itemCanonical}`);
   }
+}
+
+// Verify /library/ static SEO hub
+const libraryHubHtmlPath = path.join(distDir, LIBRARY_HUB_SEO.slug, 'index.html');
+const libraryHubCanonical = `${SITE_ORIGIN}/${LIBRARY_HUB_SEO.slug}/`;
+if (!fs.existsSync(libraryHubHtmlPath)) {
+  seoErrors.push(`Missing static SEO page: dist/${LIBRARY_HUB_SEO.slug}/index.html`);
+} else {
+  const libHtml = fs.readFileSync(libraryHubHtmlPath, 'utf8');
+  if (!libHtml.includes(`rel="canonical" href="${libraryHubCanonical}"`)) {
+    seoErrors.push(
+      `Canonical mismatch on dist/${LIBRARY_HUB_SEO.slug}/index.html (expected ${libraryHubCanonical})`,
+    );
+  }
+}
+if (!sitemap.includes(`<loc>${libraryHubCanonical}</loc>`)) {
+  seoErrors.push(`Missing from dist/sitemap.xml: ${libraryHubCanonical}`);
+}
+if (!hasHeaderRule(LIBRARY_HUB_SEO.slug)) {
+  seoErrors.push(`Missing edge cache rule in _headers for /${LIBRARY_HUB_SEO.slug}*`);
 }
 
 if (overAsset.length || overJs.length || seoErrors.length) {
@@ -235,5 +289,5 @@ if (overAsset.length || overJs.length || seoErrors.length) {
 }
 
 console.log(
-  `✅ Cloudflare Edge (${totalFiles.toLocaleString()} / 20,000 files, ${headerPatterns.length} / 100 _headers rules, <25 MiB assets, <500 kB JS) & ${SEO_UNIT_ROUTES.length} courses + ${verifiedLessonRoutes} lesson SEO pages + /schools/ + /international/ + privacy/terms + ${RESEARCH_LABS_SEO_PAGES.length + 1} research-labs + ${ESCAPE_ROOMS_CATALOG.length + 1} escape-rooms + sitemap.xml verified!`,
+  `✅ Cloudflare Edge (${totalFiles.toLocaleString()} / 20,000 files, ${headerPatterns.length} / 100 _headers rules + security headers, <25 MiB assets, <500 kB JS) & ${SEO_UNIT_ROUTES.length} courses + ${verifiedLessonRoutes} lesson SEO pages + /library/ + privacy/terms + ${RESEARCH_LABS_SEO_PAGES.length + 1} research-labs + ${ESCAPE_ROOMS_CATALOG.length + 1} escape-rooms + mothballed /schools/ & /international/ firewall + sitemap.xml verified!`,
 );

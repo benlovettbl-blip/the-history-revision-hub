@@ -10359,16 +10359,16 @@ export default {
         {
           "id": "cie_germany_l8_mcq_3",
           "stage": 1,
-          "question": "What were cheap Nazi-promoted household radios called?",
+          "question": "Which Nazi body created by Goebbels controlled German art, music, and books?",
           "options": [
-            "People’s Receivers (Volksempfänger)",
-            "Reich Newsreels (Wochenschau)",
-            "Labour Newspapers (Arbeitsblätter)",
-            "Party Bulletins (Reichsblätter)"
+            "German Labour Front",
+            "Reich Chamber of Culture",
+            "Ministry of Interior Law",
+            "People’s Welfare League"
           ],
-          "correct": 0,
-          "answer": "People’s Receivers (Volksempfänger)",
-          "explanation": "Known as People’s Receivers, they piped Hitler’s speeches into homes and blocked foreign stations."
+          "correct": 1,
+          "answer": "Reich Chamber of Culture",
+          "explanation": "Goebbels’s Reich Chamber of Culture censored and regulated German art, music, cinema, and published books."
         },
         {
           "id": "cie_germany_l8_mcq_4",
@@ -15649,7 +15649,7 @@ export default {
             "stage": 1,
             "question": "What SS maternity homes rewarded racially selected births?",
             "answer": "SS Lebensborn maternity homes",
-            "explanation": "Couples had to leave female paid employment to qualify initially."
+            "explanation": "Himmler’s SS ran Lebensborn maternity homes to encourage racially vetted women, including unmarried mothers, to bear children for the Nazi state."
           },
           {
             "stage": 2,

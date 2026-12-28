@@ -12,7 +12,10 @@
     <link rel="canonical" href="https://historystep.co.uk/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="HistoryStep" />
-    <meta property="og:title" content="HistoryStep | Free UK History Revision (GCSE, KS3, KS2 &amp; IGCSE)" />
+    <meta
+      property="og:title"
+      content="HistoryStep | Free UK History Revision (GCSE, KS3, KS2 &amp; IGCSE)"
+    />
     <meta
       property="og:description"
       content="Free UK &amp; International History revision for KS1–KS3, GCSE (Edexcel, AQA, OCR) &amp; IGCSE: lessons, studio audio, primary sources &amp; interactive quizzes."
@@ -24,7 +27,7 @@
         "@type": "EducationalOrganization",
         "name": "HistoryStep",
         "url": "https://historystep.co.uk/",
-        "email": "mailto:contact@historystep.co.uk"
+        "email": "contact@historystep.co.uk"
       }
     </script>
     <meta http-equiv="cache-control" content="no-cache, must-revalidate" />
@@ -82,13 +85,20 @@
     </script>
     <script>
       window.__infographicsManifestPromise = fetch('/data/infographics_manifest.json')
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (m) { if (m) window.__INFOGRAPHICS_MANIFEST__ = m; return m; })
-        .catch(function () { return null; });
+        .then(function (r) {
+          return r.ok ? r.json() : null;
+        })
+        .then(function (m) {
+          if (m) window.__INFOGRAPHICS_MANIFEST__ = m;
+          return m;
+        })
+        .catch(function () {
+          return null;
+        });
     </script>
     <style>
       .hh-js-boot .seo-prerender-directory,
-      .hh-js-boot [class*="seo-"][class*="prerender"] {
+      .hh-js-boot [class*='seo-'][class*='prerender'] {
         display: none !important;
       }
       #page-curtain {
@@ -116,28 +126,6 @@
       }
       body.staff-mode-active .staff-only-footer-link {
         display: inline;
-      }
-      .desktop-schools-entry {
-        display: inline-flex;
-      }
-      .sidebar-educators-label.desktop-schools-entry {
-        display: block;
-      }
-      #nav-schools {
-        border: 1px solid rgba(251, 191, 36, 0.34);
-        background: rgba(251, 191, 36, 0.08);
-        border-radius: 10px;
-      }
-      #nav-schools:hover {
-        background: rgba(251, 191, 36, 0.16);
-        border-color: rgba(251, 191, 36, 0.62);
-      }
-      @media (max-width: 932.98px) {
-        .desktop-schools-entry,
-        #nav-schools,
-        #footer-schools-link-wrap {
-          display: none !important;
-        }
       }
       body:not(.hh-staff-verified) .hh-hw-trigger-btn,
       body:not(.hh-staff-verified) #btn-header-homework-studio,
@@ -255,7 +243,9 @@
           if (qUnit && /^[a-z0-9_]+$/i.test(qUnit)) {
             window.__initialUnitBootMap = window.__initialUnitBootMap || {};
             if (!window.__initialUnitBootMap[qUnit]) {
-              window.__initialUnitBootMap[qUnit] = fetch('/data/' + encodeURIComponent(qUnit) + '.json')
+              window.__initialUnitBootMap[qUnit] = fetch(
+                '/data/' + encodeURIComponent(qUnit) + '.json',
+              )
                 .then(function (r) {
                   return r.ok ? r.json() : null;
                 })
@@ -292,7 +282,14 @@
   </head>
   <body>
     <div id="page-curtain" class="page-transition-curtain" aria-hidden="true">
-      <img src="/icon-192.svg" alt="" width="48" height="48" class="curtain-logo" style="width: 48px; height: 48px; border-radius: 12px;" />
+      <img
+        src="/icon-192.svg"
+        alt=""
+        width="48"
+        height="48"
+        class="curtain-logo"
+        style="width: 48px; height: 48px; border-radius: 12px"
+      />
       <div class="curtain-text">Loading HistoryStep...</div>
     </div>
     <script>
@@ -338,7 +335,15 @@
             alt="HistoryStep"
             width="38"
             height="38"
-            style="width: 38px; height: 38px; border-radius: 9px; cursor: pointer; flex-shrink: 0; display: block; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);"
+            style="
+              width: 38px;
+              height: 38px;
+              border-radius: 9px;
+              cursor: pointer;
+              flex-shrink: 0;
+              display: block;
+              box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+            "
           />
           <div style="flex: 1; cursor: pointer">
             <h2>HistoryStep</h2>
@@ -428,7 +433,9 @@
 
             <div class="sidebar-unit-card" id="sidebar-unit-card">
               <div class="sidebar-unit-card-top">
-                <span class="sidebar-unit-keystage" id="sidebar-unit-keystage">Curriculum Unit</span>
+                <span class="sidebar-unit-keystage" id="sidebar-unit-keystage"
+                  >Curriculum Unit</span
+                >
                 <button
                   type="button"
                   id="sidebar-unit-save-btn"
@@ -449,7 +456,9 @@
             <div class="nav-item" id="nav-lessons" style="display: none" aria-expanded="false">
               <i class="fa-solid fa-book-open"></i>
               <span id="nav-lessons-label">Lessons</span>
-              <span class="unit-lesson-count-pill" id="nav-lessons-count-pill" aria-hidden="true">--</span>
+              <span class="unit-lesson-count-pill" id="nav-lessons-count-pill" aria-hidden="true"
+                >--</span
+              >
               <i
                 class="fa-solid fa-chevron-down"
                 id="nav-lessons-chevron"
@@ -462,12 +471,30 @@
                 "
               ></i>
             </div>
-            <div id="sidebar-lessons-tree" class="sidebar-lessons-tree" tabindex="0" aria-label="Unit lessons list" style="display: none"></div>
-            <div class="nav-item" id="nav-unit-rapid-maps" role="button" tabindex="0" style="display: none">
+            <div
+              id="sidebar-lessons-tree"
+              class="sidebar-lessons-tree"
+              tabindex="0"
+              aria-label="Unit lessons list"
+              style="display: none"
+            ></div>
+            <div
+              class="nav-item"
+              id="nav-unit-rapid-maps"
+              role="button"
+              tabindex="0"
+              style="display: none"
+            >
               <i class="fa-solid fa-bolt" style="color: #34d399"></i>
               <span>1-Min Recaps</span>
             </div>
-            <div class="nav-item" id="sidebar-gcse-revise-cta" role="button" tabindex="0" style="display: none">
+            <div
+              class="nav-item"
+              id="sidebar-gcse-revise-cta"
+              role="button"
+              tabindex="0"
+              style="display: none"
+            >
               <i class="fa-solid fa-stopwatch" style="color: #60a5fa"></i>
               <span>10-Min Revision</span>
             </div>
@@ -480,8 +507,20 @@
               <span>Exam Practice</span>
             </div>
 
-            <div class="sidebar-unit-group-label" id="sidebar-unit-group-revise" style="display: none">Exam Practice</div>
-            <div class="sidebar-unit-group-label" id="sidebar-unit-group-explore" style="display: none">Explore More</div>
+            <div
+              class="sidebar-unit-group-label"
+              id="sidebar-unit-group-revise"
+              style="display: none"
+            >
+              Exam Practice
+            </div>
+            <div
+              class="sidebar-unit-group-label"
+              id="sidebar-unit-group-explore"
+              style="display: none"
+            >
+              Explore More
+            </div>
 
             <details id="sidebar-unit-explore-details" class="sidebar-explore-details">
               <summary class="sidebar-explore-summary" id="sidebar-unit-explore-summary">
@@ -515,7 +554,14 @@
                 </div>
                 <div class="nav-item" id="nav-unit-museum" style="display: none">
                   <i class="fa-solid fa-landmark" style="color: #fbbf24"></i>
-                  <span>Museum Archive <span class="hh-museum-live-count" id="nav-unit-museum-count" data-museum-format="parens"></span></span>
+                  <span
+                    >Museum Archive
+                    <span
+                      class="hh-museum-live-count"
+                      id="nav-unit-museum-count"
+                      data-museum-format="parens"
+                    ></span
+                  ></span>
                 </div>
                 <div class="nav-item" id="nav-unit-step-into" style="display: none">
                   <i class="fa-solid fa-compass" style="color: #fbbf24"></i>
@@ -590,7 +636,10 @@
                   <span>Cover Studio</span>
                 </div>
                 <!-- Verified-Staff-Only Tools Mount (injected dynamically only after passkey verification) -->
-                <div id="sidebar-verified-staff-tools" style="display: flex; flex-direction: column; gap: 2px"></div>
+                <div
+                  id="sidebar-verified-staff-tools"
+                  style="display: flex; flex-direction: column; gap: 2px"
+                ></div>
               </div>
             </details>
           </div>
@@ -612,10 +661,23 @@
             class="nav-item"
             id="nav-sidebar-install-app"
             onclick="window.hhTriggerAppInstall && window.hhTriggerAppInstall()"
-            style="display: none; width: 100%; text-align: left; background: rgba(14, 165, 233, 0.12); border: 1px solid rgba(56, 189, 248, 0.28); padding: 7px 12px; font-size: 0.78rem; border-radius: 8px; cursor: pointer;"
+            style="
+              display: none;
+              width: 100%;
+              text-align: left;
+              background: rgba(14, 165, 233, 0.12);
+              border: 1px solid rgba(56, 189, 248, 0.28);
+              padding: 7px 12px;
+              font-size: 0.78rem;
+              border-radius: 8px;
+              cursor: pointer;
+            "
             title="Install HistoryStep for 1-tap offline launch"
           >
-            <i class="fa-solid fa-mobile-screen-button" style="font-size: 0.86rem; color: #38bdf8"></i>
+            <i
+              class="fa-solid fa-mobile-screen-button"
+              style="font-size: 0.86rem; color: #38bdf8"
+            ></i>
             <span id="nav-sidebar-install-label">Install App</span>
           </button>
           <!-- Staff Mode toggle retired: Teacher Guidance & staff resources are open by default on desktop (>= 933px) -->
@@ -638,7 +700,13 @@
               <i class="fa-solid fa-bars"></i>
             </button>
             <div class="header-mobile-brand" id="header-mobile-brand">
-              <img src="/icon-192.svg" alt="" width="24" height="24" style="width: 24px; height: 24px; border-radius: 6px; flex-shrink: 0" />
+              <img
+                src="/icon-192.svg"
+                alt=""
+                width="24"
+                height="24"
+                style="width: 24px; height: 24px; border-radius: 6px; flex-shrink: 0"
+              />
               <span>HistoryStep</span>
             </div>
             <div
@@ -662,8 +730,14 @@
               "
               title="Active School Portal"
             >
-              <i class="fa-solid fa-school" style="color: #2563eb; font-size: 0.74rem; flex-shrink: 0;"></i>
-              <span id="hh-top-school-brand-text" style="overflow: hidden; text-overflow: ellipsis;"></span>
+              <i
+                class="fa-solid fa-school"
+                style="color: #2563eb; font-size: 0.74rem; flex-shrink: 0"
+              ></i>
+              <span
+                id="hh-top-school-brand-text"
+                style="overflow: hidden; text-overflow: ellipsis"
+              ></span>
             </div>
             <button class="back-btn" id="header-back-btn" style="display: none">
               <i class="fa-solid fa-arrow-left"></i> <span>Dashboard</span>
@@ -701,9 +775,19 @@
               >
                 <i class="fa-solid fa-sliders hh-da-desktop-icon"></i>
                 <span class="hh-da-mobile-lbl" aria-hidden="true">Aa</span>
-                <span class="btn-text hh-da-desktop-lbl" id="display-access-label">Display &amp; Access</span>
-                <span class="hh-da-active-dot" id="hh-da-active-dot" style="display: none" aria-hidden="true"></span>
-                <i class="fa-solid fa-chevron-down hh-da-caret" style="font-size: 0.62rem; opacity: 0.65"></i>
+                <span class="btn-text hh-da-desktop-lbl" id="display-access-label"
+                  >Display &amp; Access</span
+                >
+                <span
+                  class="hh-da-active-dot"
+                  id="hh-da-active-dot"
+                  style="display: none"
+                  aria-hidden="true"
+                ></span>
+                <i
+                  class="fa-solid fa-chevron-down hh-da-caret"
+                  style="font-size: 0.62rem; opacity: 0.65"
+                ></i>
               </button>
 
               <div
@@ -757,24 +841,72 @@
                     <span id="overlay-toggle-label" class="hh-da-sub-val">Off</span>
                   </div>
                   <div class="hh-da-overlay-grid">
-                    <button type="button" class="overlay-option-btn selected" data-overlay="none" title="Standard (Off)">
-                      <span class="overlay-swatch swatch-none" style="display:flex;align-items:center;justify-content:center;font-size:0.7rem;background:#e2e8f0;border-radius:4px;">✕</span>
+                    <button
+                      type="button"
+                      class="overlay-option-btn selected"
+                      data-overlay="none"
+                      title="Standard (Off)"
+                    >
+                      <span
+                        class="overlay-swatch swatch-none"
+                        style="
+                          display: flex;
+                          align-items: center;
+                          justify-content: center;
+                          font-size: 0.7rem;
+                          background: #e2e8f0;
+                          border-radius: 4px;
+                        "
+                        >✕</span
+                      >
                       <span>Off</span>
                     </button>
-                    <button type="button" class="overlay-option-btn" data-overlay="blue" title="Soft Blue Tint">
-                      <span class="overlay-swatch" style="background:#38bdf8;border:1px solid #0284c7;border-radius:4px;"></span>
+                    <button
+                      type="button"
+                      class="overlay-option-btn"
+                      data-overlay="blue"
+                      title="Soft Blue Tint"
+                    >
+                      <span
+                        class="overlay-swatch"
+                        style="background: #38bdf8; border: 1px solid #0284c7; border-radius: 4px"
+                      ></span>
                       <span>Blue</span>
                     </button>
-                    <button type="button" class="overlay-option-btn" data-overlay="yellow" title="Soft Yellow Tint">
-                      <span class="overlay-swatch" style="background:#facc15;border:1px solid #ca8a04;border-radius:4px;"></span>
+                    <button
+                      type="button"
+                      class="overlay-option-btn"
+                      data-overlay="yellow"
+                      title="Soft Yellow Tint"
+                    >
+                      <span
+                        class="overlay-swatch"
+                        style="background: #facc15; border: 1px solid #ca8a04; border-radius: 4px"
+                      ></span>
                       <span>Yellow</span>
                     </button>
-                    <button type="button" class="overlay-option-btn" data-overlay="green" title="Soft Mint Tint">
-                      <span class="overlay-swatch" style="background:#4ade80;border:1px solid #16a34a;border-radius:4px;"></span>
+                    <button
+                      type="button"
+                      class="overlay-option-btn"
+                      data-overlay="green"
+                      title="Soft Mint Tint"
+                    >
+                      <span
+                        class="overlay-swatch"
+                        style="background: #4ade80; border: 1px solid #16a34a; border-radius: 4px"
+                      ></span>
                       <span>Mint</span>
                     </button>
-                    <button type="button" class="overlay-option-btn" data-overlay="rose" title="Soft Peach / Rose Tint">
-                      <span class="overlay-swatch" style="background:#fb7185;border:1px solid #e11d48;border-radius:4px;"></span>
+                    <button
+                      type="button"
+                      class="overlay-option-btn"
+                      data-overlay="rose"
+                      title="Soft Peach / Rose Tint"
+                    >
+                      <span
+                        class="overlay-swatch"
+                        style="background: #fb7185; border: 1px solid #e11d48; border-radius: 4px"
+                      ></span>
                       <span>Peach</span>
                     </button>
                   </div>
@@ -786,13 +918,23 @@
                     <span id="theme-toggle-label" class="hh-da-sub-val">Default</span>
                   </div>
                   <div style="display: flex; gap: 10px; align-items: center; padding-top: 2px">
-                    <button type="button" class="theme-btn" data-theme="primary" title="HistoryStep (Default)">
+                    <button
+                      type="button"
+                      class="theme-btn"
+                      data-theme="primary"
+                      title="HistoryStep (Default)"
+                    >
                       <span class="color-dot primary"></span>
                     </button>
                     <button type="button" class="theme-btn" data-theme="desert" title="Sand">
                       <span class="color-dot desert"></span>
                     </button>
-                    <button type="button" class="theme-btn" data-theme="space" title="Deep Space (Dark)">
+                    <button
+                      type="button"
+                      class="theme-btn"
+                      data-theme="space"
+                      title="Deep Space (Dark)"
+                    >
                       <span class="color-dot space"></span>
                     </button>
                     <button type="button" class="theme-btn" data-theme="coral" title="Coral">
@@ -851,7 +993,7 @@
               onclick="window.copyStaffClassLink && window.copyStaffClassLink(this)"
               title="Share or copy direct link to this page"
               aria-label="Share or copy direct link to this page"
-              style="display: inline-flex; border-color: rgba(16, 185, 129, 0.45); color: #047857;"
+              style="display: inline-flex; border-color: rgba(16, 185, 129, 0.45); color: #047857"
             >
               <i class="fa-solid fa-share-nodes"></i>
               <span class="btn-text" id="copy-class-link-label">Share</span>
@@ -865,7 +1007,14 @@
               onclick="window.openHomeworkStudio && window.openHomeworkStudio()"
               title="Open Homework Studio &amp; Teacher Diary (pre-loads current lesson)"
               aria-label="Open Homework Studio"
-              style="display: none; white-space: nowrap; border-color: rgba(37, 99, 235, 0.45); color: #1d4ed8; background: rgba(239, 246, 255, 0.85); font-weight: 700;"
+              style="
+                display: none;
+                white-space: nowrap;
+                border-color: rgba(37, 99, 235, 0.45);
+                color: #1d4ed8;
+                background: rgba(239, 246, 255, 0.85);
+                font-weight: 700;
+              "
             >
               <i class="fa-solid fa-clipboard-list"></i>
               <span class="btn-text">Homework Studio</span>
@@ -879,10 +1028,19 @@
               onclick="window.toggleVerifiedStaffLogin && window.toggleVerifiedStaffLogin()"
               title="Staff Login — Unlock Homework Studio &amp; Teacher Diary"
               aria-label="Staff Login"
-              style="display: none; border-color: transparent; background: transparent; color: #94a3b8; opacity: 0.65; padding: 6px 8px;"
+              style="
+                display: none;
+                border-color: transparent;
+                background: transparent;
+                color: #94a3b8;
+                opacity: 0.65;
+                padding: 6px 8px;
+              "
             >
               <i class="fa-solid fa-lock" id="btn-header-staff-auth-icon"></i>
-              <span class="btn-text" id="btn-header-staff-auth-label" style="display: none">Staff</span>
+              <span class="btn-text" id="btn-header-staff-auth-label" style="display: none"
+                >Staff</span
+              >
             </button>
 
             <!-- 1-Click Teacher Mode Toggle (Zero password; remembered on this device; hidden on mobile & locked pupil links) -->
@@ -895,7 +1053,11 @@
               title="Switch to Teacher Mode — unlock Classroom Presenter, Teacher Guides, Desk Copies, Mark Schemes &amp; Class QR links (no login needed)"
               aria-label="Toggle Teacher Mode"
             >
-              <i class="fa-solid fa-chalkboard-user" id="btn-header-staff-toggle-icon" aria-hidden="true"></i>
+              <i
+                class="fa-solid fa-chalkboard-user"
+                id="btn-header-staff-toggle-icon"
+                aria-hidden="true"
+              ></i>
               <span class="btn-text" id="btn-header-staff-toggle-label">Teacher Mode</span>
             </button>
 
@@ -921,23 +1083,86 @@
         </div>
 
         <!-- Global Independent Publisher, Legal & Non-Endorsement Notice -->
-        <footer class="app-global-footer no-print" id="app-global-footer" style="padding: 32px 20px 64px; text-align: center; font-size: 0.75rem; color: var(--text-muted, #64748b); line-height: 1.6; border-top: 1px solid var(--border-glass, rgba(226, 232, 240, 0.2)); margin-top: 48px;">
-          <div style="max-width: 850px; margin: 0 auto; display: flex; flex-direction: column; gap: 8px;">
-            <div style="font-weight: 600; color: var(--text-main, #334155); letter-spacing: 0.3px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 10px;">
+        <footer
+          class="app-global-footer no-print"
+          id="app-global-footer"
+          style="
+            padding: 32px 20px 64px;
+            text-align: center;
+            font-size: 0.75rem;
+            color: var(--text-muted, #64748b);
+            line-height: 1.6;
+            border-top: 1px solid var(--border-glass, rgba(226, 232, 240, 0.2));
+            margin-top: 48px;
+          "
+        >
+          <div
+            style="
+              max-width: 850px;
+              margin: 0 auto;
+              display: flex;
+              flex-direction: column;
+              gap: 8px;
+            "
+          >
+            <div
+              style="
+                font-weight: 600;
+                color: var(--text-main, #334155);
+                letter-spacing: 0.3px;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 6px 10px;
+              "
+            >
               <span>HistoryStep &bull; Independent History Study Portal</span>
               <span aria-hidden="true">&bull;</span>
-              <a href="/about" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">About &amp; Standards</a>
+              <a
+                href="/about"
+                style="color: inherit; text-decoration: underline; text-underline-offset: 2px"
+                >About &amp; Standards</a
+              >
               <span aria-hidden="true">&bull;</span>
-              <a href="/privacy" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Privacy &amp; Cookies</a>
+              <a
+                href="/privacy"
+                style="color: inherit; text-decoration: underline; text-underline-offset: 2px"
+                >Privacy &amp; Cookies</a
+              >
               <span aria-hidden="true">&bull;</span>
-              <a href="/terms" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Terms of Use</a>
+              <a
+                href="/terms"
+                style="color: inherit; text-decoration: underline; text-underline-offset: 2px"
+                >Terms of Use</a
+              >
               <span aria-hidden="true">&bull;</span>
-              <a href="/copyright" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Copyright &amp; Sources</a>
+              <a
+                href="/copyright"
+                style="color: inherit; text-decoration: underline; text-underline-offset: 2px"
+                >Copyright &amp; Sources</a
+              >
               <span aria-hidden="true">&bull;</span>
-              <a href="mailto:contact@historystep.co.uk" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">contact@historystep.co.uk</a>
+              <a
+                href="mailto:contact@historystep.co.uk"
+                style="color: inherit; text-decoration: underline; text-underline-offset: 2px"
+                >contact@historystep.co.uk</a
+              >
             </div>
-            <div style="font-size: 0.72rem; opacity: 0.85;">
-              Built for UK schools &amp; ages 5&ndash;16 (UK Children&rsquo;s Code privacy by design) &bull; Zero student accounts, ad cookies, camera, mic, or AI pupil uploads &bull; Typed work, optional Word exports &amp; progress stay on your device (<button type="button" id="footer-manage-storage-btn" class="hh-footer-storage-btn">Manage Device Storage &amp; Save Code</button>). Pearson Edexcel, AQA, OCR (Oxford Cambridge and RSA), and Cambridge International Education (Cambridge IGCSE&trade;) are registered trademarks of their respective awarding organisations. HistoryStep is an independent educational resource and is not affiliated with, endorsed by, or approved by Pearson Education Limited, AQA, OCR, or Cambridge International Education.
+            <div style="font-size: 0.72rem; opacity: 0.85">
+              Built for UK schools &amp; ages 5&ndash;16 (UK Children&rsquo;s Code privacy by
+              design) &bull; Zero student accounts, ad cookies, camera, mic, or AI pupil uploads
+              &bull; Typed work, optional Word exports &amp; progress stay on your device (<button
+                type="button"
+                id="footer-manage-storage-btn"
+                class="hh-footer-storage-btn"
+              >
+                Manage Device Storage &amp; Save Code</button
+              >). Pearson Edexcel, AQA, OCR (Oxford Cambridge and RSA), and Cambridge International
+              Education (Cambridge IGCSE&trade;) are registered trademarks of their respective
+              awarding organisations. HistoryStep is an independent educational resource and is not
+              affiliated with, endorsed by, or approved by Pearson Education Limited, AQA, OCR, or
+              Cambridge International Education.
             </div>
           </div>
         </footer>
@@ -1019,14 +1244,6 @@
         },
         true,
       );
-
-      // Page curtain failsafe timeout: Ensure curtain never stays stuck
-      setTimeout(function () {
-        var curtain = document.getElementById('page-curtain');
-        if (curtain && !curtain.classList.contains('hidden')) {
-          curtain.classList.add('hidden');
-        }
-      }, 3500);
     </script>
 
     <script defer fetchpriority="low" src="/knowledge_bank.js"></script>

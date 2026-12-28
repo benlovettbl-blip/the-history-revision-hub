@@ -1,4 +1,10 @@
-# Edge Cache Rules (Cloudflare Pages & Netlify Compatible)
+# Edge Security & Cache Rules (Cloudflare Pages Compatible)
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
 
 /
   Cache-Control: no-cache, must-revalidate, max-age=0
@@ -25,6 +31,15 @@
   Cache-Control: no-cache, must-revalidate, max-age=0
 
 /escape-rooms*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/library*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/home-ed*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/step-into*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
 /edexcel-medicine*

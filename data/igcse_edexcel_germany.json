@@ -10475,16 +10475,16 @@
         {
           "id": "igcse_edexcel_germany_l8_mcq_3",
           "stage": 1,
-          "question": "What were cheap Nazi-promoted household radios called?",
+          "question": "Which Nazi body created by Goebbels controlled German art, music, and books?",
           "options": [
-            "People’s Receivers (Volksempfänger)",
-            "Reich Newsreels (Wochenschau)",
-            "Labour Newspapers (Arbeitsblätter)",
-            "Party Bulletins (Reichsblätter)"
+            "People’s Welfare League",
+            "Ministry of Interior Law",
+            "Reich Chamber of Culture",
+            "German Labour Front"
           ],
-          "correct": 0,
-          "answer": "People’s Receivers (Volksempfänger)",
-          "explanation": "Known as People’s Receivers, they piped Hitler’s speeches into homes and blocked foreign stations."
+          "correct": 2,
+          "answer": "Reich Chamber of Culture",
+          "explanation": "Goebbels’s Reich Chamber of Culture censored and regulated German art, music, cinema, and published books."
         },
         {
           "id": "igcse_edexcel_germany_l8_mcq_4",

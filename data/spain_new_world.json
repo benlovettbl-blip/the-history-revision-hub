@@ -7607,17 +7607,17 @@
         },
         {
           "stage": 3,
-          "question": "Which historical error do students often make about Cortés?",
+          "question": "When did Tlaxcalan leaders form their alliance with Cortés against the Aztecs?",
           "options": [
-            "Confusing Cortés with Pizarro and linking him to Peru’s Incas",
-            "Believing Cortés built a vital alliance with Tlaxcalan warriors",
-            "Stating Cortés founded Veracruz to break free of Velázquez’s orders",
-            "Noting Cortés marched inland from the Gulf coast toward Tenochtitlan"
+            "September 1518",
+            "September 1519",
+            "December 1520",
+            "February 1522"
           ],
-          "answer": "Confusing Cortés with Pizarro and linking him to Peru’s Incas",
-          "explanation": "Remember: Cortés = Aztecs = Mexico; Pizarro = Incas = Peru.",
-          "q": "Which historical error do students often make about Cortés?",
-          "a": "Confusing Cortés with Pizarro and linking him to Peru’s Incas"
+          "answer": "September 1519",
+          "explanation": "With Malintzin translating, Tlaxcala allied with Cortés in September 1519 to destroy its Aztec rivals.",
+          "q": "When did Tlaxcalan leaders form their alliance with Cortés against the Aztecs?",
+          "a": "September 1519"
         },
         {
           "stage": 4,

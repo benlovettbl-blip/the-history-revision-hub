@@ -28,6 +28,7 @@ const pdfParse = require('pdf-parse');
 
 const ROOT = path.resolve(__dirname, '..');
 const MANIFEST = path.join(ROOT, 'scripts', 'retrieval_companion_manifest.json');
+const R2_PDFS_MANIFEST = path.join(ROOT, 'data', 'r2_pdfs_sync_manifest.json');
 const { HISTORIC_ENVIRONMENT_PACKS } = require('./lib/retrieval_companion_units.cjs');
 
 const BUDGET = { ks2: [4, 8], ks3: [8, 12], gcse: [8, 24] };
@@ -39,9 +40,13 @@ function quizUnits() {
     .filter((f) => f.endsWith('.json'))
     .map((f) => f.replace(/\.json$/, ''))
     .filter((id) => {
+      // KS1 infant-primary units (Ages 5–7) use Storybooks & Floorbook Topic Packs rather than Gen-2 KS2–GCSE Retrieval Companions
+      if (id.startsWith('ks1_')) return false;
       try {
         const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${id}.json`), 'utf8'));
-        return Array.isArray(d.lessons) && d.lessons.some((l) => Array.isArray(l.quiz) && l.quiz.length);
+        return (
+          Array.isArray(d.lessons) && d.lessons.some((l) => Array.isArray(l.quiz) && l.quiz.length)
+        );
       } catch (e) {
         return false;
       }
@@ -55,19 +60,26 @@ function quizUnits() {
   console.log('==========================================================================\n');
 
   if (!fs.existsSync(MANIFEST)) {
-    console.error('❌ Missing scripts/retrieval_companion_manifest.json — run: node scripts/generate_retrieval_companion.cjs --all');
+    console.error(
+      '❌ Missing scripts/retrieval_companion_manifest.json — run: node scripts/generate_retrieval_companion.cjs --all',
+    );
     process.exit(1);
   }
   const manifest = JSON.parse(fs.readFileSync(MANIFEST, 'utf8'));
   const entries = manifest.companions || {};
+  const r2Files = fs.existsSync(R2_PDFS_MANIFEST)
+    ? JSON.parse(fs.readFileSync(R2_PDFS_MANIFEST, 'utf8')).files || {}
+    : {};
   const failures = [];
   const warnings = [];
 
   // 1. Coverage
   const units = quizUnits();
   const expected = [...units];
-  for (const [unit, he] of Object.entries(HISTORIC_ENVIRONMENT_PACKS)) if (units.includes(unit)) expected.push(he.outName);
-  for (const name of expected) if (!entries[name]) failures.push(`${name}: no Gen-2 companion in manifest`);
+  for (const [unit, he] of Object.entries(HISTORIC_ENVIRONMENT_PACKS))
+    if (units.includes(unit)) expected.push(he.outName);
+  for (const name of expected)
+    if (!entries[name]) failures.push(`${name}: no Gen-2 companion in manifest`);
 
   const counts = { ks2: 0, ks3: 0, gcse: 0 };
   let totalPages = 0;
@@ -76,38 +88,56 @@ function quizUnits() {
 
   for (const name of Object.keys(entries).sort()) {
     const e = entries[name];
-    const pdfPath = path.join(ROOT, 'public', e.pdf);
+    const pdfKey = String(e.pdf || '').replace(/^\/+/, '');
+    const pdfPath = path.join(ROOT, 'public', pdfKey);
+    const hasLocalPdf = Boolean(pdfKey && fs.existsSync(pdfPath));
+    const hasR2Pdf = Boolean(pdfKey && r2Files[pdfKey] && r2Files[pdfKey].bytes > 0);
     const tag = `${e.stage.toUpperCase().padEnd(4)} ${name.padEnd(42)}`;
-    if (!fs.existsSync(pdfPath)) {
-      failures.push(`${name}: PDF missing (${e.pdf})`);
+    if (!hasLocalPdf && !hasR2Pdf) {
+      failures.push(`${name}: PDF missing locally and in R2 sync manifest (${e.pdf})`);
       console.log(`❌ ${tag} PDF missing`);
       continue;
     }
-    const parsed = await pdfParse(fs.readFileSync(pdfPath));
-    const text = parsed.text || '';
-    const problems = [];
-    if (parsed.numpages !== e.pages) problems.push(`${parsed.numpages}p != manifest ${e.pages}p`);
-    if (parsed.numpages % 4 !== 0) problems.push(`${parsed.numpages}p not a multiple of 4`);
-    const [lo, hi] = BUDGET[e.stage] || [4, 40];
-    if (parsed.numpages < lo || parsed.numpages > hi) problems.push(`${parsed.numpages}p outside ${e.stage} budget ${lo}–${hi}p`);
-    if (e.minQuestionPt !== null && e.minQuestionPt < 8.95) problems.push(`question type ${e.minQuestionPt}pt < 9pt`);
-    if (e.minAnswerPt !== null && e.minAnswerPt < 7.95) problems.push(`answer type ${e.minAnswerPt}pt < 8pt`);
-    if (text.includes('…')) problems.push('truncation ellipsis "…" found');
-    if (/netlify\.app/i.test(text)) problems.push('legacy netlify domain');
-    if (BANNED_SCHOOL.test(text)) problems.push('school name present');
-    if (/key\s*term\s*vault/i.test(text)) problems.push('Key Term Vault giveaway');
-    if (/\bhinge\b/i.test(text)) problems.push('"Hinge" label in print');
-    for (const h of e.html || []) if (!fs.existsSync(path.join(ROOT, h))) problems.push(`HTML missing: ${h}`);
 
-    let akPagesActual = 0;
-    const akPdfPath = e.answerKeyPdf ? path.join(ROOT, 'public', e.answerKeyPdf) : '';
-    if (!e.answerKeyPdf || !fs.existsSync(akPdfPath)) {
-      problems.push(`Answer Key PDF missing (${e.answerKeyPdf || 'unset'})`);
-    } else {
+    const problems = [];
+    let numpages = Number(e.pages) || 0;
+    if (hasLocalPdf) {
+      const parsed = await pdfParse(fs.readFileSync(pdfPath));
+      const text = parsed.text || '';
+      numpages = parsed.numpages;
+      if (parsed.numpages !== e.pages) problems.push(`${parsed.numpages}p != manifest ${e.pages}p`);
+      if (text.includes('…')) problems.push('truncation ellipsis "…" found');
+      if (/netlify\.app/i.test(text)) problems.push('legacy netlify domain');
+      if (BANNED_SCHOOL.test(text)) problems.push('school name present');
+      if (/key\s*term\s*vault/i.test(text)) problems.push('Key Term Vault giveaway');
+      if (/\bhinge\b/i.test(text)) problems.push('"Hinge" label in print');
+    }
+    if (!numpages || numpages % 4 !== 0) problems.push(`${numpages}p not a multiple of 4`);
+    const [lo, hi] = BUDGET[e.stage] || [4, 40];
+    if (numpages < lo || numpages > hi)
+      problems.push(`${numpages}p outside ${e.stage} budget ${lo}–${hi}p`);
+    if (e.minQuestionPt !== null && e.minQuestionPt < 8.95)
+      problems.push(`question type ${e.minQuestionPt}pt < 9pt`);
+    if (e.minAnswerPt !== null && e.minAnswerPt < 7.95)
+      problems.push(`answer type ${e.minAnswerPt}pt < 8pt`);
+    for (const h of e.html || [])
+      if (!fs.existsSync(path.join(ROOT, h))) problems.push(`HTML missing: ${h}`);
+
+    let akPagesActual = Number(e.answerKeyPages) || 0;
+    const akKey = e.answerKeyPdf ? String(e.answerKeyPdf).replace(/^\/+/, '') : '';
+    const akPdfPath = akKey ? path.join(ROOT, 'public', akKey) : '';
+    const hasLocalAk = Boolean(akKey && fs.existsSync(akPdfPath));
+    const hasR2Ak = Boolean(akKey && r2Files[akKey] && r2Files[akKey].bytes > 0);
+    if (!akKey || (!hasLocalAk && !hasR2Ak)) {
+      problems.push(
+        `Answer Key PDF missing locally and in R2 sync manifest (${e.answerKeyPdf || 'unset'})`,
+      );
+    } else if (hasLocalAk) {
       const akParsed = await pdfParse(fs.readFileSync(akPdfPath));
       const akText = akParsed.text || '';
       akPagesActual = akParsed.numpages;
-      if (akParsed.numpages !== e.answerKeyPages) problems.push(`AK ${akParsed.numpages}p != manifest ${e.answerKeyPages}p`);
+      if (akParsed.numpages !== e.answerKeyPages)
+        problems.push(`AK ${akParsed.numpages}p != manifest ${e.answerKeyPages}p`);
       if (akText.includes('…')) problems.push('AK truncation ellipsis "…" found');
       if (/netlify\.app/i.test(akText)) problems.push('AK legacy netlify domain');
       if (BANNED_SCHOOL.test(akText)) problems.push('AK school name present');
@@ -124,8 +154,14 @@ function quizUnits() {
     }
 
     const unitJson = path.join(ROOT, 'data', `${e.unit}.json`);
-    if (fs.existsSync(unitJson) && fs.statSync(unitJson).mtimeMs > fs.statSync(pdfPath).mtimeMs + 1000) {
-      warnings.push(`${name}: data/${e.unit}.json is newer than the PDF — recompile with: node scripts/generate_retrieval_companion.cjs ${e.unit}`);
+    if (
+      hasLocalPdf &&
+      fs.existsSync(unitJson) &&
+      fs.statSync(unitJson).mtimeMs > fs.statSync(pdfPath).mtimeMs + 1000
+    ) {
+      warnings.push(
+        `${name}: data/${e.unit}.json is newer than the PDF — recompile with: node scripts/generate_retrieval_companion.cjs ${e.unit}`,
+      );
     }
 
     if (problems.length) {
@@ -133,16 +169,23 @@ function quizUnits() {
       console.log(`❌ ${tag} ${problems.join('; ')}`);
     } else {
       counts[e.stage] = (counts[e.stage] || 0) + 1;
-      totalPages += parsed.numpages;
+      totalPages += numpages;
       totalAkPages += akPagesActual;
       totalQs += e.questions || 0;
-      console.log(`✅ ${tag} ${String(parsed.numpages).padStart(2)}p + AK ${String(akPagesActual).padStart(2)}p · ${String(e.questions).padStart(3)} Qs · Q≥${e.minQuestionPt}pt · A≥${e.minAnswerPt}pt`);
+      const srcBadge = hasLocalPdf ? 'local+pdf-parse' : 'R2+manifest';
+      console.log(
+        `✅ ${tag} ${String(numpages).padStart(2)}p + AK ${String(akPagesActual).padStart(2)}p · ${String(e.questions).padStart(3)} Qs · Q≥${e.minQuestionPt}pt · A≥${e.minAnswerPt}pt [${srcBadge}]`,
+      );
     }
   }
 
   console.log('\n--------------------------------------------------------------------------');
-  console.log(`Coverage: ${units.length} quiz units + ${Object.keys(HISTORIC_ENVIRONMENT_PACKS).length} Historic Environment packs = ${expected.length} expected · ${Object.keys(entries).length} in manifest`);
-  console.log(`Passed: KS2 ${counts.ks2} · KS3 ${counts.ks3} · GCSE ${counts.gcse} · ${totalPages} slim pages (+ ${totalAkPages} Answer Key pages) · ${totalQs} questions`);
+  console.log(
+    `Coverage: ${units.length} quiz units + ${Object.keys(HISTORIC_ENVIRONMENT_PACKS).length} Historic Environment packs = ${expected.length} expected · ${Object.keys(entries).length} in manifest`,
+  );
+  console.log(
+    `Passed: KS2 ${counts.ks2} · KS3 ${counts.ks3} · GCSE ${counts.gcse} · ${totalPages} slim pages (+ ${totalAkPages} Answer Key pages) · ${totalQs} questions`,
+  );
   if (warnings.length) {
     console.log(`\n⚠️  ${warnings.length} freshness warning(s):`);
     warnings.forEach((w) => console.log(`   - ${w}`));

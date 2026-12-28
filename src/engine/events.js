@@ -7,6 +7,7 @@ import { readAloudText, setSpeechRate, cancelSpeech, toggleVoiceGender } from '.
 import { formatInteractiveTimestamps } from './video_utils.js';
 import { openSourceTour } from './source_tour_engine.js';
 import { openExtensionSheet, printExtensionSheet } from '../extension_registry.js';
+import { ensureUnitLoaded } from '../storage.js';
 
 export function initEventDelegation() {
   // Graceful recovery when a Cloudflare Pages deploy rotates lazy Vite chunk hashes
@@ -32,9 +33,7 @@ export function initEventDelegation() {
     if (triggerEl && triggerEl.isConnected) {
       const prevHtml = triggerEl.dataset.hhPrevHtml || triggerEl.innerHTML;
       triggerEl.dataset.hhPrevHtml = prevHtml;
-      triggerEl.textContent = isOffline
-        ? 'Reconnect to open'
-        : 'Site updated — refresh page';
+      triggerEl.textContent = isOffline ? 'Reconnect to open' : 'Site updated — refresh page';
       setTimeout(() => {
         if (triggerEl.isConnected && triggerEl.dataset.hhPrevHtml) {
           triggerEl.innerHTML = triggerEl.dataset.hhPrevHtml;
@@ -90,19 +89,13 @@ export function initEventDelegation() {
       prefetchTargetUnit = null;
       if (prefetchedUnits.has(unitId)) return;
       prefetchedUnits.add(unitId);
-      import('../storage.js')
-        .then(({ ensureUnitLoaded }) => ensureUnitLoaded(unitId, { priority: 'low' }))
-        .catch(() => {
-          prefetchedUnits.delete(unitId);
-        });
+      ensureUnitLoaded(unitId, { priority: 'low' }).catch(() => {
+        prefetchedUnits.delete(unitId);
+      });
     }, 120);
   };
 
-  document.body.addEventListener(
-    'pointerenter',
-    (e) => scheduleUnitPrefetch(e.target),
-    true,
-  );
+  document.body.addEventListener('pointerenter', (e) => scheduleUnitPrefetch(e.target), true);
   document.body.addEventListener(
     'pointerleave',
     (e) => {
@@ -415,7 +408,9 @@ export function initEventDelegation() {
         if (
           (target.classList.contains('lesson-hero') ||
             target.classList.contains('unit-home-hero')) &&
-          e.target.closest('button:not([data-action="open-source-tour"]), a, select, input, details, summary, .btn-banner-gallery, .hero-curricular-launchpad, .spec-anchor-btn')
+          e.target.closest(
+            'button:not([data-action="open-source-tour"]), a, select, input, details, summary, .btn-banner-gallery, .hero-curricular-launchpad, .spec-anchor-btn',
+          )
         ) {
           break;
         }
@@ -557,9 +552,7 @@ export function initEventDelegation() {
             if (parentStrip && !parentStrip.open) parentStrip.open = true;
             el.classList.add('revealed');
             el.style.display = 'block';
-            if (
-              /^(?:ep-wordbank-|ks3-wb-|hi-wb-|su-wb-|ext-wb-|gt-wb-)/.test(String(targetId))
-            ) {
+            if (/^(?:ep-wordbank-|ks3-wb-|hi-wb-|su-wb-|ext-wb-|gt-wb-)/.test(String(targetId))) {
               target.style.background = '#ccfbf1';
               target.style.borderColor = '#14b8a6';
               target.style.color = '#0f766e';
@@ -594,7 +587,10 @@ export function initEventDelegation() {
               (target.classList?.contains('btn-pedagogy-model') ? target : null);
             if (modelBtn) {
               const icon = modelBtn.querySelector('i');
-              if (icon && (icon.classList.contains('fa-eye') || icon.classList.contains('fa-eye-slash'))) {
+              if (
+                icon &&
+                (icon.classList.contains('fa-eye') || icon.classList.contains('fa-eye-slash'))
+              ) {
                 icon.className = 'fa-solid fa-eye-slash';
               }
               if (modelBtn.title && modelBtn.title.includes('Reveal')) {
@@ -609,9 +605,7 @@ export function initEventDelegation() {
           } else {
             el.classList.remove('revealed');
             el.style.display = 'none';
-            if (
-              /^(?:ep-wordbank-|ks3-wb-|hi-wb-|su-wb-|ext-wb-|gt-wb-)/.test(String(targetId))
-            ) {
+            if (/^(?:ep-wordbank-|ks3-wb-|hi-wb-|su-wb-|ext-wb-|gt-wb-)/.test(String(targetId))) {
               target.style.background = '#f0fdfa';
               target.style.borderColor = '#99f6e4';
               target.style.color = '#0f766e';
@@ -646,7 +640,10 @@ export function initEventDelegation() {
               (target.classList?.contains('btn-pedagogy-model') ? target : null);
             if (modelBtn) {
               const icon = modelBtn.querySelector('i');
-              if (icon && (icon.classList.contains('fa-eye') || icon.classList.contains('fa-eye-slash'))) {
+              if (
+                icon &&
+                (icon.classList.contains('fa-eye') || icon.classList.contains('fa-eye-slash'))
+              ) {
                 icon.className = 'fa-solid fa-eye';
               }
               if (modelBtn.title && modelBtn.title.includes('Hide')) {
@@ -890,7 +887,9 @@ export function initEventDelegation() {
         const allTabs = launchpad.querySelectorAll('.launchpad-tab-btn');
         const allPanels = launchpad.querySelectorAll('.launchpad-panel');
         const targetPanel = launchpad.querySelector(`.launchpad-panel[data-panel="${tabKey}"]`);
-        const actionBtns = launchpad.querySelectorAll('.launchpad-close-btn, .launchpad-start-reading-btn');
+        const actionBtns = launchpad.querySelectorAll(
+          '.launchpad-close-btn, .launchpad-start-reading-btn',
+        );
 
         const isCurrentlyActive =
           target.classList.contains('active') && drawer && drawer.style.display !== 'none';
@@ -899,7 +898,7 @@ export function initEventDelegation() {
           // Toggle close
           if (drawer) drawer.style.display = 'none';
           allTabs.forEach((t) => t.classList.remove('active'));
-          actionBtns.forEach((btn) => btn.style.display = 'none');
+          actionBtns.forEach((btn) => (btn.style.display = 'none'));
         } else {
           // Open target panel
           if (drawer) drawer.style.display = 'block';
@@ -911,20 +910,29 @@ export function initEventDelegation() {
               p.querySelectorAll('.launchpad-mat-item').forEach((item) => {
                 if (item.style.display !== 'none') {
                   const iframe = item.querySelector('iframe[data-src]');
-                  if (iframe && (!iframe.getAttribute('src') || iframe.getAttribute('src') === 'about:blank')) {
+                  if (
+                    iframe &&
+                    (!iframe.getAttribute('src') || iframe.getAttribute('src') === 'about:blank')
+                  ) {
                     iframe.src = iframe.getAttribute('data-src');
                   }
                 }
               });
             }
           });
-          actionBtns.forEach((btn) => btn.style.display = 'inline-flex');
+          actionBtns.forEach((btn) => (btn.style.display = 'inline-flex'));
           if (tabKey === 'donow' || tabKey === 'vocab' || tabKey === 'video') {
-            if (typeof window !== 'undefined' && typeof window.hhPauseSpeechForQuiz === 'function') {
+            if (
+              typeof window !== 'undefined' &&
+              typeof window.hhPauseSpeechForQuiz === 'function'
+            ) {
               window.hhPauseSpeechForQuiz();
             }
           }
-          if (typeof window !== 'undefined' && (window.innerWidth < 933 || window.innerHeight <= 560)) {
+          if (
+            typeof window !== 'undefined' &&
+            (window.innerWidth < 933 || window.innerHeight <= 560)
+          ) {
             requestAnimationFrame(() => {
               try {
                 const rect = launchpad.getBoundingClientRect();
@@ -945,10 +953,12 @@ export function initEventDelegation() {
         if (launchpad) {
           const drawer = launchpad.querySelector('.lesson-launchpad-drawer');
           const allTabs = launchpad.querySelectorAll('.launchpad-tab-btn');
-          const actionBtns = launchpad.querySelectorAll('.launchpad-close-btn, .launchpad-start-reading-btn');
+          const actionBtns = launchpad.querySelectorAll(
+            '.launchpad-close-btn, .launchpad-start-reading-btn',
+          );
           if (drawer) drawer.style.display = 'none';
           allTabs.forEach((t) => t.classList.remove('active'));
-          actionBtns.forEach((btn) => btn.style.display = 'none');
+          actionBtns.forEach((btn) => (btn.style.display = 'none'));
         }
         break;
       }
@@ -957,10 +967,12 @@ export function initEventDelegation() {
         if (launchpad) {
           const drawer = launchpad.querySelector('.lesson-launchpad-drawer');
           const allTabs = launchpad.querySelectorAll('.launchpad-tab-btn');
-          const actionBtns = launchpad.querySelectorAll('.launchpad-close-btn, .launchpad-start-reading-btn');
+          const actionBtns = launchpad.querySelectorAll(
+            '.launchpad-close-btn, .launchpad-start-reading-btn',
+          );
           if (drawer) drawer.style.display = 'none';
           allTabs.forEach((t) => t.classList.remove('active'));
-          actionBtns.forEach((btn) => btn.style.display = 'none');
+          actionBtns.forEach((btn) => (btn.style.display = 'none'));
         }
         const firstNarrative =
           document.querySelector('.historical-editorial-lede') ||
@@ -992,7 +1004,8 @@ export function initEventDelegation() {
             if (e.target === overlay) removeModal();
           };
 
-          const title = videoData?.cleanTitle || videoData?.title || 'Historical Documentary Resource';
+          const title =
+            videoData?.cleanTitle || videoData?.title || 'Historical Documentary Resource';
           const duration = videoData?.prominentDur || videoData?.duration || '';
           const pathway = videoData?.pathwayInfo?.pathway || videoData?.pathway || 'Documentary';
           const icon = videoData?.pathwayInfo?.icon || 'fa-solid fa-film';
@@ -1167,13 +1180,16 @@ export function initEventDelegation() {
       }
 
       case 'reveal-all-models': {
-        const cardContainer = target.closest('.wb-unified-station') || target.closest('.phase-card');
+        const cardContainer =
+          target.closest('.wb-unified-station') || target.closest('.phase-card');
         if (!cardContainer) break;
         const modelBoxes = Array.from(
           cardContainer.querySelectorAll('.model-box, .answer, .bbs-model-box'),
         ).filter((el) => !el.closest('[hidden]'));
         const modelDetails = Array.from(
-          cardContainer.querySelectorAll('details.model-paragraph-reveal, details.two-features-model'),
+          cardContainer.querySelectorAll(
+            'details.model-paragraph-reveal, details.two-features-model',
+          ),
         ).filter((el) => !el.closest('[hidden]'));
         const anyHidden =
           modelBoxes.some(
@@ -1190,7 +1206,8 @@ export function initEventDelegation() {
           const expandBtn = cardContainer.querySelector('[onclick*="toggleAllWorkbookStrips"]');
           if (expandBtn) {
             expandBtn.setAttribute('aria-expanded', 'true');
-            expandBtn.innerHTML = '<i class="fa-solid fa-compress" aria-hidden="true"></i> Collapse All';
+            expandBtn.innerHTML =
+              '<i class="fa-solid fa-compress" aria-hidden="true"></i> Collapse All';
           }
         } else {
           modelDetails.forEach((d) => {
@@ -1222,7 +1239,10 @@ export function initEventDelegation() {
 
         cardContainer.querySelectorAll('.btn-pedagogy-model').forEach((mBtn) => {
           const icon = mBtn.querySelector('i');
-          if (icon && (icon.classList.contains('fa-eye') || icon.classList.contains('fa-eye-slash'))) {
+          if (
+            icon &&
+            (icon.classList.contains('fa-eye') || icon.classList.contains('fa-eye-slash'))
+          ) {
             icon.className = anyHidden ? 'fa-solid fa-eye-slash' : 'fa-solid fa-eye';
           }
           Array.from(mBtn.childNodes).forEach((node) => {
@@ -1351,7 +1371,9 @@ export function initEventDelegation() {
           if (typeof window.openMasterpieceProjector === 'function') {
             window.openMasterpieceProjector(arg);
           } else {
-            import('../masterpiece_studio.js').then(({ openProjectorMode }) => openProjectorMode(arg));
+            import('../masterpiece_studio.js').then(({ openProjectorMode }) =>
+              openProjectorMode(arg),
+            );
           }
         };
         const lessonId = target.dataset.lessonId || target.dataset.bannerLesson;
@@ -1362,9 +1384,7 @@ export function initEventDelegation() {
         const activeLesson =
           window.currentActiveLesson ||
           (window.db && window.currentUnitId && lessonId
-            ? (window.db[window.currentUnitId]?.data?.lessons || []).find(
-                (l) => l.id === lessonId,
-              )
+            ? (window.db[window.currentUnitId]?.data?.lessons || []).find((l) => l.id === lessonId)
             : null);
 
         if (isBanner && activeLesson) {

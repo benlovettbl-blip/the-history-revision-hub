@@ -4,15 +4,23 @@
  * key historical figures, chronology milestones, and syllabus lessons.
  */
 
-import { UNIT_RESOURCES_CATALOG, isStaffModeActive, canAccessUnitPdfs } from './data/unit_resources_catalog.js';
+import {
+  UNIT_RESOURCES_CATALOG,
+  isStaffModeActive,
+  canAccessUnitPdfs,
+} from './data/unit_resources_catalog.js';
 import { isUnitAllowedForSchool } from './engine/school_config.js';
 import { isVerifiedPdf } from './verified_pdf_manifest.js';
 import { isKs2ActiveContext, isKs2UnitId } from './utils/ks2_mode.js';
 import { isKs1ActiveContext, isKs1UnitId } from './utils/ks1_mode.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
-import { getNormalizedExamQuestions, hasLessonExamPractice } from './engine/exam_practice_adapter.js';
+import {
+  getNormalizedExamQuestions,
+  hasLessonExamPractice,
+} from './engine/exam_practice_adapter.js';
 import { resolvePdfUrl } from './engine/assets.js';
 import { hasVerifiedStaffSession } from './engine/staff_auth.js';
+import { ensureUnitLoaded } from './storage.js';
 
 let searchIndex = [];
 let isInitialized = false;
@@ -111,15 +119,38 @@ const HISTORICAL_ALIASES = {
   'civil rights': ['martin luther king', 'rosa parks', 'malcolm x', 'selma', 'birmingham'],
   vietnam: ['gulf of tonkin', 'tet offensive', 'my lai', 'vietcong'],
   hastings: ['battle of hastings', 'harold godwinson', 'william the conqueror', 'stamford bridge'],
-  '1066': ['hastings', 'battle of hastings', 'harold godwinson', 'stamford bridge'],
+  1066: ['hastings', 'battle of hastings', 'harold godwinson', 'stamford bridge'],
   boudica: ['boudicca', 'iceni'],
   boudicca: ['boudica', 'iceni'],
   blitz: ['air raid', 'evacuation', 'anderson shelter', 'battle of britain'],
-  slavery: ['slave trade', 'middle passage', 'zong', 'plantation', 'maroons', 'abolition', 'emancipation'],
+  slavery: [
+    'slave trade',
+    'middle passage',
+    'zong',
+    'plantation',
+    'maroons',
+    'abolition',
+    'emancipation',
+  ],
   'slave trade': ['slavery', 'middle passage', 'zong', 'triangle trade', 'abolition'],
-  abolition: ['1807', '1833', 'emancipation', 'wilberforce', 'equiano', 'haitian revolution', 'sam sharpe'],
+  abolition: [
+    '1807',
+    '1833',
+    'emancipation',
+    'wilberforce',
+    'equiano',
+    'haitian revolution',
+    'sam sharpe',
+  ],
   transatlantic: ['middle passage', 'slave trade', 'first british empire', 'plantation'],
-  'local history': ['doorstep', 'place-names', 'ordnance survey', 'census', 'war memorials', 'fareham'],
+  'local history': [
+    'doorstep',
+    'place-names',
+    'ordnance survey',
+    'census',
+    'war memorials',
+    'fareham',
+  ],
 };
 
 function getActiveUnitId() {
@@ -208,7 +239,7 @@ function getYearStageBadge(unitId) {
       'medieval_england',
       'medieval_lives_and_wars',
       'pre_1066_britain',
-  'ks3_migration_britain',
+      'ks3_migration_britain',
       'medieval_world_connected',
       'monarchy_religion_power',
       'stuarts_civil_war',
@@ -240,7 +271,7 @@ function getYearStageBadge(unitId) {
       'henry_viii_ministers',
       'eee',
       'spain_new_world',
-'british_america',
+      'british_america',
       'american_west',
       'gcse_cold_war',
       'russia_soviet_union',
@@ -261,12 +292,7 @@ function getYearStageBadge(unitId) {
 function buildLessonSearchBlobs(lessons) {
   if (!Array.isArray(lessons) || !lessons.length) return [];
   return lessons.map((l) => {
-    const parts = [
-      l.title || '',
-      l.enquiry || '',
-      l.subtitle || '',
-      l.key_individual?.name || '',
-    ];
+    const parts = [l.title || '', l.enquiry || '', l.subtitle || '', l.key_individual?.name || ''];
     if (Array.isArray(l.narrative_blocks)) {
       for (const nb of l.narrative_blocks) {
         if (nb.title) parts.push(nb.title);
@@ -281,7 +307,13 @@ function buildLessonSearchBlobs(lessons) {
       }
     }
     return {
-      titleLower: ((l.title || '') + ' ' + (l.enquiry || '') + ' ' + (l.subtitle || '')).toLowerCase(),
+      titleLower: (
+        (l.title || '') +
+        ' ' +
+        (l.enquiry || '') +
+        ' ' +
+        (l.subtitle || '')
+      ).toLowerCase(),
       kiLower: (l.key_individual?.name || '').toLowerCase(),
       bodyLower: parts.join(' ').toLowerCase(),
     };
@@ -310,7 +342,10 @@ function findBestLessonIndexForFigure(ki, lessonBlobs) {
     const blob = lessonBlobs[idx];
     let score = 0;
 
-    if (blob.kiLower && (blob.kiLower.includes(lastName) || (cleanName && blob.kiLower.includes(cleanName)))) {
+    if (
+      blob.kiLower &&
+      (blob.kiLower.includes(lastName) || (cleanName && blob.kiLower.includes(cleanName)))
+    ) {
       score += 100;
     }
 
@@ -542,16 +577,15 @@ export function buildKeywordSearchIndex(db) {
       ];
 
       rawSources.forEach((src) => {
-        const title = cleanSearchSnippet(src.title || src.name || (src.letter ? `Source ${src.letter}` : ''));
-        const provenance = cleanSearchSnippet(
-          src.provenance ||
-            src.attribution ||
-            src.source ||
-            src.context ||
-            src.author ||
-            '',
+        const title = cleanSearchSnippet(
+          src.title || src.name || (src.letter ? `Source ${src.letter}` : ''),
         );
-        const extract = cleanSearchSnippet(src.extract || src.text || src.description || src.content || '');
+        const provenance = cleanSearchSnippet(
+          src.provenance || src.attribution || src.source || src.context || src.author || '',
+        );
+        const extract = cleanSearchSnippet(
+          src.extract || src.text || src.description || src.content || '',
+        );
         if (title || provenance) {
           index.push({
             type: 'source',
@@ -588,7 +622,9 @@ export function buildKeywordSearchIndex(db) {
                 term: title,
                 title: title,
                 subtitle: `Source in Task • ${lessonTitle}`,
-                definition: cleanSearchSnippet(t.source.provenance || t.source.caption || t.question || ''),
+                definition: cleanSearchSnippet(
+                  t.source.provenance || t.source.caption || t.question || '',
+                ),
                 fullText: cleanSearchSnippet(t.source.text || ''),
                 provenance: cleanSearchSnippet(t.source.provenance || ''),
                 image: t.source.image || t.source.image_url || '',
@@ -613,7 +649,8 @@ export function buildKeywordSearchIndex(db) {
         normalizedExamQs.forEach((eq, eqIdx) => {
           const qPrompt = String(eq.question || '').trim();
           if (!qPrompt) return;
-          const marks = eq.projectorMarksLabel || (eq.marks ? `${eq.marks} Marks` : 'Exam Question');
+          const marks =
+            eq.projectorMarksLabel || (eq.marks ? `${eq.marks} Marks` : 'Exam Question');
           index.push({
             type: 'exam',
             term: qPrompt,
@@ -647,13 +684,21 @@ export function buildKeywordSearchIndex(db) {
         : [];
     const unitLessonBlobs = buildLessonSearchBlobs(unitLessons);
 
-    const pushDoc = (doc, categoryLabel, pillarType, staffOnly = false, customTitle = '', extra = {}) => {
+    const pushDoc = (
+      doc,
+      categoryLabel,
+      pillarType,
+      staffOnly = false,
+      customTitle = '',
+      extra = {},
+    ) => {
       if (!doc || (!doc.pdfUrl && !doc.htmlUrl)) return;
       const pdfUrl = doc.pdfUrl && isVerifiedPdf(doc.pdfUrl) ? doc.pdfUrl : '';
       const titleText = customTitle || doc.title || doc.label || categoryLabel;
       const subtitleText = `${categoryLabel}${doc.pages ? ' • ' + doc.pages : ''}${staffOnly || doc.staffOnly ? ' • Staff Only' : ''}`;
       const visibleSnippet = extra.snippet || doc.desc || subtitleText;
-      const searchText = `${titleText} ${doc.desc || ''} ${unitTitle} ${categoryLabel} PDF booklet printable download ${extra.searchExtra || ''}`.trim();
+      const searchText =
+        `${titleText} ${doc.desc || ''} ${unitTitle} ${categoryLabel} PDF booklet printable download ${extra.searchExtra || ''}`.trim();
       index.push({
         type: 'resource',
         resourceKind: 'booklet',
@@ -673,7 +718,8 @@ export function buildKeywordSearchIndex(db) {
       });
 
       if (doc.markSchemePdfUrl || doc.markSchemeHtmlUrl) {
-        const msPdf = doc.markSchemePdfUrl && isVerifiedPdf(doc.markSchemePdfUrl) ? doc.markSchemePdfUrl : '';
+        const msPdf =
+          doc.markSchemePdfUrl && isVerifiedPdf(doc.markSchemePdfUrl) ? doc.markSchemePdfUrl : '';
         index.push({
           type: 'resource',
           resourceKind: 'booklet',
@@ -719,7 +765,8 @@ export function buildKeywordSearchIndex(db) {
               term: `${ed.id} Workbook Mark Scheme`,
               subtitle: 'Workbook Mark Scheme • Staff Only',
               definition: `${ed.label} teacher mark scheme & model answers (PDF)`,
-              searchText: `${ed.label} ${ed.id} ${unitTitle} mark scheme model answers WAGOLLs PDF`.trim(),
+              searchText:
+                `${ed.label} ${ed.id} ${unitTitle} mark scheme model answers WAGOLLs PDF`.trim(),
               htmlUrl: ed.msHtmlUrl || '',
               pdfUrl: edMsPdf,
               unitId,
@@ -749,8 +796,7 @@ export function buildKeywordSearchIndex(db) {
         const matchedBlob = unitLessonBlobs[lessonIdx]?.bodyLower || '';
         const wsTitle = ws.label || `Lesson ${lessonIdx + 1} Worksheet`;
         const wsSnippet =
-          (matchedLesson && matchedLesson.enquiry) ||
-          'Printable lesson worksheet (PDF)';
+          (matchedLesson && matchedLesson.enquiry) || 'Printable lesson worksheet (PDF)';
         pushDoc(ws, 'Lesson Worksheet', 'WORKSHEET', false, wsTitle, {
           snippet: wsSnippet,
           searchExtra: `${ws.id || ''} lesson worksheet ${matchedBlob}`.trim(),
@@ -761,20 +807,27 @@ export function buildKeywordSearchIndex(db) {
 
     const seenSlugs = new Set();
     const unitManifestItems = Array.isArray(manifestMap[unitId]) ? manifestMap[unitId] : [];
-    const hasManifestStorySheets = unitManifestItems.some((mInf) => mInf && mInf.type === 'visual_story_sheet');
+    const hasManifestStorySheets = unitManifestItems.some(
+      (mInf) => mInf && mInf.type === 'visual_story_sheet',
+    );
     if (unitManifestItems.length > 0) {
       unitManifestItems.forEach((mInf) => {
-        if (!mInf || !mInf.slug || !(mInf.image || mInf.interactiveUrl) || seenSlugs.has(mInf.slug)) return;
+        if (!mInf || !mInf.slug || !(mInf.image || mInf.interactiveUrl) || seenSlugs.has(mInf.slug))
+          return;
         seenSlugs.add(mInf.slug);
         index.push({
           type: 'resource',
           resourceKind: 'infographic',
           infographicId: mInf.slug,
           term: `${mInf.title} (${unitTitle})`,
-          subtitle: mInf.type === 'visual_story_sheet'
-            ? (stageBadge === 'KS2' ? 'Storytime Cinema' : '2-Min Story')
-            : 'Quick Story',
-          definition: `${mInf.topic || ''} ${unitTitle} quick story visual story sheet infographic`.trim(),
+          subtitle:
+            mInf.type === 'visual_story_sheet'
+              ? stageBadge === 'KS2'
+                ? 'Storytime Cinema'
+                : '2-Min Story'
+              : 'Quick Story',
+          definition:
+            `${mInf.topic || ''} ${unitTitle} quick story visual story sheet infographic`.trim(),
           image: mInf.thumbUrl || mInf.image || '',
           unitId,
           unitTitle,
@@ -793,7 +846,8 @@ export function buildKeywordSearchIndex(db) {
           infographicId: info.slug,
           term: `${info.label} (${unitTitle})`,
           subtitle: '1-Page Quick Story',
-          definition: `${info.desc || ''} ${unitTitle} quick story infographic visual overview`.trim(),
+          definition:
+            `${info.desc || ''} ${unitTitle} quick story infographic visual overview`.trim(),
           image: info.thumbUrl || '',
           unitId,
           unitTitle,
@@ -801,7 +855,11 @@ export function buildKeywordSearchIndex(db) {
         });
       });
     }
-    if (cat.examInfographic && cat.examInfographic.slug && !seenSlugs.has(cat.examInfographic.slug)) {
+    if (
+      cat.examInfographic &&
+      cat.examInfographic.slug &&
+      !seenSlugs.has(cat.examInfographic.slug)
+    ) {
       seenSlugs.add(cat.examInfographic.slug);
       index.push({
         type: 'resource',
@@ -910,8 +968,7 @@ function scoreSearchItem(item, q, qTokens, tokenRegexes, matchedAliasSynonyms, a
           for (let wIdx = 0; wIdx < termWords.length; wIdx++) {
             const w = termWords[wIdx];
             if (w.length < 5 || Math.abs(tok.length - w.length) > maxDist) continue;
-            const sameStart =
-              tok[0] === w[0] || (tok[0] === w[1] && tok[1] === w[0]);
+            const sameStart = tok[0] === w[0] || (tok[0] === w[1] && tok[1] === w[0]);
             if (!sameStart) continue;
 
             const dist = damerauLevenshtein(tok, w);
@@ -1039,9 +1096,9 @@ function searchCurriculumWithCounts(
     typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
   const isLocked = Boolean(
     urlParams &&
-      (urlParams.get('locked') === 'true' ||
-        urlParams.get('mode') === 'pupil' ||
-        urlParams.get('safeguard') === 'true'),
+    (urlParams.get('locked') === 'true' ||
+      urlParams.get('mode') === 'pupil' ||
+      urlParams.get('safeguard') === 'true'),
   );
   let hasKs1SessionPortal = false;
   let hasKs2SessionPortal = false;
@@ -1078,7 +1135,11 @@ function searchCurriculumWithCounts(
       if (item.type === 'exam' || !isKs2UnitId(item.unitId)) continue;
     }
     // Hide printable PDF booklet downloads from public pupil search (Staff Mode + ks2_ww2 allowlist only)
-    if (!canAccessUnitPdfs(item.unitId) && item.type === 'resource' && item.resourceKind === 'booklet') {
+    if (
+      !canAccessUnitPdfs(item.unitId) &&
+      item.type === 'resource' &&
+      item.resourceKind === 'booklet'
+    ) {
       continue;
     }
     if (isKs1PortalActive && item.stageBadge !== 'Key Stage 1') {
@@ -1597,7 +1658,8 @@ function renderSearchResults(query = '') {
   currentResults = results;
   selectedResultIndex = 0;
 
-  const totalMatching = activeFilter === 'all' ? counts.all : counts[activeFilter] || results.length;
+  const totalMatching =
+    activeFilter === 'all' ? counts.all : counts[activeFilter] || results.length;
   const headerLabel =
     activeFilter === 'all'
       ? `Top ${results.length}${totalMatching > results.length ? ` of ${totalMatching}` : ''} matches`
@@ -1699,7 +1761,9 @@ function renderResultItemHTML(item, globalIndex, query) {
     metaParts.push(`<span class="search-meta-stage">${escapeHtml(stageShort)}</span>`);
   }
   if (item.unitTitle) {
-    metaParts.push(`<span class="search-meta-unit" title="${escapeHtml(item.unitTitle)}">${escapeHtml(item.unitTitle)}</span>`);
+    metaParts.push(
+      `<span class="search-meta-unit" title="${escapeHtml(item.unitTitle)}">${escapeHtml(item.unitTitle)}</span>`,
+    );
   }
   if (item.lessonIndex !== undefined && !isTimeline && !isResource) {
     metaParts.push(`<span class="search-meta-lesson">L${item.lessonIndex + 1}</span>`);
@@ -1847,12 +1911,21 @@ export function selectResult(item) {
   }
 
   if (item.type === 'resource') {
-    if (item.resourceKind === 'infographic' && item.infographicId && typeof window.openInfographicModal === 'function') {
+    if (
+      item.resourceKind === 'infographic' &&
+      item.infographicId &&
+      typeof window.openInfographicModal === 'function'
+    ) {
       window.openInfographicModal(item.infographicId);
       return;
     }
     if (item.htmlUrl && typeof window.openCurricularPillar === 'function') {
-      window.openCurricularPillar(item.htmlUrl, item.term, item.pdfUrl || '', item.pillarType || 'WORKBOOK');
+      window.openCurricularPillar(
+        item.htmlUrl,
+        item.term,
+        item.pdfUrl || '',
+        item.pillarType || 'WORKBOOK',
+      );
       return;
     }
     const targetUrl = item.pdfUrl ? resolvePdfUrl(item.pdfUrl) : item.htmlUrl;
@@ -2014,7 +2087,7 @@ export function openKeywordSearch(initialQuery = '') {
     ? "Search people, stories, or clue words (e.g. 'Pepys', 'Castle')..."
     : ks2Safeguard
       ? "Search people, key words, or lessons (e.g. 'Stonehenge', 'Boudicca')..."
-      : "Search people, key terms, lessons, or dates...";
+      : 'Search people, key terms, lessons, or dates...';
 
   if (stageSelect) {
     const ks2Opt = stageSelect.querySelector('option[value="Key Stage 2"]');
@@ -2079,9 +2152,8 @@ export function openKeywordSearch(initialQuery = '') {
       ].slice(0, 4);
       if (targetUnits.length > 0) {
         setHydrationStatus(true);
-        import('./storage.js')
-          .then(async ({ ensureUnitLoaded }) => {
-            await Promise.allSettled(targetUnits.map((uId) => ensureUnitLoaded(uId)));
+        Promise.allSettled(targetUnits.map((uId) => ensureUnitLoaded(uId)))
+          .then(() => {
             const partialDb = (window.state && window.state.db) || window.db || {};
             searchIndex = buildKeywordSearchIndex(partialDb);
           })
@@ -2200,7 +2272,8 @@ export function initKeywordSearch(db = null, { deferIndex = false } = {}) {
     if (typeof window.ensureFullDatabaseLoaded !== 'function') return;
     if (btnEl) {
       btnEl.disabled = true;
-      btnEl.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>Loading all 26 courses...</span>';
+      btnEl.innerHTML =
+        '<i class="fa-solid fa-spinner fa-spin"></i> <span>Loading all 26 courses...</span>';
     }
     const fullDb = await window.ensureFullDatabaseLoaded();
     searchIndex = buildKeywordSearchIndex(fullDb);

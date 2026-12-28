@@ -36,10 +36,16 @@ function stripPlainText(str = '') {
 }
 
 function trimAtSentence(text = '', maxLen = 380) {
-  const clean = stripPlainText(text).replace(/^Sample Acceptable Inferences:\s*/i, '').trim();
+  const clean = stripPlainText(text)
+    .replace(/^Sample Acceptable Inferences:\s*/i, '')
+    .trim();
   if (!clean || clean.length <= maxLen) return clean;
   const slice = clean.slice(0, maxLen);
-  const lastStop = Math.max(slice.lastIndexOf('. '), slice.lastIndexOf('! '), slice.lastIndexOf('? '));
+  const lastStop = Math.max(
+    slice.lastIndexOf('. '),
+    slice.lastIndexOf('! '),
+    slice.lastIndexOf('? '),
+  );
   if (lastStop > 110) return slice.slice(0, lastStop + 1).trim();
   const lastSpace = slice.lastIndexOf(' ');
   return `${(lastSpace > 80 ? slice.slice(0, lastSpace) : slice).trim()}...`;
@@ -50,7 +56,9 @@ function collectLessonSeoQA(unitId, lesson) {
   const seenKeys = new Set();
 
   const pushQA = (rawQ, rawAns, marks) => {
-    let qClean = stripPlainText(rawQ || '').replace(/^(?:Question|Task)\s*\d+[\.:\s-]*/i, '').trim();
+    let qClean = stripPlainText(rawQ || '')
+      .replace(/^(?:Question|Task)\s*\d+[\.:\s-]*/i, '')
+      .trim();
     if (!qClean || qClean.length < 12) return;
     const normKey = qClean
       .toLowerCase()
@@ -72,7 +80,12 @@ function collectLessonSeoQA(unitId, lesson) {
     if (Array.isArray(ep.questions)) {
       ep.questions.forEach((q) => {
         let bestAns = q.model || q.model_answer || q.answer || '';
-        if (!bestAns && q.model_tiers && typeof q.model_tiers === 'object' && !Array.isArray(q.model_tiers)) {
+        if (
+          !bestAns &&
+          q.model_tiers &&
+          typeof q.model_tiers === 'object' &&
+          !Array.isArray(q.model_tiers)
+        ) {
           const tierVals = Object.values(q.model_tiers).filter((v) => typeof v === 'string');
           if (tierVals.length > 0) bestAns = tierVals[tierVals.length - 1];
         }
@@ -80,8 +93,10 @@ function collectLessonSeoQA(unitId, lesson) {
       });
     }
     if (ep.question) pushQA(ep.question, ep.model || ep.model_answer || ep.answer, ep.marks);
-    if (ep.part_a?.question) pushQA(ep.part_a.question, ep.part_a.model || ep.part_a.answer, ep.part_a.marks);
-    if (ep.part_b?.question) pushQA(ep.part_b.question, ep.part_b.model || ep.part_b.answer, ep.part_b.marks);
+    if (ep.part_a?.question)
+      pushQA(ep.part_a.question, ep.part_a.model || ep.part_a.answer, ep.part_a.marks);
+    if (ep.part_b?.question)
+      pushQA(ep.part_b.question, ep.part_b.model || ep.part_b.answer, ep.part_b.marks);
   }
 
   const extraMocks = getLessonMockQuestions(unitId, lesson?.id);
@@ -114,10 +129,13 @@ function collectLessonSeoSources(lesson) {
   rawSources.forEach((s, idx) => {
     if (!s || typeof s !== 'object') return;
     const letter = s.letter ? String(s.letter).trim() : '';
-    const rawTitle = stripPlainText(s.title || s.source_label || s.label || (letter ? `Source ${letter}` : `Source ${idx + 1}`));
-    const title = letter && !/^source\s+/i.test(rawTitle) && !/^reference map/i.test(rawTitle)
-      ? `Source ${letter}: ${rawTitle}`
-      : rawTitle;
+    const rawTitle = stripPlainText(
+      s.title || s.source_label || s.label || (letter ? `Source ${letter}` : `Source ${idx + 1}`),
+    );
+    const title =
+      letter && !/^source\s+/i.test(rawTitle) && !/^reference map/i.test(rawTitle)
+        ? `Source ${letter}: ${rawTitle}`
+        : rawTitle;
     const provenance = stripPlainText(
       s.provenance || s.citation || s.attribution || [s.author, s.date].filter(Boolean).join(', '),
     );
@@ -157,7 +175,9 @@ function seoCoursePagesPlugin() {
       const dbPath = path.resolve(process.cwd(), 'database.json');
       if (!fs.existsSync(baseIndexPath) || !fs.existsSync(dbPath)) return;
 
-      const baseHtml = fs.readFileSync(baseIndexPath, 'utf8');
+      const baseHtml = fs
+        .readFileSync(baseIndexPath, 'utf8')
+        .replace(/\s*<script\s+type="application\/ld\+json">[\s\S]*?<\/script>/i, '');
       const db = JSON.parse(fs.readFileSync(dbPath, 'utf8'));
 
       // 1. Inject Homepage JSON-LD + Crawlable Course Directory into root dist/index.html
@@ -223,10 +243,11 @@ function seoCoursePagesPlugin() {
             </nav>
           </section>`;
 
+      const homeOgImage = `${SITE_ORIGIN}/icon-512.png`;
       const enrichedHomeHtml = baseHtml
         .replace(
           '</head>',
-          `    <script type="application/ld+json">${JSON.stringify(homeItemListSchema)}</script>\n  </head>`,
+          `    <meta property="og:image" content="${escapeHtml(homeOgImage)}" />\n    <meta name="twitter:card" content="summary" />\n    <meta name="twitter:title" content="HistoryStep | Free UK History Revision (GCSE, KS3, KS2 &amp; IGCSE)" />\n    <meta name="twitter:description" content="Free UK &amp; International History revision for KS1–KS3, GCSE (Edexcel, AQA, OCR) &amp; IGCSE: lessons, studio audio, primary sources &amp; interactive quizzes." />\n    <meta name="twitter:image" content="${escapeHtml(homeOgImage)}" />\n    <script type="application/ld+json">${JSON.stringify(homeItemListSchema)}</script>\n  </head>`,
         )
         .replace(
           /<div class="content-container" id="main-content"[^>]*>[\s\S]*?<\/div>/,
@@ -255,8 +276,7 @@ function seoCoursePagesPlugin() {
         const canonicalUrl = `${SITE_ORIGIN}/${route.slug}/`;
         const rawImage = unitData.cover_image || unitData.homepage_background || '/icon-512.svg';
         const ogImageUrl = rawImage.startsWith('http') ? rawImage : `${SITE_ORIGIN}${rawImage}`;
-        const overviewProse =
-          unitData.synopsis || unitData.description || route.metaDescription;
+        const overviewProse = unitData.synopsis || unitData.description || route.metaDescription;
 
         const courseSchema = {
           '@context': 'https://schema.org',
@@ -311,7 +331,10 @@ function seoCoursePagesPlugin() {
           .join('\n              ');
 
         const otherLinksHtml = SEO_UNIT_ROUTES.filter((r) => r.unitId !== route.unitId)
-          .map((r) => `<a href="/${escapeHtml(r.slug)}/" style="margin-right: 12px;">${escapeHtml(r.heading)}</a>`)
+          .map(
+            (r) =>
+              `<a href="/${escapeHtml(r.slug)}/" style="margin-right: 12px;">${escapeHtml(r.heading)}</a>`,
+          )
           .join('\n              ');
 
         const courseBodyHtml = `
@@ -408,14 +431,19 @@ function seoCoursePagesPlugin() {
           }
           if (!cleanLessonTitle) cleanLessonTitle = rawLessonTitle;
           const enquiryQ = stripPlainText(
-            lesson.enquiryQuestion || lesson.enquiry_question || lesson.enquiry || lesson.subtitle || '',
+            lesson.enquiryQuestion ||
+              lesson.enquiry_question ||
+              lesson.enquiry ||
+              lesson.subtitle ||
+              '',
           );
 
-          const stages = Array.isArray(lesson.workbook_stages) && lesson.workbook_stages.length > 0
-            ? lesson.workbook_stages
-            : Array.isArray(lesson.narrative_blocks)
-              ? lesson.narrative_blocks
-              : [];
+          const stages =
+            Array.isArray(lesson.workbook_stages) && lesson.workbook_stages.length > 0
+              ? lesson.workbook_stages
+              : Array.isArray(lesson.narrative_blocks)
+                ? lesson.narrative_blocks
+                : [];
 
           const stageHeadings = stages
             .map((st, sIdx) => {
@@ -480,7 +508,10 @@ function seoCoursePagesPlugin() {
             : `Free ${compactStageLabel} revision for ${cleanLessonTitle}: notes, studio audio, primary sources, model answers & retrieval quiz.`;
           const lessonMetaDesc =
             rawMetaDesc.length > 158
-              ? `${rawMetaDesc.slice(0, 155).replace(/\s+\S*$/, '').replace(/[,:;\-–—\s]+$/, '')}...`
+              ? `${rawMetaDesc
+                  .slice(0, 155)
+                  .replace(/\s+\S*$/, '')
+                  .replace(/[,:;\-–—\s]+$/, '')}...`
               : rawMetaDesc;
 
           const lessonSchemaGraph = [
@@ -498,7 +529,12 @@ function seoCoursePagesPlugin() {
               description: lessonMetaDesc,
               url: lessonCanonical,
               educationalLevel: route.keyStage,
-              learningResourceType: ['Lesson', 'Practice Questions', 'Model Answers', 'Primary Source Enquiry'],
+              learningResourceType: [
+                'Lesson',
+                'Practice Questions',
+                'Model Answers',
+                'Primary Source Enquiry',
+              ],
               inLanguage: 'en-GB',
               isPartOf: {
                 '@type': 'Course',
@@ -639,7 +675,9 @@ function seoCoursePagesPlugin() {
           if (!readingSlug) return;
           const readingCanonical = `${SITE_ORIGIN}/reading/${readingSlug}/`;
           const readingSmartTitle = buildCleanReadingPageTitle(reading);
-          const fullReadingTitle = stripPlainText(reading.book_title || reading.title || readingSmartTitle);
+          const fullReadingTitle = stripPlainText(
+            reading.book_title || reading.title || readingSmartTitle,
+          );
           const authorLine = stripPlainText(reading.author || '');
           const contextSnippet = trimAtSentence(
             reading.historical_context || reading.context || reading.intro || route.metaDescription,
@@ -649,11 +687,16 @@ function seoCoursePagesPlugin() {
           const vocabPreview = Array.isArray(reading.vocabVault)
             ? reading.vocabVault
                 .slice(0, 6)
-                .map((v) => `${stripPlainText(v.word || v.term)}: ${stripPlainText(v.definition || v.meaning)}`)
+                .map(
+                  (v) =>
+                    `${stripPlainText(v.word || v.term)}: ${stripPlainText(v.definition || v.meaning)}`,
+                )
                 .filter(Boolean)
             : [];
           const pairedLessonIdx =
-            typeof reading.lesson_index === 'number' && reading.lesson_index >= 0 && reading.lesson_index < lessons.length
+            typeof reading.lesson_index === 'number' &&
+            reading.lesson_index >= 0 &&
+            reading.lesson_index < lessons.length
               ? reading.lesson_index
               : rIdx < lessons.length
                 ? rIdx
@@ -669,9 +712,19 @@ function seoCoursePagesPlugin() {
               {
                 '@type': 'BreadcrumbList',
                 itemListElement: [
-                  { '@type': 'ListItem', position: 1, name: 'HistoryStep', item: `${SITE_ORIGIN}/` },
+                  {
+                    '@type': 'ListItem',
+                    position: 1,
+                    name: 'HistoryStep',
+                    item: `${SITE_ORIGIN}/`,
+                  },
                   { '@type': 'ListItem', position: 2, name: route.heading, item: canonicalUrl },
-                  { '@type': 'ListItem', position: 3, name: fullReadingTitle, item: readingCanonical },
+                  {
+                    '@type': 'ListItem',
+                    position: 3,
+                    name: fullReadingTitle,
+                    item: readingCanonical,
+                  },
                 ],
               },
               {
@@ -681,7 +734,11 @@ function seoCoursePagesPlugin() {
                 description: contextSnippet,
                 url: readingCanonical,
                 educationalLevel: route.keyStage,
-                learningResourceType: ['Read-Aloud Companion', 'Historical Literature', 'Guided Reading'],
+                learningResourceType: [
+                  'Read-Aloud Companion',
+                  'Historical Literature',
+                  'Guided Reading',
+                ],
                 inLanguage: 'en-GB',
                 isPartOf: { '@type': 'Course', name: route.heading, url: canonicalUrl },
                 provider: {
@@ -786,7 +843,12 @@ function seoCoursePagesPlugin() {
             '@type': 'BreadcrumbList',
             itemListElement: [
               { '@type': 'ListItem', position: 1, name: 'HistoryStep', item: `${SITE_ORIGIN}/` },
-              { '@type': 'ListItem', position: 2, name: ESCAPE_ROOMS_GALLERY_SEO.heading, item: escapeGalleryCanonical },
+              {
+                '@type': 'ListItem',
+                position: 2,
+                name: ESCAPE_ROOMS_GALLERY_SEO.heading,
+                item: escapeGalleryCanonical,
+              },
             ],
           },
           {
@@ -824,7 +886,10 @@ function seoCoursePagesPlugin() {
             </nav>
           </article>`;
       const escapeGalleryHtml = baseHtml
-        .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(ESCAPE_ROOMS_GALLERY_SEO.seoTitle)}</title>`)
+        .replace(
+          /<title>[\s\S]*?<\/title>/,
+          `<title>${escapeHtml(ESCAPE_ROOMS_GALLERY_SEO.seoTitle)}</title>`,
+        )
         .replace(
           /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/,
           `<meta name="description" content="${escapeHtml(ESCAPE_ROOMS_GALLERY_SEO.metaDescription)}" />`,
@@ -873,7 +938,12 @@ function seoCoursePagesPlugin() {
               '@type': 'BreadcrumbList',
               itemListElement: [
                 { '@type': 'ListItem', position: 1, name: 'HistoryStep', item: `${SITE_ORIGIN}/` },
-                { '@type': 'ListItem', position: 2, name: 'Escape Rooms & Missions', item: escapeGalleryCanonical },
+                {
+                  '@type': 'ListItem',
+                  position: 2,
+                  name: 'Escape Rooms & Missions',
+                  item: escapeGalleryCanonical,
+                },
                 { '@type': 'ListItem', position: 3, name: item.title, item: itemCanonical },
               ],
             },
@@ -997,7 +1067,10 @@ function seoCoursePagesPlugin() {
             </nav>
           </article>`;
       const researchLabsHubHtml = baseHtml
-        .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(RESEARCH_LABS_HUB_SEO.seoTitle)}</title>`)
+        .replace(
+          /<title>[\s\S]*?<\/title>/,
+          `<title>${escapeHtml(RESEARCH_LABS_HUB_SEO.seoTitle)}</title>`,
+        )
         .replace(
           /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/,
           `<meta name="description" content="${escapeHtml(RESEARCH_LABS_HUB_SEO.metaDescription)}" />`,
@@ -1041,7 +1114,12 @@ function seoCoursePagesPlugin() {
               '@type': 'BreadcrumbList',
               itemListElement: [
                 { '@type': 'ListItem', position: 1, name: 'HistoryStep', item: `${SITE_ORIGIN}/` },
-                { '@type': 'ListItem', position: 2, name: 'History Research Labs', item: researchLabsHubCanonical },
+                {
+                  '@type': 'ListItem',
+                  position: 2,
+                  name: 'History Research Labs',
+                  item: researchLabsHubCanonical,
+                },
                 { '@type': 'ListItem', position: 3, name: lab.title, item: labCanonical },
               ],
             },
@@ -1142,7 +1220,12 @@ function seoCoursePagesPlugin() {
             '@type': 'BreadcrumbList',
             itemListElement: [
               { '@type': 'ListItem', position: 1, name: 'HistoryStep', item: `${SITE_ORIGIN}/` },
-              { '@type': 'ListItem', position: 2, name: LIBRARY_HUB_SEO.heading, item: libraryHubCanonical },
+              {
+                '@type': 'ListItem',
+                position: 2,
+                name: LIBRARY_HUB_SEO.heading,
+                item: libraryHubCanonical,
+              },
             ],
           },
           {
@@ -1193,7 +1276,10 @@ function seoCoursePagesPlugin() {
             </nav>
           </article>`;
       const libraryHubHtml = baseHtml
-        .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(LIBRARY_HUB_SEO.seoTitle)}</title>`)
+        .replace(
+          /<title>[\s\S]*?<\/title>/,
+          `<title>${escapeHtml(LIBRARY_HUB_SEO.seoTitle)}</title>`,
+        )
         .replace(
           /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/,
           `<meta name="description" content="${escapeHtml(LIBRARY_HUB_SEO.metaDescription)}" />`,
@@ -1260,7 +1346,9 @@ function seoCoursePagesPlugin() {
       const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapEntries}\n</urlset>\n`;
       fs.writeFileSync(path.join(distDir, 'sitemap.xml'), sitemapXml, 'utf8');
       const pubSitemapPath = path.resolve(process.cwd(), 'public', 'sitemap.xml');
-      const existingPubSitemap = fs.existsSync(pubSitemapPath) ? fs.readFileSync(pubSitemapPath, 'utf8') : '';
+      const existingPubSitemap = fs.existsSync(pubSitemapPath)
+        ? fs.readFileSync(pubSitemapPath, 'utf8')
+        : '';
       if (existingPubSitemap !== sitemapXml) {
         fs.writeFileSync(pubSitemapPath, sitemapXml, 'utf8');
       }
@@ -1299,7 +1387,10 @@ function serviceWorkerVersionPlugin() {
       if (fs.existsSync(distIndexPath)) {
         const html = fs
           .readFileSync(distIndexPath, 'utf8')
-          .replace(/\/data\/database_index\.json/g, `/data/database_index.json?v=${buildTimestamp}`);
+          .replace(
+            /\/data\/database_index\.json/g,
+            `/data/database_index.json?v=${buildTimestamp}`,
+          );
         fs.writeFileSync(distIndexPath, html, 'utf8');
       }
     },
@@ -1341,7 +1432,9 @@ function cloudflarePagesAssetGuardPlugin() {
       const legacyDb = path.join(distDir, 'database.json');
       if (fs.existsSync(legacyDb)) {
         fs.unlinkSync(legacyDb);
-        console.log('[cloudflare-pages-guard] Removed legacy dist/database.json monolith (Cloudflare 25 MiB asset limit).');
+        console.log(
+          '[cloudflare-pages-guard] Removed legacy dist/database.json monolith (Cloudflare 25 MiB asset limit).',
+        );
       }
 
       // 2. Patch standalone visual story sheets & print/unit HTML inside dist/units/
@@ -1363,7 +1456,10 @@ function cloudflarePagesAssetGuardPlugin() {
             });
           }
         } catch (err) {
-          console.warn('[cloudflare-pages-guard] Could not parse database.json for visual sheet canonicals:', err?.message || err);
+          console.warn(
+            '[cloudflare-pages-guard] Could not parse database.json for visual sheet canonicals:',
+            err?.message || err,
+          );
         }
       }
 
@@ -1514,7 +1610,10 @@ function cloudflarePagesAssetGuardPlugin() {
             totalDistFiles++;
             const sz = fs.statSync(full).size;
             if (sz >= LIMIT_BYTES) {
-              oversized.push({ file: path.relative(distDir, full), mb: (sz / (1024 * 1024)).toFixed(2) });
+              oversized.push({
+                file: path.relative(distDir, full),
+                mb: (sz / (1024 * 1024)).toFixed(2),
+              });
             }
           }
         }
@@ -1896,7 +1995,14 @@ export default defineConfig({
     host: true,
     open: false,
     watch: {
-      ignored: ['**/public/assets/infographics/**', '**/public/pdfs/**', '**/dist/**', '**/dist2/**', '**/scratch/**', '**/temp_backups/**'],
+      ignored: [
+        '**/public/assets/infographics/**',
+        '**/public/pdfs/**',
+        '**/dist/**',
+        '**/dist2/**',
+        '**/scratch/**',
+        '**/temp_backups/**',
+      ],
     },
   },
   preview: {

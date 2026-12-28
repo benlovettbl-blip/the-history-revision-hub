@@ -5643,17 +5643,17 @@ window.unitData = {
         },
         {
           "stage": 2,
-          "question": "Which two crimes were excluded from claiming medieval Church Sanctuary?",
-          "q": "Which two crimes were excluded from claiming medieval Church Sanctuary?",
+          "question": "Which criminals were barred from claiming medieval Church Sanctuary?",
+          "q": "Which criminals were barred from claiming medieval Church Sanctuary?",
           "options": [
-            "High treason and church robbery",
-            "Petty theft and tavern brawling",
-            "Accidental manslaughter and debt",
-            "Breaking post-plague wage caps"
+            "Petty thieves",
+            "High traitors",
+            "Local debtors",
+            "Armed brawlers"
           ],
-          "answer": "High treason and church robbery",
-          "a": "High treason and church robbery",
-          "explanation": "Traitors against the monarch and robbers of churches could not claim Sanctuary."
+          "answer": "High traitors",
+          "a": "High traitors",
+          "explanation": "Any felony fugitive except high traitors could claim forty days’ protection inside a consecrated church."
         },
         {
           "stage": 2,
@@ -6940,9 +6940,9 @@ window.unitData = {
           },
           {
             "stage": 2,
-            "question": "Which two crimes were excluded from claiming medieval Church Sanctuary?",
-            "answer": "High traitors against the monarch",
-            "explanation": "Traitors against the monarch and robbers of churches could not claim Sanctuary."
+            "question": "Which criminals were barred from claiming medieval Church Sanctuary?",
+            "answer": "High traitors",
+            "explanation": "Any felony fugitive except high traitors could claim forty days’ protection inside a consecrated church."
           },
           {
             "stage": 3,

@@ -8002,17 +8002,17 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Who later used Enlightenment words to expose the hypocrisy of slavery in 1774?",
+          "question": "At which 1754 meeting did Benjamin Franklin propose a united colonial council?",
           "options": [
-            "Phillis Wheatley",
-            "Abigail Adams",
-            "Anne Bradstreet",
-            "Mercy Otis Warren"
+            "The Boston Assembly",
+            "The Albany Congress",
+            "The Virginia Synod",
+            "The London Council"
           ],
-          "answer": "Phillis Wheatley",
-          "explanation": "Her writings forced white patriots to confront slavery directly.",
-          "q": "Who later used Enlightenment words to expose the hypocrisy of slavery in 1774?",
-          "a": "Phillis Wheatley"
+          "answer": "The Albany Congress",
+          "explanation": "At the 1754 Albany Congress, colonial assemblies rejected Franklin’s defence council plan as too bold.",
+          "q": "At which 1754 meeting did Benjamin Franklin propose a united colonial council?",
+          "a": "The Albany Congress"
         }
       ],
       "exam_practice": {
@@ -14632,17 +14632,17 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Which famous delegate declared “I am not a Virginian, but an American” in 1774?",
+          "question": "In which city did fifty-six delegates assemble for the First Continental Congress?",
           "options": [
-            "Patrick Henry",
-            "John Dickinson",
-            "Samuel Adams",
-            "Joseph Galloway"
+            "Williamsburg",
+            "New York City",
+            "Philadelphia",
+            "Charles Town"
           ],
-          "answer": "Patrick Henry",
-          "explanation": "His phrase captured surging inter-colonial solidarity.",
-          "q": "Which famous delegate declared “I am not a Virginian, but an American” in 1774?",
-          "a": "Patrick Henry"
+          "answer": "Philadelphia",
+          "explanation": "In September 1774, fifty-six colonial delegates gathered in Philadelphia to coordinate united resistance.",
+          "q": "In which city did fifty-six delegates assemble for the First Continental Congress?",
+          "a": "Philadelphia"
         },
         {
           "stage": 4,
@@ -14688,17 +14688,17 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Who drew the famous 1775 eyewitness engraving of Lexington Green?",
+          "question": "Which rider warned the Massachusetts countryside before dawn on 19 April 1775?",
           "options": [
-            "Amos Doolittle",
-            "Paul Revere",
-            "John Singleton Copley",
-            "Benjamin West"
+            "Samuel Adams",
+            "John Hancock",
+            "Thomas Paine",
+            "Paul Revere"
           ],
-          "answer": "Amos Doolittle",
-          "explanation": "Published swiftly from interviews in New Haven.",
-          "q": "Who drew the famous 1775 eyewitness engraving of Lexington Green?",
-          "a": "Amos Doolittle"
+          "answer": "Paul Revere",
+          "explanation": "Riders including Paul Revere alerted local minutemen as 700 British redcoats marched toward Concord.",
+          "q": "Which rider warned the Massachusetts countryside before dawn on 19 April 1775?",
+          "a": "Paul Revere"
         },
         {
           "stage": 5,
@@ -15572,6 +15572,12 @@ export default {
             "explanation": "Protesters refused to steal even an ounce for themselves."
           },
           {
+            "stage": 1,
+            "question": "When did the Boston Tea Party take place?",
+            "answer": "16 December 1773",
+            "explanation": "It triggered Britain’s fierce 1774 crackdown."
+          },
+          {
             "stage": 2,
             "question": "What did British lawmakers call the 1774 laws Americans named the Intolerable Acts?",
             "answer": "The Coercive Acts",
@@ -15606,12 +15612,6 @@ export default {
             "question": "Which British general ordered the march to Concord?",
             "answer": "General Thomas Gage",
             "explanation": "Gage governed occupied Massachusetts."
-          },
-          {
-            "stage": 5,
-            "question": "When did the Second Continental Congress first gather in Philadelphia?",
-            "answer": "Delegates reconvened in Philadelphia for the Second Congress",
-            "explanation": "Weeks after bloodshed at Lexington and Concord."
           },
           {
             "stage": 5,
