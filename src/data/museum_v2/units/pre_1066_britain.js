@@ -6,7 +6,7 @@
 export const PRE_1066_BRITAIN_CURATED = {
   pre1066_01: {
     id: 'pre1066_01',
-    wing: 'Power & Wealth',
+    wing: 'Empire & Craft',
     era: 'ancient',
     eraLabel: 'Iron Age Britain',
     sortYear: -75,
@@ -51,7 +51,7 @@ export const PRE_1066_BRITAIN_CURATED = {
 
   pre1066_02: {
     id: 'pre1066_02',
-    wing: 'Global Connections',
+    wing: 'Trade & Money',
     era: 'ancient',
     eraLabel: 'Roman Britain',
     sortYear: 400,
@@ -97,7 +97,7 @@ export const PRE_1066_BRITAIN_CURATED = {
 
   pre1066_03: {
     id: 'pre1066_03',
-    wing: 'Voices & Belief',
+    wing: 'Everyday Life',
     era: 'medieval',
     eraLabel: 'Early Medieval Britain',
     sortYear: 700,
@@ -142,7 +142,7 @@ export const PRE_1066_BRITAIN_CURATED = {
 
   pre1066_04: {
     id: 'pre1066_04',
-    wing: 'Four Nations',
+    wing: 'Empire & Craft',
     era: 'medieval',
     eraLabel: 'Early Medieval Scotland',
     sortYear: 700,
@@ -188,7 +188,7 @@ export const PRE_1066_BRITAIN_CURATED = {
 
   pre1066_05: {
     id: 'pre1066_05',
-    wing: 'Power & Craft',
+    wing: 'Empire & Craft',
     era: 'medieval',
     eraLabel: 'Late Anglo-Saxon England',
     sortYear: 900,
@@ -233,7 +233,7 @@ export const PRE_1066_BRITAIN_CURATED = {
 
   pre1066_06: {
     id: 'pre1066_06',
-    wing: 'Voices & Belief',
+    wing: 'Everyday Life',
     era: 'medieval',
     eraLabel: 'Late Anglo-Saxon England',
     sortYear: 890,

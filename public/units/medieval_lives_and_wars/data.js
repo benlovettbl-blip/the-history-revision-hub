@@ -35,7 +35,7 @@ export default {
       "enquiry_question": "How far did the parish church shape everyday medieval life beyond fear of Hell?",
       "enquiryQuestion": "How far did the parish church shape everyday medieval life beyond fear of Hell?",
       "disciplinary_focus": "evidence",
-      "prologue": "Above the church arch, red paint showed devils hauling greedy villagers towards flaming jaws. Yet down in the wooden nave, neighbours brewed ale to pay for new bells and feast together. Medieval faith mixed sharp warning with warm belonging.",
+      "prologue": "Above the church arch, red paint showed devils hauling greedy villagers towards flaming jaws, yet down in the nave neighbours brewed ale together to fund new bells. Medieval faith mixed sharp warning with warm belonging.",
       "oracy_prompt": "Was the medieval parish church mainly a place of fear or the heart of village life? Defend one side aloud using two pieces of evidence.",
       "pair_share": "Test whether medieval village faith leaned more on fear of Hell or shared community joy.",
       "do_now": {
@@ -60,6 +60,31 @@ export default {
           {
             "q": "From Medieval England, which 1215 charter forced King John to obey the law?",
             "a": "Magna Carta, sealed at Runnymede in June 1215."
+          },
+          {
+            "question": "What language were medieval church services usually spoken in?",
+            "answer": "Latin",
+            "explanation": "Parish services sounded in Latin, which few ordinary farmers understood."
+          },
+          {
+            "question": "What was the name of the deadly plague that swept England in 1348–1349?",
+            "answer": "The Black Death",
+            "explanation": "The Black Death reshaped medieval labour, faith, and village life before 1485."
+          },
+          {
+            "question": "Which dynasty ruled England from 1154 until 1485?",
+            "answer": "The Plantagenets",
+            "explanation": "Plantagenet kings ruled across the high and late Middle Ages until Bosworth."
+          },
+          {
+            "question": "What is a primary source from a village church?",
+            "answer": "A parish account book, carving, or wall painting",
+            "explanation": "Objects and accounts left by ordinary parishes reveal daily beliefs beyond royal chronicles."
+          },
+          {
+            "question": "Which battle ended the Wars of the Roses in August 1485?",
+            "answer": "Battle of Bosworth",
+            "explanation": "Henry Tudor defeated Richard III at Bosworth on 22 August 1485."
           }
         ]
       },
@@ -136,7 +161,21 @@ export default {
           "image": "/images/medieval_lives_and_wars/mlw_l1_plate_stained_glass.jpg",
           "image_alt": "Tall medieval stained-glass lancets of the Five Sisters Window inside York Minster",
           "caption": "Towering medieval stained glass such as York Minster’s Five Sisters filled stone churches with shifting seasonal light.",
-          "isReversed": true
+          "isReversed": true,
+          "plate_tabs": [
+            {
+              "label": "Stained Glass",
+              "image": "/images/medieval_lives_and_wars/mlw_l1_plate_stained_glass.jpg",
+              "image_alt": "Tall medieval stained-glass lancets of the Five Sisters Window inside York Minster",
+              "caption": "Towering medieval stained glass such as York Minster’s Five Sisters filled stone churches with shifting seasonal light."
+            },
+            {
+              "label": "Nottingham Alabaster",
+              "image": "/images/medieval_lives_and_wars/museum/mlw_mus_nottingham_alabaster.jpg",
+              "image_alt": "A carved English alabaster panel showing the Nativity with Mary resting, Joseph bearded behind, and painted ox and cradle details.",
+              "caption": "Carved in soft pale alabaster by English workshops around 1420–1450, panels like this Nativity glowed with bright red, ochre, and green paint before fading over centuries. Parishes across England and France bought them to tell Bible stories vividly in stone."
+            }
+          ]
         },
         {
           "act": 3,
@@ -344,35 +383,50 @@ export default {
           "title": "Doom Paintings & Purgatory",
           "para_ref": "[1.1–1.2]",
           "question": "Why did churches paint Doom scenes above the stone arch?",
-          "questionHeading": "Why did churches paint Doom scenes above the stone arch?"
+          "questionHeading": "Why did churches paint Doom scenes above the stone arch?",
+          "step": 1,
+          "heading": "Why did churches paint Doom scenes above the stone arch?",
+          "prose_hash": "438b239c46"
         },
         {
           "stage": 2,
           "title": "Holy Days & Church Light",
           "para_ref": "[1.3–1.4]",
           "question": "How did the church calendar shape work and rest across the year?",
-          "questionHeading": "How did the church calendar shape work and rest across the year?"
+          "questionHeading": "How did the church calendar shape work and rest across the year?",
+          "step": 2,
+          "heading": "How did the church calendar shape work and rest across the year?",
+          "prose_hash": "9d4c709d61"
         },
         {
           "stage": 3,
           "title": "Churchwardens & Ales",
           "para_ref": "[1.5–1.6]",
           "question": "How did ordinary villagers pay for roofs, bells, and candles?",
-          "questionHeading": "How did ordinary villagers pay for roofs, bells, and candles?"
+          "questionHeading": "How did ordinary villagers pay for roofs, bells, and candles?",
+          "step": 3,
+          "heading": "How did ordinary villagers pay for roofs, bells, and candles?",
+          "prose_hash": "9e624d7346"
         },
         {
           "stage": 4,
           "title": "Colour, Craft & Shrines",
           "para_ref": "[1.7–1.8]",
           "question": "Why did medieval churches feel bright and lively rather than grey?",
-          "questionHeading": "Why did medieval churches feel bright and lively rather than grey?"
+          "questionHeading": "Why did medieval churches feel bright and lively rather than grey?",
+          "step": 4,
+          "heading": "Why did medieval churches feel bright and lively rather than grey?",
+          "prose_hash": "7f939ec052"
         },
         {
           "stage": 5,
           "title": "Fear Beside Belonging",
           "para_ref": "[1.9–1.10]",
           "question": "What do visual and parish clues show beyond simple fear of Hell?",
-          "questionHeading": "What do visual and parish clues show beyond simple fear of Hell?"
+          "questionHeading": "What do visual and parish clues show beyond simple fear of Hell?",
+          "step": 5,
+          "heading": "What do visual and parish clues show beyond simple fear of Hell?",
+          "prose_hash": "0f13799ba5"
         }
       ],
       "causal_domino_spine": {
@@ -380,27 +434,42 @@ export default {
           {
             "stage": 1,
             "title": "Doom Paintings & Purgatory",
-            "link": "Latin services pushed churches to paint bold Heaven and Hell warnings overhead."
+            "link": "Latin services pushed churches to paint bold Heaven and Hell warnings overhead.",
+            "question": "Why did churches paint Doom scenes above the stone arch?",
+            "step": 1,
+            "prose_hash": "438b239c46"
           },
           {
             "stage": 2,
             "title": "Holy Days & Church Light",
-            "link": "Bells, stained glass, and roughly eighty rest days timed each village year."
+            "link": "Bells, stained glass, and roughly eighty rest days timed each village year.",
+            "question": "How did the church calendar shape work and rest across the year?",
+            "step": 2,
+            "prose_hash": "9d4c709d61"
           },
           {
             "stage": 3,
             "title": "Churchwardens & Ales",
-            "link": "Neighbours elected churchwardens and brewed church-ales to fund repairs."
+            "link": "Neighbours elected churchwardens and brewed church-ales to fund repairs.",
+            "question": "How did ordinary villagers pay for roofs, bells, and candles?",
+            "step": 3,
+            "prose_hash": "9e624d7346"
           },
           {
             "stage": 4,
             "title": "Colour, Craft & Shrines",
-            "link": "Painted alabasters, witty misericords, and pilgrimages filled daily belief."
+            "link": "Painted alabasters, witty misericords, and pilgrimages filled daily belief.",
+            "question": "Why did medieval churches feel bright and lively rather than grey?",
+            "step": 4,
+            "prose_hash": "7f939ec052"
           },
           {
             "stage": 5,
             "title": "Fear Beside Belonging",
-            "link": "Pairing murals with parish records shows warning mixed with community care."
+            "link": "Pairing murals with parish records shows warning mixed with community care.",
+            "question": "What do visual and parish clues show beyond simple fear of Hell?",
+            "step": 5,
+            "prose_hash": "0f13799ba5"
           }
         ]
       },
@@ -473,7 +542,8 @@ export default {
             "detail": "Which bright or joyful parish habits does this warning leave out?"
           }
         ],
-        "canvasPrompt": "Step 2: Using your mural clues plus parish records, explain why “medieval church equals terror only” misses half the story:"
+        "canvasPrompt": "Step 2: Using your mural clues plus parish records, explain why “medieval church equals terror only” misses half the story:",
+        "closingQuestion": "How does comparing Source A’s warning mural with church-ales and rest days change our view of medieval parish life?"
       },
       "quick_quiz": [
         {
@@ -493,30 +563,34 @@ export default {
         {
           "question": "Why did medieval churches paint large Doom scenes above the chancel arch?",
           "options": [
-            "To teach non-readers about Heaven and Hell",
+            "Few farmers understood Latin",
             "To hide damp cracks behind the altar",
             "To record exact royal tax bills every year",
             "To copy maps of local village sheep farms"
           ],
-          "answer": "To teach non-readers about Heaven and Hell",
+          "answer": "Few farmers understood Latin",
           "explanation": "Services were in Latin, so bold murals showed judgement visually.",
           "correct": 0,
           "q": "Why did medieval churches paint large Doom scenes above the chancel arch?",
-          "a": "To teach non-readers about Heaven and Hell"
+          "a": "Few farmers understood Latin",
+          "stage": 1,
+          "tier": "causal"
         },
         {
           "question": "In medieval Catholic belief, what happened in purgatory after death?",
           "options": [
             "Souls waited silently for a new king",
-            "Souls paid for sins before reaching Heaven",
+            "Prayers could shorten time in pain",
             "Souls sailed across the sea to Rome",
             "Souls returned to farm old village strips"
           ],
-          "answer": "Souls paid for sins before reaching Heaven",
+          "answer": "Prayers could shorten time in pain",
           "explanation": "Prayers on Earth were believed to shorten a soul’s time in purgatory.",
           "correct": 1,
           "q": "In medieval Catholic belief, what happened in purgatory after death?",
-          "a": "Souls paid for sins before reaching Heaven"
+          "a": "Prayers could shorten time in pain",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Which church group appears on the Hell side of Salisbury’s Doom painting?",
@@ -530,7 +604,9 @@ export default {
           "explanation": "Salisbury’s mural warned rich and poor alike about judgement.",
           "correct": 2,
           "q": "Which church group appears on the Hell side of Salisbury’s Doom painting?",
-          "a": "Both crowned kings and ordinary villagers"
+          "a": "Both crowned kings and ordinary villagers",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "What language were regular medieval parish services spoken in?",
@@ -544,7 +620,9 @@ export default {
           "explanation": "Latin united Western Europe but meant most villagers needed visual clues.",
           "correct": 3,
           "q": "What language were regular medieval parish services spoken in?",
-          "a": "Spoken in Church Latin for every parish"
+          "a": "Spoken in Church Latin for every parish",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Roughly how many rest days did Sundays and saints’ days give villagers each year?",
@@ -558,21 +636,25 @@ export default {
           "explanation": "Outside busy harvest weeks, holy days broke up hard manual work.",
           "correct": 0,
           "q": "Roughly how many rest days did Sundays and saints’ days give villagers each year?",
-          "a": "About eighty days outside harvest peaks"
+          "a": "About eighty days outside harvest peaks",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What did villagers listen to instead of clocks to mark daily time?",
           "options": [
             "Royal heralds blowing trumpets from London",
-            "Parish church bells ringing across fields",
+            "Bells and holy days",
             "Loud cannon shots fired at each midday",
             "Drummers marching beside the village mill"
           ],
-          "answer": "Parish church bells ringing across fields",
+          "answer": "Bells and holy days",
           "explanation": "Parish bells called villagers to prayer, work breaks, and meetings.",
           "correct": 1,
           "q": "What did villagers listen to instead of clocks to mark daily time?",
-          "a": "Parish church bells ringing across fields"
+          "a": "Bells and holy days",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What role did the Five Sisters Window at York Minster serve inside the building?",
@@ -586,7 +668,9 @@ export default {
           "explanation": "Tall medieval lancet windows lit huge stone interiors dramatically.",
           "correct": 2,
           "q": "What role did the Five Sisters Window at York Minster serve inside the building?",
-          "a": "It flooded stone halls with soft natural light"
+          "a": "It flooded stone halls with soft natural light",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What did the August page of the Très Riches Heures calendar picture?",
@@ -594,55 +678,63 @@ export default {
             "Soldiers loading heavy cannons before Paris",
             "Builders digging ditches around Welsh towns",
             "Bishops signing peace treaties inside London",
-            "Grain harvesters working beneath a sky chart"
+            "Ploughing and prayers"
           ],
-          "answer": "Grain harvesters working beneath a sky chart",
+          "answer": "Ploughing and prayers",
           "explanation": "It paired seasonal farm labour with noble falconers and zodiac rings.",
           "correct": 3,
           "q": "What did the August page of the Très Riches Heures calendar picture?",
-          "a": "Grain harvesters working beneath a sky chart"
+          "a": "Ploughing and prayers",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What caution must historians note about the Très Riches Heures calendar book?",
           "options": [
-            "It was made for a rich French duke, not peasants",
+            "Roughly eighty rest days",
             "It was painted as a modern school poster",
             "It was copied backwards after King Henry VIII died",
             "It hides every single person out of view"
           ],
-          "answer": "It was made for a rich French duke, not peasants",
+          "answer": "Roughly eighty rest days",
           "explanation": "Provenance matters: it reflects an elite patron’s view of country life.",
           "correct": 0,
           "q": "What caution must historians note about the Très Riches Heures calendar book?",
-          "a": "It was made for a rich French duke, not peasants"
+          "a": "Roughly eighty rest days",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Who were churchwardens in a late medieval English village?",
           "options": [
             "Soldiers sent from London to guard bridges",
-            "Local villagers chosen to run parish funds",
+            "Hold keys, tally coins, and mend lead",
             "Royal tax clerks who lived across the sea",
             "Wandering singers hired for royal weddings"
           ],
-          "answer": "Local villagers chosen to run parish funds",
+          "answer": "Hold keys, tally coins, and mend lead",
           "explanation": "Ordinary parishioners managed keys, budgets, bells, and roof repairs.",
           "correct": 1,
           "q": "Who were churchwardens in a late medieval English village?",
-          "a": "Local villagers chosen to run parish funds"
+          "a": "Hold keys, tally coins, and mend lead",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Why did villages hold a Whitsun church-ale beside the churchyard?",
           "options": [
             "To punish neighbours who forgot Latin songs",
             "To test which farmer owned the fastest horse",
-            "To raise parish repair money through a feast",
+            "Selling ale, bread, and games",
             "To replace bishops during every cold summer"
           ],
-          "answer": "To raise parish repair money through a feast",
+          "answer": "Selling ale, bread, and games",
           "explanation": "Selling brewed ale and food funded roofs, bells, and painted screens.",
           "correct": 2,
           "q": "Why did villages hold a Whitsun church-ale beside the churchyard?",
-          "a": "To raise parish repair money through a feast"
+          "a": "Selling ale, bread, and games",
+          "stage": 3,
+          "tier": "causal"
         },
         {
           "question": "What did a local medieval parish guild mainly raise pennies for?",
@@ -650,27 +742,31 @@ export default {
             "Sea voyages carrying silk down to Cairo",
             "Iron chains locking bridges along the Thames",
             "Private stone castles built for rich knights",
-            "Candle lights, prayers, and caring for sick folk"
+            "Buy wax candles and pray for friends"
           ],
-          "answer": "Candle lights, prayers, and caring for sick folk",
+          "answer": "Buy wax candles and pray for friends",
           "explanation": "Guilds acted as mutual aid groups combining faith and neighbourly help.",
           "correct": 3,
           "q": "What did a local medieval parish guild mainly raise pennies for?",
-          "a": "Candle lights, prayers, and caring for sick folk"
+          "a": "Buy wax candles and pray for friends",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Which town became famous for carving painted alabaster altar panels?",
           "options": [
-            "Nottingham workshops in the English Midlands",
+            "Nottingham",
             "Stirling market halls north of Edinburgh",
             "Milford Haven docks along western Wales",
             "Harfleur harbour across the wide English Channel"
           ],
-          "answer": "Nottingham workshops in the English Midlands",
+          "answer": "Nottingham",
           "explanation": "Nottingham alabasters were exported to parishes right across Europe.",
           "correct": 0,
           "q": "Which town became famous for carving painted alabaster altar panels?",
-          "a": "Nottingham workshops in the English Midlands"
+          "a": "Nottingham",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What does surviving ochre and red paint on medieval carvings disprove?",
@@ -684,21 +780,25 @@ export default {
           "explanation": "Original pigments prove medieval interiors glowed with rich colour.",
           "correct": 1,
           "q": "What does surviving ochre and red paint on medieval carvings disprove?",
-          "a": "That medieval churches looked bare grey stone"
+          "a": "That medieval churches looked bare grey stone",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Where were carved wooden misericords hidden inside a church?",
           "options": [
             "Buried beneath grave stones outside the gate",
             "Nailed high across the wooden roof ridge",
-            "Tucked under folding wooden choir seats",
+            "Beneath choir seats",
             "Sealed inside leather chests beside the road"
           ],
-          "answer": "Tucked under folding wooden choir seats",
+          "answer": "Beneath choir seats",
           "explanation": "Carvers decorated undersides of seats with birds, beasts, and wit.",
           "correct": 2,
           "q": "Where were carved wooden misericords hidden inside a church?",
-          "a": "Tucked under folding wooden choir seats"
+          "a": "Beneath choir seats",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Why might historians miss medieval humour if they read only sermons?",
@@ -706,55 +806,63 @@ export default {
             "Sermons were carved only on tiny sea shells",
             "Sermons always praised local ale feasts first",
             "Sermons banned every word about farm animals",
-            "Sermons focused mainly on sin and warning"
+            "Warned about sin and judgement"
           ],
-          "answer": "Sermons focused mainly on sin and warning",
+          "answer": "Warned about sin and judgement",
           "explanation": "Objects like misericords capture playful everyday culture omitted in sermons.",
           "correct": 3,
           "q": "Why might historians miss medieval humour if they read only sermons?",
-          "a": "Sermons focused mainly on sin and warning"
+          "a": "Warned about sin and judgement",
+          "stage": 5,
+          "tier": "causal"
         },
         {
           "question": "What goal led ordinary families to walk on a pilgrimage?",
           "options": [
-            "Seeking healing, blessing, or forgiveness at shrines",
+            "To ask saints for cures",
             "Selling wool directly to Italian princes",
             "Voting for a new mayor inside York Minster",
             "Claiming empty land beside the distant Scottish border"
           ],
-          "answer": "Seeking healing, blessing, or forgiveness at shrines",
+          "answer": "To ask saints for cures",
           "explanation": "Shrines like Canterbury and Walsingham drew hopeful pilgrims on foot.",
           "correct": 0,
           "q": "What goal led ordinary families to walk on a pilgrimage?",
-          "a": "Seeking healing, blessing, or forgiveness at shrines"
+          "a": "To ask saints for cures",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Why did dying villagers sometimes leave a cow inside a parish will?",
           "options": [
             "So royal clerks repaid debts in Normandy",
-            "So its milk sales funded Sunday altar candles",
+            "Roughly eighty rest days across every year",
             "So archers roasted beef outside village walls",
             "So painters mixed milk into castle mortar"
           ],
-          "answer": "So its milk sales funded Sunday altar candles",
+          "answer": "Roughly eighty rest days across every year",
           "explanation": "Endowing a light showed parish devotion and asked for ongoing prayers.",
           "correct": 1,
           "q": "Why did dying villagers sometimes leave a cow inside a parish will?",
-          "a": "So its milk sales funded Sunday altar candles"
+          "a": "Roughly eighty rest days across every year",
+          "stage": 2,
+          "tier": "causal"
         },
         {
           "question": "Which statement gives the fairest verdict on medieval parish churches?",
           "options": [
             "They ran strictly through fear and silent Church Latin",
             "They served only wealthy nobles in stone gowns",
-            "They mixed sharp moral warnings with warm community",
+            "Warnings, festivals, colour, and neighbourly help",
             "They mattered only after Henry VIII took power"
           ],
-          "answer": "They mixed sharp moral warnings with warm community",
+          "answer": "Warnings, festivals, colour, and neighbourly help",
           "explanation": "Doom murals sat alongside rest days, church-ales, art, and mutual care.",
           "correct": 2,
           "q": "Which statement gives the fairest verdict on medieval parish churches?",
-          "a": "They mixed sharp moral warnings with warm community"
+          "a": "Warnings, festivals, colour, and neighbourly help",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Which modern historian’s parish approach inspires looking at ordinary accounts?",
@@ -762,13 +870,15 @@ export default {
             "Watching only modern castle battle films",
             "Counting only royal treaties signed in France",
             "Skipping everything built before the year 1509",
-            "Reading village books and church objects closely"
+            "Visual clues and parish accounts"
           ],
-          "answer": "Reading village books and church objects closely",
+          "answer": "Visual clues and parish accounts",
           "explanation": "Micro-history rebuilds everyday lived faith from parish records.",
           "correct": 3,
           "q": "Which modern historian’s parish approach inspires looking at ordinary accounts?",
-          "a": "Reading village books and church objects closely"
+          "a": "Visual clues and parish accounts",
+          "stage": 5,
+          "tier": "recall"
         }
       ],
       "visual_story_sheet": {
@@ -884,35 +994,86 @@ export default {
       "hero_image": "/images/medieval_lives_and_wars/mlw_l2_banner.jpg",
       "banner_position": "center 42%",
       "banner_caption": "Fontevraud Abbey in France, led for centuries by powerful abbesses and chosen by Queen Eleanor of Aquitaine as her final resting place.",
-      "enquiry": "How similar were the ways Eleanor of Aquitaine, Margery Kempe, and Margaret Paston exercised power in a man’s world?",
-      "enquiry_question": "How similar were the ways Eleanor of Aquitaine, Margery Kempe, and Margaret Paston exercised power in a man’s world?",
-      "enquiryQuestion": "How similar were the ways Eleanor of Aquitaine, Margery Kempe, and Margaret Paston exercised power in a man’s world?",
+      "enquiry": "How similarly did Eleanor, Margery Kempe, and Margaret Paston exercise power in a man’s world?",
+      "enquiry_question": "How similarly did Eleanor, Margery Kempe, and Margaret Paston exercise power in a man’s world?",
+      "enquiryQuestion": "How similarly did Eleanor, Margery Kempe, and Margaret Paston exercise power in a man’s world?",
       "disciplinary_focus": "similarity_difference",
-      "prologue": "Stone carvers laid Queen Eleanor of Aquitaine on her tomb holding an open book, not a needle. Two centuries later, a Norfolk wife asked her husband for crossbows, poleaxes, and a pound of almonds in one breath. Power wore many disguises.",
+      "prologue": "Queen Eleanor of Aquitaine lay carved on her tomb holding an open book, and two centuries later a Norfolk wife asked her husband for crossbows, poleaxes, and almonds in one breath. Power wore many disguises.",
       "oracy_prompt": "Who faced the tougher barrier to being heard — a gentry wife defending a manor, or an illiterate townswoman challenging bishops? Pick one and give a reason.",
       "pair_share": "Compare royal, spiritual, and household power across three medieval social ranks.",
       "do_now": {
-        "is_baseline": false,
+        "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "q": "From Enquiry 1, what did a Doom painting warn villagers about?",
-            "a": "Judgement for sin, showing Heaven on one side and Hell on the other."
+            "stage": 1,
+            "tier": "recall",
+            "question": "In medieval Catholic belief, what happened in purgatory after death?",
+            "answer": "Prayers could shorten time in pain",
+            "explanation": "Prayers on Earth were believed to shorten a soul’s time in purgatory."
           },
           {
-            "q": "From Enquiry 1, who managed local parish money and bell repairs?",
-            "a": "Two elected villagers called churchwardens."
+            "stage": 2,
+            "tier": "recall",
+            "question": "Roughly how many rest days did Sundays and saints’ days give villagers each year?",
+            "answer": "About eighty days outside harvest peaks",
+            "explanation": "Outside busy harvest weeks, holy days broke up hard manual work."
           },
           {
-            "q": "From Enquiry 1, what did a Whitsun church-ale raise money for?",
-            "a": "Upkeep of the parish church, bells, screens, and candles."
+            "stage": 2,
+            "tier": "recall",
+            "question": "What did villagers listen to instead of clocks to mark daily time?",
+            "answer": "Bells and holy days",
+            "explanation": "Parish bells called villagers to prayer, work breaks, and meetings."
           },
           {
-            "q": "From Medieval England, which widow’s rights clause appeared in Magna Carta?",
-            "a": "Clause 7 protected widows from being forced straight into another marriage."
+            "stage": 3,
+            "tier": "recall",
+            "question": "Who were churchwardens in a late medieval English village?",
+            "answer": "Hold keys, tally coins, and mend lead",
+            "explanation": "Ordinary parishioners managed keys, budgets, bells, and roof repairs."
           },
           {
-            "q": "From Before 1066, which Mercian woman fortified Chester against Viking armies?",
-            "a": "Æthelflæd, Lady of the Mercians."
+            "stage": 4,
+            "tier": "recall",
+            "question": "Which town became famous for carving painted alabaster altar panels?",
+            "answer": "Nottingham",
+            "explanation": "Nottingham alabasters were exported to parishes right across Europe."
+          },
+          {
+            "stage": 4,
+            "tier": "recall",
+            "question": "What does surviving ochre and red paint on medieval carvings disprove?",
+            "answer": "That medieval churches looked bare grey stone",
+            "explanation": "Original pigments prove medieval interiors glowed with rich colour."
+          },
+          {
+            "stage": 5,
+            "tier": "recall",
+            "question": "Which church group appears on the Hell side of Salisbury’s Doom painting?",
+            "answer": "Both crowned kings and ordinary villagers",
+            "explanation": "Salisbury’s mural warned rich and poor alike about judgement."
+          },
+          {
+            "stage": 5,
+            "tier": "recall",
+            "question": "What language were regular medieval parish services spoken in?",
+            "answer": "Spoken in Church Latin for every parish",
+            "explanation": "Latin united Western Europe but meant most villagers needed visual clues."
+          },
+          {
+            "stage": 1,
+            "tier": "causal",
+            "question": "Why did medieval churches paint large Doom scenes above the chancel arch?",
+            "answer": "Few farmers understood Latin",
+            "explanation": "Services were in Latin, so bold murals showed judgement visually."
+          },
+          {
+            "stage": 3,
+            "tier": "causal",
+            "question": "Why did villages hold a Whitsun church-ale beside the churchyard?",
+            "answer": "Selling ale, bread, and games",
+            "explanation": "Selling brewed ale and food funded roofs, bells, and painted screens."
           }
         ]
       },
@@ -1011,7 +1172,21 @@ export default {
           "image": "/images/medieval_lives_and_wars/mlw_l2_plate_scribes_women.jpg",
           "image_alt": "Medieval miniature showing author Christine de Pizan seated at her desk writing a book with a quill pen",
           "caption": "Christine de Pizan earned fame as a working author across early 15th-century Europe, defending women’s learning.",
-          "isReversed": true
+          "isReversed": true,
+          "plate_tabs": [
+            {
+              "label": "Medieval Scribes",
+              "image": "/images/medieval_lives_and_wars/mlw_l2_plate_scribes_women.jpg",
+              "image_alt": "Medieval miniature showing author Christine de Pizan seated at her desk writing a book with a quill pen",
+              "caption": "Christine de Pizan earned fame as a working author across early 15th-century Europe, defending women’s learning."
+            },
+            {
+              "label": "Book of Hours",
+              "image": "/images/medieval_lives_and_wars/museum/mlw_mus_book_of_hours.jpg",
+              "image_alt": "Illuminated 15th-century Book of Hours page showing a candlelit funeral service above a skeleton drawn inside the gold letter R.",
+              "caption": "Books of Hours were late medieval bestsellers, often owned by women who prayed from them at home and passed them down inside family wills. This painted page opens the Office of the Dead, pairing candlelit black robes with bright floral borders."
+            }
+          ]
         },
         {
           "act": 5,
@@ -1205,35 +1380,50 @@ export default {
           "title": "Eleanor’s Royal Power",
           "para_ref": "[2.1–2.2]",
           "question": "How did Eleanor of Aquitaine stay powerful into her late sixties?",
-          "questionHeading": "How did Eleanor of Aquitaine stay powerful into her late sixties?"
+          "questionHeading": "How did Eleanor of Aquitaine stay powerful into her late sixties?",
+          "step": 1,
+          "heading": "How did Eleanor of Aquitaine stay powerful into her late sixties?",
+          "prose_hash": "9fed0023b1"
         },
         {
           "stage": 2,
           "title": "Margery Kempe’s Voice",
           "para_ref": "[2.3–2.4]",
           "question": "How did Margery Kempe challenge bishops without writing a word herself?",
-          "questionHeading": "How did Margery Kempe challenge bishops without writing a word herself?"
+          "questionHeading": "How did Margery Kempe challenge bishops without writing a word herself?",
+          "step": 2,
+          "heading": "How did Margery Kempe challenge bishops without writing a word herself?",
+          "prose_hash": "328f017c60"
         },
         {
           "stage": 3,
           "title": "Margaret Paston’s Manor",
           "para_ref": "[2.5–2.6]",
           "question": "What does Margaret Paston’s 1448 letter show about gentry wives?",
-          "questionHeading": "What does Margaret Paston’s 1448 letter show about gentry wives?"
+          "questionHeading": "What does Margaret Paston’s 1448 letter show about gentry wives?",
+          "step": 3,
+          "heading": "What does Margaret Paston’s 1448 letter show about gentry wives?",
+          "prose_hash": "cae112ddc8"
         },
         {
           "stage": 4,
           "title": "Ordinary Work & Survival",
           "para_ref": "[2.7–2.8]",
           "question": "Why do royal and gentry women survive more clearly in written records?",
-          "questionHeading": "Why do royal and gentry women survive more clearly in written records?"
+          "questionHeading": "Why do royal and gentry women survive more clearly in written records?",
+          "step": 4,
+          "heading": "Why do royal and gentry women survive more clearly in written records?",
+          "prose_hash": "5c5f869d8f"
         },
         {
           "stage": 5,
           "title": "Comparing Female Agency",
           "para_ref": "[2.9–2.10]",
           "question": "What linked all three women despite their very different social ranks?",
-          "questionHeading": "What linked all three women despite their very different social ranks?"
+          "questionHeading": "What linked all three women despite their very different social ranks?",
+          "step": 5,
+          "heading": "What linked all three women despite their very different social ranks?",
+          "prose_hash": "4a8df90d66"
         }
       ],
       "causal_domino_spine": {
@@ -1241,27 +1431,42 @@ export default {
           {
             "stage": 1,
             "title": "Eleanor’s Royal Power",
-            "link": "Eleanor governed Aquitaine and acted as Richard I’s regent from London."
+            "link": "Eleanor governed Aquitaine and acted as Richard I’s regent from London.",
+            "question": "How did Eleanor of Aquitaine stay powerful into her late sixties?",
+            "step": 1,
+            "prose_hash": "9fed0023b1"
           },
           {
             "stage": 2,
             "title": "Margery Kempe’s Voice",
-            "link": "Margery debated churchmen and dictated England’s earliest autobiography."
+            "link": "Margery debated churchmen and dictated England’s earliest autobiography.",
+            "question": "How did Margery Kempe challenge bishops without writing a word herself?",
+            "step": 2,
+            "prose_hash": "328f017c60"
           },
           {
             "stage": 3,
             "title": "Margaret Paston’s Manor",
-            "link": "Margaret ordered crossbows and almonds while holding Gresham Manor alone."
+            "link": "Margaret ordered crossbows and almonds while holding Gresham Manor alone.",
+            "question": "What does Margaret Paston’s 1448 letter show about gentry wives?",
+            "step": 3,
+            "prose_hash": "cae112ddc8"
           },
           {
             "stage": 4,
             "title": "Ordinary Work & Survival",
-            "link": "Working women filled towns, though castles preserved elite ink far better."
+            "link": "Working women filled towns, though castles preserved elite ink far better.",
+            "question": "Why do royal and gentry women survive more clearly in written records?",
+            "step": 4,
+            "prose_hash": "5c5f869d8f"
           },
           {
             "stage": 5,
             "title": "Comparing Female Agency",
-            "link": "Across ranks, women pushed back against male laws using faith, wit, and letters."
+            "link": "Across ranks, women pushed back against male laws using faith, wit, and letters.",
+            "question": "What linked all three women despite their very different social ranks?",
+            "step": 5,
+            "prose_hash": "4a8df90d66"
           }
         ]
       },
@@ -1366,30 +1571,34 @@ export default {
         {
           "question": "What lands belonged to Eleanor of Aquitaine by her own birth?",
           "options": [
-            "Rich duchies inside southern France",
+            "Rich lands in southern France",
             "Northern castles beside the Scottish border",
             "Coastal towns along the Baltic shoreline",
             "Trading ports along the Nile Delta"
           ],
-          "answer": "Rich duchies inside southern France",
+          "answer": "Rich lands in southern France",
           "explanation": "Aquitaine made Eleanor one of the wealthiest rulers in Europe.",
           "correct": 0,
           "q": "What lands belonged to Eleanor of Aquitaine by her own birth?",
-          "a": "Rich duchies inside southern France"
+          "a": "Rich lands in southern France",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What role did Eleanor play while King Richard I sailed on crusade?",
           "options": [
             "Abbess running a quiet Suffolk school",
-            "Regent governing England in his absence",
+            "Regent when Richard I sailed on crusade",
             "Merchant selling wool to Flemish weavers",
             "Chronicler writing poems inside Canterbury"
           ],
-          "answer": "Regent governing England in his absence",
+          "answer": "Regent when Richard I sailed on crusade",
           "explanation": "Freed at age sixty-seven, she collected taxes and kept royal order.",
           "correct": 1,
           "q": "What role did Eleanor play while King Richard I sailed on crusade?",
-          "a": "Regent governing England in his absence"
+          "a": "Regent when Richard I sailed on crusade",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What object does Eleanor hold on her painted tomb effigy at Fontevraud?",
@@ -1403,7 +1612,9 @@ export default {
           "explanation": "The book highlights royal learning and authority rather than domestic chores.",
           "correct": 2,
           "q": "What object does Eleanor hold on her painted tomb effigy at Fontevraud?",
-          "a": "An open book held across her hands"
+          "a": "An open book held across her hands",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Which town was Margery Kempe’s busy home port?",
@@ -1411,13 +1622,15 @@ export default {
             "Salisbury beside the southern plains",
             "Stirling above the Scottish river",
             "Harlech along the Welsh shoreline",
-            "King’s Lynn on the Norfolk coast"
+            "King’s Lynn"
           ],
-          "answer": "King’s Lynn on the Norfolk coast",
+          "answer": "King’s Lynn",
           "explanation": "Margery ran a brewing business in bustling King’s Lynn.",
           "correct": 3,
           "q": "Which town was Margery Kempe’s busy home port?",
-          "a": "King’s Lynn on the Norfolk coast"
+          "a": "King’s Lynn",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "How many children did Margery Kempe bear before her pilgrimages?",
@@ -1431,7 +1644,9 @@ export default {
           "explanation": "Her life covered motherhood, business, pilgrimage, and bold public speaking.",
           "correct": 0,
           "q": "How many children did Margery Kempe bear before her pilgrimages?",
-          "a": "She bore fourteen children in total"
+          "a": "She bore fourteen children in total",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Why is The Book of Margery Kempe famous in English literature?",
@@ -1445,21 +1660,25 @@ export default {
           "explanation": "She dictated her life experiences to scribes around 1436 to 1438.",
           "correct": 1,
           "q": "Why is The Book of Margery Kempe famous in English literature?",
-          "a": "It marks the earliest English autobiography"
+          "a": "It marks the earliest English autobiography",
+          "stage": 2,
+          "tier": "causal"
         },
         {
           "question": "How did Margery answer York’s archbishop when accused of illegal preaching?",
           "options": [
             "She denied entering any church ever again",
             "She paid heavy fines with silver pennies",
-            "She claimed she used everyday talk, not pulpits",
+            "Answered back cleanly",
             "She fled silently across the foggy northern hills"
           ],
-          "answer": "She claimed she used everyday talk, not pulpits",
+          "answer": "Answered back cleanly",
           "explanation": "She stayed inside Church rules while refusing to give up her voice.",
           "correct": 2,
           "q": "How did Margery answer York’s archbishop when accused of illegal preaching?",
-          "a": "She claimed she used everyday talk, not pulpits"
+          "a": "Answered back cleanly",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Who did Margery Kempe visit in Norwich to check her visions?",
@@ -1467,41 +1686,47 @@ export default {
             "Queen Eleanor staying near the river",
             "Margaret Paston packing wooden bows",
             "John Ball hiding before Blackheath",
-            "Julian of Norwich, a respected mystic"
+            "White pilgrim cloak and loud cries"
           ],
-          "answer": "Julian of Norwich, a respected mystic",
+          "answer": "White pilgrim cloak and loud cries",
           "explanation": "BL Add MS 61823 records her meeting with “Dame Jelyan”.",
           "correct": 3,
           "q": "Who did Margery Kempe visit in Norwich to check her visions?",
-          "a": "Julian of Norwich, a respected mystic"
+          "a": "White pilgrim cloak and loud cries",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "When was the only surviving copy of Margery’s book rediscovered?",
           "options": [
-            "It turned up in a Yorkshire cupboard in 1934",
+            "England’s earliest surviving autobiography",
             "It surfaced inside a London vault in 1588",
             "It washed ashore near Dover Castle harbour in 1815",
             "It sat inside York Minster from 1450"
           ],
-          "answer": "It turned up in a Yorkshire cupboard in 1934",
+          "answer": "England’s earliest surviving autobiography",
           "explanation": "Until 1934, readers knew only short printed extracts from 1501.",
           "correct": 0,
           "q": "When was the only surviving copy of Margery’s book rediscovered?",
-          "a": "It turned up in a Yorkshire cupboard in 1934"
+          "a": "England’s earliest surviving autobiography",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What social rank did the Paston family belong to?",
           "options": [
             "Royal princes ruling overseas lands",
-            "Landowning gentry below great barons",
+            "Gentry Paston family",
             "Unfree serfs tied to one strip farm",
             "Foreign merchants living near London"
           ],
-          "answer": "Landowning gentry below great barons",
+          "answer": "Gentry Paston family",
           "explanation": "The Pastons rose through law and property in 15th-century Norfolk.",
           "correct": 1,
           "q": "What social rank did the Paston family belong to?",
-          "a": "Landowning gentry below great barons"
+          "a": "Gentry Paston family",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Why did Margaret Paston hold Gresham Manor alone in 1448?",
@@ -1515,7 +1740,9 @@ export default {
           "explanation": "Absent husbands left gentry wives directing daily estate defence.",
           "correct": 2,
           "q": "Why did Margaret Paston hold Gresham Manor alone in 1448?",
-          "a": "John Paston was away in London on law work"
+          "a": "John Paston was away in London on law work",
+          "stage": 3,
+          "tier": "causal"
         },
         {
           "question": "Why did Margaret ask for crossbows rather than longbows in 1448?",
@@ -1523,13 +1750,15 @@ export default {
             "Longbows rusted faster in Norfolk rain",
             "Crossbows cost only half a silver penny",
             "Laws banned longbows inside every town",
-            "Low house ceilings blocked tall longbows"
+            "Houses were too low for a longbow"
           ],
-          "answer": "Low house ceilings blocked tall longbows",
+          "answer": "Houses were too low for a longbow",
           "explanation": "She gave clear tactical advice about defending cramped indoor rooms.",
           "correct": 3,
           "q": "Why did Margaret ask for crossbows rather than longbows in 1448?",
-          "a": "Low house ceilings blocked tall longbows"
+          "a": "Houses were too low for a longbow",
+          "stage": 3,
+          "tier": "causal"
         },
         {
           "question": "Which household goods did Margaret request beside poleaxes and armour?",
@@ -1543,35 +1772,41 @@ export default {
           "explanation": "Her letter blends armed defence and motherly shopping seamlessly.",
           "correct": 0,
           "q": "Which household goods did Margaret request beside poleaxes and armour?",
-          "a": "Almonds, sugar, and woollen cloth for gowns"
+          "a": "Almonds, sugar, and woollen cloth for gowns",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Who was Christine de Pizan in early 15th-century Europe?",
           "options": [
             "A Welsh princess fighting at Bannockburn",
-            "A working female author defending women’s worth",
+            "French scholar publishing books",
             "A Scottish chronicler sketching Stirling",
             "An English sheriff guarding London’s bridge"
           ],
-          "answer": "A working female author defending women’s worth",
+          "answer": "French scholar publishing books",
           "explanation": "Widowed young, she supported her family directly by writing books.",
           "correct": 1,
           "q": "Who was Christine de Pizan in early 15th-century Europe?",
-          "a": "A working female author defending women’s worth"
+          "a": "French scholar publishing books",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "How did illiterate women like Margery still leave written records?",
           "options": [
             "They carved stories onto stone roads",
             "They painted family maps inside church roofs",
-            "They dictated words aloud to paid scribes",
+            "Spoke through scribes",
             "They stamped coins inside London’s Tower"
           ],
-          "answer": "They dictated words aloud to paid scribes",
+          "answer": "Spoke through scribes",
           "explanation": "Medieval women controlled written content even without holding the quill.",
           "correct": 2,
           "q": "How did illiterate women like Margery still leave written records?",
-          "a": "They dictated words aloud to paid scribes"
+          "a": "Spoke through scribes",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Why do royal and gentry women survive far better in records than peasants?",
@@ -1585,35 +1820,41 @@ export default {
           "explanation": "Survival bias hides millions of ordinary brewing and farming women.",
           "correct": 3,
           "q": "Why do royal and gentry women survive far better in records than peasants?",
-          "a": "Castles and abbeys kept paper safe longer"
+          "a": "Castles and abbeys kept paper safe longer",
+          "stage": 4,
+          "tier": "causal"
         },
         {
           "question": "What does Queen Mary’s Psalter feast page remind historians to check?",
           "options": [
-            "Whose lives costly art tends to highlight",
+            "Raised taxes and freed prisoners",
             "How cheap painted parchment pages felt to buy",
             "Why fiddlers never played inside halls",
             "How peasants built stone towers alone"
           ],
-          "answer": "Whose lives costly art tends to highlight",
+          "answer": "Raised taxes and freed prisoners",
           "explanation": "Expensive illuminated art spotlights elites over everyday workers.",
           "correct": 0,
           "q": "What does Queen Mary’s Psalter feast page remind historians to check?",
-          "a": "Whose lives costly art tends to highlight"
+          "a": "Raised taxes and freed prisoners",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What does the term agency mean in history?",
           "options": [
             "Holding the highest crown in a kingdom",
-            "Being able to choose and act inside limits",
+            "Push back against strict limits",
             "Owning ten wooden ships on the coast",
             "Never facing any law or critic at all"
           ],
-          "answer": "Being able to choose and act inside limits",
+          "answer": "Push back against strict limits",
           "explanation": "Agency captures real decision-making even under unfair rules.",
           "correct": 1,
           "q": "What does the term agency mean in history?",
-          "a": "Being able to choose and act inside limits"
+          "a": "Push back against strict limits",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "What shared limit still faced Eleanor, Margery, and Margaret?",
@@ -1627,7 +1868,9 @@ export default {
           "explanation": "Even powerful women worked around male-run legal and Church power.",
           "correct": 2,
           "q": "What shared limit still faced Eleanor, Margery, and Margaret?",
-          "a": "Male kings, husbands, and clergy held top law"
+          "a": "Male kings, husbands, and clergy held top law",
+          "stage": 5,
+          "tier": "causal"
         },
         {
           "question": "Why do historians avoid teaching only queens when studying medieval women?",
@@ -1641,7 +1884,9 @@ export default {
           "explanation": "Pairing royal, urban, and gentry women builds a truthful spectrum.",
           "correct": 3,
           "q": "Why do historians avoid teaching only queens when studying medieval women?",
-          "a": "It hides agency across town and manor ranks"
+          "a": "It hides agency across town and manor ranks",
+          "stage": 5,
+          "tier": "causal"
         }
       ],
       "visual_story_sheet": {
@@ -1761,31 +2006,82 @@ export default {
       "enquiry_question": "Why did England’s kings conquer Wales yet fail to keep control of Scotland?",
       "enquiryQuestion": "Why did England’s kings conquer Wales yet fail to keep control of Scotland?",
       "disciplinary_focus": "causation",
-      "prologue": "Medieval Britain was never one single country. Welsh princes ruled by their own ancient laws, and Scottish kings led a proud northern kingdom. Yet by 1320, Edward’s stone castles held Wales tight while Scottish spears had broken English rule.",
+      "prologue": "Medieval Britain was never one single country, with Welsh princes guarding ancient laws and Scottish kings leading a proud northern realm. Yet by 1320, Edward’s stone castles held Wales tight while Scottish spears had broken English rule.",
       "oracy_prompt": "Rank leadership, terrain and castles, and national law or identity from most to least decisive for why Scotland stayed independent.",
       "pair_share": "Test which cause mattered most in keeping Scotland free while Wales fell.",
       "do_now": {
-        "is_baseline": false,
+        "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "q": "From Enquiry 2, what did Eleanor, Margery, and Margaret all use to keep influence?",
-            "a": "Letters, books, faith, or spoken words shaped via scribes despite male laws."
+            "stage": 1,
+            "tier": "recall",
+            "question": "What lands belonged to Eleanor of Aquitaine by her own birth?",
+            "answer": "Rich lands in southern France",
+            "explanation": "Aquitaine made Eleanor one of the wealthiest rulers in Europe."
           },
           {
-            "q": "From Enquiry 2, why do historians avoid studying only queens for women’s history?",
-            "a": "Because urban and gentry women also held strong agency across society."
+            "stage": 2,
+            "tier": "recall",
+            "question": "Which town was Margery Kempe’s busy home port?",
+            "answer": "King’s Lynn",
+            "explanation": "Margery ran a brewing business in bustling King’s Lynn."
           },
           {
-            "q": "From Enquiry 1, what kind of local person managed parish church funds?",
-            "a": "Elected churchwardens chosen from ordinary village neighbours."
+            "stage": 2,
+            "tier": "recall",
+            "question": "How many children did Margery Kempe bear before her pilgrimages?",
+            "answer": "She bore fourteen children in total",
+            "explanation": "Her life covered motherhood, business, pilgrimage, and bold public speaking."
           },
           {
-            "q": "From Before 1066, which Welsh monument in Powys honoured resistance to Mercia?",
-            "a": "The Pillar of Eliseg, raised in the early 9th century."
+            "stage": 3,
+            "tier": "recall",
+            "question": "What social rank did the Paston family belong to?",
+            "answer": "Gentry Paston family",
+            "explanation": "The Pastons rose through law and property in 15th-century Norfolk."
           },
           {
-            "q": "From Medieval England, why did castles help William I control conquered England?",
-            "a": "Stone and timber forts intimidated locals, guarded roads, and sheltered soldiers."
+            "stage": 4,
+            "tier": "recall",
+            "question": "Who was Christine de Pizan in early 15th-century Europe?",
+            "answer": "French scholar publishing books",
+            "explanation": "Widowed young, she supported her family directly by writing books."
+          },
+          {
+            "stage": 5,
+            "tier": "recall",
+            "question": "What does the term agency mean in history?",
+            "answer": "Push back against strict limits",
+            "explanation": "Agency captures real decision-making even under unfair rules."
+          },
+          {
+            "stage": 1,
+            "tier": "recall",
+            "question": "What role did Eleanor play while King Richard I sailed on crusade?",
+            "answer": "Regent when Richard I sailed on crusade",
+            "explanation": "Freed at age sixty-seven, she collected taxes and kept royal order."
+          },
+          {
+            "stage": 3,
+            "tier": "causal",
+            "question": "Why did Margaret Paston hold Gresham Manor alone in 1448?",
+            "answer": "John Paston was away in London on law work",
+            "explanation": "Absent husbands left gentry wives directing daily estate defence."
+          },
+          {
+            "stage": 4,
+            "tier": "recall",
+            "question": "How did illiterate women like Margery still leave written records?",
+            "answer": "Spoke through scribes",
+            "explanation": "Medieval women controlled written content even without holding the quill."
+          },
+          {
+            "stage": 5,
+            "tier": "causal",
+            "question": "What shared limit still faced Eleanor, Margery, and Margaret?",
+            "answer": "Male kings, husbands, and clergy held top law",
+            "explanation": "Even powerful women worked around male-run legal and Church power."
           }
         ]
       },
@@ -1862,7 +2158,21 @@ export default {
           "image": "/images/medieval_lives_and_wars/mlw_l3_plate_caernarfon.jpg",
           "image_alt": "Lithograph showing the tall octagonal Eagle Tower and seafront walls of Caernarfon Castle in Wales",
           "caption": "Caernarfon’s polygonal towers echoed imperial Roman walls, showing Edward I built to rule permanently rather than raid.",
-          "isReversed": true
+          "isReversed": true,
+          "plate_tabs": [
+            {
+              "label": "Caernarfon Castle",
+              "image": "/images/medieval_lives_and_wars/mlw_l3_plate_caernarfon.jpg",
+              "image_alt": "Lithograph showing the tall octagonal Eagle Tower and seafront walls of Caernarfon Castle in Wales",
+              "caption": "Caernarfon’s polygonal towers echoed imperial Roman walls, showing Edward I built to rule permanently rather than raid."
+            },
+            {
+              "label": "Glyndŵr Pennal Letter",
+              "image": "/images/medieval_lives_and_wars/museum/mlw_mus_glyndwr_seal.jpg",
+              "image_alt": "Archival close-up of dark medieval ink lettering addressing the letter to Owain, Prince of Wales, on worn parchment.",
+              "caption": "This surviving endorsement labels Owain Glyndŵr’s Pennal Letter sent to King Charles VI of France on 31 March 1406. Inside, Glyndŵr asked not just for French troops, but for an independent Welsh Church and two Welsh universities."
+            }
+          ]
         },
         {
           "act": 3,
@@ -2074,35 +2384,50 @@ export default {
           "title": "Welsh Law & Cilmeri 1282",
           "para_ref": "[3.1–3.2]",
           "question": "Why did Welsh divisions make Gwynedd harder to defend in 1282?",
-          "questionHeading": "Why did Welsh divisions make Gwynedd harder to defend in 1282?"
+          "questionHeading": "Why did Welsh divisions make Gwynedd harder to defend in 1282?",
+          "step": 1,
+          "heading": "Why did Welsh divisions make Gwynedd harder to defend in 1282?",
+          "prose_hash": "282050386d"
         },
         {
           "stage": 2,
           "title": "Statute & Iron Ring Castles",
           "para_ref": "[3.3–3.4]",
           "question": "How did castles and law help Edward I lock down northern Wales?",
-          "questionHeading": "How did castles and law help Edward I lock down northern Wales?"
+          "questionHeading": "How did castles and law help Edward I lock down northern Wales?",
+          "step": 2,
+          "heading": "How did castles and law help Edward I lock down northern Wales?",
+          "prose_hash": "6f403de378"
         },
         {
           "stage": 3,
           "title": "Bruce & Bannockburn 1314",
           "para_ref": "[3.5–3.6]",
           "question": "How did terrain and schiltrons defeat Edward II at Bannockburn?",
-          "questionHeading": "How did terrain and schiltrons defeat Edward II at Bannockburn?"
+          "questionHeading": "How did terrain and schiltrons defeat Edward II at Bannockburn?",
+          "step": 3,
+          "heading": "How did terrain and schiltrons defeat Edward II at Bannockburn?",
+          "prose_hash": "2f8bd2d0e9"
         },
         {
           "stage": 4,
           "title": "Arbroath 1320 & Pennal 1406",
           "para_ref": "[3.7–3.8]",
           "question": "How did written letters express Welsh and Scottish independence?",
-          "questionHeading": "How did written letters express Welsh and Scottish independence?"
+          "questionHeading": "How did written letters express Welsh and Scottish independence?",
+          "step": 4,
+          "heading": "How did written letters express Welsh and Scottish independence?",
+          "prose_hash": "978097bb4a"
         },
         {
           "stage": 5,
           "title": "Weighing Causes of Freedom",
           "para_ref": "[3.9–3.10]",
           "question": "Why did Wales fall under English rule while Scotland stayed free?",
-          "questionHeading": "Why did Wales fall under English rule while Scotland stayed free?"
+          "questionHeading": "Why did Wales fall under English rule while Scotland stayed free?",
+          "step": 5,
+          "heading": "Why did Wales fall under English rule while Scotland stayed free?",
+          "prose_hash": "f2ae2c9865"
         }
       ],
       "causal_domino_spine": {
@@ -2110,27 +2435,42 @@ export default {
           {
             "stage": 1,
             "title": "Welsh Law & Cilmeri 1282",
-            "link": "Wales held Cyfraith Hywel, yet divisions hurt after Llywelyn died in 1282."
+            "link": "Wales held Cyfraith Hywel, yet divisions hurt after Llywelyn died in 1282.",
+            "question": "Why did Welsh divisions make Gwynedd harder to defend in 1282?",
+            "step": 1,
+            "prose_hash": "282050386d"
           },
           {
             "stage": 2,
             "title": "Statute & Iron Ring Castles",
-            "link": "English sheriffs and sea-supplied stone castles locked northern Wales tight."
+            "link": "English sheriffs and sea-supplied stone castles locked northern Wales tight.",
+            "question": "How did castles and law help Edward I lock down northern Wales?",
+            "step": 2,
+            "prose_hash": "6f403de378"
           },
           {
             "stage": 3,
             "title": "Bruce & Bannockburn 1314",
-            "link": "United Scottish schiltrons broke Edward II’s cavalry on boggy ground."
+            "link": "United Scottish schiltrons broke Edward II’s cavalry on boggy ground.",
+            "question": "How did terrain and schiltrons defeat Edward II at Bannockburn?",
+            "step": 3,
+            "prose_hash": "2f8bd2d0e9"
           },
           {
             "stage": 4,
             "title": "Arbroath 1320 & Pennal 1406",
-            "link": "Letters to popes and France voiced lasting Welsh and Scottish sovereignty."
+            "link": "Letters to popes and France voiced lasting Welsh and Scottish sovereignty.",
+            "question": "How did written letters express Welsh and Scottish independence?",
+            "step": 4,
+            "prose_hash": "978097bb4a"
           },
           {
             "stage": 5,
             "title": "Weighing Causes of Freedom",
-            "link": "Distance, unity, terrain, tactics, and French ties together saved Scotland."
+            "link": "Distance, unity, terrain, tactics, and French ties together saved Scotland.",
+            "question": "Why did Wales fall under English rule while Scotland stayed free?",
+            "step": 5,
+            "prose_hash": "f2ae2c9865"
           }
         ]
       },
@@ -2207,30 +2547,34 @@ export default {
         {
           "question": "Why is studying Wales, Scotland, and England separately called Four Nations?",
           "options": [
-            "It treats Britain as distinct interacting realms",
+            "Clashes over law, pride, and sovereignty",
             "It joins all kings into one single London family",
             "It counts four castles built around North Wales",
             "It splits France cleanly into four battle zones"
           ],
-          "answer": "It treats Britain as distinct interacting realms",
+          "answer": "Clashes over law, pride, and sovereignty",
           "explanation": "Medieval Britain contained distinct nations, laws, and identities.",
           "correct": 0,
           "q": "Why is studying Wales, Scotland, and England separately called Four Nations?",
-          "a": "It treats Britain as distinct interacting realms"
+          "a": "Clashes over law, pride, and sovereignty",
+          "stage": 5,
+          "tier": "causal"
         },
         {
           "question": "What was Cyfraith Hywel before Edward I conquered Wales?",
           "options": [
             "A silver tax raised across Yorkshire shires",
-            "A native Welsh law code named after Hywel Dda",
+            "Proud law system mixing compensation",
             "A coastal map charting ships to Ireland",
             "A French song sung inside northern castles"
           ],
-          "answer": "A native Welsh law code named after Hywel Dda",
+          "answer": "Proud law system mixing compensation",
           "explanation": "Peniarth MS 28 preserves these organised Welsh customs and fines.",
           "correct": 1,
           "q": "What was Cyfraith Hywel before Edward I conquered Wales?",
-          "a": "A native Welsh law code named after Hywel Dda"
+          "a": "Proud law system mixing compensation",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What happened to Prince Llywelyn ap Gruffudd in December 1282?",
@@ -2244,7 +2588,9 @@ export default {
           "explanation": "Llywelyn’s death broke the core resistance of independent Gwynedd.",
           "correct": 2,
           "q": "What happened to Prince Llywelyn ap Gruffudd in December 1282?",
-          "a": "He was killed by English forces at Cilmeri"
+          "a": "He was killed by English forces at Cilmeri",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Which internal weakness made northern Wales harder to defend in 1282?",
@@ -2258,7 +2604,9 @@ export default {
           "explanation": "Divisions left Gwynedd facing wealthy English forces almost alone.",
           "correct": 3,
           "q": "Which internal weakness made northern Wales harder to defend in 1282?",
-          "a": "Rival Welsh lords split loyalties against Gwynedd"
+          "a": "Rival Welsh lords split loyalties against Gwynedd",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What did Edward I’s Statute of Rhuddlan impose in 1284?",
@@ -2272,7 +2620,9 @@ export default {
           "explanation": "It reshaped serious Welsh courts under direct English officers.",
           "correct": 0,
           "q": "What did Edward I’s Statute of Rhuddlan impose in 1284?",
-          "a": "English sheriffs, shires, and criminal laws"
+          "a": "English sheriffs, shires, and criminal laws",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Why did Edward I redirect the River Clwyd beside Rhuddlan Castle?",
@@ -2286,7 +2636,9 @@ export default {
           "explanation": "Sea supply protected castles even when land roads were blocked.",
           "correct": 1,
           "q": "Why did Edward I redirect the River Clwyd beside Rhuddlan Castle?",
-          "a": "To let supply ships sail straight to the walls"
+          "a": "To let supply ships sail straight to the walls",
+          "stage": 2,
+          "tier": "causal"
         },
         {
           "question": "Which group of strongholds formed Edward I’s Welsh Iron Ring?",
@@ -2300,7 +2652,9 @@ export default {
           "explanation": "These sea-linked castles locked down northern Wales at huge cost.",
           "correct": 2,
           "q": "Which group of strongholds formed Edward I’s Welsh Iron Ring?",
-          "a": "Conwy, Caernarfon, Harlech, and Rhuddlan"
+          "a": "Conwy, Caernarfon, Harlech, and Rhuddlan",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Why did Caernarfon Castle’s octagonal towers carry symbolic meaning?",
@@ -2308,13 +2662,15 @@ export default {
             "They cost half as much as plain round timber",
             "They matched cottage chimneys across Gwynedd",
             "They hid painted Doom scenes behind thick glass",
-            "They copied ancient Roman imperial power lines"
+            "Sea gates beneath thick towers"
           ],
-          "answer": "They copied ancient Roman imperial power lines",
+          "answer": "Sea gates beneath thick towers",
           "explanation": "Its design sent a clear message of permanent English rule.",
           "correct": 3,
           "q": "Why did Caernarfon Castle’s octagonal towers carry symbolic meaning?",
-          "a": "They copied ancient Roman imperial power lines"
+          "a": "Sea gates beneath thick towers",
+          "stage": 2,
+          "tier": "causal"
         },
         {
           "question": "What major advantage did Scotland hold over Gwynedd against England?",
@@ -2328,7 +2684,9 @@ export default {
           "explanation": "Distance and one crown stretched English invasions painfully thin.",
           "correct": 0,
           "q": "What major advantage did Scotland hold over Gwynedd against England?",
-          "a": "It stood as one united kingdom far further north"
+          "a": "It stood as one united kingdom far further north",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Who led Scottish forces to victory at Bannockburn in June 1314?",
@@ -2342,7 +2700,9 @@ export default {
           "explanation": "Bruce picked boggy ground and trained disciplined spear units.",
           "correct": 1,
           "q": "Who led Scottish forces to victory at Bannockburn in June 1314?",
-          "a": "Robert the Bruce leading Scottish soldiers"
+          "a": "Robert the Bruce leading Scottish soldiers",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "What was a Scottish schiltron used at Bannockburn?",
@@ -2356,7 +2716,9 @@ export default {
           "explanation": "Schiltrons neutralised charging English horsemen on soft ground.",
           "correct": 2,
           "q": "What was a Scottish schiltron used at Bannockburn?",
-          "a": "A tight circle of long spears stopping cavalry"
+          "a": "A tight circle of long spears stopping cavalry",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Which English king suffered a heavy defeat at Bannockburn in 1314?",
@@ -2370,49 +2732,57 @@ export default {
           "explanation": "Edward II fled the wet battlefield while Scottish rule held firm.",
           "correct": 3,
           "q": "Which English king suffered a heavy defeat at Bannockburn in 1314?",
-          "a": "King Edward II, son of Edward I"
+          "a": "King Edward II, son of Edward I",
+          "stage": 3,
+          "tier": "recall"
         },
         {
-          "question": "Who received the 1320 Declaration of Arbroath from Scottish barons?",
+          "question": "Which Scottish tactical formation stopped Edward II’s heavy horses cold at Bannockburn?",
           "options": [
-            "Pope John XXII in southern France",
-            "King Edward II resting inside Windsor Hall",
-            "The mayor running London’s river market",
-            "The French duke ruling over Aquitaine"
+            "Smart spear tactics at Bannockburn",
+            "Bronze cannons behind sea walls",
+            "Crossbowmen atop stone towers",
+            "Hiring knights from Castillon"
           ],
-          "answer": "Pope John XXII in southern France",
-          "explanation": "Appealing to the Pope boosted Scotland’s European legal standing.",
+          "answer": "Smart spear tactics at Bannockburn",
+          "explanation": "Scotland held one united crown, long supply lines, smart spear tactics at Bannockburn, and French allies.",
           "correct": 0,
-          "q": "Who received the 1320 Declaration of Arbroath from Scottish barons?",
-          "a": "Pope John XXII in southern France"
+          "q": "Which Scottish tactical formation stopped Edward II’s heavy horses cold at Bannockburn?",
+          "a": "Smart spear tactics at Bannockburn",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "What did the Declaration of Arbroath say Scots were fighting for?",
           "options": [
             "More silver wool markets beside London docks",
-            "Freedom rather than mere glory or rich lands",
+            "Never yield to English rule",
             "New stone castles built along Welsh rivers",
             "Control over French farms near Bordeaux"
           ],
-          "answer": "Freedom rather than mere glory or rich lands",
+          "answer": "Never yield to English rule",
           "explanation": "Its famous lines framed sovereignty as worth dying for.",
           "correct": 1,
           "q": "What did the Declaration of Arbroath say Scots were fighting for?",
-          "a": "Freedom rather than mere glory or rich lands"
+          "a": "Never yield to English rule",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Why should historians read the Arbroath freedom quote carefully?",
           "options": [
             "It was written by angry English border clerks",
             "Modern tourists carved it onto wooden doors",
-            "Great barons wrote it, not every poor farmer",
+            "Nobles sealed it",
             "Nobody stamped a single wax seal on it"
           ],
-          "answer": "Great barons wrote it, not every poor farmer",
+          "answer": "Nobles sealed it",
           "explanation": "Provenance reminds us nobles led the letter to win papal support.",
           "correct": 2,
           "q": "Why should historians read the Arbroath freedom quote carefully?",
-          "a": "Great barons wrote it, not every poor farmer"
+          "a": "Nobles sealed it",
+          "stage": 4,
+          "tier": "causal"
         },
         {
           "question": "Which Welsh leader wrote the Pennal Letter to France in 1406?",
@@ -2420,55 +2790,63 @@ export default {
             "Prince Llywelyn sailing out of Caernarfon",
             "King Hywel Dda ruling tenth-century Wales",
             "Earl Godwin hiding beside the southern coast",
-            "Owain Glyndŵr seeking French royal backing"
+            "Owain Glyndŵr"
           ],
-          "answer": "Owain Glyndŵr seeking French royal backing",
+          "answer": "Owain Glyndŵr",
           "explanation": "Glyndŵr forged international ties during his major Welsh rising.",
           "correct": 3,
           "q": "Which Welsh leader wrote the Pennal Letter to France in 1406?",
-          "a": "Owain Glyndŵr seeking French royal backing"
+          "a": "Owain Glyndŵr",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Besides an independent Welsh Church, what did Glyndŵr’s Pennal Letter plan?",
           "options": [
-            "Two universities, one in north and south Wales",
+            "Two Welsh centres like a university",
             "Twenty sea castles ringing southern England",
             "A heavy silver tax paid directly to Scottish nobles",
             "Closing every road linking Wales with Ireland"
           ],
-          "answer": "Two universities, one in north and south Wales",
+          "answer": "Two Welsh centres like a university",
           "explanation": "His plan imagined lasting Welsh education and self-government.",
           "correct": 0,
           "q": "Besides an independent Welsh Church, what did Glyndŵr’s Pennal Letter plan?",
-          "a": "Two universities, one in north and south Wales"
+          "a": "Two Welsh centres like a university",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Which European country backed both Scotland and Glyndŵr against England?",
           "options": [
             "Denmark, ruling trade along the North Sea",
-            "France, England’s rival across the Channel",
+            "France",
             "Spain, building galleys inside southern ports",
             "Russia, sending furs across frozen rivers"
           ],
-          "answer": "France, England’s rival across the Channel",
+          "answer": "France",
           "explanation": "Shared rivalry with England created lasting cross-Channel alliances.",
           "correct": 1,
           "q": "Which European country backed both Scotland and Glyndŵr against England?",
-          "a": "France, England’s rival across the Channel"
+          "a": "France",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Why did Edward I’s Iron Ring strategy drain English finances heavily?",
           "options": [
             "Welsh timber prices tripled during one winter",
             "French raiders burned every stone quarry first",
-            "Huge sea castles needed constant pay and food",
+            "Cost a royal fortune, draining taxes",
             "Every castle sank straight beneath tidal sands"
           ],
-          "answer": "Huge sea castles needed constant pay and food",
+          "answer": "Cost a royal fortune, draining taxes",
           "explanation": "Building and guarding permanent fortresses cost immense taxes.",
           "correct": 2,
           "q": "Why did Edward I’s Iron Ring strategy drain English finances heavily?",
-          "a": "Huge sea castles needed constant pay and food"
+          "a": "Cost a royal fortune, draining taxes",
+          "stage": 2,
+          "tier": "causal"
         },
         {
           "question": "What best explains why Wales fell while Scotland stayed independent?",
@@ -2476,13 +2854,15 @@ export default {
             "Wales had no pride while Scotland had gold",
             "English kings cared only about warm Wales",
             "Scotland paid bishops to ban all stone walls",
-            "Distance, unity, tactics, and allies saved Scotland"
+            "United crown, spear tactics, and French allies"
           ],
-          "answer": "Distance, unity, tactics, and allies saved Scotland",
+          "answer": "United crown, spear tactics, and French allies",
           "explanation": "Combined factors explain the sharp contrast across the two realms.",
           "correct": 3,
           "q": "What best explains why Wales fell while Scotland stayed independent?",
-          "a": "Distance, unity, tactics, and allies saved Scotland"
+          "a": "United crown, spear tactics, and French allies",
+          "stage": 5,
+          "tier": "recall"
         }
       ],
       "visual_story_sheet": {
@@ -2598,35 +2978,86 @@ export default {
       "hero_image": "/images/medieval_lives_and_wars/mlw_l4_banner.jpg",
       "banner_position": "center 35%",
       "banner_caption": "Sir John Gilbert’s 1883 painting of the morning before Agincourt (1415) — a later Victorian vision tested beside real 1415 pay rolls and French records.",
-      "enquiry": "How significant were ordinary archers, siege logistics, and Joan of Arc in deciding the Hundred Years’ War?",
-      "enquiry_question": "How significant were ordinary archers, siege logistics, and Joan of Arc in deciding the Hundred Years’ War?",
-      "enquiryQuestion": "How significant were ordinary archers, siege logistics, and Joan of Arc in deciding the Hundred Years’ War?",
+      "enquiry": "How significant were archers, logistics, and Joan of Arc in the Hundred Years’ War?",
+      "enquiry_question": "How significant were archers, logistics, and Joan of Arc in the Hundred Years’ War?",
+      "enquiryQuestion": "How significant were archers, logistics, and Joan of Arc in the Hundred Years’ War?",
       "disciplinary_focus": "significance",
-      "prologue": "History books often spotlight King Henry V riding through mud at Agincourt in shining armour. Behind him stood clerks counting arrow shafts, archers earning sixpence a day, and later a teenage peasant girl who turned the whole war around.",
+      "prologue": "History books spotlight King Henry V riding through Agincourt mud in shining armour. Behind him stood clerks counting arrow shafts, archers earning sixpence a day, and later a teenage peasant girl who turned the war around.",
       "oracy_prompt": "Argue which mattered more long-term: longbowmen at Agincourt in 1415, or Joan of Arc lifting Orléans in 1429 — and explain why the other still mattered.",
       "pair_share": "Weigh the short-term victory of Agincourt against the long-term turning point of 1429 to 1453.",
       "do_now": {
-        "is_baseline": false,
+        "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "q": "From Enquiry 3, which spear ring helped Scotland win at Bannockburn in 1314?",
-            "a": "A tight defensive circle of spears called a schiltron."
+            "stage": 1,
+            "tier": "recall",
+            "question": "What was Cyfraith Hywel before Edward I conquered Wales?",
+            "answer": "Proud law system mixing compensation",
+            "explanation": "Peniarth MS 28 preserves these organised Welsh customs and fines."
           },
           {
-            "q": "From Enquiry 3, which European ally backed both Scotland and Owain Glyndŵr?",
-            "a": "France, England’s rival across the Channel."
+            "stage": 1,
+            "tier": "recall",
+            "question": "What happened to Prince Llywelyn ap Gruffudd in December 1282?",
+            "answer": "He was killed by English forces at Cilmeri",
+            "explanation": "Llywelyn’s death broke the core resistance of independent Gwynedd."
           },
           {
-            "q": "From Enquiry 2, why did medieval sources record queens more often than peasants?",
-            "a": "Royal halls and abbeys kept letters safe while ordinary words rarely survived."
+            "stage": 2,
+            "tier": "recall",
+            "question": "What did Edward I’s Statute of Rhuddlan impose in 1284?",
+            "answer": "English sheriffs, shires, and criminal laws",
+            "explanation": "It reshaped serious Welsh courts under direct English officers."
           },
           {
-            "q": "From Enquiry 1, what did churchwardens prove about medieval village organisation?",
-            "a": "Ordinary villagers planned budgets, kept written accounts, and managed repairs."
+            "stage": 3,
+            "tier": "recall",
+            "question": "What major advantage did Scotland hold over Gwynedd against England?",
+            "answer": "It stood as one united kingdom far further north",
+            "explanation": "Distance and one crown stretched English invasions painfully thin."
           },
           {
-            "q": "From Enquiry 3, what 1320 Scottish letter spoke for freedom to the Pope?",
-            "a": "The Declaration of Arbroath, sealed by Scottish nobles."
+            "stage": 3,
+            "tier": "recall",
+            "question": "Who led Scottish forces to victory at Bannockburn in June 1314?",
+            "answer": "Robert the Bruce leading Scottish soldiers",
+            "explanation": "Bruce picked boggy ground and trained disciplined spear units."
+          },
+          {
+            "stage": 4,
+            "tier": "recall",
+            "question": "What did the Declaration of Arbroath say Scots were fighting for?",
+            "answer": "Never yield to English rule",
+            "explanation": "Its famous lines framed sovereignty as worth dying for."
+          },
+          {
+            "stage": 5,
+            "tier": "recall",
+            "question": "Which Scottish tactical formation stopped Edward II’s heavy horses cold at Bannockburn?",
+            "answer": "Smart spear tactics at Bannockburn",
+            "explanation": "Scotland held one united crown, long supply lines, smart spear tactics at Bannockburn, and French allies."
+          },
+          {
+            "stage": 2,
+            "tier": "causal",
+            "question": "Why did Edward I redirect the River Clwyd beside Rhuddlan Castle?",
+            "answer": "To let supply ships sail straight to the walls",
+            "explanation": "Sea supply protected castles even when land roads were blocked."
+          },
+          {
+            "stage": 4,
+            "tier": "causal",
+            "question": "Why should historians read the Arbroath freedom quote carefully?",
+            "answer": "Nobles sealed it",
+            "explanation": "Provenance reminds us nobles led the letter to win papal support."
+          },
+          {
+            "stage": 5,
+            "tier": "causal",
+            "question": "Why is studying Wales, Scotland, and England separately called Four Nations?",
+            "answer": "Clashes over law, pride, and sovereignty",
+            "explanation": "Medieval Britain contained distinct nations, laws, and identities."
           }
         ]
       },
@@ -2703,7 +3134,21 @@ export default {
           "image": "/images/medieval_lives_and_wars/mlw_l4_plate_agincourt_ms.jpg",
           "image_alt": "Late 15th-century French illuminated miniature depicting soldiers and armoured knights fighting at the Battle of Agincourt",
           "caption": "A French manuscript miniature from the Vigiles du roi Charles VII shows fierce hand-to-hand fighting at Agincourt (1415).",
-          "isReversed": true
+          "isReversed": true,
+          "plate_tabs": [
+            {
+              "label": "Agincourt Chronicle",
+              "image": "/images/medieval_lives_and_wars/mlw_l4_plate_agincourt_ms.jpg",
+              "image_alt": "Late 15th-century French illuminated miniature depicting soldiers and armoured knights fighting at the Battle of Agincourt",
+              "caption": "A French manuscript miniature from the Vigiles du roi Charles VII shows fierce hand-to-hand fighting at Agincourt (1415)."
+            },
+            {
+              "label": "Bodkin Arrowhead",
+              "image": "/images/medieval_lives_and_wars/museum/mlw_mus_bodkin_arrowhead.jpg",
+              "image_alt": "Close-up photograph of a slender, four-sided dark iron bodkin arrowhead mounted on a pale wooden shaft.",
+              "caption": "Forged in huge bundles by blacksmiths and counted on royal muster rolls, slender iron bodkin points focused heavy yew-longbow force onto one sharp square tip — turning ordinary paid archers into decisive battlefield troops."
+            }
+          ]
         },
         {
           "act": 3,
@@ -2911,35 +3356,50 @@ export default {
           "title": "Muster Rolls & Archers 1415",
           "para_ref": "[4.1–4.2]",
           "question": "How did written plans and ordinary archers help win Agincourt?",
-          "questionHeading": "How did written plans and ordinary archers help win Agincourt?"
+          "questionHeading": "How did written plans and ordinary archers help win Agincourt?",
+          "step": 1,
+          "heading": "How did written plans and ordinary archers help win Agincourt?",
+          "prose_hash": "e6b49dca79"
         },
         {
           "stage": 2,
           "title": "Victory Songs & War Cost",
           "para_ref": "[4.3–4.4]",
           "question": "What did English victory songs hide about ordinary wartime lives?",
-          "questionHeading": "What did English victory songs hide about ordinary wartime lives?"
+          "questionHeading": "What did English victory songs hide about ordinary wartime lives?",
+          "step": 2,
+          "heading": "What did English victory songs hide about ordinary wartime lives?",
+          "prose_hash": "78e171994a"
         },
         {
           "stage": 3,
           "title": "Joan of Arc & Orléans 1429",
           "para_ref": "[4.5–4.6]",
           "question": "Why was Joan of Arc lifting Orléans in 1429 a turning point?",
-          "questionHeading": "Why was Joan of Arc lifting Orléans in 1429 a turning point?"
+          "questionHeading": "Why was Joan of Arc lifting Orléans in 1429 a turning point?",
+          "step": 3,
+          "heading": "Why was Joan of Arc lifting Orléans in 1429 a turning point?",
+          "prose_hash": "e63e765dbe"
         },
         {
           "stage": 4,
           "title": "Rouen Trial & Cannons 1453",
           "para_ref": "[4.7–4.8]",
           "question": "How did Joan’s trial and French cannons shape the war’s ending?",
-          "questionHeading": "How did Joan’s trial and French cannons shape the war’s ending?"
+          "questionHeading": "How did Joan’s trial and French cannons shape the war’s ending?",
+          "step": 4,
+          "heading": "How did Joan’s trial and French cannons shape the war’s ending?",
+          "prose_hash": "cf8f31c77e"
         },
         {
           "stage": 5,
           "title": "Significance Past 1453",
           "para_ref": "[4.9–4.10]",
           "question": "Why did 1453 defeat ripple straight into crisis back inside England?",
-          "questionHeading": "Why did 1453 defeat ripple straight into crisis back inside England?"
+          "questionHeading": "Why did 1453 defeat ripple straight into crisis back inside England?",
+          "step": 5,
+          "heading": "Why did 1453 defeat ripple straight into crisis back inside England?",
+          "prose_hash": "928d7cbba7"
         }
       ],
       "causal_domino_spine": {
@@ -2947,27 +3407,42 @@ export default {
           {
             "stage": 1,
             "title": "Muster Rolls & Archers 1415",
-            "link": "Clerks, fixed wages, and longbowmen won Agincourt in wet mud."
+            "link": "Clerks, fixed wages, and longbowmen won Agincourt in wet mud.",
+            "question": "How did written plans and ordinary archers help win Agincourt?",
+            "step": 1,
+            "prose_hash": "e6b49dca79"
           },
           {
             "stage": 2,
             "title": "Victory Songs & War Cost",
-            "link": "Carols praised Henry V while taxes and hunger hurt townsfolk."
+            "link": "Carols praised Henry V while taxes and hunger hurt townsfolk.",
+            "question": "What did English victory songs hide about ordinary wartime lives?",
+            "step": 2,
+            "prose_hash": "78e171994a"
           },
           {
             "stage": 3,
             "title": "Joan of Arc & Orléans 1429",
-            "link": "Joan rallied French morale at Orléans and crowned Charles VII."
+            "link": "Joan rallied French morale at Orléans and crowned Charles VII.",
+            "question": "Why was Joan of Arc lifting Orléans in 1429 a turning point?",
+            "step": 3,
+            "prose_hash": "e63e765dbe"
           },
           {
             "stage": 4,
             "title": "Rouen Trial & Cannons 1453",
-            "link": "Rouen made Joan a symbol while cannons won Castillon in 1453."
+            "link": "Rouen made Joan a symbol while cannons won Castillon in 1453.",
+            "question": "How did Joan’s trial and French cannons shape the war’s ending?",
+            "step": 4,
+            "prose_hash": "cf8f31c77e"
           },
           {
             "stage": 5,
             "title": "Significance Past 1453",
-            "link": "War debt and lost lands sparked England’s turmoil in the 1450s."
+            "link": "War debt and lost lands sparked England’s turmoil in the 1450s.",
+            "question": "Why did 1453 defeat ripple straight into crisis back inside England?",
+            "step": 5,
+            "prose_hash": "928d7cbba7"
           }
         ]
       },
@@ -3053,44 +3528,50 @@ export default {
         {
           "question": "What period did the Hundred Years’ War between England and France span?",
           "options": [
-            "A long fight from 1337 to 1453",
+            "1415 to 1453",
             "A brief clash from 1215 to 1235",
             "A civil war from 1455 to 1485",
             "A sea raid from 1066 to 1086"
           ],
-          "answer": "A long fight from 1337 to 1453",
+          "answer": "1415 to 1453",
           "explanation": "It stretched across 116 years with truces and sharp campaigns.",
           "correct": 0,
           "q": "What period did the Hundred Years’ War between England and France span?",
-          "a": "A long fight from 1337 to 1453"
+          "a": "1415 to 1453",
+          "stage": 5,
+          "tier": "recall"
         },
         {
-          "question": "What did English royal clerks write inside a muster roll?",
+          "question": "Which 1420 treaty named Henry V heir to the French throne?",
           "options": [
-            "Songs praising bishops inside Salisbury town",
-            "Paid soldiers, weapons, and exact daily wages",
-            "Marriage gifts owned by French princesses",
-            "Weather forecasts across dry Scottish hills"
+            "Treaty of Troyes",
+            "Treaty of Verdun",
+            "Statute of Rhuddlan",
+            "Declaration of Arbroath"
           ],
-          "answer": "Paid soldiers, weapons, and exact daily wages",
-          "explanation": "Anne Curry’s work uses muster rolls to show war administration.",
-          "correct": 1,
-          "q": "What did English royal clerks write inside a muster roll?",
-          "a": "Paid soldiers, weapons, and exact daily wages"
+          "answer": "Treaty of Troyes",
+          "explanation": "Henry V’s Treaty of Troyes in 1420 named him heir to the French throne.",
+          "correct": 0,
+          "q": "Which 1420 treaty named Henry V heir to the French throne?",
+          "a": "Treaty of Troyes",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Which port did Henry V’s army sail from in August 1415?",
           "options": [
             "Harlech along northern Welsh bays",
             "Arbroath facing the freezing North Sea",
-            "Southampton on England’s southern coast",
+            "Southampton",
             "York beside the quiet inland river"
           ],
-          "answer": "Southampton on England’s southern coast",
+          "answer": "Southampton",
           "explanation": "Supplies, ships, and paid soldiers gathered at Southampton.",
           "correct": 2,
           "q": "Which port did Henry V’s army sail from in August 1415?",
-          "a": "Southampton on England’s southern coast"
+          "a": "Southampton",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "How much was a typical foot archer paid per day in 1415?",
@@ -3098,41 +3579,47 @@ export default {
             "One penny paid only once a year",
             "Ten gold crowns stolen from nobles",
             "Only dried bread with zero silver cash",
-            "Sixpence each day by signed contract"
+            "Sixpence a day"
           ],
-          "answer": "Sixpence each day by signed contract",
+          "answer": "Sixpence a day",
           "explanation": "Archers earned higher daily pay than ordinary farm labourers.",
           "correct": 3,
           "q": "How much was a typical foot archer paid per day in 1415?",
-          "a": "Sixpence each day by signed contract"
+          "a": "Sixpence a day",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Which weapon helped ordinary foot soldiers stop knights at Agincourt?",
           "options": [
-            "Tall yew longbows firing iron-tipped arrows",
+            "Tall longbow and steel-tipped arrows",
             "Early bronze cannons rolling across mud",
             "Iron spear rings copied from old Bannockburn",
             "Heavy oak battering rams swung by hand"
           ],
-          "answer": "Tall yew longbows firing iron-tipped arrows",
+          "answer": "Tall longbow and steel-tipped arrows",
           "explanation": "Longbowmen behind sharpened stakes broke charging French cavalry.",
           "correct": 0,
           "q": "Which weapon helped ordinary foot soldiers stop knights at Agincourt?",
-          "a": "Tall yew longbows firing iron-tipped arrows"
+          "a": "Tall longbow and steel-tipped arrows",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Which factor slowed French cavalry charges across Agincourt’s field?",
           "options": [
             "Steep rocky cliffs blocking narrow roads",
-            "Deep wet mud across ploughed farmland",
+            "Lasting change across decades",
             "Frozen sea ice covering flat meadows",
             "Thick stone castle gates closing the track"
           ],
-          "answer": "Deep wet mud across ploughed farmland",
+          "answer": "Lasting change across decades",
           "explanation": "Heavy rain soaked the ploughed field beneath knights’ armour.",
           "correct": 1,
           "q": "Which factor slowed French cavalry charges across Agincourt’s field?",
-          "a": "Deep wet mud across ploughed farmland"
+          "a": "Lasting change across decades",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "What did Henry V’s 1420 Treaty of Troyes promise him?",
@@ -3146,7 +3633,9 @@ export default {
           "explanation": "Victory briefly made English kings claim both crowns at once.",
           "correct": 2,
           "q": "What did Henry V’s 1420 Treaty of Troyes promise him?",
-          "a": "He would inherit the French crown later"
+          "a": "He would inherit the French crown later",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Who does the Agincourt Carol praise most in its chorus?",
@@ -3160,7 +3649,9 @@ export default {
           "explanation": "Victory songs celebrate royal glory while skipping hard logistics.",
           "correct": 3,
           "q": "Who does the Agincourt Carol praise most in its chorus?",
-          "a": "King Henry V and God for victory"
+          "a": "King Henry V and God for victory",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What did the Bourgeois of Paris diary highlight during the war?",
@@ -3174,7 +3665,9 @@ export default {
           "explanation": "French civilian diaries balance triumphant English battle songs.",
           "correct": 0,
           "q": "What did the Bourgeois of Paris diary highlight during the war?",
-          "a": "Hunger, steep bread prices, and fear in towns"
+          "a": "Hunger, steep bread prices, and fear in towns",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Which French city did Joan of Arc help save in May 1429?",
@@ -3188,21 +3681,25 @@ export default {
           "explanation": "Lifting Orléans restored French confidence overnight.",
           "correct": 1,
           "q": "Which French city did Joan of Arc help save in May 1429?",
-          "a": "Orléans, pinned under an English siege"
+          "a": "Orléans, pinned under an English siege",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Why was crowning Charles VII at Reims in July 1429 vital?",
           "options": [
             "Reims owned the largest navy along the Normandy coast",
             "Reims stored every English muster roll book",
-            "Reims was where true French kings got crowned",
+            "Crowned Charles VII at Reims",
             "Reims sat far west beside Gascon ports"
           ],
-          "answer": "Reims was where true French kings got crowned",
+          "answer": "Crowned Charles VII at Reims",
           "explanation": "Traditional coronation boosted Charles’s legitimacy across France.",
           "correct": 2,
           "q": "Why was crowning Charles VII at Reims in July 1429 vital?",
-          "a": "Reims was where true French kings got crowned"
+          "a": "Crowned Charles VII at Reims",
+          "stage": 3,
+          "tier": "causal"
         },
         {
           "question": "What did Joan demand in her surviving March 1429 letter to England?",
@@ -3210,55 +3707,63 @@ export default {
             "Pay archers twelvepence for each longbow",
             "Sail straight north to invade Scotland first",
             "Move London’s royal mint across to Paris",
-            "Return home and hand back French towns"
+            "Help lift the siege of Orléans"
           ],
-          "answer": "Return home and hand back French towns",
+          "answer": "Help lift the siege of Orléans",
           "explanation": "A peasant girl directly challenged the authority of a foreign crown.",
           "correct": 3,
           "q": "What did Joan demand in her surviving March 1429 letter to England?",
-          "a": "Return home and hand back French towns"
+          "a": "Help lift the siege of Orléans",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "What is special about Clément de Fauquembergue’s May 1429 sketch?",
           "options": [
-            "It is the only known drawing made while Joan lived",
+            "Painted banner and male armour",
             "It shows Joan wearing a modern wool coat",
             "It was copied neatly from a photograph",
             "It records Joan speaking fluent English inside London"
           ],
-          "answer": "It is the only known drawing made while Joan lived",
+          "answer": "Painted banner and male armour",
           "explanation": "Even drawn from rumour, it is our earliest surviving sketch.",
           "correct": 0,
           "q": "What is special about Clément de Fauquembergue’s May 1429 sketch?",
-          "a": "It is the only known drawing made while Joan lived"
+          "a": "Painted banner and male armour",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "What charge did judges use to condemn Joan of Arc in 1431?",
           "options": [
             "Treason against Scottish lords at Arbroath",
-            "Heresy, citing male dress and divine claims",
+            "Heresy for wearing men’s clothes",
             "Stealing silver taxes from Southampton docks",
             "Forging seals inside London’s great tower"
           ],
-          "answer": "Heresy, citing male dress and divine claims",
+          "answer": "Heresy for wearing men’s clothes",
           "explanation": "Church judges feared her claiming direct voices without priests.",
           "correct": 1,
           "q": "What charge did judges use to condemn Joan of Arc in 1431?",
-          "a": "Heresy, citing male dress and divine claims"
+          "a": "Heresy for wearing men’s clothes",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "How did French memory of Joan shift after France won in 1453?",
           "options": [
             "She was forgotten entirely until year 1990",
             "She was blamed for losing French castles",
-            "She was cleared and honoured as a hero",
+            "Lasting French symbol",
             "Her paintings were locked away in London"
           ],
-          "answer": "She was cleared and honoured as a hero",
+          "answer": "Lasting French symbol",
           "explanation": "In 1456 Charles VII cleared her name, reshaping her reputation.",
           "correct": 2,
           "q": "How did French memory of Joan shift after France won in 1453?",
-          "a": "She was cleared and honoured as a hero"
+          "a": "Lasting French symbol",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Which new weapon shattered old stone castles at Castillon in 1453?",
@@ -3272,7 +3777,9 @@ export default {
           "explanation": "Reformed French taxes funded permanent royal artillery trains.",
           "correct": 3,
           "q": "Which new weapon shattered old stone castles at Castillon in 1453?",
-          "a": "Bronze gunpowder artillery fired by France"
+          "a": "Bronze gunpowder artillery fired by France",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Which final English region in southern France fell in 1453?",
@@ -3286,35 +3793,41 @@ export default {
           "explanation": "After 1453 only Calais remained in English hands.",
           "correct": 0,
           "q": "Which final English region in southern France fell in 1453?",
-          "a": "Gascony, ending English dream of ruling France"
+          "a": "Gascony, ending English dream of ruling France",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Why is army planning called logistics in history?",
           "options": [
             "It copies Latin songs onto red choir pages",
-            "It covers food, wages, ships, and arrows",
+            "Flour, horseshoes, ships, and arrows",
             "It names old castles along steep hills",
             "It lists royal marriages across two realms"
           ],
-          "answer": "It covers food, wages, ships, and arrows",
+          "answer": "Flour, horseshoes, ships, and arrows",
           "explanation": "Wars turned on supplies and cash as much as courage.",
           "correct": 1,
           "q": "Why is army planning called logistics in history?",
-          "a": "It covers food, wages, ships, and arrows"
+          "a": "Flour, horseshoes, ships, and arrows",
+          "stage": 1,
+          "tier": "causal"
         },
         {
           "question": "What makes Joan of Arc a turning point rather than one quick raid?",
           "options": [
             "She fought inside southern England for twenty full years",
             "She destroyed every cannon made in Europe",
-            "She reversed morale and changed who won long-term",
+            "Fresh faith that English rule could break",
             "She crowned Henry VI inside Paris safely"
           ],
-          "answer": "She reversed morale and changed who won long-term",
+          "answer": "Fresh faith that English rule could break",
           "explanation": "Orléans and Reims permanently flipped the war’s direction.",
           "correct": 2,
           "q": "What makes Joan of Arc a turning point rather than one quick raid?",
-          "a": "She reversed morale and changed who won long-term"
+          "a": "Fresh faith that English rule could break",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "How did defeat in France by 1453 affect England back home?",
@@ -3322,13 +3835,15 @@ export default {
             "Cheap French taxes doubled every village wage",
             "Kings closed every army across fifty years",
             "Peasants gained full seats beside every baron",
-            "Debt and lost lands fuelled angry noble unrest"
+            "War debt and defeat rolled home"
           ],
-          "answer": "Debt and lost lands fuelled angry noble unrest",
+          "answer": "War debt and defeat rolled home",
           "explanation": "Frustrated soldiers and royal weakness fed Enquiry 5’s civil war.",
           "correct": 3,
           "q": "How did defeat in France by 1453 affect England back home?",
-          "a": "Debt and lost lands fuelled angry noble unrest"
+          "a": "War debt and defeat rolled home",
+          "stage": 5,
+          "tier": "recall"
         }
       ],
       "visual_story_sheet": {
@@ -3444,35 +3959,86 @@ export default {
       "hero_image": "/images/medieval_lives_and_wars/mlw_l5_banner.jpg",
       "banner_position": "center 55%",
       "banner_caption": "Open Leicestershire ploughland near Bosworth — where a 2005–2009 metal-detector survey relocated the real 1485 battlefield roughly two miles from Ambion Hill.",
-      "enquiry": "Why do historians disagree about Richard III — and how far did Bosworth 1485 end medieval England?",
-      "enquiry_question": "Why do historians disagree about Richard III — and how far did Bosworth 1485 end medieval England?",
-      "enquiryQuestion": "Why do historians disagree about Richard III — and how far did Bosworth 1485 end medieval England?",
+      "enquiry": "Why do historians disagree on Richard III and how far Bosworth ended medieval England?",
+      "enquiry_question": "Why do historians disagree on Richard III and how far Bosworth ended medieval England?",
+      "enquiryQuestion": "Why do historians disagree on Richard III and how far Bosworth ended medieval England?",
       "disciplinary_focus": "interpretations",
-      "prologue": "In 2009, a small silver-gilt boar gleamed from Leicestershire mud two miles from where guidebooks put the Battle of Bosworth. Three years later, archaeologists lifted a battle-scarred king from beneath a car park. Suddenly, old Tudor stories faced fresh evidence.",
+      "prologue": "In 2009, a silver-gilt boar gleamed from Leicestershire mud two miles from the old Bosworth guidebook site, and three years later archaeologists lifted a battle-scarred king from beneath a car park. Suddenly, Tudor stories faced fresh evidence.",
       "oracy_prompt": "If you found a silver boar badge two miles from the old battlefield site, what would it force historians to change — and what could it still not prove?",
       "pair_share": "Test the Traditional Tudor View of Richard III against modern archive and battlefield finds.",
       "do_now": {
-        "is_baseline": false,
+        "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "q": "From Enquiry 4, which 1453 battle ended English rule in Gascony?",
-            "a": "The Battle of Castillon, won by French gunpowder cannons."
+            "stage": 1,
+            "tier": "recall",
+            "question": "Which port did Henry V’s army sail from in August 1415?",
+            "answer": "Southampton",
+            "explanation": "Supplies, ships, and paid soldiers gathered at Southampton."
           },
           {
-            "q": "From Enquiry 4, why did Joan of Arc’s memory change after 1453?",
-            "a": "English judges called her a heretic in 1431; victorious France honoured her after 1456."
+            "stage": 1,
+            "tier": "recall",
+            "question": "How much was a typical foot archer paid per day in 1415?",
+            "answer": "Sixpence a day",
+            "explanation": "Archers earned higher daily pay than ordinary farm labourers."
           },
           {
-            "q": "From Enquiry 2, which gentry wife defended Gresham Manor during the 1448 feuds?",
-            "a": "Margaret Paston, showing local noble disorder already plagued England."
+            "stage": 1,
+            "tier": "recall",
+            "question": "Which weapon helped ordinary foot soldiers stop knights at Agincourt?",
+            "answer": "Tall longbow and steel-tipped arrows",
+            "explanation": "Longbowmen behind sharpened stakes broke charging French cavalry."
           },
           {
-            "q": "From Before 1066, why do two honest historians reach opposite verdicts?",
-            "a": "They ask different questions and pick different piles of surviving evidence."
+            "stage": 2,
+            "tier": "recall",
+            "question": "Which 1420 treaty named Henry V heir to the French throne?",
+            "answer": "Treaty of Troyes",
+            "explanation": "Henry V’s Treaty of Troyes in 1420 named him heir to the French throne."
           },
           {
-            "q": "From Enquiry 1, what did medieval wills show mattered to ordinary villages?",
-            "a": "Local charity, guild lights, and prayers for loved ones — not just kings."
+            "stage": 2,
+            "tier": "recall",
+            "question": "Who does the Agincourt Carol praise most in its chorus?",
+            "answer": "King Henry V and God for victory",
+            "explanation": "Victory songs celebrate royal glory while skipping hard logistics."
+          },
+          {
+            "stage": 3,
+            "tier": "recall",
+            "question": "Which French city did Joan of Arc help save in May 1429?",
+            "answer": "Orléans, pinned under an English siege",
+            "explanation": "Lifting Orléans restored French confidence overnight."
+          },
+          {
+            "stage": 4,
+            "tier": "recall",
+            "question": "What charge did judges use to condemn Joan of Arc in 1431?",
+            "answer": "Heresy for wearing men’s clothes",
+            "explanation": "Church judges feared her claiming direct voices without priests."
+          },
+          {
+            "stage": 5,
+            "tier": "recall",
+            "question": "What period did the Hundred Years’ War between England and France span?",
+            "answer": "1415 to 1453",
+            "explanation": "It stretched across 116 years with truces and sharp campaigns."
+          },
+          {
+            "stage": 5,
+            "tier": "recall",
+            "question": "Which factor slowed French cavalry charges across Agincourt’s field?",
+            "answer": "Lasting change across decades",
+            "explanation": "Heavy rain soaked the ploughed field beneath knights’ armour."
+          },
+          {
+            "stage": 4,
+            "tier": "recall",
+            "question": "How did French memory of Joan shift after France won in 1453?",
+            "answer": "Lasting French symbol",
+            "explanation": "In 1456 Charles VII cleared her name, reshaping her reputation."
           }
         ]
       },
@@ -3538,7 +4104,21 @@ export default {
           "image": "/images/medieval_lives_and_wars/mlw_l5_plate_towton.jpg",
           "image_alt": "Weathered stone medieval memorial cross standing beside flat green farmland at Towton battlefield, Yorkshire",
           "caption": "Dacre’s Cross marks the site of the bloody Battle of Towton (29 March 1461), fought in blinding snow.",
-          "isReversed": true
+          "isReversed": true,
+          "plate_tabs": [
+            {
+              "label": "Towton Battlefield",
+              "image": "/images/medieval_lives_and_wars/mlw_l5_plate_towton.jpg",
+              "image_alt": "Weathered stone medieval memorial cross standing beside flat green farmland at Towton battlefield, Yorkshire",
+              "caption": "Dacre’s Cross marks the site of the bloody Battle of Towton (29 March 1461), fought in blinding snow."
+            },
+            {
+              "label": "White Boar Collar",
+              "image": "/images/medieval_lives_and_wars/museum/mlw_mus_bosworth_boar.jpg",
+              "image_alt": "Close-up of a carved alabaster knight’s collar displaying a worn white boar livery pendant across his chest.",
+              "caption": "Carved on Ralph Fitzherbert’s 1483 alabaster tomb at Norbury, this small collar badge shows a loyal gentry follower proudly wearing Richard III’s white boar emblem — echoing the real silver-gilt boar found at Fenn Lane near Bosworth in 2009."
+            }
+          ]
         },
         {
           "act": 2,
@@ -3571,7 +4151,21 @@ export default {
           "image": "/images/medieval_lives_and_wars/mlw_l5_plate_tudor_rose.jpg",
           "image_alt": "Close-up detail of a painted golden and red-and-white Tudor Rose pendant from Hans Holbein’s portrait of Thomas More",
           "caption": "Henry VII’s red-and-white Tudor Rose united York and Lancaster badges as smart royal propaganda after 1486.",
-          "isReversed": true
+          "isReversed": true,
+          "plate_tabs": [
+            {
+              "label": "Tudor Rose",
+              "image": "/images/medieval_lives_and_wars/mlw_l5_plate_tudor_rose.jpg",
+              "image_alt": "Close-up detail of a painted golden and red-and-white Tudor Rose pendant from Hans Holbein’s portrait of Thomas More",
+              "caption": "Henry VII’s red-and-white Tudor Rose united York and Lancaster badges as smart royal propaganda after 1486."
+            },
+            {
+              "label": "Middleham Jewel",
+              "image": "/images/medieval_lives_and_wars/museum/mlw_mus_middleham_jewel.jpg",
+              "image_alt": "The diamond-shaped gold Middleham Jewel set with a deep blue sapphire above fine engravings of the Trinity and Latin prayer inscriptions.",
+              "caption": "Discovered in 1985 beside a footpath near Middleham Castle — northern stronghold of Richard, Duke of Gloucester (later Richard III) — this gold-and-sapphire locket carries engraved Latin Mass prayers and fifteen saints linked to healing and childbirth."
+            }
+          ]
         },
         {
           "act": 5,
@@ -3761,35 +4355,50 @@ export default {
           "title": "Weak Rule & Towton 1461",
           "para_ref": "[5.1–5.2]",
           "question": "Why did Henry VI’s collapse after 1453 spark civil war among nobles?",
-          "questionHeading": "Why did Henry VI’s collapse after 1453 spark civil war among nobles?"
+          "questionHeading": "Why did Henry VI’s collapse after 1453 spark civil war among nobles?",
+          "step": 1,
+          "heading": "Why did Henry VI’s collapse after 1453 spark civil war among nobles?",
+          "prose_hash": "ec5b7c4a28"
         },
         {
           "stage": 2,
           "title": "Tudor Tale of Richard III",
           "para_ref": "[5.3–5.4]",
           "question": "Why did Tudor writers like Thomas More paint Richard III as a monster?",
-          "questionHeading": "Why did Tudor writers like Thomas More paint Richard III as a monster?"
+          "questionHeading": "Why did Tudor writers like Thomas More paint Richard III as a monster?",
+          "step": 2,
+          "heading": "Why did Tudor writers like Thomas More paint Richard III as a monster?",
+          "prose_hash": "c87e18eb3e"
         },
         {
           "stage": 3,
           "title": "Bosworth Metal-Detector Dig",
           "para_ref": "[5.5–5.6]",
           "question": "How did the 2005–2009 survey change where historians put Bosworth?",
-          "questionHeading": "How did the 2005–2009 survey change where historians put Bosworth?"
+          "questionHeading": "How did the 2005–2009 survey change where historians put Bosworth?",
+          "step": 3,
+          "heading": "How did the 2005–2009 survey change where historians put Bosworth?",
+          "prose_hash": "ab7c522c18"
         },
         {
           "stage": 4,
           "title": "Leicester Dig & 1485–1517",
           "para_ref": "[5.7–5.8]",
           "question": "What changed after 1485 — and what stayed medieval for villagers?",
-          "questionHeading": "What changed after 1485 — and what stayed medieval for villagers?"
+          "questionHeading": "What changed after 1485 — and what stayed medieval for villagers?",
+          "step": 4,
+          "heading": "What changed after 1485 — and what stayed medieval for villagers?",
+          "prose_hash": "0e9fc176be"
         },
         {
           "stage": 5,
           "title": "Weighing Both Views",
           "para_ref": "[5.9–5.10]",
           "question": "Why do Tudor books and modern digs judge Richard III so differently?",
-          "questionHeading": "Why do Tudor books and modern digs judge Richard III so differently?"
+          "questionHeading": "Why do Tudor books and modern digs judge Richard III so differently?",
+          "step": 5,
+          "heading": "Why do Tudor books and modern digs judge Richard III so differently?",
+          "prose_hash": "9256551131"
         }
       ],
       "causal_domino_spine": {
@@ -3797,27 +4406,42 @@ export default {
           {
             "stage": 1,
             "title": "Weak Rule & Towton 1461",
-            "link": "Henry VI’s collapse after 1453 opened brutal noble clashes like Towton."
+            "link": "Henry VI’s collapse after 1453 opened brutal noble clashes like Towton.",
+            "question": "Why did Henry VI’s collapse after 1453 spark civil war among nobles?",
+            "step": 1,
+            "prose_hash": "ec5b7c4a28"
           },
           {
             "stage": 2,
             "title": "Tudor Tale of Richard III",
-            "link": "Victorious Tudor writers painted Richard as a twisted, evil usurper."
+            "link": "Victorious Tudor writers painted Richard as a twisted, evil usurper.",
+            "question": "Why did Tudor writers like Thomas More paint Richard III as a monster?",
+            "step": 2,
+            "prose_hash": "c87e18eb3e"
           },
           {
             "stage": 3,
             "title": "Bosworth Metal-Detector Dig",
-            "link": "Cannon shot and a boar badge relocated Bosworth two miles to Fenn Lane."
+            "link": "Cannon shot and a boar badge relocated Bosworth two miles to Fenn Lane.",
+            "question": "How did the 2005–2009 survey change where historians put Bosworth?",
+            "step": 3,
+            "prose_hash": "ab7c522c18"
           },
           {
             "stage": 4,
             "title": "Leicester Dig & 1485–1517",
-            "link": "Bone tests refined myth while Henry VII quietly restored Tudor stability."
+            "link": "Bone tests refined myth while Henry VII quietly restored Tudor stability.",
+            "question": "What changed after 1485 — and what stayed medieval for villagers?",
+            "step": 4,
+            "prose_hash": "0e9fc176be"
           },
           {
             "stage": 5,
             "title": "Weighing Both Views",
-            "link": "Different sources and motives split Tudor tales from modern archaeology."
+            "link": "Different sources and motives split Tudor tales from modern archaeology.",
+            "question": "Why do Tudor books and modern digs judge Richard III so differently?",
+            "step": 5,
+            "prose_hash": "9256551131"
           }
         ]
       },
@@ -3898,7 +4522,8 @@ export default {
             "dim": "Purpose & Verdict",
             "prompt": "Why did each writer reach such a different conclusion?"
           }
-        ]
+        ],
+        "verdictPrompt": "Why did daily parish life stay medieval across 1485–1517 even as Henry VII transformed royal stability and wealth?"
       },
       "quick_quiz": [
         {
@@ -3927,21 +4552,25 @@ export default {
           "explanation": "Without an active king, armed noble rivals fought for control.",
           "correct": 0,
           "q": "What plain political rule kept peace across medieval England?",
-          "a": "A capable adult king holding noble trust"
+          "a": "A capable adult king holding noble trust",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What event in 1453 weakened Henry VI’s authority even further?",
           "options": [
             "King Edward I conquered Scotland’s coast",
-            "England lost its final French lands in Gascony",
+            "Defeat in France hit in 1453",
             "London closed down every parish guild bell",
             "Archbishops banned silver coins across Wales"
           ],
-          "answer": "England lost its final French lands in Gascony",
+          "answer": "Defeat in France hit in 1453",
           "explanation": "Military failure abroad and debt sparked crisis at home.",
           "correct": 1,
           "q": "What event in 1453 weakened Henry VI’s authority even further?",
-          "a": "England lost its final French lands in Gascony"
+          "a": "Defeat in France hit in 1453",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What happened to King Henry VI during the early 1450s?",
@@ -3955,7 +4584,9 @@ export default {
           "explanation": "His collapse left a dangerous vacuum filled by rival nobles.",
           "correct": 2,
           "q": "What happened to King Henry VI during the early 1450s?",
-          "a": "He suffered a severe mental breakdown"
+          "a": "He suffered a severe mental breakdown",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Which bloody 1461 battle is marked today by Dacre’s Cross?",
@@ -3963,13 +4594,15 @@ export default {
             "The muddy Battle of Agincourt in France",
             "The boggy Battle of Bannockburn in Scotland",
             "The coastal Battle of Hastings in Sussex",
-            "The snowy Battle of Towton in Yorkshire"
+            "Snowy slaughter at Towton"
           ],
-          "answer": "The snowy Battle of Towton in Yorkshire",
+          "answer": "Snowy slaughter at Towton",
           "explanation": "Towton on Palm Sunday 1461 brought huge battlefield losses.",
           "correct": 3,
           "q": "Which bloody 1461 battle is marked today by Dacre’s Cross?",
-          "a": "The snowy Battle of Towton in Yorkshire"
+          "a": "Snowy slaughter at Towton",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Who disappeared inside the Tower of London after Edward IV died in 1483?",
@@ -3983,7 +4616,9 @@ export default {
           "explanation": "Their fate remains disputed, though Richard seized the throne.",
           "correct": 0,
           "q": "Who disappeared inside the Tower of London after Edward IV died in 1483?",
-          "a": "Edward’s two young sons, the princes"
+          "a": "Edward’s two young sons, the princes",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Who defeated King Richard III at Bosworth on 22 August 1485?",
@@ -3997,7 +4632,9 @@ export default {
           "explanation": "Lord Stanley’s late switch turned the fight in Henry’s favour.",
           "correct": 1,
           "q": "Who defeated King Richard III at Bosworth on 22 August 1485?",
-          "a": "Henry Tudor, backed late by the Stanleys"
+          "a": "Henry Tudor, backed late by the Stanleys",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Why is Thomas More’s c. 1513 book treated cautiously by historians?",
@@ -4011,7 +4648,9 @@ export default {
           "explanation": "Praising Henry VII suited a black-and-white villain tale of Richard.",
           "correct": 2,
           "q": "Why is Thomas More’s c. 1513 book treated cautiously by historians?",
-          "a": "He wrote within winning Tudor political circles"
+          "a": "He wrote within winning Tudor political circles",
+          "stage": 5,
+          "tier": "causal"
         },
         {
           "question": "Which claim by Thomas More did 2012 bone science disprove?",
@@ -4025,21 +4664,25 @@ export default {
           "explanation": "Scoliosis curved his spine, yet both arms remained normal size.",
           "correct": 3,
           "q": "Which claim by Thomas More did 2012 bone science disprove?",
-          "a": "Tales claiming Richard had a withered arm"
+          "a": "Tales claiming Richard had a withered arm",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What does a Tudor writer calling Richard a “usurper” mean?",
           "options": [
-            "Someone taking the crown by force, not birthright",
+            "Cruel usurper",
             "Someone building grand painted churches for peasants",
             "Someone signing trade deals across Normandy",
             "Someone ruling calmly for fifty peaceful years"
           ],
-          "answer": "Someone taking the crown by force, not birthright",
+          "answer": "Cruel usurper",
           "explanation": "Usurper is a loaded word questioning a king’s legal right.",
           "correct": 0,
           "q": "What does a Tudor writer calling Richard a “usurper” mean?",
-          "a": "Someone taking the crown by force, not birthright"
+          "a": "Cruel usurper",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Which animal emblem appeared on Richard III’s loyalists’ livery badges?",
@@ -4053,7 +4696,9 @@ export default {
           "explanation": "The boar badge identified fighters belonging to Richard’s household.",
           "correct": 1,
           "q": "Which animal emblem appeared on Richard III’s loyalists’ livery badges?",
-          "a": "A white boar worn as a metal pin"
+          "a": "A white boar worn as a metal pin",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "What major discovery happened during Glenn Foard’s 2005–2009 survey?",
@@ -4067,7 +4712,9 @@ export default {
           "explanation": "Fenn Lane marshland held 34 round shot plus the silver-gilt boar.",
           "correct": 2,
           "q": "What major discovery happened during Glenn Foard’s 2005–2009 survey?",
-          "a": "Shot and a boar pin relocated Bosworth two miles"
+          "a": "Shot and a boar pin relocated Bosworth two miles",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "How many medieval round shot turned up in the Bosworth survey?",
@@ -4075,13 +4722,15 @@ export default {
             "Just two small stones near Ambion Hill",
             "Over five hundred modern brass shells",
             "Zero iron finds anywhere in Leicestershire",
-            "Thirty-four, Europe’s biggest medieval scatter"
+            "Fenn Lane marshland"
           ],
-          "answer": "Thirty-four, Europe’s biggest medieval scatter",
+          "answer": "Fenn Lane marshland",
           "explanation": "Those finds proved gunpowder artillery played a real role in 1485.",
           "correct": 3,
           "q": "How many medieval round shot turned up in the Bosworth survey?",
-          "a": "Thirty-four, Europe’s biggest medieval scatter"
+          "a": "Fenn Lane marshland",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Where did archaeologists find Richard III’s skeleton in 2012?",
@@ -4095,7 +4744,9 @@ export default {
           "explanation": "Greyfriars church ruins preserved his unmarked burial since 1485.",
           "correct": 0,
           "q": "Where did archaeologists find Richard III’s skeleton in 2012?",
-          "a": "Under a Leicester car park at Greyfriars"
+          "a": "Under a Leicester car park at Greyfriars",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What spinal condition did Leicester scientists find in Richard’s bones?",
@@ -4109,21 +4760,25 @@ export default {
           "explanation": "Scoliosis lifted one shoulder slightly without stopping him fighting.",
           "correct": 1,
           "q": "What spinal condition did Leicester scientists find in Richard’s bones?",
-          "a": "Scoliosis curving the upper spine sideways"
+          "a": "Scoliosis curving the upper spine sideways",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Why is the 1486 Croyland Chronicle valuable alongside Tudor books?",
           "options": [
             "It was printed cheaply using dark modern ink",
             "It copied Thomas More word for word",
-            "It was written close to 1485 with caution",
+            "Contemporary notes like the 1486 Croyland Chronicle",
             "It proved who killed both young princes"
           ],
-          "answer": "It was written close to 1485 with caution",
+          "answer": "Contemporary notes like the 1486 Croyland Chronicle",
           "explanation": "Closer timing and mixed tone balance later Tudor hindsight.",
           "correct": 2,
           "q": "Why is the 1486 Croyland Chronicle valuable alongside Tudor books?",
-          "a": "It was written close to 1485 with caution"
+          "a": "Contemporary notes like the 1486 Croyland Chronicle",
+          "stage": 5,
+          "tier": "causal"
         },
         {
           "question": "What did finding the white boar badge at Fenn Lane NOT prove?",
@@ -4137,49 +4792,57 @@ export default {
           "explanation": "Archaeology answers where and how — rarely private motives.",
           "correct": 3,
           "q": "What did finding the white boar badge at Fenn Lane NOT prove?",
-          "a": "Who ordered the princes killed in 1483"
+          "a": "Who ordered the princes killed in 1483",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Who did Henry VII marry in 1486 to unite York and Lancaster?",
           "options": [
-            "Elizabeth of York, daughter of Edward IV",
+            "Elizabeth of York",
             "Margery Kempe of bustling King’s Lynn",
             "Margaret Paston from Gresham in Norfolk",
             "Eleanor of Aquitaine from southern France"
           ],
-          "answer": "Elizabeth of York, daughter of Edward IV",
+          "answer": "Elizabeth of York",
           "explanation": "The marriage visually joined rival lines under one Tudor Rose.",
           "correct": 0,
           "q": "Who did Henry VII marry in 1486 to unite York and Lancaster?",
-          "a": "Elizabeth of York, daughter of Edward IV"
+          "a": "Elizabeth of York",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What did the red-and-white Tudor Rose symbolise after 1486?",
           "options": [
             "A new tax on southern sheep markets",
-            "Peaceful union between York and Lancaster lines",
+            "Boosted the Tudor Rose emblem",
             "A French claim over English parish roofs",
             "The end of every church inside England"
           ],
-          "answer": "Peaceful union between York and Lancaster lines",
+          "answer": "Boosted the Tudor Rose emblem",
           "explanation": "It acted as smart visual propaganda for a brand-new dynasty.",
           "correct": 1,
           "q": "What did the red-and-white Tudor Rose symbolise after 1486?",
-          "a": "Peaceful union between York and Lancaster lines"
+          "a": "Boosted the Tudor Rose emblem",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What stayed largely unchanged for ordinary villagers on 23 August 1485?",
           "options": [
             "King Richard’s personal household guard",
             "Yorkist battles raging through every market street",
-            "Parish faith, calendars, and farming routines",
+            "Parish churches and ploughing fields",
             "Tudor cannons destroying every parish bell"
           ],
-          "answer": "Parish faith, calendars, and farming routines",
+          "answer": "Parish churches and ploughing fields",
           "explanation": "Deep social change happened far slower than one battle day.",
           "correct": 2,
           "q": "What stayed largely unchanged for ordinary villagers on 23 August 1485?",
-          "a": "Parish faith, calendars, and farming routines"
+          "a": "Parish churches and ploughing fields",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What key gift did Henry VII hand Henry VIII between 1485 and 1517?",
@@ -4187,13 +4850,15 @@ export default {
             "An empty treasury drowning in war bills",
             "A vast English empire holding all France",
             "A brand-new Parliament banning every tax",
-            "A calmer, richer kingdom with weaker barons"
+            "A stronger, richer Tudor monarchy"
           ],
-          "answer": "A calmer, richer kingdom with weaker barons",
+          "answer": "A stronger, richer Tudor monarchy",
           "explanation": "That stability sets up Year 8’s Reformation and Break with Rome.",
           "correct": 3,
           "q": "What key gift did Henry VII hand Henry VIII between 1485 and 1517?",
-          "a": "A calmer, richer kingdom with weaker barons"
+          "a": "A stronger, richer Tudor monarchy",
+          "stage": 5,
+          "tier": "recall"
         }
       ],
       "visual_story_sheet": {

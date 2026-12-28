@@ -30,9 +30,9 @@
       "hero_image": "/images/stuarts_civil_war/scw_gunpowder_conspirators_1605.jpg",
       "banner_position": "center 25%",
       "banner_caption": "Contemporary engraving of the Gunpowder Plot conspirators by Crispijn van de Passe the Elder, 1605, naming Guy Fawkes, Robert Catesby, Thomas Percy, and five fellow plotters (Public Domain).",
-      "enquiry": "Why did the union of Scotland and England fail to prevent the Gunpowder Plot and growing mistrust of Stuart rule?",
-      "enquiry_question": "Why did the union of Scotland and England fail to prevent the Gunpowder Plot and growing mistrust of Stuart rule?",
-      "enquiryQuestion": "Why did the union of Scotland and England fail to prevent the Gunpowder Plot and growing mistrust of Stuart rule?",
+      "enquiry": "Why did the 1603 union fail to prevent the Gunpowder Plot and Stuart mistrust?",
+      "enquiry_question": "Why did the 1603 union fail to prevent the Gunpowder Plot and Stuart mistrust?",
+      "enquiryQuestion": "Why did the 1603 union fail to prevent the Gunpowder Plot and Stuart mistrust?",
       "disciplinary_focus": "causation",
       "prologue": "Between 1603 and 1625, one Stuart monarch inherited England, Scotland, and Ireland without shared laws or a single church. Over two decades, broken hopes, gunpowder fears, and arguments over royal authority chipped away at trust between Crown and Parliament.",
       "oracy_prompt": "Partner Talk (60s): Tell your partner two separate causes—one about religion and one about money or power—that strained trust under James VI and I.",
@@ -171,7 +171,21 @@
           "sources": [],
           "image": "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg",
           "image_alt": "1606 Dutch engraving by Claes Jansz. Visscher showing crowds gathered around the scaffold for the execution of the Gunpowder Plot conspirators in London",
-          "caption": "Contemporary 1606 engraving by Claes Jansz. Visscher showing the execution of eight Gunpowder Plot conspirators in London (Public Domain)."
+          "caption": "Contemporary 1606 engraving by Claes Jansz. Visscher showing the execution of eight Gunpowder Plot conspirators in London (Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "1606 Plot Print",
+              "image": "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg",
+              "image_alt": "1606 Dutch engraving by Claes Jansz. Visscher showing crowds gathered around the scaffold for the execution of the Gunpowder Plot conspirators in London",
+              "caption": "Contemporary 1606 engraving by Claes Jansz. Visscher showing the execution of eight Gunpowder Plot conspirators in London (Public Domain)."
+            },
+            {
+              "label": "Matchlock Musket",
+              "image": "/images/warfare_british_society/l05_cameo_matchlock_musket.jpg",
+              "image_alt": "Matchlock Musket & Powder Flask (“MH”) — c. 1640s",
+              "caption": "Matchlock Musket & Powder Flask (“MH”) (c. 1640s): Fired with glowing slow-match beside an open horn of black powder, this matchlock musket puts an ordinary soldier’s daily danger straight into our hands. Scratched initials remind us civil war depended on thousands of named farmhands and townsmen—not just famous generals."
+            }
+          ]
         },
         {
           "act": 4,
@@ -379,35 +393,50 @@
           "title": "One King, Separate Kingdoms",
           "para_ref": "[1.1]",
           "question": "Why did English MPs refuse to unite laws with Scotland in 1603?",
-          "questionHeading": "Why did English MPs refuse to unite laws with Scotland in 1603?"
+          "questionHeading": "Why did English MPs refuse to unite laws with Scotland in 1603?",
+          "step": 1,
+          "heading": "Why did English MPs refuse to unite laws with Scotland in 1603?",
+          "prose_hash": "dac1218d12"
         },
         {
           "stage": 2,
           "title": "Broken Hopes and Ulster Land",
           "para_ref": "[1.2]",
           "question": "How did James disappoint English and Irish Catholics by 1609?",
-          "questionHeading": "How did James disappoint English and Irish Catholics by 1609?"
+          "questionHeading": "How did James disappoint English and Irish Catholics by 1609?",
+          "step": 2,
+          "heading": "How did James disappoint English and Irish Catholics by 1609?",
+          "prose_hash": "f0947ec996"
         },
         {
           "stage": 3,
           "title": "Barrels Beneath the Lords",
           "para_ref": "[1.3]",
           "question": "What exposed the Gunpowder Plot before Parliament opened?",
-          "questionHeading": "What exposed the Gunpowder Plot before Parliament opened?"
+          "questionHeading": "What exposed the Gunpowder Plot before Parliament opened?",
+          "step": 3,
+          "heading": "What exposed the Gunpowder Plot before Parliament opened?",
+          "prose_hash": "a12e0a2d23"
         },
         {
           "stage": 4,
           "title": "Divine Right Meets Angry MPs",
           "para_ref": "[1.4]",
           "question": "Why did Divine Right cause fierce rows with MPs from 1610?",
-          "questionHeading": "Why did Divine Right cause fierce rows with MPs from 1610?"
+          "questionHeading": "Why did Divine Right cause fierce rows with MPs from 1610?",
+          "step": 4,
+          "heading": "Why did Divine Right cause fierce rows with MPs from 1610?",
+          "prose_hash": "bc67cd8f0f"
         },
         {
           "stage": 5,
           "title": "Harsh Laws and the 1621 Protestation",
           "para_ref": "[1.5]",
           "question": "How did the 1606 Act and 1621 clash deepen mistrust by 1625?",
-          "questionHeading": "How did the 1606 Act and 1621 clash deepen mistrust by 1625?"
+          "questionHeading": "How did the 1606 Act and 1621 clash deepen mistrust by 1625?",
+          "step": 5,
+          "heading": "How did the 1606 Act and 1621 clash deepen mistrust by 1625?",
+          "prose_hash": "7b975df6ad"
         }
       ],
       "causal_domino_spine": {
@@ -415,27 +444,42 @@
           {
             "stage": 1,
             "title": "One King, Separate Kingdoms",
-            "link": "James VI ruled Scotland, England, and Ireland without shared laws."
+            "link": "James VI ruled Scotland, England, and Ireland without shared laws.",
+            "question": "Why did English MPs refuse to unite laws with Scotland in 1603?",
+            "step": 1,
+            "prose_hash": "dac1218d12"
           },
           {
             "stage": 2,
             "title": "Broken Hopes and Ulster Land",
-            "link": "Recusant fines returned and Ulster land was seized for Protestant settlers."
+            "link": "Recusant fines returned and Ulster land was seized for Protestant settlers.",
+            "question": "How did James disappoint English and Irish Catholics by 1609?",
+            "step": 2,
+            "prose_hash": "f0947ec996"
           },
           {
             "stage": 3,
             "title": "Barrels Beneath the Lords",
-            "link": "Monteagle’s letter exposed Fawkes and thirty-six gunpowder barrels."
+            "link": "Monteagle’s letter exposed Fawkes and thirty-six gunpowder barrels.",
+            "question": "What exposed the Gunpowder Plot before Parliament opened?",
+            "step": 3,
+            "prose_hash": "a12e0a2d23"
           },
           {
             "stage": 4,
             "title": "Divine Right Meets Angry MPs",
-            "link": "God-given royal claims clashed with MPs guarding tax rights."
+            "link": "God-given royal claims clashed with MPs guarding tax rights.",
+            "question": "Why did Divine Right cause fierce rows with MPs from 1610?",
+            "step": 4,
+            "prose_hash": "bc67cd8f0f"
           },
           {
             "stage": 5,
             "title": "Harsh Laws and the 1621 Protestation",
-            "link": "Penal laws and the torn 1621 Protestation passed mistrust to Charles I."
+            "link": "Penal laws and the torn 1621 Protestation passed mistrust to Charles I.",
+            "question": "How did the 1606 Act and 1621 clash deepen mistrust by 1625?",
+            "step": 5,
+            "prose_hash": "7b975df6ad"
           }
         ]
       },
@@ -543,7 +587,9 @@
           "answer": "Scotland and England",
           "explanation": "James VI of Scotland inherited the English throne in 1603 while keeping separate parliaments and laws.",
           "q": "Which two kingdoms joined under one king during the 1603 Union of the Crowns?",
-          "a": "Scotland and England"
+          "a": "Scotland and England",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Why did English MPs refuse James’s plan for one united Great Britain parliament?",
@@ -556,7 +602,9 @@
           "answer": "They feared losing jobs and laws",
           "explanation": "English MPs worried Scottish newcomers would take offices and weaken historic English common law.",
           "q": "Why did English MPs refuse James’s plan for one united Great Britain parliament?",
-          "a": "They feared losing jobs and laws"
+          "a": "They feared losing jobs and laws",
+          "stage": 1,
+          "tier": "causal"
         },
         {
           "question": "Which third kingdom did James also rule alongside Scotland and England?",
@@ -569,7 +617,9 @@
           "answer": "Ireland",
           "explanation": "Stuart monarchs ruled Scotland, England (with Wales), and Ireland together as the Three Kingdoms.",
           "q": "Which third kingdom did James also rule alongside Scotland and England?",
-          "a": "Ireland"
+          "a": "Ireland",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What peace treaty did James sign in 1604 that initially raised Catholic hopes?",
@@ -582,20 +632,24 @@
           "answer": "Peace with Spain",
           "explanation": "Ending the long war with Catholic Spain briefly made English Catholics hope fines would end too.",
           "q": "What peace treaty did James sign in 1604 that initially raised Catholic hopes?",
-          "a": "Peace with Spain"
+          "a": "Peace with Spain",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What were recusant fines used to punish in early Stuart England?",
           "options": [
-            "Skipping Protestant parish services",
+            "Families who skipped church",
             "Refusing to pay river bridge tolls",
             "Selling grain during harvest feasts",
             "Hunting deer in royal forest parks"
           ],
-          "answer": "Skipping Protestant parish services",
+          "answer": "Families who skipped church",
           "explanation": "Catholics who stayed away from Church of England services owed steep monthly recusant fines.",
           "q": "What were recusant fines used to punish in early Stuart England?",
-          "a": "Skipping Protestant parish services"
+          "a": "Families who skipped church",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What happened in Ulster during James’s 1609 plantation policy?",
@@ -608,7 +662,9 @@
           "answer": "Irish land passed to Scots settlers",
           "explanation": "Six northern Irish counties were taken from Gaelic lords and granted to Scottish and English Protestants.",
           "q": "What happened in Ulster during James’s 1609 plantation policy?",
-          "a": "Irish land passed to Scots settlers"
+          "a": "Irish land passed to Scots settlers",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Who acted as the main leader who planned the 1605 Gunpowder Plot?",
@@ -621,7 +677,9 @@
           "answer": "Robert Catesby",
           "explanation": "Robert Catesby recruited Fawkes, Percy, and others to blow up King and Parliament in Westminster.",
           "q": "Who acted as the main leader who planned the 1605 Gunpowder Plot?",
-          "a": "Robert Catesby"
+          "a": "Robert Catesby",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "How many barrels of gunpowder were hidden inside the Westminster cellar?",
@@ -634,7 +692,9 @@
           "answer": "Thirty-six barrels",
           "explanation": "Plotters stacked thirty-six barrels beneath firewood directly under the House of Lords.",
           "q": "How many barrels of gunpowder were hidden inside the Westminster cellar?",
-          "a": "Thirty-six barrels"
+          "a": "Thirty-six barrels",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Which document warned of “a terrible blow this Parliament” in October 1605?",
@@ -647,7 +707,9 @@
           "answer": "The Monteagle Letter",
           "explanation": "Lord Monteagle received the anonymous note on 26 October 1605 and showed it to Robert Cecil.",
           "q": "Which document warned of “a terrible blow this Parliament” in October 1605?",
-          "a": "The Monteagle Letter"
+          "a": "The Monteagle Letter",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "On what night did royal guards catch Guy Fawkes beside the waiting gunpowder?",
@@ -660,20 +722,24 @@
           "answer": "4 November 1605",
           "explanation": "Guards searched the cellar late on 4 November 1605 and found Fawkes with a lantern and matches.",
           "q": "On what night did royal guards catch Guy Fawkes beside the waiting gunpowder?",
-          "a": "4 November 1605"
+          "a": "4 November 1605",
+          "stage": 3,
+          "tier": "recall"
         },
         {
-          "question": "What does Guy Fawkes’s trembling upper signature prove about his interrogation?",
+          "question": "For how many years did King James rule with almost no Parliament after talks failed in 1610?",
           "options": [
-            "He wrote in total cellar darkness",
-            "He suffered torture on the rack",
-            "He signed wearing leather gauntlets",
-            "He copied Thomas Percy’s own mark"
+            "Two years",
+            "Four years",
+            "Seven years",
+            "Eleven years"
           ],
-          "answer": "He suffered torture on the rack",
-          "explanation": "Royal warrants let Tower interrogators rack Fawkes before he signed his first weak confession.",
-          "q": "What does Guy Fawkes’s trembling upper signature prove about his interrogation?",
-          "a": "He suffered torture on the rack"
+          "answer": "Seven years",
+          "explanation": "When talks failed over Divine Right and taxes in 1610, James ruled for seven years with almost no Parliament.",
+          "q": "For how many years did King James rule with almost no Parliament after talks failed in 1610?",
+          "a": "Seven years",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What did the January 1606 Observance of 5 November Act order churches to mark every 5 November?",
@@ -686,7 +752,9 @@
           "answer": "Thanksgiving bells for escape",
           "explanation": "Parliament ordered yearly church thanksgiving services every 5 November to remember the plot’s defeat.",
           "q": "What did the January 1606 Observance of 5 November Act order churches to mark every 5 November?",
-          "a": "Thanksgiving bells for escape"
+          "a": "Thanksgiving bells for escape",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "How did the 1606 penal laws affect ordinary English Catholics?",
@@ -699,7 +767,9 @@
           "answer": "Barred them from voting and office",
           "explanation": "Fear from a tiny conspiracy led to sweeping bans keeping Catholics out of public life and voting.",
           "q": "How did the 1606 penal laws affect ordinary English Catholics?",
-          "a": "Barred them from voting and office"
+          "a": "Barred them from voting and office",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "What core claim did James make inside his March 1610 speech to Parliament?",
@@ -712,7 +782,9 @@
           "answer": "Kings ruled directly under God",
           "explanation": "James defended the Divine Right of kings, calling monarchy the “supremest thing upon earth.”",
           "q": "What core claim did James make inside his March 1610 speech to Parliament?",
-          "a": "Kings ruled directly under God"
+          "a": "Kings ruled directly under God",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Why did James send Parliament home after the failed 1610 talks?",
@@ -725,7 +797,9 @@
           "answer": "MPs refused a steady yearly tax",
           "explanation": "When the Great Contract collapsed, James governed for seven years mostly without calling MPs.",
           "q": "Why did James send Parliament home after the failed 1610 talks?",
-          "a": "MPs refused a steady yearly tax"
+          "a": "MPs refused a steady yearly tax",
+          "stage": 4,
+          "tier": "causal"
         },
         {
           "question": "Which historic right did MPs claim in their December 1621 Protestation?",
@@ -738,7 +812,9 @@
           "answer": "Free speech during debate",
           "explanation": "The Commons asserted that free parliamentary speech was their ancient and undoubted birthright.",
           "q": "Which historic right did MPs claim in their December 1621 Protestation?",
-          "a": "Free speech during debate"
+          "a": "Free speech during debate",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "How did King James respond physically to the 1621 Commons Protestation?",
@@ -751,7 +827,9 @@
           "answer": "Tore the page from the journal",
           "explanation": "An angry James called for the House of Commons Journal and ripped out the offending page.",
           "q": "How did King James respond physically to the 1621 Commons Protestation?",
-          "a": "Tore the page from the journal"
+          "a": "Tore the page from the journal",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Which son inherited the Stuart thrones when James died in March 1625?",
@@ -764,7 +842,9 @@
           "answer": "Charles I",
           "explanation": "Charles I became king in 1625, inheriting deep religious fear and an alert, distrustful Parliament.",
           "q": "Which son inherited the Stuart thrones when James died in March 1625?",
-          "a": "Charles I"
+          "a": "Charles I",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Why is the 1605 Gunpowder Plot connected to the 1603 Union of the Crowns?",
@@ -777,20 +857,24 @@
           "answer": "Strict church rules caused anger",
           "explanation": "James’s strict Protestant settlement disappointed Catholics who had hoped a new king meant change.",
           "q": "Why is the 1605 Gunpowder Plot connected to the 1603 Union of the Crowns?",
-          "a": "Strict church rules caused anger"
+          "a": "Strict church rules caused anger",
+          "stage": 2,
+          "tier": "causal"
         },
         {
-          "question": "Which word best fits a secret plan by a small group to commit an unlawful act?",
+          "question": "In what year did MPs pass the Protestation defending free speech in Parliament?",
           "options": [
-            "Conspiracy",
-            "Plantation",
-            "Protestation",
-            "Commonwealth"
+            "1605",
+            "1609",
+            "1621",
+            "1629"
           ],
-          "answer": "Conspiracy",
-          "explanation": "A conspiracy is a secret plot, like Catesby’s plan beneath the House of Lords in 1605.",
-          "q": "Which word best fits a secret plan by a small group to commit an unlawful act?",
-          "a": "Conspiracy"
+          "answer": "1621",
+          "explanation": "James ruled for seven years without Parliament and later tore the 1621 free-speech Protestation out of the Commons Journal.",
+          "q": "In what year did MPs pass the Protestation defending free speech in Parliament?",
+          "a": "1621",
+          "stage": 5,
+          "tier": "recall"
         }
       ],
       "visual_story_sheet": {
@@ -951,9 +1035,9 @@
       "hero_image": "/images/stuarts_civil_war/scw_national_covenant_1638.jpg",
       "banner_position": "center 35%",
       "banner_caption": "Nineteenth-century painting depicting Scots signing the National Covenant in Greyfriars Kirkyard, Edinburgh, 1638, under the banner “for God and the Covenant” (Public Domain).",
-      "enquiry": "How similar were the rebellions against Charles I across Scotland, Ireland, and England between 1637 and 1642?",
-      "enquiry_question": "How similar were the rebellions against Charles I across Scotland, Ireland, and England between 1637 and 1642?",
-      "enquiryQuestion": "How similar were the rebellions against Charles I across Scotland, Ireland, and England between 1637 and 1642?",
+      "enquiry": "How similar were rebellions across Scotland, Ireland, and England (1637–1642)?",
+      "enquiry_question": "How similar were rebellions across Scotland, Ireland, and England (1637–1642)?",
+      "enquiryQuestion": "How similar were rebellions across Scotland, Ireland, and England (1637–1642)?",
       "disciplinary_focus": "similarity_difference",
       "prologue": "Across 1625 to 1642, religious friction and tax disputes turned a single king’s three separate realms against him at once. Rebellion flared first north of the border and across the Irish Sea before finally pulling England into open civil war.",
       "oracy_prompt": "Partner Talk (60s): Tell your partner one similarity shared by Scotland, Ireland, and England against Charles I, and one sharp difference.",
@@ -961,57 +1045,77 @@
       "video": null,
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "From Enquiry 1: What name is given to the 1603 joining of Scotland and England under one king?",
-            "answer": "Union of the Crowns",
-            "explanation": "James VI of Scotland inherited England in 1603, ruling Scotland, England, and Ireland separately."
+            "stage": 1,
+            "tier": "recall",
+            "question": "Which two kingdoms joined under one king during the 1603 Union of the Crowns?",
+            "answer": "Scotland and England",
+            "explanation": "James VI of Scotland inherited the English throne in 1603 while keeping separate parliaments and laws."
           },
           {
-            "question": "From Enquiry 1: What 1609 policy seized Catholic land in northern Ireland for Protestant settlers?",
-            "answer": "The Ulster Plantation",
-            "explanation": "Six northern Irish counties were settled with Scottish and English Protestants."
+            "stage": 2,
+            "tier": "recall",
+            "question": "What peace treaty did James sign in 1604 that initially raised Catholic hopes?",
+            "answer": "Peace with Spain",
+            "explanation": "Ending the long war with Catholic Spain briefly made English Catholics hope fines would end too."
           },
           {
-            "question": "From Enquiry 1: Which belief claimed kings answered directly to God and stood above Parliament?",
-            "answer": "Divine Right",
-            "explanation": "James I used Divine Right in 1610 to defend his authority over taxes and courts."
+            "stage": 2,
+            "tier": "recall",
+            "question": "What were recusant fines used to punish in early Stuart England?",
+            "answer": "Families who skipped church",
+            "explanation": "Catholics who stayed away from Church of England services owed steep monthly recusant fines."
           },
           {
-            "question": "From Enquiry 1: What did MPs pass in December 1621 claiming free speech as their birthright?",
-            "answer": "The Protestation",
-            "explanation": "James tore the Protestation straight out of the House of Commons Journal."
+            "stage": 3,
+            "tier": "recall",
+            "question": "Who acted as the main leader who planned the 1605 Gunpowder Plot?",
+            "answer": "Robert Catesby",
+            "explanation": "Robert Catesby recruited Fawkes, Percy, and others to blow up King and Parliament in Westminster."
           },
           {
-            "question": "From Enquiry 1: Who succeeded James I as king of all three kingdoms in March 1625?",
-            "answer": "Charles I",
-            "explanation": "Charles I inherited deep mistrust, religious fear, and tense tax fights."
+            "stage": 3,
+            "tier": "recall",
+            "question": "How many barrels of gunpowder were hidden inside the Westminster cellar?",
+            "answer": "Thirty-six barrels",
+            "explanation": "Plotters stacked thirty-six barrels beneath firewood directly under the House of Lords."
           },
           {
-            "question": "From Tudors: Which religious group wanted simpler Protestant churches with less decoration?",
-            "answer": "Puritans",
-            "explanation": "Puritans feared decorated altars, coloured glass, and bishops looked too Catholic."
+            "stage": 4,
+            "tier": "recall",
+            "question": "For how many years did King James rule with almost no Parliament after talks failed in 1610?",
+            "answer": "Seven years",
+            "explanation": "When talks failed over Divine Right and taxes in 1610, James ruled for seven years with almost no Parliament."
           },
           {
-            "question": "From Tudors: Why did English monarchs need Parliament’s vote to pay for wars?",
-            "answer": "Parliament controlled regular taxes",
-            "explanation": "Only Parliament could legally grant subsidies for large armies and navies."
+            "stage": 4,
+            "tier": "recall",
+            "question": "What core claim did James make inside his March 1610 speech to Parliament?",
+            "answer": "Kings ruled directly under God",
+            "explanation": "James defended the Divine Right of kings, calling monarchy the “supremest thing upon earth.”"
           },
           {
-            "question": "From Enquiry 1: Why did the 1605 Gunpowder Plot leave lasting fear across Protestant England?",
-            "answer": "It hardened fear of Catholic plots",
-            "explanation": "Rumours of foreign Catholic plots could quickly panic London crowds and MPs."
+            "stage": 5,
+            "tier": "recall",
+            "question": "What did the January 1606 Observance of 5 November Act order churches to mark every 5 November?",
+            "answer": "Thanksgiving bells for escape",
+            "explanation": "Parliament ordered yearly church thanksgiving services every 5 November to remember the plot’s defeat."
           },
           {
-            "question": "From Enquiry 1: What fines punished Catholics who skipped Church of England services?",
-            "answer": "Recusant fines",
-            "explanation": "James restored recusant fines in 1604, angering Catholic gentry."
+            "stage": 1,
+            "tier": "causal",
+            "question": "Why did English MPs refuse James’s plan for one united Great Britain parliament?",
+            "answer": "They feared losing jobs and laws",
+            "explanation": "English MPs worried Scottish newcomers would take offices and weaken historic English common law."
           },
           {
-            "question": "From Enquiry 1: Why did ruling three kingdoms with different churches create extra danger?",
-            "answer": "One church change upset rival faiths",
-            "explanation": "Policies welcomed in one court could spark fury in Presbyterian Scotland or Catholic Ireland."
+            "stage": 5,
+            "tier": "recall",
+            "question": "How did the 1606 penal laws affect ordinary English Catholics?",
+            "answer": "Barred them from voting and office",
+            "explanation": "Fear from a tiny conspiracy led to sweeping bans keeping Catholics out of public life and voting."
           }
         ]
       },
@@ -1156,7 +1260,21 @@
           "sources": [],
           "image": "/images/ks3_mrp/mrp_l5_card_charles_i_house_of_commons_copley.jpg",
           "image_alt": "Sepia oil study by John Singleton Copley showing King Charles I standing before kneeling Speaker Lenthall inside the House of Commons in January 1642",
-          "caption": "Study for Charles I Demanding the Five Members in the House of Commons by John Singleton Copley, c. 1785 (Public Domain)."
+          "caption": "Study for Charles I Demanding the Five Members in the House of Commons by John Singleton Copley, c. 1785 (Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "Commons Raid",
+              "image": "/images/ks3_mrp/mrp_l5_card_charles_i_house_of_commons_copley.jpg",
+              "image_alt": "Sepia oil study by John Singleton Copley showing King Charles I standing before kneeling Speaker Lenthall inside the House of Commons in January 1642",
+              "caption": "Study for Charles I Demanding the Five Members in the House of Commons by John Singleton Copley, c. 1785 (Public Domain)."
+            },
+            {
+              "label": "Ironside Helmet",
+              "image": "/images/warfare_british_society/l06_b3_lobster_helmet_ironside.jpg",
+              "image_alt": "Excavated Lobster-Tail Pot Helmet — c. 1645–1650",
+              "caption": "Excavated Lobster-Tail Pot Helmet (c. 1645–1650): Known as a “lobster-tail” pot because overlapping iron plates fanned across the back of the neck, this helmet guarded Civil War cavalry against sabre cuts. Rusted and torn from Lincolnshire earth, it shows practical wartime gear replacing older aristocratic plate."
+            }
+          ]
         },
         {
           "act": 5,
@@ -1355,35 +1473,50 @@
           "title": "Personal Rule and Ship Money",
           "para_ref": "[2.1]",
           "question": "Why did Ship Money and Laud’s church rules anger England?",
-          "questionHeading": "Why did Ship Money and Laud’s church rules anger England?"
+          "questionHeading": "Why did Ship Money and Laud’s church rules anger England?",
+          "step": 1,
+          "heading": "Why did Ship Money and Laud’s church rules anger England?",
+          "prose_hash": "e1e040f9e7"
         },
         {
           "stage": 2,
           "title": "Scotland: Prayer Books and Covenant",
           "para_ref": "[2.2]",
           "question": "How did Scottish Covenanters force Charles back to Parliament?",
-          "questionHeading": "How did Scottish Covenanters force Charles back to Parliament?"
+          "questionHeading": "How did Scottish Covenanters force Charles back to Parliament?",
+          "step": 2,
+          "heading": "How did Scottish Covenanters force Charles back to Parliament?",
+          "prose_hash": "1323259413"
         },
         {
           "stage": 3,
           "title": "Ireland: Ulster Uprising and Panic",
           "para_ref": "[2.3]",
           "question": "Why did the 1641 Ulster uprising panic English MPs in London?",
-          "questionHeading": "Why did the 1641 Ulster uprising panic English MPs in London?"
+          "questionHeading": "Why did the 1641 Ulster uprising panic English MPs in London?",
+          "step": 3,
+          "heading": "Why did the 1641 Ulster uprising panic English MPs in London?",
+          "prose_hash": "7c34a43185"
         },
         {
           "stage": 4,
           "title": "England: Five Members and Crisis",
           "para_ref": "[2.4]",
           "question": "What happened when Charles marched into the Commons in 1642?",
-          "questionHeading": "What happened when Charles marched into the Commons in 1642?"
+          "questionHeading": "What happened when Charles marched into the Commons in 1642?",
+          "step": 4,
+          "heading": "What happened when Charles marched into the Commons in 1642?",
+          "prose_hash": "2fbe59b5b3"
         },
         {
           "stage": 5,
           "title": "Nottingham Standard and Three Kingdoms",
           "para_ref": "[2.5]",
           "question": "How were the Scottish, Irish, and English rebellions alike or different?",
-          "questionHeading": "How were the Scottish, Irish, and English rebellions alike or different?"
+          "questionHeading": "How were the Scottish, Irish, and English rebellions alike or different?",
+          "step": 5,
+          "heading": "How were the Scottish, Irish, and English rebellions alike or different?",
+          "prose_hash": "55a877f36f"
         }
       ],
       "causal_domino_spine": {
@@ -1391,27 +1524,42 @@
           {
             "stage": 1,
             "title": "Personal Rule and Ship Money",
-            "link": "Eleven years without MPs plus Ship Money bred English resentment."
+            "link": "Eleven years without MPs plus Ship Money bred English resentment.",
+            "question": "Why did Ship Money and Laud’s church rules anger England?",
+            "step": 1,
+            "prose_hash": "e1e040f9e7"
           },
           {
             "stage": 2,
             "title": "Scotland: Prayer Books and Covenant",
-            "link": "Scots resisted Laud’s prayer book and won the Bishops’ Wars."
+            "link": "Scots resisted Laud’s prayer book and won the Bishops’ Wars.",
+            "question": "How did Scottish Covenanters force Charles back to Parliament?",
+            "step": 2,
+            "prose_hash": "1323259413"
           },
           {
             "stage": 3,
             "title": "Ireland: Ulster Uprising and Panic",
-            "link": "Sir Phelim O’Neill’s Ulster rising sparked panicked pamphlets in London."
+            "link": "Sir Phelim O’Neill’s Ulster rising sparked panicked pamphlets in London.",
+            "question": "Why did the 1641 Ulster uprising panic English MPs in London?",
+            "step": 3,
+            "prose_hash": "7c34a43185"
           },
           {
             "stage": 4,
             "title": "England: Five Members and Crisis",
-            "link": "Grand Remonstrance and failed 1642 arrest shattered London trust."
+            "link": "Grand Remonstrance and failed 1642 arrest shattered London trust.",
+            "question": "What happened when Charles marched into the Commons in 1642?",
+            "step": 4,
+            "prose_hash": "2fbe59b5b3"
           },
           {
             "stage": 5,
             "title": "Nottingham Standard and Three Kingdoms",
-            "link": "Nottingham turned three connected crises into open civil war."
+            "link": "Nottingham turned three connected crises into open civil war.",
+            "question": "How were the Scottish, Irish, and English rebellions alike or different?",
+            "step": 5,
+            "prose_hash": "55a877f36f"
           }
         ]
       },
@@ -1524,7 +1672,9 @@
           "answer": "Eleven years",
           "explanation": "Personal Rule ran from 1629 until Charles urgently recalled Parliament in 1640.",
           "q": "How long did Charles I govern England during his Personal Rule without Parliament?",
-          "a": "Eleven years"
+          "a": "Eleven years",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What old coastal tax did Charles stretch across inland counties?",
@@ -1537,7 +1687,9 @@
           "answer": "Ship Money",
           "explanation": "Stretching Ship Money inland yearly without MPs looked like illegal royal taxation.",
           "q": "What old coastal tax did Charles stretch across inland counties?",
-          "a": "Ship Money"
+          "a": "Ship Money",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Who led Charles’s controversial religious changes inside the Church of England?",
@@ -1550,7 +1702,9 @@
           "answer": "Archbishop William Laud",
           "explanation": "Laud brought back communion tables moved east behind rails, stained glass, and strict rules for Puritans.",
           "q": "Who led Charles’s controversial religious changes inside the Church of England?",
-          "a": "Archbishop William Laud"
+          "a": "Archbishop William Laud",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Which landowner was put on trial in 1637 for refusing twenty shillings of Ship Money?",
@@ -1563,7 +1717,9 @@
           "answer": "John Hampden",
           "explanation": "Hampden’s 7–5 trial defeat turned thousands of taxpayers against Charles I.",
           "q": "Which landowner was put on trial in 1637 for refusing twenty shillings of Ship Money?",
-          "a": "John Hampden"
+          "a": "John Hampden",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "In which Edinburgh cathedral did the 1637 prayer-book riot break out?",
@@ -1576,7 +1732,9 @@
           "answer": "St Giles’ Cathedral",
           "explanation": "Worshippers threw stools and shouted inside St Giles’ Cathedral on 23 July 1637.",
           "q": "In which Edinburgh cathedral did the 1637 prayer-book riot break out?",
-          "a": "St Giles’ Cathedral"
+          "a": "St Giles’ Cathedral",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What famous name is linked by later legend to throwing a stool in 1637?",
@@ -1589,7 +1747,9 @@
           "answer": "Jenny Geddes",
           "explanation": "Later stories credited market trader Jenny Geddes with hurling a stool, though proof is thin.",
           "q": "What famous name is linked by later legend to throwing a stool in 1637?",
-          "a": "Jenny Geddes"
+          "a": "Jenny Geddes",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What form of Protestant church did most Lowland Scots defend in 1638?",
@@ -1602,7 +1762,9 @@
           "answer": "Presbyterian",
           "explanation": "Scotland’s kirk relied on elected elders rather than bishops chosen by the King.",
           "q": "What form of Protestant church did most Lowland Scots defend in 1638?",
-          "a": "Presbyterian"
+          "a": "Presbyterian",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Where did Scots gather in February 1638 to sign the National Covenant?",
@@ -1615,7 +1777,9 @@
           "answer": "Greyfriars Kirkyard",
           "explanation": "Thousands signed the pledge in Edinburgh’s Greyfriars Kirkyard to defend their kirk.",
           "q": "Where did Scots gather in February 1638 to sign the National Covenant?",
-          "a": "Greyfriars Kirkyard"
+          "a": "Greyfriars Kirkyard",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What forced a broke Charles I to call the English Parliament back in 1640?",
@@ -1628,7 +1792,9 @@
           "answer": "Defeat in the Bishops’ Wars",
           "explanation": "Scottish Covenanter troops beat Charles’s army and demanded cash to withdraw.",
           "q": "What forced a broke Charles I to call the English Parliament back in 1640?",
-          "a": "Defeat in the Bishops’ Wars"
+          "a": "Defeat in the Bishops’ Wars",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "In what month and year did the Gaelic Irish uprising begin in Ulster?",
@@ -1641,7 +1807,9 @@
           "answer": "October 1641",
           "explanation": "Irish Catholic leaders struck in Ulster in October 1641 over lost land and religious fear.",
           "q": "In what month and year did the Gaelic Irish uprising begin in Ulster?",
-          "a": "October 1641"
+          "a": "October 1641",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "What earlier 1609 policy fed deep anger among Gaelic Irish families in Ulster?",
@@ -1654,20 +1822,24 @@
           "answer": "The Ulster Plantation",
           "explanation": "Six Ulster counties had been seized from native lords and given to Protestant settlers.",
           "q": "What earlier 1609 policy fed deep anger among Gaelic Irish families in Ulster?",
-          "a": "The Ulster Plantation"
+          "a": "The Ulster Plantation",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "How did London pamphlets distort news of the 1641 Ulster uprising?",
           "options": [
-            "Tripled death claims wildly",
+            "Multiplied the bloodshed far beyond reality",
             "Hid the news from MPs",
             "Blamed French armies only",
             "Praised the Irish rebels"
           ],
-          "answer": "Tripled death claims wildly",
+          "answer": "Multiplied the bloodshed far beyond reality",
           "explanation": "Exaggerated woodcuts claimed hundreds of thousands died, sparking huge panic in London.",
           "q": "How did London pamphlets distort news of the 1641 Ulster uprising?",
-          "a": "Tripled death claims wildly"
+          "a": "Multiplied the bloodshed far beyond reality",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Why did the 1641 Irish crisis stop MPs from trusting Charles I with a new army?",
@@ -1680,7 +1852,9 @@
           "answer": "They feared he would attack MPs",
           "explanation": "MPs worried a royal army raised for Ireland might turn back against Parliament itself.",
           "q": "Why did the 1641 Irish crisis stop MPs from trusting Charles I with a new army?",
-          "a": "They feared he would attack MPs"
+          "a": "They feared he would attack MPs",
+          "stage": 3,
+          "tier": "causal"
         },
         {
           "question": "By how many votes did the House of Commons pass the Grand Remonstrance?",
@@ -1693,7 +1867,9 @@
           "answer": "Eleven votes",
           "explanation": "It passed narrowly by 159 votes to 148, showing England itself was sharply split.",
           "q": "By how many votes did the House of Commons pass the Grand Remonstrance?",
-          "a": "Eleven votes"
+          "a": "Eleven votes",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What happened on 4 January 1642 inside the House of Commons?",
@@ -1706,7 +1882,9 @@
           "answer": "Charles tried to arrest five MPs",
           "explanation": "Charles brought armed soldiers to seize John Pym and four others, who had already fled.",
           "q": "What happened on 4 January 1642 inside the House of Commons?",
-          "a": "Charles tried to arrest five MPs"
+          "a": "Charles tried to arrest five MPs",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Who told Charles he had “neither eyes to see nor tongue to speak” alone?",
@@ -1719,7 +1897,9 @@
           "answer": "Speaker William Lenthall",
           "explanation": "Lenthall knelt before the King and said he served only the will of the Commons.",
           "q": "Who told Charles he had “neither eyes to see nor tongue to speak” alone?",
-          "a": "Speaker William Lenthall"
+          "a": "Speaker William Lenthall",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Where did Charles I raise his Royal Standard on 22 August 1642?",
@@ -1732,20 +1912,24 @@
           "answer": "Nottingham",
           "explanation": "Raising the banner in Nottingham marked the formal start of the English Civil War.",
           "q": "Where did Charles I raise his Royal Standard on 22 August 1642?",
-          "a": "Nottingham"
+          "a": "Nottingham",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "What shared complaint linked Scotland, Ireland, and England against Charles?",
           "options": [
-            "Church changes without consent",
+            "Altered religion without local consent",
             "Calls for a new French monarch",
             "Anger over London street fires",
             "Fear of cheap Dutch silk looms"
           ],
-          "answer": "Church changes without consent",
+          "answer": "Altered religion without local consent",
           "explanation": "Every kingdom resisted royal interference in local worship without consent.",
           "q": "What shared complaint linked Scotland, Ireland, and England against Charles?",
-          "a": "Church changes without consent"
+          "a": "Altered religion without local consent",
+          "stage": 5,
+          "tier": "causal"
         },
         {
           "question": "What main difference separated Ireland’s 1641 revolt from England’s MPs?",
@@ -1758,7 +1942,9 @@
           "answer": "Irish focus on lost family land",
           "explanation": "Ulster rebels sought return of plantation estates, whereas MPs focused on law and taxes.",
           "q": "What main difference separated Ireland’s 1641 revolt from England’s MPs?",
-          "a": "Irish focus on lost family land"
+          "a": "Irish focus on lost family land",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Why do historians prefer “Wars of the Three Kingdoms” over “English Civil War”?",
@@ -1771,7 +1957,9 @@
           "answer": "Scotland and Ireland rose first",
           "explanation": "Rebellions in Scotland (1637) and Ireland (1641) directly triggered England’s 1642 war.",
           "q": "Why do historians prefer “Wars of the Three Kingdoms” over “English Civil War”?",
-          "a": "Scotland and Ireland rose first"
+          "a": "Scotland and Ireland rose first",
+          "stage": 5,
+          "tier": "causal"
         }
       ],
       "visual_story_sheet": {
@@ -1932,9 +2120,9 @@
       "hero_image": "/images/stuarts_civil_war/scw_naseby_battle_map_1792.jpg",
       "banner_position": "center 35%",
       "banner_caption": "1792 engraving reproducing Joshua Sprigge’s 1647 battle map of Naseby (14 June 1645), showing King Charles I’s Royalist army facing Sir Thomas Fairfax and Oliver Cromwell’s New Model Army (Public Domain).",
-      "enquiry": "What were the most dramatic consequences of Parliament’s Civil War victory for soldiers, ordinary women, and the King?",
-      "enquiry_question": "What were the most dramatic consequences of Parliament’s Civil War victory for soldiers, ordinary women, and the King?",
-      "enquiryQuestion": "What were the most dramatic consequences of Parliament’s Civil War victory for soldiers, ordinary women, and the King?",
+      "enquiry": "What were the key consequences of Parliament’s Civil War victory for soldiers, women, and Charles?",
+      "enquiry_question": "What were the key consequences of Parliament’s Civil War victory for soldiers, women, and Charles?",
+      "enquiryQuestion": "What were the key consequences of Parliament’s Civil War victory for soldiers, women, and Charles?",
       "disciplinary_focus": "consequence",
       "prologue": "Victory on the battlefield rarely settles what comes next. Between 1642 and 1649, defeating Charles I shattered old hierarchies, invited soldiers and ordinary women into public debate, and led England to execute its own monarch.",
       "oracy_prompt": "Partner Talk (60s): Tell your partner which consequence of Parliament’s victory shocked people most—demands for voting rights, women petitioning Parliament, or putting Charles I on trial.",
@@ -1942,57 +2130,77 @@
       "video": null,
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "From Enquiry 2: Where did Charles I raise his Royal Standard on 22 August 1642?",
-            "answer": "Nottingham",
-            "explanation": "Nottingham marked the formal start of open war between King and Parliament."
+            "stage": 1,
+            "tier": "recall",
+            "question": "How long did Charles I govern England during his Personal Rule without Parliament?",
+            "answer": "Eleven years",
+            "explanation": "Personal Rule ran from 1629 until Charles urgently recalled Parliament in 1640."
           },
           {
-            "question": "From Enquiry 2: Which two nations rebelled against Charles before England entered civil war?",
-            "answer": "Scotland and Ireland",
-            "explanation": "The Scottish Covenant (1638) and Irish Ulster uprising (1641) triggered England’s crisis."
-          },
-          {
-            "question": "From Enquiry 2: What tax case in 1637 made John Hampden a symbol of resistance?",
+            "stage": 1,
+            "tier": "recall",
+            "question": "What old coastal tax did Charles stretch across inland counties?",
             "answer": "Ship Money",
-            "explanation": "Hampden refused twenty shillings demanded without Parliament’s vote."
+            "explanation": "Stretching Ship Money inland yearly without MPs looked like illegal royal taxation."
           },
           {
-            "question": "From Enquiry 2: Who led Charles’s attempt to impose decorated church altars and rails?",
-            "answer": "Archbishop William Laud",
-            "explanation": "Laud angered both English Puritans and Scottish Presbyterians."
+            "stage": 2,
+            "tier": "recall",
+            "question": "In which Edinburgh cathedral did the 1637 prayer-book riot break out?",
+            "answer": "St Giles’ Cathedral",
+            "explanation": "Worshippers threw stools and shouted inside St Giles’ Cathedral on 23 July 1637."
           },
           {
-            "question": "From Enquiry 2: What 1641 list accused Charles’s advisers of harming English laws?",
-            "answer": "The Grand Remonstrance",
-            "explanation": "It passed the Commons by just eleven votes in December 1641."
+            "stage": 2,
+            "tier": "recall",
+            "question": "What famous name is linked by later legend to throwing a stool in 1637?",
+            "answer": "Jenny Geddes",
+            "explanation": "Later stories credited market trader Jenny Geddes with hurling a stool, though proof is thin."
           },
           {
-            "question": "From Enquiry 2: Which Speaker knelt before Charles during the Five Members arrest attempt?",
-            "answer": "William Lenthall",
-            "explanation": "Lenthall declared he served only the House of Commons."
+            "stage": 3,
+            "tier": "recall",
+            "question": "In what month and year did the Gaelic Irish uprising begin in Ulster?",
+            "answer": "October 1641",
+            "explanation": "Irish Catholic leaders struck in Ulster in October 1641 over lost land and religious fear."
           },
           {
-            "question": "From Enquiry 1: What 1610 belief claimed kings stood directly under God?",
-            "answer": "Divine Right",
-            "explanation": "Both James I and Charles I believed Parliament could not judge a king."
+            "stage": 3,
+            "tier": "recall",
+            "question": "What earlier 1609 policy fed deep anger among Gaelic Irish families in Ulster?",
+            "answer": "The Ulster Plantation",
+            "explanation": "Six Ulster counties had been seized from native lords and given to Protestant settlers."
           },
           {
-            "question": "From Enquiry 2: What oath did Scottish worshippers sign in Greyfriars Kirkyard in 1638?",
-            "answer": "The National Covenant",
-            "explanation": "Covenanters swore to defend Scotland’s Presbyterian kirk."
+            "stage": 4,
+            "tier": "recall",
+            "question": "By how many votes did the House of Commons pass the Grand Remonstrance?",
+            "answer": "Eleven votes",
+            "explanation": "It passed narrowly by 159 votes to 148, showing England itself was sharply split."
           },
           {
-            "question": "From Enquiry 1: Why did the 1605 Gunpowder Plot keep fear of Catholics strong?",
-            "answer": "1606 laws and yearly 5 November bells",
-            "explanation": "Every parish reminded families each autumn of Catholic conspiracy fears."
+            "stage": 4,
+            "tier": "recall",
+            "question": "What happened on 4 January 1642 inside the House of Commons?",
+            "answer": "Charles tried to arrest five MPs",
+            "explanation": "Charles brought armed soldiers to seize John Pym and four others, who had already fled."
           },
           {
-            "question": "From Enquiry 1: What happened to the Commons Protestation page in 1621?",
-            "answer": "James I tore it from the journal",
-            "explanation": "That act showed how fiercely Stuart kings resisted limits on royal power."
+            "stage": 5,
+            "tier": "recall",
+            "question": "Where did Charles I raise his Royal Standard on 22 August 1642?",
+            "answer": "Nottingham",
+            "explanation": "Raising the banner in Nottingham marked the formal start of the English Civil War."
+          },
+          {
+            "stage": 5,
+            "tier": "causal",
+            "question": "What shared complaint linked Scotland, Ireland, and England against Charles?",
+            "answer": "Altered religion without local consent",
+            "explanation": "Every kingdom resisted royal interference in local worship without consent."
           }
         ]
       },
@@ -2085,7 +2293,21 @@
           "sources": [],
           "image": "/images/monarchy_religion_power/trial_charles_i_westminster_1649.jpg",
           "image_alt": "19th-century engraving depicting King Charles I standing on trial before Parliament’s High Court of Justice inside Westminster Hall in January 1649",
-          "caption": "Nineteenth-century engraving of the Trial of Charles I in Westminster Hall, January 1649 (Public Domain)."
+          "caption": "Nineteenth-century engraving of the Trial of Charles I in Westminster Hall, January 1649 (Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "1649 Trial",
+              "image": "/images/monarchy_religion_power/trial_charles_i_westminster_1649.jpg",
+              "image_alt": "19th-century engraving depicting King Charles I standing on trial before Parliament’s High Court of Justice inside Westminster Hall in January 1649",
+              "caption": "Nineteenth-century engraving of the Trial of Charles I in Westminster Hall, January 1649 (Public Domain)."
+            },
+            {
+              "label": "Soldier’s Pocket Bible",
+              "image": "/images/warfare_british_society/l06_src_c_soldiers_pocket_bible.jpg",
+              "image_alt": "The Souldiers Pocket Bible (August 1643) — 1643",
+              "caption": "The Souldiers Pocket Bible (August 1643) (1643): Printed in London in August 1643, The Souldiers Pocket Bible condensed fighting scripture into sixteen light pages tucked right inside a redcoat’s pocket. Belief that they served God’s justice helped explain both their discipline at Naseby and their bold demands at Putney."
+            }
+          ]
         },
         {
           "act": 5,
@@ -2287,35 +2509,50 @@
           "title": "The New Model Army and Naseby",
           "para_ref": "[3.1]",
           "question": "Why did the New Model Army win decisively at Naseby in 1645?",
-          "questionHeading": "Why did the New Model Army win decisively at Naseby in 1645?"
+          "questionHeading": "Why did the New Model Army win decisively at Naseby in 1645?",
+          "step": 1,
+          "heading": "Why did the New Model Army win decisively at Naseby in 1645?",
+          "prose_hash": "a4159cc7c8"
         },
         {
           "stage": 2,
           "title": "Putney Debates and Digger Fields",
           "para_ref": "[3.2]",
           "question": "What bold ideas did Levellers and Diggers push after victory?",
-          "questionHeading": "What bold ideas did Levellers and Diggers push after victory?"
+          "questionHeading": "What bold ideas did Levellers and Diggers push after victory?",
+          "step": 2,
+          "heading": "What bold ideas did Levellers and Diggers push after victory?",
+          "prose_hash": "bc048c9624"
         },
         {
           "stage": 3,
           "title": "Women Enter the Streets and Print",
           "para_ref": "[3.3]",
           "question": "How did London women claim a public voice in May 1649?",
-          "questionHeading": "How did London women claim a public voice in May 1649?"
+          "questionHeading": "How did London women claim a public voice in May 1649?",
+          "step": 3,
+          "heading": "How did London women claim a public voice in May 1649?",
+          "prose_hash": "84cb9f1cad"
         },
         {
           "stage": 4,
           "title": "Pride’s Purge and a King on Trial",
           "para_ref": "[3.4]",
           "question": "Why did soldiers purge Parliament and put Charles I on trial?",
-          "questionHeading": "Why did soldiers purge Parliament and put Charles I on trial?"
+          "questionHeading": "Why did soldiers purge Parliament and put Charles I on trial?",
+          "step": 4,
+          "heading": "Why did soldiers purge Parliament and put Charles I on trial?",
+          "prose_hash": "9cfce01192"
         },
         {
           "stage": 5,
           "title": "Whitehall Execution and Republic",
           "para_ref": "[3.5]",
           "question": "What immediate shockwaves followed Charles I’s death in 1649?",
-          "questionHeading": "What immediate shockwaves followed Charles I’s death in 1649?"
+          "questionHeading": "What immediate shockwaves followed Charles I’s death in 1649?",
+          "step": 5,
+          "heading": "What immediate shockwaves followed Charles I’s death in 1649?",
+          "prose_hash": "9a4a4beac1"
         }
       ],
       "causal_domino_spine": {
@@ -2323,27 +2560,42 @@
           {
             "stage": 1,
             "title": "The New Model Army and Naseby",
-            "link": "Fairfax and Cromwell’s trained army crushed Royalists at Naseby (1645)."
+            "link": "Fairfax and Cromwell’s trained army crushed Royalists at Naseby (1645).",
+            "question": "Why did the New Model Army win decisively at Naseby in 1645?",
+            "step": 1,
+            "prose_hash": "a4159cc7c8"
           },
           {
             "stage": 2,
             "title": "Putney Debates and Digger Fields",
-            "link": "Soldiers demanded voting rights; Diggers ploughed shared common land."
+            "link": "Soldiers demanded voting rights; Diggers ploughed shared common land.",
+            "question": "What bold ideas did Levellers and Diggers push after victory?",
+            "step": 2,
+            "prose_hash": "bc048c9624"
           },
           {
             "stage": 3,
             "title": "Women Enter the Streets and Print",
-            "link": "Women petitioners argued for equal freedoms before God and Parliament."
+            "link": "Women petitioners argued for equal freedoms before God and Parliament.",
+            "question": "How did London women claim a public voice in May 1649?",
+            "step": 3,
+            "prose_hash": "84cb9f1cad"
           },
           {
             "stage": 4,
             "title": "Pride’s Purge and a King on Trial",
-            "link": "Soldiers purged moderate MPs; fifty-nine signed the death warrant."
+            "link": "Soldiers purged moderate MPs; fifty-nine signed the death warrant.",
+            "question": "Why did soldiers purge Parliament and put Charles I on trial?",
+            "step": 4,
+            "prose_hash": "9cfce01192"
           },
           {
             "stage": 5,
             "title": "Whitehall Execution and Republic",
-            "link": "Regicide created the Commonwealth and angered Scotland and Ireland."
+            "link": "Regicide created the Commonwealth and angered Scotland and Ireland.",
+            "question": "What immediate shockwaves followed Charles I’s death in 1649?",
+            "step": 5,
+            "prose_hash": "9a4a4beac1"
           }
         ]
       },
@@ -2450,7 +2702,9 @@
           "answer": "Parliament",
           "explanation": "Scottish Covenanter troops crossed south to help Parliament break Royalist control.",
           "q": "Which side formed an alliance with Scottish Covenanters during the war in 1643?",
-          "a": "Parliament"
+          "a": "Parliament",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Who served as commander-in-chief of Parliament’s New Model Army?",
@@ -2463,7 +2717,9 @@
           "answer": "Sir Thomas Fairfax",
           "explanation": "Fairfax led the New Model Army overall, with Oliver Cromwell commanding its cavalry.",
           "q": "Who served as commander-in-chief of Parliament’s New Model Army?",
-          "a": "Sir Thomas Fairfax"
+          "a": "Sir Thomas Fairfax",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "How did the New Model Army choose its officers differently from older armies?",
@@ -2476,7 +2732,9 @@
           "answer": "By skill rather than birth",
           "explanation": "Men of humble background could rise through the ranks by proving discipline and courage.",
           "q": "How did the New Model Army choose its officers differently from older armies?",
-          "a": "By skill rather than birth"
+          "a": "By skill rather than birth",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "On what date did Parliament defeat Charles I decisively at the Battle of Naseby?",
@@ -2489,7 +2747,9 @@
           "answer": "14 June 1645",
           "explanation": "Naseby shattered Charles’s main field army and left Royalist forces retreating across the west.",
           "q": "On what date did Parliament defeat Charles I decisively at the Battle of Naseby?",
-          "a": "14 June 1645"
+          "a": "14 June 1645",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Where did army officers and ordinary soldiers debate voting rights in October 1647?",
@@ -2502,7 +2762,9 @@
           "answer": "Putney parish church",
           "explanation": "The Putney Debates brought generals and Leveller spokesmen face to face beside the Thames.",
           "q": "Where did army officers and ordinary soldiers debate voting rights in October 1647?",
-          "a": "Putney parish church"
+          "a": "Putney parish church",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Which speaker declared “the poorest he that is in England hath a life to live”?",
@@ -2515,33 +2777,39 @@
           "answer": "Thomas Rainsborough",
           "explanation": "Colonel Rainsborough spoke boldly for consent and voting rights for ordinary men.",
           "q": "Which speaker declared “the poorest he that is in England hath a life to live”?",
-          "a": "Thomas Rainsborough"
+          "a": "Thomas Rainsborough",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Why did officer Henry Ireton oppose giving landless men the vote?",
           "options": [
-            "He feared losing estate rights",
+            "It would endanger private estates",
             "He wanted Charles crowned again",
             "He backed all Catholic bishops",
             "He lived abroad in Holland then"
           ],
-          "answer": "He feared losing estate rights",
+          "answer": "It would endanger private estates",
           "explanation": "Wealthier officers feared propertyless voters might rewrite land and tax laws.",
           "q": "Why did officer Henry Ireton oppose giving landless men the vote?",
-          "a": "He feared losing estate rights"
+          "a": "It would endanger private estates",
+          "stage": 2,
+          "tier": "causal"
         },
         {
-          "question": "What printed Leveller manifesto demanded equal rights and fairer parliaments?",
+          "question": "Which May 1649 petition did Katherine Chidley and Elizabeth Lilburne bring to Westminster?",
           "options": [
-            "An Agreement of the People",
+            "Leveller Women’s Petition",
             "Daemonologie",
             "The Grand Remonstrance",
             "The Rebuilding Act"
           ],
-          "answer": "An Agreement of the People",
-          "explanation": "An Agreement of the People, published in October 1647, was the Leveller manifesto calling for fairer parliaments, equal rights, and a written constitution.",
-          "q": "What printed Leveller manifesto demanded equal rights and fairer parliaments?",
-          "a": "An Agreement of the People"
+          "answer": "Leveller Women’s Petition",
+          "explanation": "In May 1649, Katherine Chidley and Elizabeth Lilburne helped lead London women with the Leveller Women’s Petition.",
+          "q": "Which May 1649 petition did Katherine Chidley and Elizabeth Lilburne bring to Westminster?",
+          "a": "Leveller Women’s Petition",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Who led the Diggers on St George’s Hill in April 1649?",
@@ -2554,20 +2822,24 @@
           "answer": "Gerrard Winstanley",
           "explanation": "Winstanley called the earth a “common treasury” and urged shared peaceful farming.",
           "q": "Who led the Diggers on St George’s Hill in April 1649?",
-          "a": "Gerrard Winstanley"
+          "a": "Gerrard Winstanley",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Why did local landlords quickly drive the Diggers off St George’s Hill?",
           "options": [
-            "Digging threatened rich estates",
+            "They dug common land on St George’s Hill",
             "They refused to sow wheat crops",
             "They backed invading Spain then",
             "They burned nearby parish bells"
           ],
-          "answer": "Digging threatened rich estates",
+          "answer": "They dug common land on St George’s Hill",
           "explanation": "Digging common waste land challenged rich landowners’ control over rural property.",
           "q": "Why did local landlords quickly drive the Diggers off St George’s Hill?",
-          "a": "Digging threatened rich estates"
+          "a": "They dug common land on St George’s Hill",
+          "stage": 2,
+          "tier": "causal"
         },
         {
           "question": "What did the May 1649 Leveller Women’s Petition ask Parliament to do?",
@@ -2580,7 +2852,9 @@
           "answer": "Free jailed men and grant rights",
           "explanation": "Women argued they were created equal in God’s image and deserved Commonwealth freedoms.",
           "q": "What did the May 1649 Leveller Women’s Petition ask Parliament to do?",
-          "a": "Free jailed men and grant rights"
+          "a": "Free jailed men and grant rights",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "How did MPs respond when women brought their May 1649 petition to Westminster?",
@@ -2593,7 +2867,9 @@
           "answer": "Told them to go home",
           "explanation": "MPs mocked them and told them to attend to housework, though the women still stood firm.",
           "q": "How did MPs respond when women brought their May 1649 petition to Westminster?",
-          "a": "Told them to go home"
+          "a": "Told them to go home",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "What triggered army officers’ final loss of patience with Charles I in 1648?",
@@ -2606,7 +2882,9 @@
           "answer": "He backed a second civil war",
           "explanation": "Secret deals with Scottish forces persuaded officers Charles could never be trusted.",
           "q": "What triggered army officers’ final loss of patience with Charles I in 1648?",
-          "a": "He backed a second civil war"
+          "a": "He backed a second civil war",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What happened during Pride’s Purge in December 1648?",
@@ -2619,7 +2897,9 @@
           "answer": "Soldiers barred moderate MPs",
           "explanation": "Colonel Thomas Pride kept out MPs wanting peace talks, leaving only the “Rump” Parliament.",
           "q": "What happened during Pride’s Purge in December 1648?",
-          "a": "Soldiers barred moderate MPs"
+          "a": "Soldiers barred moderate MPs",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Where was King Charles I placed on trial in January 1649?",
@@ -2632,7 +2912,9 @@
           "answer": "Westminster Hall",
           "explanation": "A specially created High Court of Justice tried Charles inside Westminster Hall.",
           "q": "Where was King Charles I placed on trial in January 1649?",
-          "a": "Westminster Hall"
+          "a": "Westminster Hall",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "How many commissioners signed and sealed Charles I’s death warrant?",
@@ -2645,7 +2927,9 @@
           "answer": "Fifty-nine",
           "explanation": "Fifty-nine signatures and red wax seals authorised the public execution on 29 January 1649.",
           "q": "How many commissioners signed and sealed Charles I’s death warrant?",
-          "a": "Fifty-nine"
+          "a": "Fifty-nine",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "On what date was King Charles I executed outside Whitehall Banqueting House?",
@@ -2658,7 +2942,9 @@
           "answer": "30 January 1649",
           "explanation": "Charles wore two shirts in the freezing cold so he would not shiver on the scaffold.",
           "q": "On what date was King Charles I executed outside Whitehall Banqueting House?",
-          "a": "30 January 1649"
+          "a": "30 January 1649",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "What historical word describes the deliberate killing of a king?",
@@ -2671,7 +2957,9 @@
           "answer": "Regicide",
           "explanation": "Regicide stunned Europe, where kings were still seen as untouchable rulers chosen by God.",
           "q": "What historical word describes the deliberate killing of a king?",
-          "a": "Regicide"
+          "a": "Regicide",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Which two bodies did Parliament abolish to create the English Commonwealth?",
@@ -2684,7 +2972,9 @@
           "answer": "Monarchy and House of Lords",
           "explanation": "England became a republic governed by the House of Commons and a Council of State.",
           "q": "Which two bodies did Parliament abolish to create the English Commonwealth?",
-          "a": "Monarchy and House of Lords"
+          "a": "Monarchy and House of Lords",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "How did Scotland react quickly after hearing news of Charles I’s execution?",
@@ -2697,7 +2987,9 @@
           "answer": "Proclaimed Charles’s son king",
           "explanation": "Scotland instantly recognised Charles II, setting up fresh conflict across all three kingdoms.",
           "q": "How did Scotland react quickly after hearing news of Charles I’s execution?",
-          "a": "Proclaimed Charles’s son king"
+          "a": "Proclaimed Charles’s son king",
+          "stage": 5,
+          "tier": "recall"
         }
       ],
       "visual_story_sheet": {
@@ -2858,9 +3150,9 @@
       "hero_image": "/images/ks3_mrp/mrp_l5_b2_king_james_i_decritz_npg.jpg",
       "banner_position": "center 25%",
       "banner_caption": "Portrait of King James VI and I by John de Critz, c. 1605—author of Daemonologie (1597) and sponsor of the 1604 Witchcraft Act (National Portrait Gallery, Public Domain).",
-      "enquiry": "What can court pamphlets, woodcuts, and James VI’s writings reveal about why witchcraft accusations exploded during the Civil War?",
-      "enquiry_question": "What can court pamphlets, woodcuts, and James VI’s writings reveal about why witchcraft accusations exploded during the Civil War?",
-      "enquiryQuestion": "What can court pamphlets, woodcuts, and James VI’s writings reveal about why witchcraft accusations exploded during the Civil War?",
+      "enquiry": "What do pamphlets, woodcuts, and James VI reveal about the 1645–1647 witch panic?",
+      "enquiry_question": "What do pamphlets, woodcuts, and James VI reveal about the 1645–1647 witch panic?",
+      "enquiryQuestion": "What do pamphlets, woodcuts, and James VI reveal about the 1645–1647 witch panic?",
       "disciplinary_focus": "evidence",
       "prologue": "Warfare broke more than royal armies; it disrupted the everyday courts and parish routines that kept village disputes calm. Between 1645 and 1647, local fears, cheap printed woodcuts, and paid hunters drove England’s largest witchcraft panic.",
       "oracy_prompt": "Partner Talk (60s): Tell your partner one thing Matthew Hopkins’s 1647 woodcut reveals about wartime fear, and one crucial voice it leaves out.",
@@ -2868,57 +3160,77 @@
       "video": null,
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "From Enquiry 3: Which battle in June 1645 shattered King Charles I’s main field army?",
-            "answer": "Battle of Naseby",
-            "explanation": "Parliament’s New Model Army crushed Royalist troops on 14 June 1645."
+            "stage": 1,
+            "tier": "recall",
+            "question": "Which side formed an alliance with Scottish Covenanters during the war in 1643?",
+            "answer": "Parliament",
+            "explanation": "Scottish Covenanter troops crossed south to help Parliament break Royalist control."
           },
           {
-            "question": "From Enquiry 1: Which Scottish-born king strongly believed in witches and ruled England from 1603?",
-            "answer": "James VI and I",
-            "explanation": "James took a personal interest in witchcraft trials in Scotland before coming south."
-          },
-          {
-            "question": "From Enquiry 3: How did cheap printed pamphlets change life in the 1640s?",
-            "answer": "Spread news, fear, and political ideas fast",
-            "explanation": "Over 20,000 pamphlets carried rumours and woodcuts rapidly across wartime towns."
-          },
-          {
-            "question": "From Enquiry 2: Which English archbishop’s church changes alarmed strict Puritans?",
-            "answer": "Archbishop William Laud",
-            "explanation": "Puritans feared popish plots and spiritual danger inside England’s parishes."
-          },
-          {
-            "question": "From Enquiry 3: What role did ordinary London women take on in May 1649?",
-            "answer": "Signed the Leveller Women’s Petition",
-            "explanation": "Wartime disruption put women into public debates—and also exposed vulnerable widows to blame."
-          },
-          {
-            "question": "From Enquiry 2: Why did London pamphlets frighten people during the 1641 Irish uprising?",
-            "answer": "They exaggerated violence wildly",
-            "explanation": "Sensational print could turn local tension into sweeping national panic."
-          },
-          {
-            "question": "From Enquiry 1: On what grounds did MPs suspect James’s government used torture on Guy Fawkes?",
-            "answer": "Shaky handwriting after questioning",
-            "explanation": "Comparing physical sources with official records reveals pressure behind confessions."
-          },
-          {
-            "question": "From Enquiry 3: Who commanded the New Model Army at Naseby?",
+            "stage": 1,
+            "tier": "recall",
+            "question": "Who served as commander-in-chief of Parliament’s New Model Army?",
             "answer": "Sir Thomas Fairfax",
-            "explanation": "Fairfax led Parliament’s army alongside Oliver Cromwell."
+            "explanation": "Fairfax led the New Model Army overall, with Oliver Cromwell commanding its cavalry."
           },
           {
-            "question": "From Enquiry 2: What eleven-year period left England without meetings of Parliament?",
-            "answer": "Personal Rule (1629–1640)",
-            "explanation": "Breaking normal government and parish order later left villages unsettled."
+            "stage": 2,
+            "tier": "recall",
+            "question": "Where did army officers and ordinary soldiers debate voting rights in October 1647?",
+            "answer": "Putney parish church",
+            "explanation": "The Putney Debates brought generals and Leveller spokesmen face to face beside the Thames."
           },
           {
-            "question": "From Enquiry 1: Which two countries shared one king in 1603 yet kept separate laws?",
-            "answer": "Scotland and England",
-            "explanation": "Witchcraft laws and trial rates actually differed sharply between Scotland and England."
+            "stage": 2,
+            "tier": "recall",
+            "question": "Which speaker declared “the poorest he that is in England hath a life to live”?",
+            "answer": "Thomas Rainsborough",
+            "explanation": "Colonel Rainsborough spoke boldly for consent and voting rights for ordinary men."
+          },
+          {
+            "stage": 3,
+            "tier": "recall",
+            "question": "Which May 1649 petition did Katherine Chidley and Elizabeth Lilburne bring to Westminster?",
+            "answer": "Leveller Women’s Petition",
+            "explanation": "In May 1649, Katherine Chidley and Elizabeth Lilburne helped lead London women with the Leveller Women’s Petition."
+          },
+          {
+            "stage": 4,
+            "tier": "recall",
+            "question": "What happened during Pride’s Purge in December 1648?",
+            "answer": "Soldiers barred moderate MPs",
+            "explanation": "Colonel Thomas Pride kept out MPs wanting peace talks, leaving only the “Rump” Parliament."
+          },
+          {
+            "stage": 5,
+            "tier": "recall",
+            "question": "On what date was King Charles I executed outside Whitehall Banqueting House?",
+            "answer": "30 January 1649",
+            "explanation": "Charles wore two shirts in the freezing cold so he would not shiver on the scaffold."
+          },
+          {
+            "stage": 5,
+            "tier": "recall",
+            "question": "What historical word describes the deliberate killing of a king?",
+            "answer": "Regicide",
+            "explanation": "Regicide stunned Europe, where kings were still seen as untouchable rulers chosen by God."
+          },
+          {
+            "stage": 1,
+            "tier": "recall",
+            "question": "How did the New Model Army choose its officers differently from older armies?",
+            "answer": "By skill rather than birth",
+            "explanation": "Men of humble background could rise through the ranks by proving discipline and courage."
+          },
+          {
+            "stage": 4,
+            "tier": "recall",
+            "question": "What triggered army officers’ final loss of patience with Charles I in 1648?",
+            "answer": "He backed a second civil war",
+            "explanation": "Secret deals with Scottish forces persuaded officers Charles could never be trusted."
           }
         ]
       },
@@ -2990,7 +3302,21 @@
           "sources": [],
           "image": "/images/crime_punishment/kt2_daemonologie_james_i.jpg",
           "image_alt": "Printed 1603 London title page of Daemonologie in Forme of a Dialogue written by King James of England, Scotland, France, and Ireland",
-          "caption": "Title page of the 1603 London reprint of James VI and I’s Daemonologie, originally published in Edinburgh in 1597 (Public Domain)."
+          "caption": "Title page of the 1603 London reprint of James VI and I’s Daemonologie, originally published in Edinburgh in 1597 (Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "Daemonologie",
+              "image": "/images/crime_punishment/kt2_daemonologie_james_i.jpg",
+              "image_alt": "Printed 1603 London title page of Daemonologie in Forme of a Dialogue written by King James of England, Scotland, France, and Ireland",
+              "caption": "Title page of the 1603 London reprint of James VI and I’s Daemonologie, originally published in Edinburgh in 1597 (Public Domain)."
+            },
+            {
+              "label": "17c Plunder Broadside",
+              "image": "/images/warfare_british_society/l07_b3_17c_plunder_broadside.jpg",
+              "image_alt": "Prince Rupert Attacking Birmingham Woodcut — 1643",
+              "caption": "Prince Rupert Attacking Birmingham Woodcut (1643): In 1643 Parliamentarian pamphlets turned Prince Rupert’s dog Boye into a sinister “familiar” protecting his master from bullets. Seeing war destruction and animal-imp rumours side by side shows how effortlessly cheap print fed England’s 1645 witchcraft panic."
+            }
+          ]
         },
         {
           "act": 3,
@@ -3208,35 +3534,50 @@
           "title": "Wartime Fear in Eastern Villages",
           "para_ref": "[4.1]",
           "question": "Why did civil war make East Anglian villages quick to blame witches?",
-          "questionHeading": "Why did civil war make East Anglian villages quick to blame witches?"
+          "questionHeading": "Why did civil war make East Anglian villages quick to blame witches?",
+          "step": 1,
+          "heading": "Why did civil war make East Anglian villages quick to blame witches?",
+          "prose_hash": "e09320bbbb"
         },
         {
           "stage": 2,
           "title": "A King’s Book Across Two Nations",
           "para_ref": "[4.2]",
           "question": "How did James VI’s book shape witchcraft laws in Scotland and England?",
-          "questionHeading": "How did James VI’s book shape witchcraft laws in Scotland and England?"
+          "questionHeading": "How did James VI’s book shape witchcraft laws in Scotland and England?",
+          "step": 2,
+          "heading": "How did James VI’s book shape witchcraft laws in Scotland and England?",
+          "prose_hash": "b34a72736d"
         },
         {
           "stage": 3,
           "title": "Hopkins, Stearne, and Elizabeth Clarke",
           "para_ref": "[4.3]",
           "question": "What harsh methods pushed Elizabeth Clarke to name animal imps?",
-          "questionHeading": "What harsh methods pushed Elizabeth Clarke to name animal imps?"
+          "questionHeading": "What harsh methods pushed Elizabeth Clarke to name animal imps?",
+          "step": 3,
+          "heading": "What harsh methods pushed Elizabeth Clarke to name animal imps?",
+          "prose_hash": "a024b799d1"
         },
         {
           "stage": 4,
           "title": "Woodcuts, Imps, and Newcastle",
           "para_ref": "[4.4]",
           "question": "How did cheap print and fees keep hunts going even after 1647?",
-          "questionHeading": "How did cheap print and fees keep hunts going even after 1647?"
+          "questionHeading": "How did cheap print and fees keep hunts going even after 1647?",
+          "step": 4,
+          "heading": "How did cheap print and fees keep hunts going even after 1647?",
+          "prose_hash": "f12de4e555"
         },
         {
           "stage": 5,
           "title": "Bury St Edmunds and Gaule’s Protest",
           "para_ref": "[4.5]",
           "question": "What do pamphlets reveal—and hide—about the 1645–1647 trials?",
-          "questionHeading": "What do pamphlets reveal—and hide—about the 1645–1647 trials?"
+          "questionHeading": "What do pamphlets reveal—and hide—about the 1645–1647 trials?",
+          "step": 5,
+          "heading": "What do pamphlets reveal—and hide—about the 1645–1647 trials?",
+          "prose_hash": "eaa45ab0ae"
         }
       ],
       "causal_domino_spine": {
@@ -3244,27 +3585,42 @@
           {
             "stage": 1,
             "title": "Wartime Fear in Eastern Villages",
-            "link": "War disrupted parish courts while hardship stoked village suspicion."
+            "link": "War disrupted parish courts while hardship stoked village suspicion.",
+            "question": "Why did civil war make East Anglian villages quick to blame witches?",
+            "step": 1,
+            "prose_hash": "e09320bbbb"
           },
           {
             "stage": 2,
             "title": "A King’s Book Across Two Nations",
-            "link": "James VI’s Daemonologie and the 1604 Act backed harsh trials."
+            "link": "James VI’s Daemonologie and the 1604 Act backed harsh trials.",
+            "question": "How did James VI’s book shape witchcraft laws in Scotland and England?",
+            "step": 2,
+            "prose_hash": "b34a72736d"
           },
           {
             "stage": 3,
             "title": "Hopkins, Stearne, and Elizabeth Clarke",
-            "link": "Self-styled Witchfinder Hopkins used sleepless watching on poor elderly women."
+            "link": "Self-styled Witchfinder Hopkins used sleepless watching on poor elderly women.",
+            "question": "What harsh methods pushed Elizabeth Clarke to name animal imps?",
+            "step": 3,
+            "prose_hash": "a024b799d1"
           },
           {
             "stage": 4,
             "title": "Woodcuts, Imps, and Newcastle",
-            "link": "1647 woodcuts and Newcastle’s paid pricker kept panic spreading."
+            "link": "1647 woodcuts and Newcastle’s paid pricker kept panic spreading.",
+            "question": "How did cheap print and fees keep hunts going even after 1647?",
+            "step": 4,
+            "prose_hash": "f12de4e555"
           },
           {
             "stage": 5,
             "title": "Bury St Edmunds and Gaule’s Protest",
-            "link": "Gaule exposed cruelty; pamphlets show fear yet silence victims."
+            "link": "Gaule exposed cruelty; pamphlets show fear yet silence victims.",
+            "question": "What do pamphlets reveal—and hide—about the 1645–1647 trials?",
+            "step": 5,
+            "prose_hash": "eaa45ab0ae"
           }
         ]
       },
@@ -3367,7 +3723,9 @@
           "answer": "East Anglia",
           "explanation": "Essex, Suffolk, and Norfolk sat at the heart of Hopkins and Stearne’s 1645–1647 hunts.",
           "q": "Which English region saw the largest wave of witch trials in 1645–1647?",
-          "a": "East Anglia"
+          "a": "East Anglia",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What object did some villagers bury under hearths to block bad luck?",
@@ -3380,7 +3738,9 @@
           "answer": "Bellarmine witch bottle",
           "explanation": "Stoneware bottles packed with pins and hair were hidden under floors for protection.",
           "q": "What object did some villagers bury under hearths to block bad luck?",
-          "a": "Bellarmine witch bottle"
+          "a": "Bellarmine witch bottle",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What 1590–1591 Scottish trials fuelled King James VI’s fear of witchcraft?",
@@ -3393,7 +3753,9 @@
           "answer": "North Berwick trials",
           "explanation": "Storms during James’s sea voyage triggered harsh Scottish trials in 1590–1591.",
           "q": "What 1590–1591 Scottish trials fuelled King James VI’s fear of witchcraft?",
-          "a": "North Berwick trials"
+          "a": "North Berwick trials",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Where and when was James VI’s Daemonologie first published?",
@@ -3406,7 +3768,9 @@
           "answer": "Edinburgh, 1597",
           "explanation": "First printed in Edinburgh in 1597, it was reprinted in London in 1603.",
           "q": "Where and when was James VI’s Daemonologie first published?",
-          "a": "Edinburgh, 1597"
+          "a": "Edinburgh, 1597",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Which law made making a pact with evil spirits a hanging crime in England?",
@@ -3419,7 +3783,9 @@
           "answer": "1604 Witchcraft Act",
           "explanation": "Passed right after James reached London, the 1604 Act toughened witchcraft penalties.",
           "q": "Which law made making a pact with evil spirits a hanging crime in England?",
-          "a": "1604 Witchcraft Act"
+          "a": "1604 Witchcraft Act",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "How did Scottish witch-hunt deaths compare with normal peacetime England?",
@@ -3432,7 +3798,9 @@
           "answer": "Scotland executed far more",
           "explanation": "Scottish courts used torture more freely, leading to far higher execution rates.",
           "q": "How did Scottish witch-hunt deaths compare with normal peacetime England?",
-          "a": "Scotland executed far more"
+          "a": "Scotland executed far more",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Who partnered with Matthew Hopkins on his 1645–1647 East Anglian tours?",
@@ -3445,7 +3813,9 @@
           "answer": "John Stearne",
           "explanation": "Puritan John Stearne worked alongside Hopkins questioning suspects for town fees.",
           "q": "Who partnered with Matthew Hopkins on his 1645–1647 East Anglian tours?",
-          "a": "John Stearne"
+          "a": "John Stearne",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Who was the first poor widow accused in Manningtree in March 1645?",
@@ -3458,7 +3828,9 @@
           "answer": "Elizabeth Clarke",
           "explanation": "One-legged widow Elizabeth Clarke was watched without sleep until naming neighbours.",
           "q": "Who was the first poor widow accused in Manningtree in March 1645?",
-          "a": "Elizabeth Clarke"
+          "a": "Elizabeth Clarke",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "What cruel method did “watching” involve during 1645 witch trials?",
@@ -3471,7 +3843,9 @@
           "answer": "Keeping suspects awake days",
           "explanation": "Sleep deprivation confused and exhausted victims into repeating stories searchers suggested.",
           "q": "What cruel method did “watching” involve during 1645 witch trials?",
-          "a": "Keeping suspects awake days"
+          "a": "Keeping suspects awake days",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "What term named an animal spirit such as “Vinegar Tom” or “Jarmara”?",
@@ -3484,33 +3858,39 @@
           "answer": "Familiar",
           "explanation": "Accusers claimed witches kept small animal imps or familiars to carry out spells.",
           "q": "What term named an animal spirit such as “Vinegar Tom” or “Jarmara”?",
-          "a": "Familiar"
+          "a": "Familiar",
+          "stage": 3,
+          "tier": "recall"
         },
         {
-          "question": "Which Bible verse appears on Hopkins’s 1647 title page?",
+          "question": "Which horned imps appeared beside seated women on Hopkins’s 1647 woodcut?",
           "options": [
-            "Exodus 22:18",
-            "Genesis 1:1",
-            "Psalm 23",
-            "Proverbs 10:1"
+            "Vinegar Tom and Pyewackett",
+            "Betsy and Barnaby",
+            "Jack Frost and Tom Thumb",
+            "Puck and Robin Goodfellow"
           ],
-          "answer": "Exodus 22:18",
-          "explanation": "“Thou shalt not suffer a witch to live” lent religious authority to Hopkins’s trade.",
-          "q": "Which Bible verse appears on Hopkins’s 1647 title page?",
-          "a": "Exodus 22:18"
+          "answer": "Vinegar Tom and Pyewackett",
+          "explanation": "The Discovery of Witches woodcut showed horned imps named Vinegar Tom and Pyewackett beside seated women.",
+          "q": "Which horned imps appeared beside seated women on Hopkins’s 1647 woodcut?",
+          "a": "Vinegar Tom and Pyewackett",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Why did Matthew Hopkins publish The Discovery of Witches in May 1647?",
           "options": [
-            "To answer growing critics",
+            "To defend his fees against rising anger",
             "To collect money for Charles",
             "To praise Scottish bishops",
             "To outlaw cheap news sheets"
           ],
-          "answer": "To answer growing critics",
+          "answer": "To defend his fees against rising anger",
           "explanation": "Magistrates and ministers challenged his torture and fees, forcing him to defend himself.",
           "q": "Why did Matthew Hopkins publish The Discovery of Witches in May 1647?",
-          "a": "To answer growing critics"
+          "a": "To defend his fees against rising anger",
+          "stage": 4,
+          "tier": "causal"
         },
         {
           "question": "How did Matthew Hopkins die in 1647?",
@@ -3523,7 +3903,9 @@
           "answer": "Of natural illness",
           "explanation": "Hopkins died peacefully of illness (likely tuberculosis) in Manningtree in August 1647.",
           "q": "How did Matthew Hopkins die in 1647?",
-          "a": "Of natural illness"
+          "a": "Of natural illness",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Which minister attacked Hopkins’s methods in 1646 sermons?",
@@ -3536,7 +3918,9 @@
           "answer": "Rev. John Gaule",
           "explanation": "John Gaule warned that sleepless watching made poor old women “weary of her life.”",
           "q": "Which minister attacked Hopkins’s methods in 1646 sermons?",
-          "a": "Rev. John Gaule"
+          "a": "Rev. John Gaule",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "How many condemned victims died in one day at Bury St Edmunds in August 1645?",
@@ -3549,7 +3933,9 @@
           "answer": "Eighteen people",
           "explanation": "Eighteen executions took place together on 27 August 1645 at the Suffolk assize.",
           "q": "How many condemned victims died in one day at Bury St Edmunds in August 1645?",
-          "a": "Eighteen people"
+          "a": "Eighteen people",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "How much money did Newcastle’s Scottish witch-pricker earn per guilty verdict?",
@@ -3562,7 +3948,9 @@
           "answer": "Twenty shillings",
           "explanation": "Paying per conviction gave the pricker a strong cash motive to condemn suspects.",
           "q": "How much money did Newcastle’s Scottish witch-pricker earn per guilty verdict?",
-          "a": "Twenty shillings"
+          "a": "Twenty shillings",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Who condemned the 1650 Newcastle trials in his 1655 book?",
@@ -3575,20 +3963,24 @@
           "answer": "Ralph Gardiner",
           "explanation": "Gardiner printed the engraving exposing fifteen women and one man hanged in Newcastle.",
           "q": "Who condemned the 1650 Newcastle trials in his 1655 book?",
-          "a": "Ralph Gardiner"
+          "a": "Ralph Gardiner",
+          "stage": 4,
+          "tier": "recall"
         },
         {
-          "question": "Which group made up most accused people in East Anglia’s 1645–1647 panic?",
+          "question": "Why did village tensions turn deadly in East Anglia during 1645?",
           "options": [
-            "Poor, older, single women",
-            "Wealthy city wool merchants",
-            "Armed cavalry troop leaders",
-            "Young male print apprentices"
+            "Wartime disruption, taxes, and poor harvests",
+            "French ships shelling Essex harbours",
+            "A new plague hitting London docks",
+            "King Charles leading raids in Suffolk"
           ],
-          "answer": "Poor, older, single women",
-          "explanation": "Isolated widows lacked money, lawyers, or powerful relatives to defend them.",
-          "q": "Which group made up most accused people in East Anglia’s 1645–1647 panic?",
-          "a": "Poor, older, single women"
+          "answer": "Wartime disruption, taxes, and poor harvests",
+          "explanation": "During 1645, civil war disrupted county courts while taxes, soldiers, and poor harvests fed deep village anxiety across East Anglia.",
+          "q": "Why did village tensions turn deadly in East Anglia during 1645?",
+          "a": "Wartime disruption, taxes, and poor harvests",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What is a travelling royal court for serious crimes called?",
@@ -3601,20 +3993,24 @@
           "answer": "Assize",
           "explanation": "Royal judges rode county circuits holding assize courts for murder and witchcraft.",
           "q": "What is a travelling royal court for serious crimes called?",
-          "a": "Assize"
+          "a": "Assize",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Why do historians treat forced witch confessions cautiously?",
           "options": [
-            "Watching and fees twisted claims",
+            "Sleepless watching left women weary",
             "Scribes wrote only in Greek text",
             "Judges burned every court paper",
             "Ink washed away in winter rain"
           ],
-          "answer": "Watching and fees twisted claims",
+          "answer": "Sleepless watching left women weary",
           "explanation": "Sleep deprivation, fear, and paid hunters explain why innocent suspects confessed.",
           "q": "Why do historians treat forced witch confessions cautiously?",
-          "a": "Watching and fees twisted claims"
+          "a": "Sleepless watching left women weary",
+          "stage": 5,
+          "tier": "causal"
         }
       ],
       "visual_story_sheet": {
@@ -3785,57 +4181,77 @@
       "video": null,
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "From Enquiry 3: What government replaced the English monarchy after 30 January 1649?",
-            "answer": "The Commonwealth",
-            "explanation": "Parliament abolished both King and House of Lords to form a republic."
+            "stage": 1,
+            "tier": "recall",
+            "question": "Which English region saw the largest wave of witch trials in 1645–1647?",
+            "answer": "East Anglia",
+            "explanation": "Essex, Suffolk, and Norfolk sat at the heart of Hopkins and Stearne’s 1645–1647 hunts."
           },
           {
-            "question": "From Enquiry 3: How did Scotland react to Charles I’s execution in 1649?",
-            "answer": "Proclaimed Charles II king",
-            "explanation": "Scotland refused to accept an English republic without a Stuart monarch."
+            "stage": 1,
+            "tier": "recall",
+            "question": "What object did some villagers bury under hearths to block bad luck?",
+            "answer": "Bellarmine witch bottle",
+            "explanation": "Stoneware bottles packed with pins and hair were hidden under floors for protection."
           },
           {
-            "question": "From Enquiry 2: Why did Gaelic Irish leaders rise in Ulster in October 1641?",
-            "answer": "Lost land and religious fear",
-            "explanation": "The 1609 Ulster plantation had seized Catholic estates for Protestant settlers."
+            "stage": 2,
+            "tier": "recall",
+            "question": "What 1590–1591 Scottish trials fuelled King James VI’s fear of witchcraft?",
+            "answer": "North Berwick trials",
+            "explanation": "Storms during James’s sea voyage triggered harsh Scottish trials in 1590–1591."
           },
           {
-            "question": "From Enquiry 4: What role did cheap pamphlets play in wartime England?",
-            "answer": "Spread strong bias and panic fast",
-            "explanation": "Writers shaped public views depending on their audience and beliefs."
+            "stage": 2,
+            "tier": "recall",
+            "question": "Where and when was James VI’s Daemonologie first published?",
+            "answer": "Edinburgh, 1597",
+            "explanation": "First printed in Edinburgh in 1597, it was reprinted in London in 1603."
           },
           {
-            "question": "From Enquiry 4: Who challenged Matthew Hopkins’s cruel trials in 1646?",
+            "stage": 3,
+            "tier": "recall",
+            "question": "Who partnered with Matthew Hopkins on his 1645–1647 East Anglian tours?",
+            "answer": "John Stearne",
+            "explanation": "Puritan John Stearne worked alongside Hopkins questioning suspects for town fees."
+          },
+          {
+            "stage": 3,
+            "tier": "recall",
+            "question": "Who was the first poor widow accused in Manningtree in March 1645?",
+            "answer": "Elizabeth Clarke",
+            "explanation": "One-legged widow Elizabeth Clarke was watched without sleep until naming neighbours."
+          },
+          {
+            "stage": 4,
+            "tier": "recall",
+            "question": "Which horned imps appeared beside seated women on Hopkins’s 1647 woodcut?",
+            "answer": "Vinegar Tom and Pyewackett",
+            "explanation": "The Discovery of Witches woodcut showed horned imps named Vinegar Tom and Pyewackett beside seated women."
+          },
+          {
+            "stage": 5,
+            "tier": "recall",
+            "question": "Which minister attacked Hopkins’s methods in 1646 sermons?",
             "answer": "Rev. John Gaule",
-            "explanation": "Checking opposing viewpoints helps historians test exaggerated claims."
+            "explanation": "John Gaule warned that sleepless watching made poor old women “weary of her life.”"
           },
           {
-            "question": "From Enquiry 3: Which 1649 group called for voting rights for ordinary men?",
-            "answer": "The Levellers",
-            "explanation": "Cromwell and army generals later crushed Leveller mutinies to keep order."
+            "stage": 5,
+            "tier": "recall",
+            "question": "How many condemned victims died in one day at Bury St Edmunds in August 1645?",
+            "answer": "Eighteen people",
+            "explanation": "Eighteen executions took place together on 27 August 1645 at the Suffolk assize."
           },
           {
-            "question": "From Enquiry 3: How many commissioners signed Charles I’s death warrant?",
-            "answer": "Fifty-nine",
-            "explanation": "Oliver Cromwell signed third from the top right column of signatures."
-          },
-          {
-            "question": "From Enquiry 1: What happened to medieval England’s Jewish community in 1290?",
-            "answer": "Expelled by Edward I",
-            "explanation": "No open Jewish community lived legally in England for 366 years until 1656."
-          },
-          {
-            "question": "From Enquiry 3: What battle did Cromwell’s cavalry help win in June 1645?",
-            "answer": "Battle of Naseby",
-            "explanation": "Naseby established Cromwell’s fame as Parliament’s sharpest horse commander."
-          },
-          {
-            "question": "From Enquiry 2: What does the phrase “Wars of the Three Kingdoms” describe?",
-            "answer": "Scotland, Ireland, and England fighting",
-            "explanation": "Conflicts between 1637 and 1651 bound all three realms tightly together."
+            "stage": 4,
+            "tier": "causal",
+            "question": "Why did Matthew Hopkins publish The Discovery of Witches in May 1647?",
+            "answer": "To defend his fees against rising anger",
+            "explanation": "Magistrates and ministers challenged his torture and fees, forcing him to defend himself."
           }
         ]
       },
@@ -3968,7 +4384,21 @@
           "sources": [],
           "image": "/images/ks3_mrp/mrp_l4_card_cromwell_at_dunbar_gow.jpg",
           "image_alt": "Oil painting by Andrew Carrick Gow depicting Oliver Cromwell watching his cavalry cheer after the Battle of Dunbar in 1650",
-          "caption": "Andrew Carrick Gow, Cromwell at Dunbar (1886), depicting victory on 3 September 1650 (Tate / Public Domain)."
+          "caption": "Andrew Carrick Gow, Cromwell at Dunbar (1886), depicting victory on 3 September 1650 (Tate / Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "Cromwell at Dunbar",
+              "image": "/images/ks3_mrp/mrp_l4_card_cromwell_at_dunbar_gow.jpg",
+              "image_alt": "Oil painting by Andrew Carrick Gow depicting Oliver Cromwell watching his cavalry cheer after the Battle of Dunbar in 1650",
+              "caption": "Andrew Carrick Gow, Cromwell at Dunbar (1886), depicting victory on 3 September 1650 (Tate / Public Domain)."
+            },
+            {
+              "label": "Civil War Tax Receipt",
+              "image": "/images/warfare_british_society/l07_src_d_english_civil_war_tax.jpg",
+              "image_alt": "Charles I at His Trial (Edward Bower) — January 1649",
+              "caption": "Charles I at His Trial (Edward Bower) (January 1649): Edward Bower sketched Charles I directly from life during his January 1649 trial inside Westminster Hall. Clad in black with his hat stubbornly unremoved, the King silently defied a revolutionary court—setting up both the shock of regicide and the divided verdicts of Cromwell’s republic."
+            }
+          ]
         },
         {
           "act": 4,
@@ -4177,35 +4607,50 @@
           "title": "Threat Across the Seas",
           "para_ref": "[5.1]",
           "question": "Why did Parliament send Cromwell to Ireland in August 1649?",
-          "questionHeading": "Why did Parliament send Cromwell to Ireland in August 1649?"
+          "questionHeading": "Why did Parliament send Cromwell to Ireland in August 1649?",
+          "step": 1,
+          "heading": "Why did Parliament send Cromwell to Ireland in August 1649?",
+          "prose_hash": "879ca92b17"
         },
         {
           "stage": 2,
           "title": "Drogheda, Wexford, and Lost Irish Land",
           "para_ref": "[5.2]",
           "question": "What happened at Drogheda and under the 1652 Irish Settlement Act?",
-          "questionHeading": "What happened at Drogheda and under the 1652 Irish Settlement Act?"
+          "questionHeading": "What happened at Drogheda and under the 1652 Irish Settlement Act?",
+          "step": 2,
+          "heading": "What happened at Drogheda and under the 1652 Irish Settlement Act?",
+          "prose_hash": "05dcf70f3c"
         },
         {
           "stage": 3,
           "title": "Dunbar, Worcester, and Forced Union",
           "para_ref": "[5.3]",
           "question": "How did Dunbar and Worcester unite all Three Kingdoms by 1651?",
-          "questionHeading": "How did Dunbar and Worcester unite all Three Kingdoms by 1651?"
+          "questionHeading": "How did Dunbar and Worcester unite all Three Kingdoms by 1651?",
+          "step": 3,
+          "heading": "How did Dunbar and Worcester unite all Three Kingdoms by 1651?",
+          "prose_hash": "5fa294e5fa"
         },
         {
           "stage": 4,
           "title": "Lord Protector and Religious Liberty",
           "para_ref": "[5.4]",
           "question": "How did Cromwell govern England as Lord Protector after 1653?",
-          "questionHeading": "How did Cromwell govern England as Lord Protector after 1653?"
+          "questionHeading": "How did Cromwell govern England as Lord Protector after 1653?",
+          "step": 4,
+          "heading": "How did Cromwell govern England as Lord Protector after 1653?",
+          "prose_hash": "79c34af4b7"
         },
         {
           "stage": 5,
           "title": "Death in 1658 and Two Bitter Verdicts",
           "para_ref": "[5.5]",
           "question": "Why do later accounts disagree so sharply about Cromwell’s rule?",
-          "questionHeading": "Why do later accounts disagree so sharply about Cromwell’s rule?"
+          "questionHeading": "Why do later accounts disagree so sharply about Cromwell’s rule?",
+          "step": 5,
+          "heading": "Why do later accounts disagree so sharply about Cromwell’s rule?",
+          "prose_hash": "c7361a790b"
         }
       ],
       "causal_domino_spine": {
@@ -4213,27 +4658,42 @@
           {
             "stage": 1,
             "title": "Threat Across the Seas",
-            "link": "Scotland crowned Charles II and Irish Royalists threatened invasion."
+            "link": "Scotland crowned Charles II and Irish Royalists threatened invasion.",
+            "question": "Why did Parliament send Cromwell to Ireland in August 1649?",
+            "step": 1,
+            "prose_hash": "879ca92b17"
           },
           {
             "stage": 2,
             "title": "Drogheda, Wexford, and Lost Irish Land",
-            "link": "No-quarter storming of Drogheda and 1652 land seizures left deep Irish bitterness."
+            "link": "No-quarter storming of Drogheda and 1652 land seizures left deep Irish bitterness.",
+            "question": "What happened at Drogheda and under the 1652 Irish Settlement Act?",
+            "step": 2,
+            "prose_hash": "05dcf70f3c"
           },
           {
             "stage": 3,
             "title": "Dunbar, Worcester, and Forced Union",
-            "link": "Victories in 1650–51 forcibly joined England, Scotland, and Ireland."
+            "link": "Victories in 1650–51 forcibly joined England, Scotland, and Ireland.",
+            "question": "How did Dunbar and Worcester unite all Three Kingdoms by 1651?",
+            "step": 3,
+            "prose_hash": "5fa294e5fa"
           },
           {
             "stage": 4,
             "title": "Lord Protector and Religious Liberty",
-            "link": "Major-Generals enforced Puritan bans yet widened Protestant and Jewish toleration."
+            "link": "Major-Generals enforced Puritan bans yet widened Protestant and Jewish toleration.",
+            "question": "How did Cromwell govern England as Lord Protector after 1653?",
+            "step": 4,
+            "prose_hash": "79c34af4b7"
           },
           {
             "stage": 5,
             "title": "Death in 1658 and Two Bitter Verdicts",
-            "link": "1659 collapse exposed two clashing verdicts on tyrant vs reformer."
+            "link": "1659 collapse exposed two clashing verdicts on tyrant vs reformer.",
+            "question": "Why do later accounts disagree so sharply about Cromwell’s rule?",
+            "step": 5,
+            "prose_hash": "c7361a790b"
           }
         ]
       },
@@ -4350,7 +4810,9 @@
           "answer": "Both backed Royalist invaders",
           "explanation": "Scotland proclaimed Charles II while Irish Royalists joined Confederate Catholic armies.",
           "q": "Why did Parliament fear Ireland and Scotland right after Charles I died in 1649?",
-          "a": "Both backed Royalist invaders"
+          "a": "Both backed Royalist invaders",
+          "stage": 1,
+          "tier": "causal"
         },
         {
           "question": "In what month and year did Oliver Cromwell land in Dublin?",
@@ -4363,7 +4825,9 @@
           "answer": "August 1649",
           "explanation": "Cromwell sailed to Dublin in August 1649 with 12,000 New Model Army soldiers.",
           "q": "In what month and year did Oliver Cromwell land in Dublin?",
-          "a": "August 1649"
+          "a": "August 1649",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Which walled Irish town did Cromwell storm brutally on 11 September 1649?",
@@ -4376,7 +4840,9 @@
           "answer": "Drogheda",
           "explanation": "Roughly 3,000 garrison soldiers, priests, and civilians died during the siege of Drogheda.",
           "q": "Which walled Irish town did Cromwell storm brutally on 11 September 1649?",
-          "a": "Drogheda"
+          "a": "Drogheda",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Which second Irish port fell violently to Cromwell’s army in October 1649?",
@@ -4389,7 +4855,9 @@
           "answer": "Wexford",
           "explanation": "Wexford was stormed in October 1649, deepening bitterness across Ireland.",
           "q": "Which second Irish port fell violently to Cromwell’s army in October 1649?",
-          "a": "Wexford"
+          "a": "Wexford",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "How did Cromwell describe Drogheda in his letter to Speaker Lenthall?",
@@ -4402,20 +4870,24 @@
           "answer": "A righteous judgement of God",
           "explanation": "Cromwell blamed defenders for 1641 violence and hoped terror would shorten the war.",
           "q": "How did Cromwell describe Drogheda in his letter to Speaker Lenthall?",
-          "a": "A righteous judgement of God"
+          "a": "A righteous judgement of God",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What did the 1652 Act for the Settling of Ireland force many Catholics to do?",
           "options": [
-            "Give up land and move west",
+            "Driving families west to Connaught",
             "Serve inside the English navy",
             "Move straight into London city",
             "Sign the Scottish Covenant now"
           ],
-          "answer": "Give up land and move west",
+          "answer": "Driving families west to Connaught",
           "explanation": "Confiscated Catholic estates paid soldiers and lenders, driving owners toward Connaught.",
           "q": "What did the 1652 Act for the Settling of Ireland force many Catholics to do?",
-          "a": "Give up land and move west"
+          "a": "Driving families west to Connaught",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Which western Irish province became the destination for forced 1652 resettlement?",
@@ -4428,7 +4900,9 @@
           "answer": "Connaught",
           "explanation": "The phrase “to Hell or to Connaught” entered later Irish memory of 1650s dispossession.",
           "q": "Which western Irish province became the destination for forced 1652 resettlement?",
-          "a": "Connaught"
+          "a": "Connaught",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Which Scottish battle did Cromwell win against the odds on 3 September 1650?",
@@ -4441,7 +4915,9 @@
           "answer": "Battle of Dunbar",
           "explanation": "Cromwell broke the Covenanter line at dawn near Dunbar on the Scottish coast.",
           "q": "Which Scottish battle did Cromwell win against the odds on 3 September 1650?",
-          "a": "Battle of Dunbar"
+          "a": "Battle of Dunbar",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Where did Cromwell defeat Charles II’s Scottish army one year later in 1651?",
@@ -4454,7 +4930,9 @@
           "answer": "Worcester",
           "explanation": "Cromwell won at Worcester on 3 September 1651, ending the Wars of the Three Kingdoms.",
           "q": "Where did Cromwell defeat Charles II’s Scottish army one year later in 1651?",
-          "a": "Worcester"
+          "a": "Worcester",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "What title did Cromwell take in December 1653 under a written constitution?",
@@ -4467,33 +4945,39 @@
           "answer": "Lord Protector",
           "explanation": "Cromwell ruled as Lord Protector during the Protectorate (1653–1658).",
           "q": "What title did Cromwell take in December 1653 under a written constitution?",
-          "a": "Lord Protector"
+          "a": "Lord Protector",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What did Cromwell do to the Rump Parliament in April 1653?",
           "options": [
-            "Closed it with armed soldiers",
+            "Marched soldiers in to clear the chamber",
             "Invited women MPs into debate",
             "Moved sittings up to Edinburgh",
             "Handed control back to Charles"
           ],
-          "answer": "Closed it with armed soldiers",
+          "answer": "Marched soldiers in to clear the chamber",
           "explanation": "Frustrated by slow reforms, Cromwell marched musketeers inside and cleared the chamber.",
           "q": "What did Cromwell do to the Rump Parliament in April 1653?",
-          "a": "Closed it with armed soldiers"
+          "a": "Marched soldiers in to clear the chamber",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Which strict rules did Cromwell’s Major-Generals enforce across England?",
           "options": [
-            "Enforced theatre and Yule bans",
+            "Kept theatres shut and banned Christmas feasts",
             "Forced every citizen into wigs",
             "Closed down all London bakeries",
             "Stopped printing English Bibles"
           ],
-          "answer": "Enforced theatre and Yule bans",
+          "answer": "Kept theatres shut and banned Christmas feasts",
           "explanation": "Cromwell’s Major-Generals strictly enforced Parliament’s earlier Puritan laws shutting theatres and banning public Christmas feasts.",
           "q": "Which strict rules did Cromwell’s Major-Generals enforce across England?",
-          "a": "Enforced theatre and Yule bans"
+          "a": "Kept theatres shut and banned Christmas feasts",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Which royal honour did Oliver Cromwell refuse when offered in 1657?",
@@ -4506,7 +4990,9 @@
           "answer": "The English crown",
           "explanation": "Cromwell rejected becoming king, keeping his title of Lord Protector instead.",
           "q": "Which royal honour did Oliver Cromwell refuse when offered in 1657?",
-          "a": "The English crown"
+          "a": "The English crown",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Which community did Cromwell quietly allow back into London in 1656?",
@@ -4519,20 +5005,24 @@
           "answer": "Jewish families",
           "explanation": "Rabbi Menasseh ben Israel petitioned Cromwell, ending a 366-year absence since 1290.",
           "q": "Which community did Cromwell quietly allow back into London in 1656?",
-          "a": "Jewish families"
+          "a": "Jewish families",
+          "stage": 4,
+          "tier": "recall"
         },
         {
-          "question": "Which political thinker argued in Leviathan (1651) for one strong ruler?",
+          "question": "On what date did Cromwell defeat Charles II’s Scottish army at Worcester?",
           "options": [
-            "Thomas Hobbes",
-            "John Locke",
-            "John Gaule",
-            "Samuel Pepys"
+            "3 September 1650",
+            "3 September 1651",
+            "20 April 1653",
+            "3 September 1658"
           ],
-          "answer": "Thomas Hobbes",
-          "explanation": "After civil war chaos, Hobbes called life without strong government “nasty, brutish, and short.”",
-          "q": "Which political thinker argued in Leviathan (1651) for one strong ruler?",
-          "a": "Thomas Hobbes"
+          "answer": "3 September 1651",
+          "explanation": "Exactly one year after Dunbar, on 3 September 1651 at Worcester, Cromwell shattered Charles II’s Scottish army.",
+          "q": "On what date did Cromwell defeat Charles II’s Scottish army at Worcester?",
+          "a": "3 September 1651",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "On what date did Oliver Cromwell die?",
@@ -4545,7 +5035,9 @@
           "answer": "3 September 1658",
           "explanation": "Cromwell died on the anniversary of both his Dunbar and Worcester victories.",
           "q": "On what date did Oliver Cromwell die?",
-          "a": "3 September 1658"
+          "a": "3 September 1658",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Who briefly became Lord Protector after Cromwell’s death before collapsing in 1659?",
@@ -4558,20 +5050,24 @@
           "answer": "Richard Cromwell",
           "explanation": "Richard lacked army support and resigned within eight months in May 1659.",
           "q": "Who briefly became Lord Protector after Cromwell’s death before collapsing in 1659?",
-          "a": "Richard Cromwell"
+          "a": "Richard Cromwell",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Which evidence best supports the “tyrant” interpretation of Cromwell?",
           "options": [
-            "Drogheda and shutting Parliament",
+            "Sacked Drogheda and ruled by force",
             "Refusing the English crown 1657",
             "Allowing Jewish return in 1656",
             "Drafting a written constitution"
           ],
-          "answer": "Drogheda and shutting Parliament",
+          "answer": "Sacked Drogheda and ruled by force",
           "explanation": "Critics stress bloodshed in Ireland, land seizures, and ruling by armed force.",
           "q": "Which evidence best supports the “tyrant” interpretation of Cromwell?",
-          "a": "Drogheda and shutting Parliament"
+          "a": "Sacked Drogheda and ruled by force",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Which evidence best supports the “reformer” interpretation of Cromwell?",
@@ -4584,20 +5080,24 @@
           "answer": "1656 toleration and no crown",
           "explanation": "Supporters point to religious liberty for Protestants and Jews and turning down kingship.",
           "q": "Which evidence best supports the “reformer” interpretation of Cromwell?",
-          "a": "1656 toleration and no crown"
+          "a": "1656 toleration and no crown",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Why does the word “interpretation” fit debates about Oliver Cromwell?",
           "options": [
-            "Writers pick different real facts",
+            "Puritan faith and fear of royalist revenge",
             "Zero records survived past 1649",
             "Only monarchs wrote about him",
             "Every textbook shares one view"
           ],
-          "answer": "Writers pick different real facts",
+          "answer": "Puritan faith and fear of royalist revenge",
           "explanation": "Opposite verdicts rely on selecting evidence from Ireland, Scotland, or London.",
           "q": "Why does the word “interpretation” fit debates about Oliver Cromwell?",
-          "a": "Writers pick different real facts"
+          "a": "Puritan faith and fear of royalist revenge",
+          "stage": 1,
+          "tier": "causal"
         }
       ],
       "visual_story_sheet": {
@@ -4750,7 +5250,7 @@
     },
     {
       "id": "l6_restoration_plague_fire_1689",
-      "title": "Enquiry 6: Plague, Fire & 1689: How Far Did Britain Change? (1660–1689)",
+      "title": "Enquiry 6: Plague, Fire & the 1689 Settlement (1660–1689)",
       "card_image": "/images/stuarts_civil_war/scw_great_fire_london_1666.jpg",
       "card_position": "center 45%",
       "banner": "/images/stuarts_civil_war/scw_great_fire_london_1666.jpg",
@@ -4758,9 +5258,9 @@
       "hero_image": "/images/stuarts_civil_war/scw_great_fire_london_1666.jpg",
       "banner_position": "center 45%",
       "banner_caption": "Dutch School painting of the Great Fire of London, September 1666, showing Old St Paul’s burning across the skyline beside London Bridge and the Tower of London (Public Domain).",
-      "enquiry": "How far did Britain’s monarchy and everyday life change between the 1660 Restoration and the 1689 Bill of Rights?",
-      "enquiry_question": "How far did Britain’s monarchy and everyday life change between the 1660 Restoration and the 1689 Bill of Rights?",
-      "enquiryQuestion": "How far did Britain’s monarchy and everyday life change between the 1660 Restoration and the 1689 Bill of Rights?",
+      "enquiry": "How far did Britain’s monarchy and daily life change between 1660 and 1689?",
+      "enquiry_question": "How far did Britain’s monarchy and daily life change between 1660 and 1689?",
+      "enquiryQuestion": "How far did Britain’s monarchy and daily life change between 1660 and 1689?",
       "disciplinary_focus": "change_continuity",
       "prologue": "When the monarchy returned in 1660, old royal authority did not come back unchanged. Across three turbulent decades of plague, fire, and constitutional crisis, Britain’s rulers and Parliament fought to settle where ultimate power should sit.",
       "oracy_prompt": "Partner Talk (60s): Tell your partner one thing that stayed surprisingly similar between 1660 and 1689, and one major change locked in by the 1689 Bill of Rights.",
@@ -4768,57 +5268,77 @@
       "video": null,
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "From Enquiry 5: Who resigned as Lord Protector in May 1659 after just eight months?",
-            "answer": "Richard Cromwell",
-            "explanation": "Without army loyalty, Richard’s weak government opened the door to restoring the King."
+            "stage": 1,
+            "tier": "recall",
+            "question": "In what month and year did Oliver Cromwell land in Dublin?",
+            "answer": "August 1649",
+            "explanation": "Cromwell sailed to Dublin in August 1649 with 12,000 New Model Army soldiers."
           },
           {
-            "question": "From Enquiry 5: Which three nations did Cromwell forcibly unite under London rule by 1651?",
-            "answer": "England, Scotland, and Ireland",
-            "explanation": "Campaigns at Drogheda, Dunbar, and Worcester brought all three realms under one regime."
+            "stage": 2,
+            "tier": "recall",
+            "question": "Which walled Irish town did Cromwell storm brutally on 11 September 1649?",
+            "answer": "Drogheda",
+            "explanation": "Roughly 3,000 garrison soldiers, priests, and civilians died during the siege of Drogheda."
           },
           {
-            "question": "From Enquiry 3: What did Parliament abolish straight after executing Charles I in 1649?",
-            "answer": "Monarchy and House of Lords",
-            "explanation": "Both returned when Charles II sailed home in May 1660."
+            "stage": 2,
+            "tier": "recall",
+            "question": "Which second Irish port fell violently to Cromwell’s army in October 1649?",
+            "answer": "Wexford",
+            "explanation": "Wexford was stormed in October 1649, deepening bitterness across Ireland."
           },
           {
-            "question": "From Enquiry 5: What everyday entertainment did Cromwell’s Protectorate ban in England?",
-            "answer": "Theatres shut under earlier Puritan laws",
-            "explanation": "Charles II reopened playhouses in 1660, earning the nickname “the Merry Monarch.”"
+            "stage": 3,
+            "tier": "recall",
+            "question": "Which Scottish battle did Cromwell win against the odds on 3 September 1650?",
+            "answer": "Battle of Dunbar",
+            "explanation": "Cromwell broke the Covenanter line at dawn near Dunbar on the Scottish coast."
           },
           {
-            "question": "From Enquiry 1: What 1610 royal belief claimed monarchs ruled directly under God?",
-            "answer": "Divine Right",
-            "explanation": "James II later tested Divine Right again—triggering the 1688 crisis."
+            "stage": 3,
+            "tier": "recall",
+            "question": "Where did Cromwell defeat Charles II’s Scottish army one year later in 1651?",
+            "answer": "Worcester",
+            "explanation": "Cromwell won at Worcester on 3 September 1651, ending the Wars of the Three Kingdoms."
           },
           {
-            "question": "From Enquiry 1: Why did anti-Catholic fear remain strong in England since 1605?",
-            "answer": "Gunpowder Plot and penal laws",
-            "explanation": "Every 5 November reinforced suspicion against Catholic rulers."
+            "stage": 4,
+            "tier": "recall",
+            "question": "What title did Cromwell take in December 1653 under a written constitution?",
+            "answer": "Lord Protector",
+            "explanation": "Cromwell ruled as Lord Protector during the Protectorate (1653–1658)."
           },
           {
-            "question": "From Enquiry 2: Why did English MPs guard their historic control over raising taxes?",
-            "answer": "Stops kings ruling without Parliament",
-            "explanation": "Tax power stayed central right through to the 1689 Bill of Rights."
+            "stage": 4,
+            "tier": "recall",
+            "question": "What did Cromwell do to the Rump Parliament in April 1653?",
+            "answer": "Marched soldiers in to clear the chamber",
+            "explanation": "Frustrated by slow reforms, Cromwell marched musketeers inside and cleared the chamber."
           },
           {
-            "question": "From Enquiry 5: What happened to Irish Catholic land ownership under the 1652 Act?",
-            "answer": "Most land passed to Protestants",
-            "explanation": "This unresolved Irish tension erupted again during 1689–1690."
+            "stage": 5,
+            "tier": "recall",
+            "question": "Which royal honour did Oliver Cromwell refuse when offered in 1657?",
+            "answer": "The English crown",
+            "explanation": "Cromwell rejected becoming king, keeping his title of Lord Protector instead."
           },
           {
-            "question": "From Enquiry 4: What kind of record listed weekly deaths during crises?",
-            "answer": "Pamphlets and Bills of Mortality",
-            "explanation": "Weekly parish counts tracked plague victims in London throughout 1665."
+            "stage": 5,
+            "tier": "recall",
+            "question": "On what date did Oliver Cromwell die?",
+            "answer": "3 September 1658",
+            "explanation": "Cromwell died on the anniversary of both his Dunbar and Worcester victories."
           },
           {
-            "question": "From Enquiry 3: Why did putting Charles I on trial still matter forty years later?",
-            "answer": "Proved kings were not untouchable",
-            "explanation": "Monarchs after 1660 knew Parliament could stand up to royal overreach."
+            "stage": 1,
+            "tier": "causal",
+            "question": "Why did Parliament fear Ireland and Scotland right after Charles I died in 1649?",
+            "answer": "Both backed Royalist invaders",
+            "explanation": "Scotland proclaimed Charles II while Irish Royalists joined Confederate Catholic armies."
           }
         ]
       },
@@ -4951,7 +5471,21 @@
             ],
             "discussion_prompt": "Why was 1688–1689 peaceful inside Westminster yet bloody in Ireland and Highland Scotland?",
             "prose_hash": "6aef4f9bba02"
-          }
+          },
+          "plate_tabs": [
+            {
+              "label": "Brixham Landing",
+              "image": "/images/stuarts_civil_war/scw_william_landing_brixham_1688.jpg",
+              "image_alt": "Equestrian oil painting by Jan Wyck showing William III, Prince of Orange, on a white horse overlooking his Dutch fleet landing at Brixham, Torbay, on 5 November 1688",
+              "caption": "Jan Wyck, William III Landing at Brixham, Torbay, 5 November 1688 (Royal Museums Greenwich / Public Domain)."
+            },
+            {
+              "label": "1689 Coronation",
+              "image": "/images/ks3_mrp/mrp_l4_b4_coronation_william_mary_westminster_1689.jpg",
+              "image_alt": "Coronation of William & Mary (Romeyn de Hooghe) — April 1689",
+              "caption": "Coronation of William & Mary (Romeyn de Hooghe) (April 1689): Printed in Amsterdam after William of Orange sailed across the Channel, Romeyn de Hooghe’s etching celebrates an unprecedented joint coronation on 11 April 1689. Placing two monarchs beside Westminster’s open Bible closed the 86-year struggle begun under James I—ending unchecked Divine Right for good."
+            }
+          ]
         }
       ],
       "sources": [
@@ -5120,35 +5654,50 @@
           "title": "The Restoration of Charles II",
           "para_ref": "[6.1]",
           "question": "What returned in May 1660—and what power did Parliament keep?",
-          "questionHeading": "What returned in May 1660—and what power did Parliament keep?"
+          "questionHeading": "What returned in May 1660—and what power did Parliament keep?",
+          "step": 1,
+          "heading": "What returned in May 1660—and what power did Parliament keep?",
+          "prose_hash": "5128d8ad17"
         },
         {
           "stage": 2,
           "title": "The Great Plague of London",
           "para_ref": "[6.2]",
           "question": "How did wealth shape who suffered most during the 1665 plague?",
-          "questionHeading": "How did wealth shape who suffered most during the 1665 plague?"
+          "questionHeading": "How did wealth shape who suffered most during the 1665 plague?",
+          "step": 2,
+          "heading": "How did wealth shape who suffered most during the 1665 plague?",
+          "prose_hash": "6b3288b3c5"
         },
         {
           "stage": 3,
           "title": "The Great Fire and Brick Streets",
           "para_ref": "[6.3]",
           "question": "How did the 1667 Rebuilding Act change London after the Fire?",
-          "questionHeading": "How did the 1667 Rebuilding Act change London after the Fire?"
+          "questionHeading": "How did the 1667 Rebuilding Act change London after the Fire?",
+          "step": 3,
+          "heading": "How did the 1667 Rebuilding Act change London after the Fire?",
+          "prose_hash": "e2af260084"
         },
         {
           "stage": 4,
           "title": "James II and the Dutch Fleet",
           "para_ref": "[6.4]",
           "question": "Why did English nobles invite William of Orange in 1688?",
-          "questionHeading": "Why did English nobles invite William of Orange in 1688?"
+          "questionHeading": "Why did English nobles invite William of Orange in 1688?",
+          "step": 4,
+          "heading": "Why did English nobles invite William of Orange in 1688?",
+          "prose_hash": "90b738ef50"
         },
         {
           "stage": 5,
           "title": "Bill of Rights, Three Kingdoms, and 1689",
           "para_ref": "[6.5]",
           "question": "How far did Britain change between 1660 and December 1689?",
-          "questionHeading": "How far did Britain change between 1660 and December 1689?"
+          "questionHeading": "How far did Britain change between 1660 and December 1689?",
+          "step": 5,
+          "heading": "How far did Britain change between 1660 and December 1689?",
+          "prose_hash": "ec850670b9"
         }
       ],
       "causal_domino_spine": {
@@ -5156,27 +5705,42 @@
           {
             "stage": 1,
             "title": "The Restoration of Charles II",
-            "link": "Monarchy and theatres returned in 1660, yet MPs guarded tax power."
+            "link": "Monarchy and theatres returned in 1660, yet MPs guarded tax power.",
+            "question": "What returned in May 1660—and what power did Parliament keep?",
+            "step": 1,
+            "prose_hash": "5128d8ad17"
           },
           {
             "stage": 2,
             "title": "The Great Plague of London",
-            "link": "1665 plague killed 68,596 officially while rich court fled."
+            "link": "1665 plague killed 68,596 officially while rich court fled.",
+            "question": "How did wealth shape who suffered most during the 1665 plague?",
+            "step": 2,
+            "prose_hash": "6b3288b3c5"
           },
           {
             "stage": 3,
             "title": "The Great Fire and Brick Streets",
-            "link": "1666 fire destroyed 13,200 homes; 1667 Act required brick and stone."
+            "link": "1666 fire destroyed 13,200 homes; 1667 Act required brick and stone.",
+            "question": "How did the 1667 Rebuilding Act change London after the Fire?",
+            "step": 3,
+            "prose_hash": "e2af260084"
           },
           {
             "stage": 4,
             "title": "James II and the Dutch Fleet",
-            "link": "Seven Bishops trial and Catholic heir led nobles to invite William."
+            "link": "Seven Bishops trial and Catholic heir led nobles to invite William.",
+            "question": "Why did English nobles invite William of Orange in 1688?",
+            "step": 4,
+            "prose_hash": "90b738ef50"
           },
           {
             "stage": 5,
             "title": "Bill of Rights, Three Kingdoms, and 1689",
-            "link": "1689 laws ended Divine Right, while war hit Ireland and Highland Scotland."
+            "link": "1689 laws ended Divine Right, while war hit Ireland and Highland Scotland.",
+            "question": "How far did Britain change between 1660 and December 1689?",
+            "step": 5,
+            "prose_hash": "ec850670b9"
           }
         ]
       },
@@ -5285,7 +5849,9 @@
           "answer": "George Monck",
           "explanation": "General Monck marched from Scotland and backed calling a free Parliament to invite Charles II home.",
           "q": "Which general helped arrange the Restoration of King Charles II in May 1660?",
-          "a": "George Monck"
+          "a": "George Monck",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What promise did Charles II make inside his 1660 Declaration of Breda?",
@@ -5298,20 +5864,24 @@
           "answer": "Pardon for most former foes",
           "explanation": "He promised peace and pardon except for regicides who signed Charles I’s death warrant.",
           "q": "What promise did Charles II make inside his 1660 Declaration of Breda?",
-          "a": "Pardon for most former foes"
+          "a": "Pardon for most former foes",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Which popular entertainment reopened after Charles II returned in 1660?",
           "options": [
-            "Public theatres",
+            "Lively playhouses",
             "Witch trials",
             "Monasteries",
             "Star Chamber courts"
           ],
-          "answer": "Public theatres",
+          "answer": "Lively playhouses",
           "explanation": "Playhouses shut during the Protectorate opened again, along with lively court music.",
           "q": "Which popular entertainment reopened after Charles II returned in 1660?",
-          "a": "Public theatres"
+          "a": "Lively playhouses",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Which power did Parliament firmly keep even after welcoming Charles II back?",
@@ -5324,7 +5894,9 @@
           "answer": "Control of regular royal taxes",
           "explanation": "Charles II never gained the unrestricted taxing freedom his father tried to claim.",
           "q": "Which power did Parliament firmly keep even after welcoming Charles II back?",
-          "a": "Control of regular royal taxes"
+          "a": "Control of regular royal taxes",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "How did watchmen try to slow the 1665 Great Plague inside London?",
@@ -5337,7 +5909,9 @@
           "answer": "Locked sick homes forty days",
           "explanation": "Doors were marked with red crosses while poor households stayed shut inside.",
           "q": "How did watchmen try to slow the 1665 Great Plague inside London?",
-          "a": "Locked sick homes forty days"
+          "a": "Locked sick homes forty days",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "How many plague deaths appeared in the 12–19 September 1665 Bill of Mortality?",
@@ -5350,7 +5924,9 @@
           "answer": "7,165 deaths",
           "explanation": "The printed sheet listed 7,165 plague deaths out of 8,297 burials in one single week.",
           "q": "How many plague deaths appeared in the 12–19 September 1665 Bill of Mortality?",
-          "a": "7,165 deaths"
+          "a": "7,165 deaths",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What was the official full-year total of London plague deaths in 1665?",
@@ -5363,7 +5939,9 @@
           "answer": "68,596 deaths",
           "explanation": "Officials counted 68,596 plague deaths, though real totals including unrecorded burials were higher.",
           "q": "What was the official full-year total of London plague deaths in 1665?",
-          "a": "68,596 deaths"
+          "a": "68,596 deaths",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Where did the Great Fire of London break out on 2 September 1666?",
@@ -5376,7 +5954,9 @@
           "answer": "Farriner’s Pudding Lane bakery",
           "explanation": "Dry wooden buildings and an east wind spread flames rapidly from Pudding Lane.",
           "q": "Where did the Great Fire of London break out on 2 September 1666?",
-          "a": "Farriner’s Pudding Lane bakery"
+          "a": "Farriner’s Pudding Lane bakery",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "How many homes and parish churches burned during the four-day Great Fire?",
@@ -5389,7 +5969,9 @@
           "answer": "13,200 homes and 87 churches",
           "explanation": "Old St Paul’s Cathedral collapsed alongside 87 parish churches and 13,200 houses.",
           "q": "How many homes and parish churches burned during the four-day Great Fire?",
-          "a": "13,200 homes and 87 churches"
+          "a": "13,200 homes and 87 churches",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Which famous diarist wrote of “poor people staying... till the very fire touched them”?",
@@ -5402,7 +5984,9 @@
           "answer": "Samuel Pepys",
           "explanation": "Pepys recorded both the 1665 Plague and 1666 Fire in his private shorthand diary.",
           "q": "Which famous diarist wrote of “poor people staying... till the very fire touched them”?",
-          "a": "Samuel Pepys"
+          "a": "Samuel Pepys",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Why did Parliament reject Sir Christopher Wren’s straight-avenue rebuilding plan?",
@@ -5415,20 +5999,24 @@
           "answer": "Owners guarded old land plots",
           "explanation": "Londoners urgently wanted their old streets and shop plots back without long court delays.",
           "q": "Why did Parliament reject Sir Christopher Wren’s straight-avenue rebuilding plan?",
-          "a": "Owners guarded old land plots"
+          "a": "Owners guarded old land plots",
+          "stage": 3,
+          "tier": "causal"
         },
         {
           "question": "What key building rule did the 1667 Rebuilding Act enforce?",
           "options": [
-            "Homes built in brick and stone",
+            "Safer brick and stone walls",
             "Every house moved by the river",
             "Tall timber overhangs stayed up",
             "All roofs rebuilt using thatch"
           ],
-          "answer": "Homes built in brick and stone",
+          "answer": "Safer brick and stone walls",
           "explanation": "Brick, stone, and wider lanes cut the risk of another city-wide wooden inferno.",
           "q": "What key building rule did the 1667 Rebuilding Act enforce?",
-          "a": "Homes built in brick and stone"
+          "a": "Safer brick and stone walls",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Why did Protestant English nobles grow alarmed after James II became king in 1685?",
@@ -5441,7 +6029,9 @@
           "answer": "Catholic king bypassing laws",
           "explanation": "James appointed Catholic officers and kept a peacetime army against Parliament’s laws.",
           "q": "Why did Protestant English nobles grow alarmed after James II became king in 1685?",
-          "a": "Catholic king bypassing laws"
+          "a": "Catholic king bypassing laws",
+          "stage": 4,
+          "tier": "causal"
         },
         {
           "question": "Who refused to read James II’s religious order and won acquittal in June 1688?",
@@ -5454,7 +6044,9 @@
           "answer": "The Seven Bishops",
           "explanation": "When juries freed the Seven Bishops, cheering crowds proved James had lost England’s trust.",
           "q": "Who refused to read James II’s religious order and won acquittal in June 1688?",
-          "a": "The Seven Bishops"
+          "a": "The Seven Bishops",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What June 1688 family event made nobles invite William of Orange?",
@@ -5467,7 +6059,9 @@
           "answer": "Birth of James’s Catholic son",
           "explanation": "A healthy male heir threatened a long line of Catholic kings replacing Protestant Mary.",
           "q": "What June 1688 family event made nobles invite William of Orange?",
-          "a": "Birth of James’s Catholic son"
+          "a": "Birth of James’s Catholic son",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Where did William of Orange land his Dutch fleet on 5 November 1688?",
@@ -5480,7 +6074,9 @@
           "answer": "Brixham in Torbay",
           "explanation": "William deliberately chose 5 November—the anniversary of escaping the Gunpowder Plot.",
           "q": "Where did William of Orange land his Dutch fleet on 5 November 1688?",
-          "a": "Brixham in Torbay"
+          "a": "Brixham in Torbay",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "On what date did William and Mary accept England’s Bill of Rights?",
@@ -5493,7 +6089,9 @@
           "answer": "16 December 1689",
           "explanation": "The Bill of Rights set permanent written limits protecting Parliament over the Crown.",
           "q": "On what date did William and Mary accept England’s Bill of Rights?",
-          "a": "16 December 1689"
+          "a": "16 December 1689",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Which royal power did the 1689 Bill of Rights ban without Parliament’s vote?",
@@ -5506,7 +6104,9 @@
           "answer": "Taxing and peacetime armies",
           "explanation": "Kings could no longer suspend laws, tax alone, or keep a standing peacetime army.",
           "q": "Which royal power did the 1689 Bill of Rights ban without Parliament’s vote?",
-          "a": "Taxing and peacetime armies"
+          "a": "Taxing and peacetime armies",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "What matching 1689 Scottish law limited William and Mary in Edinburgh?",
@@ -5519,20 +6119,24 @@
           "answer": "The Claim of Right",
           "explanation": "Passed in April 1689, Scotland’s Claim of Right also ended episcopal bishops in the kirk.",
           "q": "What matching 1689 Scottish law limited William and Mary in Edinburgh?",
-          "a": "The Claim of Right"
+          "a": "The Claim of Right",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Why was 1688–1690 NOT peaceful across all of the Three Kingdoms?",
           "options": [
-            "War hit Ireland and Highlands",
+            "Bloody fighting struck Highland Scotland and Ireland",
             "London burned a second autumn",
             "Wales crowned a French prince",
             "Dutch ships raided Essex ports"
           ],
-          "answer": "War hit Ireland and Highlands",
+          "answer": "Bloody fighting struck Highland Scotland and Ireland",
           "explanation": "Bloody battles broke out at Killiecrankie (1689) in Scotland and the Boyne (1690) in Ireland.",
           "q": "Why was 1688–1690 NOT peaceful across all of the Three Kingdoms?",
-          "a": "War hit Ireland and Highlands"
+          "a": "Bloody fighting struck Highland Scotland and Ireland",
+          "stage": 5,
+          "tier": "causal"
         }
       ],
       "visual_story_sheet": {

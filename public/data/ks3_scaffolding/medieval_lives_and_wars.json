@@ -44,7 +44,7 @@
       ],
       "prompts": [
         {
-          "id": "bottomSource",
+          "id": "closing",
           "stageRef": "[1.5–1.10]",
           "hint": "Pair Source A’s warning mural with church-ales, rest days, and misericords.",
           "check": "Fear of sin existed, yet parishes thrived on feasts, roughly eighty rest days, charity, and local pride."
@@ -301,7 +301,7 @@
       },
       "prompts": [
         {
-          "id": "closingQuestion",
+          "id": "verdict",
           "stageRef": "[5.9–5.10]",
           "hint": "Link 1485–1517 straight ahead into Year 8.",
           "check": "Daily parish life stayed medieval, while Henry VII rebuilt stability and wealth for Henry VIII."

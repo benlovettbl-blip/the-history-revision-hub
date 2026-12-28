@@ -176,7 +176,7 @@ export const POST_WAR_BRITAIN_CORNERS = {
         label: "INDUSTRIAL LEVERAGE",
         title: "Ford Dagenham Women Machinists & Grunwick Strikers",
         detail: "187 sewing machinists halted Ford assembly lines in June 1968 until equal pay reached Westminster, while Jayaben Desai’s Grunwick strikers transformed union backing for Asian and female workers.",
-        starter: "&ldquo;Our corner was decisive because workplace walkouts hit profits directly and proved ordinary women could force employers and MPs to act because...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because workplace walkouts hit profits directly and proved ordinary women could force employers and MPs to act—for instance, ...&rdquo;"
       },
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
@@ -197,7 +197,7 @@ export const POST_WAR_BRITAIN_CORNERS = {
         label: "DIRECT ACTION AGAINST BARRIERS",
         title: "DAN’s ‘Rights Not Charity’ Bus Blockades (1993–95)",
         detail: "Handcuffing wheelchairs to inaccessible London buses proved society’s physical barriers disabled citizens, shaming Westminster into passing the 1995 Act.",
-        starter: "&ldquo;Our corner was decisive because peaceful direct action broke decades of public pity and forced physical access into law because...&rdquo;"
+        starter: "&ldquo;Our corner was decisive because peaceful direct action broke decades of public pity and forced physical access into law—for example, ...&rdquo;"
       }
     ]
   }

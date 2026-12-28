@@ -144,7 +144,7 @@ export const KS3_LOCAL_HISTORY_DETECTIVE_CURATED = {
 
   lhd_04: {
     id: 'lhd_04',
-    wing: 'Conflict & Memory',
+    wing: 'Power & Protest',
     era: 'modern',
     eraLabel: '20th Century',
     sortYear: 1941,
@@ -186,7 +186,7 @@ export const KS3_LOCAL_HISTORY_DETECTIVE_CURATED = {
 
   lhd_05: {
     id: 'lhd_05',
-    wing: 'Voices & Archive',
+    wing: 'Trade & Money',
     era: 'modern',
     eraLabel: '20th Century',
     sortYear: 1900,
@@ -231,7 +231,7 @@ export const KS3_LOCAL_HISTORY_DETECTIVE_CURATED = {
 
   lhd_06: {
     id: 'lhd_06',
-    wing: 'Conflict & Memory',
+    wing: 'Power & Protest',
     era: 'modern',
     eraLabel: 'Industrial & Modern',
     sortYear: 1827,

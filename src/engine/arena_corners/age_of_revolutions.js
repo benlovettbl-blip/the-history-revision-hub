@@ -334,7 +334,7 @@ export const AGE_OF_REVOLUTIONS_CORNERS = {
         label: "PRE-WAR CAMPAIGN",
         title: "Decades of NUWSS & WSPU Pressure Before 1914",
         detail: "By August 1914, suffragists and suffragettes had already converted millions and made voting reform unfinished business.",
-        starter: "&ldquo;Our corner was foundational because war work only succeeded because campaigners had spent fifty years forcing reform onto the agenda...&rdquo;"
+        starter: "&ldquo;Our corner was foundational because war work only succeeded once campaigners had spent fifty years forcing reform onto the agenda...&rdquo;"
       },
       {
         corner: "Corner 2",

@@ -60,6 +60,31 @@ window.UNIT_DATA = {
           {
             "q": "Name one clue a historic map shows that a modern street photo alone misses.",
             "a": "Old field boundaries, lost mills, former railway lines, parish names, and earlier town sizes."
+          },
+          {
+            "question": "What does a local historian examine besides national textbooks?",
+            "answer": "Maps, censuses, buildings, and parish records",
+            "explanation": "Local history uses street-level primary evidence to test big national stories."
+          },
+          {
+            "question": "Which nineteenth-century map shows every parish field, hedge, and tenant?",
+            "answer": "An 1840s tithe map",
+            "explanation": "Tithe maps recorded land use so churches could collect cash instead of produce."
+          },
+          {
+            "question": "What is a census?",
+            "answer": "An official ten-year count of people and households",
+            "explanation": "Census schedules record names, ages, birthplaces, and jobs inside every front door."
+          },
+          {
+            "question": "Why should historians cross-check two different records?",
+            "answer": "To spot bias and missing details in each source",
+            "explanation": "No single archive captures everything; pairing two records exposes blind spots."
+          },
+          {
+            "question": "What is an Ordnance Survey map?",
+            "answer": "A detailed scaled map of roads, buildings, and land",
+            "explanation": "Comparing older and newer OS sheets shows how a town changed over time."
           }
         ]
       },
@@ -364,35 +389,50 @@ window.UNIT_DATA = {
           "title": "The Grid-City Myth",
           "para_ref": "[1.1]",
           "question": "Why did many outsiders claim Milton Keynes lacked history after 1967?",
-          "questionHeading": "Why did many outsiders claim Milton Keynes lacked history after 1967?"
+          "questionHeading": "Why did many outsiders claim Milton Keynes lacked history after 1967?",
+          "step": 1,
+          "heading": "Why did many outsiders claim Milton Keynes lacked history after 1967?",
+          "prose_hash": "2a3fc1e3e4"
         },
         {
           "stage": 2,
           "title": "Iron Canals and Railway Works",
           "para_ref": "[1.2]",
           "question": "What pre-1967 transport layers appear around Wolverton on older maps?",
-          "questionHeading": "What pre-1967 transport layers appear around Wolverton on older maps?"
+          "questionHeading": "What pre-1967 transport layers appear around Wolverton on older maps?",
+          "step": 2,
+          "heading": "What pre-1967 transport layers appear around Wolverton on older maps?",
+          "prose_hash": "fb8f76fd22"
         },
         {
           "stage": 3,
           "title": "Tithe Maps and Thirteen Villages",
           "para_ref": "[1.3]",
           "question": "What do 1840s tithe maps and Domesday reveal beneath the new city?",
-          "questionHeading": "What do 1840s tithe maps and Domesday reveal beneath the new city?"
+          "questionHeading": "What do 1840s tithe maps and Domesday reveal beneath the new city?",
+          "step": 3,
+          "heading": "What do 1840s tithe maps and Domesday reveal beneath the new city?",
+          "prose_hash": "4037e2e861"
         },
         {
           "stage": 4,
           "title": "Roman Roads and the Palimpsest",
           "para_ref": "[1.4]",
           "question": "Why did Hoskins compare the English landscape to a palimpsest?",
-          "questionHeading": "Why did Hoskins compare the English landscape to a palimpsest?"
+          "questionHeading": "Why did Hoskins compare the English landscape to a palimpsest?",
+          "step": 4,
+          "heading": "Why did Hoskins compare the English landscape to a palimpsest?",
+          "prose_hash": "ab42ddbf77"
         },
         {
           "stage": 5,
           "title": "Continuity and Modern Heritage",
           "para_ref": "[1.5]",
           "question": "How does Bradwell Abbey challenge the idea of a history-free city?",
-          "questionHeading": "How does Bradwell Abbey challenge the idea of a history-free city?"
+          "questionHeading": "How does Bradwell Abbey challenge the idea of a history-free city?",
+          "step": 5,
+          "heading": "How does Bradwell Abbey challenge the idea of a history-free city?",
+          "prose_hash": "a65d37c771"
         }
       ],
       "causal_domino_spine": {
@@ -400,27 +440,42 @@ window.UNIT_DATA = {
           {
             "stage": 1,
             "title": "The Grid-City Myth",
-            "link": "1967 planning looked brand new, yet older layers waited underneath."
+            "link": "1967 planning looked brand new, yet older layers waited underneath.",
+            "question": "Why did many outsiders claim Milton Keynes lacked history after 1967?",
+            "step": 1,
+            "prose_hash": "2a3fc1e3e4"
           },
           {
             "stage": 2,
             "title": "Iron Canals and Railway Works",
-            "link": "1811 canal aqueducts and 1838 rail works already crossed the valley."
+            "link": "1811 canal aqueducts and 1838 rail works already crossed the valley.",
+            "question": "What pre-1967 transport layers appear around Wolverton on older maps?",
+            "step": 2,
+            "prose_hash": "fb8f76fd22"
           },
           {
             "stage": 3,
             "title": "Tithe Maps and Thirteen Villages",
-            "link": "1840s tithe maps and 1086 Domesday preserved thirteen older parishes."
+            "link": "1840s tithe maps and 1086 Domesday preserved thirteen older parishes.",
+            "question": "What do 1840s tithe maps and Domesday reveal beneath the new city?",
+            "step": 3,
+            "prose_hash": "4037e2e861"
           },
           {
             "stage": 4,
             "title": "Roman Roads and the Palimpsest",
-            "link": "Watling Street, now the A5, showed Roman lines surviving under modern tarmac."
+            "link": "Watling Street, now the A5, showed Roman lines surviving under modern tarmac.",
+            "question": "Why did Hoskins compare the English landscape to a palimpsest?",
+            "step": 4,
+            "prose_hash": "ab42ddbf77"
           },
           {
             "stage": 5,
             "title": "Continuity and Modern Heritage",
-            "link": "Bradwell Abbey and 1978 art prove even young towns hold layered heritage."
+            "link": "Bradwell Abbey and 1978 art prove even young towns hold layered heritage.",
+            "question": "How does Bradwell Abbey challenge the idea of a history-free city?",
+            "step": 5,
+            "prose_hash": "a65d37c771"
           }
         ]
       },
@@ -563,21 +618,25 @@ window.UNIT_DATA = {
           "explanation": "The government designated nearly 22,000 acres in northern Buckinghamshire for Milton Keynes in January 1967.",
           "correct": 0,
           "q": "In what year was Milton Keynes officially designated as a New Town?",
-          "a": "1967"
+          "a": "1967",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What is a historical “palimpsest” in landscape study?",
           "options": [
             "A stone carved for sea-level height",
-            "A reused page where older layers still show",
+            "Earlier ink showing through older lanes",
             "A Victorian railway carriage timetable",
             "A list of local churchwardens"
           ],
-          "answer": "A reused page where older layers still show",
+          "answer": "Earlier ink showing through older lanes",
           "explanation": "Historians borrow the term palimpsest to describe landscapes where Roman, medieval, and Victorian traces remain visible under newer roads.",
           "correct": 1,
           "q": "What is a historical “palimpsest” in landscape study?",
-          "a": "A reused page where older layers still show"
+          "a": "Earlier ink showing through older lanes",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Which historian wrote “The English landscape itself... is the richest historical record we possess”?",
@@ -591,21 +650,25 @@ window.UNIT_DATA = {
           "explanation": "W. G. Hoskins published The Making of the English Landscape in 1955.",
           "correct": 2,
           "q": "Which historian wrote “The English landscape itself... is the richest historical record we possess”?",
-          "a": "W. G. Hoskins"
+          "a": "W. G. Hoskins",
+          "stage": 4,
+          "tier": "recall"
         },
         {
-          "question": "How does map regression work?",
+          "question": "In what month and year did the government set aside land for Milton Keynes?",
           "options": [
-            "Counting modern traffic speeds on motorways",
-            "Comparing only two maps from the same year",
-            "Drawing imaginary town plans from memory",
-            "Working backwards from modern maps to older sheets"
+            "January 1967",
+            "May 1945",
+            "June 1838",
+            "August 1811"
           ],
-          "answer": "Working backwards from modern maps to older sheets",
-          "explanation": "Map regression peels back layers chronologically from today through 1880s OS sheets, tithe maps, and earlier records.",
-          "correct": 3,
-          "q": "How does map regression work?",
-          "a": "Working backwards from modern maps to older sheets"
+          "answer": "January 1967",
+          "explanation": "In January 1967, the British government set aside nearly 22,000 acres of north Buckinghamshire for Milton Keynes.",
+          "correct": 0,
+          "q": "In what month and year did the government set aside land for Milton Keynes?",
+          "a": "January 1967",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Which Victorian industrial site opened in Wolverton in 1838?",
@@ -619,7 +682,9 @@ window.UNIT_DATA = {
           "explanation": "Wolverton Railway Works grew along the London to Birmingham railway line in 1838.",
           "correct": 0,
           "q": "Which Victorian industrial site opened in Wolverton in 1838?",
-          "a": "Wolverton Railway Works"
+          "a": "Wolverton Railway Works",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "When was the Iron Trunk Aqueduct completed on the Grand Union Canal?",
@@ -633,21 +698,25 @@ window.UNIT_DATA = {
           "explanation": "The cast-iron aqueduct carried canal narrowboats over the River Great Ouse from 1811.",
           "correct": 1,
           "q": "When was the Iron Trunk Aqueduct completed on the Grand Union Canal?",
-          "a": "1811"
+          "a": "1811",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Why were 1840s tithe maps drawn up across England and Wales?",
           "options": [
             "To plan London overspill housing estates",
             "To guide wartime air-raid fire crews",
-            "To replace farm-produce tithes with cash payments",
+            "Collect cash instead of grain",
             "To record railway passenger fares"
           ],
-          "answer": "To replace farm-produce tithes with cash payments",
+          "answer": "Collect cash instead of grain",
           "explanation": "Tithe maps named fields, owners, and tenants so church tithes could be converted accurately into money.",
           "correct": 2,
           "q": "Why were 1840s tithe maps drawn up across England and Wales?",
-          "a": "To replace farm-produce tithes with cash payments"
+          "a": "Collect cash instead of grain",
+          "stage": 3,
+          "tier": "causal"
         },
         {
           "question": "How many older villages and hamlets sat inside the 1967 Milton Keynes boundary?",
@@ -661,7 +730,9 @@ window.UNIT_DATA = {
           "explanation": "Thirteen older settlements, including Bletchley, Great Linford, and Loughton, were absorbed into the new city.",
           "correct": 3,
           "q": "How many older villages and hamlets sat inside the 1967 Milton Keynes boundary?",
-          "a": "Thirteen"
+          "a": "Thirteen",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Which medieval parish gave Milton Keynes its name?",
@@ -675,7 +746,9 @@ window.UNIT_DATA = {
           "explanation": "The city took its name from the older parish village of Middleton.",
           "correct": 0,
           "q": "Which medieval parish gave Milton Keynes its name?",
-          "a": "Middleton"
+          "a": "Middleton",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Which Roman road still slices through Milton Keynes as the modern A5?",
@@ -689,7 +762,9 @@ window.UNIT_DATA = {
           "explanation": "Roman engineers laid Watling Street after AD 43, and its straight line survives as the A5.",
           "correct": 1,
           "q": "Which Roman road still slices through Milton Keynes as the modern A5?",
-          "a": "Watling Street"
+          "a": "Watling Street",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Which medieval site in Milton Keynes kept its stone chapel inside modern parkland?",
@@ -703,7 +778,9 @@ window.UNIT_DATA = {
           "explanation": "Founded around 1155, Bradwell Abbey survives today as parkland and a local history discovery centre.",
           "correct": 2,
           "q": "Which medieval site in Milton Keynes kept its stone chapel inside modern parkland?",
-          "a": "Bradwell Abbey"
+          "a": "Bradwell Abbey",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "What myth does the 1881–1886 Ordnance Survey Sheet 009 disprove about Milton Keynes?",
@@ -711,13 +788,15 @@ window.UNIT_DATA = {
             "That railways arrived before canals across this valley",
             "That Stony Stratford lay beside the River Great Ouse",
             "That Victorian surveyors mapped parish fields poorly",
-            "That Milton Keynes began as empty land without industry"
+            "Industry crossed these fields before 1967"
           ],
-          "answer": "That Milton Keynes began as empty land without industry",
+          "answer": "Industry crossed these fields before 1967",
           "explanation": "Sheet 009 clearly shows Wolverton Carriage Works, Stony Stratford, New Bradwell, and Bradwell Abbey eighty years before 1967.",
           "correct": 3,
           "q": "What myth does the 1881–1886 Ordnance Survey Sheet 009 disprove about Milton Keynes?",
-          "a": "That Milton Keynes began as empty land without industry"
+          "a": "Industry crossed these fields before 1967",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What two opposite historical ideas sit side by side beside the road at Loughton?",
@@ -731,7 +810,9 @@ window.UNIT_DATA = {
           "explanation": "A weathered coaching milestone sits beside a multi-lane modern dual carriageway following Roman Watling Street.",
           "correct": 0,
           "q": "What two opposite historical ideas sit side by side beside the road at Loughton?",
-          "a": "Modern traffic change and ancient road continuity"
+          "a": "Modern traffic change and ancient road continuity",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "When were Liz Leyh’s Concrete Cows created in Milton Keynes?",
@@ -745,21 +826,25 @@ window.UNIT_DATA = {
           "explanation": "The Concrete Cows were sculpted in 1978 and are recognised as New Town heritage.",
           "correct": 1,
           "q": "When were Liz Leyh’s Concrete Cows created in Milton Keynes?",
-          "a": "1978"
+          "a": "1978",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Why does the 1086 Domesday Book omit women, children, and home interiors?",
           "options": [
             "The original parchment rotted away completely",
             "No women lived in medieval Buckinghamshire",
-            "Norman scribes focused mainly on taxable land and ploughs",
+            "Listed ploughlands and mills",
             "The King banned recording village names"
           ],
-          "answer": "Norman scribes focused mainly on taxable land and ploughs",
+          "answer": "Listed ploughlands and mills",
           "explanation": "Domesday was designed as a royal tax survey, so it ignored unpaid family life.",
           "correct": 2,
           "q": "Why does the 1086 Domesday Book omit women, children, and home interiors?",
-          "a": "Norman scribes focused mainly on taxable land and ploughs"
+          "a": "Listed ploughlands and mills",
+          "stage": 3,
+          "tier": "causal"
         },
         {
           "question": "What is “antiquarianism” in local history?",
@@ -767,13 +852,15 @@ window.UNIT_DATA = {
             "Testing national claims with parish records",
             "Comparing Victorian maps side by side",
             "Recording oral histories with informed consent",
-            "Collecting old local trivia without a historical question"
+            "Real evidence for local historians"
           ],
-          "answer": "Collecting old local trivia without a historical question",
+          "answer": "Real evidence for local historians",
           "explanation": "Antiquarianism gathers disconnected old facts instead of using local evidence to answer historical enquiries.",
           "correct": 3,
           "q": "What is “antiquarianism” in local history?",
-          "a": "Collecting old local trivia without a historical question"
+          "a": "Real evidence for local historians",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Which free online tool lets UK teachers drag a slider between 1880s OS maps and modern satellite views?",
@@ -787,21 +874,25 @@ window.UNIT_DATA = {
           "explanation": "The National Library of Scotland georeferenced viewer covers England, Scotland, and Wales free online.",
           "correct": 0,
           "q": "Which free online tool lets UK teachers drag a slider between 1880s OS maps and modern satellite views?",
-          "a": "NLS Side-by-Side Maps"
+          "a": "NLS Side-by-Side Maps",
+          "stage": 3,
+          "tier": "recall"
         },
         {
-          "question": "Which map viewer covers historical Ordnance Survey layers for Northern Ireland?",
+          "question": "In what year was the cast-iron Iron Trunk Aqueduct completed across the Great Ouse?",
           "options": [
-            "Open Domesday",
-            "PRONI Historical Maps",
-            "Places of Wales",
-            "Key to English Place-Names"
+            "1086",
+            "1811",
+            "1838",
+            "1967"
           ],
-          "answer": "PRONI Historical Maps",
-          "explanation": "The Public Record Office of Northern Ireland hosts free historical OSNI map overlays.",
+          "answer": "1811",
+          "explanation": "Completed in 1811, the cast-iron Iron Trunk Aqueduct carried Grand Union Canal narrowboats above the Great Ouse.",
           "correct": 1,
-          "q": "Which map viewer covers historical Ordnance Survey layers for Northern Ireland?",
-          "a": "PRONI Historical Maps"
+          "q": "In what year was the cast-iron Iron Trunk Aqueduct completed across the Great Ouse?",
+          "a": "1811",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What did Milton Keynes’s New Town Heritage Register protect?",
@@ -815,7 +906,9 @@ window.UNIT_DATA = {
           "explanation": "Modern heritage registers preserve significant mid-twentieth-century planning and public art alongside medieval sites.",
           "correct": 2,
           "q": "What did Milton Keynes’s New Town Heritage Register protect?",
-          "a": "Both ancient buildings and post-1967 modern heritage"
+          "a": "Both ancient buildings and post-1967 modern heritage",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "What was the main national myth challenged by Enquiry 1?",
@@ -823,13 +916,15 @@ window.UNIT_DATA = {
             "That canals replaced all roads in 1838",
             "That Roman roads curved sharply around every farm",
             "That Domesday missed all Buckinghamshire villages",
-            "That 1960s new towns have no history worth studying"
+            "That the city had no past"
           ],
-          "answer": "That 1960s new towns have no history worth studying",
+          "answer": "That the city had no past",
           "explanation": "Map regression proves even a 1967 new town rests on layered Roman, medieval, canal, and railway history.",
           "correct": 3,
           "q": "What was the main national myth challenged by Enquiry 1?",
-          "a": "That 1960s new towns have no history worth studying"
+          "a": "That the city had no past",
+          "stage": 1,
+          "tier": "recall"
         }
       ],
       "prologue_audio": "/audio/lessons/ks3_local_history_detective/l1_milton_keynes_map_regression_prologue.mp3",
@@ -947,9 +1042,9 @@ window.UNIT_DATA = {
       "hero_image": "/images/ks3_local_history_detective/lhd_l2_dundee_lochee.jpg",
       "banner_position": "center 45%",
       "banner_caption": "Lochee viewed from Dundee Law — Cox’s Stack rises above the former Camperdown Works alongside twentieth-century flats.",
-      "enquiry": "What can Victorian census returns and school logbooks in Dundee reveal about working families — and what do they hide?",
-      "enquiry_question": "What can Victorian census returns and school logbooks in Dundee reveal about working families — and what do they hide?",
-      "enquiryQuestion": "What can Victorian census returns and school logbooks in Dundee reveal about working families — and what do they hide?",
+      "enquiry": "What do Dundee census returns and school logbooks reveal — and hide — about working families?",
+      "enquiry_question": "What do Dundee census returns and school logbooks reveal — and hide — about working families?",
+      "enquiryQuestion": "What do Dundee census returns and school logbooks reveal — and hide — about working families?",
       "disciplinary_focus": "evidence",
       "prologue": "Every ten years on census night, clerks knocked on millions of front doors to write down names, ages, and jobs. In Dundee’s noisy jute districts, those faded ink rows challenged old stereotypes — while hiding painful truths between the lines.",
       "oracy_prompt": "With a partner, explain why a Dundee headteacher’s logbook might call a mill child’s absence “truancy” while the 1901 census points to family survival — then choose one historic building or school archive to check in [Your Town].",
@@ -960,62 +1055,72 @@ window.UNIT_DATA = {
         "items": [
           {
             "stage": 1,
+            "tier": "recall",
             "question": "In what year was Milton Keynes officially designated as a New Town?",
             "answer": "1967",
             "explanation": "The government designated nearly 22,000 acres in northern Buckinghamshire for Milton Keynes in January 1967."
           },
           {
             "stage": 1,
-            "question": "What is a historical “palimpsest” in landscape study?",
-            "answer": "A reused page where older layers still show",
-            "explanation": "Historians borrow the term palimpsest to describe landscapes where Roman, medieval, and Victorian traces remain visible under newer roads."
+            "tier": "recall",
+            "question": "What was the main national myth challenged by Enquiry 1?",
+            "answer": "That the city had no past",
+            "explanation": "Map regression proves even a 1967 new town rests on layered Roman, medieval, canal, and railway history."
           },
           {
-            "stage": 1,
-            "question": "Which historian wrote “The English landscape itself... is the richest historical record we possess”?",
-            "answer": "W. G. Hoskins",
-            "explanation": "W. G. Hoskins published The Making of the English Landscape in 1955."
-          },
-          {
-            "stage": 1,
+            "stage": 2,
+            "tier": "recall",
             "question": "Which Victorian industrial site opened in Wolverton in 1838?",
             "answer": "Wolverton Railway Works",
             "explanation": "Wolverton Railway Works grew along the London to Birmingham railway line in 1838."
           },
           {
-            "stage": 1,
+            "stage": 2,
+            "tier": "recall",
             "question": "When was the Iron Trunk Aqueduct completed on the Grand Union Canal?",
             "answer": "1811",
             "explanation": "The cast-iron aqueduct carried canal narrowboats over the River Great Ouse from 1811."
           },
           {
-            "stage": 1,
+            "stage": 3,
+            "tier": "recall",
             "question": "How many older villages and hamlets sat inside the 1967 Milton Keynes boundary?",
             "answer": "Thirteen",
             "explanation": "Thirteen older settlements, including Bletchley, Great Linford, and Loughton, were absorbed into the new city."
           },
           {
-            "stage": 1,
-            "question": "Which medieval parish gave Milton Keynes its name?",
-            "answer": "Middleton",
-            "explanation": "The city took its name from the older parish village of Middleton."
+            "stage": 4,
+            "tier": "recall",
+            "question": "What is a historical “palimpsest” in landscape study?",
+            "answer": "Earlier ink showing through older lanes",
+            "explanation": "Historians borrow the term palimpsest to describe landscapes where Roman, medieval, and Victorian traces remain visible under newer roads."
           },
           {
-            "stage": 1,
-            "question": "Which Roman road still slices through Milton Keynes as the modern A5?",
-            "answer": "Watling Street",
-            "explanation": "Roman engineers laid Watling Street after AD 43, and its straight line survives as the A5."
+            "stage": 4,
+            "tier": "recall",
+            "question": "Which historian wrote “The English landscape itself... is the richest historical record we possess”?",
+            "answer": "W. G. Hoskins",
+            "explanation": "W. G. Hoskins published The Making of the English Landscape in 1955."
           },
           {
-            "stage": 1,
-            "question": "How does map regression work?",
-            "answer": "Working backwards from modern maps to older sheets",
-            "explanation": "Map regression peels back layers chronologically from today through 1880s OS sheets, tithe maps, and earlier records."
+            "stage": 5,
+            "tier": "recall",
+            "question": "Which medieval site in Milton Keynes kept its stone chapel inside modern parkland?",
+            "answer": "Bradwell Abbey",
+            "explanation": "Founded around 1155, Bradwell Abbey survives today as parkland and a local history discovery centre."
           },
           {
-            "stage": 1,
+            "stage": 5,
+            "tier": "recall",
+            "question": "What two opposite historical ideas sit side by side beside the road at Loughton?",
+            "answer": "Modern traffic change and ancient road continuity",
+            "explanation": "A weathered coaching milestone sits beside a multi-lane modern dual carriageway following Roman Watling Street."
+          },
+          {
+            "stage": 3,
+            "tier": "causal",
             "question": "Why were 1840s tithe maps drawn up across England and Wales?",
-            "answer": "To replace farm-produce tithes with cash payments",
+            "answer": "Collect cash instead of grain",
             "explanation": "Tithe maps named fields, owners, and tenants so church tithes could be converted accurately into money."
           }
         ]
@@ -1322,35 +1427,50 @@ window.UNIT_DATA = {
           "title": "Juteopolis and Camperdown Works",
           "para_ref": "[2.1]",
           "question": "How did Dundee’s jute workforce differ from many heavy-industry towns?",
-          "questionHeading": "How did Dundee’s jute workforce differ from many heavy-industry towns?"
+          "questionHeading": "How did Dundee’s jute workforce differ from many heavy-industry towns?",
+          "step": 1,
+          "heading": "How did Dundee’s jute workforce differ from many heavy-industry towns?",
+          "prose_hash": "d82827c0f0"
         },
         {
           "stage": 2,
           "title": "Adopting a House in Little Tipperary",
           "para_ref": "[2.2]",
           "question": "What did the 1901 census reveal about migration and earners in Lochee?",
-          "questionHeading": "What did the 1901 census reveal about migration and earners in Lochee?"
+          "questionHeading": "What did the 1901 census reveal about migration and earners in Lochee?",
+          "step": 2,
+          "heading": "What did the 1901 census reveal about migration and earners in Lochee?",
+          "prose_hash": "b378774aeb"
         },
         {
           "stage": 3,
           "title": "What Census Columns Hide",
           "para_ref": "[2.3]",
           "question": "Why do historians spot archival silences inside official census forms?",
-          "questionHeading": "Why do historians spot archival silences inside official census forms?"
+          "questionHeading": "Why do historians spot archival silences inside official census forms?",
+          "step": 3,
+          "heading": "Why do historians spot archival silences inside official census forms?",
+          "prose_hash": "1d0156cb2f"
         },
         {
           "stage": 4,
           "title": "Inside Dundee School Logbooks",
           "para_ref": "[2.4]",
           "question": "What harsh reality did school logbooks reveal about Dundee half-timers?",
-          "questionHeading": "What harsh reality did school logbooks reveal about Dundee half-timers?"
+          "questionHeading": "What harsh reality did school logbooks reveal about Dundee half-timers?",
+          "step": 4,
+          "heading": "What harsh reality did school logbooks reveal about Dundee half-timers?",
+          "prose_hash": "f41628a8ab"
         },
         {
           "stage": 5,
           "title": "Linking Two Archives, Testing Silences",
           "para_ref": "[2.5]",
           "question": "Why is linking Lochee census sheets with school logbooks so powerful?",
-          "questionHeading": "Why is linking Lochee census sheets with school logbooks so powerful?"
+          "questionHeading": "Why is linking Lochee census sheets with school logbooks so powerful?",
+          "step": 5,
+          "heading": "Why is linking Lochee census sheets with school logbooks so powerful?",
+          "prose_hash": "7a78b56d21"
         }
       ],
       "causal_domino_spine": {
@@ -1358,27 +1478,42 @@ window.UNIT_DATA = {
           {
             "stage": 1,
             "title": "Juteopolis and Camperdown Works",
-            "link": "Dundee’s jute mills depended largely on women and girls for factory shifts."
+            "link": "Dundee’s jute mills depended largely on women and girls for factory shifts.",
+            "question": "How did Dundee’s jute workforce differ from many heavy-industry towns?",
+            "step": 1,
+            "prose_hash": "d82827c0f0"
           },
           {
             "stage": 2,
             "title": "Adopting a House in Little Tipperary",
-            "link": "1901 census pages exposed Irish roots and female-headed households."
+            "link": "1901 census pages exposed Irish roots and female-headed households.",
+            "question": "What did the 1901 census reveal about migration and earners in Lochee?",
+            "step": 2,
+            "prose_hash": "b378774aeb"
           },
           {
             "stage": 3,
             "title": "What Census Columns Hide",
-            "link": "One-night snapshots and blank job lines left unpaid labour invisible."
+            "link": "One-night snapshots and blank job lines left unpaid labour invisible.",
+            "question": "Why do historians spot archival silences inside official census forms?",
+            "step": 3,
+            "prose_hash": "1d0156cb2f"
           },
           {
             "stage": 4,
             "title": "Inside Dundee School Logbooks",
-            "link": "Weekly diaries captured exhausted half-timers alongside inspector bias."
+            "link": "Weekly diaries captured exhausted half-timers alongside inspector bias.",
+            "question": "What harsh reality did school logbooks reveal about Dundee half-timers?",
+            "step": 4,
+            "prose_hash": "f41628a8ab"
           },
           {
             "stage": 5,
             "title": "Linking Two Archives, Testing Silences",
-            "link": "Cross-checking Lochee schedules and logbooks reveals fuller family lives."
+            "link": "Cross-checking Lochee schedules and logbooks reveals fuller family lives.",
+            "question": "Why is linking Lochee census sheets with school logbooks so powerful?",
+            "step": 5,
+            "prose_hash": "7a78b56d21"
           }
         ]
       },
@@ -1498,16 +1633,18 @@ window.UNIT_DATA = {
         {
           "question": "Why was Victorian Dundee nicknamed “Juteopolis”?",
           "options": [
-            "It spun vast amounts of imported jute fibre into sacks and cloth",
+            "Raw plant fibre from Bengal",
             "It mined Britain’s deepest coal seams beneath the River Tay bank",
             "It built more iron steamships than Belfast and Glasgow combined",
             "It grew enough winter wheat to supply cities across Scotland"
           ],
-          "answer": "It spun vast amounts of imported jute fibre into sacks and cloth",
+          "answer": "Raw plant fibre from Bengal",
           "explanation": "Raw jute shipped from Bengal fed Dundee’s huge mills like Camperdown Works and Verdant Works.",
           "correct": 0,
           "q": "Why was Victorian Dundee nicknamed “Juteopolis”?",
-          "a": "It spun vast amounts of imported jute fibre into sacks and cloth"
+          "a": "Raw plant fibre from Bengal",
+          "stage": 1,
+          "tier": "causal"
         },
         {
           "question": "Around how many people worked at Cox Brothers’ Camperdown Works in Lochee at its peak?",
@@ -1521,21 +1658,25 @@ window.UNIT_DATA = {
           "explanation": "Camperdown Works was Britain’s largest jute factory, employing roughly 5,000 workers.",
           "correct": 1,
           "q": "Around how many people worked at Cox Brothers’ Camperdown Works in Lochee at its peak?",
-          "a": "About 5,000"
+          "a": "About 5,000",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "How did Dundee’s workforce overturn the “male breadwinner” stereotype?",
           "options": [
             "Only elderly men worked inside steam weaving sheds",
             "Children stopped working shifts across Scotland in 1850",
-            "Women and girls formed the bulk of mill wage-earners",
+            "Huge numbers of women and girls",
             "Irish migrants were barred from afternoon mill shifts"
           ],
-          "answer": "Women and girls formed the bulk of mill wage-earners",
+          "answer": "Huge numbers of women and girls",
           "explanation": "Because mills hired mostly women as spinners and weavers, female wages often sustained whole households.",
           "correct": 2,
           "q": "How did Dundee’s workforce overturn the “male breadwinner” stereotype?",
-          "a": "Women and girls formed the bulk of mill wage-earners"
+          "a": "Huge numbers of women and girls",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Why was Lochee affectionately called “Little Tipperary”?",
@@ -1543,27 +1684,31 @@ window.UNIT_DATA = {
             "Its main road copied a famous Dublin railway station plan",
             "Every tenement street was named after an Irish river bank",
             "Its merchants shipped Scottish wool directly back to Cork",
-            "Thousands of Irish migrant families settled near its mills"
+            "Irish migrants settled near Camperdown Works"
           ],
-          "answer": "Thousands of Irish migrant families settled near its mills",
+          "answer": "Irish migrants settled near Camperdown Works",
           "explanation": "Irish migrants from Donegal, Monaghan, Tyrone, and beyond built a vibrant community in Lochee.",
           "correct": 3,
           "q": "Why was Lochee affectionately called “Little Tipperary”?",
-          "a": "Thousands of Irish migrant families settled near its mills"
+          "a": "Irish migrants settled near Camperdown Works",
+          "stage": 2,
+          "tier": "causal"
         },
         {
           "question": "What is “record linkage”?",
           "options": [
-            "Connecting the same person or address across two archives",
+            "Match a census sheet to a logbook",
             "Binding Victorian street maps inside leather reference books",
             "Numbering every household line inside one census volume",
             "Deleting duplicate street names across Scottish parishes"
           ],
-          "answer": "Connecting the same person or address across two archives",
+          "answer": "Match a census sheet to a logbook",
           "explanation": "Linking a 1901 census entry to a school logbook builds a fuller portrait of one real family.",
           "correct": 0,
           "q": "What is “record linkage”?",
-          "a": "Connecting the same person or address across two archives"
+          "a": "Match a census sheet to a logbook",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "How often did Britain conduct a full census in the Victorian era?",
@@ -1577,21 +1722,25 @@ window.UNIT_DATA = {
           "explanation": "Ten-year census counts provide decadal snapshots of households across Britain.",
           "correct": 1,
           "q": "How often did Britain conduct a full census in the Victorian era?",
-          "a": "Every ten years"
+          "a": "Every ten years",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "What was an “enumerator”?",
           "options": [
             "A mill foreman timing loom speeds across each weaving shed",
             "A school inspector fining parents for repeated absenteeism",
-            "An official who delivered, collected, and copied census pages",
+            "Census clerks knocking every ten years",
             "A harbour clerk recording incoming cargoes on the River Tay"
           ],
-          "answer": "An official who delivered, collected, and copied census pages",
+          "answer": "Census clerks knocking every ten years",
           "explanation": "Enumerators gathered Sunday-night forms and copied them neatly into parish books.",
           "correct": 2,
           "q": "What was an “enumerator”?",
-          "a": "An official who delivered, collected, and copied census pages"
+          "a": "Census clerks knocking every ten years",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Which work was most frequently hidden by blank census occupation boxes?",
@@ -1605,49 +1754,57 @@ window.UNIT_DATA = {
           "explanation": "Clerks routinely left cooking, cleaning, laundry, and child-minding blank.",
           "correct": 3,
           "q": "Which work was most frequently hidden by blank census occupation boxes?",
-          "a": "Unpaid housework and childcare"
+          "a": "Unpaid housework and childcare",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "What is an “archival silence”?",
           "options": [
-            "A blank or missing detail official records fail to capture",
+            "A blank job line hiding unpaid work",
             "A strict quiet rule inside Victorian public reading rooms",
             "A missing corner torn from an old county Ordnance Survey map",
             "A quiet terraced street recorded on Sunday morning counts"
           ],
-          "answer": "A blank or missing detail official records fail to capture",
+          "answer": "A blank job line hiding unpaid work",
           "explanation": "Silences reveal what officials ignored or considered unimportant at the time.",
           "correct": 0,
           "q": "What is an “archival silence”?",
-          "a": "A blank or missing detail official records fail to capture"
+          "a": "A blank job line hiding unpaid work",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Which law made schooling compulsory in Scotland, leading to weekly school logbooks?",
           "options": [
             "1836 Tithe Commutation Act",
-            "1872 Education Scotland Act",
+            "Scotland’s 1872 school law",
             "1905 Aliens Immigration Act",
             "1967 New Towns Planning Act"
           ],
-          "answer": "1872 Education Scotland Act",
+          "answer": "Scotland’s 1872 school law",
           "explanation": "Following the 1872 Act, headteachers recorded attendance, illness, and inspector visits weekly.",
           "correct": 1,
           "q": "Which law made schooling compulsory in Scotland, leading to weekly school logbooks?",
-          "a": "1872 Education Scotland Act"
+          "a": "Scotland’s 1872 school law",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Who were the “half-timers” in Dundee?",
           "options": [
             "Part-time clerks copying Sunday night census returns",
             "Night watchmen guarding timber canal locks near Dundee",
-            "Children splitting each day between mills and lessons",
+            "Pupils who spun jute half the day",
             "Visiting sailors unloading Bengal fibre on the Tay"
           ],
-          "answer": "Children splitting each day between mills and lessons",
+          "answer": "Pupils who spun jute half the day",
           "explanation": "Exemptions let children aged around 10–12 split weekdays between exhausting jute work and classrooms.",
           "correct": 2,
           "q": "Who were the “half-timers” in Dundee?",
-          "a": "Children splitting each day between mills and lessons"
+          "a": "Pupils who spun jute half the day",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Why might a headteacher’s logbook blame “wilful truancy” unfairly?",
@@ -1655,13 +1812,15 @@ window.UNIT_DATA = {
             "Teachers wanted inspectors to shut down parish schools fast",
             "Parents banned every reading primer from tenement homes",
             "Children skipped lessons only during sunny August weeks",
-            "Logbooks echoed board rules over families’ need for wages"
+            "Heads wrote for school boards"
           ],
-          "answer": "Logbooks echoed board rules over families’ need for wages",
+          "answer": "Heads wrote for school boards",
           "explanation": "Official tone often judged poverty through middle-class expectations of regular attendance.",
           "correct": 3,
           "q": "Why might a headteacher’s logbook blame “wilful truancy” unfairly?",
-          "a": "Logbooks echoed board rules over families’ need for wages"
+          "a": "Heads wrote for school boards",
+          "stage": 4,
+          "tier": "causal"
         },
         {
           "question": "From which region was raw jute shipped to Dundee’s mills?",
@@ -1675,7 +1834,9 @@ window.UNIT_DATA = {
           "explanation": "Dundee’s mills linked Scottish streets directly to imperial trade with Bengal in South Asia.",
           "correct": 0,
           "q": "From which region was raw jute shipped to Dundee’s mills?",
-          "a": "Bengal"
+          "a": "Bengal",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What respiratory illness did airborne jute dust cause in mill workers?",
@@ -1689,21 +1850,25 @@ window.UNIT_DATA = {
           "explanation": "Fine airborne jute dust choked workers’ lungs during twelve-hour shifts.",
           "correct": 1,
           "q": "What respiratory illness did airborne jute dust cause in mill workers?",
-          "a": "Mill fever"
+          "a": "Mill fever",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Why should teachers pre-select pre-1921 historic addresses for “Adopt a House”?",
           "options": [
             "Newer streets never appear on modern digital road maps",
             "The 1901 census stays sealed by law until the year 2050",
-            "To protect privacy and avoid sharing current home addresses",
+            "Tracking one pre-1921 door",
             "To stop pupils from cross-checking parish school logbooks"
           ],
-          "answer": "To protect privacy and avoid sharing current home addresses",
+          "answer": "Tracking one pre-1921 door",
           "explanation": "Safeguarding forbids asking pupils to research or publish their own current home address.",
           "correct": 2,
           "q": "Why should teachers pre-select pre-1921 historic addresses for “Adopt a House”?",
-          "a": "To protect privacy and avoid sharing current home addresses"
+          "a": "Tracking one pre-1921 door",
+          "stage": 2,
+          "tier": "causal"
         },
         {
           "question": "Which free online archive hosts original handwritten 1901 and 1911 census returns for all 32 counties of Ireland (including Belfast)?",
@@ -1717,49 +1882,57 @@ window.UNIT_DATA = {
           "explanation": "The NAI hosts completely free original household forms for 1901 and 1911.",
           "correct": 3,
           "q": "Which free online archive hosts original handwritten 1901 and 1911 census returns for all 32 counties of Ireland (including Belfast)?",
-          "a": "National Archives of Ireland"
+          "a": "National Archives of Ireland",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "What does Dundee’s surviving Verdant Works courtyard add beyond census statistics?",
           "options": [
-            "Physical scale, walled gates, and cobbled mill space",
+            "Cross-checking each source’s blind spot",
             "The exact weekly pay packet of every single spinner",
             "Each schoolchild’s final inspector reading grade",
             "The full family names of jute farmers in Bengal"
           ],
-          "answer": "Physical scale, walled gates, and cobbled mill space",
+          "answer": "Cross-checking each source’s blind spot",
           "explanation": "Surviving industrial sites show the tight, controlled environment of nineteenth-century factory labour.",
           "correct": 0,
           "q": "What does Dundee’s surviving Verdant Works courtyard add beyond census statistics?",
-          "a": "Physical scale, walled gates, and cobbled mill space"
+          "a": "Cross-checking each source’s blind spot",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Why did two-room Lochee tenements often house paying boarders?",
           "options": [
             "Because council laws banned single families",
-            "To help stretched families cover weekly rent",
+            "Female pay to cover rent",
             "To provide rooms for school inspectors",
             "To store spare jute looms"
           ],
-          "answer": "To help stretched families cover weekly rent",
+          "answer": "Female pay to cover rent",
           "explanation": "Lodgers and boarders added crucial cash to tight working-class budgets.",
           "correct": 1,
           "q": "Why did two-room Lochee tenements often house paying boarders?",
-          "a": "To help stretched families cover weekly rent"
+          "a": "Female pay to cover rent",
+          "stage": 1,
+          "tier": "causal"
         },
         {
-          "question": "Which educator’s Teaching History 193 study championed using a school’s own archives in Year 7?",
+          "question": "Roughly how many workers did Cox Brothers’ Camperdown Works hire in Lochee?",
           "options": [
-            "Edward Colston",
-            "W. G. Hoskins",
-            "Helen Southwood",
-            "James Cox"
+            "About 500 workers",
+            "About 1,500 workers",
+            "About 5,000 workers",
+            "About 50,000 workers"
           ],
-          "answer": "Helen Southwood",
-          "explanation": "Helen Southwood demonstrated how school archives connect pupils’ corridors to national social shifts.",
+          "answer": "About 5,000 workers",
+          "explanation": "Tall brick chimneys rose over Lochee, where Cox Brothers’ Camperdown Works hired about 5,000 workers.",
           "correct": 2,
-          "q": "Which educator’s Teaching History 193 study championed using a school’s own archives in Year 7?",
-          "a": "Helen Southwood"
+          "q": "Roughly how many workers did Cox Brothers’ Camperdown Works hire in Lochee?",
+          "a": "About 5,000 workers",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What key habit makes a local detective smarter than someone reading only one source?",
@@ -1773,7 +1946,9 @@ window.UNIT_DATA = {
           "explanation": "Triangulating census rows, logbooks, and worker accounts exposes both facts and hidden bias.",
           "correct": 3,
           "q": "What key habit makes a local detective smarter than someone reading only one source?",
-          "a": "Linking two archives and questioning every blank silence"
+          "a": "Linking two archives and questioning every blank silence",
+          "stage": 5,
+          "tier": "recall"
         }
       ],
       "prologue_audio": "/audio/lessons/ks3_local_history_detective/l2_dundee_adopt_a_house_prologue.mp3",
@@ -1891,9 +2066,9 @@ window.UNIT_DATA = {
       "hero_image": "/images/ks3_local_history_detective/lhd_l3_belfast_cavehill.jpg",
       "banner_position": "center 42%",
       "banner_caption": "Cavehill overlooking Belfast (painting by Hugh Frazer, Public Domain) — during the 1941 Blitz, thousands walked up these slopes each night to escape the bombs.",
-      "enquiry": "What were the most far-reaching consequences of the two World Wars for Belfast’s streets, shipyards, and families?",
-      "enquiry_question": "What were the most far-reaching consequences of the two World Wars for Belfast’s streets, shipyards, and families?",
-      "enquiryQuestion": "What were the most far-reaching consequences of the two World Wars for Belfast’s streets, shipyards, and families?",
+      "enquiry": "What were the lasting consequences of both World Wars for Belfast’s streets and families?",
+      "enquiry_question": "What were the lasting consequences of both World Wars for Belfast’s streets and families?",
+      "enquiryQuestion": "What were the lasting consequences of both World Wars for Belfast’s streets and families?",
       "disciplinary_focus": "consequence",
       "prologue": "War did not stay across the Channel in distant mudfields. Between 1914 and 1945, global conflict emptied whole Belfast streets of young men, set shipyard roofs ablaze in one April night, and drove families out to sleep beneath Cavehill hedges.",
       "oracy_prompt": "With a partner, compare what kind of wartime shock a 1914–1918 street memorial captures versus a 1941 Blitz bomb-site photo — then name which archive tool traces each kind of loss in [Your Town].",
@@ -1903,64 +2078,74 @@ window.UNIT_DATA = {
         "derived_from_prev": true,
         "items": [
           {
-            "stage": 1,
-            "question": "Around how many people worked at Cox Brothers’ Camperdown Works in Lochee at its peak?",
-            "answer": "About 5,000",
-            "explanation": "Camperdown Works was Britain’s largest jute factory, employing roughly 5,000 workers."
-          },
-          {
-            "stage": 1,
-            "question": "What is “record linkage”?",
-            "answer": "Connecting the same person or address across two archives",
-            "explanation": "Linking a 1901 census entry to a school logbook builds a fuller portrait of one real family."
-          },
-          {
-            "stage": 1,
+            "stage": 3,
+            "tier": "recall",
             "question": "How often did Britain conduct a full census in the Victorian era?",
             "answer": "Every ten years",
             "explanation": "Ten-year census counts provide decadal snapshots of households across Britain."
           },
           {
-            "stage": 1,
-            "question": "What was an “enumerator”?",
-            "answer": "An official who delivered, collected, and copied census pages",
-            "explanation": "Enumerators gathered Sunday-night forms and copied them neatly into parish books."
+            "stage": 3,
+            "tier": "recall",
+            "question": "What is an “archival silence”?",
+            "answer": "A blank job line hiding unpaid work",
+            "explanation": "Silences reveal what officials ignored or considered unimportant at the time."
           },
           {
-            "stage": 1,
+            "stage": 4,
+            "tier": "recall",
+            "question": "Which law made schooling compulsory in Scotland, leading to weekly school logbooks?",
+            "answer": "Scotland’s 1872 school law",
+            "explanation": "Following the 1872 Act, headteachers recorded attendance, illness, and inspector visits weekly."
+          },
+          {
+            "stage": 4,
+            "tier": "recall",
+            "question": "Who were the “half-timers” in Dundee?",
+            "answer": "Pupils who spun jute half the day",
+            "explanation": "Exemptions let children aged around 10–12 split weekdays between exhausting jute work and classrooms."
+          },
+          {
+            "stage": 5,
+            "tier": "recall",
+            "question": "What is “record linkage”?",
+            "answer": "Match a census sheet to a logbook",
+            "explanation": "Linking a 1901 census entry to a school logbook builds a fuller portrait of one real family."
+          },
+          {
+            "stage": 5,
+            "tier": "recall",
             "question": "Which work was most frequently hidden by blank census occupation boxes?",
             "answer": "Unpaid housework and childcare",
             "explanation": "Clerks routinely left cooking, cleaning, laundry, and child-minding blank."
           },
           {
             "stage": 1,
-            "question": "What is an “archival silence”?",
-            "answer": "A blank or missing detail official records fail to capture",
-            "explanation": "Silences reveal what officials ignored or considered unimportant at the time."
-          },
-          {
-            "stage": 1,
-            "question": "Which law made schooling compulsory in Scotland, leading to weekly school logbooks?",
-            "answer": "1872 Education Scotland Act",
-            "explanation": "Following the 1872 Act, headteachers recorded attendance, illness, and inspector visits weekly."
-          },
-          {
-            "stage": 1,
+            "tier": "causal",
             "question": "Why was Victorian Dundee nicknamed “Juteopolis”?",
-            "answer": "It spun vast amounts of imported jute fibre into sacks and cloth",
+            "answer": "Raw plant fibre from Bengal",
             "explanation": "Raw jute shipped from Bengal fed Dundee’s huge mills like Camperdown Works and Verdant Works."
           },
           {
             "stage": 1,
+            "tier": "recall",
             "question": "How did Dundee’s workforce overturn the “male breadwinner” stereotype?",
-            "answer": "Women and girls formed the bulk of mill wage-earners",
+            "answer": "Huge numbers of women and girls",
             "explanation": "Because mills hired mostly women as spinners and weavers, female wages often sustained whole households."
           },
           {
-            "stage": 1,
+            "stage": 2,
+            "tier": "causal",
             "question": "Why was Lochee affectionately called “Little Tipperary”?",
-            "answer": "Thousands of Irish migrant families settled near its mills",
+            "answer": "Irish migrants settled near Camperdown Works",
             "explanation": "Irish migrants from Donegal, Monaghan, Tyrone, and beyond built a vibrant community in Lochee."
+          },
+          {
+            "stage": 2,
+            "tier": "causal",
+            "question": "Why should teachers pre-select pre-1921 historic addresses for “Adopt a House”?",
+            "answer": "Tracking one pre-1921 door",
+            "explanation": "Safeguarding forbids asking pupils to research or publish their own current home address."
           }
         ]
       },
@@ -2254,35 +2439,50 @@ window.UNIT_DATA = {
           "title": "A Bustling Shipyard City",
           "para_ref": "[3.1]",
           "question": "What did the 1911 census show about Belfast’s streets before war broke out?",
-          "questionHeading": "What did the 1911 census show about Belfast’s streets before war broke out?"
+          "questionHeading": "What did the 1911 census show about Belfast’s streets before war broke out?",
+          "step": 1,
+          "heading": "What did the 1911 census show about Belfast’s streets before war broke out?",
+          "prose_hash": "dc23dfa22d"
         },
         {
           "stage": 2,
           "title": "Empty Doors and Carved Stone",
           "para_ref": "[3.2]",
           "question": "Why did Belfast communities build stone war memorials after 1918?",
-          "questionHeading": "Why did Belfast communities build stone war memorials after 1918?"
+          "questionHeading": "Why did Belfast communities build stone war memorials after 1918?",
+          "step": 2,
+          "heading": "Why did Belfast communities build stone war memorials after 1918?",
+          "prose_hash": "34806b13b7"
         },
         {
           "stage": 3,
           "title": "Easter Tuesday Strikes Home",
           "para_ref": "[3.3]",
           "question": "What immediate damage did Easter Tuesday 1941 inflict on Belfast?",
-          "questionHeading": "What immediate damage did Easter Tuesday 1941 inflict on Belfast?"
+          "questionHeading": "What immediate damage did Easter Tuesday 1941 inflict on Belfast?",
+          "step": 3,
+          "heading": "What immediate damage did Easter Tuesday 1941 inflict on Belfast?",
+          "prose_hash": "a060ded886"
         },
         {
           "stage": 4,
           "title": "Ditchers and Cross-Border Aid",
           "para_ref": "[3.4]",
           "question": "How did Belfast families and neutral Ireland respond after the April raid?",
-          "questionHeading": "How did Belfast families and neutral Ireland respond after the April raid?"
+          "questionHeading": "How did Belfast families and neutral Ireland respond after the April raid?",
+          "step": 4,
+          "heading": "How did Belfast families and neutral Ireland respond after the April raid?",
+          "prose_hash": "8b488d1fe9"
         },
         {
           "stage": 5,
           "title": "Reading Two Wars on One Street",
           "para_ref": "[3.5]",
           "question": "How did the consequences of 1914–1918 differ from 1941 in Belfast?",
-          "questionHeading": "How did the consequences of 1914–1918 differ from 1941 in Belfast?"
+          "questionHeading": "How did the consequences of 1914–1918 differ from 1941 in Belfast?",
+          "step": 5,
+          "heading": "How did the consequences of 1914–1918 differ from 1941 in Belfast?",
+          "prose_hash": "657de352d4"
         }
       ],
       "causal_domino_spine": {
@@ -2290,27 +2490,42 @@ window.UNIT_DATA = {
           {
             "stage": 1,
             "title": "A Bustling Shipyard City",
-            "link": "1911 census streets pulsed with linen and Harland & Wolff workers."
+            "link": "1911 census streets pulsed with linen and Harland & Wolff workers.",
+            "question": "What did the 1911 census show about Belfast’s streets before war broke out?",
+            "step": 1,
+            "prose_hash": "dc23dfa22d"
           },
           {
             "stage": 2,
             "title": "Empty Doors and Carved Stone",
-            "link": "1916 Somme losses abroad sparked local stone memorials and equal plaques."
+            "link": "1916 Somme losses abroad sparked local stone memorials and equal plaques.",
+            "question": "Why did Belfast communities build stone war memorials after 1918?",
+            "step": 2,
+            "prose_hash": "34806b13b7"
           },
           {
             "stage": 3,
             "title": "Easter Tuesday Strikes Home",
-            "link": "April 1941 raids killed over 700 civilians and damaged half the city."
+            "link": "April 1941 raids killed over 700 civilians and damaged half the city.",
+            "question": "What immediate damage did Easter Tuesday 1941 inflict on Belfast?",
+            "step": 3,
+            "prose_hash": "a060ded886"
           },
           {
             "stage": 4,
             "title": "Ditchers and Cross-Border Aid",
-            "link": "Families slept under Cavehill while thirteen Irish fire crews rushed north."
+            "link": "Families slept under Cavehill while thirteen Irish fire crews rushed north.",
+            "question": "How did Belfast families and neutral Ireland respond after the April raid?",
+            "step": 4,
+            "prose_hash": "8b488d1fe9"
           },
           {
             "stage": 5,
             "title": "Reading Two Wars on One Street",
-            "link": "Memorials, shipyards, and archives together reveal total war’s full toll."
+            "link": "Memorials, shipyards, and archives together reveal total war’s full toll.",
+            "question": "How did the consequences of 1914–1918 differ from 1941 in Belfast?",
+            "step": 5,
+            "prose_hash": "657de352d4"
           }
         ]
       },
@@ -2434,7 +2649,9 @@ window.UNIT_DATA = {
           "explanation": "Harland & Wolff employed thousands across Belfast and was a prime target during the 1941 Blitz.",
           "correct": 0,
           "q": "Which famous Belfast shipyard built both passenger liners and Royal Navy warships?",
-          "a": "Harland & Wolff"
+          "a": "Harland & Wolff",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Which divisions drew Belfast recruits from opposite sides of Irish politics during WW1?",
@@ -2448,21 +2665,25 @@ window.UNIT_DATA = {
           "explanation": "Both unionist and nationalist volunteers suffered heavy casualties, commemorated together in Derry’s Guildhall.",
           "correct": 1,
           "q": "Which divisions drew Belfast recruits from opposite sides of Irish politics during WW1?",
-          "a": "36th Ulster and 10th/16th Irish"
+          "a": "36th Ulster and 10th/16th Irish",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Why did towns build local stone war memorials after 1918?",
           "options": [
             "Very few British or Irish soldiers ever served abroad",
             "Local councils banned burials inside parish churchyards",
-            "Fallen soldiers lay abroad under uniform CWGC headstones",
+            "Overseas graves kept soldiers abroad",
             "Wartime newspapers refused to publish casualty lists"
           ],
-          "answer": "Fallen soldiers lay abroad under uniform CWGC headstones",
+          "answer": "Overseas graves kept soldiers abroad",
           "explanation": "Overseas burials meant grieving towns needed a local stone place to honour names together.",
           "correct": 2,
           "q": "Why did towns build local stone war memorials after 1918?",
-          "a": "Fallen soldiers lay abroad under uniform CWGC headstones"
+          "a": "Overseas graves kept soldiers abroad",
+          "stage": 2,
+          "tier": "causal"
         },
         {
           "question": "What happened on “Easter Tuesday” (15–16 April 1941) in Belfast?",
@@ -2476,7 +2697,9 @@ window.UNIT_DATA = {
           "explanation": "Easter Tuesday was the deadliest single-night Blitz raid outside London.",
           "correct": 3,
           "q": "What happened on “Easter Tuesday” (15–16 April 1941) in Belfast?",
-          "a": "About 200 bombers hit Belfast, killing over 700 civilians"
+          "a": "About 200 bombers hit Belfast, killing over 700 civilians",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Why did Belfast suffer such severe civilian casualties in April 1941?",
@@ -2490,7 +2713,9 @@ window.UNIT_DATA = {
           "explanation": "Weak defences left dense North and West Belfast terraces painfully exposed.",
           "correct": 0,
           "q": "Why did Belfast suffer such severe civilian casualties in April 1941?",
-          "a": "Too few shelters and guns; planners thought Belfast lay safe"
+          "a": "Too few shelters and guns; planners thought Belfast lay safe",
+          "stage": 3,
+          "tier": "causal"
         },
         {
           "question": "Roughly what share of Belfast’s housing stock suffered damage in the 1941 Blitz?",
@@ -2504,7 +2729,9 @@ window.UNIT_DATA = {
           "explanation": "Explosives and incendiaries damaged more than half of the city’s homes.",
           "correct": 1,
           "q": "Roughly what share of Belfast’s housing stock suffered damage in the 1941 Blitz?",
-          "a": "Over half"
+          "a": "Over half",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Who were Belfast’s “ditchers”?",
@@ -2518,7 +2745,9 @@ window.UNIT_DATA = {
           "explanation": "Known as trekkers on the mainland, ditchers slept near Cavehill and Divis to escape bombing.",
           "correct": 2,
           "q": "Who were Belfast’s “ditchers”?",
-          "a": "Locals who walked out nightly to sleep on hills and fields"
+          "a": "Locals who walked out nightly to sleep on hills and fields",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Which country sent thirteen fire crews north to fight Belfast’s April 1941 fires?",
@@ -2532,7 +2761,9 @@ window.UNIT_DATA = {
           "explanation": "Fire brigades drove from Dublin, Drogheda, and Dundalk despite Irish neutrality.",
           "correct": 3,
           "q": "Which country sent thirteen fire crews north to fight Belfast’s April 1941 fires?",
-          "a": "Neutral Ireland"
+          "a": "Neutral Ireland",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What did Éamon de Valera say to explain sending Irish fire crews north?",
@@ -2546,7 +2777,9 @@ window.UNIT_DATA = {
           "explanation": "His brief statement captured humanitarian solidarity across a tense political border.",
           "correct": 0,
           "q": "What did Éamon de Valera say to explain sending Irish fire crews north?",
-          "a": "“They are our people”"
+          "a": "“They are our people”",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "When did full ship production at Harland & Wolff recover after the May 1941 fire raid?",
@@ -2560,21 +2793,25 @@ window.UNIT_DATA = {
           "explanation": "Heavy structural damage cut shipyard output for several critical months.",
           "correct": 1,
           "q": "When did full ship production at Harland & Wolff recover after the May 1941 fire raid?",
-          "a": "Late autumn 1941"
+          "a": "Late autumn 1941",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What is “total war”?",
           "options": [
             "A short war fought exclusively by fleets out at sea",
             "A formal treaty signed weeks before fighting begins",
-            "A war hitting economies, factories, and civilian homes",
+            "Bombs struck packed homes and yards",
             "A single decisive land battle lasting just one morning"
           ],
-          "answer": "A war hitting economies, factories, and civilian homes",
+          "answer": "Bombs struck packed homes and yards",
           "explanation": "Total war pulled civilians directly into bombing raids, rationing, and industrial production.",
           "correct": 2,
           "q": "What is “total war”?",
-          "a": "A war hitting economies, factories, and civilian homes"
+          "a": "Bombs struck packed homes and yards",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Why did the WW1 bronze memorial plaque omit rank and regiment?",
@@ -2582,69 +2819,79 @@ window.UNIT_DATA = {
             "Clerks simply forgot to list military unit names",
             "Bronze shortages forced shorter plaque inscriptions",
             "Only senior officers received memorial medallions",
-            "Every fallen person’s loss carried equal honour"
+            "Stone tablets and bronze plaques"
           ],
-          "answer": "Every fallen person’s loss carried equal honour",
+          "answer": "Stone tablets and bronze plaques",
           "explanation": "Next-of-kin plaques honoured privates and officers identically.",
           "correct": 3,
           "q": "Why did the WW1 bronze memorial plaque omit rank and regiment?",
-          "a": "Every fallen person’s loss carried equal honour"
+          "a": "Stone tablets and bronze plaques",
+          "stage": 5,
+          "tier": "causal"
         },
         {
-          "question": "Which phrase circles the WW1 bronze “Dead Man’s Penny”?",
+          "question": "On what date did the Somme kill hundreds of local Belfast men in one morning?",
           "options": [
-            "“He Died for Freedom and Honour”",
-            "“Never Again Across Europe”",
-            "“Known Unto God Alone”",
-            "“Remember the Brave Fleet”"
+            "1 July 1916",
+            "15 April 1941",
+            "11 November 1918",
+            "7 June 2020"
           ],
-          "answer": "“He Died for Freedom and Honour”",
-          "explanation": "Visible clearly around Britannia and the lion on Source B.",
+          "answer": "1 July 1916",
+          "explanation": "On 1 July 1916, the first day of the Somme killed hundreds of local Belfast men in one morning.",
           "correct": 0,
-          "q": "Which phrase circles the WW1 bronze “Dead Man’s Penny”?",
-          "a": "“He Died for Freedom and Honour”"
+          "q": "On what date did the Somme kill hundreds of local Belfast men in one morning?",
+          "a": "1 July 1916",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What does a war memorial like Henham’s reveal when surnames repeat side by side?",
           "options": [
             "Stone carvers repeatedly misspelt common village names",
-            "Single families could lose more than one son or relative",
+            "Losses far past battle maps",
             "New recruits changed surnames on signing enlistment forms",
             "Only wealthy landowners appeared on parish stone tablets"
           ],
-          "answer": "Single families could lose more than one son or relative",
+          "answer": "Losses far past battle maps",
           "explanation": "Cross-checking census sheets reveals how deeply grief struck individual households.",
           "correct": 1,
           "q": "What does a war memorial like Henham’s reveal when surnames repeat side by side?",
-          "a": "Single families could lose more than one son or relative"
+          "a": "Losses far past battle maps",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Which free archive stores roughly 50,000 public wartime memories from across Britain and Northern Ireland?",
           "options": [
             "Open Domesday Online",
             "National Tithe Viewer",
-            "BBC WW2 People’s War",
+            "Northern Ireland War Memorial and CWGC",
             "FreeBMD Vital Records"
           ],
-          "answer": "BBC WW2 People’s War",
+          "answer": "Northern Ireland War Memorial and CWGC",
           "explanation": "BBC WW2 People’s War preserves first-hand civilian and service accounts searchable by town.",
           "correct": 2,
           "q": "Which free archive stores roughly 50,000 public wartime memories from across Britain and Northern Ireland?",
-          "a": "BBC WW2 People’s War"
+          "a": "Northern Ireland War Memorial and CWGC",
+          "stage": 5,
+          "tier": "recall"
         },
         {
-          "question": "What does CWGC stand for?",
+          "question": "Which famous ocean liner slid into Belfast Lough in spring 1911?",
           "options": [
-            "County War Guard Committee",
-            "City Welfare Garden Council",
-            "Civic Waterways and Gates Company",
-            "Commonwealth War Graves Commission"
+            "Lusitania",
+            "Titanic",
+            "Dreadnought",
+            "Mayflower"
           ],
-          "answer": "Commonwealth War Graves Commission",
-          "explanation": "The CWGC maintains equal headstones and records for over 1.7 million Commonwealth war dead.",
-          "correct": 3,
-          "q": "What does CWGC stand for?",
-          "a": "Commonwealth War Graves Commission"
+          "answer": "Titanic",
+          "explanation": "In spring 1911, crowds cheered as the liner Titanic slid into Belfast Lough from Harland and Wolff.",
+          "correct": 1,
+          "q": "Which famous ocean liner slid into Belfast Lough in spring 1911?",
+          "a": "Titanic",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Which hill painting introduces Enquiry 3’s banner?",
@@ -2658,21 +2905,25 @@ window.UNIT_DATA = {
           "explanation": "Hugh Frazer’s nineteenth-century painting depicts Cavehill, where 1941 ditchers sheltered.",
           "correct": 0,
           "q": "Which hill painting introduces Enquiry 3’s banner?",
-          "a": "Cavehill overlooking Belfast"
+          "a": "Cavehill overlooking Belfast",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What is the main difference between a 1914–1918 memorial and a 1941 Blitz record?",
           "options": [
             "Memorials list only women while Blitz files list only sailors",
-            "Memorials mark overseas deaths; Blitz files mark home strikes",
+            "Memorials abroad vs bombs on roofs",
             "Blitz damage files date back to Victorian parades in 1895",
             "Both records describe the exact same distant battlefields"
           ],
-          "answer": "Memorials mark overseas deaths; Blitz files mark home strikes",
+          "answer": "Memorials abroad vs bombs on roofs",
           "explanation": "Both reveal deep local grief, yet struck streets in very different ways.",
           "correct": 1,
           "q": "What is the main difference between a 1914–1918 memorial and a 1941 Blitz record?",
-          "a": "Memorials mark overseas deaths; Blitz files mark home strikes"
+          "a": "Memorials abroad vs bombs on roofs",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "How did the 1911 Irish Census help turn a carved stone name back into a story?",
@@ -2686,7 +2937,9 @@ window.UNIT_DATA = {
           "explanation": "Record linkage reconnects memorials to real teenagers and households.",
           "correct": 2,
           "q": "How did the 1911 Irish Census help turn a carved stone name back into a story?",
-          "a": "It showed a person’s pre-war age, street, family, and trade"
+          "a": "It showed a person’s pre-war age, street, family, and trade",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Which type of bomb sparked rapid fires across Belfast’s packed roofs in 1941?",
@@ -2700,7 +2953,9 @@ window.UNIT_DATA = {
           "explanation": "Thousands of lightweight incendiaries ignited roofs and shipyard sheds quickly.",
           "correct": 3,
           "q": "Which type of bomb sparked rapid fires across Belfast’s packed roofs in 1941?",
-          "a": "Incendiary bomb"
+          "a": "Incendiary bomb",
+          "stage": 3,
+          "tier": "recall"
         }
       ],
       "prologue_audio": "/audio/lessons/ks3_local_history_detective/l3_belfast_total_war_prologue.mp3",
@@ -2818,9 +3073,9 @@ window.UNIT_DATA = {
       "hero_image": "/images/ks3_local_history_detective/lhd_l4_cardiff_pierhead_docks.jpg",
       "banner_position": "center 35%",
       "banner_caption": "The Pierhead Building (former Bute Dock Company headquarters) watched Welsh coal leave for the world while Tiger Bay’s global port community thrived right behind it.",
-      "enquiry": "How differently did official council records and residents’ oral histories portray Butetown’s Tiger Bay and its 1960s demolition?",
-      "enquiry_question": "How differently did official council records and residents’ oral histories portray Butetown’s Tiger Bay and its 1960s demolition?",
-      "enquiryQuestion": "How differently did official council records and residents’ oral histories portray Butetown’s Tiger Bay and its 1960s demolition?",
+      "enquiry": "How differently did council records and oral histories portray Tiger Bay’s 1960s demolition?",
+      "enquiry_question": "How differently did council records and oral histories portray Tiger Bay’s 1960s demolition?",
+      "enquiryQuestion": "How differently did council records and oral histories portray Tiger Bay’s 1960s demolition?",
       "disciplinary_focus": "similarity_difference",
       "prologue": "In the 1960s, bulldozers flattened Loudoun Square and swept away rows of Victorian dockland homes in Cardiff. Official council files praised clean concrete progress, while cassette tapes recorded neighbours grieving a tight-knit world lost overnight.",
       "oracy_prompt": "Using Alessandro Portelli’s rule, tell your partner why a Butetown resident remembering Loudoun Square more warmly than a 1960s council report is valuable evidence rather than a “mistake” — then name one recent change in [Your Town] worth recording orally.",
@@ -2831,63 +3086,73 @@ window.UNIT_DATA = {
         "items": [
           {
             "stage": 1,
+            "tier": "recall",
             "question": "Which famous Belfast shipyard built both passenger liners and Royal Navy warships?",
             "answer": "Harland & Wolff",
             "explanation": "Harland & Wolff employed thousands across Belfast and was a prime target during the 1941 Blitz."
           },
           {
             "stage": 1,
-            "question": "Which divisions drew Belfast recruits from opposite sides of Irish politics during WW1?",
-            "answer": "36th Ulster and 10th/16th Irish",
-            "explanation": "Both unionist and nationalist volunteers suffered heavy casualties, commemorated together in Derry’s Guildhall."
-          },
-          {
-            "stage": 1,
-            "question": "What happened on “Easter Tuesday” (15–16 April 1941) in Belfast?",
-            "answer": "About 200 bombers hit Belfast, killing over 700 civilians",
-            "explanation": "Easter Tuesday was the deadliest single-night Blitz raid outside London."
-          },
-          {
-            "stage": 1,
-            "question": "Roughly what share of Belfast’s housing stock suffered damage in the 1941 Blitz?",
-            "answer": "Over half",
-            "explanation": "Explosives and incendiaries damaged more than half of the city’s homes."
-          },
-          {
-            "stage": 1,
-            "question": "Who were Belfast’s “ditchers”?",
-            "answer": "Locals who walked out nightly to sleep on hills and fields",
-            "explanation": "Known as trekkers on the mainland, ditchers slept near Cavehill and Divis to escape bombing."
-          },
-          {
-            "stage": 1,
-            "question": "Which country sent thirteen fire crews north to fight Belfast’s April 1941 fires?",
-            "answer": "Neutral Ireland",
-            "explanation": "Fire brigades drove from Dublin, Drogheda, and Dundalk despite Irish neutrality."
-          },
-          {
-            "stage": 1,
+            "tier": "recall",
             "question": "What did Éamon de Valera say to explain sending Irish fire crews north?",
             "answer": "“They are our people”",
             "explanation": "His brief statement captured humanitarian solidarity across a tense political border."
           },
           {
-            "stage": 1,
-            "question": "What is “total war”?",
-            "answer": "A war hitting economies, factories, and civilian homes",
-            "explanation": "Total war pulled civilians directly into bombing raids, rationing, and industrial production."
+            "stage": 2,
+            "tier": "recall",
+            "question": "Which divisions drew Belfast recruits from opposite sides of Irish politics during WW1?",
+            "answer": "36th Ulster and 10th/16th Irish",
+            "explanation": "Both unionist and nationalist volunteers suffered heavy casualties, commemorated together in Derry’s Guildhall."
           },
           {
-            "stage": 1,
+            "stage": 3,
+            "tier": "recall",
+            "question": "What happened on “Easter Tuesday” (15–16 April 1941) in Belfast?",
+            "answer": "About 200 bombers hit Belfast, killing over 700 civilians",
+            "explanation": "Easter Tuesday was the deadliest single-night Blitz raid outside London."
+          },
+          {
+            "stage": 4,
+            "tier": "recall",
+            "question": "Who were Belfast’s “ditchers”?",
+            "answer": "Locals who walked out nightly to sleep on hills and fields",
+            "explanation": "Known as trekkers on the mainland, ditchers slept near Cavehill and Divis to escape bombing."
+          },
+          {
+            "stage": 4,
+            "tier": "recall",
+            "question": "Which country sent thirteen fire crews north to fight Belfast’s April 1941 fires?",
+            "answer": "Neutral Ireland",
+            "explanation": "Fire brigades drove from Dublin, Drogheda, and Dundalk despite Irish neutrality."
+          },
+          {
+            "stage": 5,
+            "tier": "recall",
+            "question": "What does a war memorial like Henham’s reveal when surnames repeat side by side?",
+            "answer": "Losses far past battle maps",
+            "explanation": "Cross-checking census sheets reveals how deeply grief struck individual households."
+          },
+          {
+            "stage": 2,
+            "tier": "causal",
             "question": "Why did towns build local stone war memorials after 1918?",
-            "answer": "Fallen soldiers lay abroad under uniform CWGC headstones",
+            "answer": "Overseas graves kept soldiers abroad",
             "explanation": "Overseas burials meant grieving towns needed a local stone place to honour names together."
           },
           {
-            "stage": 1,
+            "stage": 3,
+            "tier": "causal",
             "question": "Why did Belfast suffer such severe civilian casualties in April 1941?",
             "answer": "Too few shelters and guns; planners thought Belfast lay safe",
             "explanation": "Weak defences left dense North and West Belfast terraces painfully exposed."
+          },
+          {
+            "stage": 5,
+            "tier": "causal",
+            "question": "Why did the WW1 bronze memorial plaque omit rank and regiment?",
+            "answer": "Stone tablets and bronze plaques",
+            "explanation": "Next-of-kin plaques honoured privates and officers identically."
           }
         ]
       },
@@ -3187,35 +3452,50 @@ window.UNIT_DATA = {
           "title": "Cardiff Docks and Fifty-Seven Nations",
           "para_ref": "[4.1]",
           "question": "How did coal docks turn Cardiff’s Butetown into a global neighbourhood?",
-          "questionHeading": "How did coal docks turn Cardiff’s Butetown into a global neighbourhood?"
+          "questionHeading": "How did coal docks turn Cardiff’s Butetown into a global neighbourhood?",
+          "step": 1,
+          "heading": "How did coal docks turn Cardiff’s Butetown into a global neighbourhood?",
+          "prose_hash": "d24f2344e3"
         },
         {
           "stage": 2,
           "title": "Official Minutes and Slum Clearance",
           "para_ref": "[4.2]",
           "question": "Why did 1960s council minutes push to clear Loudoun Square?",
-          "questionHeading": "Why did 1960s council minutes push to clear Loudoun Square?"
+          "questionHeading": "Why did 1960s council minutes push to clear Loudoun Square?",
+          "step": 2,
+          "heading": "Why did 1960s council minutes push to clear Loudoun Square?",
+          "prose_hash": "39af894940"
         },
         {
           "stage": 3,
           "title": "Bulldozing Loudoun Square",
           "para_ref": "[4.3]",
           "question": "What did Butetown gain and lose when old terraces were demolished?",
-          "questionHeading": "What did Butetown gain and lose when old terraces were demolished?"
+          "questionHeading": "What did Butetown gain and lose when old terraces were demolished?",
+          "step": 3,
+          "heading": "What did Butetown gain and lose when old terraces were demolished?",
+          "prose_hash": "87ab9d015f"
         },
         {
           "stage": 4,
           "title": "Saving Voices Before They Vanished",
           "para_ref": "[4.4]",
           "question": "Why did Glenn Jordan and Portelli champion recorded community voices?",
-          "questionHeading": "Why did Glenn Jordan and Portelli champion recorded community voices?"
+          "questionHeading": "Why did Glenn Jordan and Portelli champion recorded community voices?",
+          "step": 4,
+          "heading": "Why did Glenn Jordan and Portelli champion recorded community voices?",
+          "prose_hash": "b99d6ab649"
         },
         {
           "stage": 5,
           "title": "Memory Beside Official Records",
           "para_ref": "[4.5]",
           "question": "How do Loudoun Square’s demolition and BHAC tapes expose different truths?",
-          "questionHeading": "How do Loudoun Square’s demolition and BHAC tapes expose different truths?"
+          "questionHeading": "How do Loudoun Square’s demolition and BHAC tapes expose different truths?",
+          "step": 5,
+          "heading": "How do Loudoun Square’s demolition and BHAC tapes expose different truths?",
+          "prose_hash": "896b2c4fe2"
         }
       ],
       "causal_domino_spine": {
@@ -3223,27 +3503,42 @@ window.UNIT_DATA = {
           {
             "stage": 1,
             "title": "Cardiff Docks and Fifty-Seven Nations",
-            "link": "Coal ships built a diverse community around Loudoun Square."
+            "link": "Coal ships built a diverse community around Loudoun Square.",
+            "question": "How did coal docks turn Cardiff’s Butetown into a global neighbourhood?",
+            "step": 1,
+            "prose_hash": "d24f2344e3"
           },
           {
             "stage": 2,
             "title": "Official Minutes and Slum Clearance",
-            "link": "1960s planners logged dampness and outside toilets as urgent defects."
+            "link": "1960s planners logged dampness and outside toilets as urgent defects.",
+            "question": "Why did 1960s council minutes push to clear Loudoun Square?",
+            "step": 2,
+            "prose_hash": "39af894940"
           },
           {
             "stage": 3,
             "title": "Bulldozing Loudoun Square",
-            "link": "Demolition added indoor plumbing yet scattered longtime neighbours."
+            "link": "Demolition added indoor plumbing yet scattered longtime neighbours.",
+            "question": "What did Butetown gain and lose when old terraces were demolished?",
+            "step": 3,
+            "prose_hash": "87ab9d015f"
           },
           {
             "stage": 4,
             "title": "Saving Voices Before They Vanished",
-            "link": "1988 oral history tapes captured dockside life ignored by officials."
+            "link": "1988 oral history tapes captured dockside life ignored by officials.",
+            "question": "Why did Glenn Jordan and Portelli champion recorded community voices?",
+            "step": 4,
+            "prose_hash": "b99d6ab649"
           },
           {
             "stage": 5,
             "title": "Memory Beside Official Records",
-            "link": "Cross-checking minutes and tapes balances facts with lived experience."
+            "link": "Cross-checking minutes and tapes balances facts with lived experience.",
+            "question": "How do Loudoun Square’s demolition and BHAC tapes expose different truths?",
+            "step": 5,
+            "prose_hash": "896b2c4fe2"
           }
         ]
       },
@@ -3386,7 +3681,9 @@ window.UNIT_DATA = {
           "explanation": "Coal exports drove shipping traffic and attracted sailors from over fifty nations.",
           "correct": 0,
           "q": "What major export made Cardiff’s Bute Docks one of the busiest ports in the world?",
-          "a": "Welsh steam coal"
+          "a": "Welsh steam coal",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Roughly how many nationalities made up Butetown’s port community by the mid-twentieth century?",
@@ -3400,7 +3697,9 @@ window.UNIT_DATA = {
           "explanation": "Somali, Yemeni, Caribbean, African, European, and Welsh families shared streets around Loudoun Square.",
           "correct": 1,
           "q": "Roughly how many nationalities made up Butetown’s port community by the mid-twentieth century?",
-          "a": "More than fifty"
+          "a": "More than fifty",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Which square formed the heart of old Butetown demolished in the 1960s?",
@@ -3414,7 +3713,9 @@ window.UNIT_DATA = {
           "explanation": "Victorian terraces and shops around Loudoun Square were replaced by concrete estates and towers.",
           "correct": 2,
           "q": "Which square formed the heart of old Butetown demolished in the 1960s?",
-          "a": "Loudoun Square"
+          "a": "Loudoun Square",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "What genuine housing improvements did 1960s slum clearance bring?",
@@ -3422,13 +3723,15 @@ window.UNIT_DATA = {
             "Larger private gardens and brick horse stables",
             "Free return railway tickets into central London",
             "Deep private coal cellars beneath every flat",
-            "Indoor bathrooms, modern drains, and dry roofs"
+            "Indoor baths, warm rooms, concrete flats"
           ],
-          "answer": "Indoor bathrooms, modern drains, and dry roofs",
+          "answer": "Indoor baths, warm rooms, concrete flats",
           "explanation": "Council flats fixed real Victorian problems like dampness and outside toilets.",
           "correct": 3,
           "q": "What genuine housing improvements did 1960s slum clearance bring?",
-          "a": "Indoor bathrooms, modern drains, and dry roofs"
+          "a": "Indoor baths, warm rooms, concrete flats",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What major social loss did residents report after 1960s demolition?",
@@ -3442,7 +3745,9 @@ window.UNIT_DATA = {
           "explanation": "Demolishing tight terraces broke informal childcare and daily doorstep solidarity.",
           "correct": 0,
           "q": "What major social loss did residents report after 1960s demolition?",
-          "a": "Longtime neighbours and shared street ties were scattered"
+          "a": "Longtime neighbours and shared street ties were scattered",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Who teamed up with local Butetown residents in 1988 to save community memories?",
@@ -3456,7 +3761,9 @@ window.UNIT_DATA = {
           "explanation": "Glenn Jordan started weekly oral history classes that grew into the Butetown History and Arts Centre.",
           "correct": 1,
           "q": "Who teamed up with local Butetown residents in 1988 to save community memories?",
-          "a": "Dr Glenn Jordan"
+          "a": "Dr Glenn Jordan",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Which key oral history rule did Alessandro Portelli explain in 1991?",
@@ -3470,7 +3777,9 @@ window.UNIT_DATA = {
           "explanation": "Subjectivity is a strength once cross-checked against written archives.",
           "correct": 2,
           "q": "Which key oral history rule did Alessandro Portelli explain in 1991?",
-          "a": "Memory shows hopes and feelings even when dates blur"
+          "a": "Memory shows hopes and feelings even when dates blur",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What is “informed consent” in oral history?",
@@ -3478,55 +3787,63 @@ window.UNIT_DATA = {
             "Asking a teacher to sign your completed history workbook",
             "Double-checking old street dates on a Victorian OS map",
             "Copying short witness quotes straight off public websites",
-            "Getting clear permission and explaining how tapes are used"
+            "Oral history classes saving elder tales"
           ],
-          "answer": "Getting clear permission and explaining how tapes are used",
+          "answer": "Oral history classes saving elder tales",
           "explanation": "Oral History Society ethics always put interviewee permission first.",
           "correct": 3,
           "q": "What is “informed consent” in oral history?",
-          "a": "Getting clear permission and explaining how tapes are used"
+          "a": "Oral history classes saving elder tales",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Why is “cross-checking” essential after an oral history interview?",
           "options": [
-            "To test dates and facts beside maps, press, and minutes",
+            "Council files, maps, and press reports",
             "To prove an elderly witness lied about their childhood",
             "To shorten every interview transcript down to ten words",
             "To remove local Welsh accents from published quotation"
           ],
-          "answer": "To test dates and facts beside maps, press, and minutes",
+          "answer": "Council files, maps, and press reports",
           "explanation": "Comparing memory against official documents exposes both facts and emotional meaning.",
           "correct": 0,
           "q": "Why is “cross-checking” essential after an oral history interview?",
-          "a": "To test dates and facts beside maps, press, and minutes"
+          "a": "Council files, maps, and press reports",
+          "stage": 5,
+          "tier": "causal"
         },
         {
           "question": "What does “subjectivity” mean in historical sources?",
           "options": [
             "Checking every historic place spelling twice in books",
-            "Personal feelings and viewpoint shaping a witness story",
+            "Feelings that minutes omit",
             "A Victorian town plan printed strictly in black and white",
             "An official housing statute passed cleanly by Parliament"
           ],
-          "answer": "Personal feelings and viewpoint shaping a witness story",
+          "answer": "Feelings that minutes omit",
           "explanation": "Every spoken testimony reflects how that person experienced and remembered events.",
           "correct": 1,
           "q": "What does “subjectivity” mean in historical sources?",
-          "a": "Personal feelings and viewpoint shaping a witness story"
+          "a": "Feelings that minutes omit",
+          "stage": 4,
+          "tier": "recall"
         },
         {
-          "question": "What portable tool helped bring oral history interviews into ordinary homes?",
+          "question": "What social loss did scattered Butetown neighbours feel after Loudoun Square was cleared?",
           "options": [
-            "A heavy cast-iron surveyor’s theodolite tripod",
-            "A circular bronze First World War family plaque",
-            "A Uher 4000 portable reel-to-reel tape recorder",
-            "A carved sandstone roadside Ordnance benchmark"
+            "Lost shared steps and close layout",
+            "Lost deep coal seams beneath docks",
+            "Lost outdoor timber railway sheds",
+            "Lost bronze royal statues in parks"
           ],
-          "answer": "A Uher 4000 portable reel-to-reel tape recorder",
-          "explanation": "Battery-powered recorders captured spoken memories right at kitchen tables.",
-          "correct": 2,
-          "q": "What portable tool helped bring oral history interviews into ordinary homes?",
-          "a": "A Uher 4000 portable reel-to-reel tape recorder"
+          "answer": "Lost shared steps and close layout",
+          "explanation": "Moved to flats or outer estates, old neighbours lost the shared steps and close layout that bound mixed homes together.",
+          "correct": 0,
+          "q": "What social loss did scattered Butetown neighbours feel after Loudoun Square was cleared?",
+          "a": "Lost shared steps and close layout",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "How did outside newspapers often stereotype Tiger Bay before the 1960s?",
@@ -3534,97 +3851,111 @@ window.UNIT_DATA = {
             "As a sleepy agricultural hamlet beside quiet hills",
             "As Scotland’s booming nineteenth-century linen hub",
             "As a fortified Roman camp guarding coastal routes",
-            "As rough or dangerous, unlike residents’ memories"
+            "Outside papers painted it as rough"
           ],
-          "answer": "As rough or dangerous, unlike residents’ memories",
+          "answer": "Outside papers painted it as rough",
           "explanation": "Sensational press coverage clashed sharply with residents’ memories of mutual support.",
           "correct": 3,
           "q": "How did outside newspapers often stereotype Tiger Bay before the 1960s?",
-          "a": "As rough or dangerous, unlike residents’ memories"
+          "a": "Outside papers painted it as rough",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Where do Cardiff’s official council view and residents’ memories of Tiger Bay actually agree?",
           "options": [
-            "Old Victorian terraces stood beside docks before clearance",
+            "Old brick homes beside Bute Docks",
             "Loudoun Square brick houses needed zero plumbing repairs",
             "Concrete tower flats felt warmer than family doorsteps",
             "Outside newspaper reports told the entire honest story"
           ],
-          "answer": "Old Victorian terraces stood beside docks before clearance",
+          "answer": "Old brick homes beside Bute Docks",
           "explanation": "Both confirm the underlying place and event while interpreting its value differently.",
           "correct": 0,
           "q": "Where do Cardiff’s official council view and residents’ memories of Tiger Bay actually agree?",
-          "a": "Old Victorian terraces stood beside docks before clearance"
+          "a": "Old brick homes beside Bute Docks",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Why should an oral history interview start with open questions (“What was it like when...”)?",
           "options": [
             "So the speaker answers quickly with yes or no only",
-            "So the speaker shares rich stories without steering",
+            "What people wanted to do",
             "To keep every cassette clip under ten short seconds",
             "To match printed nineteenth-century census columns"
           ],
-          "answer": "So the speaker shares rich stories without steering",
+          "answer": "What people wanted to do",
           "explanation": "Leading questions distort testimony; open prompts invite honest detail.",
           "correct": 1,
           "q": "Why should an oral history interview start with open questions (“What was it like when...”)?",
-          "a": "So the speaker shares rich stories without steering"
+          "a": "What people wanted to do",
+          "stage": 2,
+          "tier": "causal"
         },
         {
           "question": "What did weekly community classes in Butetown collect alongside taped interviews?",
           "options": [
             "Ancient Roman coins from docks",
             "Medieval stone abbey carvings",
-            "Family photos and home papers",
+            "Photos and taped dock tales",
             "Printed national tax ledgers"
           ],
-          "answer": "Family photos and home papers",
+          "answer": "Photos and taped dock tales",
           "explanation": "Trusted local spaces saved thousands of family images ignored by official archives.",
           "correct": 2,
           "q": "What did weekly community classes in Butetown collect alongside taped interviews?",
-          "a": "Family photos and home papers"
+          "a": "Photos and taped dock tales",
+          "stage": 4,
+          "tier": "recall"
         },
         {
-          "question": "Which online archive preserves digitized Welsh local photos and memories including Tiger Bay?",
+          "question": "What did Butetown oral history tapes reveal that council minutes left out?",
           "options": [
-            "Open Domesday",
-            "PRONI Historical Maps",
-            "Key to English Place-Names",
-            "People’s Collection Wales"
+            "Warmth, pride, and grief",
+            "Exact damp wall measurements",
+            "Brick pipe replacement costs",
+            "Coal tonnage shipped abroad"
           ],
-          "answer": "People’s Collection Wales",
-          "explanation": "People’s Collection Wales hosts community photos, maps, and oral history extracts free online.",
-          "correct": 3,
-          "q": "Which online archive preserves digitized Welsh local photos and memories including Tiger Bay?",
-          "a": "People’s Collection Wales"
+          "answer": "Warmth, pride, and grief",
+          "explanation": "Council reports proved damp walls, while Butetown tapes recalled warmth, pride, and grief.",
+          "correct": 0,
+          "q": "What did Butetown oral history tapes reveal that council minutes left out?",
+          "a": "Warmth, pride, and grief",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "If a former resident recalls a factory closing a year too early, how should a KS3 detective respond?",
           "options": [
-            "Check the date in records and ask why memory felt vivid",
+            "Memory can blur a date",
             "Delete the entire oral history recording immediately",
             "Rewrite the official newspaper date to fit the tape",
             "Ignore all surviving written archives and maps totally"
           ],
-          "answer": "Check the date in records and ask why memory felt vivid",
+          "answer": "Memory can blur a date",
           "explanation": "Following Portelli, verify chronology while analysing emotional significance.",
           "correct": 0,
           "q": "If a former resident recalls a factory closing a year too early, how should a KS3 detective respond?",
-          "a": "Check the date in records and ask why memory felt vivid"
+          "a": "Memory can blur a date",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Which words best describe phrases like “comprehensive redevelopment” and “sanitation”?",
           "options": [
             "Warm, emotional, and poetic",
-            "Calm, technical, and official",
+            "Neat maps and tidy minutes",
             "Playful, casual, and informal",
             "Bitter, angry, and threatening"
           ],
-          "answer": "Calm, technical, and official",
+          "answer": "Neat maps and tidy minutes",
           "explanation": "Official planning language hides human disruption behind tidy administrative terms.",
           "correct": 1,
           "q": "Which words best describe phrases like “comprehensive redevelopment” and “sanitation”?",
-          "a": "Calm, technical, and official"
+          "a": "Neat maps and tidy minutes",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Which historic red-brick landmark still stands at Cardiff Bay beside the old docks?",
@@ -3638,7 +3969,9 @@ window.UNIT_DATA = {
           "explanation": "The Pierhead Building was the Bute Dock Company headquarters.",
           "correct": 2,
           "q": "Which historic red-brick landmark still stands at Cardiff Bay beside the old docks?",
-          "a": "Pierhead Building"
+          "a": "Pierhead Building",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Why does Enquiry 4 compare council minutes and oral histories side by side?",
@@ -3646,13 +3979,15 @@ window.UNIT_DATA = {
             "To prove one archive source is always completely false",
             "To avoid using any Victorian maps or housing dates",
             "To copy formal essay templates written for GCSE papers",
-            "To compare official and resident views of one change"
+            "Officials and locals met it differently"
           ],
-          "answer": "To compare official and resident views of one change",
+          "answer": "Officials and locals met it differently",
           "explanation": "Dual perspectives turn local redevelopment into rigorous disciplinary history.",
           "correct": 3,
           "q": "Why does Enquiry 4 compare council minutes and oral histories side by side?",
-          "a": "To compare official and resident views of one change"
+          "a": "Officials and locals met it differently",
+          "stage": 5,
+          "tier": "causal"
         }
       ],
       "prologue_audio": "/audio/lessons/ks3_local_history_detective/l4_cardiff_butetown_oral_history_prologue.mp3",
@@ -3762,7 +4097,7 @@ window.UNIT_DATA = {
     },
     {
       "id": "l5_bristol_edinburgh_public_memory",
-      "title": "Enquiry 5: Who Owns the Plinth? Statues, Street Names & Contested Public Memory",
+      "title": "Enquiry 5: Contested Plinths — Statues, Street Names & Public Memory",
       "card_image": "/images/ks3_local_history_detective/lhd_l5_colston_plinth_empty.jpg",
       "card_position": "center 42%",
       "banner": "/images/ks3_local_history_detective/lhd_l5_colston_plinth_empty.jpg",
@@ -3783,62 +4118,72 @@ window.UNIT_DATA = {
         "items": [
           {
             "stage": 1,
+            "tier": "recall",
             "question": "What major export made Cardiff’s Bute Docks one of the busiest ports in the world?",
             "answer": "Welsh steam coal",
             "explanation": "Coal exports drove shipping traffic and attracted sailors from over fifty nations."
           },
           {
             "stage": 1,
+            "tier": "recall",
             "question": "Roughly how many nationalities made up Butetown’s port community by the mid-twentieth century?",
             "answer": "More than fifty",
             "explanation": "Somali, Yemeni, Caribbean, African, European, and Welsh families shared streets around Loudoun Square."
           },
           {
-            "stage": 1,
+            "stage": 2,
+            "tier": "recall",
+            "question": "What genuine housing improvements did 1960s slum clearance bring?",
+            "answer": "Indoor baths, warm rooms, concrete flats",
+            "explanation": "Council flats fixed real Victorian problems like dampness and outside toilets."
+          },
+          {
+            "stage": 3,
+            "tier": "recall",
             "question": "Which square formed the heart of old Butetown demolished in the 1960s?",
             "answer": "Loudoun Square",
             "explanation": "Victorian terraces and shops around Loudoun Square were replaced by concrete estates and towers."
           },
           {
-            "stage": 1,
-            "question": "What genuine housing improvements did 1960s slum clearance bring?",
-            "answer": "Indoor bathrooms, modern drains, and dry roofs",
-            "explanation": "Council flats fixed real Victorian problems like dampness and outside toilets."
-          },
-          {
-            "stage": 1,
+            "stage": 3,
+            "tier": "recall",
             "question": "What major social loss did residents report after 1960s demolition?",
             "answer": "Longtime neighbours and shared street ties were scattered",
             "explanation": "Demolishing tight terraces broke informal childcare and daily doorstep solidarity."
           },
           {
-            "stage": 1,
+            "stage": 4,
+            "tier": "recall",
             "question": "Who teamed up with local Butetown residents in 1988 to save community memories?",
             "answer": "Dr Glenn Jordan",
             "explanation": "Glenn Jordan started weekly oral history classes that grew into the Butetown History and Arts Centre."
           },
           {
-            "stage": 1,
+            "stage": 4,
+            "tier": "recall",
             "question": "Which key oral history rule did Alessandro Portelli explain in 1991?",
             "answer": "Memory shows hopes and feelings even when dates blur",
             "explanation": "Subjectivity is a strength once cross-checked against written archives."
           },
           {
-            "stage": 1,
-            "question": "What is “informed consent” in oral history?",
-            "answer": "Getting clear permission and explaining how tapes are used",
-            "explanation": "Oral History Society ethics always put interviewee permission first."
+            "stage": 5,
+            "tier": "recall",
+            "question": "What did Butetown oral history tapes reveal that council minutes left out?",
+            "answer": "Warmth, pride, and grief",
+            "explanation": "Council reports proved damp walls, while Butetown tapes recalled warmth, pride, and grief."
           },
           {
-            "stage": 1,
-            "question": "What does “subjectivity” mean in historical sources?",
-            "answer": "Personal feelings and viewpoint shaping a witness story",
-            "explanation": "Every spoken testimony reflects how that person experienced and remembered events."
+            "stage": 2,
+            "tier": "causal",
+            "question": "Why should an oral history interview start with open questions (“What was it like when...”)?",
+            "answer": "What people wanted to do",
+            "explanation": "Leading questions distort testimony; open prompts invite honest detail."
           },
           {
-            "stage": 1,
+            "stage": 5,
+            "tier": "causal",
             "question": "Why is “cross-checking” essential after an oral history interview?",
-            "answer": "To test dates and facts beside maps, press, and minutes",
+            "answer": "Council files, maps, and press reports",
             "explanation": "Comparing memory against official documents exposes both facts and emotional meaning."
           }
         ]
@@ -4137,35 +4482,50 @@ window.UNIT_DATA = {
           "title": "Bronze Honour and Hidden Cargo",
           "para_ref": "[5.1]",
           "question": "What did Edward Colston’s 1895 plinth praise — and what did it hide?",
-          "questionHeading": "What did Edward Colston’s 1895 plinth praise — and what did it hide?"
+          "questionHeading": "What did Edward Colston’s 1895 plinth praise — and what did it hide?",
+          "step": 1,
+          "heading": "What did Edward Colston’s 1895 plinth praise — and what did it hide?",
+          "prose_hash": "6e01dff87e"
         },
         {
           "stage": 2,
           "title": "Stalled Plaques and June 7",
           "para_ref": "[5.2]",
           "question": "Why did Bristol’s statue debate boil over into direct action in 2020?",
-          "questionHeading": "Why did Bristol’s statue debate boil over into direct action in 2020?"
+          "questionHeading": "Why did Bristol’s statue debate boil over into direct action in 2020?",
+          "step": 2,
+          "heading": "Why did Bristol’s statue debate boil over into direct action in 2020?",
+          "prose_hash": "a6aba3cfbb"
         },
         {
           "stage": 3,
           "title": "Bristol’s Museum Relocation Choice",
           "para_ref": "[5.3]",
           "question": "Why did four in five Bristol respondents back displaying Colston in M Shed?",
-          "questionHeading": "Why did four in five Bristol respondents back displaying Colston in M Shed?"
+          "questionHeading": "Why did four in five Bristol respondents back displaying Colston in M Shed?",
+          "step": 3,
+          "heading": "Why did four in five Bristol respondents back displaying Colston in M Shed?",
+          "prose_hash": "93a4d9a5b4"
         },
         {
           "stage": 4,
           "title": "Edinburgh’s Retain-and-Explain Row",
           "para_ref": "[5.4]",
           "question": "Why did Edinburgh’s Melville Monument plaque spark fierce scholarly debate?",
-          "questionHeading": "Why did Edinburgh’s Melville Monument plaque spark fierce scholarly debate?"
+          "questionHeading": "Why did Edinburgh’s Melville Monument plaque spark fierce scholarly debate?",
+          "step": 4,
+          "heading": "Why did Edinburgh’s Melville Monument plaque spark fierce scholarly debate?",
+          "prose_hash": "76549762e1"
         },
         {
           "stage": 5,
           "title": "History Versus Public Memory",
           "para_ref": "[5.5]",
           "question": "How do M Shed and St Andrew Square separate history from public memory?",
-          "questionHeading": "How do M Shed and St Andrew Square separate history from public memory?"
+          "questionHeading": "How do M Shed and St Andrew Square separate history from public memory?",
+          "step": 5,
+          "heading": "How do M Shed and St Andrew Square separate history from public memory?",
+          "prose_hash": "8cbba6347c"
         }
       ],
       "causal_domino_spine": {
@@ -4173,27 +4533,42 @@ window.UNIT_DATA = {
           {
             "stage": 1,
             "title": "Bronze Honour and Hidden Cargo",
-            "link": "1895 plinth celebrated philanthropy while hiding Royal African Company links."
+            "link": "1895 plinth celebrated philanthropy while hiding Royal African Company links.",
+            "question": "What did Edward Colston’s 1895 plinth praise — and what did it hide?",
+            "step": 1,
+            "prose_hash": "6e01dff87e"
           },
           {
             "stage": 2,
             "title": "Stalled Plaques and June 7",
-            "link": "Years of stalled plaque talks boiled over on 7 June 2020."
+            "link": "Years of stalled plaque talks boiled over on 7 June 2020.",
+            "question": "Why did Bristol’s statue debate boil over into direct action in 2020?",
+            "step": 2,
+            "prose_hash": "a6aba3cfbb"
           },
           {
             "stage": 3,
             "title": "Bristol’s Museum Relocation Choice",
-            "link": "80% of Bristol respondents backed honest context inside M Shed museum."
+            "link": "80% of Bristol respondents backed honest context inside M Shed museum.",
+            "question": "Why did four in five Bristol respondents back displaying Colston in M Shed?",
+            "step": 3,
+            "prose_hash": "93a4d9a5b4"
           },
           {
             "stage": 4,
             "title": "Edinburgh’s Retain-and-Explain Row",
-            "link": "Keep-and-explain plaques faced heated debate over Henry Dundas’s motives."
+            "link": "Keep-and-explain plaques faced heated debate over Henry Dundas’s motives.",
+            "question": "Why did Edinburgh’s Melville Monument plaque spark fierce scholarly debate?",
+            "step": 4,
+            "prose_hash": "76549762e1"
           },
           {
             "stage": 5,
             "title": "History Versus Public Memory",
-            "link": "Careful evidence must guide whether sites keep, explain, move, or add plaques."
+            "link": "Careful evidence must guide whether sites keep, explain, move, or add plaques.",
+            "question": "How do M Shed and St Andrew Square separate history from public memory?",
+            "step": 5,
+            "prose_hash": "8cbba6347c"
           }
         ]
       },
@@ -4332,21 +4707,25 @@ window.UNIT_DATA = {
           "explanation": "Victorian citizens erected the statue in 1895, 174 years after Colston’s death.",
           "correct": 0,
           "q": "When was the bronze statue of Edward Colston erected in central Bristol?",
-          "a": "1895"
+          "a": "1895",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What did Colston’s 1895 plaque omit?",
           "options": [
             "His childhood home and family parish inside Bristol",
-            "His role trafficking enslaved people via the Company",
+            "Shipped enslaved African men, women, and children",
             "The exact workshop address of the bronze sculptor",
             "The exact summer month and year of his death in 1721"
           ],
-          "answer": "His role trafficking enslaved people via the Company",
+          "answer": "Shipped enslaved African men, women, and children",
           "explanation": "The plinth praised his charity while staying silent on the source of his wealth.",
           "correct": 1,
           "q": "What did Colston’s 1895 plaque omit?",
-          "a": "His role trafficking enslaved people via the Company"
+          "a": "Shipped enslaved African men, women, and children",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "What happened on 7 June 2020 in Bristol?",
@@ -4360,7 +4739,9 @@ window.UNIT_DATA = {
           "explanation": "Years of stalled plaque debates boiled over during Black Lives Matter protests.",
           "correct": 2,
           "q": "What happened on 7 June 2020 in Bristol?",
-          "a": "Protesters toppled Colston’s statue into the harbour"
+          "a": "Protesters toppled Colston’s statue into the harbour",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "Roughly how many responses did the We Are Bristol History Commission survey gather?",
@@ -4374,7 +4755,9 @@ window.UNIT_DATA = {
           "explanation": "The 2021–2022 city consultation attracted close to 14,000 responses.",
           "correct": 3,
           "q": "Roughly how many responses did the We Are Bristol History Commission survey gather?",
-          "a": "Nearly 14,000"
+          "a": "Nearly 14,000",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "What percentage of Bristol respondents backed displaying Colston’s statue in a museum?",
@@ -4388,35 +4771,41 @@ window.UNIT_DATA = {
           "explanation": "Four in five Bristol respondents backed preserving the statue inside M Shed with full context.",
           "correct": 0,
           "q": "What percentage of Bristol respondents backed displaying Colston’s statue in a museum?",
-          "a": "80 percent"
+          "a": "80 percent",
+          "stage": 3,
+          "tier": "recall"
         },
         {
           "question": "Why did M Shed curators leave protest paint on the statue?",
           "options": [
             "Cleaning solvents cost far too much for the museum budget",
-            "To keep June 2020 visible as a layer alongside 1895 bronze",
+            "Did not scrub off the paint",
             "Staff planned to bolt the figure back outdoors next week",
             "Local school visitors asked curators to add brighter paint"
           ],
-          "answer": "To keep June 2020 visible as a layer alongside 1895 bronze",
+          "answer": "Did not scrub off the paint",
           "explanation": "Keeping the paint documented the protest moment as historical evidence.",
           "correct": 1,
           "q": "Why did M Shed curators leave protest paint on the statue?",
-          "a": "To keep June 2020 visible as a layer alongside 1895 bronze"
+          "a": "Did not scrub off the paint",
+          "stage": 3,
+          "tier": "causal"
         },
         {
-          "question": "Who does Edinburgh’s 1827 Melville Monument commemorate?",
+          "question": "In what year did Bristol raise the bronze statue of Edward Colston?",
           "options": [
-            "Edward Colston, Bristol merchant",
-            "Sir Fabian Ware, graves founder",
-            "Henry Dundas, Viscount Melville",
-            "Octavia Hill, housing reformer"
+            "1721",
+            "1827",
+            "1895",
+            "2020"
           ],
-          "answer": "Henry Dundas, Viscount Melville",
-          "explanation": "The 150-foot column rises in St Andrew Square, Edinburgh.",
+          "answer": "1895",
+          "explanation": "In 1895, Bristol raised a bronze statue to Edward Colston praising him as virtuous and wise.",
           "correct": 2,
-          "q": "Who does Edinburgh’s 1827 Melville Monument commemorate?",
-          "a": "Henry Dundas, Viscount Melville"
+          "q": "In what year did Bristol raise the bronze statue of Edward Colston?",
+          "a": "1895",
+          "stage": 1,
+          "tier": "recall"
         },
         {
           "question": "Who chaired Edinburgh’s review group recommending a context plaque for the Melville Monument?",
@@ -4430,35 +4819,41 @@ window.UNIT_DATA = {
           "explanation": "Sir Geoff Palmer led Edinburgh’s Slavery and Colonialism Legacy Review Group.",
           "correct": 3,
           "q": "Who chaired Edinburgh’s review group recommending a context plaque for the Melville Monument?",
-          "a": "Sir Geoff Palmer"
+          "a": "Sir Geoff Palmer",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "Which word in Dundas’s 1792 abolition motion sparked intense modern debate?",
           "options": [
-            "Gradual",
+            "Slowing abolition",
             "Immediate",
             "Permanent",
             "Voluntary"
           ],
-          "answer": "Gradual",
+          "answer": "Slowing abolition",
           "explanation": "Dundas’s amendment for “gradual” abolition delayed the end of the slave trade.",
           "correct": 0,
           "q": "Which word in Dundas’s 1792 abolition motion sparked intense modern debate?",
-          "a": "Gradual"
+          "a": "Slowing abolition",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What warning did historians including Tom Devine, Angela McCarthy, and Stephen Mullen raise?",
           "options": [
             "Remove every public statue raised before the year 1900",
-            "Avoid turning complex past motives into simple slogans",
+            "Those words skipped wartime facts",
             "Stop local school groups visiting St Andrew Square",
             "End all written public consultations on listed stone"
           ],
-          "answer": "Avoid turning complex past motives into simple slogans",
+          "answer": "Those words skipped wartime facts",
           "explanation": "They argued plaque wording should reflect primary evidence carefully.",
           "correct": 1,
           "q": "What warning did historians including Tom Devine, Angela McCarthy, and Stephen Mullen raise?",
-          "a": "Avoid turning complex past motives into simple slogans"
+          "a": "Those words skipped wartime facts",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What does “retain and explain” recommend?",
@@ -4472,7 +4867,9 @@ window.UNIT_DATA = {
           "explanation": "Historic England promotes retaining listed structures while adding fuller context.",
           "correct": 2,
           "q": "What does “retain and explain” recommend?",
-          "a": "Keeping monuments standing with clearer plaques"
+          "a": "Keeping monuments standing with clearer plaques",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What is “presentism” in history?",
@@ -4480,13 +4877,15 @@ window.UNIT_DATA = {
             "Studying exclusively events that happened after 2000",
             "Writing every history essay strictly in present tense",
             "Collecting yellowed photographs from local newspapers",
-            "Judging past people purely by modern rules alone"
+            "How public ideas shifted over time"
           ],
-          "answer": "Judging past people purely by modern rules alone",
+          "answer": "How public ideas shifted over time",
           "explanation": "Historians examine choices inside their historical context as well as their consequences.",
           "correct": 3,
           "q": "What is “presentism” in history?",
-          "a": "Judging past people purely by modern rules alone"
+          "a": "How public ideas shifted over time",
+          "stage": 4,
+          "tier": "recall"
         },
         {
           "question": "What is the sharp difference between “history” and “public memory”?",
@@ -4500,35 +4899,41 @@ window.UNIT_DATA = {
           "explanation": "Statues reflect the values of the generation that paid for them.",
           "correct": 0,
           "q": "What is the sharp difference between “history” and “public memory”?",
-          "a": "History tests proof; memory chooses what streets honour"
+          "a": "History tests proof; memory chooses what streets honour",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "What does the renaming “Bristol Beacon” behind the empty plinth in 2023 show?",
           "options": [
             "A brand-new footbridge opened across Bristol’s harbour",
-            "Cities reassess hall and street names, not just statues",
+            "Who gets to stand in public squares",
             "Colston’s statue once stood high on top of Beacon Tower",
             "Listed historic buildings lost legal planning protection"
           ],
-          "answer": "Cities reassess hall and street names, not just statues",
+          "answer": "Who gets to stand in public squares",
           "explanation": "Colston Hall was renamed Bristol Beacon as part of wider civic re-evaluation.",
           "correct": 1,
           "q": "What does the renaming “Bristol Beacon” behind the empty plinth in 2023 show?",
-          "a": "Cities reassess hall and street names, not just statues"
+          "a": "Who gets to stand in public squares",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What is Historic England’s “Missing Pieces Project”?",
           "options": [
             "A classroom jigsaw puzzle built for young Year 3 pupils",
             "A national campaign hunting buried Roman bronze coins",
-            "A public archive adding overlooked photos to listed sites",
+            "Add photos and stories to listed sites",
             "A searchable directory of Victorian railway timetables"
           ],
-          "answer": "A public archive adding overlooked photos to listed sites",
+          "answer": "Add photos and stories to listed sites",
           "explanation": "Missing Pieces lets communities add diverse histories alongside official NHLE entries.",
           "correct": 2,
           "q": "What is Historic England’s “Missing Pieces Project”?",
-          "a": "A public archive adding overlooked photos to listed sites"
+          "a": "Add photos and stories to listed sites",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "What does Sir Thomas Lawrence’s portrait of Henry Dundas help illustrate?",
@@ -4536,55 +4941,63 @@ window.UNIT_DATA = {
             "The exact height of St Andrew Square’s tall stone column",
             "The final vote count inside Bristol’s 2022 consultation",
             "Shipbuilding contracts won at Harland and Wolff yards",
-            "Dundas’s power and status as an 18th-century statesman"
+            "Retain and explain"
           ],
-          "answer": "Dundas’s power and status as an 18th-century statesman",
+          "answer": "Retain and explain",
           "explanation": "Contemporary portraiture shows how elites projected authority and dignity.",
           "correct": 3,
           "q": "What does Sir Thomas Lawrence’s portrait of Henry Dundas help illustrate?",
-          "a": "Dundas’s power and status as an 18th-century statesman"
+          "a": "Retain and explain",
+          "stage": 4,
+          "tier": "recall"
         },
         {
-          "question": "Which online heritage map covers Wales?",
+          "question": "On what date did crowds pull down Edward Colston’s statue in Bristol?",
           "options": [
-            "Cadw Cof Cymru",
-            "Open Domesday",
-            "FreeCEN",
-            "Britain From Above"
+            "7 June 2020",
+            "15 April 1941",
+            "1 July 1916",
+            "22 August 1485"
           ],
-          "answer": "Cadw Cof Cymru",
-          "explanation": "Cadw maintains Wales’s official list of protected historic sites and monuments.",
+          "answer": "7 June 2020",
+          "explanation": "On 7 June 2020, crowds pulled the bronze Colston statue down and rolled it into Bristol Harbour.",
           "correct": 0,
-          "q": "Which online heritage map covers Wales?",
-          "a": "Cadw Cof Cymru"
+          "q": "On what date did crowds pull down Edward Colston’s statue in Bristol?",
+          "a": "7 June 2020",
+          "stage": 2,
+          "tier": "recall"
         },
         {
-          "question": "Which heritage map tool covers Scotland’s protected monuments and archaeological sites?",
+          "question": "What stalled inside Bristol in 2018 before the 2020 protests?",
           "options": [
-            "FreeBMD",
-            "PastMap",
-            "NHLE UK",
-            "CWGC UK"
+            "A draft plaque wording",
+            "A new harbour bridge plan",
+            "A town railway extension",
+            "A museum roof repair"
           ],
-          "answer": "PastMap",
-          "explanation": "Historic Environment Scotland partners on PastMap for free nationwide searches.",
-          "correct": 1,
-          "q": "Which heritage map tool covers Scotland’s protected monuments and archaeological sites?",
-          "a": "PastMap"
+          "answer": "A draft plaque wording",
+          "explanation": "In 2018, a draft plaque adding Colston’s slave-trade links stalled during fights over its wording.",
+          "correct": 0,
+          "q": "What stalled inside Bristol in 2018 before the 2020 protests?",
+          "a": "A draft plaque wording",
+          "stage": 2,
+          "tier": "recall"
         },
         {
           "question": "What do ALL sides in the Bristol and Edinburgh debates clearly agree on?",
           "options": [
             "That public statues should never move inside museums",
             "That revised plaques should omit dates and context",
-            "That transatlantic slavery was cruel and indefensible",
+            "Both cities rejected slavery",
             "That Queen Victoria personally funded both monuments"
           ],
-          "answer": "That transatlantic slavery was cruel and indefensible",
+          "answer": "Both cities rejected slavery",
           "explanation": "Both relocation and retain-and-explain positions condemn slavery while debating public space.",
           "correct": 2,
           "q": "What do ALL sides in the Bristol and Edinburgh debates clearly agree on?",
-          "a": "That transatlantic slavery was cruel and indefensible"
+          "a": "Both cities rejected slavery",
+          "stage": 5,
+          "tier": "recall"
         },
         {
           "question": "Why is this final enquiry placed at the end of the Local History Detective Toolkit?",
@@ -4598,7 +5011,9 @@ window.UNIT_DATA = {
           "explanation": "Auditing local plaques brings all five detective skills into active democratic citizenship.",
           "correct": 3,
           "q": "Why is this final enquiry placed at the end of the Local History Detective Toolkit?",
-          "a": "It links proof, silence, and memory on local streets"
+          "a": "It links proof, silence, and memory on local streets",
+          "stage": 5,
+          "tier": "causal"
         }
       ],
       "prologue_audio": "/audio/lessons/ks3_local_history_detective/l5_bristol_edinburgh_public_memory_prologue.mp3",

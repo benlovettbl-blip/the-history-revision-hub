@@ -99,7 +99,7 @@
       ],
       "prompts": [
         {
-          "id": "verdictPrompt",
+          "id": "verdict",
           "stageRef": "[3.5]",
           "hint": "Compare short-term destruction with multi-generation memory.",
           "check": "Destruction and displacement reshaped 1941 daily survival, while memorials preserve family loss across generations."
@@ -185,7 +185,7 @@
       },
       "prompts": [
         {
-          "id": "verdictPrompt",
+          "id": "verdict",
           "stageRef": "[5.3–5.5]",
           "hint": "Weigh View A (Bristol M Shed) against View B (Edinburgh / Historic England) and contrast history with public memory.",
           "check": "History tests primary evidence carefully while public memory decides whom streets honour; communities split over whether relocation or plaques best balance honesty, heritage, and civic honour."

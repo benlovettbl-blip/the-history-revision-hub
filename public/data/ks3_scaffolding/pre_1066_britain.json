@@ -44,7 +44,7 @@
       ],
       "prompts": [
         {
-          "id": "bottomSource",
+          "id": "closing",
           "stageRef": "[1.1–1.5]",
           "hint": "Compare the Bath tablet against Caesar and Tacitus.",
           "check": "Roman texts reveal elite motives and bias; buried lead shows ordinary lives those writers ignored."
@@ -189,7 +189,7 @@
       },
       "prompts": [
         {
-          "id": "closingQuestion",
+          "id": "verdict",
           "stageRef": "[4.5]",
           "hint": "Weigh both sides together.",
           "check": "Both violence and northern trade shaped the same era; checking evidence choice explains the clash."

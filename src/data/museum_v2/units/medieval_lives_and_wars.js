@@ -6,7 +6,7 @@
 export const MEDIEVAL_LIVES_AND_WARS_CURATED = {
   mlw_01: {
     id: 'mlw_01',
-    wing: 'Belief & Community',
+    wing: 'Everyday Life',
     era: 'medieval',
     eraLabel: 'Late Medieval England',
     sortYear: 1430,
@@ -51,7 +51,7 @@ export const MEDIEVAL_LIVES_AND_WARS_CURATED = {
 
   mlw_02: {
     id: 'mlw_02',
-    wing: 'Voices & Agency',
+    wing: 'Everyday Life',
     era: 'medieval',
     eraLabel: '15th-Century Europe',
     sortYear: 1450,
@@ -96,7 +96,7 @@ export const MEDIEVAL_LIVES_AND_WARS_CURATED = {
 
   mlw_03: {
     id: 'mlw_03',
-    wing: 'Four Nations',
+    wing: 'Power & Protest',
     era: 'medieval',
     eraLabel: 'Wales & France, 1406',
     sortYear: 1406,
@@ -141,7 +141,7 @@ export const MEDIEVAL_LIVES_AND_WARS_CURATED = {
 
   mlw_04: {
     id: 'mlw_04',
-    wing: 'Warfare & Technology',
+    wing: 'Empire & Craft',
     era: 'medieval',
     eraLabel: 'Hundred Years’ War',
     sortYear: 1415,
@@ -186,7 +186,7 @@ export const MEDIEVAL_LIVES_AND_WARS_CURATED = {
 
   mlw_05: {
     id: 'mlw_05',
-    wing: 'Interpretations & Archaeology',
+    wing: 'Power & Protest',
     era: 'medieval',
     eraLabel: 'Wars of the Roses, 1483',
     sortYear: 1483,
@@ -231,7 +231,7 @@ export const MEDIEVAL_LIVES_AND_WARS_CURATED = {
 
   mlw_06: {
     id: 'mlw_06',
-    wing: 'Belief & Community',
+    wing: 'Empire & Craft',
     era: 'medieval',
     eraLabel: 'Late 15th-Century Yorkshire',
     sortYear: 1470,
