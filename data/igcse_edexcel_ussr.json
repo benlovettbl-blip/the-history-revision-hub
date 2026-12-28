@@ -467,7 +467,7 @@
           "heading": "1922–Jan 1924: Lenin’s Death & the Power Vacuum",
           "question": "How did Lenin’s Testament and funeral give Stalin an early edge?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p>[1.1] Suffering severe strokes from 1922, Bolshevik founder Vladimir Lenin died in January 1924 without naming a legal successor. Because the Communist Party tolerated zero rival parties or open elections, Lenin’s passing triggered a fierce private struggle inside the seven-member Politburo over Russia’s future direction.</p><p>[1.2] Before dying, Lenin dictated a secret letter—<strong>Lenin’s Testament</strong>—warning that <strong>Joseph Stalin</strong> had concentrated unlimited authority as General Secretary and urging comrades to remove him. Yet because the Testament also criticised Trotsky, Zinoviev, Kamenev, and Bukharin, embarrassed rivals voted in May 1924 to keep the letter hidden, sparing Stalin’s career at its weakest moment.</p>",
+          "text": "<p>[1.1] Suffering severe strokes from 1922, Bolshevik founder Vladimir Lenin died in January 1924 without naming a legal successor. Because the Communist Party tolerated zero rival parties or open elections, Lenin’s passing triggered a bitter private struggle inside the seven-member Politburo over Russia’s future direction.</p><p>[1.2] Before dying, Lenin dictated a secret letter called <strong>Lenin’s Testament</strong>, warning that <strong>Joseph Stalin</strong> had gathered unlimited power as General Secretary and urging comrades to remove him. Yet because the Testament also criticised Trotsky, Zinoviev, Kamenev, and Bukharin, uneasy rivals voted in May 1924 to keep it hidden, sparing Stalin’s career at its weakest moment.</p>",
           "image": "/images/russia_soviet_union/ki_lenin.jpg",
           "image_alt": "Portrait photograph of Bolshevik founder Vladimir Lenin in 1920",
           "caption": "Vladimir Lenin in 1920—his secret Testament warned comrades against Stalin’s growing power (Public Domain).",
@@ -477,7 +477,7 @@
           "desc": "Before his death in January 1924, Lenin wrote a private letter— Lenin’s Testament —warning that Stalin had gathered dangerous power and urging.",
           "connective": "Even more powerful than appearances was Stalin’s quiet desk job.",
           "prose_hash": "65e261e8df",
-          "content": "<p>[1.1] Suffering severe strokes from 1922, Bolshevik founder Vladimir Lenin died in January 1924 without naming a legal successor. Because the Communist Party tolerated zero rival parties or open elections, Lenin’s passing triggered a fierce private struggle inside the seven-member Politburo over Russia’s future direction.</p><p>[1.2] Before dying, Lenin dictated a secret letter—<strong>Lenin’s Testament</strong>—warning that <strong>Joseph Stalin</strong> had concentrated unlimited authority as General Secretary and urging comrades to remove him. Yet because the Testament also criticised Trotsky, Zinoviev, Kamenev, and Bukharin, embarrassed rivals voted in May 1924 to keep the letter hidden, sparing Stalin’s career at its weakest moment.</p>",
+          "content": "<p>[1.1] Suffering severe strokes from 1922, Bolshevik founder Vladimir Lenin died in January 1924 without naming a legal successor. Because the Communist Party tolerated zero rival parties or open elections, Lenin’s passing triggered a bitter private struggle inside the seven-member Politburo over Russia’s future direction.</p><p>[1.2] Before dying, Lenin dictated a secret letter called <strong>Lenin’s Testament</strong>, warning that <strong>Joseph Stalin</strong> had gathered unlimited power as General Secretary and urging comrades to remove him. Yet because the Testament also criticised Trotsky, Zinoviev, Kamenev, and Bukharin, uneasy rivals voted in May 1924 to keep it hidden, sparing Stalin’s career at its weakest moment.</p>",
           "plate_tabs": [
             {
               "label": "Lenin Portrait",
@@ -622,7 +622,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did Lenin’s Testament and funeral give Stalin an early edge?",
-          "prose_hash": "104a2334bd"
+          "prose_hash": "20d48129fa"
         },
         {
           "stage_num": 2,
@@ -683,7 +683,7 @@
             "desc": "Before his death in January 1924, Lenin wrote a private letter— Lenin’s Testament —warning that Stalin had gathered dangerous power and urging comrades to remove him as General.",
             "connective": "Even more powerful than appearances was Stalin’s quiet desk job.",
             "step": 1,
-            "prose_hash": "104a2334bd"
+            "prose_hash": "20d48129fa"
           },
           {
             "stage": 2,
@@ -1652,7 +1652,8 @@
             "img": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg",
             "image": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg",
             "caption": "Joseph Stalin and Soviet citizens during the consolidation of Stalinist rule (Public Domain).",
-            "mode": "contain"
+            "mode": "contain",
+            "paired_prose_hash": "20d48129fa"
           },
           {
             "num": 1,
@@ -3274,7 +3275,7 @@
           "heading": "1929–1932: Kolkhoz Collective Farms & Peasant Resistance",
           "question": "How did ordinary peasants resist forced entry into kolkhoz collective farms?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p>[3.1] Forced into huge <strong>kolkhoz</strong> collective farms or state-owned <strong>sovkhoz</strong> estates, peasants lost personal land, horses, and harvest control. Party managers seized quotas first at rock-bottom prices, leaving villagers paid tiny “workday” shares afterwards. Promised tractors stayed scarce while <strong>Motor Tractor Stations (MTS)</strong> charged steep grain fees.</p><p>[3.2] Furious at losing independence, villagers waged fierce resistance—including women’s “bab’i bunty” protests. Rather than hand animals to the state, families slaughtered cows, pigs, horses, and sheep. By 1933 Soviet cattle and horse herds had plunged nearly in half, crippling ploughing across the USSR for an entire decade.</p>",
+          "text": "<p>[3.1] Forced into huge <strong>kolkhoz</strong> collective farms or state-owned <strong>sovkhoz</strong> estates, peasants lost personal land, horses, and harvest control. Party managers seized quotas first at rock-bottom prices, leaving villagers paid tiny “workday” shares afterwards. Promised tractors stayed scarce while <strong>Motor Tractor Stations (MTS)</strong> charged steep grain fees.</p><p>[3.2] Angered at losing independence, villagers resisted through protests, including women’s “bab’i bunty” demonstrations. Rather than hand animals to the state, families slaughtered cows, pigs, horses, and sheep. By 1933 Soviet cattle and horse herds had fallen by nearly half, slowing ploughing across the USSR for a decade.</p>",
           "image": "/images/russia_soviet_union/l14_src_a_stalingrad_tractor_1930.jpg",
           "image_alt": "Archival photograph of children of deported peasant families in northern Russia, 1930",
           "caption": "Children of deported “kulak” families relocated to Russia’s frozen northern regions, 1930 (Public Domain).",
@@ -3284,7 +3285,7 @@
           "desc": "Forced into huge kolkhoz farms, peasants lost control of their own land, horses, and harvest.",
           "connective": "When Stalin refused to lower impossible grain targets, catastrophe struck.",
           "prose_hash": "2a95b10f47",
-          "content": "<p>[3.1] Forced into huge <strong>kolkhoz</strong> collective farms or state-owned <strong>sovkhoz</strong> estates, peasants lost personal land, horses, and harvest control. Party managers seized quotas first at rock-bottom prices, leaving villagers paid tiny “workday” shares afterwards. Promised tractors stayed scarce while <strong>Motor Tractor Stations (MTS)</strong> charged steep grain fees.</p><p>[3.2] Furious at losing independence, villagers waged fierce resistance—including women’s “bab’i bunty” protests. Rather than hand animals to the state, families slaughtered cows, pigs, horses, and sheep. By 1933 Soviet cattle and horse herds had plunged nearly in half, crippling ploughing across the USSR for an entire decade.</p>",
+          "content": "<p>[3.1] Forced into huge <strong>kolkhoz</strong> collective farms or state-owned <strong>sovkhoz</strong> estates, peasants lost personal land, horses, and harvest control. Party managers seized quotas first at rock-bottom prices, leaving villagers paid tiny “workday” shares afterwards. Promised tractors stayed scarce while <strong>Motor Tractor Stations (MTS)</strong> charged steep grain fees.</p><p>[3.2] Angered at losing independence, villagers resisted through protests, including women’s “bab’i bunty” demonstrations. Rather than hand animals to the state, families slaughtered cows, pigs, horses, and sheep. By 1933 Soviet cattle and horse herds had fallen by nearly half, slowing ploughing across the USSR for a decade.</p>",
           "theme_heading": "Kolkhoz Collective Farms & Peasant Resistance",
           "act_title": "Kolkhoz Collective Farms & Peasant Resistance"
         },
@@ -3355,7 +3356,7 @@
               }
             ],
             "discussion_prompt": "Can collectivisation be called an economic success for Stalin’s cities if it destroyed half of Soviet livestock and killed millions?",
-            "prose_hash": "a4133640d405"
+            "prose_hash": "4454595e1be4"
           },
           "theme_heading": "Collectivisation’s Economic & Human Legacy",
           "act_title": "Collectivisation’s Economic & Human Legacy"
@@ -3393,7 +3394,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did ordinary peasants resist forced entry into kolkhoz collective farms?",
-          "prose_hash": "1484c225e2"
+          "prose_hash": "2b6a7602d7"
         },
         {
           "stage_num": 4,
@@ -3456,7 +3457,7 @@
             "desc": "Forced into huge kolkhoz farms, peasants lost control of their own land, horses, and harvest.",
             "connective": "When Stalin refused to lower impossible grain targets, catastrophe struck.",
             "step": 3,
-            "prose_hash": "1484c225e2"
+            "prose_hash": "2b6a7602d7"
           },
           {
             "stage": 4,
@@ -4421,7 +4422,7 @@
             "html": "In December 1929, Stalin vowed to destroy the kulaks as a class.",
             "spoken": "In December 1929, Stalin vowed to destroy the kulaks as a class. Armed squads of urban workers and OGPU police marched into villages enforcing dekulakisation. Anyone labelled a rich peasant—even families owning merely two cows or hiring a neighbour—had land, homes, tools, and clothes seized immediately. Targeted families were shot, jailed, or packed onto freezing cattle trains deported to barren Siberia and the northern forests. Hundreds of thousands died from cold, disease, and starvation in transit or remote settlements—removing Russia’s most experienced, productive farmers just when food was desperately needed.",
             "spokenText": "In December 1929, Stalin vowed to destroy the kulaks as a class. Armed squads of urban workers and OGPU police marched into villages enforcing dekulakisation. Anyone labelled a rich peasant—even families owning merely two cows or hiring a neighbour—had land, homes, tools, and clothes seized immediately. Targeted families were shot, jailed, or packed onto freezing cattle trains deported to barren Siberia and the northern forests. Hundreds of thousands died from cold, disease, and starvation in transit or remote settlements—removing Russia’s most experienced, productive farmers just when food was desperately needed.",
-            "paired_prose_hash": "65a3f1f910",
+            "paired_prose_hash": "2b6a7602d7",
             "question": "How did dekulakisation shatter rural communities?",
             "img": "/images/russia_soviet_union/l13_b2_dekulakisation_1930.jpg",
             "image": "/images/russia_soviet_union/l13_b2_dekulakisation_1930.jpg",
@@ -4615,7 +4616,7 @@
           "heading": "1928–1941: Gosplan & the Three Five-Year Plans",
           "question": "How did Gosplan set targets for the Five-Year Plans?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[14.3]</span> Rather than letting prices guide output, Moscow empowered central agency <strong>Gosplan</strong> to run three <strong>Five-Year Plans</strong>. Gosplan drafted mammoth books setting binding tonnage quotas for every coal mine and mill. Managers were even ordered to hit First Plan goals in four years.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[14.4]</span> The First Plan (1928–32) focused on heavy foundations: coal, iron, steel and oil. The Second Plan (1933–37) continued steel while expanding railways, engineering, electricity and the Moscow Metro, briefly promising lighter consumer goods. By 1938, Hitler’s rise forced the Third Plan (1938–41)—cut short by Germany’s 1941 invasion—to switch desperately into tanks, aircraft and military munitions.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[14.3]</span> Rather than letting prices guide output, Moscow empowered central agency <strong>Gosplan</strong> to run three <strong>Five-Year Plans</strong>. Gosplan drafted mammoth books setting binding tonnage quotas for every coal mine and mill. Managers were even ordered to hit First Plan goals in four years.</p> <p class=\"prose-p\"><span class=\"para-ref\">[14.4]</span> The First Plan (1928–32) focused on heavy foundations: coal, iron, steel and oil. The Second Plan (1933–37) continued steel while expanding railways, engineering, electricity and the Moscow Metro, briefly promising lighter consumer goods. By 1938, Hitler’s rise forced the Third Plan (1938–41) to switch sharply into tanks, aircraft and munitions before Germany invaded in 1941.</p>",
           "image": "/images/russia_soviet_union/atlas/rsu_atlas_kt4_plans_collectivisation_deportations.svg",
           "image_alt": "Historical GIS Atlas showing Five-Year Plan industrial sites at Magnitogorsk, Dnieproges, Stalingrad and Kuznetsk alongside collectivisation famine zones and borderland deportations",
           "caption": "Five-Year Plan industrial geography: Gosplan built huge steel and power complexes east of Moscow beyond European bombers’ easy reach.",
@@ -4625,7 +4626,7 @@
           "desc": "Rather than letting prices guide output, Moscow empowered central agency Gosplan to run three Five-Year Plans .",
           "connective": "Pressure soon deepened further.",
           "prose_hash": "36c645706c",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[14.3]</span> Rather than letting prices guide output, Moscow empowered central agency <strong>Gosplan</strong> to run three <strong>Five-Year Plans</strong>. Gosplan drafted mammoth books setting binding tonnage quotas for every coal mine and mill. Managers were even ordered to hit First Plan goals in four years.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[14.4]</span> The First Plan (1928–32) focused on heavy foundations: coal, iron, steel and oil. The Second Plan (1933–37) continued steel while expanding railways, engineering, electricity and the Moscow Metro, briefly promising lighter consumer goods. By 1938, Hitler’s rise forced the Third Plan (1938–41)—cut short by Germany’s 1941 invasion—to switch desperately into tanks, aircraft and military munitions.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[14.3]</span> Rather than letting prices guide output, Moscow empowered central agency <strong>Gosplan</strong> to run three <strong>Five-Year Plans</strong>. Gosplan drafted mammoth books setting binding tonnage quotas for every coal mine and mill. Managers were even ordered to hit First Plan goals in four years.</p> <p class=\"prose-p\"><span class=\"para-ref\">[14.4]</span> The First Plan (1928–32) focused on heavy foundations: coal, iron, steel and oil. The Second Plan (1933–37) continued steel while expanding railways, engineering, electricity and the Moscow Metro, briefly promising lighter consumer goods. By 1938, Hitler’s rise forced the Third Plan (1938–41) to switch sharply into tanks, aircraft and munitions before Germany invaded in 1941.</p>",
           "theme_heading": "Gosplan & the Three Five-Year Plans",
           "act_title": "Gosplan & the Three Five-Year Plans"
         },
@@ -4752,7 +4753,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did Gosplan set targets for the Five-Year Plans?",
-          "prose_hash": "69d6d0f816"
+          "prose_hash": "59968290a4"
         },
         {
           "stage_num": 3,
@@ -4814,7 +4815,7 @@
             "desc": "Rather than letting prices guide output, Moscow empowered central agency Gosplan to run three Five-Year Plans.",
             "connective": "Pressure soon deepened further.",
             "step": 2,
-            "prose_hash": "69d6d0f816"
+            "prose_hash": "59968290a4"
           },
           {
             "stage": 3,
@@ -5763,7 +5764,7 @@
             "html": "Stalin’s urgent motives for rapid industrialisation blended military survival with the failings of the NEP.",
             "spoken": "Stalin’s urgent motives for rapid industrialisation blended military survival with the failings of the NEP. By 1928 Soviet iron and coal lagged far behind Britain, Germany and the USA. In 1931 Stalin warned: \"We are fifty or a hundred years behind advanced countries—catch up in ten years or they crush us.\" Economically, \"Socialism in One Country\" needed steel, tractors and tanks made at home without capitalist loans. Replacing slow NEP workshops with giant blast furnaces also expanded the Soviet working class. Rapid growth visibly proved socialist planning beat Western Great Depression unemployment.",
             "spokenText": "Stalin’s urgent motives for rapid industrialisation blended military survival with the failings of the NEP. By 1928 Soviet iron and coal lagged far behind Britain, Germany and the USA. In 1931 Stalin warned: \"We are fifty or a hundred years behind advanced countries—catch up in ten years or they crush us.\" Economically, \"Socialism in One Country\" needed steel, tractors and tanks made at home without capitalist loans. Replacing slow NEP workshops with giant blast furnaces also expanded the Soviet working class. Rapid growth visibly proved socialist planning beat Western Great Depression unemployment.",
-            "paired_prose_hash": "8289cb7a7c",
+            "paired_prose_hash": "59968290a4",
             "question": "Why did Stalin push rapid industrialisation from 1928?",
             "img": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
             "image": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
@@ -5997,7 +5998,7 @@
           "heading": "1937–1938: Purge of the Red Army",
           "question": "How severely did the purge weaken the Red Army?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Terrified that army officers might stage a coup, Stalin purged the armed forces in 1937–38. Brilliant commander <strong>Marshal Tukhachevsky</strong> was tortured into signing a blood-stained confession and shot alongside top generals. Three of the USSR’s five Marshals, nearly all naval admirals, and roughly 35,000 officers were arrested, imprisoned, or executed.</p>\n<p><span class=\"para-ref\">[3.2]</span> Replacing experienced veterans with timid political loyalists shattered Soviet military readiness. When Hitler invaded in 1941—and earlier against tiny Finland—the Red Army paid a terrible price for lacking skilled commanders able to think independently under fire.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Fearing army officers might stage a coup, Stalin purged the armed forces in 1937–38. Gifted commander <strong>Marshal Tukhachevsky</strong> was tortured into signing a false confession and shot alongside top generals. Three of the USSR’s five Marshals, nearly all admirals, and roughly 35,000 officers were arrested, jailed, or executed.</p> <p><span class=\"para-ref\">[3.2]</span> Replacing seasoned veterans with cautious political loyalists crippled Soviet military readiness. First against tiny Finland, then when Hitler invaded in 1941, the Red Army paid a heavy price for lacking skilled commanders able to think independently under fire.</p>",
           "image": "/images/russia_soviet_union/l10_scene_tukhachevsky_1930s.jpg",
           "image_alt": "Photograph of the first five Marshals of the Soviet Union seated and standing in November 1935",
           "caption": "The five Soviet Marshals in 1935—Stalin’s 1937–38 purge eliminated three of them and devastated the officer corps (Public Domain).",
@@ -6007,7 +6008,7 @@
           "desc": "Terrified that army officers might stage a coup, Stalin purged the armed forces in 1937–38.",
           "connective": "Soon the terror moved far beyond leaders into ordinary kitchens and offices.",
           "prose_hash": "30d6f22452",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Terrified that army officers might stage a coup, Stalin purged the armed forces in 1937–38. Brilliant commander <strong>Marshal Tukhachevsky</strong> was tortured into signing a blood-stained confession and shot alongside top generals. Three of the USSR’s five Marshals, nearly all naval admirals, and roughly 35,000 officers were arrested, imprisoned, or executed.</p>\n<p><span class=\"para-ref\">[3.2]</span> Replacing experienced veterans with timid political loyalists shattered Soviet military readiness. When Hitler invaded in 1941—and earlier against tiny Finland—the Red Army paid a terrible price for lacking skilled commanders able to think independently under fire.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Fearing army officers might stage a coup, Stalin purged the armed forces in 1937–38. Gifted commander <strong>Marshal Tukhachevsky</strong> was tortured into signing a false confession and shot alongside top generals. Three of the USSR’s five Marshals, nearly all admirals, and roughly 35,000 officers were arrested, jailed, or executed.</p> <p><span class=\"para-ref\">[3.2]</span> Replacing seasoned veterans with cautious political loyalists crippled Soviet military readiness. First against tiny Finland, then when Hitler invaded in 1941, the Red Army paid a heavy price for lacking skilled commanders able to think independently under fire.</p>",
           "theme_heading": "Purge of the Red Army",
           "act_title": "Purge of the Red Army"
         },
@@ -6086,7 +6087,7 @@
               }
             ],
             "discussion_prompt": "Did the Great Purges make Stalin’s dictatorship stronger through total fear, or dangerously weaker by crippling the Red Army?",
-            "prose_hash": "93f61b7eebb6"
+            "prose_hash": "6e1d324d5a6f"
           },
           "theme_heading": "Forced Labour Inside the Gulag System",
           "act_title": "Forced Labour Inside the Gulag System"
@@ -6124,7 +6125,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How severely did the purge weaken the Red Army?",
-          "prose_hash": "30d6f22452"
+          "prose_hash": "69d719bf39"
         },
         {
           "stage_num": 4,
@@ -6187,7 +6188,7 @@
             "desc": "Terrified that army officers might stage a coup, Stalin purged the armed forces in 1937–38.",
             "connective": "Soon the terror moved far beyond leaders into ordinary kitchens and offices.",
             "step": 3,
-            "prose_hash": "30d6f22452"
+            "prose_hash": "69d719bf39"
           },
           {
             "stage": 4,
@@ -7152,7 +7153,7 @@
             "html": "Stalin staged three Moscow Show Trials in 1936, 1937, and 1938.",
             "spoken": "Stalin staged three Moscow Show Trials in 1936, 1937, and 1938. Former Lenin-era comrades (Zinoviev, Kamenev, and Bukharin) faced foreign journalists. They confessed to false plots of treason, sabotage, and spying for Trotsky or Nazi Germany. After sleepless interrogation, beatings, and threats against their wives and children, proud revolutionaries broke down and begged for death. Their removal and execution wiped out the Old Bolsheviks who remembered Lenin’s party. Stalin blamed economic failures and factory accidents on fictional “wreckers”.",
             "spokenText": "Stalin staged three Moscow Show Trials in 1936, 1937, and 1938. Former Lenin-era comrades (Zinoviev, Kamenev, and Bukharin) faced foreign journalists. They confessed to false plots of treason, sabotage, and spying for Trotsky or Nazi Germany. After sleepless interrogation, beatings, and threats against their wives and children, proud revolutionaries broke down and begged for death. Their removal and execution wiped out the Old Bolsheviks who remembered Lenin’s party. Stalin blamed economic failures and factory accidents on fictional “wreckers”.",
-            "paired_prose_hash": "0213af8772",
+            "paired_prose_hash": "69d719bf39",
             "question": "Why did Stalin stage public Moscow Show Trials against Old Bolsheviks?",
             "img": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
             "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
@@ -12890,7 +12891,7 @@
           "heading": "Summer–Autumn 1941: Territorial Losses & the Siege of Leningrad",
           "question": "What devastating losses hit Soviet forces during summer 1941?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p>[2.1] Fast German panzer columns swept relentlessly across Belarus and Ukraine, capturing fertile grain belts, vital coal mines, and key railway hubs within weeks. Over three million Soviet troops were killed or captured during the opening six months of brutal encirclements around Minsk, Smolensk, and Kyiv.</p><p>[2.2] By September 1941, Axis armies encircled <strong>Leningrad</strong>, triggering a horrifying <strong>872-day siege</strong>. Cut off from food, coal, and clean water in minus-thirty frost, roughly one million civilians died. Yet defenders famously refused to surrender their historic city despite starvation and shelling.</p>",
+          "text": "<p>[2.1] Fast German panzer columns drove across Belarus and Ukraine, seizing fertile grain belts, coal mines, and key railway hubs within weeks. Over three million Soviet troops were killed or captured during the opening six months of encirclements around Minsk, Smolensk, and Kyiv.</p><p>[2.2] By September 1941, Axis armies encircled <strong>Leningrad</strong>, beginning an <strong>872-day siege</strong>. Cut off from food, coal, and clean water in minus-thirty frost, roughly one million civilians died. Even amid starvation and shelling, defenders refused to surrender the city.</p>",
           "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_3_gulags_war_1934_1953.svg",
           "image_alt": "Reference map showing Gulags, Eastern Front turning points, and post-war USSR (1934–1953).",
           "caption": "Reference Map: Operation Barbarossa, Leningrad, Moscow, and Stalingrad (HistoryStep Cartography).",
@@ -12900,7 +12901,7 @@
           "desc": "Three million Soviet soldiers fell quickly while Leningrad entered a deadly 872-day siege.",
           "connective": "Even amid disaster, workers pulled off a historic rescue eastwards.",
           "prose_hash": "88377da055",
-          "content": "<p>[2.1] Fast German panzer columns swept relentlessly across Belarus and Ukraine, capturing fertile grain belts, vital coal mines, and key railway hubs within weeks. Over three million Soviet troops were killed or captured during the opening six months of brutal encirclements around Minsk, Smolensk, and Kyiv.</p><p>[2.2] By September 1941, Axis armies encircled <strong>Leningrad</strong>, triggering a horrifying <strong>872-day siege</strong>. Cut off from food, coal, and clean water in minus-thirty frost, roughly one million civilians died. Yet defenders famously refused to surrender their historic city despite starvation and shelling.</p>",
+          "content": "<p>[2.1] Fast German panzer columns drove across Belarus and Ukraine, seizing fertile grain belts, coal mines, and key railway hubs within weeks. Over three million Soviet troops were killed or captured during the opening six months of encirclements around Minsk, Smolensk, and Kyiv.</p><p>[2.2] By September 1941, Axis armies encircled <strong>Leningrad</strong>, beginning an <strong>872-day siege</strong>. Cut off from food, coal, and clean water in minus-thirty frost, roughly one million civilians died. Even amid starvation and shelling, defenders refused to surrender the city.</p>",
           "theme_heading": "Territorial Losses & the Siege of Leningrad",
           "act_title": "Territorial Losses & the Siege of Leningrad"
         },
@@ -12956,7 +12957,7 @@
           "heading": "1941–1942: Patriotism & the Great Patriotic War",
           "question": "Why did Stalin appeal to Russian patriotism and churches during wartime?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p>[5.1] Calling the desperate struggle the <strong>Great Patriotic War</strong>, Stalin appealed directly to love of Mother Russia rather than Communist slogans alone. State radio revived tsarist heroes like Alexander Nevsky, and Stalin eased harsh anti-religious rules by reopening Russian Orthodox churches to rally civilian courage and unity.</p><p>[5.2] Yet paranoid wartime fear struck minorities ruthlessly too: in autumn 1941 Stalin deported over 400,000 <strong>Volga Germans</strong> east, later followed by <strong>Chechens</strong> and <strong>Crimean Tatars</strong> in 1944. Inside occupied villages, brutal Nazi atrocities ignited fierce partisan resistance—forging grim determination to defend homeland and family alike.</p>",
+          "text": "<p>[5.1] Naming the war the <strong>Great Patriotic War</strong>, Stalin appealed to love of Mother Russia rather than Communist slogans alone. State radio revived older Russian heroes like Alexander Nevsky, and Stalin eased anti-religious rules by reopening Russian Orthodox churches to rally public unity.</p><p>[5.2] At the same time, Stalin targeted minorities inside the USSR. In autumn 1941 he deported over 400,000 <strong>Volga Germans</strong> east, followed by <strong>Chechens</strong> and <strong>Crimean Tatars</strong> in 1944. Inside occupied villages, Nazi atrocities drove widespread partisan resistance in defence of homeland and family.</p>",
           "image": "/images/ks3_cold_war/cw_l1_cameo_stalin_portrait_1942.jpg",
           "image_alt": "Joseph Stalin seated at his Kremlin desk in 1942 during the Great Patriotic War.",
           "caption": "Joseph Stalin at his Kremlin desk in 1942 during the Great Patriotic War (Public Domain).",
@@ -12966,7 +12967,7 @@
           "desc": "Stalin invoked Mother Russia and reopened churches to unite citizens in the Great Patriotic War.",
           "connective": "Still, Hitler prepared one massive southern gamble toward Stalingrad in 1942.",
           "prose_hash": "2290a5569f",
-          "content": "<p>[5.1] Calling the desperate struggle the <strong>Great Patriotic War</strong>, Stalin appealed directly to love of Mother Russia rather than Communist slogans alone. State radio revived tsarist heroes like Alexander Nevsky, and Stalin eased harsh anti-religious rules by reopening Russian Orthodox churches to rally civilian courage and unity.</p><p>[5.2] Yet paranoid wartime fear struck minorities ruthlessly too: in autumn 1941 Stalin deported over 400,000 <strong>Volga Germans</strong> east, later followed by <strong>Chechens</strong> and <strong>Crimean Tatars</strong> in 1944. Inside occupied villages, brutal Nazi atrocities ignited fierce partisan resistance—forging grim determination to defend homeland and family alike.</p>",
+          "content": "<p>[5.1] Naming the war the <strong>Great Patriotic War</strong>, Stalin appealed to love of Mother Russia rather than Communist slogans alone. State radio revived older Russian heroes like Alexander Nevsky, and Stalin eased anti-religious rules by reopening Russian Orthodox churches to rally public unity.</p><p>[5.2] At the same time, Stalin targeted minorities inside the USSR. In autumn 1941 he deported over 400,000 <strong>Volga Germans</strong> east, followed by <strong>Chechens</strong> and <strong>Crimean Tatars</strong> in 1944. Inside occupied villages, Nazi atrocities drove widespread partisan resistance in defence of homeland and family.</p>",
           "concept_widget": {
             "layout": "matrix",
             "placement": "post_stage_5",
@@ -12995,7 +12996,7 @@
               }
             ],
             "discussion_prompt": "Which saved Moscow more decisively in late 1941: relocated Ural factories, severe Russian winter, or Soviet patriotic defiance?",
-            "prose_hash": "40a98f818ef4"
+            "prose_hash": "74505c47742c"
           },
           "theme_heading": "Patriotism & the Great Patriotic War",
           "act_title": "Patriotism & the Great Patriotic War"
@@ -13022,7 +13023,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "What devastating losses hit Soviet forces during summer 1941?",
-          "prose_hash": "bdb6b9fa5a"
+          "prose_hash": "822d90146f"
         },
         {
           "stage_num": 3,
@@ -13055,7 +13056,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "Why did Stalin appeal to Russian patriotism and churches during wartime?",
-          "prose_hash": "b4e37b2c98"
+          "prose_hash": "ab1f97761d"
         }
       ],
       "causal_domino_spine": {
@@ -13084,7 +13085,7 @@
             "desc": "German panzers swept rapidly across Belarus and Ukraine, capturing fertile grain belts, coal mines, and key cities.",
             "connective": "Even amid disaster, workers pulled off a historic rescue eastwards.",
             "step": 2,
-            "prose_hash": "bdb6b9fa5a"
+            "prose_hash": "822d90146f"
           },
           {
             "stage": 3,
@@ -13120,7 +13121,7 @@
             "desc": "Calling the struggle the Great Patriotic War, Stalin appealed to love of Mother Russia rather than communist slogans alone.",
             "connective": "Still, Hitler prepared one massive southern gamble toward Stalingrad in 1942.",
             "step": 5,
-            "prose_hash": "b4e37b2c98"
+            "prose_hash": "ab1f97761d"
           }
         ]
       },
@@ -14043,7 +14044,7 @@
             "html": "In August 1939, Stalin signed the Nazi–Soviet Pact with Hitler to buy time and avoid early war.",
             "spoken": "In August 1939, Stalin signed the Nazi–Soviet Pact with Hitler to buy time and avoid early war. Yet on 22 June 1941, Germany smashed the pact by launching Operation Barbarossa with over three million Axis troops. Ignoring intelligence warnings, Stalin froze momentarily. Worse, the 1930s Great Purges had killed experienced officers, leaving stunned Red Army units short of clear orders, modern radios, and ammunition.",
             "spokenText": "In August 1939, Stalin signed the Nazi–Soviet Pact with Hitler to buy time and avoid early war. Yet on 22 June 1941, Germany smashed the pact by launching Operation Barbarossa with over three million Axis troops. Ignoring intelligence warnings, Stalin froze momentarily. Worse, the 1930s Great Purges had killed experienced officers, leaving stunned Red Army units short of clear orders, modern radios, and ammunition.",
-            "paired_prose_hash": "708fd32fc6",
+            "paired_prose_hash": "822d90146f",
             "question": "Why did the German invasion catch Stalin unprepared in June 1941?",
             "img": "/images/cold_war/molotov_ribbentrop_pact_1939.jpg",
             "image": "/images/cold_war/molotov_ribbentrop_pact_1939.jpg",
@@ -14097,7 +14098,7 @@
             "html": "By October 1941, German armies pushed within twenty miles of Moscow.",
             "spoken": "By October 1941, German armies pushed within twenty miles of Moscow. Yet Hitler had diverted armour south toward Kyiv earlier, delaying the strike until autumn mud turned roads into bogs and minus-thirty frost froze engines. Troops lacked winter coats, while Marshal Georgy Zhukov rushed fresh Siberian divisions trained for snow warfare. In December 1941, Soviet counter-attacks drove German forces back from the capital permanently.",
             "spokenText": "By October 1941, German armies pushed within twenty miles of Moscow. Yet Hitler had diverted armour south toward Kyiv earlier, delaying the strike until autumn mud turned roads into bogs and minus-thirty frost froze engines. Troops lacked winter coats, while Marshal Georgy Zhukov rushed fresh Siberian divisions trained for snow warfare. In December 1941, Soviet counter-attacks drove German forces back from the capital permanently.",
-            "paired_prose_hash": "c0ec54ab13",
+            "paired_prose_hash": "ab1f97761d",
             "question": "How did harsh winter and Zhukov’s reserves halt Germany outside Moscow?",
             "img": "/images/russia_soviet_union/l11_b2_worker_kolkhoz_woman_1937.jpg",
             "image": "/images/russia_soviet_union/l11_b2_worker_kolkhoz_woman_1937.jpg",
@@ -15577,7 +15578,7 @@
           "heading": "1946–1950: The Fourth Five-Year Plan & Heavy Recovery",
           "question": "How did the Fourth Five-Year Plan rebuild heavy industry?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p>[1.1] Launching the <strong>Fourth Five-Year Plan</strong> in 1946, Stalin poured reconstruction budgets strictly into coal, steel, railways, dams, and electricity—ignoring desperate shortages of homes, coats, and everyday food. Millions of families lived inside damp cellars or dugout earth huts across shattered cities for years after victory.</p><p>[1.2] Dismantled factories seized as reparations from eastern Germany joined exhausted citizens and Gulag inmates rebuilding industrial hubs. Heavy output topped 1940 levels by 1950. Yet brutal grain quotas and severe 1946 drought triggered a devastating <strong>1946–47 famine</strong> killing over one million citizens across Ukraine and Moldova.</p>",
+          "text": "<p>[1.1] Launching the <strong>Fourth Five-Year Plan</strong> in 1946, Stalin poured reconstruction funds into coal, steel, railways, dams, and electricity, while neglecting severe shortages of homes, coats, and everyday food. Millions of families lived in damp cellars or earth huts across ruined cities for years after victory.</p><p>[1.2] Dismantled factories taken as reparations from eastern Germany joined exhausted workers and Gulag prisoners rebuilding industry. Heavy output passed 1940 levels by 1950. Yet harsh grain quotas and severe 1946 drought triggered a <strong>1946–47 famine</strong> that killed over one million citizens across Ukraine and Moldova.</p>",
           "image": "/images/cold_war/soviet_election_poster_1946.jpg",
           "image_alt": "1946 Soviet Cult of Stalin poster displaying his portrait in marshal uniform.",
           "caption": "1946 Soviet Cult of Stalin poster: ‘Long live our teacher, our father, our leader Comrade Stalin!’ (Moscow–Leningrad, 1946, Public Domain).",
@@ -15587,7 +15588,7 @@
           "desc": "The Fourth Five-Year Plan rebuilt steel and coal past 1940 levels amid severe 1946–47 famine.",
           "connective": "Meanwhile, Soviet scientists raced desperately for nuclear parity.",
           "prose_hash": "cd7cead2a7",
-          "content": "<p>[1.1] Launching the <strong>Fourth Five-Year Plan</strong> in 1946, Stalin poured reconstruction budgets strictly into coal, steel, railways, dams, and electricity—ignoring desperate shortages of homes, coats, and everyday food. Millions of families lived inside damp cellars or dugout earth huts across shattered cities for years after victory.</p><p>[1.2] Dismantled factories seized as reparations from eastern Germany joined exhausted citizens and Gulag inmates rebuilding industrial hubs. Heavy output topped 1940 levels by 1950. Yet brutal grain quotas and severe 1946 drought triggered a devastating <strong>1946–47 famine</strong> killing over one million citizens across Ukraine and Moldova.</p>",
+          "content": "<p>[1.1] Launching the <strong>Fourth Five-Year Plan</strong> in 1946, Stalin poured reconstruction funds into coal, steel, railways, dams, and electricity, while neglecting severe shortages of homes, coats, and everyday food. Millions of families lived in damp cellars or earth huts across ruined cities for years after victory.</p><p>[1.2] Dismantled factories taken as reparations from eastern Germany joined exhausted workers and Gulag prisoners rebuilding industry. Heavy output passed 1940 levels by 1950. Yet harsh grain quotas and severe 1946 drought triggered a <strong>1946–47 famine</strong> that killed over one million citizens across Ukraine and Moldova.</p>",
           "theme_heading": "The Fourth Five-Year Plan & Heavy Recovery",
           "act_title": "The Fourth Five-Year Plan & Heavy Recovery"
         },
@@ -15705,7 +15706,7 @@
             ],
             "continuity_anchor": "Even after 1945 victory, Stalin kept heavy-industry priority, secret-police suspicion, cultural censorship, and Gulag forced labour unbroken until his stroke in 1953.",
             "discussion_prompt": "Why did defeating Nazi Germany make Stalin intensify internal repression and suspicion instead of rewarding citizens with greater freedom?",
-            "prose_hash": "272a36feea94"
+            "prose_hash": "e5ec9f80e65a"
           },
           "theme_heading": "The Death of Stalin",
           "act_title": "The Death of Stalin"
@@ -15721,7 +15722,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did the Fourth Five-Year Plan rebuild heavy industry?",
-          "prose_hash": "918944f293"
+          "prose_hash": "b154ed3a8d"
         },
         {
           "stage_num": 2,
@@ -15782,7 +15783,7 @@
             "desc": "Launching the Fourth Five-Year Plan (1946–50), Stalin focused on coal, steel, railways, and electricity over consumer comfort.",
             "connective": "Meanwhile, Soviet scientists raced desperately for nuclear parity.",
             "step": 1,
-            "prose_hash": "918944f293"
+            "prose_hash": "b154ed3a8d"
           },
           {
             "stage": 2,
@@ -16740,7 +16741,8 @@
             "img": "/images/cold_war/stalin_bolshoi_speech_1946.jpg",
             "image": "/images/cold_war/stalin_bolshoi_speech_1946.jpg",
             "caption": "Soviet press report of Stalin’s Bolshoi Theatre speech, 9 February 1946, launching post-war plans (Public Domain).",
-            "mode": "contain"
+            "mode": "contain",
+            "paired_prose_hash": "b154ed3a8d"
           },
           {
             "num": 1,

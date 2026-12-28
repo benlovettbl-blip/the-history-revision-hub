@@ -5075,8 +5075,8 @@ window.unitData = {
           "question": "Why did Korea freeze into stalemate near the 38th parallel?",
           "questionHeading": "Why did Korea freeze into stalemate near the 38th parallel?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> From July 1951, mobile warfare ground to a halt as neither army could break through without appalling losses. Both sides carved deep bunkers, sandbag trenches and minefields across rocky ridges like Pork Chop Hill near the <strong>38th parallel</strong>. Night-time infantry patrols fought fiercely over barren hilltops that repeatedly changed hands.</p><p><span class=\"para-ref\">[1.2]</span> Overhead, American B-29 bombers launched relentless <strong>heavy aerial bombing</strong> of North Korea, dropping over 600,000 tons of high explosives and napalm. Devastating raids shattered railway tracks, hydroelectric dams and entire cities including <strong>Pyongyang</strong>. Even so, stubborn northern and Chinese troops survived inside deep underground tunnels cut into jagged hillsides.</p>",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> From July 1951, mobile warfare ground to a halt as neither army could break through without appalling losses. Both sides carved deep bunkers, sandbag trenches and minefields across rocky ridges like Pork Chop Hill near the <strong>38th parallel</strong>. Night-time infantry patrols fought fiercely over barren hilltops that repeatedly changed hands.</p><p><span class=\"para-ref\">[1.2]</span> Overhead, American B-29 bombers launched relentless <strong>heavy aerial bombing</strong> of North Korea, dropping over 600,000 tons of high explosives and napalm. Devastating raids shattered railway tracks, hydroelectric dams and entire cities including <strong>Pyongyang</strong>. Even so, stubborn northern and Chinese troops survived inside deep underground tunnels cut into jagged hillsides.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> From July 1951, mobile warfare ground to a halt as neither army could break through without heavy losses. Both sides carved deep bunkers, sandbag trenches and minefields across rocky ridges like Pork Chop Hill near the <strong>38th parallel</strong>. Night-time patrols fought repeatedly over barren hilltops that changed hands back and forth.</p><p><span class=\"para-ref\">[1.2]</span> To break that ridge deadlock, American B-29 bombers launched sustained <strong>heavy aerial bombing</strong> across North Korea, dropping over 600,000 tons of high explosives and napalm. Those raids destroyed railway tracks, hydroelectric dams and cities including <strong>Pyongyang</strong>. Even so, northern and Chinese troops held out inside deep tunnels cut into hillsides.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> From July 1951, mobile warfare ground to a halt as neither army could break through without heavy losses. Both sides carved deep bunkers, sandbag trenches and minefields across rocky ridges like Pork Chop Hill near the <strong>38th parallel</strong>. Night-time patrols fought repeatedly over barren hilltops that changed hands back and forth.</p><p><span class=\"para-ref\">[1.2]</span> To break that ridge deadlock, American B-29 bombers launched sustained <strong>heavy aerial bombing</strong> across North Korea, dropping over 600,000 tons of high explosives and napalm. Those raids destroyed railway tracks, hydroelectric dams and cities including <strong>Pyongyang</strong>. Even so, northern and Chinese troops held out inside deep tunnels cut into hillsides.</p>",
           "level_4": "From July 1951 both sides dug deep bunkers, sandbag trenches and minefields near the 38th parallel under heavy aerial bombing.",
           "prose_hash": "63dea23535",
           "image": "/images/aqa_conflict_asia/l04_b3_pyongyang_bombing_damage_1951.jpg",
@@ -5179,7 +5179,7 @@ window.unitData = {
               }
             ],
             "discussion_prompt": "Did the 1953 Armistice represent a victory for containment or a costly stalemate for all sides?",
-            "prose_hash": "2c326f2e1734"
+            "prose_hash": "76b38da803d8"
           },
           "pair_bridge": "Divided family trauma vs Truman rearmament triumph",
           "theme_heading": "Human Cost and Cold War Impact",
@@ -5200,7 +5200,7 @@ window.unitData = {
           "trigger": "From July 1951 both sides dug deep bunkers, sandbag trenches and minefields near the 38th parallel under heavy aerial bombing.",
           "desc": "From July 1951 both sides dug deep bunkers, sandbag trenches and minefields near the 38th parallel under heavy aerial bombing.",
           "connective": "Initially",
-          "prose_hash": "494b451945",
+          "prose_hash": "74606fc7aa",
           "heading": "Why did Korea freeze into stalemate near the 38th parallel?"
         },
         {
@@ -5283,7 +5283,7 @@ window.unitData = {
             "desc": "From July 1951 both sides dug deep bunkers, sandbag trenches and minefields near the 38th parallel under heavy aerial bombing.",
             "connective": "Initially",
             "question": "Why did Korea freeze into stalemate near the 38th parallel?",
-            "prose_hash": "494b451945"
+            "prose_hash": "74606fc7aa"
           },
           {
             "step": 2,
@@ -6369,7 +6369,8 @@ window.unitData = {
             "stat": "KT 1.4 • Stage 1",
             "html": "From July 1951, neither army could break through without huge losses.",
             "spoken": "Grinding Stalemate and Air Devastation. From July 1951 both sides dug deep bunkers, sandbag trenches and minefields near the 38th parallel under heavy aerial bombing.",
-            "question": "Why did Korea freeze into stalemate near the 38th parallel?"
+            "question": "Why did Korea freeze into stalemate near the 38th parallel?",
+            "paired_prose_hash": "74606fc7aa"
           },
           {
             "badge": "Stage 2",
@@ -11161,8 +11162,8 @@ window.unitData = {
           "question": "What happened when the Tet Offensive began in January 1968?",
           "questionHeading": "What happened when the Tet Offensive began in January 1968?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Before dawn on <strong>31 January 1968</strong>, US optimism shattered across South Vietnam’s cities. Earlier, <strong>General Vo Nguyen Giap</strong> besieged remote <strong>Khe Sanh</strong> to draw American forces away from populated centres. Breaking the lunar New Year truce, 70,000 Vietcong and North Vietnamese troops attacked over one hundred towns and bases.</p><p><span class=\"para-ref\">[1.2]</span> This sudden <strong>Tet Offensive</strong> stunned Washington immediately. Nineteen fighters blasted into Saigon’s <strong>US Embassy</strong> compound while television cameras filmed fierce fighting live. Further north in ancient <strong>Hue</strong>, communist forces held the imperial citadel for twenty-five brutal days. They executed thousands before US Marines retook the ruined city.</p>",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Before dawn on <strong>31 January 1968</strong>, US optimism shattered across South Vietnam’s cities. Earlier, <strong>General Vo Nguyen Giap</strong> besieged remote <strong>Khe Sanh</strong> to draw American forces away from populated centres. Breaking the lunar New Year truce, 70,000 Vietcong and North Vietnamese troops attacked over one hundred towns and bases.</p><p><span class=\"para-ref\">[1.2]</span> This sudden <strong>Tet Offensive</strong> stunned Washington immediately. Nineteen fighters blasted into Saigon’s <strong>US Embassy</strong> compound while television cameras filmed fierce fighting live. Further north in ancient <strong>Hue</strong>, communist forces held the imperial citadel for twenty-five brutal days. They executed thousands before US Marines retook the ruined city.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Before dawn on <strong>31 January 1968</strong>, US hopes of an easy victory cracked across South Vietnam’s cities. Earlier, <strong>General Vo Nguyen Giap</strong> besieged remote <strong>Khe Sanh</strong> to draw American forces away from populated centres. Breaking the lunar New Year truce, 70,000 Vietcong and North Vietnamese troops attacked over one hundred towns and bases.</p><p><span class=\"para-ref\">[1.2]</span> This sudden <strong>Tet Offensive</strong> stunned Washington. Nineteen fighters blasted into Saigon’s <strong>US Embassy</strong> compound while television cameras filmed the gun battle live. Further north in ancient <strong>Hue</strong>, communist forces held the imperial citadel for twenty-five days and executed thousands before US Marines retook the ruined city.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Before dawn on <strong>31 January 1968</strong>, US hopes of an easy victory cracked across South Vietnam’s cities. Earlier, <strong>General Vo Nguyen Giap</strong> besieged remote <strong>Khe Sanh</strong> to draw American forces away from populated centres. Breaking the lunar New Year truce, 70,000 Vietcong and North Vietnamese troops attacked over one hundred towns and bases.</p><p><span class=\"para-ref\">[1.2]</span> This sudden <strong>Tet Offensive</strong> stunned Washington. Nineteen fighters blasted into Saigon’s <strong>US Embassy</strong> compound while television cameras filmed the gun battle live. Further north in ancient <strong>Hue</strong>, communist forces held the imperial citadel for twenty-five days and executed thousands before US Marines retook the ruined city.</p>",
           "level_4": "On 31 January 1968 the Tet Offensive saw 70,000 fighters hit 100+ towns including Saigon’s US Embassy and Hue.",
           "prose_hash": "7f54dec2c8",
           "theme_heading": "Surprise Attacks Across South Vietnam",
@@ -11254,8 +11255,8 @@ window.unitData = {
           "question": "What happened at the village of My Lai in March 1968?",
           "questionHeading": "What happened at the village of My Lai in March 1968?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Days before Johnson’s speech, US Charlie Company entered the hamlet of My Lai on <strong>16 March 1968</strong>. Exhausted by deadly mines and told every resident backed the Vietcong, soldiers braced for fierce combat. Instead, they encountered only women, elderly villagers and young children quietly cooking morning rice beside huts.</p><p><span class=\"para-ref\">[4.2]</span> What unfolded became the infamous <strong>My Lai Massacre</strong>. Ordered forward by platoon leader <strong>Lieutenant William Calley</strong>, troops herded terrified families into muddy drainage ditches. Soldiers shot roughly <strong>500 unarmed civilians</strong> dead without receiving a single enemy bullet in return. The slaughter lasted nearly four grim hours.</p>",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Days before Johnson’s speech, US Charlie Company entered the hamlet of My Lai on <strong>16 March 1968</strong>. Exhausted by deadly mines and told every resident backed the Vietcong, soldiers braced for fierce combat. Instead, they encountered only women, elderly villagers and young children quietly cooking morning rice beside huts.</p><p><span class=\"para-ref\">[4.2]</span> What unfolded became the infamous <strong>My Lai Massacre</strong>. Ordered forward by platoon leader <strong>Lieutenant William Calley</strong>, troops herded terrified families into muddy drainage ditches. Soldiers shot roughly <strong>500 unarmed civilians</strong> dead without receiving a single enemy bullet in return. The slaughter lasted nearly four grim hours.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Days before Johnson’s speech, US Charlie Company entered the hamlet of My Lai on <strong>16 March 1968</strong>. Exhausted by hidden mines and told every resident backed the Vietcong, soldiers expected heavy fighting. Instead, they found only women, older villagers and young children cooking morning rice beside their huts.</p><p><span class=\"para-ref\">[4.2]</span> What followed became the infamous <strong>My Lai Massacre</strong>. Ordered forward by platoon leader <strong>Lieutenant William Calley</strong>, troops herded frightened families into muddy drainage ditches. Soldiers shot roughly <strong>500 unarmed civilians</strong> dead without taking a single enemy shot in return. The killings lasted nearly four hours.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Days before Johnson’s speech, US Charlie Company entered the hamlet of My Lai on <strong>16 March 1968</strong>. Exhausted by hidden mines and told every resident backed the Vietcong, soldiers expected heavy fighting. Instead, they found only women, older villagers and young children cooking morning rice beside their huts.</p><p><span class=\"para-ref\">[4.2]</span> What followed became the infamous <strong>My Lai Massacre</strong>. Ordered forward by platoon leader <strong>Lieutenant William Calley</strong>, troops herded frightened families into muddy drainage ditches. Soldiers shot roughly <strong>500 unarmed civilians</strong> dead without taking a single enemy shot in return. The killings lasted nearly four hours.</p>",
           "level_4": "On 16 March 1968, Charlie Company under Lieutenant William Calley murdered 500 civilians at My Lai.",
           "prose_hash": "13ae773f41",
           "image": "/images/aqa_conflict_asia/l08_b4_lbj_withdrawal_1968.jpg",
@@ -11308,7 +11309,7 @@ window.unitData = {
               }
             ],
             "discussion_prompt": "Why did My Lai shock Americans more deeply than bombing cities from 30,000 feet?",
-            "prose_hash": "d39660107c12"
+            "prose_hash": "b08a513c1f09"
           },
           "pair_bridge": "Hugh Thompson rescue vs Peers Inquiry aerial proof",
           "theme_heading": "Hugh Thompson’s Rescue and 1969 Exposure",
@@ -11329,7 +11330,7 @@ window.unitData = {
           "trigger": "On 31 January 1968 the Tet Offensive saw 70,000 fighters hit 100+ towns including Saigon’s US Embassy and Hue.",
           "desc": "On 31 January 1968 the Tet Offensive saw 70,000 fighters hit 100+ towns including Saigon’s US Embassy and Hue.",
           "connective": "Initially",
-          "prose_hash": "c2e7b0f6db",
+          "prose_hash": "54ba5482b4",
           "heading": "What happened when the Tet Offensive began in January 1968?"
         },
         {
@@ -11377,7 +11378,7 @@ window.unitData = {
           "trigger": "On 16 March 1968, Charlie Company under Lieutenant William Calley murdered 500 civilians at My Lai.",
           "desc": "On 16 March 1968, Charlie Company under Lieutenant William Calley murdered 500 civilians at My Lai.",
           "connective": "Therefore",
-          "prose_hash": "f468a0da0f",
+          "prose_hash": "7f7c6fe183",
           "heading": "What happened at the village of My Lai in March 1968?"
         },
         {
@@ -11412,7 +11413,7 @@ window.unitData = {
             "desc": "On 31 January 1968 the Tet Offensive saw 70,000 fighters hit 100+ towns including Saigon’s US Embassy and Hue.",
             "connective": "Initially",
             "question": "What happened when the Tet Offensive began in January 1968?",
-            "prose_hash": "c2e7b0f6db"
+            "prose_hash": "54ba5482b4"
           },
           {
             "step": 2,
@@ -11451,7 +11452,7 @@ window.unitData = {
             "desc": "On 16 March 1968, Charlie Company under Lieutenant William Calley murdered 500 civilians at My Lai.",
             "connective": "Therefore",
             "question": "What happened at the village of My Lai in March 1968?",
-            "prose_hash": "f468a0da0f"
+            "prose_hash": "7f7c6fe183"
           },
           {
             "step": 5,
@@ -12510,7 +12511,8 @@ window.unitData = {
             "stat": "KT 2.4 • Stage 1",
             "html": "US hopes vanished before dawn on 31 January 1968 .",
             "spoken": "Surprise Attacks Across South Vietnam. On 31 January 1968 the Tet Offensive saw 70,000 fighters hit 100+ towns including Saigon’s US Embassy and Hue.",
-            "question": "What happened when the Tet Offensive began in January 1968?"
+            "question": "What happened when the Tet Offensive began in January 1968?",
+            "paired_prose_hash": "54ba5482b4"
           },
           {
             "badge": "Stage 2",
@@ -12543,7 +12545,8 @@ window.unitData = {
             "stat": "KT 2.4 • Stage 4",
             "html": "Just before Johnson’s speech, on 16 March 1968 , US Charlie Company entered the hamlet of My Lai expecting armed Vietcong units.",
             "spoken": "Tragedy at My Lai on 16 March 1968. On 16 March 1968, Charlie Company under Lieutenant William Calley murdered 500 civilians at My Lai.",
-            "question": "What happened at the village of My Lai in March 1968?"
+            "question": "What happened at the village of My Lai in March 1968?",
+            "paired_prose_hash": "7f7c6fe183"
           },
           {
             "badge": "Stage 5",

@@ -3,154 +3,154 @@
   "voiceKey": "male_historian",
   "blocks": {
     "lesson_4_home_front_dora_b1": {
-      "hash": "c0e45da98c8ef848",
-      "bytes": 187628,
-      "words": 88,
-      "updatedAt": "2026-11-30T00:03:31.691Z"
+      "hash": "d845886e0ec92b19",
+      "bytes": 163917,
+      "words": 94,
+      "updatedAt": "2026-12-28T17:17:26.401Z"
     },
     "lesson_4_home_front_dora_b2": {
-      "hash": "4e82bcef9fa52e47",
-      "bytes": 174956,
-      "words": 86,
-      "updatedAt": "2026-11-30T00:03:32.144Z"
+      "hash": "9d938a3694a6e489",
+      "bytes": 153357,
+      "words": 85,
+      "updatedAt": "2026-12-28T17:17:26.845Z"
     },
     "lesson_4_home_front_dora_b3": {
-      "hash": "cc1555e39abe86fc",
-      "bytes": 198188,
-      "words": 86,
-      "updatedAt": "2026-11-30T00:03:32.563Z"
+      "hash": "c14e4fa10d9c0fc9",
+      "bytes": 155853,
+      "words": 82,
+      "updatedAt": "2026-12-28T17:17:27.322Z"
     },
     "lesson_4_home_front_dora_b4": {
-      "hash": "35d140006d267572",
-      "bytes": 183500,
-      "words": 87,
-      "updatedAt": "2026-11-30T00:03:32.974Z"
+      "hash": "30d8963ed785ff48",
+      "bytes": 159405,
+      "words": 85,
+      "updatedAt": "2026-12-28T17:17:27.779Z"
     },
     "lesson_4_home_front_dora_b5": {
-      "hash": "2733eec2968b3099",
-      "bytes": 182060,
-      "words": 88,
-      "updatedAt": "2026-11-30T00:03:33.390Z"
+      "hash": "f7c05b62b854f94c",
+      "bytes": 167085,
+      "words": 90,
+      "updatedAt": "2026-12-28T17:17:28.502Z"
     },
     "lesson_5_versailles_b1": {
-      "hash": "97db05211c194b7c",
-      "bytes": 175052,
-      "words": 87,
-      "updatedAt": "2026-11-30T00:03:33.799Z"
+      "hash": "ee707587088373e2",
+      "bytes": 164205,
+      "words": 90,
+      "updatedAt": "2026-12-28T17:17:29.029Z"
     },
     "lesson_5_versailles_b2": {
-      "hash": "920525dc6e63faac",
-      "bytes": 183020,
-      "words": 88,
-      "updatedAt": "2026-11-30T00:03:34.254Z"
+      "hash": "19d0d6e46389fdd2",
+      "bytes": 153933,
+      "words": 90,
+      "updatedAt": "2026-12-28T17:17:29.550Z"
     },
     "lesson_5_versailles_b3": {
-      "hash": "30091cce3f0c84c6",
-      "bytes": 188396,
-      "words": 89,
-      "updatedAt": "2026-11-30T00:03:34.707Z"
+      "hash": "a83ef11bd1913a42",
+      "bytes": 182349,
+      "words": 99,
+      "updatedAt": "2026-12-28T17:17:30.329Z"
     },
     "lesson_5_versailles_b4": {
-      "hash": "631f2b618fdbccc6",
-      "bytes": 173708,
-      "words": 86,
-      "updatedAt": "2026-11-30T00:03:35.099Z"
+      "hash": "b4f32c977fed38a6",
+      "bytes": 168525,
+      "words": 89,
+      "updatedAt": "2026-12-28T17:17:30.743Z"
     },
     "lesson_5_versailles_b5": {
-      "hash": "6976552775a9f27c",
-      "bytes": 176300,
-      "words": 88,
-      "updatedAt": "2026-11-30T00:03:35.479Z"
+      "hash": "0abe18c84fa5456b",
+      "bytes": 165069,
+      "words": 86,
+      "updatedAt": "2026-12-28T17:17:31.390Z"
     },
     "lesson_1_enlistment_b1": {
-      "hash": "ad74b29ef8556c36",
-      "bytes": 215468,
-      "words": 97,
-      "updatedAt": "2026-11-30T00:03:08.300Z"
+      "hash": "03a58d5dac405043",
+      "bytes": 164109,
+      "words": 87,
+      "updatedAt": "2026-12-28T17:17:36.110Z"
     },
     "lesson_1_enlistment_b2": {
-      "hash": "d297115256dc1059",
-      "bytes": 184076,
-      "words": 88,
-      "updatedAt": "2026-11-30T00:03:08.864Z"
+      "hash": "da9fe81d52c636f1",
+      "bytes": 137325,
+      "words": 79,
+      "updatedAt": "2026-12-28T17:17:37.310Z"
     },
     "lesson_1_enlistment_b4": {
-      "hash": "02c9e9233b6914f2",
-      "bytes": 176684,
-      "words": 85,
-      "updatedAt": "2026-11-30T00:03:09.610Z"
+      "hash": "5c83caad0442bf98",
+      "bytes": 144141,
+      "words": 84,
+      "updatedAt": "2026-12-28T17:17:39.131Z"
     },
     "lesson_1_enlistment_b5": {
-      "hash": "b829d709872f202c",
-      "bytes": 171020,
-      "words": 92,
-      "updatedAt": "2026-11-30T00:03:09.994Z"
+      "hash": "270ce031500a5e1a",
+      "bytes": 141453,
+      "words": 83,
+      "updatedAt": "2026-12-28T17:17:39.824Z"
     },
     "lesson_2_trenches_haig_b1": {
-      "hash": "21a440f0f3494e60",
-      "bytes": 172076,
-      "words": 86,
-      "updatedAt": "2026-11-30T00:03:10.423Z"
+      "hash": "d75f865a8d7e5af6",
+      "bytes": 158445,
+      "words": 88,
+      "updatedAt": "2026-12-28T17:17:40.333Z"
     },
     "lesson_2_trenches_haig_b2": {
-      "hash": "24b5e0ea9ea857e0",
-      "bytes": 188204,
-      "words": 86,
-      "updatedAt": "2026-11-30T00:03:10.848Z"
+      "hash": "6721f49d128ffd4b",
+      "bytes": 170829,
+      "words": 93,
+      "updatedAt": "2026-12-28T17:17:40.843Z"
     },
     "lesson_2_trenches_haig_b3": {
-      "hash": "0ce8c0654152a17f",
-      "bytes": 196076,
-      "words": 87,
-      "updatedAt": "2026-11-30T00:03:11.272Z"
+      "hash": "1bd0bb6a3f913d8a",
+      "bytes": 183501,
+      "words": 101,
+      "updatedAt": "2026-12-28T17:17:41.339Z"
     },
     "lesson_2_trenches_haig_b4": {
-      "hash": "1400ebd28665eaf8",
-      "bytes": 199244,
-      "words": 87,
-      "updatedAt": "2026-11-30T00:03:11.692Z"
+      "hash": "44710ee225ad8539",
+      "bytes": 216045,
+      "words": 103,
+      "updatedAt": "2026-12-28T17:17:41.823Z"
     },
     "lesson_2_trenches_haig_b5": {
-      "hash": "3193930e39141dc3",
-      "bytes": 197036,
-      "words": 88,
-      "updatedAt": "2026-11-30T00:03:12.136Z"
+      "hash": "1ae212b0d0ddb3b1",
+      "bytes": 195981,
+      "words": 103,
+      "updatedAt": "2026-12-28T17:17:42.287Z"
     },
     "lesson_3_empire_troops_b1": {
-      "hash": "9bb0129b59b5b401",
-      "bytes": 175532,
-      "words": 85,
-      "updatedAt": "2026-11-30T00:03:12.512Z"
+      "hash": "c030ed32bb96a8e6",
+      "bytes": 157869,
+      "words": 84,
+      "updatedAt": "2026-12-28T17:17:42.787Z"
     },
     "lesson_3_empire_troops_b2": {
-      "hash": "f8923d94b7417de5",
-      "bytes": 186668,
-      "words": 87,
-      "updatedAt": "2026-11-30T00:03:12.913Z"
+      "hash": "b53feda7481db414",
+      "bytes": 171981,
+      "words": 89,
+      "updatedAt": "2026-12-28T17:17:43.255Z"
     },
     "lesson_3_empire_troops_b3": {
-      "hash": "846a86767a1dc9ff",
-      "bytes": 182540,
-      "words": 89,
-      "updatedAt": "2026-11-30T00:03:13.334Z"
+      "hash": "adafb6f843c6b5d7",
+      "bytes": 191277,
+      "words": 105,
+      "updatedAt": "2026-12-28T17:17:43.808Z"
     },
     "lesson_3_empire_troops_b4": {
-      "hash": "b33d9a966bb18fcf",
-      "bytes": 198188,
-      "words": 85,
-      "updatedAt": "2026-11-30T00:03:13.788Z"
+      "hash": "2a87a41aae4461d9",
+      "bytes": 149037,
+      "words": 77,
+      "updatedAt": "2026-12-28T17:17:44.260Z"
     },
     "lesson_3_empire_troops_b5": {
-      "hash": "783e12208afe8cfb",
-      "bytes": 211148,
-      "words": 98,
-      "updatedAt": "2026-12-12T22:38:36.619Z"
+      "hash": "3b0bb57bd1ef93ab",
+      "bytes": 163341,
+      "words": 88,
+      "updatedAt": "2026-12-28T17:17:44.663Z"
     },
     "lesson_1_enlistment_b3": {
-      "hash": "38e844e1e4e8a1bb",
-      "bytes": 175724,
-      "words": 90,
-      "updatedAt": "2026-12-12T22:38:28.941Z"
+      "hash": "d39b152178cacde1",
+      "bytes": 147405,
+      "words": 82,
+      "updatedAt": "2026-12-28T17:17:38.637Z"
     }
   }
 }

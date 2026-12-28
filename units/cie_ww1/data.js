@@ -1727,7 +1727,7 @@ export default {
           "heading": "1914–1917: Mud, Rats, Lice & Trench Foot",
           "question": "What everyday hardships made trench life unbearable?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Endless rain turned smashed clay into waist-deep <strong>mud</strong> swallowing mules, guns, and exhausted men. Giant <strong>rats</strong> fed on discarded tins and corpses, scuttling over sleeping faces in pitch dark. Tiny <strong>lice</strong> bred inside warm uniform seams, spreading itchy bites and painful trench fever.</p>\n<p><span class=\"para-ref\">[2.2]</span> Standing in freezing water for days rotted skin and caused <strong>trench foot</strong>, turning toes numb and black until doctors sometimes amputated. Most soldiers rotated through front lines for four days before resting further back, haunted by deafening shellfire.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Most soldiers rotated through frontline trenches for about four days before moving back to rest. Even so, low-lying clay wore them down. Rainwater turned paths into thick <strong>mud</strong>, <strong>rats</strong> fed on discarded tins and unburied bodies, and <strong>lice</strong> in warm uniform seams spread itching and trench fever.</p> <p><span class=\"para-ref\">[2.2]</span> Worse still, standing in freezing water for days cut off circulation and caused <strong>trench foot</strong>, turning toes numb and black until doctors sometimes amputated. Between attacks, constant shellfire left men exhausted even before going over the top.</p>",
           "image": "/images/aqa_conflict_ww1/l06_b2_german_trench_1915.jpg",
           "image_alt": "German soldiers in snow-covered trench keeping watch and resting in winter 1914–1915",
           "caption": "German soldiers resting and standing sentry inside a snow-filled Western Front trench, winter 1914–1915 (Public Domain).",
@@ -1737,7 +1737,7 @@ export default {
           "desc": "Deep mud, rats, lice, freezing rain, and trench foot tormented soldiers across every season in the trenches.",
           "connective": "Climbing out of those trenches meant facing lethal modern firepower.",
           "prose_hash": "4b754cf9fa",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Endless rain turned smashed clay into waist-deep <strong>mud</strong> swallowing mules, guns, and exhausted men. Giant <strong>rats</strong> fed on discarded tins and corpses, scuttling over sleeping faces in pitch dark. Tiny <strong>lice</strong> bred inside warm uniform seams, spreading itchy bites and painful trench fever.</p>\n<p><span class=\"para-ref\">[2.2]</span> Standing in freezing water for days rotted skin and caused <strong>trench foot</strong>, turning toes numb and black until doctors sometimes amputated. Most soldiers rotated through front lines for four days before resting further back, haunted by deafening shellfire.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Most soldiers rotated through frontline trenches for about four days before moving back to rest. Even so, low-lying clay wore them down. Rainwater turned paths into thick <strong>mud</strong>, <strong>rats</strong> fed on discarded tins and unburied bodies, and <strong>lice</strong> in warm uniform seams spread itching and trench fever.</p> <p><span class=\"para-ref\">[2.2]</span> Worse still, standing in freezing water for days cut off circulation and caused <strong>trench foot</strong>, turning toes numb and black until doctors sometimes amputated. Between attacks, constant shellfire left men exhausted even before going over the top.</p>",
           "plate_tabs": [
             {
               "label": "Trench Life",
@@ -1851,7 +1851,7 @@ export default {
             ],
             "outcome": "Before 1918 tactics matured, defensive firepower and mud kept major Western Front attacks trapped in bloody stalemate.",
             "discussion_prompt": "Was the machine gun or the muddy cratered ground of no-man’s-land the bigger reason trench attacks failed before 1918?",
-            "prose_hash": "15b68d4bd040"
+            "prose_hash": "0348cd66e187"
           },
           "theme_heading": "Tanks, Aircraft & Limited Breakthroughs",
           "act_title": "Tanks, Aircraft & Limited Breakthroughs"
@@ -1878,7 +1878,7 @@ export default {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "What everyday hardships made trench life unbearable?",
-          "prose_hash": "cd3cd1a92b"
+          "prose_hash": "a764641aa1"
         },
         {
           "stage_num": 3,
@@ -1940,7 +1940,7 @@ export default {
             "desc": "Endless rain turned smashed clay into waist-deep mud swallowing mules, guns, and exhausted men.",
             "connective": "Climbing out of those trenches meant facing lethal modern firepower.",
             "step": 2,
-            "prose_hash": "cd3cd1a92b"
+            "prose_hash": "a764641aa1"
           },
           {
             "stage": 3,
@@ -2885,7 +2885,7 @@ export default {
             "html": "Armies never dug straight lines because one blast could sweep an entire ditch.",
             "spoken": "Armies never dug straight lines because one blast could sweep an entire ditch. Instead, a trench system zig-zagged into front-line, support, and reserve rows joined by communication trenches. Sandbags topped front walls while duckboards kept boots above pooling rainwater. Between opposing armies stretched no-man’s-land: shattered trees, flooded shell holes, and thick coils of rusted wire. German trenches often ran deeper with dry concrete dugouts because Berlin planned to hold captured land, while Allied ditches stayed shallower for attacking forward.",
             "spokenText": "Armies never dug straight lines because one blast could sweep an entire ditch. Instead, a trench system zig-zagged into front-line, support, and reserve rows joined by communication trenches. Sandbags topped front walls while duckboards kept boots above pooling rainwater. Between opposing armies stretched no-man’s-land: shattered trees, flooded shell holes, and thick coils of rusted wire. German trenches often ran deeper with dry concrete dugouts because Berlin planned to hold captured land, while Allied ditches stayed shallower for attacking forward.",
-            "paired_prose_hash": "8944c71206",
+            "paired_prose_hash": "a764641aa1",
             "question": "How was a Western Front trench system built to protect soldiers?",
             "img": "/images/aqa_conflict_ww1/l06_b1_fire_trench_diagram_1914.jpg",
             "image": "/images/aqa_conflict_ww1/l06_b1_fire_trench_diagram_1914.jpg",
@@ -7089,7 +7089,7 @@ export default {
           "heading": "1914–1918: The British Naval Blockade",
           "question": "How did the British naval blockade slowly strangle Germany?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Controlling the North Sea exits with its superior Grand Fleet, Britain enforced a ruthless <strong>British naval blockade</strong>. Royal Navy cruisers stopped even neutral merchant ships bound for German ports, seizing wheat, meat, rubber, nitrates, and cotton.</p>\n<p><span class=\"para-ref\">[1.2]</span> Deprived of vital imports, Germany suffered crippling shortages of <strong>food, fuel, and raw materials</strong>. Fertiliser vanished, grain harvests plunged, and civilians turned to grim turnip rations while army uniforms wore thin. Unlike loud trench battles, this silent choke tightened slowly every single month.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Controlling the North Sea exits with its superior Grand Fleet, Britain enforced the <strong>British naval blockade</strong>. Royal Navy cruisers stopped even neutral merchant ships bound for German ports, seizing wheat, meat, rubber, nitrates, and cotton.</p> <p><span class=\"para-ref\">[1.2]</span> Cut off from vital imports, Germany faced severe shortages of <strong>food, fuel, and raw materials</strong>. Fertiliser vanished, grain harvests plunged, and civilians survived on turnip rations while army uniforms wore thin. Unlike loud trench battles, this blockade tightened steadily every month.</p>",
           "image": "/images/aqa_conflict_ww1/ki_jackie_fisher.jpg",
           "image_alt": "Portrait photograph of Admiral Sir John (Jackie) Fisher in Royal Navy uniform",
           "caption": "Admiral John “Jackie” Fisher—architect of Britain’s Dreadnought fleet that maintained North Sea supremacy (Public Domain).",
@@ -7099,7 +7099,7 @@ export default {
           "desc": "The British naval blockade cut German imports of food, fuel, and raw materials, causing deep civilian hunger by 1916.",
           "connective": "Trapped inside harbour, Germany’s giant fleet finally sailed out to test Britain.",
           "prose_hash": "2db4281332",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Controlling the North Sea exits with its superior Grand Fleet, Britain enforced a ruthless <strong>British naval blockade</strong>. Royal Navy cruisers stopped even neutral merchant ships bound for German ports, seizing wheat, meat, rubber, nitrates, and cotton.</p>\n<p><span class=\"para-ref\">[1.2]</span> Deprived of vital imports, Germany suffered crippling shortages of <strong>food, fuel, and raw materials</strong>. Fertiliser vanished, grain harvests plunged, and civilians turned to grim turnip rations while army uniforms wore thin. Unlike loud trench battles, this silent choke tightened slowly every single month.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Controlling the North Sea exits with its superior Grand Fleet, Britain enforced the <strong>British naval blockade</strong>. Royal Navy cruisers stopped even neutral merchant ships bound for German ports, seizing wheat, meat, rubber, nitrates, and cotton.</p> <p><span class=\"para-ref\">[1.2]</span> Cut off from vital imports, Germany faced severe shortages of <strong>food, fuel, and raw materials</strong>. Fertiliser vanished, grain harvests plunged, and civilians survived on turnip rations while army uniforms wore thin. Unlike loud trench battles, this blockade tightened steadily every month.</p>",
           "theme_heading": "The British Naval Blockade",
           "act_title": "The British Naval Blockade"
         },
@@ -7221,7 +7221,7 @@ export default {
             ],
             "outcome": "Maintaining the silent blockade and adopting guarded convoys mattered far more than tactical ship losses at Jutland.",
             "discussion_prompt": "Why did Germany’s February 1917 return to unrestricted submarine warfare prove to be a strategic disaster for Berlin?",
-            "prose_hash": "a0904d7d92f9"
+            "prose_hash": "b52dbf7fc9b4"
           },
           "theme_heading": "The Allied Convoy System",
           "act_title": "The Allied Convoy System"
@@ -7237,7 +7237,7 @@ export default {
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did the British naval blockade slowly strangle Germany?",
-          "prose_hash": "ebabb739fb"
+          "prose_hash": "638d55f128"
         },
         {
           "stage_num": 2,
@@ -7298,7 +7298,7 @@ export default {
             "desc": "Controlling the North Sea exits with its superior Grand Fleet, Britain enforced a ruthless British naval blockade.",
             "connective": "Trapped inside harbour, Germany’s giant fleet finally sailed out to test Britain.",
             "step": 1,
-            "prose_hash": "ebabb739fb"
+            "prose_hash": "638d55f128"
           },
           {
             "stage": 2,
@@ -8232,7 +8232,8 @@ export default {
             "img": "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg",
             "image": "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg",
             "caption": "Oil painting depicting the dramatic night destroyer action during the Battle of Jutland, 31 May–1 June 1916 (Public Domain).",
-            "mode": "contain"
+            "mode": "contain",
+            "paired_prose_hash": "638d55f128"
           },
           {
             "num": 1,
@@ -13068,7 +13069,7 @@ export default {
           "question": "What immediate financial rescue did US entry provide?",
           "options": [
             "Cancelled debts",
-            "Gold bullion aid",
+            "Gold bar shipments",
             "Emergency loans",
             "Free wheat ships"
           ],

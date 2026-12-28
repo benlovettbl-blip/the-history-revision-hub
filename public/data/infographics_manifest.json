@@ -4021,12 +4021,6 @@
       "topic": "Enquiry 01: 1914 & The Rush to the Colours",
       "type": "visual_story_sheet",
       "cinemaMode": true,
-      "audio": "/audio/visual_sheets/great_war_part2/l01_cinema.mp3?v=2d1f523c",
-      "durationSec": 151.5,
-      "stepNum": 1,
-      "stepTotal": 5,
-      "lessonIndex": 0,
-      "ktBadge": "Year 9 • Enquiry 1",
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/gw_recruitment_queue_1914.jpg",
@@ -4048,12 +4042,6 @@
       "topic": "Enquiry 02: Trench Warfare, the Somme & Combined Arms (1914–1918)",
       "type": "visual_story_sheet",
       "cinemaMode": true,
-      "audio": "/audio/visual_sheets/great_war_part2/l02_cinema.mp3?v=123741ff",
-      "durationSec": 155.3,
-      "stepNum": 2,
-      "stepTotal": 5,
-      "lessonIndex": 1,
-      "ktBadge": "Year 9 • Enquiry 2",
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/great_war_part2/maps/gw2_map_l2_western_front_stalemate_somme_1914_18.svg",
@@ -4061,7 +4049,7 @@
       "keyPoints": [
         "Stage 1 (Autumn 1914): 400 Miles of Dug-In Deadlock — 400-Mile Front: North Sea to Swiss Border",
         "Stage 2 (1915): Zig-Zags, Wire & Deep Dugouts — 3-Tier Trenches & 30ft Concrete Dugouts",
-        "Stage 3 (1915–1916): Trench Foot & Shell Shock — Freezing Mud & Relentless Heavy Howitzers",
+        "Stage 3 (1915–1916): Trench Foot & Shell Shock — Freezing Mud & Heavy Heavy Howitzers",
         "Stage 4 (1 July 1916): Catastrophe on the Somme — 1 July 1916: 57,470 Casualties in One Day",
         "Stage 5 (1916–1918): Tanks, Barrages & Combined Arms — 1916–1918: Tanks & Creeping Barrages Break Lines",
         "⚡ Outcome (By Nov 1918): Victory Bought in Heavy Blood — 72,000 Missing Named at Thiepval Memorial"
@@ -4075,12 +4063,6 @@
       "topic": "Enquiry 03: Global Empire & The Forgotten Fronts (1914–1918)",
       "type": "visual_story_sheet",
       "cinemaMode": true,
-      "audio": "/audio/visual_sheets/great_war_part2/l03_cinema.mp3?v=cda19c58",
-      "durationSec": 162.2,
-      "stepNum": 3,
-      "stepTotal": 5,
-      "lessonIndex": 2,
-      "ktBadge": "Year 9 • Enquiry 3",
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/ludhiana_sikhs_marseille_1914.jpg",
@@ -4102,12 +4084,6 @@
       "topic": "Enquiry 04: The Home Front & Women’s Total War (1914–1918)",
       "type": "visual_story_sheet",
       "cinemaMode": true,
-      "audio": "/audio/visual_sheets/great_war_part2/l04_cinema.mp3?v=0f2814fc",
-      "durationSec": 154.4,
-      "stepNum": 4,
-      "stepTotal": 5,
-      "lessonIndex": 3,
-      "ktBadge": "Year 9 • Enquiry 4",
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/great_war_part2/gw2_l4_b3_forbes_the_munition_girls_1918.jpg",
@@ -4129,12 +4105,6 @@
       "topic": "Enquiry 05: The Treaty of Versailles & The Flawed Peace (1918–1919)",
       "type": "visual_story_sheet",
       "cinemaMode": true,
-      "audio": "/audio/visual_sheets/great_war_part2/l05_cinema.mp3?v=ea74672a",
-      "durationSec": 166.7,
-      "stepNum": 5,
-      "stepTotal": 5,
-      "lessonIndex": 4,
-      "ktBadge": "Year 9 • Enquiry 5",
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/great_war_part2/gw2_l5_s2_big_four_paris_1919.jpg",
@@ -22511,12 +22481,12 @@
       "thumbUrl": "/images/early_modern_empires/eme_l1_constantinople_1453.jpg",
       "interactiveUrl": "/units/early_modern_empires/visual_sheets/lesson_01_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1453–1566): Cannon Smoke Over Constantinople — Cannon Smoke Over Constantinople",
-        "Stage 2 (1453–1566): Devshirme, Janissaries & Millets — Devshirme, Janissaries & Millets",
-        "Stage 3 (1453–1566): Suleiman the Lawgiver’s Empire — Suleiman the Lawgiver’s Empire",
-        "Stage 4 (1453–1566): Hurrem Sultan Inside Topkapi Palace — Hurrem Sultan Inside Topkapi Palace",
-        "Stage 5 (1453–1566): Domes, Merit, and Enduring Power — Domes, Merit, and Enduring Power",
-        "Big Verdict (1453–1566): Outcome: Three-Continent Power — Outcome: Three-Continent Power"
+        "Stage 1 (1453): Cannon Smoke Over Constantinople — 1453",
+        "Stage 2 (1453–1520): Devshirme, Janissaries & Millets — 1453–1520",
+        "Stage 3 (1520–1566): Suleiman the Lawgiver’s Empire — 1520–1566",
+        "Stage 4 (1520s–1558): Hurrem Sultan Inside Topkapi Palace — 1520s–1558",
+        "Stage 5 (1550–1566): Domes, Merit, and Enduring Power — 1550–1566",
+        "Big Verdict (1453–1566): Outcome: Three-Continent Power — Unit Synthesis"
       ]
     },
     {
@@ -22527,8 +22497,8 @@
       "topic": "Enquiry 2: Mughal India: Babur, Akbar & Nur Jahan (1526–1658)",
       "type": "visual_story_sheet",
       "cinemaMode": true,
-      "audio": "/audio/visual_sheets/early_modern_empires/l02_cinema.mp3?v=2014398e",
-      "durationSec": 131.4,
+      "audio": "/audio/visual_sheets/early_modern_empires/l02_cinema.mp3?v=2cd64a6f",
+      "durationSec": 131.7,
       "stepNum": 2,
       "stepTotal": 6,
       "lessonIndex": 1,
@@ -22538,12 +22508,12 @@
       "thumbUrl": "/images/early_modern_empires/eme_l2_taj_mahal_agra.jpg",
       "interactiveUrl": "/units/early_modern_empires/visual_sheets/lesson_02_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1526–1658): Babur’s Cannons at Panipat — Babur’s Cannons at Panipat",
-        "Stage 2 (1526–1658): Akbar, Todar Mal, and Sulh-i-kul — Akbar, Todar Mal, and Sulh-i-kul",
-        "Stage 3 (1526–1658): A Quarter of the World’s Wealth — A Quarter of the World’s Wealth",
-        "Stage 4 (1526–1658): Empress Nur Jahan’s Sovereignty — Empress Nur Jahan’s Sovereignty",
-        "Stage 5 (1526–1658): Shah Jahan & Global Significance — Shah Jahan & Global Significance",
-        "Big Verdict (1526–1658): Outcome: 25% of World Output — Outcome: 25% of World Output"
+        "Stage 1 (1526): Babur’s Cannons at Panipat — 1526",
+        "Stage 2 (1556–1605): Akbar, Todar Mal, and Sulh-i-kul — 1556–1605",
+        "Stage 3 (1560s–1650s): A Quarter of the World’s Wealth — 1560s–1650s",
+        "Stage 4 (1611–1627): Empress Nur Jahan’s Sovereignty — 1611–1627",
+        "Stage 5 (1631–1658): Shah Jahan & Global Significance — 1631–1658",
+        "Big Verdict (1526–1658): Outcome: 25% of World Output — Unit Synthesis"
       ]
     },
     {
@@ -22554,8 +22524,8 @@
       "topic": "Enquiry 3: Ming & Qing China: Zheng He, Forbidden City & Silver (1405–1750)",
       "type": "visual_story_sheet",
       "cinemaMode": true,
-      "audio": "/audio/visual_sheets/early_modern_empires/l03_cinema.mp3?v=28e0326b",
-      "durationSec": 132.9,
+      "audio": "/audio/visual_sheets/early_modern_empires/l03_cinema.mp3?v=bc01fd07",
+      "durationSec": 135.8,
       "stepNum": 3,
       "stepTotal": 6,
       "lessonIndex": 2,
@@ -22565,12 +22535,12 @@
       "thumbUrl": "/images/early_modern_empires/eme_l3_forbidden_city_hall.jpg",
       "interactiveUrl": "/units/early_modern_empires/visual_sheets/lesson_03_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1405–1750): Zheng He’s Giant Treasure Fleets — Zheng He’s Giant Treasure Fleets",
-        "Stage 2 (1405–1750): The Maritime Turn and Forbidden City — The Maritime Turn and Forbidden City",
-        "Stage 3 (1405–1750): Silver, Porcelain & Single Whip — Silver, Porcelain & Single Whip",
-        "Stage 4 (1405–1750): Manchu Qing & Emperor Kangxi — Manchu Qing & Emperor Kangxi",
-        "Stage 5 (1405–1750): Change & Continuity in China — Change & Continuity in China",
-        "Big Verdict (1405–1750): Outcome: China’s Silver Gravity — Outcome: China’s Silver Gravity"
+        "Stage 1 (1405–1433): Zheng He’s Giant Treasure Fleets — 1405–1433",
+        "Stage 2 (1449–1477): The Maritime Turn and Forbidden City — 1449–1477",
+        "Stage 3 (1580s): Silver, Porcelain & Single Whip — 1580s",
+        "Stage 4 (1644–1722): Manchu Qing & Emperor Kangxi — 1644–1722",
+        "Stage 5 (1750): Change & Continuity in China — 1750",
+        "Big Verdict (1405–1750): Outcome: China’s Silver Gravity — Unit Synthesis"
       ]
     },
     {
@@ -22592,12 +22562,12 @@
       "thumbUrl": "/images/early_modern_empires/eme_l4_gutenberg_bible.jpg",
       "interactiveUrl": "/units/early_modern_empires/visual_sheets/lesson_04_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1450–1705): Metal Letters in Mainz — Metal Letters in Mainz",
-        "Stage 2 (1450–1705): Islamic & Greek Scientific Debt — Islamic & Greek Scientific Debt",
-        "Stage 3 (1450–1705): Print Shatters Old Skies (1543) — Print Shatters Old Skies (1543)",
-        "Stage 4 (1450–1705): Galileo’s Telescope & Trial — Galileo’s Telescope & Trial",
-        "Stage 5 (1450–1705): Merian, Newton & Empirical Proof — Merian, Newton & Empirical Proof",
-        "Big Verdict (1450–1705): Outcome: Empirical Proof Wins — Outcome: Empirical Proof Wins"
+        "Stage 1 (1450–1500): Metal Letters in Mainz — 1450–1500",
+        "Stage 2 (1450–1572): Islamic & Greek Scientific Debt — 1450–1572",
+        "Stage 3 (1543): Print Shatters Old Skies (1543) — 1543",
+        "Stage 4 (1610–1633): Galileo’s Telescope & Trial — 1610–1633",
+        "Stage 5 (1660–1705): Merian, Newton & Empirical Proof — 1660–1705",
+        "Big Verdict (1450–1705): Outcome: Empirical Proof Wins — Unit Synthesis"
       ]
     },
     {
@@ -22619,12 +22589,12 @@
       "thumbUrl": "/images/early_modern_empires/eme_l5_sacsayhuaman_cusco.jpg",
       "interactiveUrl": "/units/early_modern_empires/visual_sheets/lesson_05_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1492–1615): Tenochtitlán & Inca Andes — Tenochtitlán & Inca Andes",
-        "Stage 2 (1492–1615): Malintzin, Allies & Smallpox — Malintzin, Allies & Smallpox",
-        "Stage 3 (1492–1615): Civil War, Cajamarca, and Resistance — Civil War, Cajamarca, and Resistance",
-        "Stage 4 (1492–1615): Khipu Cords and Surviving Voices — Khipu Cords and Surviving Voices",
-        "Stage 5 (1492–1615): Potosí Silver & Global Exchange — Potosí Silver & Global Exchange",
-        "Big Verdict (1492–1615): Outcome: Global Silver & Loss — Outcome: Global Silver & Loss"
+        "Stage 1 (1492–1519): Tenochtitlán & Inca Andes — 1492–1519",
+        "Stage 2 (1519–1521): Malintzin, Allies & Smallpox — 1519–1521",
+        "Stage 3 (1532–1572): Civil War, Cajamarca, and Resistance — 1532–1572",
+        "Stage 4 (1552–1615): Khipu Cords and Surviving Voices — 1552–1615",
+        "Stage 5 (1545–1600s): Potosí Silver & Global Exchange — 1545–1600s",
+        "Big Verdict (1492–1615): Outcome: Global Silver & Loss — Unit Synthesis"
       ]
     },
     {
@@ -22646,12 +22616,12 @@
       "thumbUrl": "/images/early_modern_empires/eme_l6_manila_galleon_goods.jpg",
       "interactiveUrl": "/units/early_modern_empires/visual_sheets/lesson_06_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1450–1750): Ruling Diverse Imperial Peoples — Ruling Diverse Imperial Peoples",
-        "Stage 2 (1450–1750): One Silver Coin Around the World — One Silver Coin Around the World",
-        "Stage 3 (1450–1750): The Traditional Eurocentric View — The Traditional Eurocentric View",
-        "Stage 4 (1450–1750): The Modern Global View — The Modern Global View",
-        "Stage 5 (1450–1750): Weighing Both Views of 1700 — Weighing Both Views of 1700",
-        "Big Verdict (1450–1750): Outcome: Asia Led in 1700 — Outcome: Asia Led in 1700"
+        "Stage 1 (1450–1700): Ruling Diverse Imperial Peoples — 1450–1700",
+        "Stage 2 (1545–1700): One Silver Coin Around the World — 1545–1700",
+        "Stage 3 (1570–1950): The Traditional Eurocentric View — 1570–1950",
+        "Stage 4 (1997–2000): The Modern Global View — 1997–2000",
+        "Stage 5 (1700): Weighing Both Views of 1700 — 1700",
+        "Big Verdict (1450–1750): Outcome: Asia Led in 1700 — Unit Synthesis"
       ]
     }
   ],
@@ -22664,8 +22634,8 @@
       "topic": "Enquiry 1: Tsarist Collapse & the Two Russian Revolutions (1900–1917)",
       "type": "visual_story_sheet",
       "cinemaMode": true,
-      "audio": "/audio/visual_sheets/russia_china_revolutions/l01_cinema.mp3?v=57601e8d",
-      "durationSec": 143.1,
+      "audio": "/audio/visual_sheets/russia_china_revolutions/l01_cinema.mp3?v=a878a40d",
+      "durationSec": 142.8,
       "stepNum": 1,
       "stepTotal": 6,
       "lessonIndex": 0,
@@ -22745,8 +22715,8 @@
       "topic": "Enquiry 4: Building Red China: Reform, Women’s Rights & the Great Leap Forward (1949–1962)",
       "type": "visual_story_sheet",
       "cinemaMode": true,
-      "audio": "/audio/visual_sheets/russia_china_revolutions/l04_cinema.mp3?v=a116c7ef",
-      "durationSec": 152.1,
+      "audio": "/audio/visual_sheets/russia_china_revolutions/l04_cinema.mp3?v=4888f1b1",
+      "durationSec": 152.2,
       "stepNum": 4,
       "stepTotal": 6,
       "lessonIndex": 3,

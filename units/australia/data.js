@@ -2235,7 +2235,7 @@ export default {
             "trigger": "After losing the Thirteen American Colonies in 1783, Britain could no longer transport convicts across the Atlantic, packing thousands of prisoners into filthy, rotting prison hulks along the River Thames.",
             "connective": "Created an unbearable overcrowding and disease crisis in London, forcing the British government to seek a remote penal colony on the other side of the globe.",
             "question": "Why did losing America in 1783 lead Britain to send convicts to Botany Bay?",
-            "prose_hash": "0e7bb3c361",
+            "prose_hash": "71d732c303",
             "para_ref": "[2.1]"
           },
           {
@@ -2247,7 +2247,7 @@ export default {
             "trigger": "Captain Arthur Phillip assembled 11 sailing ships at Portsmouth carrying roughly 750 convicts, 250 Royal Marines, and two years of salted rations, sailing 15,000 miles via Tenerife, Rio, and Cape Town.",
             "connective": "Executed one of history’s greatest maritime logistical feats, arriving at Botany Bay in January 1788 with remarkably low mortality (under 50 deaths during the eight-month crossing).",
             "question": "How did Arthur Phillip keep convict deaths low on the First Fleet voyage?",
-            "prose_hash": "d339803120",
+            "prose_hash": "450673cd86",
             "para_ref": "[2.2]"
           },
           {
@@ -2259,7 +2259,7 @@ export default {
             "trigger": "Finding Botany Bay exposed to heavy ocean surf and lacking fresh water, Phillip relocated the fleet eight miles north to Port Jackson, raising the Union Jack at Sydney Cove beside a clear freshwater stream.",
             "connective": "Founded the permanent settlement of Sydney, clearing ancient eucalyptus woodland to build crude wattle-and-daub huts, tents, and blacksmith forges.",
             "question": "Why did Phillip move the 1788 settlement from Botany Bay to Sydney Cove?",
-            "prose_hash": "8920ef970c",
+            "prose_hash": "92407487d7",
             "para_ref": "[2.3]"
           },
           {
@@ -2271,7 +2271,7 @@ export default {
             "trigger": "Poor sandy soil, blistering heat, broken farming tools, and the shipwreck of the supply ship HMS Guardian reduced the colony to near-starvation, cutting weekly flour rations to just two pounds per person.",
             "connective": "Pushed the penal settlement to the absolute brink of total collapse, forcing Phillip to send 200 convicts to Norfolk Island to harvest wild seabirds and pine timber.",
             "question": "Why did the new penal colony nearly starve during its first two years?",
-            "prose_hash": "279b8e8ea4",
+            "prose_hash": "825f1faa03",
             "para_ref": "[2.4]"
           },
           {
@@ -2321,7 +2321,7 @@ export default {
           "question": "Why did losing America in 1783 lead Britain to send convicts to Botany Bay?",
           "questionHeading": "Why did losing America in 1783 lead Britain to send convicts to Botany Bay?",
           "focusClue": "Why did losing America in 1783 lead Britain to send convicts to Botany Bay?",
-          "prose_hash": "0e7bb3c361"
+          "prose_hash": "71d732c303"
         },
         {
           "step": 2,
@@ -2355,7 +2355,7 @@ export default {
           "question": "How did Arthur Phillip keep convict deaths low on the First Fleet voyage?",
           "questionHeading": "How did Arthur Phillip keep convict deaths low on the First Fleet voyage?",
           "focusClue": "How did Arthur Phillip keep convict deaths low on the First Fleet voyage?",
-          "prose_hash": "d339803120"
+          "prose_hash": "450673cd86"
         },
         {
           "step": 3,
@@ -2389,7 +2389,7 @@ export default {
           "question": "Why did Phillip move the 1788 settlement from Botany Bay to Sydney Cove?",
           "questionHeading": "Why did Phillip move the 1788 settlement from Botany Bay to Sydney Cove?",
           "focusClue": "Why did Phillip move the 1788 settlement from Botany Bay to Sydney Cove?",
-          "prose_hash": "8920ef970c"
+          "prose_hash": "92407487d7"
         },
         {
           "step": 4,
@@ -2423,7 +2423,7 @@ export default {
           "question": "Why did the new penal colony nearly starve during its first two years?",
           "questionHeading": "Why did the new penal colony nearly starve during its first two years?",
           "focusClue": "Why did the new penal colony nearly starve during its first two years?",
-          "prose_hash": "279b8e8ea4"
+          "prose_hash": "825f1faa03"
         },
         {
           "step": 5,
@@ -2695,7 +2695,7 @@ export default {
         {
           "act": 1,
           "title": "The American Crisis & The Thames Prison Hulks (1783–1786)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Damp river mist seeped through old warships moored along the Thames in 1783. Britain’s harsh <strong>Bloody Code</strong> hanged or exiled people for over two hundred minor thefts. Meanwhile, the loss of American colonies shut Britain’s old Atlantic convict ports for good.</p>\n<p class=\"prose-p\">County gaols burst at the seams, forcing guards to cram thousands of prisoners into dark floating <strong>prison hulks</strong>. Typhus fever ripped through crowded decks below waterline. To clear London’s rotting hulks, Prime Minister <strong>William Pitt</strong> ordered a remote penal camp at <strong>Botany Bay</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> After losing the American colonies in 1783, Britain could no longer ship convicts across the Atlantic. Under its harsh <strong>Bloody Code</strong>, courts hanged or exiled people for over two hundred minor thefts. With no overseas ports left, county gaols soon filled past breaking point.</p><p class=\"prose-p\">Guards crammed thousands of prisoners into dark floating <strong>prison hulks</strong> moored along the Thames, where typhus fever spread fast. To clear London’s rotting ships, Prime Minister <strong>William Pitt</strong> ordered a distant penal colony at <strong>Botany Bay</strong>.</p>",
           "sources": [
             {
               "letter": "A",
@@ -2723,7 +2723,7 @@ export default {
               "story_bridge": "Showing rows of stripped warships moored along the harbour, this view captures the overflowing prison hulks that pushed Britain toward Botany Bay."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Damp river mist seeped through old warships moored along the Thames in 1783. Britain’s harsh <strong>Bloody Code</strong> hanged or exiled people for over two hundred minor thefts. Meanwhile, the loss of American colonies shut Britain’s old Atlantic convict ports for good.</p>\n<p class=\"prose-p\">County gaols burst at the seams, forcing guards to cram thousands of prisoners into dark floating <strong>prison hulks</strong>. Typhus fever ripped through crowded decks below waterline. To clear London’s rotting hulks, Prime Minister <strong>William Pitt</strong> ordered a remote penal camp at <strong>Botany Bay</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> After losing the American colonies in 1783, Britain could no longer ship convicts across the Atlantic. Under its harsh <strong>Bloody Code</strong>, courts hanged or exiled people for over two hundred minor thefts. With no overseas ports left, county gaols soon filled past breaking point.</p><p class=\"prose-p\">Guards crammed thousands of prisoners into dark floating <strong>prison hulks</strong> moored along the Thames, where typhus fever spread fast. To clear London’s rotting ships, Prime Minister <strong>William Pitt</strong> ordered a distant penal colony at <strong>Botany Bay</strong>.</p>",
           "concept_widget": {
             "layout": "domino",
             "placement": "post_stage_5",
@@ -2755,13 +2755,13 @@ export default {
               }
             ],
             "discussion_prompt": "Was Botany Bay chosen mainly to punish criminals or empty overflowing Thames hulks?",
-            "prose_hash": "c40ba586215d"
+            "prose_hash": "9cbd980f44c4"
           }
         },
         {
           "act": 2,
           "title": "Outfitting the First Fleet (May 1787 – Jan 1788)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Salt wind snapped at Portsmouth sails in May 1787 as <strong>Captain Arthur Phillip</strong> mustered his <strong>First Fleet</strong>. Eleven wooden ships carried around <strong>750 convicts</strong> and <strong>250 marines</strong> across 15,000 miles of sea with two years of rations stowed below.</p>\n<p class=\"prose-p\">Phillip refused to treat prisoners like doomed cargo. He ordered fresh deck air, clean holds, soap, and calls at <strong>Rio de Janeiro</strong> and <strong>Cape Town</strong> for fruit, meat, and clean water. Fewer than <strong>fifty convicts</strong> died along the eight-month crossing.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In May 1787, <strong>Captain Arthur Phillip</strong> sailed from Portsmouth in command of the <strong>First Fleet</strong>. His eleven ships carried about <strong>750 convicts</strong> and <strong>250 marines</strong> across 15,000 miles of ocean, packed with two years of rations.</p><p class=\"prose-p\">Unlike many jailers of his day, Phillip refused to treat prisoners as doomed cargo. He ordered fresh deck air, clean holds, soap, and supply stops at <strong>Rio de Janeiro</strong> and <strong>Cape Town</strong> for fruit, meat, and water. Fewer than <strong>fifty convicts</strong> died on the eight-month voyage.</p>",
           "image": "/images/ks3_aus/aus_l2_b1_first_fleet_portsmouth_bradley_1787.jpg",
           "image_alt": "13 May 1787 watercolour by Lieutenant William Bradley inscribed Sirius, Supply & Convoy: Needle point E.N.E. 3 miles, showing the 11 ships of the First Fleet sailing past the Isle of Wight from Portsmouth.",
           "caption": "The 13 May 1787 watercolour by Lieutenant William Bradley showing HMS Sirius, HMS Supply, and the First Fleet convoy departing Portsmouth past the Needles on their 15,000-mile voyage to New South Wales (State Library of New South Wales Safe 1/14).",
@@ -2792,12 +2792,12 @@ export default {
               "story_bridge": "Recorded aboard Lady Penrhyn before sailing, this surgeon’s folio reveals exact convict headcounts, uneven shipboard doctors, and East India Company tea charters."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Salt wind snapped at Portsmouth sails in May 1787 as <strong>Captain Arthur Phillip</strong> mustered his <strong>First Fleet</strong>. Eleven wooden ships carried around <strong>750 convicts</strong> and <strong>250 marines</strong> across 15,000 miles of sea with two years of rations stowed below.</p>\n<p class=\"prose-p\">Phillip refused to treat prisoners like doomed cargo. He ordered fresh deck air, clean holds, soap, and calls at <strong>Rio de Janeiro</strong> and <strong>Cape Town</strong> for fruit, meat, and clean water. Fewer than <strong>fifty convicts</strong> died along the eight-month crossing.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In May 1787, <strong>Captain Arthur Phillip</strong> sailed from Portsmouth in command of the <strong>First Fleet</strong>. His eleven ships carried about <strong>750 convicts</strong> and <strong>250 marines</strong> across 15,000 miles of ocean, packed with two years of rations.</p><p class=\"prose-p\">Unlike many jailers of his day, Phillip refused to treat prisoners as doomed cargo. He ordered fresh deck air, clean holds, soap, and supply stops at <strong>Rio de Janeiro</strong> and <strong>Cape Town</strong> for fruit, meat, and water. Fewer than <strong>fifty convicts</strong> died on the eight-month voyage.</p>"
         },
         {
           "act": 3,
           "title": "Founding Sydney Cove (January 1788)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Shallow surf pounded sandy shoals when Phillip’s fleet entered <strong>Kamay</strong>, Botany Bay, in January 1788. London reports proved dangerously wrong: swampy marshes surrounded dry sand with no river to slake a thousand thirsty people.</p>\n<p class=\"prose-p\">Phillip rowed eight miles north into deep <strong>Port Jackson</strong> to scout a safer shore. Inside <strong>Warrane</strong>, renamed <strong>Sydney Cove</strong>, spring water met deep shelter on Gadigal Country. On <strong>26 January 1788</strong>, marines felled timber and raised the Union Jack.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> When the fleet reached <strong>Kamay</strong>, Botany Bay, in January 1788, Phillip quickly realised London’s reports were dangerously wrong. Swamps ringed dry sand, leaving no fresh river to water a thousand thirsty people.</p><p class=\"prose-p\">Phillip rowed eight miles north into deep <strong>Port Jackson</strong> to scout a safer landing. Inside <strong>Warrane</strong>, which he renamed <strong>Sydney Cove</strong>, fresh spring water met sheltered anchorage on Gadigal Country. On <strong>26 January 1788</strong>, marines felled trees and raised the Union Jack.</p>",
           "sources": [
             {
               "letter": "C",
@@ -2825,7 +2825,7 @@ export default {
               "story_bridge": "Surveyed by a convict three months after landing, Fowkes’s neat map traces Sydney Cove’s layout while hiding the hunger and cold inside."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Shallow surf pounded sandy shoals when Phillip’s fleet entered <strong>Kamay</strong>, Botany Bay, in January 1788. London reports proved dangerously wrong: swampy marshes surrounded dry sand with no river to slake a thousand thirsty people.</p>\n<p class=\"prose-p\">Phillip rowed eight miles north into deep <strong>Port Jackson</strong> to scout a safer shore. Inside <strong>Warrane</strong>, renamed <strong>Sydney Cove</strong>, spring water met deep shelter on Gadigal Country. On <strong>26 January 1788</strong>, marines felled timber and raised the Union Jack.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> When the fleet reached <strong>Kamay</strong>, Botany Bay, in January 1788, Phillip quickly realised London’s reports were dangerously wrong. Swamps ringed dry sand, leaving no fresh river to water a thousand thirsty people.</p><p class=\"prose-p\">Phillip rowed eight miles north into deep <strong>Port Jackson</strong> to scout a safer landing. Inside <strong>Warrane</strong>, which he renamed <strong>Sydney Cove</strong>, fresh spring water met sheltered anchorage on Gadigal Country. On <strong>26 January 1788</strong>, marines felled trees and raised the Union Jack.</p>",
           "image": "/images/ks3_aus/aus_l2_cameo_arthur_phillip_wheatley_1786.jpg",
           "image_alt": "1786–1787 oval oil portrait by Francis Wheatley RA of Captain Arthur Phillip in Royal Navy uniform holding rolled plans inscribed New South Wales 1787",
           "caption": "Francis Wheatley RA, \"Captain Arthur Phillip, Royal Navy\" (1786–1787, Mitchell Library, State Library of New South Wales, ML 124): Holding the 1787 plans for New South Wales, Governor Phillip rejected shallow Botany Bay in January 1788 and founded the colony at Sydney Cove.",
@@ -2989,7 +2989,7 @@ export default {
         {
           "act": 4,
           "title": "The Starvation Years (1788–1790)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Cheap iron axes bent and snapped against gnarled gumwood around Sydney Cove between 1788 and 1790. Few city-bred convicts knew how to plough, and damp English wheat seed rotted inside thin sandy soil while supply ships stayed overdue.</p>\n<p class=\"prose-p\">Famine tightened in December 1789 when the supply vessel <strong>HMS <em>Guardian</em></strong> hit an Antarctic <strong>iceberg</strong> and spoiled vital flour. While Eora families netted fish nearby, <strong>Governor Phillip</strong> slashed rations equally for convicts and guards, shipping two hundred mouths to fertile <strong>Norfolk Island</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Between 1788 and 1790, the new colony came close to starving. Few city-bred convicts knew how to farm, poor iron axes broke against hard gumwood, and English wheat seed failed in the thin sandy soil.</p><p class=\"prose-p\">Food ran dangerously low in December 1789 after the supply ship <strong>HMS <em>Guardian</em></strong> struck an <strong>iceberg</strong> and lost vital flour. While Eora families fished nearby, <strong>Governor Phillip</strong> cut rations equally for convicts and guards and sent two hundred mouths to fertile <strong>Norfolk Island</strong>.</p>",
           "sources": [
             {
               "letter": "D",
@@ -3021,7 +3021,7 @@ export default {
           ],
           "image": "/images/ks3_aus/aus_l2_b3_sydney_cove_port_jackson_bradley_1788.jpg",
           "caption": "The 1788 watercolour view of Sydney Cove, Port Jackson by First Fleet officer William Bradley (Mitchell Library, State Library of New South Wales): Isolated 15,000 miles from Britain, the infant penal settlement nearly starved between 1788 and 1790 when sandy soil and broken hoes ruined early crops.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Cheap iron axes bent and snapped against gnarled gumwood around Sydney Cove between 1788 and 1790. Few city-bred convicts knew how to plough, and damp English wheat seed rotted inside thin sandy soil while supply ships stayed overdue.</p>\n<p class=\"prose-p\">Famine tightened in December 1789 when the supply vessel <strong>HMS <em>Guardian</em></strong> hit an Antarctic <strong>iceberg</strong> and spoiled vital flour. While Eora families netted fish nearby, <strong>Governor Phillip</strong> slashed rations equally for convicts and guards, shipping two hundred mouths to fertile <strong>Norfolk Island</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Between 1788 and 1790, the new colony came close to starving. Few city-bred convicts knew how to farm, poor iron axes broke against hard gumwood, and English wheat seed failed in the thin sandy soil.</p><p class=\"prose-p\">Food ran dangerously low in December 1789 after the supply ship <strong>HMS <em>Guardian</em></strong> struck an <strong>iceberg</strong> and lost vital flour. While Eora families fished nearby, <strong>Governor Phillip</strong> cut rations equally for convicts and guards and sent two hundred mouths to fertile <strong>Norfolk Island</strong>.</p>",
           "image_alt": "1788 watercolour by Lieutenant William Bradley showing HMS Sirius and Supply anchored in Sydney Cove, Port Jackson, before cleared eucalyptus bush, tents, timber huts, and the British flag."
         },
         {
@@ -3939,7 +3939,7 @@ export default {
             "html": "Losing America in 1783 stopped Britain shipping convicts west. As jails overflowed under the <strong>Bloody Code</strong>, typhus-ridden <strong>prison hulks</strong> pushed Britain to pick <strong>Botany Bay</strong>.",
             "spoken": "How did Britain build its first convict penal colony at Sydney Cove? <short pause> Losing America in 1783 stopped Britain shipping convicts west. As jails overflowed under the Bloody Code , typhus-ridden prison hulks pushed Britain to pick Botany Bay .",
             "badge": "Stage 1",
-            "paired_prose_hash": "0e7bb3c361",
+            "paired_prose_hash": "71d732c303",
             "connective": "How did Britain build its first convict penal colony at Sydney Cove?",
             "prose_hash": "0e7bb3c361"
           },
@@ -3952,7 +3952,7 @@ export default {
             "html": "Governor <strong>Arthur Phillip</strong> led <strong>11 ships</strong> and over 750 convicts across 15,000 miles. Strict clean water and fresh air kept <strong>voyage deaths below fifty</strong>.",
             "spoken": "In May 1787, the First Fleet set sail. <short pause> Governor Arthur Phillip led 11 ships and over 750 convicts across 15,000 miles. Strict clean water and fresh air kept voyage deaths below fifty .",
             "badge": "Stage 2",
-            "paired_prose_hash": "d339803120",
+            "paired_prose_hash": "450673cd86",
             "connective": "In May 1787, the First Fleet set sail.",
             "prose_hash": "d339803120",
             "svgConfig": {
@@ -3976,7 +3976,7 @@ export default {
             "html": "Botany Bay proved swampy, shallow, and unsafe. Phillip rowed north to <strong>Port Jackson</strong>, founding <strong>Sydney Cove</strong> beside fresh water on <strong>26 January 1788</strong>.",
             "spoken": "Yet Botany Bay was unfit for a town. <short pause> Botany Bay proved swampy, shallow, and unsafe. Phillip rowed north to Port Jackson , founding Sydney Cove beside fresh water on the twenty-sixth of January 1788 .",
             "badge": "Stage 3",
-            "paired_prose_hash": "8920ef970c",
+            "paired_prose_hash": "92407487d7",
             "connective": "Yet Botany Bay was unfit for a town.",
             "prose_hash": "8920ef970c",
             "svgConfig": {
@@ -4016,7 +4016,7 @@ export default {
             "html": "Sandy soil ruined grain and hoes snapped on roots. When supply ship <strong>HMS Guardian</strong> hit an iceberg, Phillip slashed <strong>rations</strong> to stop <strong>starvation</strong>.",
             "spoken": "Within months, the young settlement nearly starved. <short pause> Sandy soil ruined grain and hoes snapped on roots. When supply ship HMS Guardian hit an iceberg, Phillip slashed rations to stop starvation .",
             "badge": "Stage 4",
-            "paired_prose_hash": "279b8e8ea4",
+            "paired_prose_hash": "825f1faa03",
             "connective": "Within months, the young settlement nearly starved.",
             "prose_hash": "279b8e8ea4"
           },

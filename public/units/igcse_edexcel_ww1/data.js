@@ -1874,7 +1874,7 @@ export default {
           "heading": "1897–1905: Kaiser Wilhelm II & Weltpolitik",
           "question": "What did Kaiser Wilhelm II aim to achieve through Weltpolitik?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Until 1890, Chancellor Otto von Bismarck kept Germany focused on European security rather than overseas expansion. That caution ended when young <strong>Kaiser Wilhelm II</strong> dismissed Bismarck and took personal charge. Proud, impulsive, and envious of his British cousins’ global empire, the Kaiser adopted <strong>Weltpolitik</strong>—\"World Policy\"—declaring that Germany deserved \"a place in the sun\".</p>\n<p><span class=\"para-ref\">[1.2]</span> Under <strong>Kaiser Wilhelm II’s foreign policy</strong>, Germany demanded colonial territory, overseas trade markets, and global respect equal to Britain. Wilhelm’s boastful speeches, including his 1896 telegram congratulating Boer rebels fighting British influence, convinced London that <strong>Splendid Isolation</strong> was no longer safe while an aggressive, unpredictable Germany sought world power.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Until 1890, Chancellor Otto von Bismarck kept Germany focused on European security rather than overseas expansion. That caution ended when young <strong>Kaiser Wilhelm II</strong> dismissed Bismarck and took personal charge. Proud and envious of his British cousins’ global empire, the Kaiser adopted <strong>Weltpolitik</strong>, meaning \"World Policy\", declaring that Germany deserved \"a place in the sun\".</p> <p><span class=\"para-ref\">[1.2]</span> Under <strong>Kaiser Wilhelm II’s foreign policy</strong>, Germany demanded colonial territory, overseas trade markets, and global respect equal to Britain. Wilhelm’s boastful speeches, including his 1896 telegram congratulating Boer rebels fighting British influence, convinced London that <strong>Splendid Isolation</strong> was no longer safe while an aggressive, unpredictable Germany sought world power.</p>",
           "image": "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
           "image_alt": "Formal studio portrait photograph of German Emperor Kaiser Wilhelm II in military uniform (1902)",
           "caption": "Kaiser Wilhelm II of Germany, whose ambitious Weltpolitik (\"World Policy\") demanded colonies and a mighty battle fleet (Public Domain).",
@@ -1884,7 +1884,7 @@ export default {
           "desc": "Until 1890, Chancellor Otto von Bismarck kept Germany focused on European security rather than overseas expansion.",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "83ca0cd4fc",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Until 1890, Chancellor Otto von Bismarck kept Germany focused on European security rather than overseas expansion. That caution ended when young <strong>Kaiser Wilhelm II</strong> dismissed Bismarck and took personal charge. Proud, impulsive, and envious of his British cousins’ global empire, the Kaiser adopted <strong>Weltpolitik</strong>—\"World Policy\"—declaring that Germany deserved \"a place in the sun\".</p>\n<p><span class=\"para-ref\">[1.2]</span> Under <strong>Kaiser Wilhelm II’s foreign policy</strong>, Germany demanded colonial territory, overseas trade markets, and global respect equal to Britain. Wilhelm’s boastful speeches, including his 1896 telegram congratulating Boer rebels fighting British influence, convinced London that <strong>Splendid Isolation</strong> was no longer safe while an aggressive, unpredictable Germany sought world power.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Until 1890, Chancellor Otto von Bismarck kept Germany focused on European security rather than overseas expansion. That caution ended when young <strong>Kaiser Wilhelm II</strong> dismissed Bismarck and took personal charge. Proud and envious of his British cousins’ global empire, the Kaiser adopted <strong>Weltpolitik</strong>, meaning \"World Policy\", declaring that Germany deserved \"a place in the sun\".</p> <p><span class=\"para-ref\">[1.2]</span> Under <strong>Kaiser Wilhelm II’s foreign policy</strong>, Germany demanded colonial territory, overseas trade markets, and global respect equal to Britain. Wilhelm’s boastful speeches, including his 1896 telegram congratulating Boer rebels fighting British influence, convinced London that <strong>Splendid Isolation</strong> was no longer safe while an aggressive, unpredictable Germany sought world power.</p>",
           "theme_heading": "Kaiser Wilhelm II & Weltpolitik",
           "act_title": "Kaiser Wilhelm II & Weltpolitik"
         },
@@ -1976,7 +1976,7 @@ export default {
           "heading": "1912–1914: European Rearmament on Land & Sea",
           "question": "How did European rearmament by 1914 increase the likelihood of war?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Alongside warships, <strong>European rearmament</strong> exploded across the continent on land. Between 1910 and 1914, military spending jumped by 73% in Germany and roughly 40% in Russia. France extended compulsory military service from two years to three in 1913 to match Germany’s larger population, while German Krupp factories forged heavy siege cannons.</p>\n<p><span class=\"para-ref\">[5.2]</span> Worst of all, Russia launched a \"Great Programme\" in 1913—financed by French loans—to build strategic railways and expand its army by 1917. German commanders warned the Kaiser that Germany’s advantage was shrinking fast. Rather than creating safety, rearmament bred a fatal \"now or never\" mindset in Berlin.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Alongside warships, <strong>European rearmament</strong> exploded across the continent on land. Between 1910 and 1914, military spending jumped by 73% in Germany and roughly 40% in Russia. France extended compulsory military service from two years to three in 1913 to match Germany’s larger population, while German Krupp factories forged heavy siege cannons.</p> <p><span class=\"para-ref\">[5.2]</span> Worst of all, Russia launched a \"Great Programme\" in 1913, funded by French loans, to build strategic railways and expand its army by 1917. German commanders warned the Kaiser that Germany’s advantage was shrinking fast. Rather than creating safety, rearmament bred a fatal \"now or never\" mindset in Berlin.</p>",
           "image": null,
           "image_alt": "",
           "caption": "",
@@ -2022,9 +2022,9 @@ export default {
                 "value_label": "17 ships"
               }
             ],
-            "prose_hash": "8d3e852f898c"
+            "prose_hash": "aef71e945916"
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Alongside warships, <strong>European rearmament</strong> exploded across the continent on land. Between 1910 and 1914, military spending jumped by 73% in Germany and roughly 40% in Russia. France extended compulsory military service from two years to three in 1913 to match Germany’s larger population, while German Krupp factories forged heavy siege cannons.</p>\n<p><span class=\"para-ref\">[5.2]</span> Worst of all, Russia launched a \"Great Programme\" in 1913—financed by French loans—to build strategic railways and expand its army by 1917. German commanders warned the Kaiser that Germany’s advantage was shrinking fast. Rather than creating safety, rearmament bred a fatal \"now or never\" mindset in Berlin.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Alongside warships, <strong>European rearmament</strong> exploded across the continent on land. Between 1910 and 1914, military spending jumped by 73% in Germany and roughly 40% in Russia. France extended compulsory military service from two years to three in 1913 to match Germany’s larger population, while German Krupp factories forged heavy siege cannons.</p> <p><span class=\"para-ref\">[5.2]</span> Worst of all, Russia launched a \"Great Programme\" in 1913, funded by French loans, to build strategic railways and expand its army by 1917. German commanders warned the Kaiser that Germany’s advantage was shrinking fast. Rather than creating safety, rearmament bred a fatal \"now or never\" mindset in Berlin.</p>",
           "theme_heading": "European Rearmament on Land & Sea",
           "act_title": "European Rearmament on Land & Sea"
         }
@@ -2039,7 +2039,7 @@ export default {
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "What did Kaiser Wilhelm II aim to achieve through Weltpolitik?",
-          "prose_hash": "d5f2a5fefa"
+          "prose_hash": "fd91c27e23"
         },
         {
           "stage_num": 2,
@@ -2083,7 +2083,7 @@ export default {
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "How did European rearmament by 1914 increase the likelihood of war?",
-          "prose_hash": "8d3e852f89"
+          "prose_hash": "aef71e9459"
         }
       ],
       "causal_domino_spine": {
@@ -2100,7 +2100,7 @@ export default {
             "desc": "Until 1890, Chancellor Otto von Bismarck kept Germany focused on European security rather than overseas expansion.",
             "connective": "Tensions pushed events closer to the next turning point.",
             "step": 1,
-            "prose_hash": "d5f2a5fefa"
+            "prose_hash": "fd91c27e23"
           },
           {
             "stage": 2,
@@ -2148,7 +2148,7 @@ export default {
             "desc": "Alongside warships, European rearmament exploded across the continent on land.",
             "connective": "This turning point reshaped the conflict.",
             "step": 5,
-            "prose_hash": "8d3e852f89"
+            "prose_hash": "aef71e9459"
           }
         ]
       },
@@ -3080,7 +3080,8 @@ export default {
             "img": "/images/aqa_conflict_ww1/l02_banner_dreadnought_squadron_1910.jpg",
             "image": "/images/aqa_conflict_ww1/l02_banner_dreadnought_squadron_1910.jpg",
             "caption": "British Dreadnought battleship squadron exercising prior to 1914 (Public Domain).",
-            "pos": "50% 35%"
+            "pos": "50% 35%",
+            "paired_prose_hash": "fd91c27e23"
           },
           {
             "num": 1,
@@ -3147,7 +3148,7 @@ export default {
             "html": "In February 1906, Britain launched HMS Dreadnought, a revolutionary all-big-gun, turbine-powered battleship faster and deadlier than anything afloat.",
             "spoken": "In February 1906, Britain launched HMS Dreadnought, a revolutionary all-big-gun, turbine-powered battleship faster and deadlier than anything afloat. Yet Dreadnought unexpectedly wiped out Britain’s huge lead in older warships overnight. Both nations now started a brand-new contest almost from zero. The resulting Anglo-German naval race gripped public imagination. In 1909, fears of secret German building sparked British crowds to chant \"We want eight, and we won’t wait!\". Parliament funded eight new dreadnoughts in one year. By 1914, Britain led by 29 dreadnoughts to 17, yet bitter distrust lingered.",
             "spokenText": "In February 1906, Britain launched HMS Dreadnought, a revolutionary all-big-gun, turbine-powered battleship faster and deadlier than anything afloat. Yet Dreadnought unexpectedly wiped out Britain’s huge lead in older warships overnight. Both nations now started a brand-new contest almost from zero. The resulting Anglo-German naval race gripped public imagination. In 1909, fears of secret German building sparked British crowds to chant \"We want eight, and we won’t wait!\". Parliament funded eight new dreadnoughts in one year. By 1914, Britain led by 29 dreadnoughts to 17, yet bitter distrust lingered.",
-            "paired_prose_hash": "cff42a92f6",
+            "paired_prose_hash": "aef71e9459",
             "question": "How did HMS Dreadnought intensify the Anglo-German naval race after 1906?",
             "img": "/images/aqa_conflict_ww1/l02_b4_hms_neptune_1909.jpg",
             "image": "/images/aqa_conflict_ww1/l02_b4_hms_neptune_1909.jpg",
@@ -4716,7 +4717,7 @@ export default {
           "heading": "23–28 Jul 1914: Mobilisation & Germany’s Two-Front Gamble",
           "question": "Why did Russian mobilisation in July trigger German declarations of war?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia. On 30 July, Tsar Nicholas II ordered full Russian <strong>mobilisation</strong>—calling millions of reservists to railway stations. In Berlin, generals panicked: Germany’s entire strategy rested on striking France first while slow Russian railways were still gathering troops.</p>\n<p><span class=\"para-ref\">[3.2]</span> Because German commanders insisted mobilisation meant war, diplomacy collapsed within hours. Germany demanded Russia halt mobilisation, then issued rapid <strong>declarations of war</strong> against Russia on 1 August and France on 3 August. Now Berlin’s generals put their master war blueprint—the <strong>Schlieffen Plan</strong>—into immediate motion.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia. On 30 July, Tsar Nicholas II ordered full Russian <strong>mobilisation</strong>, calling millions of reservists to railway stations. In Berlin, generals panicked: Germany’s entire strategy rested on striking France first while slow Russian railways were still gathering troops.</p> <p><span class=\"para-ref\">[3.2]</span> Because German commanders insisted mobilisation meant war, diplomacy collapsed within hours. Germany demanded Russia halt mobilisation, then issued rapid <strong>declarations of war</strong> against Russia on 1 August and France on 3 August. Now Berlin’s generals put their master war plan, the <strong>Schlieffen Plan</strong>, into action.</p>",
           "image": "/images/aqa_conflict_ww1/l04_b4_mobilisation_trains_1914.jpg",
           "image_alt": "1914 press photograph of cheering French soldiers boarding mobilisation trains departing Paris in August 1914",
           "caption": "Soldiers boarding mobilisation trains in Paris in August 1914 as rigid railway timetables swept Europe into war (Public Domain).",
@@ -4726,7 +4727,7 @@ export default {
           "desc": "Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia.",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "dc85db510e",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia. On 30 July, Tsar Nicholas II ordered full Russian <strong>mobilisation</strong>—calling millions of reservists to railway stations. In Berlin, generals panicked: Germany’s entire strategy rested on striking France first while slow Russian railways were still gathering troops.</p>\n<p><span class=\"para-ref\">[3.2]</span> Because German commanders insisted mobilisation meant war, diplomacy collapsed within hours. Germany demanded Russia halt mobilisation, then issued rapid <strong>declarations of war</strong> against Russia on 1 August and France on 3 August. Now Berlin’s generals put their master war blueprint—the <strong>Schlieffen Plan</strong>—into immediate motion.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia. On 30 July, Tsar Nicholas II ordered full Russian <strong>mobilisation</strong>, calling millions of reservists to railway stations. In Berlin, generals panicked: Germany’s entire strategy rested on striking France first while slow Russian railways were still gathering troops.</p> <p><span class=\"para-ref\">[3.2]</span> Because German commanders insisted mobilisation meant war, diplomacy collapsed within hours. Germany demanded Russia halt mobilisation, then issued rapid <strong>declarations of war</strong> against Russia on 1 August and France on 3 August. Now Berlin’s generals put their master war plan, the <strong>Schlieffen Plan</strong>, into action.</p>",
           "theme_heading": "Mobilisation & Germany’s Two-Front Gamble",
           "act_title": "Mobilisation & Germany’s Two-Front Gamble"
         },
@@ -4834,7 +4835,7 @@ export default {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did Russian mobilisation in July trigger German declarations of war?",
-          "prose_hash": "dc85db510e"
+          "prose_hash": "395d3ca4b0"
         },
         {
           "stage_num": 4,
@@ -4897,7 +4898,7 @@ export default {
             "desc": "Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia.",
             "connective": "Tensions pushed events closer to the next turning point.",
             "step": 3,
-            "prose_hash": "dc85db510e"
+            "prose_hash": "395d3ca4b0"
           },
           {
             "stage": 4,
@@ -5884,7 +5885,7 @@ export default {
             "html": "Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand.",
             "spoken": "Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand. Yet Vienna delayed for nearly a month to secure German backing first. On 5 July, Kaiser Wilhelm II issued the famous Blank Cheque, promising full German military support for whatever action Austria-Hungary took against Serbia—even if Russia intervened. Emboldened during the July Crisis, Vienna delivered an intentionally humiliating 48-hour ultimatum to Belgrade on 23 July, demanding Austrian police operate inside Serbia. Desperate for peace, Serbia accepted nine of ten demands—yet Austria rejected the reply and declared war on 28 July, shelling Belgrade the next day.",
             "spokenText": "Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand. Yet Vienna delayed for nearly a month to secure German backing first. On 5 July, Kaiser Wilhelm II issued the famous Blank Cheque, promising full German military support for whatever action Austria-Hungary took against Serbia—even if Russia intervened. Emboldened during the July Crisis, Vienna delivered an intentionally humiliating 48-hour ultimatum to Belgrade on 23 July, demanding Austrian police operate inside Serbia. Desperate for peace, Serbia accepted nine of ten demands—yet Austria rejected the reply and declared war on 28 July, shelling Belgrade the next day.",
-            "paired_prose_hash": "cc7d9ac48b",
+            "paired_prose_hash": "395d3ca4b0",
             "question": "How did the German Blank Cheque push Austria-Hungary into war with Serbia?",
             "img": "/images/aqa_conflict_ww1/l04_b3_blank_cheque_allies.jpg",
             "image": "/images/aqa_conflict_ww1/l04_b3_blank_cheque_allies.jpg",
@@ -7444,7 +7445,7 @@ export default {
           "heading": "1914–1917: Mud, Rats, Lice & Trench Foot",
           "question": "What everyday hardships made trench life unbearable?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p>[2.1] Endless Flanders rain turned churned clay into waist-deep mud swallowing mules, guns, and exhausted soldiers alike. Giant rats fed on discarded tins and unburied corpses, scuttling over sleeping men in darkness. Tiny lice bred inside warm uniform seams, spreading miserable itching and painful trench fever across whole battalions.</p><p>[2.2] Standing in freezing water for days rotted skin and caused <strong>trench foot</strong>, turning toes numb and swollen until doctors sometimes amputated limbs. Most infantry rotated through front lines for four days before moving back to rest, haunted by deafening bombardments and constant risk of snipers.</p>",
+          "text": "<p>[2.1] Most infantry rotated through frontline trenches for about four days before moving back to rest camps. Even so, low-lying Flanders clay wore men down. Rainwater swallowed boots and guns, rats fed on discarded tins and unburied bodies, and lice in warm uniform seams spread itching and trench fever across whole battalions.</p><p>[2.2] Worse still, standing in freezing water for days cut off circulation and caused <strong>trench foot</strong>, swelling toes until doctors sometimes amputated limbs. Between attacks, soldiers still lived with constant shellfire and the risk of snipers watching every parapet.</p>",
           "image": "/images/aqa_conflict_ww1/l06_b2_german_trench_1915.jpg",
           "image_alt": "German soldiers in snow-covered trench keeping watch and resting in winter 1914–1915",
           "caption": "German soldiers resting and standing sentry inside a snow-filled Western Front trench, winter 1914–1915 (Public Domain).",
@@ -7454,7 +7455,7 @@ export default {
           "desc": "Endless rain turned smashed clay into waist-deep mud swallowing mules, guns, and exhausted men.",
           "connective": "Climbing out of those trenches meant facing lethal modern firepower.",
           "prose_hash": "4b754cf9fa",
-          "content": "<p>[2.1] Endless Flanders rain turned churned clay into waist-deep mud swallowing mules, guns, and exhausted soldiers alike. Giant rats fed on discarded tins and unburied corpses, scuttling over sleeping men in darkness. Tiny lice bred inside warm uniform seams, spreading miserable itching and painful trench fever across whole battalions.</p><p>[2.2] Standing in freezing water for days rotted skin and caused <strong>trench foot</strong>, turning toes numb and swollen until doctors sometimes amputated limbs. Most infantry rotated through front lines for four days before moving back to rest, haunted by deafening bombardments and constant risk of snipers.</p>",
+          "content": "<p>[2.1] Most infantry rotated through frontline trenches for about four days before moving back to rest camps. Even so, low-lying Flanders clay wore men down. Rainwater swallowed boots and guns, rats fed on discarded tins and unburied bodies, and lice in warm uniform seams spread itching and trench fever across whole battalions.</p><p>[2.2] Worse still, standing in freezing water for days cut off circulation and caused <strong>trench foot</strong>, swelling toes until doctors sometimes amputated limbs. Between attacks, soldiers still lived with constant shellfire and the risk of snipers watching every parapet.</p>",
           "plate_tabs": [
             {
               "label": "Trench Life",
@@ -7563,7 +7564,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why did deadly new inventions like poison gas, flamethrowers, and early tanks fail to break trench stalemate before 1918?",
-            "prose_hash": "0a0b2e851d6f"
+            "prose_hash": "438b34757d68"
           },
           "theme_heading": "Tanks, Aircraft & Limited Breakthroughs",
           "act_title": "Tanks, Aircraft & Limited Breakthroughs"
@@ -7590,7 +7591,7 @@ export default {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "What everyday hardships made trench life unbearable?",
-          "prose_hash": "ca20134130"
+          "prose_hash": "cdea877d91"
         },
         {
           "stage_num": 3,
@@ -7652,7 +7653,7 @@ export default {
             "desc": "Endless rain turned smashed clay into waist-deep mud swallowing mules, guns, and exhausted men.",
             "connective": "Climbing out of those trenches meant facing lethal modern firepower.",
             "step": 2,
-            "prose_hash": "ca20134130"
+            "prose_hash": "cdea877d91"
           },
           {
             "stage": 3,
@@ -8633,7 +8634,7 @@ export default {
             "html": "Armies never dug straight lines because one blast could sweep an entire ditch.",
             "spoken": "Armies never dug straight lines because one blast could sweep an entire ditch. Instead, a trench system zig-zagged into front-line, support, and reserve rows joined by communication trenches. Sandbags topped front walls while duckboards kept boots above pooling rainwater. Between opposing armies stretched no-man’s-land: shattered trees, flooded shell holes, and thick coils of rusted wire. German trenches often ran deeper with dry concrete dugouts because Berlin planned to hold captured land, while Allied ditches stayed shallower for attacking forward.",
             "spokenText": "Armies never dug straight lines because one blast could sweep an entire ditch. Instead, a trench system zig-zagged into front-line, support, and reserve rows joined by communication trenches. Sandbags topped front walls while duckboards kept boots above pooling rainwater. Between opposing armies stretched no-man’s-land: shattered trees, flooded shell holes, and thick coils of rusted wire. German trenches often ran deeper with dry concrete dugouts because Berlin planned to hold captured land, while Allied ditches stayed shallower for attacking forward.",
-            "paired_prose_hash": "8944c71206",
+            "paired_prose_hash": "cdea877d91",
             "question": "How was a Western Front trench system built to protect soldiers?",
             "img": "/images/aqa_conflict_ww1/l06_b1_fire_trench_diagram_1914.jpg",
             "image": "/images/aqa_conflict_ww1/l06_b1_fire_trench_diagram_1914.jpg",
@@ -8810,7 +8811,7 @@ export default {
           "heading": "Feb–Dec 1916: Verdun: Bleeding France White",
           "question": "Why did Verdun become such a devastating battle of attrition?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p>[1.1] In February 1916, German commander Erich von Falkenhayn attacked the historic fortress city of <strong>Verdun</strong>. Rather than chasing rapid breakthrough, Falkenhayn’s plan to bleed France white aimed to force proud French leaders to pour endless divisions into a devastating artillery trap overlooking narrow valley ridges.</p><p>[1.2] Under General Philippe Pétain, determined <strong>French defence</strong> kept supply lorries rolling ceaselessly along the Sacred Way road, rotating units rapidly through shattered ruins. Ten months of relentless shelling inflicted over 700,000 combined casualties. Rather than knocking France out, Verdun exhausted German reserves nearly as severely as French defenders.</p>",
+          "text": "<p>[1.1] In February 1916, German commander Erich von Falkenhayn attacked the historic fortress city of <strong>Verdun</strong>. Rather than chasing a rapid breakthrough, he aimed to bleed France white by forcing French leaders to pour division after division into a deadly artillery trap overlooking narrow valley ridges.</p><p>[1.2] Under General Philippe Pétain, steady <strong>French defence</strong> kept supply lorries rolling along the Sacred Way road, rotating units through ruined forts. Ten months of heavy shelling inflicted over 700,000 combined casualties. Rather than knocking France out, Verdun drained German reserves nearly as badly as French defenders.</p>",
           "image": "/images/aqa_conflict_ww1/l07_b1_verdun_fort_douaumont_1916.jpg",
           "image_alt": "Modern photograph of the Douaumont Ossuary memorial and cemetery overlooking the Verdun battlefield",
           "caption": "Douaumont Ossuary and cemetery at Verdun today—holding remains of over 130,000 unidentified French and German soldiers (Public Domain).",
@@ -8820,7 +8821,7 @@ export default {
           "desc": "In February 1916, German commander Erich von Falkenhayn targeted the historic fortress city of Verdun .",
           "connective": "To take pressure off bleeding France, Britain launched an enormous summer offensive.",
           "prose_hash": "3eff289a5c",
-          "content": "<p>[1.1] In February 1916, German commander Erich von Falkenhayn attacked the historic fortress city of <strong>Verdun</strong>. Rather than chasing rapid breakthrough, Falkenhayn’s plan to bleed France white aimed to force proud French leaders to pour endless divisions into a devastating artillery trap overlooking narrow valley ridges.</p><p>[1.2] Under General Philippe Pétain, determined <strong>French defence</strong> kept supply lorries rolling ceaselessly along the Sacred Way road, rotating units rapidly through shattered ruins. Ten months of relentless shelling inflicted over 700,000 combined casualties. Rather than knocking France out, Verdun exhausted German reserves nearly as severely as French defenders.</p>",
+          "content": "<p>[1.1] In February 1916, German commander Erich von Falkenhayn attacked the historic fortress city of <strong>Verdun</strong>. Rather than chasing a rapid breakthrough, he aimed to bleed France white by forcing French leaders to pour division after division into a deadly artillery trap overlooking narrow valley ridges.</p><p>[1.2] Under General Philippe Pétain, steady <strong>French defence</strong> kept supply lorries rolling along the Sacred Way road, rotating units through ruined forts. Ten months of heavy shelling inflicted over 700,000 combined casualties. Rather than knocking France out, Verdun drained German reserves nearly as badly as French defenders.</p>",
           "theme_heading": "Verdun: Bleeding France White",
           "act_title": "Verdun: Bleeding France White"
         },
@@ -8832,7 +8833,7 @@ export default {
           "heading": "1 Jul 1916: The Battle of the Somme: Haig & First Day",
           "question": "Why did the first day of the Somme produce mass casualties?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p>[2.1] On 1 July 1916, British commander Sir Douglas Haig opened the <strong>Battle of the Somme</strong> largely to draw German guns off hard-pressed Verdun. A week-long bombardment fired 1.5 million shells meant to shred thick barbed wire and crush German concrete bunkers before infantry attacked.</p><p>[2.2] Tragically, many faulty shells failed to explode while defenders survived safely inside deep chalk dugouts. Heavily laden British volunteers walked slowly across no-man’s-land at 7:30 a.m. into rising German machine guns. Britain suffered <strong>57,470 British casualties</strong> that morning—19,240 dead—devastating hometown Pals battalions.</p>",
+          "text": "<p>[2.1] On 1 July 1916, British commander Sir Douglas Haig opened the <strong>Battle of the Somme</strong> largely to draw German guns off hard-pressed Verdun. A week-long bombardment fired 1.5 million shells meant to shred thick barbed wire and crush German concrete bunkers before infantry attacked.</p><p>[2.2] Tragically, many faulty shells failed to explode while defenders survived safely inside deep chalk dugouts. Heavily laden British volunteers walked slowly across no-man’s-land at 7:30 a.m. into rising German machine guns. Britain suffered <strong>57,470 British casualties</strong> that morning, including 19,240 dead, devastating hometown Pals battalions.</p>",
           "image": "/images/aqa_conflict_ww1/l07_b2_somme_hawthorn_ridge_1916.jpg",
           "image_alt": "Massive explosion cloud of the Hawthorn Ridge mine on the Somme, 1 July 1916",
           "caption": "Hawthorn Ridge mine detonation erupting above the Somme front lines on the opening morning, 1 July 1916 (Public Domain).",
@@ -8842,7 +8843,7 @@ export default {
           "desc": "On 1 July 1916, British commander Sir Douglas Haig opened the Battle of the Somme to relieve pressure on Verdun.",
           "connective": "Through autumn, British forces learned hard new battlefield methods.",
           "prose_hash": "c031ffbaa5",
-          "content": "<p>[2.1] On 1 July 1916, British commander Sir Douglas Haig opened the <strong>Battle of the Somme</strong> largely to draw German guns off hard-pressed Verdun. A week-long bombardment fired 1.5 million shells meant to shred thick barbed wire and crush German concrete bunkers before infantry attacked.</p><p>[2.2] Tragically, many faulty shells failed to explode while defenders survived safely inside deep chalk dugouts. Heavily laden British volunteers walked slowly across no-man’s-land at 7:30 a.m. into rising German machine guns. Britain suffered <strong>57,470 British casualties</strong> that morning—19,240 dead—devastating hometown Pals battalions.</p>",
+          "content": "<p>[2.1] On 1 July 1916, British commander Sir Douglas Haig opened the <strong>Battle of the Somme</strong> largely to draw German guns off hard-pressed Verdun. A week-long bombardment fired 1.5 million shells meant to shred thick barbed wire and crush German concrete bunkers before infantry attacked.</p><p>[2.2] Tragically, many faulty shells failed to explode while defenders survived safely inside deep chalk dugouts. Heavily laden British volunteers walked slowly across no-man’s-land at 7:30 a.m. into rising German machine guns. Britain suffered <strong>57,470 British casualties</strong> that morning, including 19,240 dead, devastating hometown Pals battalions.</p>",
           "theme_heading": "The Battle of the Somme: Haig & First Day",
           "act_title": "The Battle of the Somme: Haig & First Day"
         },
@@ -8932,7 +8933,7 @@ export default {
           "heading": "1916–1917: Price of Attrition & Remembering the Dead",
           "question": "What did 1916–1917 attrition achieve for either alliance?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p>[5.1] Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele shattered the Western Front openly. Yet relentless attrition hollowed out Germany’s experienced officer corps. It forced fresh imperial regiments—including African, Indian, ANZAC, Canadian, and West Indian troops—onto Europe’s battered battlefields in immense global scale.</p><p>[5.2] By late 1917, strains looked unbearable. Following France’s disastrous Nivelle Offensive in spring 1917, thousands of French soldiers joined army <strong>mutinies</strong> refusing suicidal attacks until Pétain restored morale. Britain stood depleted, Germany grew hungry, and vast stone memorials later rose across Flanders honouring missing sons forever.</p>",
+          "text": "<p>[5.1] Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele broke the Western Front open. Yet steady attrition hollowed out Germany’s experienced officer corps. It also drew fresh imperial regiments, including African, Indian, ANZAC, Canadian, and West Indian troops, onto Europe’s battlefields on a global scale.</p><p>[5.2] By late 1917, the strain showed everywhere. After France’s failed Nivelle Offensive in spring 1917, thousands of French soldiers joined army <strong>mutinies</strong>, refusing hopeless attacks until Pétain restored morale. Britain stood worn down, Germany grew hungry, and vast stone memorials later rose across Flanders to honour the missing.</p>",
           "image": "/images/aqa_conflict_ww1/l07_b5_bwir_somme_1916.jpg",
           "image_alt": "Soldiers of the British West Indies Regiment stacked with shells in camp during the Somme campaign, 1916",
           "caption": "Men of the British West Indies Regiment stacking artillery shells during the Somme campaign, September 1916 (Public Domain).",
@@ -8942,7 +8943,7 @@ export default {
           "desc": "Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele broke the trench deadlock openly.",
           "connective": "Meanwhile, far to the east, a totally different kind of war tore empires apart.",
           "prose_hash": "25449df158",
-          "content": "<p>[5.1] Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele shattered the Western Front openly. Yet relentless attrition hollowed out Germany’s experienced officer corps. It forced fresh imperial regiments—including African, Indian, ANZAC, Canadian, and West Indian troops—onto Europe’s battered battlefields in immense global scale.</p><p>[5.2] By late 1917, strains looked unbearable. Following France’s disastrous Nivelle Offensive in spring 1917, thousands of French soldiers joined army <strong>mutinies</strong> refusing suicidal attacks until Pétain restored morale. Britain stood depleted, Germany grew hungry, and vast stone memorials later rose across Flanders honouring missing sons forever.</p>",
+          "content": "<p>[5.1] Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele broke the Western Front open. Yet steady attrition hollowed out Germany’s experienced officer corps. It also drew fresh imperial regiments, including African, Indian, ANZAC, Canadian, and West Indian troops, onto Europe’s battlefields on a global scale.</p><p>[5.2] By late 1917, the strain showed everywhere. After France’s failed Nivelle Offensive in spring 1917, thousands of French soldiers joined army <strong>mutinies</strong>, refusing hopeless attacks until Pétain restored morale. Britain stood worn down, Germany grew hungry, and vast stone memorials later rose across Flanders to honour the missing.</p>",
           "theme_heading": "Price of Attrition & Remembering the Dead",
           "act_title": "Price of Attrition & Remembering the Dead"
         }
@@ -8957,7 +8958,7 @@ export default {
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "Why did Verdun become such a devastating battle of attrition?",
-          "prose_hash": "b119dee59c"
+          "prose_hash": "8e08f092dc"
         },
         {
           "stage_num": 2,
@@ -8968,7 +8969,7 @@ export default {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "Why did the first day of the Somme produce mass casualties?",
-          "prose_hash": "e6edc24519"
+          "prose_hash": "3c582d4923"
         },
         {
           "stage_num": 3,
@@ -9001,7 +9002,7 @@ export default {
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "What did 1916–1917 attrition achieve for either alliance?",
-          "prose_hash": "1328d160c0"
+          "prose_hash": "257cf0edc3"
         }
       ],
       "causal_domino_spine": {
@@ -9018,7 +9019,7 @@ export default {
             "desc": "In February 1916, German commander Erich von Falkenhayn targeted the historic fortress city of Verdun.",
             "connective": "To take pressure off bleeding France, Britain launched an enormous summer offensive.",
             "step": 1,
-            "prose_hash": "b119dee59c"
+            "prose_hash": "8e08f092dc"
           },
           {
             "stage": 2,
@@ -9030,7 +9031,7 @@ export default {
             "desc": "On 1 July 1916, British commander Sir Douglas Haig opened the Battle of the Somme to relieve pressure on Verdun.",
             "connective": "Through autumn, British forces learned hard new battlefield methods.",
             "step": 2,
-            "prose_hash": "e6edc24519"
+            "prose_hash": "3c582d4923"
           },
           {
             "stage": 3,
@@ -9066,7 +9067,7 @@ export default {
             "desc": "Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele broke the trench deadlock openly.",
             "connective": "Meanwhile, far to the east, a totally different kind of war tore empires apart.",
             "step": 5,
-            "prose_hash": "1328d160c0"
+            "prose_hash": "257cf0edc3"
           }
         ]
       },
@@ -9998,7 +9999,8 @@ export default {
             "img": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
             "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
             "caption": "Allied infantry advancing across the Somme battlefield near Ginchy, September 1916 (IWM / Public Domain).",
-            "mode": "contain"
+            "mode": "contain",
+            "paired_prose_hash": "8e08f092dc"
           },
           {
             "num": 1,
@@ -10011,7 +10013,7 @@ export default {
             "html": "In February 1916, German commander Erich von Falkenhayn targeted the historic fortress city of Verdun.",
             "spoken": "In February 1916, German commander Erich von Falkenhayn targeted the historic fortress city of Verdun. He did not expect easy breakthrough; instead, Falkenhayn’s plan to bleed France white aimed to force proud French armies to pour troops into a deadly artillery trap. Under General Pétain, heroic French defence kept the Sacred Way road running constantly with supply lorries and fresh men. Ten months of brutal shelling left over 700,000 combined casualties, exhausting German divisions almost as badly as France.",
             "spokenText": "In February 1916, German commander Erich von Falkenhayn targeted the historic fortress city of Verdun. He did not expect easy breakthrough; instead, Falkenhayn’s plan to bleed France white aimed to force proud French armies to pour troops into a deadly artillery trap. Under General Pétain, heroic French defence kept the Sacred Way road running constantly with supply lorries and fresh men. Ten months of brutal shelling left over 700,000 combined casualties, exhausting German divisions almost as badly as France.",
-            "paired_prose_hash": "3eff289a5c",
+            "paired_prose_hash": "3c582d4923",
             "question": "Why did Verdun become such a devastating battle of attrition?",
             "img": "/images/aqa_conflict_ww1/l07_b1_verdun_fort_douaumont_1916.jpg",
             "image": "/images/aqa_conflict_ww1/l07_b1_verdun_fort_douaumont_1916.jpg",
@@ -10065,7 +10067,7 @@ export default {
             "html": "In July 1917, Haig launched Third Ypres (Passchendaele), trying to seize Belgian U-boat ports amid heavy autumn mud.",
             "spoken": "In July 1917, Haig launched the Third Battle of Ypres, remembered forever as Passchendaele, aiming to capture Belgian U-boat ports on the coast. Heavy shelling shattered underground drainage pipes before weeks of record rain turned lowlands into treacherous flooded mud. Men, horses, and artillery sank into bottomless craters off narrow wooden duckboards. Canadian troops finally captured Passchendaele ridge in November, winning five miles after attrition and exhaustion cost over half a million casualties combined.",
             "spokenText": "In July 1917, Haig launched the Third Battle of Ypres, remembered forever as Passchendaele, aiming to capture Belgian U-boat ports on the coast. Heavy shelling shattered underground drainage pipes before weeks of record rain turned lowlands into treacherous flooded mud. Men, horses, and artillery sank into bottomless craters off narrow wooden duckboards. Canadian troops finally captured Passchendaele ridge in November, winning five miles after attrition and exhaustion cost over half a million casualties combined.",
-            "paired_prose_hash": "15268eac1b",
+            "paired_prose_hash": "257cf0edc3",
             "question": "Why did Passchendaele become synonymous with mud and exhaustion?",
             "img": "/images/aqa_conflict_ww1/l07_b4_flooded_trench_ypres_1917.jpg",
             "image": "/images/aqa_conflict_ww1/l07_b4_flooded_trench_ypres_1917.jpg",

@@ -2490,7 +2490,7 @@ export default {
             "question": "How did Motte and Bailey castles help 10,000 Normans rule England?",
             "para_ref": "[2.1]",
             "paraRef": "[2.1]",
-            "prose_hash": "e082a5d792"
+            "prose_hash": "223d045488"
           },
           {
             "step": 2,
@@ -2503,7 +2503,7 @@ export default {
             "question": "Why did King William order the brutal destruction of Yorkshire in 1069?",
             "para_ref": "[2.2]",
             "paraRef": "[2.2]",
-            "prose_hash": "e4db6390b8"
+            "prose_hash": "1721cda0c2"
           },
           {
             "step": 3,
@@ -2516,7 +2516,7 @@ export default {
             "question": "Why did the Normans replace wooden forts with giant stone keeps?",
             "para_ref": "[2.3]",
             "paraRef": "[2.3]",
-            "prose_hash": "80833694e6"
+            "prose_hash": "b549a4af47"
           },
           {
             "step": 4,
@@ -2529,7 +2529,7 @@ export default {
             "question": "Why did King William order the great Domesday Book survey in 1085?",
             "para_ref": "[2.4]",
             "paraRef": "[2.4]",
-            "prose_hash": "7d0d9d9edd"
+            "prose_hash": "77de09b884"
           },
           {
             "step": 5,
@@ -2542,7 +2542,7 @@ export default {
             "question": "What did the Domesday survey show about who owned English land?",
             "para_ref": "[2.5]",
             "paraRef": "[2.5]",
-            "prose_hash": "6b5fe099fb"
+            "prose_hash": "ed6fddd2d3"
           }
         ]
       },
@@ -2658,7 +2658,7 @@ export default {
           "id": "block_1",
           "decimal": "[2.1]",
           "title": "The Motte-and-Bailey Blitz (1066–1068)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Crowned on Christmas Day 1066, **William the Conqueror** faced grave danger across England. He needed strongholds to let fewer than **10,000 soldiers** control two million hostile Anglo-Saxons. Using forced Saxon labour, Norman builders raised over 500 timber **Motte and Bailey** castles in eight to fourteen days each.</p><p class=\"prose-p\">Each steep earth mound, called a **motte**, rose up to ten metres high beneath a wooden watchtower overlooking roads and rivers. Below the mound, a ditched and fenced courtyard called a **bailey** sheltered horsemen ready to crush local unrest.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Crowned on Christmas Day 1066, **William the Conqueror** faced deep unrest across England. Fewer than **10,000 Norman soldiers** had to rule two million hostile Anglo-Saxons. Using forced Saxon labour, builders threw up over 500 timber **Motte and Bailey** castles in eight to fourteen days each.</p><p class=\"prose-p\">Each steep earth mound, the **motte**, rose up to ten metres high beneath a wooden tower guarding roads and rivers. Below it lay the **bailey**, a fenced yard holding horsemen ready to crush local revolts.</p>",
           "image": "/images/ks3_med7/med7_l2_b0_bayeux_hastings_motte_scene45.jpg",
           "image_alt": "Bayeux Tapestry Scene 45 inscribed ISTE IVSSIT VT FODERETVR CASTELLVM AT HESTENGA CEASTRA showing Norman overseers directing labourers with spades and picks digging a steep earthen motte mound below a timber palisade",
           "caption": "Bayeux Tapestry Scene 45 (Iste Jussit Ut Foderetur Castellum At Hestenga Ceastra, c. 1070s): Forced labourers dig the steep earth motte and timber palisade of William’s new motte-and-bailey castle at Hastings in October 1066.",
@@ -2688,13 +2688,13 @@ export default {
               "story_bridge": "Matching Stage 1’s account of fast timber strongholds, this earthwork plan of Berkhamsted Castle shows the steep motte mound and ditched bailey that sheltered Norman horsemen."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Crowned on Christmas Day 1066, **William the Conqueror** faced grave danger across England. He needed strongholds to let fewer than **10,000 soldiers** control two million hostile Anglo-Saxons. Using forced Saxon labour, Norman builders raised over 500 timber **Motte and Bailey** castles in eight to fourteen days each.</p><p class=\"prose-p\">Each steep earth mound, called a **motte**, rose up to ten metres high beneath a wooden watchtower overlooking roads and rivers. Below the mound, a ditched and fenced courtyard called a **bailey** sheltered horsemen ready to crush local unrest.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Crowned on Christmas Day 1066, **William the Conqueror** faced deep unrest across England. Fewer than **10,000 Norman soldiers** had to rule two million hostile Anglo-Saxons. Using forced Saxon labour, builders threw up over 500 timber **Motte and Bailey** castles in eight to fourteen days each.</p><p class=\"prose-p\">Each steep earth mound, the **motte**, rose up to ten metres high beneath a wooden tower guarding roads and rivers. Below it lay the **bailey**, a fenced yard holding horsemen ready to crush local revolts.</p>"
         },
         {
           "id": "block_2",
           "decimal": "[2.2]",
           "title": "The Scorched-Earth Harrying of the North (1069–1070)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Timber castles alone could not stop northern defiance against Norman rule. In 1069, English rebels and Danish allies captured **York** and slaughtered its entire Norman garrison. Marching north in winter 1069–1070, King William ordered the brutal **Harrying of the North** across Yorkshire.</p><p class=\"prose-p\">Avoiding open battle, Norman troops burned barns and crops, killed farm animals, smashed ploughs, and salted the soil. Chronicler **Orderic Vitalis** wrote that over **100,000 civilians** starved to death in the deliberate winter famine. Hunger broke northern resistance for generations.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Timber forts alone could not hold the north. In 1069, English rebels and Danish allies took **York** and killed its Norman garrison. Marching north that winter, William ordered the **Harrying of the North** across Yorkshire.</p><p class=\"prose-p\">Norman troops burned barns and crops, killed farm beasts, smashed ploughs, and salted the fields. Monk **Orderic Vitalis** wrote that over **100,000 people** starved to death in the winter famine. Hunger broke northern resistance for decades.</p>",
           "image_alt": "Clifford’s Tower perched atop William the Conqueror’s steep Norman earth motte overlooking York",
           "caption": "Clifford’s Tower on William the Conqueror’s York Motte (motte raised 1068; stone keep c. 1245): William built twin timber mottes at York to crush northern resistance before unleashing the Harrying of the North across Yorkshire.",
           "theme_heading": "The Scorched-Earth Harrying of the North (1069–1070)",
@@ -2754,7 +2754,7 @@ export default {
               "story_bridge": "Broadening Stage 2’s view of Norman repression beyond Yorkshire, the native Peterborough Chronicle links William’s castle blitz with relentless gold taxes and poor villagers’ fear."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Timber castles alone could not stop northern defiance against Norman rule. In 1069, English rebels and Danish allies captured **York** and slaughtered its entire Norman garrison. Marching north in winter 1069–1070, King William ordered the brutal **Harrying of the North** across Yorkshire.</p><p class=\"prose-p\">Avoiding open battle, Norman troops burned barns and crops, killed farm animals, smashed ploughs, and salted the soil. Chronicler **Orderic Vitalis** wrote that over **100,000 civilians** starved to death in the deliberate winter famine. Hunger broke northern resistance for generations.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Timber forts alone could not hold the north. In 1069, English rebels and Danish allies took **York** and killed its Norman garrison. Marching north that winter, William ordered the **Harrying of the North** across Yorkshire.</p><p class=\"prose-p\">Norman troops burned barns and crops, killed farm beasts, smashed ploughs, and salted the fields. Monk **Orderic Vitalis** wrote that over **100,000 people** starved to death in the winter famine. Hunger broke northern resistance for decades.</p>",
           "image": "/images/ks3_med7/med7_l2_card_cliffords_tower_york_motte.jpg",
           "stage_hook_map": {
             "id": "med7-l2-norman-conquest-harrying-domesday-map",
@@ -2902,19 +2902,19 @@ export default {
           "id": "block_3",
           "decimal": "[2.3]",
           "title": "Stone Keeps and Portchester Castle (1070–1100)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Early wooden castle fences rotted in damp English rain and burned easily during rebel attacks. Between 1070 and 1100, Norman builders replaced timber watchtowers with massive square **stone keeps** that withstood fire and projected permanent imperial dominance.</p><p class=\"prose-p\">At **Portchester Castle** on the south coast, masons reused third-century Roman walls to raise a limestone keep **four storeys** high. Towering over **Portsmouth Harbour**, Portchester guarded William’s warship supply lines to Normandy and warned every town that Norman rule was here to stay.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Wooden walls rotted fast in damp English rain and burned in rebel raids. From 1070 to 1100, Norman masons replaced timber towers with strong **stone keeps**. Stone resisted fire and proved the Normans meant to stay.</p><p class=\"prose-p\">At **Portchester Castle** on the south coast, builders reused old Roman walls to raise a limestone keep **four storeys** high. Looking out over **Portsmouth Harbour**, it guarded William’s supply route to Normandy and warned every nearby town of Norman power.</p>",
           "image": "/images/upgraded/ks3-early/med_l2_b2_portchester_keep.jpg",
           "image_alt": "Towering twelfth-century four-storey grey limestone Norman Great Keep of Portchester Castle rising inside third-century Roman flint curtain walls beside Portsmouth Harbour",
           "caption": "The four-storey twelfth-century Norman limestone Great Keep at Portchester Castle, Hampshire: Built inside massive Roman shore-fort walls overlooking Portsmouth Harbour to secure royal supply lines to Normandy and project permanent Norman authority.",
           "theme_heading": "Stone Keeps and Portchester Castle (1070–1100)",
           "sources": [],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Early wooden castle fences rotted in damp English rain and burned easily during rebel attacks. Between 1070 and 1100, Norman builders replaced timber watchtowers with massive square **stone keeps** that withstood fire and projected permanent imperial dominance.</p><p class=\"prose-p\">At **Portchester Castle** on the south coast, masons reused third-century Roman walls to raise a limestone keep **four storeys** high. Towering over **Portsmouth Harbour**, Portchester guarded William’s warship supply lines to Normandy and warned every town that Norman rule was here to stay.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Wooden walls rotted fast in damp English rain and burned in rebel raids. From 1070 to 1100, Norman masons replaced timber towers with strong **stone keeps**. Stone resisted fire and proved the Normans meant to stay.</p><p class=\"prose-p\">At **Portchester Castle** on the south coast, builders reused old Roman walls to raise a limestone keep **four storeys** high. Looking out over **Portsmouth Harbour**, it guarded William’s supply route to Normandy and warned every nearby town of Norman power.</p>"
         },
         {
           "id": "block_4",
           "decimal": "[2.4]",
           "title": "The Great Domesday Book Audit (1085–1086)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Alarmed by a threatened Viking invasion under **King Cnut IV** of Denmark, William met his council at **Gloucester** at **Christmas 1085**. Needing tax money for mercenaries, the king ordered royal inspectors to tour every shire and question local juries under oath.</p><p class=\"prose-p\">An angry monk writing in the <em>Anglo-Saxon Chronicle</em> complained that clerks missed \"not one ox, nor one cow, nor one pig\". Completed in **1086**, the **Domesday Book** took its nickname from God’s Judgement Day. Its pages stopped lords hiding wealth and helped the Crown tax every manor.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> In late 1085, fear of a Viking raid led by **King Cnut IV** of Denmark gripped England. At **Christmas 1085**, William called his council to **Gloucester**. Needing tax cash for hired soldiers, he sent royal clerks to every shire to question local juries under oath.</p><p class=\"prose-p\">An angry monk wrote in the *Anglo-Saxon Chronicle* that clerks missed \"not one ox, nor one cow, nor one pig\". Finished in **1086**, the **Domesday Book** took its name from God’s Judgement Day. No lord could hide land or wealth from royal taxmen again.</p>",
           "image_alt": "Historical engraving of the heavy iron-strapped, triple-locked medieval oak Domesday Chest with raised lid preserved at The National Archives",
           "caption": "The iron-bound, triple-locked royal Domesday Chest (preserved at The National Archives, Kew): Built to guard the Crown treasury records and William the Conqueror’s 1086 Great Domesday Book tax and land survey.",
           "theme_heading": "The Great Domesday Book Audit (1085–1086)",
@@ -2944,7 +2944,7 @@ export default {
               "story_bridge": "Illustrating Stage 4’s nationwide 1086 tax audit, this Great Domesday Book transcript compares pre-Conquest values against 1086 ploughs, villagers, mills, and woodland."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Alarmed by a threatened Viking invasion under **King Cnut IV** of Denmark, William met his council at **Gloucester** at **Christmas 1085**. Needing tax money for mercenaries, the king ordered royal inspectors to tour every shire and question local juries under oath.</p><p class=\"prose-p\">An angry monk writing in the <em>Anglo-Saxon Chronicle</em> complained that clerks missed \"not one ox, nor one cow, nor one pig\". Completed in **1086**, the **Domesday Book** took its nickname from God’s Judgement Day. Its pages stopped lords hiding wealth and helped the Crown tax every manor.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> In late 1085, fear of a Viking raid led by **King Cnut IV** of Denmark gripped England. At **Christmas 1085**, William called his council to **Gloucester**. Needing tax cash for hired soldiers, he sent royal clerks to every shire to question local juries under oath.</p><p class=\"prose-p\">An angry monk wrote in the *Anglo-Saxon Chronicle* that clerks missed \"not one ox, nor one cow, nor one pig\". Finished in **1086**, the **Domesday Book** took its name from God’s Judgement Day. No lord could hide land or wealth from royal taxmen again.</p>",
           "image": "/images/ks3_med7/med7_l2_b3_domesday_chest_national_archives.jpg",
           "plate_tabs": [
             {
@@ -2971,7 +2971,7 @@ export default {
           "id": "block_5",
           "decimal": "[2.5]",
           "title": "Feudal Hierarchy and Land Dispossession (1086)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Beyond taxes, the 1086 **Domesday Book** revealed a sweeping transfer of English landownership. Native **Anglo-Saxon thegns** lost their estates as over eighty percent of farmland passed to roughly **200 tenants-in-chief** loyal to William.</p><p class=\"prose-p\">Entries for **Fareham** along the River Meon recorded two watermills and tied villagers serving newly installed Norman lords. Under this strict **feudal system**, William legally owned all of England and leased manors to barons in return for military knights. Twenty years after Hastings, sword, stone, and parchment had remade the kingdom forever.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Beyond tax lists, the **Domesday Book** proved how completely land had changed hands. Native **Anglo-Saxon thegns** lost their farms as over eighty percent of land passed to about **200 tenants-in-chief** loyal to William.</p><p class=\"prose-p\">Entries for **Fareham** on the River Meon listed two watermills and tied villagers serving new Norman lords. Under this **feudal system**, William owned all England and leased manors to barons who owed him knights. Twenty years after Hastings, force and law had remade the realm.</p>",
           "theme_heading": "Feudal Hierarchy and Land Dispossession (1086)",
           "sources": [
             {
@@ -3001,13 +3001,13 @@ export default {
               "story_bridge": "Proving Stage 5’s massive transfer of farmland to Norman barons, this Yorkshire Domesday entry shows how William Malet seized independent Anglo-Saxon landholder Asa’s estate."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Beyond taxes, the 1086 **Domesday Book** revealed a sweeping transfer of English landownership. Native **Anglo-Saxon thegns** lost their estates as over eighty percent of farmland passed to roughly **200 tenants-in-chief** loyal to William.</p><p class=\"prose-p\">Entries for **Fareham** along the River Meon recorded two watermills and tied villagers serving newly installed Norman lords. Under this strict **feudal system**, William legally owned all of England and leased manors to barons in return for military knights. Twenty years after Hastings, sword, stone, and parchment had remade the kingdom forever.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Beyond tax lists, the **Domesday Book** proved how completely land had changed hands. Native **Anglo-Saxon thegns** lost their farms as over eighty percent of land passed to about **200 tenants-in-chief** loyal to William.</p><p class=\"prose-p\">Entries for **Fareham** on the River Meon listed two watermills and tied villagers serving new Norman lords. Under this **feudal system**, William owned all England and leased manors to barons who owed him knights. Twenty years after Hastings, force and law had remade the realm.</p>",
           "concept_widget": {
             "layout": "pyramid",
             "placement": "stage",
             "eyebrow": "Feudal Hierarchy · 1086",
             "title": "How William’s Feudal Pyramid Locked Down England",
-            "prose_hash": "11a02b864bfd",
+            "prose_hash": "605ab0206157",
             "left_flow": "Land & Protection ↓",
             "right_flow": "Loyalty, Knights & Labour ↑",
             "tiers": [
@@ -3983,7 +3983,7 @@ export default {
           "model_sentence": "William rapidly secured control by constructing over 500 motte-and-bailey castles with high earth mounds and quick timber walls to intimidate rebellious locals.",
           "modelSentence": "William rapidly secured control by constructing over 500 motte-and-bailey castles with high earth mounds and quick timber walls to intimidate rebellious locals.",
           "question": "How did Motte and Bailey castles help 10,000 Normans rule England?",
-          "prose_hash": "e082a5d792"
+          "prose_hash": "223d045488"
         },
         {
           "stage": 2,
@@ -4020,7 +4020,7 @@ export default {
           "model_sentence": "When northern rebels attacked York in 1069, William launched the brutal Harrying of the North, burning crops and salting fields so over 100,000 starved to death.",
           "modelSentence": "When northern rebels attacked York in 1069, William launched the brutal Harrying of the North, burning crops and salting fields so over 100,000 starved to death.",
           "question": "Why did King William order the brutal destruction of Yorkshire in 1069?",
-          "prose_hash": "e4db6390b8"
+          "prose_hash": "1721cda0c2"
         },
         {
           "stage": 3,
@@ -4057,7 +4057,7 @@ export default {
           "model_sentence": "At strategic coastal sites like Portchester, the Normans reused ancient Roman walls, constructing a thick limestone keep and deep warship harbour against French seaborne invasion.",
           "modelSentence": "At strategic coastal sites like Portchester, the Normans reused ancient Roman walls, constructing a thick limestone keep and deep warship harbour against French seaborne invasion.",
           "question": "Why did the Normans replace wooden forts with giant stone keeps?",
-          "prose_hash": "80833694e6"
+          "prose_hash": "b549a4af47"
         },
         {
           "stage": 4,
@@ -4094,7 +4094,7 @@ export default {
           "model_sentence": "In 1085, William commissioned the exhaustive Domesday Book audit, counting every cow and pig across every manor to ensure the Crown could extract all taxable revenue.",
           "modelSentence": "In 1085, William commissioned the exhaustive Domesday Book audit, counting every cow and pig across every manor to ensure the Crown could extract all taxable revenue.",
           "question": "Why did King William order the great Domesday Book survey in 1085?",
-          "prose_hash": "7d0d9d9edd"
+          "prose_hash": "77de09b884"
         },
         {
           "stage": 5,
@@ -4131,7 +4131,7 @@ export default {
           "model_sentence": "Local records such as the Hundred of Fareham survey reveal how English landlords were kicked out, allowing Norman barons to take over the manors and establish feudal dominance.",
           "modelSentence": "Local records such as the Hundred of Fareham survey reveal how English landlords were kicked out, allowing Norman barons to take over the manors and establish feudal dominance.",
           "question": "What did the Domesday survey show about who owned English land?",
-          "prose_hash": "6b5fe099fb"
+          "prose_hash": "ed6fddd2d3"
         }
       ],
       "visual_story_sheet": {
@@ -4161,7 +4161,7 @@ export default {
             "stat": "8–14 Days to Dig Each Motte-and-Bailey Fort",
             "html": "Outnumbered two hundred to one, <strong>10,000 Normans</strong> forced locals to dig over <strong>500 Motte-and-Bailey castles</strong>—steep earth mounds topped with <strong>wooden watchtowers</strong>.",
             "spoken": "How did ten thousand Normans control two million hostile Anglo-Saxons? <short pause> Outnumbered two hundred to one, 10,000 Normans forced locals to dig over 500 Motte-and-Bailey castles, steep earth mounds topped with wooden watchtowers .",
-            "paired_prose_hash": "8dd82c1e61",
+            "paired_prose_hash": "223d045488",
             "connective": "How did ten thousand Normans control two million hostile Anglo-Saxons?",
             "svgConfig": {
               "type": "gauge",
@@ -4185,7 +4185,7 @@ export default {
             "stat": "100,000 Starve in the Harrying of the North",
             "html": "When northern rebels killed York’s garrison, William ordered the <strong>Harrying of the North</strong>—burning crops and farm animals until <strong>100,000 people</strong> died of <strong>winter famine</strong>.",
             "spoken": "Where wooden forts failed, William used ruthless terror. <short pause> When northern rebels killed York’s garrison, William ordered the Harrying of the North, burning crops and farm animals until 100,000 people died of winter famine .",
-            "paired_prose_hash": "0fb967df92",
+            "paired_prose_hash": "1721cda0c2",
             "connective": "Where wooden forts failed, William used ruthless terror.",
             "svgConfig": {
               "type": "flow",
@@ -4225,7 +4225,7 @@ export default {
             "stat": "Portchester’s Four-Storey Keep Guards the Coast",
             "html": "To show Normans were staying forever, William replaced timber forts with <strong>giant stone keeps</strong> like <strong>Portchester Castle</strong>, guarding warship harbours and <strong>supply lines</strong>.",
             "spoken": "Soon temporary timber towers gave way to permanent stone. <short pause> To show Normans were staying forever, William replaced timber forts with giant stone keeps like Portchester Castle , guarding warship harbours and supply lines .",
-            "paired_prose_hash": "ee486c9a37",
+            "paired_prose_hash": "b549a4af47",
             "connective": "Soon temporary timber towers gave way to permanent stone."
           },
           {
@@ -4237,7 +4237,7 @@ export default {
             "stat": "1086: Every Manor, Mill & Pig Recorded for Tax",
             "html": "Fearing Danish attack in 1085, William sent teams to count every farm, cow, and pig in the <strong>Domesday Book</strong> so he collected <strong>every penny of tax</strong>.",
             "spoken": "Military force was backed up by strict royal bookkeeping. <short pause> Fearing Danish attack in 1085, William sent teams to count every farm, cow, and pig in the Domesday Book so he collected every penny of tax .",
-            "paired_prose_hash": "04e18c3af5",
+            "paired_prose_hash": "77de09b884",
             "connective": "Military force was backed up by strict royal bookkeeping."
           },
           {
@@ -4249,7 +4249,7 @@ export default {
             "stat": "200 Norman Barons Replace English Landowners",
             "html": "Domesday proved <strong>Anglo-Saxon lords</strong> had been wiped out: roughly <strong>200 Norman barons</strong> now held England’s manors in exchange for supplying <strong>armoured knights</strong>.",
             "spoken": "The Domesday survey revealed a total handover of wealth. <short pause> Domesday proved Anglo-Saxon lords had been wiped out: roughly 200 Norman barons now held England’s manors in exchange for supplying armoured knights .",
-            "paired_prose_hash": "8a3a4ad42e",
+            "paired_prose_hash": "ed6fddd2d3",
             "connective": "The Domesday survey revealed a total handover of wealth.",
             "svgConfig": {
               "type": "pact",
@@ -4427,7 +4427,7 @@ export default {
             "question": "Why did King Henry II make his close friend Thomas Becket Archbishop?",
             "para_ref": "[3.1]",
             "paraRef": "[3.1]",
-            "prose_hash": "f62ffa080f"
+            "prose_hash": "9d1f5cc0f7"
           },
           {
             "step": 2,
@@ -4440,7 +4440,7 @@ export default {
             "question": "How did Becket change his daily life once he became Archbishop in 1162?",
             "para_ref": "[3.2]",
             "paraRef": "[3.2]",
-            "prose_hash": "aa8e2d389c"
+            "prose_hash": "7fed38fc2b"
           },
           {
             "step": 3,
@@ -4453,7 +4453,7 @@ export default {
             "question": "Why did King Henry II and Becket clash at Clarendon in 1164?",
             "para_ref": "[3.3]",
             "paraRef": "[3.3]",
-            "prose_hash": "ae42293f1b"
+            "prose_hash": "56f13e213b"
           },
           {
             "step": 4,
@@ -4466,7 +4466,7 @@ export default {
             "question": "How did Henry’s angry outburst lead to murder in Canterbury Cathedral?",
             "para_ref": "[3.4]",
             "paraRef": "[3.4]",
-            "prose_hash": "ba3042d786"
+            "prose_hash": "c65c406d4b"
           },
           {
             "step": 5,
@@ -4479,7 +4479,7 @@ export default {
             "question": "Why did King Henry II walk barefoot through Canterbury in 1174?",
             "para_ref": "[3.5]",
             "paraRef": "[3.5]",
-            "prose_hash": "081be287e6"
+            "prose_hash": "d869aa7724"
           }
         ]
       },
@@ -4595,19 +4595,19 @@ export default {
           "id": "block_1",
           "decimal": "[3.1]",
           "title": "Worldly Chancellor to Archbishop (1154–1162)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In **1154**, the energetic young **King Henry II** appointed his close hunting and drinking friend, **Thomas Becket**, as **Lord Chancellor** of England. Wearing fine silk robes, hosting lavish feasts, and enforcing royal orders ruthlessly, the London merchant’s son proved himself the king’s most trusted minister.</p><p class=\"prose-p\">Yet separate Church courts answered to the Pope in Rome rather than Westminster, weakening royal justice inside England. After **Archbishop Theobald** died in 1161, Henry made Becket **Archbishop of Canterbury**. He hoped an easy puppet would unite Church and Crown under royal control.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In **1154**, young **King Henry II** made his close friend **Thomas Becket** **Lord Chancellor** of England. The London merchant’s son wore fine silk, hosted grand feasts, and carried out every royal order without doubt.</p><p class=\"prose-p\">Yet separate Church courts answered to the Pope in Rome, weakening the king’s law. When **Archbishop Theobald** died in 1161, Henry named Becket **Archbishop of Canterbury**. The king hoped an old friend would help him control both Church and Crown.</p>",
           "image_alt": "Thirteenth-century illuminated manuscript miniature from The Becket Leaves (BL Loan MS 88 f. 2v) showing crowned Kings Henry II and Louis VII on horseback on the left confronting mitred Archbishop Thomas Becket on horseback on the right",
           "caption": "The Becket Leaves (c. 1220–1240, British Library Loan MS 88, f. 2v): Thirteenth-century illumination depicting crowned King Henry II (left) confronting his former friend and Chancellor, Archbishop Thomas Becket (right).",
           "theme_heading": "Worldly Chancellor to Archbishop (1154–1162)",
           "sources": [],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In **1154**, the energetic young **King Henry II** appointed his close hunting and drinking friend, **Thomas Becket**, as **Lord Chancellor** of England. Wearing fine silk robes, hosting lavish feasts, and enforcing royal orders ruthlessly, the London merchant’s son proved himself the king’s most trusted minister.</p><p class=\"prose-p\">Yet separate Church courts answered to the Pope in Rome rather than Westminster, weakening royal justice inside England. After **Archbishop Theobald** died in 1161, Henry made Becket **Archbishop of Canterbury**. He hoped an easy puppet would unite Church and Crown under royal control.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In **1154**, young **King Henry II** made his close friend **Thomas Becket** **Lord Chancellor** of England. The London merchant’s son wore fine silk, hosted grand feasts, and carried out every royal order without doubt.</p><p class=\"prose-p\">Yet separate Church courts answered to the Pope in Rome, weakening the king’s law. When **Archbishop Theobald** died in 1161, Henry named Becket **Archbishop of Canterbury**. The king hoped an old friend would help him control both Church and Crown.</p>",
           "image": "/images/ks3_med7/med7_l3_b0_henry_ii_and_becket_leaves.jpg"
         },
         {
           "id": "block_2",
           "decimal": "[3.2]",
           "title": "Becket’s Metamorphosis and Spiritual Allegiance (1162)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In June **1162**, Becket was **consecrated** as Archbishop and stunned the king by resigning the **Chancellorship** at once. Throwing off his fine silk robes, he secretly wore a scratchy **goat hairshirt** infested with lice beneath his vestments.</p><p class=\"prose-p\">Every dawn inside Canterbury’s cold stone cloisters, Becket knelt to wash the feet of **thirteen paupers** before praying in tears. Declaring supreme allegiance to God and the **Pope in Rome**, Henry’s old friend placed Catholic Church authority above the English Crown.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> The plan backfired at once. In June **1162**, Becket was named Archbishop and gave up the **Chancellorship** that same day. He cast off silk robes and secretly wore a rough **goat hairshirt** full of lice beneath his priestly clothes.</p><p class=\"prose-p\">Each dawn in Canterbury’s cold cloisters, Becket washed the feet of **thirteen paupers** before praying in tears. Pledging his first loyalty to God and the **Pope in Rome**, Henry’s old friend placed Church power above the English Crown.</p>",
           "image": "/images/upgraded/ks3-early/med_l3_b1_becket_leaves_pope.jpg",
           "image_alt": "Thirteenth-century illuminated miniature from The Becket Leaves showing Archbishop Thomas Becket on horseback embracing Pope Alexander III while an attendant holds the archiepiscopal cross",
           "caption": "The Becket Leaves (c. 1220–1240, British Library Loan MS 88): Consecrated Archbishop of Canterbury in June 1162, Thomas Becket cast off royal luxury and pledged supreme spiritual obedience to Pope Alexander III.",
@@ -4640,13 +4640,13 @@ export default {
               "story_bridge": "Confirming Stage 2’s shock resignation in 1162, eyewitness clerk Edward Grim records how Becket dropped his royal silk robes for austere devotion."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In June **1162**, Becket was **consecrated** as Archbishop and stunned the king by resigning the **Chancellorship** at once. Throwing off his fine silk robes, he secretly wore a scratchy **goat hairshirt** infested with lice beneath his vestments.</p><p class=\"prose-p\">Every dawn inside Canterbury’s cold stone cloisters, Becket knelt to wash the feet of **thirteen paupers** before praying in tears. Declaring supreme allegiance to God and the **Pope in Rome**, Henry’s old friend placed Catholic Church authority above the English Crown.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> The plan backfired at once. In June **1162**, Becket was named Archbishop and gave up the **Chancellorship** that same day. He cast off silk robes and secretly wore a rough **goat hairshirt** full of lice beneath his priestly clothes.</p><p class=\"prose-p\">Each dawn in Canterbury’s cold cloisters, Becket washed the feet of **thirteen paupers** before praying in tears. Pledging his first loyalty to God and the **Pope in Rome**, Henry’s old friend placed Church power above the English Crown.</p>"
         },
         {
           "id": "block_3",
           "decimal": "[3.3]",
           "title": "The Constitutions of Clarendon and Criminous Clerks (1164)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Their quarrel ignited over separate Church courts governed by **Canon Law**. Those courts forbade shedding blood and punished violent crimes only with **defrocking** or a pilgrimage. Claiming **Benefit of Clergy**, literate churchmen whom Henry called **\"criminous clerks\"** escaped royal hanging simply by reading a Latin psalm.</p><p class=\"prose-p\">In January 1164, Henry summoned the bishops and issued the **Constitutions of Clarendon**, demanding royal trials for defrocked priests. Becket furiously refused to seal the document and fled across the Channel into six years of exile in France.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Their clash broke open over Church courts run under **Canon Law**. Those courts banned shedding blood and punished violent priests only with **defrocking** or a pilgrimage. Under **Benefit of Clergy**, literate churchmen Henry called **\"criminous clerks\"** escaped royal hanging just by reading a Latin psalm.</p><p class=\"prose-p\">In January 1164, Henry called the bishops together and issued the **Constitutions of Clarendon**. He demanded royal trials for priests stripped of holy orders. Becket refused to seal the text and fled to **France** for six years of exile.</p>",
           "theme_heading": "The Constitutions of Clarendon and Criminous Clerks (1164)",
           "sources": [
             {
@@ -4676,13 +4676,13 @@ export default {
               "story_bridge": "Pinpointing the legal clash in Stage 3, Clause 3 of the 1164 Constitutions of Clarendon demands that defrocked priests face royal rather than Church punishment."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Their quarrel ignited over separate Church courts governed by **Canon Law**. Those courts forbade shedding blood and punished violent crimes only with **defrocking** or a pilgrimage. Claiming **Benefit of Clergy**, literate churchmen whom Henry called **\"criminous clerks\"** escaped royal hanging simply by reading a Latin psalm.</p><p class=\"prose-p\">In January 1164, Henry summoned the bishops and issued the **Constitutions of Clarendon**, demanding royal trials for defrocked priests. Becket furiously refused to seal the document and fled across the Channel into six years of exile in France.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Their clash broke open over Church courts run under **Canon Law**. Those courts banned shedding blood and punished violent priests only with **defrocking** or a pilgrimage. Under **Benefit of Clergy**, literate churchmen Henry called **\"criminous clerks\"** escaped royal hanging just by reading a Latin psalm.</p><p class=\"prose-p\">In January 1164, Henry called the bishops together and issued the **Constitutions of Clarendon**. He demanded royal trials for priests stripped of holy orders. Becket refused to seal the text and fled to **France** for six years of exile.</p>",
           "concept_widget": {
             "layout": "clash",
             "placement": "stage",
             "eyebrow": "Church vs State · Jan 1164",
             "title": "Crown vs Church: The 1164 Constitutions of Clarendon Clash",
-            "prose_hash": "4762b44fe52f",
+            "prose_hash": "14ef1c9e5895",
             "sides": {
               "a": "King Henry II (Royal Courts)",
               "b": "Archbishop Becket (Church Courts)"
@@ -4712,7 +4712,7 @@ export default {
           "id": "block_4",
           "decimal": "[3.4]",
           "title": "Murder in Canterbury Cathedral (1170)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Returning from six years of exile in **France** in December 1170, Becket immediately **excommunicated** the bishops who had backed King Henry II. Told the news at his Christmas court in Normandy, Henry raged: \"What miserable drones and traitors have I nourished in my household?\"</p><p class=\"prose-p\">Treating that outburst as an order, four royal knights crossed the Channel and burst into **Canterbury Cathedral** at twilight on **29 December 1170**. Beside the **altar of St Benedict**, Becket refused to yield. Monk Edward Grim raised his arm in vain before the knights’ swords hacked Becket down.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> When Becket came home from **France** in December 1170, he struck first by casting out bishops who backed the king. Hearing this in Normandy at Christmas, Henry shouted: \"What miserable drones and traitors have I nourished in my household?\"</p><p class=\"prose-p\">Four royal knights took those angry words as an order. On **29 December 1170**, they stormed into **Canterbury Cathedral** at dusk and trapped Becket by the **altar of St Benedict**. Monk Edward Grim raised his arm to block a blow before their swords cut Becket down.</p>",
           "image_alt": "Twelfth-century Limoges gilded copper and blue champlevé enamel reliquary casket (châsse) showing four sword-wielding knights striking Archbishop Thomas Becket beside the altar below and his entombment above",
           "caption": "Limoges champlevé enamel and gilt-copper reliquary châsse of Saint Thomas Becket (c. 1190–1200, British Museum / V&A): The lower panel depicts the four Norman knights striking down Becket beside Canterbury’s altar on 29 December 1170, while angels receive the martyr above.",
           "theme_heading": "Murder in Canterbury Cathedral (1170)",
@@ -4765,7 +4765,7 @@ export default {
               "story_bridge": "Bringing the twilight assault of 29 December 1170 in Stage 4 to life, this illumination shows four armed knights striking Becket beside Canterbury’s altar."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Returning from six years of exile in **France** in December 1170, Becket immediately **excommunicated** the bishops who had backed King Henry II. Told the news at his Christmas court in Normandy, Henry raged: \"What miserable drones and traitors have I nourished in my household?\"</p><p class=\"prose-p\">Treating that outburst as an order, four royal knights crossed the Channel and burst into **Canterbury Cathedral** at twilight on **29 December 1170**. Beside the **altar of St Benedict**, Becket refused to yield. Monk Edward Grim raised his arm in vain before the knights’ swords hacked Becket down.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> When Becket came home from **France** in December 1170, he struck first by casting out bishops who backed the king. Hearing this in Normandy at Christmas, Henry shouted: \"What miserable drones and traitors have I nourished in my household?\"</p><p class=\"prose-p\">Four royal knights took those angry words as an order. On **29 December 1170**, they stormed into **Canterbury Cathedral** at dusk and trapped Becket by the **altar of St Benedict**. Monk Edward Grim raised his arm to block a blow before their swords cut Becket down.</p>",
           "image": "/images/ks3_med7/med7_l3_b3_becket_limoges_reliquary_chasse.jpg",
           "pair_bridge": "Excommunication decrees vs knights’ cathedral swords",
           "plate_tabs": [
@@ -4793,7 +4793,7 @@ export default {
           "id": "block_5",
           "decimal": "[3.5]",
           "title": "Barefoot Royal Penance and Papal Compromise (1174)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Becket’s **martyrdom** inside his own cathedral horrified Christian Europe. Sick pilgrims soon reported healing miracles at his bloodstained tomb, and **Pope Alexander III** **canonised** him as a saint just three years later.</p><p class=\"prose-p\">Facing rebellions and threats of a papal **interdict**, King Henry II walked barefoot in rough wool through Canterbury in **July 1174**. Kneeling beside Becket’s shrine, he let **eighty monks** scourge his bare back with birch rods. Humble penance saved Henry’s throne, yet Church courts kept their privileges intact for nearly four centuries.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Becket’s death inside his own cathedral shocked all Christian Europe. Sick pilgrims soon claimed cures at his tomb, and **Pope Alexander III** made him a saint just **three years later**.</p><p class=\"prose-p\">Facing revolts and threats of papal action, Henry II walked barefoot in rough wool through Canterbury in **July 1174**. At Becket’s shrine, **eighty monks** whipped his bare back with birch rods. Humble penance saved Henry’s throne, yet Church courts kept their rights for nearly four hundred years.</p>",
           "image": "/images/medieval_england/plate_3_2_henry_ii_penance_becket.jpg",
           "image_alt": "Nineteenth-century engraving showing bare-backed, barefoot King Henry II kneeling in repentance before Thomas Becket’s stone tomb in Canterbury Cathedral as monks raise birch scourges",
           "caption": "King Henry II’s barefoot public penance at Canterbury Cathedral (12 July 1174): Stripped to a woollen penitent’s tunic, Henry knelt at Thomas Becket’s shrine to be whipped by eighty Canterbury monks, forcing the Crown to abandon trials of criminous clerks.",
@@ -4826,7 +4826,7 @@ export default {
               "story_bridge": "Showing the surge of pilgrim devotion behind Henry’s 1174 penance in Stage 5, Canterbury monks recorded St Thomas appearing in dreams to poor outcasts like Gimpe."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Becket’s **martyrdom** inside his own cathedral horrified Christian Europe. Sick pilgrims soon reported healing miracles at his bloodstained tomb, and **Pope Alexander III** **canonised** him as a saint just three years later.</p><p class=\"prose-p\">Facing rebellions and threats of a papal **interdict**, King Henry II walked barefoot in rough wool through Canterbury in **July 1174**. Kneeling beside Becket’s shrine, he let **eighty monks** scourge his bare back with birch rods. Humble penance saved Henry’s throne, yet Church courts kept their privileges intact for nearly four centuries.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Becket’s death inside his own cathedral shocked all Christian Europe. Sick pilgrims soon claimed cures at his tomb, and **Pope Alexander III** made him a saint just **three years later**.</p><p class=\"prose-p\">Facing revolts and threats of papal action, Henry II walked barefoot in rough wool through Canterbury in **July 1174**. At Becket’s shrine, **eighty monks** whipped his bare back with birch rods. Humble penance saved Henry’s throne, yet Church courts kept their rights for nearly four hundred years.</p>",
           "plate_tabs": [
             {
               "label": "Royal Penance",
@@ -5758,7 +5758,7 @@ export default {
           "model_sentence": "Henry II appointed his close hunting friend Thomas Becket as Chancellor; Becket enjoyed silk robes and luxury, leading Henry to appoint him Archbishop hoping for a compliant puppet.",
           "modelSentence": "Henry II appointed his close hunting friend Thomas Becket as Chancellor; Becket enjoyed silk robes and luxury, leading Henry to appoint him Archbishop hoping for a compliant puppet.",
           "question": "Why did King Henry II make his close friend Thomas Becket Archbishop?",
-          "prose_hash": "f62ffa080f"
+          "prose_hash": "9d1f5cc0f7"
         },
         {
           "stage": 2,
@@ -5795,7 +5795,7 @@ export default {
           "model_sentence": "Once consecrated Archbishop in 1162, Becket underwent a radical transformation: he cast off silk robes, donned a scratchy hairshirt, and declared his loyalty only to the Pope in Rome.",
           "modelSentence": "Once consecrated Archbishop in 1162, Becket underwent a radical transformation: he cast off silk robes, donned a scratchy hairshirt, and declared his loyalty only to the Pope in Rome.",
           "question": "How did Becket change his daily life once he became Archbishop in 1162?",
-          "prose_hash": "aa8e2d389c"
+          "prose_hash": "7fed38fc2b"
         },
         {
           "stage": 3,
@@ -5832,7 +5832,7 @@ export default {
           "model_sentence": "Henry sought to stop criminous priests escaping punishment in lenient bishop's courts via Benefit of Clergy, demanding royal trials under the Constitutions of Clarendon.",
           "modelSentence": "Henry sought to stop criminous priests escaping punishment in lenient bishop's courts via Benefit of Clergy, demanding royal trials under the Constitutions of Clarendon.",
           "question": "Why did King Henry II and Becket clash at Clarendon in 1164?",
-          "prose_hash": "ae42293f1b"
+          "prose_hash": "56f13e213b"
         },
         {
           "stage": 4,
@@ -5869,7 +5869,7 @@ export default {
           "model_sentence": "When Becket excommunicated royal bishops, King Henry exploded in fury; four knights galloped to Canterbury, where their swords struck Becket down at the cathedral altar in 1170.",
           "modelSentence": "When Becket excommunicated royal bishops, King Henry exploded in fury; four knights galloped to Canterbury, where their swords struck Becket down at the cathedral altar in 1170.",
           "question": "How did Henry’s angry outburst lead to murder in Canterbury Cathedral?",
-          "prose_hash": "ba3042d786"
+          "prose_hash": "c65c406d4b"
         },
         {
           "stage": 5,
@@ -5906,7 +5906,7 @@ export default {
           "model_sentence": "Becket was revered as a holy martyr across Europe; in 1174, King Henry performed public penance, walking barefoot and enduring whipping from monks while church courts remained intact.",
           "modelSentence": "Becket was revered as a holy martyr across Europe; in 1174, King Henry performed public penance, walking barefoot and enduring whipping from monks while church courts remained intact.",
           "question": "Why did King Henry II walk barefoot through Canterbury in 1174?",
-          "prose_hash": "081be287e6"
+          "prose_hash": "d869aa7724"
         }
       ],
       "visual_story_sheet": {
@@ -5936,7 +5936,7 @@ export default {
             "stat": "1162: Henry Names Chancellor Becket Archbishop",
             "html": "<strong>King Henry II</strong> appointed his rich hunting friend <strong>Thomas Becket</strong> as Archbishop of Canterbury in 1162, expecting a loyal helper to control the <strong>English Church</strong>.",
             "spoken": "Why did King Henry the Second’s feud with Becket end in cathedral murder? <short pause> King Henry II appointed his rich hunting friend Thomas Becket as Archbishop of Canterbury in 1162, expecting a loyal helper to control the English Church .",
-            "paired_prose_hash": "91046bdb19",
+            "paired_prose_hash": "9d1f5cc0f7",
             "connective": "Why did King Henry the Second’s feud with Becket end in cathedral murder?",
             "svgConfig": {
               "type": "pact",
@@ -5962,7 +5962,7 @@ export default {
             "stat": "Becket Puts the Pope Above the English King",
             "html": "Instead, Becket quit as Chancellor, swapped silk robes for an <strong>itchy goat hairshirt</strong>, and declared himself loyal only to <strong>the Pope</strong> and <strong>God’s Church</strong>.",
             "spoken": "To Henry’s shock, becoming Archbishop changed Becket overnight. <short pause> Instead, Becket quit as Chancellor, swapped silk robes for an itchy goat hairshirt , and declared himself loyal only to the Pope and God’s Church .",
-            "paired_prose_hash": "71ad64c9f1",
+            "paired_prose_hash": "7fed38fc2b",
             "connective": "To Henry’s shock, becoming Archbishop changed Becket overnight.",
             "svgConfig": {
               "type": "balance",
@@ -6000,7 +6000,7 @@ export default {
             "stat": "Clarendon 1164: Who Punishes Guilty Clergy?",
             "html": "At <strong>Clarendon</strong> in 1164, Henry demanded harsh royal trials for <strong>criminal priests</strong>, but Becket refused to let royal judges punish <strong>Church clergy</strong> and fled to France.",
             "spoken": "Their quarrel exploded over priests who committed violent crimes. <short pause> At Clarendon in 1164, Henry demanded harsh royal trials for criminal priests , but Becket refused to let royal judges punish Church clergy and fled to France.",
-            "paired_prose_hash": "8fc11d4e8f",
+            "paired_prose_hash": "56f13e213b",
             "connective": "Their quarrel exploded over priests who committed violent crimes.",
             "svgConfig": {
               "type": "flow",
@@ -6040,7 +6040,7 @@ export default {
             "stat": "Four Knights Hack Becket Dead in the Cathedral",
             "html": "When Becket returned and punished royal bishops, <strong>Henry shouted in fury</strong>. Hearing him, <strong>four knights</strong> galloped to <strong>Canterbury Cathedral</strong> and killed Becket at the altar.",
             "spoken": "A furious royal outburst turned argument into bloodshed. <short pause> When Becket returned and punished royal bishops, Henry shouted in fury . Hearing him, four knights galloped to Canterbury Cathedral and killed Becket at the altar.",
-            "paired_prose_hash": "71f2e4c1d3",
+            "paired_prose_hash": "c65c406d4b",
             "connective": "A furious royal outburst turned argument into bloodshed."
           },
           {
@@ -6052,7 +6052,7 @@ export default {
             "stat": "80 Monks Whip Barefoot Henry at Becket’s Shrine",
             "html": "Shocked Europe hailed Becket as a <strong>saint and martyr</strong>. In 1174, barefoot <strong>Henry II</strong> walked through Canterbury so monks could <strong>whip his back</strong>.",
             "spoken": "Outrage across Christian Europe forced the mighty king to kneel. <short pause> Shocked Europe hailed Becket as a saint and martyr . In 1174, barefoot Henry II walked through Canterbury so monks could whip his back .",
-            "paired_prose_hash": "602137fc1b",
+            "paired_prose_hash": "d869aa7724",
             "connective": "Outrage across Christian Europe forced the mighty king to kneel.",
             "svgConfig": {
               "type": "gauge",

@@ -5,8 +5,8 @@
     "lesson_1_enlistment": [
       {
         "stage": 1,
-        "prose_hash": "4c245adcf9",
-        "prose_fp": "0d728f1a",
+        "prose_hash": "f747689bc4",
+        "prose_fp": "9b4d4bbf",
         "question_hash": "99f096e7ad",
         "passage": [
           {
@@ -50,8 +50,8 @@
       },
       {
         "stage": 2,
-        "prose_hash": "f350615672",
-        "prose_fp": "c8bcaafb",
+        "prose_hash": "97ae9525c3",
+        "prose_fp": "b73d9e6a",
         "question_hash": "fdf001774d",
         "passage": [
           {
@@ -95,8 +95,8 @@
       },
       {
         "stage": 3,
-        "prose_hash": "67eb9ea91b",
-        "prose_fp": "801d0493",
+        "prose_hash": "93ef4ff563",
+        "prose_fp": "559492f9",
         "question_hash": "09ba2da86b",
         "passage": [
           {
@@ -140,8 +140,8 @@
       },
       {
         "stage": 4,
-        "prose_hash": "1fae1bffce",
-        "prose_fp": "b01f6a8c",
+        "prose_hash": "d1fd628ce9",
+        "prose_fp": "8deae47e",
         "question_hash": "13f74858ba",
         "passage": [
           {
@@ -185,8 +185,8 @@
       },
       {
         "stage": 5,
-        "prose_hash": "d869bfca98",
-        "prose_fp": "685ddf43",
+        "prose_hash": "0459a184bb",
+        "prose_fp": "9f9a97aa",
         "question_hash": "fef4540f8e",
         "passage": [
           {
@@ -232,8 +232,8 @@
     "lesson_2_trenches_haig": [
       {
         "stage": 1,
-        "prose_hash": "8982a04b90",
-        "prose_fp": "1ad4a353",
+        "prose_hash": "2890021f5b",
+        "prose_fp": "5ecde0f2",
         "question_hash": "a383921244",
         "passage": [
           {
@@ -277,8 +277,8 @@
       },
       {
         "stage": 2,
-        "prose_hash": "0d14e8df7e",
-        "prose_fp": "52ec4418",
+        "prose_hash": "790ae4527d",
+        "prose_fp": "5b32181e",
         "question_hash": "194d7870dd",
         "passage": [
           {
@@ -322,27 +322,27 @@
       },
       {
         "stage": 3,
-        "prose_hash": "6815605857",
-        "prose_fp": "f6b00595",
+        "prose_hash": "8da8f0dda8",
+        "prose_fp": "72e31e79",
         "question_hash": "a33f27c3d1",
         "passage": [
           {
             "hint": "Flooded trench foot",
-            "bullet": "Standing for days in knee-deep freezing water → caused trench foot, rotting flesh, and painful amputations"
+            "bullet": "Standing in icy winter water cut off blood flow in wet boots → caused trench foot, blackened toes, and amputations"
           },
           {
-            "hint": "Rats and liquid mud",
-            "bullet": "Heavy shelling turned earth into liquid slush → bloated rats darted along timber duckboards"
+            "hint": "Rotation and duckboards",
+            "bullet": "Units rotated to rest camps and used duckboards and whale oil → rats and wet clay still wore soldiers down"
           },
           {
-            "hint": "Deafening shell shock",
-            "bullet": "Weeks of non-stop shelling shattered soldiers' nerves → left shell shock victims trembling and unable to speak"
+            "hint": "Heavy shell shock",
+            "bullet": "Weeks under heavy shellfire → caused shell shock, leaving thousands trembling and unable to speak or stand"
           }
         ],
         "context": [
           {
-            "hint": "Misunderstood trauma",
-            "bullet": "Many army officers did not understand shell shock → some traumatised soldiers were unfairly accused of cowardice"
+            "hint": "Cowardice or wound",
+            "bullet": "Officers argued for years whether shell shock was cowardice or a wound → medical recognition came painfully slowly"
           },
           {
             "hint": "Winter climate shock",
@@ -352,23 +352,23 @@
         "stems": [
           {
             "badge": "TRENCH FOOT",
-            "stem": "Standing for days in flooded clay caused ____________, a painful infection that blackened toes and forced ____________."
+            "stem": "Standing in icy winter water cut off blood flow, causing ____________ that blackened toes and forced ____________."
           },
           {
-            "badge": "MUD AND VERMIN",
-            "stem": "Heavy shelling churned the ground into liquid ____________ while bloated ____________ ran along timber duckboards."
+            "badge": "FRONT ROTATION",
+            "stem": "Battalions rarely spent over ____________ days at the front, yet rats stayed even with ____________ and whale oil."
           },
           {
-            "badge": "MENTAL TRAUMA",
-            "stem": "Weeks of deafening bombardment caused ____________, leaving traumatised soldiers ____________ and unable to speak."
+            "badge": "SHELL SHOCK",
+            "stem": "Weeks under heavy ____________ fire caused ____________, leaving thousands trembling and unable to speak or stand."
           }
         ],
-        "watch_out": "Remember both physical and mental suffering—freezing water caused trench foot, while constant shelling shattered soldiers' minds with shell shock."
+        "watch_out": "Soldiers rotated out of the front line every few days—yet winter mud caused trench foot, while heavy shelling caused shell shock."
       },
       {
         "stage": 4,
-        "prose_hash": "1898c644f0",
-        "prose_fp": "d97ddfa9",
+        "prose_hash": "1c3ae26bf2",
+        "prose_fp": "77894848",
         "question_hash": "f919cc0416",
         "passage": [
           {
@@ -412,8 +412,8 @@
       },
       {
         "stage": 5,
-        "prose_hash": "530900e00d",
-        "prose_fp": "fa46f2c2",
+        "prose_hash": "0f4d583d84",
+        "prose_fp": "5842af73",
         "question_hash": "84bf07bcc1",
         "passage": [
           {
@@ -459,8 +459,8 @@
     "lesson_3_empire_troops": [
       {
         "stage": 1,
-        "prose_hash": "66145cc9ab",
-        "prose_fp": "99ac2bcf",
+        "prose_hash": "82a0da0150",
+        "prose_fp": "f5d40a8d",
         "question_hash": "db988b532b",
         "passage": [
           {
@@ -504,8 +504,8 @@
       },
       {
         "stage": 2,
-        "prose_hash": "62fb7c5c13",
-        "prose_fp": "b4eea09c",
+        "prose_hash": "ec2b16bb53",
+        "prose_fp": "1d2e80d7",
         "question_hash": "b46539b8f7",
         "passage": [
           {
@@ -549,8 +549,8 @@
       },
       {
         "stage": 3,
-        "prose_hash": "70c4d3ea8c",
-        "prose_fp": "6e9c65d0",
+        "prose_hash": "5b5c12dcb1",
+        "prose_fp": "bf577ce8",
         "question_hash": "ea5565660f",
         "passage": [
           {
@@ -594,8 +594,8 @@
       },
       {
         "stage": 4,
-        "prose_hash": "fcbc35d0d7",
-        "prose_fp": "0f23addd",
+        "prose_hash": "ca42230f11",
+        "prose_fp": "137fd2b3",
         "question_hash": "5958e4b707",
         "passage": [
           {
@@ -639,8 +639,8 @@
       },
       {
         "stage": 5,
-        "prose_hash": "d369001e16",
-        "prose_fp": "37042efb",
+        "prose_hash": "63a719b9e7",
+        "prose_fp": "8f9cb1f7",
         "question_hash": "136fee9da5",
         "passage": [
           {
@@ -686,8 +686,8 @@
     "lesson_4_home_front_dora": [
       {
         "stage": 1,
-        "prose_hash": "eaaab84354",
-        "prose_fp": "f0fd429b",
+        "prose_hash": "97b9220253",
+        "prose_fp": "4a62379e",
         "question_hash": "eeeae8a971",
         "passage": [
           {
@@ -731,8 +731,8 @@
       },
       {
         "stage": 2,
-        "prose_hash": "8f3aafd3f2",
-        "prose_fp": "4aff7a74",
+        "prose_hash": "dabf1acb10",
+        "prose_fp": "80775d98",
         "question_hash": "8e8e8d6c69",
         "passage": [
           {
@@ -776,8 +776,8 @@
       },
       {
         "stage": 3,
-        "prose_hash": "48ccd7bfec",
-        "prose_fp": "cb5dc443",
+        "prose_hash": "68cd42d421",
+        "prose_fp": "1aa25d34",
         "question_hash": "784464c47a",
         "passage": [
           {
@@ -821,8 +821,8 @@
       },
       {
         "stage": 4,
-        "prose_hash": "0faeee3f89",
-        "prose_fp": "aca9692b",
+        "prose_hash": "232962ee81",
+        "prose_fp": "cd8ec939",
         "question_hash": "95c8cae325",
         "passage": [
           {
@@ -866,8 +866,8 @@
       },
       {
         "stage": 5,
-        "prose_hash": "f79e0a4ca0",
-        "prose_fp": "db457ae1",
+        "prose_hash": "68033691ac",
+        "prose_fp": "aa30b270",
         "question_hash": "ecdfca29b7",
         "passage": [
           {
@@ -913,8 +913,8 @@
     "lesson_5_versailles": [
       {
         "stage": 1,
-        "prose_hash": "5d04f8ac38",
-        "prose_fp": "f61d1e1a",
+        "prose_hash": "2fa70565ba",
+        "prose_fp": "174a9b69",
         "question_hash": "9f4171f6ff",
         "passage": [
           {
@@ -958,8 +958,8 @@
       },
       {
         "stage": 2,
-        "prose_hash": "231828ca3d",
-        "prose_fp": "fe970f9b",
+        "prose_hash": "18fe372a9a",
+        "prose_fp": "fbf40c0e",
         "question_hash": "09bc845362",
         "passage": [
           {
@@ -1003,8 +1003,8 @@
       },
       {
         "stage": 3,
-        "prose_hash": "61b8e3e258",
-        "prose_fp": "0e923d52",
+        "prose_hash": "580aea9616",
+        "prose_fp": "6dd80046",
         "question_hash": "c58d3ae63b",
         "passage": [
           {
@@ -1048,8 +1048,8 @@
       },
       {
         "stage": 4,
-        "prose_hash": "0c93091f99",
-        "prose_fp": "35f48492",
+        "prose_hash": "23c9f8392f",
+        "prose_fp": "ee01ffd0",
         "question_hash": "c195a54619",
         "passage": [
           {
@@ -1093,8 +1093,8 @@
       },
       {
         "stage": 5,
-        "prose_hash": "5b38a676fe",
-        "prose_fp": "8bb7a467",
+        "prose_hash": "e1c705f96f",
+        "prose_fp": "ce658c05",
         "question_hash": "020c0f8dc0",
         "passage": [
           {
