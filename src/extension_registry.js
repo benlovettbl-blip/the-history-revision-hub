@@ -280,7 +280,6 @@ export function renderInlineExtensionPillHTML(ext, variant = 'block') {
       data-extension-slug="${slug}"
       data-unit-id="${unitId}"
       data-lesson-index="${lessonIndex}"
-      onclick="event.stopPropagation();"
     >
       <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
       <span>${prefix} <strong>${label}</strong></span>

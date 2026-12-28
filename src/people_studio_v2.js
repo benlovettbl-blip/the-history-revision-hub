@@ -558,6 +558,7 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
     }, delayMs);
   };
   dialogEl.addEventListener('close', () => {
+    dialogEl.returnValue = '';
     activeDialogItem = null;
     if (activeHighlightName) {
       scheduleHighlightClear(2600);
@@ -570,7 +571,7 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
     const solemn = isSolemn || isSolemnTour(tour, unitId);
     const label = solemn ? 'Context' : compact ? 'Listen' : 'Portrait Audio';
     const title = `Listen to ${esc(item.peek.shortName)} (${label})`;
-    return `<button type="button" class="ps2-listen-pill no-print" data-action="open-source-tour" data-tour-id="${esc(tour.id || '')}" onclick="event.stopPropagation();" title="${title}" aria-label="${title}"><i class="fa-solid fa-headphones" aria-hidden="true"></i><span>${label}</span></button>`;
+    return `<button type="button" class="ps2-listen-pill no-print" data-action="open-source-tour" data-tour-id="${esc(tour.id || '')}" title="${title}" aria-label="${title}"><i class="fa-solid fa-headphones" aria-hidden="true"></i><span>${label}</span></button>`;
   };
 
   const renderSidePill = (side) => {
@@ -1491,7 +1492,13 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
     });
   }
   if (!isKs2) {
-    preloadExtensionIndex().catch(() => {});
+    preloadExtensionIndex()
+      .then((loaded) => {
+        if (loaded && shell.isConnected && dialogEl.open && activeDialogItem) {
+          openDetailModal(activeDialogItem);
+        }
+      })
+      .catch(() => {});
   } else if (!ks2AudioMap) {
     loadKs2AudioManifest().then(() => {
       if (shell.isConnected && uiState.mode === 'cast') {

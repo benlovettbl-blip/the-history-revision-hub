@@ -203,7 +203,7 @@ function buildEntityPortraitAudioBtnHTML(person, compact = false) {
   const titleAttr = solemn
     ? `Listen to archival context for ${safeName}`
     : `Listen to short portrait audio for ${safeName}`;
-  return `<button type="button" class="ki-portrait-audio-btn${compact ? ' is-compact' : ''}${solemn ? ' is-solemn' : ''} no-print" data-action="open-source-tour" data-tour-id="${safeTourId}" onclick="event.stopPropagation();" title="${titleAttr}" aria-label="${titleAttr}"><i class="fa-solid fa-headphones" aria-hidden="true"></i><span>${label}</span></button>`;
+  return `<button type="button" class="ki-portrait-audio-btn${compact ? ' is-compact' : ''}${solemn ? ' is-solemn' : ''} no-print" data-action="open-source-tour" data-tour-id="${safeTourId}" title="${titleAttr}" aria-label="${titleAttr}"><i class="fa-solid fa-headphones" aria-hidden="true"></i><span>${label}</span></button>`;
 }
 
 export function generateKeyIndividualEmbedHTML(person, anchorTitle = null) {
@@ -768,7 +768,9 @@ export function generateKeyIndividualCardHTML(person) {
     : '';
 
   const aliasesStr = Array.isArray(person.aliases) ? person.aliases.join('|') : '';
-  const onclickAttr = hasDetailedContent ? `onclick="this.classList.toggle('flipped')"` : '';
+  const onclickAttr = hasDetailedContent
+    ? `onclick="if(!event.target.closest('button,a,[data-action]'))this.classList.toggle('flipped')"`
+    : '';
   const cursorStyle = hasDetailedContent ? 'cursor: pointer;' : 'cursor: default;';
   const flipPromptHtml = hasDetailedContent
     ? `<div style="text-align: center; margin-top: auto; padding-top: 14px; font-size: 0.83rem; color: ${pillColor}; font-weight: 700;"><i class="fas fa-sync-alt" style="margin-right: 5px;"></i> ${isKs2 ? 'Tap to Flip Trading Card' : 'Tap to Open Dossier'}</div>`
