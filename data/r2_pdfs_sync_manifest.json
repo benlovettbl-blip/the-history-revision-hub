@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-27T22:49:41.509Z",
+  "updatedAt": "2026-12-28T00:16:44.519Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -4323,11 +4323,11 @@
       "uploadedAt": "2026-12-12T13:56:24.209Z"
     },
     "pdfs/great_war_part2_literary_companion.pdf": {
-      "sha256": "c8b0689ac4187d98f5827ec5adfea0d7a1ea12a25bcf4269dd591f652b62eaf6",
-      "md5": "b897d5a4f7a1787820b7f48a062a97b4",
-      "bytes": 2287924,
-      "mtimeMs": 1796058866625,
-      "uploadedAt": "2026-12-09T23:54:58.300Z"
+      "sha256": "0a0a2d9ba63cf9f95f1f68695a7a50dc70ba86792ecf363da3baf8fe6f1d1cef",
+      "md5": "ec1e2f1af3affbd7fdaeaf1a1bbc0dba",
+      "bytes": 2185282,
+      "mtimeMs": 1798416943725,
+      "uploadedAt": "2026-12-28T00:16:44.519Z"
     },
     "pdfs/great_war_part2_pupil_workbook.pdf": {
       "sha256": "e791edf9d7d5980d03a71d0b933d53bf6e42dddbfaee71a7f0611025ae6cc9cb",
@@ -8845,11 +8845,11 @@
       "uploadedAt": "2026-12-25T12:56:01.322Z"
     },
     "pdfs/monarchy_religion_power_literary_companion.pdf": {
-      "sha256": "bfac684db240d774621e6861e850fdc1c68c85b7ec7d5817105e399eb457aeba",
-      "md5": "76e0cb6da660c985110c2e1f545cc9a1",
-      "bytes": 2579334,
-      "mtimeMs": 1796058874198,
-      "uploadedAt": "2026-12-09T23:55:35.591Z"
+      "sha256": "3dc6e12387634fddd9bfd672297c29ff765ffe17dafc340921b0d729d483b04d",
+      "md5": "6ba70566e713a0039c51af2bc0e4feeb",
+      "bytes": 2416662,
+      "mtimeMs": 1798416938451,
+      "uploadedAt": "2026-12-28T00:16:43.913Z"
     },
     "pdfs/mocks/weimar_nazi_germany/mock_notebook_2.pdf": {
       "sha256": "301383232607605951216c5790d6f71d16c04c063e99654b15a1c78cd091afce",

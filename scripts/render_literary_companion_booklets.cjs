@@ -16,11 +16,11 @@
  *   - Playful "Story Detective" back-page puzzles (or dignified "Reflect & Remember" on `the_shoah`)
  *   - Concise Family & Tutor Talking Sparks + Answer Key + discreet 7.5pt Archival Colophon + Back Nameplate
  *   - Self-hosted offline fonts served over ephemeral 127.0.0.1 HTTP server (zero Google Fonts CDN calls)
- *   - Desk-copy freeze guard (`great_war_part2`, `monarchy_religion_power` skipped unless `--include-frozen`)
+ *   - 0 active classroom freezes (all KS3 desk-copy freezes lifted 26 Dec 2026)
  *   - `pdf-parse` physical page count assertion (`8p`, `12p`, `16p`) + `0px` DOM overflow gate
  *
  * Usage:
- *   node scripts/render_literary_companion_booklets.cjs            # Compiles all 24 unfrozen KS2 & KS3 units
+ *   node scripts/render_literary_companion_booklets.cjs            # Compiles all KS2 & KS3 units
  *   node scripts/render_literary_companion_booklets.cjs <unit_id>  # Compiles specific unit(s)
  *   node scripts/render_literary_companion_booklets.cjs --include-frozen
  */
@@ -42,8 +42,8 @@ const PUB_PDF_DIR = path.join(PUBLIC_DIR, 'pdfs');
 
 fs.mkdirSync(PUB_PDF_DIR, { recursive: true });
 
-// Active classroom desk-copy freezes — never overwrite unless explicitly unlocked via `--include-frozen`
-const FROZEN_UNITS = new Set(['great_war_part2', 'monarchy_religion_power']);
+// Active classroom desk-copy freezes (all KS3 freezes lifted 26 Dec 2026)
+const FROZEN_UNITS = new Set();
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',

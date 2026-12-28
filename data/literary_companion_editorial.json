@@ -2131,5 +2131,119 @@
     "coverPullQuote": "“Parish ales, sharp letters, bold Scots verse, and buried shot — medieval England was far livelier than dark myths claim.”",
     "coverPullAttribution": "Medieval Lives & Wars · Year 7 Anthology",
     "coverHook": "Whitsun church-ales, Margaret Paston’s crossbows, Scots freedom verse, Joan’s 1429 warning, and the real Bosworth."
+  },
+  "monarchy_religion_power": {
+    "tone": "ks3",
+    "eraSceneSetter": "Unpack smuggled English Bibles along the Thames, hide beside a carpenter carving candlelit priest-holes, ride into Tilbury Camp in silver armour, stand in the freezing Whitehall crowd of 1649, and watch Parliament seal the 1689 Bill of Rights.",
+    "coverHighlights": [
+      "William Tyndale hides forbidden English Bibles inside cloth bales for London",
+      "Carpenter Nicholas Owen carves hidden priest-holes behind Tudor chimneys",
+      "Elizabeth I rides a white horse into Tilbury Camp wearing a silver breastplate",
+      "Schoolboy Philip Henry hears Whitehall’s ‘dismal, universal groan’ in 1649"
+    ],
+    "stories": [
+      {
+        "teaser": "Forbidden English New Testaments slip off Thames merchant ships—while thirty thousand northerners march behind Robert Aske.",
+        "printCredit": "Tudor State Papers & Foxe’s Acts · 1526–1536",
+        "sceneLead": "From smuggled Antwerp printings to 800 stripped monasteries, Henry VIII’s break with Rome shook every English parish.",
+        "sparkSummary": "Tyndale sought plain-English scripture while Henry sought an heir and abbey wealth—triggering Yorkshire’s Pilgrimage of Grace.",
+        "coverQuote": "Inside heavy cloth bales lay **forbidden English Bibles** smuggled up the Thames.",
+        "coverSpeaker": "London & York · 1526–1536"
+      },
+      {
+        "teaser": "Elizabeth’s calm 1559 truce cracks after 1570, driving carpenter Nicholas Owen to carve secret hiding chambers by candlelight.",
+        "printCredit": "Francis Bacon (1592) & Jesuit Accounts · 1559–1592",
+        "sceneLead": "After Mary I’s burnings, Elizabeth offered a ‘Middle Way’—until papal excommunication turned private faith into treason.",
+        "sparkSummary": "Outward Sunday loyalty kept peace early on, but post-1570 plots caught devout Catholics between conscience and Crown.",
+        "coverQuote": "She refused to “make **windows into men’s hearts** and secret thoughts.”",
+        "coverSpeaker": "Sir Francis Bacon · 1592"
+      },
+      {
+        "teaser": "With Spanish troops waiting across the Channel, Queen Elizabeth rides into Tilbury Camp in polished silver armour.",
+        "printCredit": "BL Harley MS 6798 (1588) & Shakespeare (1595)",
+        "sceneLead": "Even after Calais fireships scattered Spain’s Armada, invasion fears gripped the Thames—sparking a defiant royal speech.",
+        "sparkSummary": "Elizabeth flipped expectations of female rule, inspiring the island-fortress pride Shakespeare echoed in Richard II.",
+        "coverQuote": "“I have the **heart and stomach** of a king, and of a king of England too!”",
+        "coverSpeaker": "Queen Elizabeth I · Tilbury, 1588"
+      },
+      {
+        "teaser": "On a frozen January afternoon, Charles I asks for two linen shirts—and a seventeen-year-old schoolboy hears a crowd groan.",
+        "printCredit": "Thomas Herbert & Philip Henry · 30 Jan 1649",
+        "sceneLead": "As ice locked the River Thames, condemned King Charles I walked out of Whitehall’s Banqueting House toward the block.",
+        "sparkSummary": "Even citizens who opposed Charles’s rule gasped in shock when Parliament publicly executed an anointed monarch.",
+        "coverQuote": "“There rose such a **dismal, universal groan** as I never heard before.”",
+        "coverSpeaker": "Philip Henry · Whitehall, 1649"
+      },
+      {
+        "teaser": "Poet Andrew Marvell weighs falling royal power beside Charles’s calm exit—foreshadowing the 1689 Bill of Rights.",
+        "printCredit": "Andrew Marvell (1650) & 1689 Bill of Rights",
+        "sceneLead": "Between Leveller debates and coffeehouse pamphlets, seventeenth-century Britain argued over who truly held supreme power.",
+        "sparkSummary": "Even after kings returned in 1660, the 1689 Bill of Rights placed taxes, laws, and armies permanently under Parliament.",
+        "coverQuote": "“He nothing **common did or mean** upon that memorable scene.”",
+        "coverSpeaker": "Andrew Marvell · 1650"
+      }
+    ],
+    "coverStyle": "museum_gold",
+    "coverFocalPos": "50% 44%",
+    "coverPullQuote": "“I know I have the body of a weak and feeble woman. Yet I have the heart and stomach of a king, and of a king of England too!”",
+    "coverPullAttribution": "Queen Elizabeth I · Tilbury Camp, 9 August 1588",
+    "coverHook": "Smuggled Bibles, secret priest-holes, Tilbury’s silver breastplate, Whitehall’s frost, and 1689."
+  },
+  "great_war_part2": {
+    "tone": "ks3",
+    "eraSceneSetter": "Trudge behind Wilfred Owen through thick green gas, hear Somme whistles shrill on 1 July 1916, open censored letters from Indian soldiers in Flanders and Brighton, walk Vera Brittain’s surgical wards, and watch Keynes walk out of Paris in 1919.",
+    "coverHighlights": [
+      "Wilfred Owen shatters recruitment myths with his blistering 1917 gas poem",
+      "From the bloodiest morning on the Somme to combined-arms victory at Amiens",
+      "Censored 1915 Indian letters expose trench horror and imperial inequality",
+      "Economist John Maynard Keynes quits Paris and warns of coming ‘vengeance’"
+    ],
+    "stories": [
+      {
+        "teaser": "Outraged by jaunty recruitment poems back home, frontline officer Wilfred Owen answers with a haunting gas attack.",
+        "printCredit": "Wilfred Owen · October 1917 (pub. 1920)",
+        "sceneLead": "Written one year before he fell in action, Owen’s verse stripped every trace of glory from industrial trench war.",
+        "sparkSummary": "Comparing exhausted troops to coughing beggars, Owen branded dying for one’s country as ‘the old Lie’.",
+        "coverQuote": "“**Gas! GAS! Quick, boys!**—An ecstasy of fumbling, fitting the clumsy helmets.”",
+        "coverSpeaker": "Wilfred Owen · October 1917"
+      },
+      {
+        "teaser": "At 7:30 a.m. on 1 July 1916, brass whistles send Pals Battalions into uncut wire—yet by 1918, tactics transform.",
+        "printCredit": "Somme & Amiens Campaign Records · 1916–1918",
+        "sceneLead": "Deep German chalk dugouts survived a seven-day barrage on the Somme, forcing a brutal, rapid learning curve.",
+        "sparkSummary": "Two years after 57,470 Somme casualties, surprise sound-ranged guns, tanks, and creeping barrages broke through at Amiens.",
+        "coverQuote": "Brass whistles shrilled along **eighteen miles** of Somme trenches into summer sun.",
+        "coverSpeaker": "The Somme & Amiens · 1916–1918"
+      },
+      {
+        "teaser": "Army censors seize a Punjabi sergeant’s desperate plea—while wounded sepoys recover inside Brighton’s Royal Pavilion.",
+        "printCredit": "India Office Censor Files · 1915",
+        "sceneLead": "Over 1.3 million Indian troops served in the Great War, holding flooded Flanders lines during the desperate winter of 1914.",
+        "sparkSummary": "Sepoys praised Brighton’s hospital care yet exposed the contradiction of fighting under guard for an India still unfree.",
+        "coverQuote": "“**For God’s sake don’t come** to this war in Europe! Only ten men remain.”",
+        "coverSpeaker": "Havildar Abdul Rahman · May 1915"
+      },
+      {
+        "teaser": "Leaving Oxford for surgical wards in France, Vera Brittain records gassed teenagers, ‘Canary Girls’, and silent bells.",
+        "printCredit": "Vera Brittain’s Diary & Munitions Records · 1915–1918",
+        "sceneLead": "Total war pulled nearly a million British women into toxic shell factories, hospitals, trams, and wartime farms.",
+        "sparkSummary": "Women kept Britain running through grief and TNT poisoning, yet thousands lost their factory jobs months after peace.",
+        "coverQuote": "“When the Armistice bells rang out, I stood in a **silent street** unable to cheer.”",
+        "coverSpeaker": "Vera Brittain · 11 Nov 1918"
+      },
+      {
+        "teaser": "Appalled by Versailles’s impossible reparations, Treasury adviser John Maynard Keynes resigns and writes a stark prophecy.",
+        "printCredit": "John Maynard Keynes · Paris, 1919",
+        "sceneLead": "Inside Paris, Clemenceau, Lloyd George, and Wilson pulled in opposite directions over a shattered European continent.",
+        "sparkSummary": "Keynes warned that stripping Germany’s coal, iron, and trade while demanding billions would ignite future vengeance.",
+        "coverQuote": "“If we aim to beggar Central Europe, **vengeance**, I dare predict, will not limp.”",
+        "coverSpeaker": "John Maynard Keynes · 1919"
+      }
+    ],
+    "coverStyle": "poster_crimson",
+    "coverFocalPos": "50% 42%",
+    "coverPullQuote": "“If we aim on purpose to beggar Central Europe, vengeance, I dare predict, will not limp.”",
+    "coverPullAttribution": "John Maynard Keynes · 1919",
+    "coverHook": "Green gas at dusk, Somme whistles, censored sepoy letters, Canary Girls, and Keynes walking out."
   }
 }
