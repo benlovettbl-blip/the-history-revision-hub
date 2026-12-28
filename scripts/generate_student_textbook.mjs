@@ -46,6 +46,7 @@ function parseArgs(argv) {
   const args = {
     unit: 'eee',
     mode: 'colour',
+    trim: 'a4',
     out: null,
     previewDir: null,
     exportDrive: null,
@@ -55,17 +56,29 @@ function parseArgs(argv) {
   for (const a of argv.slice(2)) {
     if (a.startsWith('--unit=')) args.unit = a.slice(7).trim();
     else if (a.startsWith('--mode=')) args.mode = a.slice(7).trim();
+    else if (a.startsWith('--trim=')) args.trim = a.slice(7).trim().toLowerCase();
     else if (a.startsWith('--out=')) args.out = a.slice(6).trim();
     else if (a.startsWith('--preview-dir=')) args.previewDir = a.slice(14).trim();
     else if (a.startsWith('--export-drive=')) args.exportDrive = a.slice(15).trim();
     else if (a.startsWith('--kdp-dir=')) args.kdpDir = a.slice(10).trim();
     else if (a.startsWith('--keep-html=')) args.keepHtml = a.slice(12).trim();
   }
+  if (!['a4', 'letter'].includes(args.trim)) {
+    throw new Error(`Invalid --trim="${args.trim}". Expected "a4" or "letter".`);
+  }
   if (!args.out) args.out = path.join('public', 'pdfs', `${args.unit}_student_textbook.pdf`);
   return args;
 }
 
 const ARGS = parseArgs(process.argv);
+const IS_LETTER = ARGS.trim === 'letter';
+const TRIM_W_IN = IS_LETTER ? 8.5 : 8.27;
+const TRIM_H_IN = IS_LETTER ? 11.0 : 11.69;
+const PAGE_W_PX = IS_LETTER ? 816 : 794;
+const PAGE_H_PX = IS_LETTER ? 1056 : 1123;
+const TRIM_LABEL = IS_LETTER ? '8.5 × 11 in (215.9 × 279.4 mm)' : 'A4 — 8.27 × 11.69 in (210 × 297 mm)';
+const TRIM_COLOPHON = IS_LETTER ? '8.5 &times; 11 in trim (215.9 &times; 279.4 mm)' : 'A4 trim (210 &times; 297 mm)';
+const TRIM_SUFFIX = IS_LETTER ? '-8.5x11' : '';
 const UNIT_CONFIGS = { eee: EEE_TEXTBOOK_CONFIG };
 const CFG = UNIT_CONFIGS[ARGS.unit];
 if (!CFG) {
@@ -1258,6 +1271,7 @@ async function renderChapterPages(lesson, chNum, mPage) {
         { cls: 'd-compact', imgW: 186 },
         { cls: 'd-micro', imgW: 174 },
         { cls: 'd-micro', imgW: 172, hidePrologue: true },
+        ...(IS_LETTER ? [{ cls: 'd-micro', imgW: 162, hidePrologue: true }] : []),
       ]
     : [
         { cls: 'd-plush' },
@@ -1374,6 +1388,7 @@ async function renderChapterPages(lesson, chNum, mPage) {
         { cls: 'd-compact', panoW: 410 },
         { cls: 'd-micro', panoW: 365 },
         { cls: 'd-micro', panoW: 325 },
+        ...(IS_LETTER ? [{ cls: 'd-micro', panoW: 295 }] : []),
       ]
     : [
         { cls: 'd-airy', compactSrc: false },
@@ -2019,7 +2034,7 @@ function renderKdpEndpaperPage(hubQrSvg) {
     <div class="kdp-ep-colophon" style="margin-top:auto;">
       <h4>Edition &amp; Production Colophon</h4>
       <p><strong>Typography:</strong> Set in Cinzel (display), Lora (editorial narrative &amp; primary extracts), and Inter (margins, captions, tables &amp; examiner notes).</p>
-      <p><strong>Format &amp; Purpose:</strong> 80-page Standard Editorial Colour reusable textbook (zero write-in lines &mdash; pupils answer in exercise books). Printed on white paper, A4 trim (210 &times; 297 mm), no interior bleed.</p>
+      <p><strong>Format &amp; Purpose:</strong> 80-page Standard Editorial Colour reusable textbook (zero write-in lines &mdash; pupils answer in exercise books). Printed on white paper, ${TRIM_COLOPHON}, no interior bleed.</p>
       <p><strong>Independence &amp; Copyright:</strong> Independently authored by HistoryStep and aligned to Pearson Edexcel GCSE (9&ndash;1) History, Option B4 (1HI0/B4); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. All 38 historical and cartographic plates are strictly Public Domain, CC0 1.0, US Gov PD, or original HistoryStep Hub IP (see p. 78). Zero AI-generated imagery.</p>
       <p class="fm-copy-line">&copy; 2026 HistoryStep &middot; historystep.co.uk &middot; contact@historystep.co.uk &middot; Edition ID: ${esc(CFG.editionId)}.</p>
     </div>
@@ -2028,8 +2043,6 @@ function renderKdpEndpaperPage(hubQrSvg) {
 }
 
 function buildKdpWrapCoverHtml({ coverUri, hubQrSvg, lookInsideUris, totalPages = 80 }) {
-  const TRIM_W_IN = 8.27;
-  const TRIM_H_IN = 11.69;
   const BLEED_IN = 0.125;
   const SPINE_PER_PAGE_IN = 0.002252; // KDP white paper (Standard Color & B&W)
   const MM_PER_IN = 25.4;
@@ -2209,6 +2222,34 @@ html, body {
 .fr-foot-left { font-size: 7.9pt; line-height: 1.44; color: #FDEEEF; }
 .fr-foot-left b { color: #F8E6BD; font-size: 8.9pt; letter-spacing: 0.055em; }
 .fr-foot-badge { font-size: 9.4pt; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #14233C; background: #F8E6BD; padding: 2.2mm 4.2mm; white-space: nowrap; }
+${IS_LETTER ? `
+/* ============ 8.5×11" LETTER COVER ADJUSTMENTS (STANDARD COLOR) ============ */
+.bk-mast, .fr-top-band { height: ${(19 + bleedMm).toFixed(3)}mm; }
+.spine-top-band { height: ${(19 + bleedMm).toFixed(3)}mm; }
+.bk-body { padding: 6mm 14mm ${(bleedMm + 7.5).toFixed(3)}mm ${(bleedMm + 14).toFixed(3)}mm; }
+.bk-zone-1 { margin-bottom: 1.8mm; }
+.bk-hook { font-size: 20.5pt; margin-bottom: 1.8mm; }
+.bk-sub { font-size: 9.4pt; line-height: 1.38; margin-bottom: 3mm; }
+.bk-kp { padding: 2mm 2.8mm; }
+.bk-peek-grid { gap: 4.5mm; }
+.bk-peek img { width: auto; max-width: 100%; height: auto; max-height: 55mm; margin: 0 auto; }
+.bk-peek figcaption { margin-top: 1.5mm; }
+.bk-benefits { gap: 2mm; margin-bottom: 2.5mm; }
+.bk-ben { padding: 2.1mm 3.6mm; }
+.bk-ben h3 { font-size: 9.4pt; margin-bottom: 0.4mm; }
+.bk-ben p { font-size: 7.9pt; line-height: 1.3; }
+.bk-series-bar { padding: 1.8mm 3mm; }
+.bk-qr-card { padding: 2.2mm 3mm; }
+.bk-qr { width: 17.5mm; height: 17.5mm; }
+.fr-body { padding: 6.5mm ${(bleedMm + 12.2).toFixed(3)}mm 6.5mm 12.2mm; }
+.fr-title { font-size: 35pt; }
+.fr-years { font-size: 24.5pt; }
+.fr-usp-strip { padding: 2.8mm 0; margin: 3.5mm 0; }
+.fr-frame { width: fit-content; max-width: 100%; margin: 0 auto; }
+.fr-frame img { width: auto; max-width: 100%; height: auto; max-height: 145mm; display: block; }
+.fr-foot, .spine-foot-band { height: ${(20.5 + bleedMm).toFixed(3)}mm; }
+.fr-foot { padding-bottom: ${(bleedMm + 3.8).toFixed(3)}mm; }
+` : ''}
 </style>
 </head>
 <body>
@@ -2344,9 +2385,12 @@ function buildKdpUploadSheetMd(dims, interiorFile, coverFile) {
   const title = 'Early Elizabethan England, 1558–1588: GCSE History Textbook';
   const subtitle = 'For Edexcel Paper 2B (1HI0/B4) — Full Answers, Sources & Free Audio';
   const combined = `${title}: ${subtitle}`;
+  const trimNote = IS_LETTER
+    ? '**Standard color eligible on Amazon KDP UK** *(A4 forces Premium Color at £5.63; 8.5×11 unlocks £3.01 Standard Color)*'
+    : '*(Note: A4 forces Premium Color on KDP UK; re-run with `--trim=letter` for £3.01 Standard Color)*';
   return `# Amazon KDP Upload Sheet — Early Elizabethan England Student Textbook (80p Colour)
 
-> **Ready for £3.01 UK Author Proof.** Generated by \`scripts/generate_student_textbook.mjs --kdp-dir\`.
+> **Ready for £3.01 UK Author Proof (${IS_LETTER ? '8.5 × 11 in Standard Color' : 'A4'}).** Generated by \`scripts/generate_student_textbook.mjs --trim=${ARGS.trim} --kdp-dir\`.
 
 ---
 
@@ -2368,7 +2412,7 @@ function buildKdpUploadSheetMd(dims, interiorFile, coverFile) {
 | Setting | Exact KDP Choice |
 |---|---|
 | **Ink & Paper Type** | **Standard color interior with white paper** *(72–600p eligible)* |
-| **Trim Size** | **A4 — 8.27 × 11.69 in (210 × 297 mm)** |
+| **Trim Size** | **${TRIM_LABEL}** — ${trimNote} |
 | **Interior Bleed** | **No Bleed** |
 | **Cover Finish** | **Matte** *(recommended for editorial classroom textbooks)* |
 | **Interior File** | \`${interiorFile}\` (**${dims.totalPages} pages exact** — Title Page p.1 [R] + facing spreads pp.2–79 + Colophon p.80 [L]) |
@@ -2378,7 +2422,7 @@ function buildKdpUploadSheetMd(dims, interiorFile, coverFile) {
 
 ---
 
-## 3. UK Print Cost & Royalty Snapshot (80p Standard Color, A4)
+## 3. UK Print Cost & Royalty Snapshot (80p Standard Color, ${IS_LETTER ? '8.5 × 11 in' : 'A4'})
 - **KDP UK Print Cost:** \`£0.85 + (80 × £0.027) = £3.01 / copy\` *(check live KDP calculator on upload)*
 - **Suggested Retail Prices (60% royalty rate):**
   - \`£11.99\` → \`~£4.18\` net royalty / copy
@@ -3258,6 +3302,127 @@ body {
 .kdp-ep-colophon { border-top: 2.5px solid var(--tudor); padding-top: 12px; }
 .kdp-ep-colophon h4 { font-family: 'Cinzel', serif; font-size: 13.6px; color: var(--navy); margin-bottom: 7px; }
 .kdp-ep-colophon p { font-family: 'Inter', sans-serif; font-size: 10.8px; line-height: 1.48; color: #334155; margin-bottom: 6px; }
+${IS_LETTER ? `
+/* ============ NATIVE 8.5×11" US LETTER PRINT OVERRIDES (816×1056px) ============ */
+@page { size: 8.5in 11in; margin: 0; }
+.page { width: 816px; height: 1056px; }
+.interior-page.verso { padding: 25px 54px 25px 40px; }
+.interior-page.recto { padding: 25px 40px 25px 54px; }
+.book-grid, .annot-row { grid-template-columns: 470px 228px; gap: 24px; }
+.run-head { margin-bottom: 10px; padding-bottom: 4px; }
+.run-foot { padding-top: 6px; }
+
+/* Cover & KDP Title (zero-distortion max-height fit) */
+.cover-top-band { padding: 20px 46px 14px; }
+.cover-body { padding: 20px 46px 20px; }
+.cover-title { font-size: 45px; }
+.cover-years { font-size: 31px; }
+.cover-usp-strip { padding: 11px 0; margin: 13px 0; }
+.cover-frame { width: fit-content; max-width: 100%; margin: 0 auto; }
+.cover-frame img { width: auto; max-width: 100%; height: auto; max-height: 550px; display: block; }
+.cover-footer { padding: 16px 46px; }
+
+.kdp-tp-head { padding: 16px 0 12px; }
+.kdp-tp-title { font-size: 38px; }
+.kdp-tp-years { font-size: 26px; margin-bottom: 7px; }
+.kdp-tp-plate { width: fit-content; max-width: 100%; margin: 6px auto 12px; }
+.kdp-tp-plate img { width: auto; max-width: 100%; height: auto; max-height: 540px; display: block; }
+.kdp-tp-pillars { padding: 11px 0; margin-bottom: 10px; }
+
+/* Front Matter pp. 2–7 */
+.fm-stack { gap: 12px; }
+.htu-list { gap: 9px; }
+.htu-row { padding-bottom: 9px; }
+.fm-audio-strip { padding: 10px 14px; }
+.fm-colour-key { padding: 10px 14px; }
+.fm-imprint-clean { padding-top: 9px; }
+.toc-front-bar { margin-bottom: 8px; padding: 5px 10px; }
+.toc-kt-block { margin-bottom: 8px; }
+.toc-table td { padding: 4.5px 7px; }
+.toc-back-grid { margin-top: 8px; padding-top: 8px; gap: 8px 16px; }
+.tl-track { gap: 18px; margin-bottom: 18px; }
+.tl-tight { gap: 11px; margin-bottom: 13px; }
+.tl-item { padding: 9px 13px; }
+.tl-tight .tl-item { padding: 6.5px 12px; }
+.tl-anchor-band { padding: 10px 14px; margin-bottom: 12px; }
+.tl-seq-note { padding: 10px 14px; }
+.eb-open-list { gap: 8px; margin-bottom: 11px; }
+.eb-open-row { padding: 3px 0 8px 14px; }
+.eb-clock-wrap { margin-top: 10px; padding: 9px 12px; }
+.ms-ladder { gap: 18px; margin-bottom: 26px; }
+.ms-tag { padding: 18px 10px; }
+.ms-body { padding: 17px 17px; font-size: 11.7px; line-height: 1.50; }
+.traps-band { padding: 20px 20px; margin-bottom: 26px; }
+.trap-grid { gap: 16px 22px; }
+.sg-band { padding: 18px 20px; }
+
+/* KT Dividers & Atlases pp. 8–9, 26–27, 44–45 */
+.kt-hero-band { padding: 13px 18px; margin-bottom: 10px; }
+.kt-tp-grid { margin-bottom: 11px; }
+.kt-roadmap { margin-bottom: 10px; }
+.kt-ch-row { padding: 6px 0; }
+.kt-fig { margin: 6px 0 9px; }
+.kt-fig img { width: auto; max-width: 100%; height: auto; max-height: 235px; margin: 0 auto; }
+.kt-big-q { padding: 11px 14px; }
+.atlas-fig { margin-bottom: 10px; }
+.atlas-fig img { width: auto; max-width: 100%; height: auto; max-height: 495px; margin: 0 auto; }
+.atlas-qs-band { padding: 10px 14px; margin-bottom: 9px; }
+.atlas-qs-band li { margin-bottom: 4.5px; }
+.atlas-tip { padding: 8px 12px; margin-bottom: 9px; }
+
+/* Who's Who pp. 62–65 & Glossary pp. 66–69 */
+.ww-stack { gap: 12px; }
+.ww-row { padding: 11px 0 13px; }
+.ww-avatar { width: 96px; height: 122px; }
+.ww-detail { font-size: 12.9px; line-height: 1.44; margin-bottom: 6px; }
+.gl-entry { margin-bottom: 14px; padding-bottom: 10px; }
+.gl-entry p { font-size: 11.5px; line-height: 1.50; }
+.gl-drill-band { margin-top: 16px; padding: 14px 15px; }
+.gl-pairs-band { margin-top: 14px; padding: 14px 15px; }
+.gl-pairs-grid { gap: 9px 20px; }
+
+/* Synoptic pp. 70–71 */
+.syn-tbl { margin-bottom: 18px; }
+.syn-tbl td { padding: 17px 11px 17px 0; font-size: 11.9px; line-height: 1.49; }
+.syn-threads { gap: 18px 26px; margin-bottom: 20px; }
+.syn-titem p { line-height: 1.48; }
+.syn-tp-strip { padding: 13px 16px; margin-bottom: 19px; }
+.syn-plan { padding: 15px 18px; }
+.sb-sec { margin-bottom: 13px; }
+.sb-list { gap: 6.5px; }
+.sb-row { padding: 6.5px 11px; }
+
+/* Provenance p.78, Digital Hub p.79, Back Cover p.80, KDP Endpaper p.80 */
+.prov-tbl td { font-size: 8.9px; padding: 3.5px 4px 3.5px 0; line-height: 1.28; }
+.prov-std { margin-top: 10px; padding-top: 9px; font-size: 10.0px; }
+.prov-foot { margin-top: 6px; }
+.hub-hero { padding: 18px 22px; margin-bottom: 20px; }
+.hub-grid-6 { gap: 16px 20px; margin-bottom: 22px; }
+.hub-ecosystem { padding: 16px 18px; margin-bottom: 22px; }
+.hub-routine { margin-bottom: 14px; }
+.hub-schools-strip { padding: 11px 14px; }
+
+.bc-top-band { height: 70px; padding: 0 48px; }
+.bc-inner { padding: 18px 48px 20px; }
+.bc-zone-1 { margin-bottom: 8px; }
+.bc-hook { font-size: 26.5px; margin-bottom: 7px; }
+.bc-sub { font-size: 12.6px; margin-bottom: 9px; }
+.bc-peek-grid { gap: 18px; }
+.bc-peek img { width: auto; max-width: 100%; height: auto; max-height: 220px; margin: 0 auto; }
+.bc-benefits { gap: 6px; margin-bottom: 9px; }
+.bc-ben { padding: 6.5px 13px; }
+.bc-series-bar { padding: 6px 12px; }
+.bc-qr-card { padding: 8px 12px; }
+
+.kdp-ep-stats { margin-bottom: 13px; }
+.kdp-ep-stats > div { padding: 11px 14px; }
+.kdp-ep-tbl { margin-bottom: 15px; }
+.kdp-ep-tbl td { padding: 8px 10px 8px 0; font-size: 11.1px; line-height: 1.38; }
+.kdp-ep-set { padding: 12px 15px; margin-bottom: 15px; }
+.kdp-ep-qr-band { padding: 12px 15px; margin-bottom: 14px; }
+.kdp-ep-colophon { padding-top: 9px; }
+.kdp-ep-colophon p { font-size: 10.4px; line-height: 1.40; margin-bottom: 4.5px; }
+` : ''}
 `;
 
 function wrapDocument(bodyHtml) {
@@ -3295,14 +3460,14 @@ async function measureHtmlOnPage(mPage, pagesHtml) {
 // =========================================================================
 async function main() {
   console.log(`\n=== HistoryStep True Book Student Textbook Engine ===`);
-  console.log(`Unit: ${ARGS.unit} | Mode: ${ARGS.mode} | Out: ${ARGS.out}`);
+  console.log(`Unit: ${ARGS.unit} | Mode: ${ARGS.mode} | Trim: ${ARGS.trim} (${TRIM_W_IN}×${TRIM_H_IN} in) | Out: ${ARGS.out}`);
   const hubQr = await makeQr(`https://historystep.co.uk/?unit=${ARGS.unit}`, '#14233C', 'p79-digital-hub');
   const schoolsQr = await makeQr('https://historystep.co.uk/schools', '#14233C', 'p79-schools');
   const browser = await puppeteer.launch({ headless: 'new', args: ['--no-sandbox', '--disable-setuid-sandbox'] });
 
   try {
     const mPage = await browser.newPage();
-    await mPage.setViewport({ width: 794, height: 1123, deviceScaleFactor: 1 });
+    await mPage.setViewport({ width: PAGE_W_PX, height: PAGE_H_PX, deviceScaleFactor: 1 });
 
     TRACK_ASSETS = true;
     const frontPages = await renderFrontMatter();
@@ -3359,7 +3524,7 @@ async function main() {
 
     // Capture 3 crisp miniature "Look Inside" page snapshots for the back cover (p.14, p.27, p.17)
     const captureLookInsideUri = async (pgHtml) => {
-      await mPage.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
+      await mPage.setViewport({ width: PAGE_W_PX, height: PAGE_H_PX, deviceScaleFactor: 2 });
       await mPage.setContent(wrapDocument(pgHtml), { waitUntil: 'load' });
       await mPage.evaluate(() => document.fonts.ready);
       const el = await mPage.$('.page');
@@ -3413,7 +3578,7 @@ async function main() {
     }
 
     const page = await browser.newPage();
-    await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
+    await page.setViewport({ width: PAGE_W_PX, height: PAGE_H_PX, deviceScaleFactor: 2 });
     await page.setContent(fullHtml, { waitUntil: 'load' });
     await page.evaluate(() => document.fonts.ready);
 
@@ -3589,8 +3754,8 @@ async function main() {
 
     fs.mkdirSync(path.dirname(ARGS.out), { recursive: true });
     await page.pdf({
-      path: ARGS.out, format: 'A4', printBackground: true, preferCSSPageSize: true, timeout: 120000,
-      margin: { top: '0mm', right: '0mm', bottom: '0mm', left: '0mm' },
+      path: ARGS.out, width: `${TRIM_W_IN}in`, height: `${TRIM_H_IN}in`, printBackground: true, preferCSSPageSize: true, timeout: 120000,
+      margin: { top: '0in', right: '0in', bottom: '0in', left: '0in' },
     });
     const buf = fs.readFileSync(ARGS.out);
     const parsed = await pdfParse(buf);
@@ -3618,7 +3783,7 @@ async function main() {
       kdpInteriorPages[79] = renderKdpEndpaperPage(kdpHubQr);
       const kdpIntHtml = wrapDocument(kdpInteriorPages.join('\n'));
       const intPage = await browser.newPage();
-      await intPage.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
+      await intPage.setViewport({ width: PAGE_W_PX, height: PAGE_H_PX, deviceScaleFactor: 2 });
       await intPage.setContent(kdpIntHtml, { waitUntil: 'load' });
       await intPage.evaluate(() => document.fonts.ready);
 
@@ -3662,11 +3827,11 @@ async function main() {
         if (ia.inlinePd) throw new Error('KDP Interior p.1 must not contain inline Public Domain/CC0 label');
       }
 
-      const kdpIntFile = 'HistoryStep-EEE-Student-Textbook-KDP-Interior-80p.pdf';
+      const kdpIntFile = `HistoryStep-EEE-Student-Textbook-KDP-Interior-80p${TRIM_SUFFIX}.pdf`;
       const kdpIntPath = path.join(ARGS.kdpDir, kdpIntFile);
       const intBuf = await intPage.pdf({
-        format: 'A4', printBackground: true, preferCSSPageSize: true, timeout: 120000,
-        margin: { top: '0mm', right: '0mm', bottom: '0mm', left: '0mm' },
+        width: `${TRIM_W_IN}in`, height: `${TRIM_H_IN}in`, printBackground: true, preferCSSPageSize: true, timeout: 120000,
+        margin: { top: '0in', right: '0in', bottom: '0in', left: '0in' },
       });
       fs.writeFileSync(kdpIntPath, intBuf);
       const intParsed = await pdfParse(intBuf);
@@ -3739,7 +3904,7 @@ async function main() {
       if (covAudit.frontImgDiff > 0.04) throw new Error(`KDP Wrap Front image distortion: ${covAudit.frontImgDiff}`);
       if (covAudit.bannedHits.length > 0) throw new Error(`KDP Wrap Cover banned hits: ${covAudit.bannedHits.join(', ')}`);
 
-      const kdpCovFile = 'HistoryStep-EEE-Student-Textbook-KDP-Wrap-Cover.pdf';
+      const kdpCovFile = `HistoryStep-EEE-Student-Textbook-KDP-Wrap-Cover-80p${TRIM_SUFFIX}.pdf`;
       const kdpCovPath = path.join(ARGS.kdpDir, kdpCovFile);
       const covBuf = await cPage.pdf({
         width: `${dims.coverWIn}in`,

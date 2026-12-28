@@ -10,7 +10,7 @@
 | Gate | Review Window | Metric Checked | Hard Decision Rule | Status |
 | :-: | :--- | :--- | :--- | :---: |
 | **🚦 Gate 1** | **Mid-Jan 2027** *(Mon 11–Thu 14 Jan)* | **Kindle vs. Paperback Net Royalty %** *(after Medicine, Weimar, Elizabeth & Cold War live ~2 wks)* | If Kindle earns **`< 10%`** of Paperback net royalties → **HALT separate Kindle builds & Kindle A+ packs** for Weeks 4–12; put 100% of build effort into Paperbacks & Unseen Mocks. | ⏳ Pending |
-| **🚦 Gate 2** | **Late Jan 2027** *(Mon 25–Thu 28 Jan)* | **AQA 2027 Sites Velocity vs. Edexcel** *(after Armada & Hastings live ~2 wks)* | If AQA 2027 sites rank & convert strongly → lock Weeks 6–7 AQA Paper 2 immediately. If Edexcel outperforms AQA **`>= 3:1`** → pivot Week 7 Slot 2 to Edexcel Unseen Mocks / *Warfare*. | ⏳ Pending |
+| **🚦 Gate 2** | **Late Jan 2027** *(Mon 25–Thu 28 Jan)* | **1) Elizabeth Colour Textbook (`£4.18`) vs. Blurt (`£2.64`) Conversion**<br>**2) AQA 2027 Site Velocity vs. Edexcel** | If Elizabeth Textbook converts steadily → scale **Weimar (Wk 7) & Medicine (Wk 10) Colour Textbooks (`£4.78`)**. Otherwise test **Series 2 Mind Map Atlas** at Wk 7 or double down on Edexcel Mocks/Blurt. Full-course AQA `8145` gated behind AQA teacher review. | ⏳ Pending |
 | **🚦 Gate 3** | **Early Mar 2027** *(Mon 1–Thu 4 Mar)* | **Cumulative Actual KDP Net Royalties (£)** | **£0 personal cash** spent on Nielsen UK 100-ISBNs (`£387`), UKIPO Trademark (`£170`), paid Amazon Ads, or IngramSpark until cumulative actual KDP net royalties reach **`>= £400`**. | ⏳ Pending |
 
 ---
@@ -21,19 +21,19 @@
 
 | Wk | Week Ending (Sun) | Live Titles (PB / eB) | Units PB | Units Kindle | Royalty PB (£) | Royalty Kindle (£) | Kindle Share % | Top Seller | Cumul. Net (£) | Gate / Next Action |
 | :-: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- |
-| **0** | 2026-12-27 | 2 / 2 *(Med PB LIVE `B0HXW6L6RT` & Wei PB LIVE `B0HXWMJVKF`; Series `B0HXX81V6V`)* | — | — | £0.00 | £0.00 | — | — | £0.00 | Launch Wk 1 (`eee`, `gcse_cold_war`) |
-| **1** | 2027-01-03 | 4 / 4 | — | — | — | — | — | — | — | Launch Wk 2 (`cme_new`, `crime_punishment`) |
-| **2** | 2027-01-10 | 6 / 6 | — | — | — | — | — | — | — | Launch Wk 3 (AQA 2027 Armada & Hastings) |
-| **3** | 2027-01-17 | 8 / 8 | — | — | — | — | — | — | — | **🚦 GATE 1:** PB vs Kindle `< 10%` check |
-| **4** | 2027-01-24 | 10 / — | — | — | — | — | — | — | — | Wk 4 Mocks (Med + Weimar) |
-| **5** | 2027-01-31 | 12 / — | — | — | — | — | — | — | — | **🚦 GATE 2:** AQA vs Edexcel check |
-| **6** | 2027-02-07 | 14 / — | — | — | — | — | — | — | — | Wk 6 AQA Health + Elizabethan |
-| **7** | 2027-02-14 | 16 / — | — | — | — | — | — | — | — | Wk 7 AQA Norman + Edx Am West |
-| **8** | 2027-02-21 | 18 / — | — | — | — | — | — | — | — | Wk 8 Edx A-S & Norman + USA |
-| **9** | 2027-02-28 | 20 / — | — | — | — | — | — | — | — | Wk 9 iGCSE (`0470` + `4HI1` @ £9.99) |
-| **10** | 2027-03-07 | 22 / — | — | — | — | — | — | — | — | **🚦 GATE 3:** `£400+` check + Mock Wave 2 |
-| **11** | 2027-03-14 | 24 / — | — | — | — | — | — | — | — | Wk 11 Edx Warfare + Henry VIII |
-| **12** | 2027-03-21 | 26 / — | — | — | — | — | — | — | — | Wk 12 Mega-Omnibus + 1 Niche Test |
+| **0** | 2026-12-27 | 4 / 4 *(ALL 8 LIVE — PBs: `B0HXW6L6RT`, `B0HXWMJVKF`, `B0HXXYDWBC`, `B0HXY136X7`; Wide Kindles 0 KDP Select: `B0HXZ2N5M4`, `B0HXYLXQRS`, `B0HWMWDSLD`, `B0HTKDLM6W`; ALL 8/8 UK A+ `Approved`; Series `G9DGFBZD1ZJ` LIVE)* | — | — | £0.00 | £0.00 | — | — | £0.00 | **Books 1–4 100% DONE!** Next: Wk 2 (`crime_punishment` Blurt + `eee` 80p Colour Textbook on Sun 3 Jan) |
+| **1** | 2027-01-03 | 4 / 4 | — | — | — | — | — | — | — | **Wk 2:** Launch `crime_punishment` Blurt + **Series 3 Pilot #1 (`eee` 80p Colour Textbook, `8.5×11`, £11.99)** |
+| **2** | 2027-01-10 | 6 / 5 | — | — | — | — | — | — | — | **Wk 3:** Launch **AQA 2027 Armada & Hastings** (single-Q Q4 books only; optional AQA eyeball) |
+| **3** | 2027-01-17 | 8 / 5 | — | — | — | — | — | — | — | **🚦 GATE 1:** PB vs Kindle `< 10%` check · **Wk 4:** Medicine + Weimar 4-Mock Books (£8.99) |
+| **4** | 2027-01-24 | 10 / — | — | — | — | — | — | — | — | **Wk 5:** Edx American West + Anglo-Saxon & Norman Blurt |
+| **5** | 2027-01-31 | 12 / — | — | — | — | — | — | — | — | **🚦 GATE 2:** Elizabeth Textbook vs Blurt + AQA 2027 velocity · **Wk 6:** Elizabeth + Cold War 4-Mock Books (£8.99) |
+| **6** | 2027-02-07 | 14 / — | — | — | — | — | — | — | — | **Wk 7:** **Colour Slot #2** (Weimar Textbook OR Series 2 Mind Map) + Edx USA 1954–75 Blurt |
+| **7** | 2027-02-14 | 16 / — | — | — | — | — | — | — | — | **Wk 8:** Edx Crime 4-Mock Book (£8.99) + Edx Warfare Blurt |
+| **8** | 2027-02-21 | 18 / — | — | — | — | — | — | — | — | **Wk 9:** Edexcel iGCSE `4HI1` (Germany & Cold War + Medicine/Superpowers @ £9.99) |
+| **9** | 2027-02-28 | 20 / — | — | — | — | — | — | — | — | **Wk 10:** **Colour Slot #3** (Medicine/Cold War Textbook) + built `cme_new` Blurt |
+| **10** | 2027-03-07 | 22 / — | — | — | — | — | — | — | — | **🚦 GATE 3:** `£400+` check · **Wk 11:** Edx Henry VIII + Migrants (or Colour #4) |
+| **11** | 2027-03-14 | 24 / — | — | — | — | — | — | — | — | **Wk 12:** Edexcel Classic 4 Mega-Omnibus (£15.99–£16.99) + Paper 2 Bundle / Colour #4 |
+| **12** | 2027-03-21 | 26 / — | — | — | — | — | — | — | — | Full Path B catalogue live 5 days before UK Easter break! |
 
 *Formula reminder:* `Kindle Share % = Royalty Kindle / (Royalty PB + Royalty Kindle) × 100`.  
 *Note:* Keep UK KDP Author Copies **out** of the KDP Royalties table and log them in Section 3 below!
