@@ -831,13 +831,13 @@
           "question": "Why did Britain’s War Secretary urgently appeal for mass volunteers in August 1914?",
           "q": "Why did Britain’s War Secretary urgently appeal for mass volunteers in August 1914?",
           "options": [
-            "Britain had no conscription laws and predicted three years of industrial warfare",
+            "Britain had no peacetime conscription laws and fighting would last three years",
             "German U-boats had already sunk the regular British fleet off Belgium",
             "Parliament ordered Portsmouth dockyard apprentices to stay home in factories",
             "Edwardian workers refused regular army wages unless fighting lasted past Christmas"
           ],
-          "answer": "Britain had no conscription laws and predicted three years of industrial warfare",
-          "a": "Britain had no conscription laws and predicted three years of industrial warfare",
+          "answer": "Britain had no peacetime conscription laws and fighting would last three years",
+          "a": "Britain had no peacetime conscription laws and fighting would last three years",
           "explanation": "Unlike continental powers with huge conscript reserves, Britain fielded a tiny regular army and Kitchener foresaw a gruelling multi-year conflict."
         },
         {
@@ -932,10 +932,10 @@
             "New recruits often refused to follow orders from officers recruited in rival towns",
             "Local Pals Battalions were sent overseas without standard rifles or winter boots",
             "Home town councils had to pay and feed their own battalion solely from local parish taxes",
-            "One day’s heavy fighting could devastate an entire town or community"
+            "A single bad day in battle could strike dozens of homes on the same street"
           ],
-          "answer": "One day’s heavy fighting could devastate an entire town or community",
-          "a": "One day’s heavy fighting could devastate an entire town or community",
+          "answer": "A single bad day in battle could strike dozens of homes on the same street",
+          "a": "A single bad day in battle could strike dozens of homes on the same street",
           "explanation": "When a Pals Battalion suffered catastrophic losses in an attack, whole streets back home were plunged into mourning on the same day."
         },
         {
@@ -1065,13 +1065,13 @@
           "question": "Why did social pressure force even reluctant young men into uniform before conscription began?",
           "q": "Why did social pressure force even reluctant young men into uniform before conscription began?",
           "options": [
-            "Posters urged civic duty while street mockers made civilian clothes psychologically unbearable",
+            "Posters told young Britons their duty, and white feathers brought public shame",
             "Parliament fined employers heavily whenever young clerks boarded morning trams",
             "Factory managers withheld weekly wages from unmarried men who stayed at work",
             "Police arrested men out of uniform under emergency Defence of the Realm laws"
           ],
-          "answer": "Posters urged civic duty while street mockers made civilian clothes psychologically unbearable",
-          "a": "Posters urged civic duty while street mockers made civilian clothes psychologically unbearable",
+          "answer": "Posters told young Britons their duty, and white feathers brought public shame",
+          "a": "Posters told young Britons their duty, and white feathers brought public shame",
           "explanation": "Iconic posters and public shaming by campaigners turned staying out of uniform into a painful social stigma."
         }
       ],
@@ -2574,13 +2574,13 @@
           "question": "Why did prolonged life inside flooded chalk trenches damage soldiers both physically and mentally?",
           "q": "Why did prolonged life inside flooded chalk trenches damage soldiers both physically and mentally?",
           "options": [
-            "Freezing mud caused rotting toes while weeks of relentless shelling shattered nerves",
+            "Trench foot blackened toes in icy water, and weeks under fire caused shell shock",
             "Concrete dugouts collapsed under timber duckboards during light autumn showers",
             "Defective gas masks poisoned healthy infantrymen inside quiet reserve trenches",
             "Strict bayonet drills prevented exhausted battalions from sleeping between patrols"
           ],
-          "answer": "Freezing mud caused rotting toes while weeks of relentless shelling shattered nerves",
-          "a": "Freezing mud caused rotting toes while weeks of relentless shelling shattered nerves",
+          "answer": "Trench foot blackened toes in icy water, and weeks under fire caused shell shock",
+          "a": "Trench foot blackened toes in icy water, and weeks under fire caused shell shock",
           "explanation": "Standing in icy water triggered trench foot and amputations, while relentless heavy bombardments left thousands suffering severe psychological trauma."
         },
         {
@@ -4153,13 +4153,13 @@
           "question": "How did the eight-month Allied campaign at Gallipoli finally conclude?",
           "q": "How did the eight-month Allied campaign at Gallipoli finally conclude?",
           "options": [
-            "In bloody stalemate and total evacuation",
+            "Pinned down by Ottoman guns until total evacuation",
             "With the immediate capture of Constantinople",
             "With an unconditional Ottoman surrender in 1915",
             "With Russian troops marching into Athens"
           ],
-          "answer": "In bloody stalemate and total evacuation",
-          "a": "In bloody stalemate and total evacuation",
+          "answer": "Pinned down by Ottoman guns until total evacuation",
+          "a": "Pinned down by Ottoman guns until total evacuation",
           "explanation": "After eight months of heavy casualties on rocky hillsides, Allied forces evacuated Gallipoli completely."
         },
         {
@@ -5453,12 +5453,12 @@
           "q": "Why did the British government enforce strict press censorship under DORA from August 1914?",
           "options": [
             "Because newspapers had run out of printing ink",
-            "To protect national morale and prevent espionage",
+            "To hide bad war news, guard morale, and stop spying",
             "To stop citizens reading football results",
             "Because journalists were all conscripted into the Navy"
           ],
-          "answer": "To protect national morale and prevent espionage",
-          "a": "To protect national morale and prevent espionage",
+          "answer": "To hide bad war news, guard morale, and stop spying",
+          "a": "To hide bad war news, guard morale, and stop spying",
           "explanation": "Under DORA, press censorship blacked out military setbacks and casualty details to sustain morale and guard military secrets."
         },
         {
@@ -5588,13 +5588,13 @@
           "question": "Why did Parliament break with centuries of British tradition by passing conscription in January 1916?",
           "q": "Why did Parliament break with centuries of British tradition by passing conscription in January 1916?",
           "options": [
-            "Heavy Western Front slaughter had drained Britain’s pool of willing civilian volunteers",
+            "Heavy trench losses had drained Britain’s supply of eager volunteers",
             "German troops had landed on eastern British beaches after naval convoys failed",
             "Factory owners demanded conscripts to replace striking miners in Welsh valleys",
             "Local elders voted to close recruitment offices because DORA banned public rallies"
           ],
-          "answer": "Heavy Western Front slaughter had drained Britain’s pool of willing civilian volunteers",
-          "a": "Heavy Western Front slaughter had drained Britain’s pool of willing civilian volunteers",
+          "answer": "Heavy trench losses had drained Britain’s supply of eager volunteers",
+          "a": "Heavy trench losses had drained Britain’s supply of eager volunteers",
           "explanation": "Sustaining mass casualties across 1915 left voluntary enlistment unable to fill the ranks, overriding deep objections to state compulsion."
         },
         {
@@ -5649,13 +5649,13 @@
           "question": "Why did women filling artillery shells become vital to Britain’s war effort despite deadly workplace risks?",
           "q": "Why did women filling artillery shells become vital to Britain’s war effort despite deadly workplace risks?",
           "options": [
-            "With millions of men overseas, nearly one million women kept heavy artillery supplied",
+            "With millions of men away in uniform, nearly one million women kept the guns firing",
             "Parliament banned male factory workers from handling gunpowder or brass shell casings",
             "Munitions sheds offered shorter hours and safer wages than peacetime textile mills",
             "German U-boat blockades stopped all British coal mines from operating after 1916"
           ],
-          "answer": "With millions of men overseas, nearly one million women kept heavy artillery supplied",
-          "a": "With millions of men overseas, nearly one million women kept heavy artillery supplied",
+          "answer": "With millions of men away in uniform, nearly one million women kept the guns firing",
+          "a": "With millions of men away in uniform, nearly one million women kept the guns firing",
           "explanation": "Despite chemical poisoning and lethal explosions, women munitions workers produced the vast majority of Britain's shells while men served at the front, helping pave the way for the February 1918 Representation of the People Act that enfranchised 8.4 million women aged thirty and over."
         },
         {
@@ -7004,11 +7004,11 @@
           "options": [
             "Because Britain had signed a secret alliance with the Kaiser",
             "To hand Alsace-Lorraine back to Berlin",
-            "To preserve Germany as an essential European trading partner",
+            "To keep Germany strong enough as a trading partner",
             "Because Britain suffered zero wartime casualties"
           ],
-          "answer": "To preserve Germany as an essential European trading partner",
-          "a": "To preserve Germany as an essential European trading partner",
+          "answer": "To keep Germany strong enough as a trading partner",
+          "a": "To keep Germany strong enough as a trading partner",
           "explanation": "While facing voters who wanted Germany to pay, Lloyd George knew British industry needed a recovered Germany for trade."
         },
         {
@@ -7121,11 +7121,11 @@
           "options": [
             "It predicted universal world disarmament by 1940",
             "It predicted Germany would join the British Empire",
-            "It predicted a second European conflict twenty years later",
+            "A harsh peace would drag a new generation into war",
             "It predicted the discovery of North Sea oil"
           ],
-          "answer": "It predicted a second European conflict twenty years later",
-          "a": "It predicted a second European conflict twenty years later",
+          "answer": "A harsh peace would drag a new generation into war",
+          "a": "A harsh peace would drag a new generation into war",
           "explanation": "Dyson’s May 1919 cartoon showed a weeping toddler labelled \"1940 Class\", warning of another European war twenty years ahead."
         },
         {

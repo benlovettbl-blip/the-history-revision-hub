@@ -1880,9 +1880,9 @@
         {
           "question": "What happened at York’s wooden castle mound in March 1190?",
           "options": [
-            "A royal wool fair",
-            "A charter signing",
-            "A long-awaited peace treaty",
+            "Merchants opened a royal wool fair here",
+            "Barons signed a new castle peace charter",
+            "Envoys sealed a long-awaited sea treaty",
             "A mob trapped York’s Jewish families"
           ],
           "answer": "A mob trapped York’s Jewish families",
@@ -1964,10 +1964,10 @@
         {
           "question": "Which country did John Kempe and many invited medieval weavers leave?",
           "options": [
-            "Syria",
+            "Syrian sailor",
             "Flemish weaver",
-            "Norway",
-            "France"
+            "Norman knight",
+            "French mason"
           ],
           "answer": "Flemish weaver",
           "explanation": "Flanders was Europe’s leading cloth-making region across the North Sea.",
@@ -2020,10 +2020,10 @@
         {
           "question": "Why did local English guilds sometimes clash with foreign craftsmen?",
           "options": [
-            "Lack of sheep fleece",
+            "Poor harvests left towns without wool",
             "A jealous guild or angry crowd turned",
-            "Storms at sea",
-            "Orders from Rome"
+            "Heavy storms sank incoming trade ships",
+            "Papal orders closed every English port"
           ],
           "answer": "A jealous guild or angry crowd turned",
           "explanation": "Guilds tried to protect their members’ wages and resented skilled newcomers.",
@@ -2962,9 +2962,9 @@
           "question": "Which area east of London’s walls became famed for Huguenot silk weavers?",
           "options": [
             "Spitalfields",
-            "West Stow",
-            "Jorvik",
-            "Arbeia"
+            "West Stow Village",
+            "Jorvik Timber Quay",
+            "Arbeia Stone Fort"
           ],
           "answer": "Spitalfields",
           "explanation": "Huguenots turned Spitalfields into Britain’s busiest fine silk-weaving district.",
@@ -3018,9 +3018,9 @@
           "question": "Why were many English crowds warmer towards Huguenots than earlier groups?",
           "options": [
             "Catholic rulers arrested Protestant families",
-            "Equal Tudor royal armies",
-            "Lower sheep taxes",
-            "Cheaper oak ships"
+            "England promised equal land to French soldiers",
+            "Parliament cut royal taxes on imported wool",
+            "London guilds needed timber for new warships"
           ],
           "answer": "Catholic rulers arrested Protestant families",
           "explanation": "Many English Protestants sympathised deeply with fellow Protestants fleeing France.",
@@ -3075,9 +3075,9 @@
           "question": "Why did royal need still pull newcomers into early modern Britain?",
           "options": [
             "Skilled cloth makers, fine silk, and busier ports",
-            "Towns lacked defensive walls",
-            "France demanded peace",
-            "Ships stopped sailing"
+            "English towns lacked strong defensive stone walls",
+            "French armies demanded an immediate border peace",
+            "Merchant fleets stopped crossing the North Sea"
           ],
           "answer": "Skilled cloth makers, fine silk, and busier ports",
           "explanation": "From Norwich cloth to Spitalfields silk, newcomers grew taxes, jobs, and trade.",
@@ -3982,10 +3982,10 @@
         {
           "question": "Which famous British artist painted Ignatius Sancho’s portrait?",
           "options": [
-            "Hans Holbein",
-            "William Hogarth",
+            "Hans Holbein the Younger",
+            "William Hogarth of London",
             "Thomas Gainsborough",
-            "Jan Luyken"
+            "Jan Luyken of Amsterdam"
           ],
           "answer": "Thomas Gainsborough",
           "explanation": "Thomas Gainsborough painted Sancho’s portrait in 1768, later engraved for his book.",
@@ -4068,9 +4068,9 @@
           "question": "Who were the Ayahs who travelled to London from India?",
           "options": [
             "Trained children’s nannies",
-            "Army officers",
-            "Court trumpeters",
-            "Silver printers"
+            "Senior naval ship officers",
+            "Royal palace trumpet players",
+            "Licensed silver coin printers"
           ],
           "answer": "Trained children’s nannies",
           "explanation": "Ayahs were trained South Asian nannies hired by returning British families.",
@@ -4154,10 +4154,10 @@
         {
           "question": "What proves Sancho’s letters stayed popular after his death?",
           "options": [
-            "One hidden court note",
-            "A wooden fort map",
+            "One sealed court memo survived in York",
+            "An old timber fort plan listed his name",
             "Thomas Gainsborough painted his portrait",
-            "A parliamentary ban"
+            "Parliament passed a ban on his letters"
           ],
           "answer": "Thomas Gainsborough painted his portrait",
           "explanation": "Over 1,200 buyers backed the first print and a third edition appeared by 1784.",
@@ -4933,9 +4933,9 @@
         {
           "question": "What legal status did Ireland hold during the 1845–1852 Famine?",
           "options": [
-            "A French colony",
-            "A Viking kingdom",
-            "An Asian empire",
+            "A distant French royal colony",
+            "An independent Viking kingdom",
+            "A self-governing Asian empire",
             "Belonged to the United Kingdom"
           ],
           "answer": "Belonged to the United Kingdom",
@@ -5017,10 +5017,10 @@
         {
           "question": "Why did older British-Jewish families build the Brune Street soup kitchen?",
           "options": [
-            "To store wool bales",
+            "Stored spare wool bales for dock workers",
             "Warmed cold hands in freezing winters",
-            "To print church books",
-            "To house rail navvies"
+            "Printed cheap church pamphlets for sailors",
+            "Housed railway navvies laying London tracks"
           ],
           "answer": "Warmed cold hands in freezing winters",
           "explanation": "Built in 1902, it offered free warm meals to struggling immigrant families.",
@@ -5046,9 +5046,9 @@
         {
           "question": "Why is Phil May’s cartoon still useful to historians despite its unfair jokes?",
           "options": [
-            "It shows exact pay",
-            "It names every ship",
-            "It ended the famine",
+            "It lists the exact weekly wages of tailors",
+            "It records the name of every migrant ship",
+            "It persuaded Parliament to end the famine",
             "Mocking Punch cartoons blamed Jewish tailors"
           ],
           "answer": "Mocking Punch cartoons blamed Jewish tailors",
@@ -5159,9 +5159,9 @@
         {
           "question": "Which statement best summarises 1845 to 1905?",
           "options": [
-            "Borders stayed wide open",
-            "No migrants ever worked",
-            "Every migrant was expelled",
+            "British borders stayed completely open after 1905",
+            "Almost no migrants found steady paid work here",
+            "Parliament expelled every newcomer living in London",
             "Britain’s door grew narrower, refuge stayed alive"
           ],
           "answer": "Britain’s door grew narrower, refuge stayed alive",
@@ -5951,9 +5951,9 @@
         {
           "question": "What is a historical interpretation?",
           "options": [
-            "A wooden fort letter",
-            "A tax on sheep wool",
-            "A census map outline",
+            "A single wooden fort letter from Kent",
+            "A royal tax list on exported sheep wool",
+            "A blank census map outline of the coast",
             "Which evidence a writer puts first"
           ],
           "answer": "Which evidence a writer puts first",
@@ -5966,9 +5966,9 @@
           "question": "Which viewpoint does Robert Winder emphasise in Bloody Foreigners?",
           "options": [
             "Shared towns, marriages, and tolerance",
-            "Total closure since 1066",
-            "No migration before 1948",
-            "Only Viking sea raids"
+            "Total border closure ever since 1066",
+            "Virtually zero migration prior to 1948",
+            "Only hostile Viking sea raids in summer"
           ],
           "answer": "Shared towns, marriages, and tolerance",
           "explanation": "Winder highlights how waves of newcomers enriched British culture and towns over time.",
@@ -6022,9 +6022,9 @@
           "question": "Why did Daniel Defoe write The True-Born Englishman in 1701?",
           "options": [
             "Mocking claims English blood was unmixed",
-            "To ban French silk",
-            "To tax wool farms",
-            "To close Hackney"
+            "To ban French silk weavers from London",
+            "To raise royal taxes on English wool farms",
+            "To close down Hackney parish charities"
           ],
           "answer": "Mocking claims English blood was unmixed",
           "explanation": "Defoe reminded English critics that England had always blended many peoples.",
@@ -6094,10 +6094,10 @@
         {
           "question": "What did Sir Charles Dilke argue in 1905?",
           "options": [
-            "Expel all Dutch weavers",
+            "Expel every Dutch silk weaver from Kent",
             "Strict 1905 Aliens Act and cartoons",
-            "Stop ships from India",
-            "End railway building"
+            "Halt all merchant ships sailing from India",
+            "End passenger railway building across York"
           ],
           "answer": "Strict 1905 Aliens Act and cartoons",
           "explanation": "Dilke argued turning away real refugees broke a proud British tradition.",
@@ -6108,10 +6108,10 @@
         {
           "question": "Why can two historians read the exact same centuries yet reach rival conclusions?",
           "options": [
-            "Only one can read Latin",
-            "One invents fake years",
+            "Only one of them could read Latin records",
+            "One writer deliberately invents fake dates",
             "Which evidence a writer puts first",
-            "They ignore all sources"
+            "Both ignore surviving primary sources totally"
           ],
           "answer": "Which evidence a writer puts first",
           "explanation": "Focusing on culture vs laws shifts the overall story a historian emphasises.",
@@ -6193,9 +6193,9 @@
           "question": "Where did Huguenot and Walloon silk weavers settle beside a Kent river?",
           "options": [
             "Old Weavers’ House, Canterbury",
-            "Clifford’s Tower, York",
-            "Aballava Wall Fort",
-            "West Stow Hall"
+            "Clifford’s Tower, York Castle",
+            "Aballava Roman Wall Fort",
+            "West Stow Anglo-Saxon Village"
           ],
           "answer": "Old Weavers’ House, Canterbury",
           "explanation": "The Old Weavers’ House stands beside the River Great Stour in Canterbury.",

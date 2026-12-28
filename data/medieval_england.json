@@ -3821,12 +3821,12 @@
           "q": "Why did the Normans replace early timber watchtowers with permanent stone keeps between 1070 and 1100?",
           "options": [
             "Because England had run out of oak trees",
-            "To project permanent imperial dominance",
+            "Stone resisted fire and proved Norman power",
             "To house Anglo-Saxon monastery libraries",
             "To serve as royal summer hunting lodges"
           ],
-          "answer": "To project permanent imperial dominance",
-          "a": "To project permanent imperial dominance",
+          "answer": "Stone resisted fire and proved Norman power",
+          "a": "Stone resisted fire and proved Norman power",
           "explanation": "Towering stone keeps projected permanent imperial authority and resisted fire far better than hasty timber defences."
         },
         {
@@ -3923,13 +3923,13 @@
           "question": "How did William's great shire survey strengthen both royal taxes and land control?",
           "q": "How did William's great shire survey strengthen both royal taxes and land control?",
           "options": [
-            "It stopped lords hiding wealth while confirming Norman barons held English manors",
+            "No lord could hide wealth as land passed to Norman barons",
             "It freed all tied villagers from farming duties in return for silver",
             "It divided coastal ports equally between Danish knights and Saxon earls",
             "It cancelled feudal knight service so barons could pay church tithes"
           ],
-          "answer": "It stopped lords hiding wealth while confirming Norman barons held English manors",
-          "a": "It stopped lords hiding wealth while confirming Norman barons held English manors",
+          "answer": "No lord could hide wealth as land passed to Norman barons",
+          "a": "No lord could hide wealth as land passed to Norman barons",
           "explanation": "The survey prevented tax evasion during a Viking scare while sealing the massive transfer of English estates to Norman followers."
         },
         {
@@ -3938,12 +3938,12 @@
           "q": "Under the Norman feudal hierarchy, what service did barons owe King William in return for leasing royal manors?",
           "options": [
             "Translating Latin Bibles",
-            "Supplying military knights",
+            "Knights owed to William",
             "Building merchant trading ships",
             "Minting silver coins"
           ],
-          "answer": "Supplying military knights",
-          "a": "Supplying military knights",
+          "answer": "Knights owed to William",
+          "a": "Knights owed to William",
           "explanation": "William held all land by divine right and leased manors to Norman barons in exchange for quotas of armed military knights."
         }
       ],
@@ -5474,13 +5474,13 @@
           "question": "Why did King Henry II appoint his worldly friend Thomas Becket as Archbishop of Canterbury?",
           "q": "Why did King Henry II appoint his worldly friend Thomas Becket as Archbishop of Canterbury?",
           "options": [
-            "He hoped for an easy puppet to unite church and crown authority",
+            "He hoped an old friend would help control Church and Crown",
             "He wanted Becket to lead a crusade to Jerusalem",
             "He wanted to banish Becket from royal court politics",
             "Pope Alexander III forced Henry to choose Becket"
           ],
-          "answer": "He hoped for an easy puppet to unite church and crown authority",
-          "a": "He hoped for an easy puppet to unite church and crown authority",
+          "answer": "He hoped an old friend would help control Church and Crown",
+          "a": "He hoped an old friend would help control Church and Crown",
           "explanation": "Henry assumed his loyal Chancellor would serve as a compliant ally who would curb independent Church power."
         },
         {
@@ -5637,13 +5637,13 @@
           "question": "What action did Thomas Becket take upon returning to England from exile in December 1170 that triggered King Henry II's furious outburst?",
           "q": "What action did Thomas Becket take upon returning to England from exile in December 1170 that triggered King Henry II's furious outburst?",
           "options": [
-            "He immediately excommunicated the bishops who had supported King Henry II",
+            "He struck first by casting out bishops who backed the king",
             "He signed the Constitutions of Clarendon without asking the Pope",
             "He marched an army of French knights into Normandy to arrest the King",
             "He closed Canterbury Cathedral to all medieval pilgrims"
           ],
-          "answer": "He immediately excommunicated the bishops who had supported King Henry II",
-          "a": "He immediately excommunicated the bishops who had supported King Henry II",
+          "answer": "He struck first by casting out bishops who backed the king",
+          "a": "He struck first by casting out bishops who backed the king",
           "explanation": "Becket's immediate excommunication of pro-royal bishops enraged Henry II in Normandy, prompting four knights to gallop to Canterbury and murder Becket at the altar."
         },
         {

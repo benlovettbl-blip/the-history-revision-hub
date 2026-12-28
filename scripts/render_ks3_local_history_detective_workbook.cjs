@@ -136,7 +136,7 @@ function renderLhdCustomTaskBody(cfg, r, helpers) {
             (ring, i) => `
           <div style="border: 1.2px solid #000000; padding: 5px 8px 8px; margin-bottom: ${i < rings.length - 1 ? '4px' : '0'};">
             <div style="font-size: 9.2pt; font-weight: 900; margin-bottom: 1px;">${esc(ring.ring)}</div>
-            <div data-pupil-text="true" style="font-size: 8.9pt; margin-bottom: 3px;">${esc(ring.prompt)}</div>
+            <div data-pupil-text="true" style="font-size: 9.0pt; margin-bottom: 3px;">${esc(ring.prompt)}</div>
             ${renderRuledLines(3, false)}
           </div>
           ${i < rings.length - 1 ? '<div style="text-align: center; font-size: 10.5pt; font-weight: 900; line-height: 1.05; margin: 1px 0;">&darr;</div>' : ''}`,

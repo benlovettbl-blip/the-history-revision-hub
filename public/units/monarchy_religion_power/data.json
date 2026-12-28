@@ -2810,7 +2810,7 @@
           "explanation": "Protestant exiles returning after Queen Mary I's reign, known as Puritans, pressured Elizabeth I to strip vestments, bishops, and ceremonies from the English Church."
         },
         {
-          "stage": 2,
+          "stage": 3,
           "stages": [
             2,
             3
@@ -2819,13 +2819,13 @@
           "question": "How did Elizabeth I's religious settlement balance royal authority with leniency toward ordinary subjects?",
           "q": "How did Elizabeth I's religious settlement balance royal authority with leniency toward ordinary subjects?",
           "options": [
-            "It made Sunday attendance compulsory while refusing to police private secret thoughts",
+            "Church on Sunday was compulsory without probing secret thoughts",
             "It banned English prayer books and jailed anyone speaking Latin inside cathedrals",
             "It allowed bishops to remain loyal to Rome if they paid gold fines",
             "It abolished parish churches across northern shires to appease returning exiles"
           ],
-          "answer": "It made Sunday attendance compulsory while refusing to police private secret thoughts",
-          "a": "It made Sunday attendance compulsory while refusing to police private secret thoughts",
+          "answer": "Church on Sunday was compulsory without probing secret thoughts",
+          "a": "Church on Sunday was compulsory without probing secret thoughts",
           "explanation": "Elizabeth enforced outward conformity at Sunday worship so moderate Protestants and Catholics could share parish churches without violent persecution."
         },
         {

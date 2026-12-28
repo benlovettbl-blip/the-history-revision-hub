@@ -1695,9 +1695,9 @@
           "question": "Who led Charles’s controversial religious changes inside the Church of England?",
           "options": [
             "Archbishop William Laud",
-            "Thomas Cromwell",
-            "Matthew Hopkins",
-            "Robert Catesby"
+            "Minister Thomas Cromwell",
+            "Witchfinder Matthew Hopkins",
+            "Plotter Robert Catesby"
           ],
           "answer": "Archbishop William Laud",
           "explanation": "Laud brought back communion tables moved east behind rails, stained glass, and strict rules for Puritans.",
@@ -1755,9 +1755,9 @@
           "question": "What form of Protestant church did most Lowland Scots defend in 1638?",
           "options": [
             "Presbyterian",
-            "Catholic",
-            "Quaker",
-            "Anglican"
+            "Roman Catholic",
+            "Radical Quaker",
+            "High Anglican"
           ],
           "answer": "Presbyterian",
           "explanation": "Scotland’s kirk relied on elected elders rather than bishops chosen by the King.",
@@ -1830,9 +1830,9 @@
           "question": "How did London pamphlets distort news of the 1641 Ulster uprising?",
           "options": [
             "Multiplied the bloodshed far beyond reality",
-            "Hid the news from MPs",
-            "Blamed French armies only",
-            "Praised the Irish rebels"
+            "Hid all breaking reports from London MPs",
+            "Blamed invading French armies for the revolt",
+            "Praised Irish Catholic rebels for restraint"
           ],
           "answer": "Multiplied the bloodshed far beyond reality",
           "explanation": "Exaggerated woodcuts claimed hundreds of thousands died, sparking huge panic in London.",
@@ -2770,9 +2770,9 @@
           "question": "Which speaker declared “the poorest he that is in England hath a life to live”?",
           "options": [
             "Thomas Rainsborough",
-            "Henry Ireton",
-            "William Laud",
-            "Charles Stuart"
+            "Commissary Henry Ireton",
+            "Archbishop William Laud",
+            "King Charles the First"
           ],
           "answer": "Thomas Rainsborough",
           "explanation": "Colonel Rainsborough spoke boldly for consent and voting rights for ordinary men.",
@@ -3716,9 +3716,9 @@
           "question": "Which English region saw the largest wave of witch trials in 1645–1647?",
           "options": [
             "East Anglia",
-            "Cornwall",
-            "Kent",
-            "Cumberland"
+            "South Cornwall",
+            "Eastern Kent",
+            "Northumberland"
           ],
           "answer": "East Anglia",
           "explanation": "Essex, Suffolk, and Norfolk sat at the heart of Hopkins and Stearne’s 1645–1647 hunts.",
@@ -3881,9 +3881,9 @@
           "question": "Why did Matthew Hopkins publish The Discovery of Witches in May 1647?",
           "options": [
             "To defend his fees against rising anger",
-            "To collect money for Charles",
-            "To praise Scottish bishops",
-            "To outlaw cheap news sheets"
+            "To collect extra taxes for King Charles",
+            "To praise Scottish Presbyterian bishops",
+            "To outlaw cheap London news pamphlets"
           ],
           "answer": "To defend his fees against rising anger",
           "explanation": "Magistrates and ministers challenged his torture and fees, forcing him to defend himself.",
@@ -4893,9 +4893,9 @@
           "question": "Which western Irish province became the destination for forced 1652 resettlement?",
           "options": [
             "Connaught",
-            "Ulster",
-            "Kent",
-            "Surrey"
+            "North Ulster",
+            "Eastern Kent",
+            "West Surrey"
           ],
           "answer": "Connaught",
           "explanation": "The phrase “to Hell or to Connaught” entered later Irish memory of 1650s dispossession.",
@@ -4953,9 +4953,9 @@
           "question": "What did Cromwell do to the Rump Parliament in April 1653?",
           "options": [
             "Marched soldiers in to clear the chamber",
-            "Invited women MPs into debate",
-            "Moved sittings up to Edinburgh",
-            "Handed control back to Charles"
+            "Invited women petitioners into Commons debate",
+            "Moved parliamentary sittings north to Edinburgh",
+            "Handed full governing control back to Charles"
           ],
           "answer": "Marched soldiers in to clear the chamber",
           "explanation": "Frustrated by slow reforms, Cromwell marched musketeers inside and cleared the chamber.",
@@ -4968,9 +4968,9 @@
           "question": "Which strict rules did Cromwell’s Major-Generals enforce across England?",
           "options": [
             "Kept theatres shut and banned Christmas feasts",
-            "Forced every citizen into wigs",
-            "Closed down all London bakeries",
-            "Stopped printing English Bibles"
+            "Forced every male citizen to wear powdered wigs",
+            "Closed down every licensed bakery in London",
+            "Stopped printers selling cheap English Bibles"
           ],
           "answer": "Kept theatres shut and banned Christmas feasts",
           "explanation": "Cromwell’s Major-Generals strictly enforced Parliament’s earlier Puritan laws shutting theatres and banning public Christmas feasts.",
@@ -5088,9 +5088,9 @@
           "question": "Why does the word “interpretation” fit debates about Oliver Cromwell?",
           "options": [
             "Puritan faith and fear of royalist revenge",
-            "Zero records survived past 1649",
-            "Only monarchs wrote about him",
-            "Every textbook shares one view"
+            "Zero parliamentary records survived past 1649",
+            "Only Stuart monarchs ever wrote about his rule",
+            "Every modern textbook shares one agreed view"
           ],
           "answer": "Puritan faith and fear of royalist revenge",
           "explanation": "Opposite verdicts rely on selecting evidence from Ireland, Scotland, or London.",
@@ -6127,9 +6127,9 @@
           "question": "Why was 1688–1690 NOT peaceful across all of the Three Kingdoms?",
           "options": [
             "Bloody fighting struck Highland Scotland and Ireland",
-            "London burned a second autumn",
-            "Wales crowned a French prince",
-            "Dutch ships raided Essex ports"
+            "A second Great Fire burned London that autumn",
+            "Welsh lords invited a French prince to rule",
+            "Dutch warships raided coastal Essex harbours"
           ],
           "answer": "Bloody fighting struck Highland Scotland and Ireland",
           "explanation": "Bloody battles broke out at Killiecrankie (1689) in Scotland and the Boyne (1690) in Ireland.",

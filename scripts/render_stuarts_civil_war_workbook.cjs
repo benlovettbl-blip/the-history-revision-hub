@@ -49,7 +49,7 @@ function renderScwCustomTaskBody(cfg, r, helpers) {
               <span style="font-size: 9.2pt; font-weight: 900;">${i + 1}. ${esc(ms.label)}</span>
               <span style="font-size: 8.6pt; font-weight: 800;">${esc(ms.date)}</span>
             </div>
-            <div data-pupil-text="true" style="font-size: 8.9pt; margin-bottom: 2px;">${esc(ms.prompt)}</div>
+            <div data-pupil-text="true" style="font-size: 9.0pt; margin-bottom: 2px;">${esc(ms.prompt)}</div>
             ${renderRuledLines(2, false)}
           </div>
           ${i < milestones.length - 1 ? '<div style="text-align: center; font-size: 10pt; font-weight: 900; line-height: 1.05; margin: 1px 0;">&darr;</div>' : ''}`,
@@ -117,7 +117,7 @@ function renderScwCustomTaskBody(cfg, r, helpers) {
             (ring, i) => `
           <div style="border: 1.2px solid #000000; padding: 4px 8px; margin-bottom: ${i < rings.length - 1 ? '3px' : '0'};">
             <div style="font-size: 9.1pt; font-weight: 900; margin-bottom: 1px;">${esc(ring.ring)}</div>
-            <div data-pupil-text="true" style="font-size: 8.8pt; margin-bottom: 2px;">${esc(ring.prompt)}</div>
+            <div data-pupil-text="true" style="font-size: 9.0pt; margin-bottom: 2px;">${esc(ring.prompt)}</div>
             ${renderRuledLines(2, false)}
           </div>
           ${i < rings.length - 1 ? '<div style="text-align: center; font-size: 10pt; font-weight: 900; line-height: 1.05; margin: 1px 0;">&darr;</div>' : ''}`,
@@ -132,7 +132,7 @@ function renderScwCustomTaskBody(cfg, r, helpers) {
                   (col) => `
                 <div>
                   <div class="core-step-head">${esc(col.heading)}</div>
-                  <div data-pupil-text="true" style="font-size: 8.8pt; margin-bottom: 2px;">${esc(col.prompt)}</div>
+                  <div data-pupil-text="true" style="font-size: 9.0pt; margin-bottom: 2px;">${esc(col.prompt)}</div>
                   ${renderRuledLines(5, false)}
                 </div>`,
                 )

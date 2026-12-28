@@ -3737,13 +3737,13 @@ export default {
           "question": "Why did Governor Arthur Phillip reject Botany Bay as the site for a permanent colony in January 1788?",
           "q": "Why did Governor Arthur Phillip reject Botany Bay as the site for a permanent colony in January 1788?",
           "options": [
-            "Swampy marshes and no river",
+            "Swamps, dry sand, and no fresh river",
             "Active volcanic eruptions",
             "French fortress artillery",
             "Frozen winter sea ice"
           ],
-          "answer": "Swampy marshes and no river",
-          "a": "Swampy marshes and no river",
+          "answer": "Swamps, dry sand, and no fresh river",
+          "a": "Swamps, dry sand, and no fresh river",
           "explanation": "Phillip found unprotected Botany Bay unsuitable due to swampy land, shallow water, and no reliable freshwater river."
         },
         {
