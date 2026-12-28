@@ -1139,7 +1139,21 @@
               "Feigned Retreat"
             ]
           },
-          "model_answer": "One decisive reason William won at Hastings was the exhaustion created by fighting two invasions in a single autumn. After King Edward the Confessor died childless on 5 January 1066, Harald Hardrada landed 300 Viking longships in Yorkshire in September. King Harold marched 190 miles north in four days and shattered the Vikings at Stamford Bridge on 25 September, leaving only 24 ships to sail home—yet heavy losses stripped him of elite fighters and left the south coast unguarded when William landed at Pevensey Bay. Forced to march 250 miles back south without resting, Harold’s tired fyrd faced fresh Norman troops.\n\nEven so, William still needed sharp battlefield leadership to break the Anglo-Saxon shield wall on Senlac Hill, which held firm for five hours behind housecarl battleaxes. When rumour spread that he was dead, William pushed back his helmet to rally panicking knights. Spotting undisciplined fyrd chasing fleeing riders, he ordered feigned retreats—pretending to flee uphill before wheeling cavalry round to cut down scattered defenders on flat ground. As dusk fell and Harold was struck down, William’s tactics turned Saxon exhaustion into complete Norman victory."
+          "model_answer": "One decisive reason William won at Hastings was exhaustion from fighting two invasions in one autumn. After Harald Hardrada landed 300 Viking longships in Yorkshire in September 1066, King Harold marched 190 miles north in four days and shattered the Vikings at Stamford Bridge on 25 September. Heavy losses stripped away elite fighters and left the south coast open when William landed at Pevensey Bay. Forced back south 250 miles, Harold brought tired troops against fresh Normans. As a result, William entered battle with a major physical advantage.\n\nWilliam also needed sharp leadership to break the shield wall on Senlac Hill. When rumour spread that he had died, William lifted his helmet to rally panicking knights. Seeing eager fyrd chase fleeing riders, he ordered feigned retreats, turning cavalry back against scattered defenders. Therefore, Norman tactics turned Saxon exhaustion into victory.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "William won at Hastings in 1066 because Harold had to fight two invasions in one autumn. First, Harold marched north and beat Harald Hardrada at Stamford Bridge on 25 September. Then he hurried back south with tired soldiers to face fresh Norman troops. William also used clever feigned retreats to break the Saxon shield wall on Senlac Hill."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "One reason William won at Hastings was English exhaustion. After Harald Hardrada landed 300 Viking ships in Yorkshire, King Harold marched 190 miles north and defeated him at Stamford Bridge on 25 September 1066. Heavy losses weakened his army, and he then marched 250 miles south to face fresh Norman soldiers. As a result, Harold entered battle badly outnumbered and tired.\n\nWilliam also showed strong leadership. On Senlac Hill, he lifted his helmet to rally panicking knights and ordered feigned retreats that lured Saxon fighters downhill. Therefore, Norman cavalry broke the shield wall."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "One decisive reason William won at Hastings was exhaustion from fighting two invasions in one autumn. After Harald Hardrada landed 300 Viking longships in Yorkshire in September 1066, King Harold marched 190 miles north in four days and shattered the Vikings at Stamford Bridge on 25 September. Heavy losses stripped away elite fighters and left the south coast open when William landed at Pevensey Bay. Forced back south 250 miles, Harold brought tired troops against fresh Normans. As a result, William entered battle with a major physical advantage.\n\nWilliam also needed sharp leadership to break the shield wall on Senlac Hill. When rumour spread that he had died, William lifted his helmet to rally panicking knights. Seeing eager fyrd chase fleeing riders, he ordered feigned retreats, turning cavalry back against scattered defenders. Therefore, Norman tactics turned Saxon exhaustion into victory."
+            }
+          }
         }
       ],
       "teacher_notes": {
@@ -3081,7 +3095,21 @@
               "Feudal System"
             ]
           },
-          "model_answer": "Castles and the Harrying of the North were similar because both terrified hostile Anglo-Saxons into submission, yet they worked in very different ways. Using forced Saxon labour, fewer than 10,000 Normans built over 500 timber motte-and-bailey castles in eight to fourteen days each, later replacing rotting wood with four-storey stone keeps like Portchester Castle to guard roads and harbours permanently. By contrast, when York rebels killed a Norman garrison in 1069, the Harrying of the North destroyed barns, ploughs, and herds across Yorkshire in one brutal winter. Orderic Vitalis recorded over 100,000 civilians starving to death—crushing resistance immediately, though leaving wasteland that earned no taxes.\n\nUnlike either castles or scorched-earth terror, the 1086 Domesday Book replaced brute force with legal paperwork and taxation. Ordered at Gloucester at Christmas 1085 to fund mercenaries against King Cnut IV of Denmark, inspectors counted every ox, cow, and pig while recording the transfer of over eighty percent of English land to roughly 200 loyal Norman tenants-in-chief. Whereas terror stopped revolts and stone keeps held ground, parchment ensured the Crown could tax every manor and bind every baron to William for generations."
+          "model_answer": "Castles and the Harrying of the North were similar because both frightened Anglo-Saxons into submission, yet they worked differently. Using forced Saxon labour, Normans raised over 500 timber motte-and-bailey castles and later stone keeps like Portchester to guard roads permanently, while burning Yorkshire in 1069 ended northern revolts fast at terrible human cost. By contrast, the 1086 Domesday Book replaced brute force with legal paperwork, counting every ox and pig to tax manors fairly and lock land under loyal Norman barons.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "Norman castles and the Harrying of the North both frightened Anglo-Saxons into obeying William. Castles held towns and roads, while the 1086 Domesday Book counted land and animals so the Crown could collect taxes accurately."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "Castles and the Harrying of the North were similar because both used fear to crush English resistance. Over 500 motte-and-bailey castles watched roads permanently, while burning Yorkshire in 1069 stopped northern revolts fast. By contrast, the 1086 Domesday Book used legal records rather than force, counting livestock and land so William could tax lords and confirm Norman control."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "Castles and the Harrying of the North were similar because both frightened Anglo-Saxons into submission, yet they worked differently. Using forced Saxon labour, Normans raised over 500 timber motte-and-bailey castles and later stone keeps like Portchester to guard roads permanently, while burning Yorkshire in 1069 ended northern revolts fast at terrible human cost. By contrast, the 1086 Domesday Book replaced brute force with legal paperwork, counting every ox and pig to tax manors fairly and lock land under loyal Norman barons."
+            }
+          }
         }
       ],
       "teacher_notes": {
@@ -4548,7 +4576,7 @@
             "stage": 5,
             "tier": "schema",
             "question": "How did William's great shire survey strengthen both royal taxes and land control?",
-            "answer": "It stopped lords hiding wealth while confirming Norman barons held English manors",
+            "answer": "No lord could hide wealth as land passed to Norman barons",
             "explanation": "The survey prevented tax evasion during a Viking scare while sealing the massive transfer of English estates to Norman followers."
           }
         ]
@@ -4884,7 +4912,21 @@
               "Martyrdom"
             ]
           },
-          "model_answer": "Read together, Edward Grim’s eyewitness record and the 1164 Constitutions of Clarendon reveal that Henry II and Becket clashed over rival systems of law rather than mere personal spite. Having expected his lavish Lord Chancellor to act as a royal puppet after appointing him Archbishop in 1162, Henry watched Becket swap court silk for a monk’s hairshirt, wash the feet of thirteen paupers daily, and reject \"the demands of any earthly king.\" Meanwhile, Clause 3 of the Constitutions of Clarendon exposes the King’s frustration: Henry demanded that churchmen accused of serious crimes answer in royal courts instead of escaping hanging under Benefit of Clergy. Six years of exile ended only when Becket excommunicated pro-royal bishops in December 1170.\n\nThe Harley 5102 miniature (c. 1250) deepens this evidence by showing how medieval Christians remembered the murder as sacrilege. Four mailed knights burst in with raised blades against an unarmed archbishop kneeling at the altar while Edward Grim clutches the processional cross. Yet historians must weigh provenance: both Grim—who loved Becket and was wounded defending him—and a Church artist painting eighty years later present Becket as a spotless martyr. Cross-checked with Clarendon’s legal text, the clues prove neither side would bend over royal versus papal authority."
+          "model_answer": "Read together, Edward Grim’s eyewitness record and the 1164 Constitutions of Clarendon reveal a clash over rival laws rather than personal spite alone. Henry expected his former Chancellor to obey royal orders after making him Archbishop in 1162, yet Becket defended Church courts and rejected the demands of any earthly king. Clause 3 of Clarendon shows Henry’s frustration, insisting criminal priests face royal justice instead of escaping under Benefit of Clergy. Later, the Harley 5102 miniature depicts four knights murdering an unarmed Becket at the altar. Still, historians must weigh provenance: both wounded friend Grim and Church artists present Becket as a spotless martyr, even as Clarendon proves neither side would bend.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "Edward Grim’s account and the Constitutions of Clarendon show Henry II and Becket argued over who should try criminal priests. The Harley 5102 miniature shows four knights killing an unarmed Becket at the altar, though churchmen portrayed him as a spotless martyr."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "Together, Edward Grim’s eyewitness record and the 1164 Constitutions of Clarendon reveal that Henry II and Becket clashed over rival courts rather than personal anger alone. Henry demanded royal trials for priests accused of serious crimes, while Becket defended Church courts and cast out pro-royal bishops in December 1170. The Harley 5102 miniature shows knights attacking Becket at the altar, though Church artists clearly praised him as a martyr."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "Read together, Edward Grim’s eyewitness record and the 1164 Constitutions of Clarendon reveal a clash over rival laws rather than personal spite alone. Henry expected his former Chancellor to obey royal orders after making him Archbishop in 1162, yet Becket defended Church courts and rejected the demands of any earthly king. Clause 3 of Clarendon shows Henry’s frustration, insisting criminal priests face royal justice instead of escaping under Benefit of Clergy. Later, the Harley 5102 miniature depicts four knights murdering an unarmed Becket at the altar. Still, historians must weigh provenance: both wounded friend Grim and Church artists present Becket as a spotless martyr, even as Clarendon proves neither side would bend."
+            }
+          }
         }
       ],
       "teacher_notes": {
@@ -6645,7 +6687,21 @@
               "Rule of Law"
             ]
           },
-          "model_answer": "Historians who support David Carpenter have strong legal proof that Magna Carta marked a genuine turning point against unchecked monarchy. On 15 June 1215 at Runnymede, Clause 39 promised that no free man could be imprisoned without lawful judgement of his equals or the law of the land, placing even King John beneath written rules. Even Clause 7 curbed royal extortion by protecting widows’ inheritance and forty days in their homes without forced remarriage. Although Pope Innocent III annulled the seal within ten weeks, regent William Marshal reissued Magna Carta for nine-year-old Henry III after John died in October 1216, turning a collapsing truce into lasting English law.\n\nConversely, J. C. Holt convincingly shows that Magna Carta began as a desperate barons’ power grab rather than a crusade for ordinary peasants. Furious after John lost Normandy in 1204, kept over £100,000 during the Papal Interdict, and still demanded scutage after defeat at Bouvines in July 1214, northern lords under Robert Fitzwalter seized London to defend their own estates and taxes—not unfree farmworkers. Overall, I partly agree with Carpenter: the barons acted out of self-interest in 1215, yet by forcing the Crown under written law and seeing the charter survive civil war, they unintentionally laid the foundations for later liberty."
+          "model_answer": "On the one hand, historians backing David Carpenter show that Magna Carta genuinely challenged unchecked royal power. At Runnymede on 15 June 1215, Clause 39 promised that no free man could be imprisoned without lawful judgement by his equals or the law of the land, placing even King John beneath written rules. Clause 7 also curbed royal greed by protecting widows’ inheritance and forty days in their homes. Although Pope Innocent III annulled the charter within weeks, regent William Marshal reissued it for nine-year-old Henry III after John died in October 1216, turning a broken truce into lasting law.\n\nOn the other hand, J. C. Holt argues convincingly that Magna Carta began as a desperate barons’ power grab rather than a fight for ordinary peasants. Furious after John lost Normandy in 1204, kept over £100,000 during the Papal Interdict, and still demanded taxes after defeat at Bouvines in July 1214, rebel lords led by Robert Fitzwalter seized London to protect their own estates.\n\nOverall, I partly agree with Carpenter. The barons acted out of self-interest in 1215, yet forcing the Crown under written law left a legacy that far outlived them.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "On the one hand, David Carpenter argues Magna Carta helped liberty. Clause 39 promised free men a fair trial under the law, which meant even King John had to obey written rules after Runnymede in 1215.\n\nOn the other hand, J. C. Holt shows angry barons mainly protected their own lands and taxes after losing Normandy. Overall, I partly agree with Carpenter because Magna Carta later inspired fair laws even though barons first acted for themselves."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "On the one hand, David Carpenter shows that Magna Carta marked an important step toward English liberty. At Runnymede in June 1215, Clause 39 promised that no free man could be jailed without lawful judgement, placing King John beneath written law. Reissued for young Henry III after John died in 1216, the charter survived civil war and shaped later legal rights.\n\nOn the other hand, J. C. Holt argues Magna Carta began as a selfish barons’ power grab. Northern lords seized London after John lost Normandy in 1204 and demanded heavy taxes, caring far more about noble estates than unfree peasants.\n\nOverall, I partly agree with Carpenter. The barons acted for themselves first, yet placing the king under written law planted lasting roots for English liberty."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "On the one hand, historians backing David Carpenter show that Magna Carta genuinely challenged unchecked royal power. At Runnymede on 15 June 1215, Clause 39 promised that no free man could be imprisoned without lawful judgement by his equals or the law of the land, placing even King John beneath written rules. Clause 7 also curbed royal greed by protecting widows’ inheritance and forty days in their homes. Although Pope Innocent III annulled the charter within weeks, regent William Marshal reissued it for nine-year-old Henry III after John died in October 1216, turning a broken truce into lasting law.\n\nOn the other hand, J. C. Holt argues convincingly that Magna Carta began as a desperate barons’ power grab rather than a fight for ordinary peasants. Furious after John lost Normandy in 1204, kept over £100,000 during the Papal Interdict, and still demanded taxes after defeat at Bouvines in July 1214, rebel lords led by Robert Fitzwalter seized London to protect their own estates.\n\nOverall, I partly agree with Carpenter. The barons acted out of self-interest in 1215, yet forcing the Crown under written law left a legacy that far outlived them."
+            }
+          }
         }
       ],
       "teacher_notes": {
@@ -8583,7 +8639,21 @@
               "Smithfield"
             ]
           },
-          "model_answer": "The immediate consequence of the Black Death (1348–1350) was a sharp shift in economic power because wiping out 35% to 50% of England’s population left wheat rotting unharvested and landlords desperate for farmhands. Surviving villeins demanded double pay and walked off harsh estates, shaking the old feudal system. Alarmed lords in Parliament responded fiercely with the 1351 Statute of Labourers—freezing wages at pre-plague levels under threat of stocks or branding with an iron \"F\"—and the 1363 Sumptuary Laws restricting clothes. When three flat twelve-pence Poll Taxes followed to fund the Hundred Years’ War, villagers in Brentwood chased out tax collector John Bampton on 30 May 1381, sparking Wat Tyler’s march of over 30,000 people into London inspired by John Ball’s call for equality.\n\nIn the short term, the Peasants’ Revolt ended in brutal defeat: London’s Mayor stabbed Tyler dead at Smithfield on 15 June 1381, and King Richard II’s judges broke his promises of freedom and hanged rebel leaders. Yet the aftermath still transformed peasant life permanently. Terrified of another uprising, governments abandoned Poll Taxes, landlords stopped enforcing brutal serfdom strictly, and tied villagers gradually became free rent-paying tenants. Overall, although 1381 looked like failure on the day, the combined consequences of plague and revolt permanently broke the spine of English serfdom."
+          "model_answer": "On the one hand, the Peasants’ Revolt looked like a crushing failure in June 1381. Triggered when three flat twelve-pence Poll Taxes struck villagers already squeezed by the 1351 Statute of Labourers, Brentwood protests spread as Wat Tyler led over 30,000 people into London behind John Ball’s call for equality. Yet at Smithfield on 15 June 1381, London’s Mayor stabbed Tyler dead, and King Richard II’s judges broke his promises of freedom and hanged rebel leaders across the shires.\n\nOn the other hand, the Black Death from 1348 to 1350 had already transformed everyday power. Wiping out between 35 and 50 percent of England’s people left crops rotting and landlords desperate for labour. Surviving villeins walked off harsh estates for double wages, shaking the feudal system long before 1381.\n\nOverall, although the revolt ended in defeat on the day, plague and protest together reshaped freedom permanently. Fearing another rising, governments scrapped Poll Taxes, strict serfdom faded, and tied villagers steadily became free rent-paying tenants.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "On the one hand, the Peasants’ Revolt of 1381 failed quickly. Wat Tyler was killed at Smithfield and King Richard II broke his promises, hanging rebel leaders after the march on London.\n\nOn the other hand, the Black Death killed many workers, so surviving peasants demanded higher pay and freedom. Overall, the plague and revolt weakened feudal control permanently because lords stopped forcing harsh serfdom and abandoned Poll Taxes."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "On the one hand, the Peasants’ Revolt ended in defeat in the short term. After angry villagers marched into London against three Poll Taxes in May 1381, Mayor William Walworth killed Wat Tyler at Smithfield on 15 June. King Richard II cancelled his promises and judges hanged rebel leaders.\n\nOn the other hand, the Black Death of 1348 to 1350 had already shifted power toward workers. With up to half of England dead, surviving peasants demanded double wages, defying the 1351 Statute of Labourers. Fearing fresh violence, governments ended Poll Taxes and landlords slowly replaced serfdom with paid rent.\n\nOverall, although 1381 failed on the day, plague and revolt together gradually broke English serfdom and reshaped peasant freedom."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "On the one hand, the Peasants’ Revolt looked like a crushing failure in June 1381. Triggered when three flat twelve-pence Poll Taxes struck villagers already squeezed by the 1351 Statute of Labourers, Brentwood protests spread as Wat Tyler led over 30,000 people into London behind John Ball’s call for equality. Yet at Smithfield on 15 June 1381, London’s Mayor stabbed Tyler dead, and King Richard II’s judges broke his promises of freedom and hanged rebel leaders across the shires.\n\nOn the other hand, the Black Death from 1348 to 1350 had already transformed everyday power. Wiping out between 35 and 50 percent of England’s people left crops rotting and landlords desperate for labour. Surviving villeins walked off harsh estates for double wages, shaking the feudal system long before 1381.\n\nOverall, although the revolt ended in defeat on the day, plague and protest together reshaped freedom permanently. Fearing another rising, governments scrapped Poll Taxes, strict serfdom faded, and tied villagers steadily became free rent-paying tenants."
+            }
+          }
         }
       ],
       "teacher_notes": {

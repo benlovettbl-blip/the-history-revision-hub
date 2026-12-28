@@ -194,7 +194,8 @@ async function auditPageBudget(page, options = {}) {
                 const spill = Math.round(r.right - pRect.right);
                 if (spill > horizontalSpillPx) {
                   horizontalSpillPx = spill;
-                  spillElementDesc = `${el.tagName.toLowerCase()}${el.className ? `.${el.className.split(' ').filter(Boolean).join('.')}` : ''}`;
+                  const clsStr = typeof el.className === 'string' ? el.className : (el.className && typeof el.className.baseVal === 'string' ? el.className.baseVal : '');
+                  spillElementDesc = `${el.tagName.toLowerCase()}${clsStr ? `.${clsStr.split(' ').filter(Boolean).join('.')}` : ''}`;
                 }
               }
               if (r.bottom <= pRect.bottom + 2 && r.bottom > maxChildBottom) {
@@ -235,9 +236,10 @@ async function auditPageBudget(page, options = {}) {
                   .replace(/\s+/g, ' ')
                   .trim()
                   .slice(0, 45);
+                const clsStr = typeof el.className === 'string' ? el.className : (el.className && typeof el.className.baseVal === 'string' ? el.className.baseVal : '');
                 clippedElements.push({
                   tag: el.tagName.toLowerCase(),
-                  className: el.className ? `.${el.className.split(' ').join('.')}` : '',
+                  className: clsStr ? `.${clsStr.split(' ').filter(Boolean).join('.')}` : '',
                   clippedPx: Math.round(diff),
                   textSnippet: text,
                 });
@@ -306,7 +308,8 @@ async function auditPageBudget(page, options = {}) {
                 const diff = Math.round(r.bottom - fRect.top);
                 if (diff > footerCollisionPx) {
                   footerCollisionPx = diff;
-                  collidingElementDesc = `<${el.tagName.toLowerCase()}${el.className ? '.' + el.className.split(' ').join('.') : ''}> "${(el.textContent || '').trim().slice(0, 35)}"`;
+                  const clsStr = typeof el.className === 'string' ? el.className : (el.className && typeof el.className.baseVal === 'string' ? el.className.baseVal : '');
+                  collidingElementDesc = `<${el.tagName.toLowerCase()}${clsStr ? '.' + clsStr.split(' ').filter(Boolean).join('.') : ''}> "${(el.textContent || '').trim().slice(0, 35)}"`;
                 }
               }
             });

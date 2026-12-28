@@ -976,7 +976,21 @@
               "Dissolution"
             ]
           },
-          "model_answer": "The immediate cause of the Break with Rome was Henry VIII’s urgent succession crisis combined with international politics in Europe. Having been crowned Defender of the Faith for attacking Martin Luther in 1521, Henry initially stayed loyal to Catholic belief. Yet by 1527, Queen Catherine of Aragon was past forty with only Princess Mary surviving, leaving Henry fearful of fresh civil war without a male heir—and deeply in love with Anne Boleyn. When he appealed to Rome using the Book of Leviticus, Pope Clement VII was held captive by Catherine’s nephew, Emperor Charles V, after the May 1527 Sack of Rome. Unable to shame his aunt, Clement blocked the London trial, ending Cardinal Wolsey’s career.\n\nFrom 1529 onward, shrewd lawyer Thomas Cromwell turned Henry’s blocked annulment into a permanent legal revolution. Using the Reformation Parliament, Cromwell passed the 1533 Act in Restraint of Appeals and the November 1534 Act of Supremacy, making Henry Supreme Head of the Church of England—executing refusers like Sir Thomas More in 1535. Between 1536 and 1540, Cromwell dissolved over 800 monasteries, filling the royal treasury and selling estates to local gentry so wealthy families had a financial stake in defending the break. Thus, dynastic urgency, papal deadlock, and royal greed shattered Rome’s rule far more directly than Lutheran theology."
+          "model_answer": "One urgent cause of the Break with Rome was Henry VIII’s succession crisis mixed with European politics. Though loyal to Catholic teaching in 1521, by 1527 Henry feared fresh civil war because Queen Catherine of Aragon was past forty with only Princess Mary surviving, while he also wanted to marry Anne Boleyn. When Henry sought an annulment using Leviticus, Pope Clement VII was held under the power of Emperor Charles V, Catherine’s nephew, and blocked a London trial. As a result, diplomatic deadlock pushed Henry to abandon Rome.\n\nA second decisive cause was royal power and wealth. From 1529 onward, Thomas Cromwell passed the 1533 Act in Restraint of Appeals and the 1534 Act of Supremacy, executing critics like Thomas More. Between 1536 and 1540 he dissolved over 800 monasteries and sold estates to gentry. Therefore, royal greed and legal control cemented England’s break permanently.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "Henry VIII broke with Rome because he desperately wanted a male heir and a marriage to Anne Boleyn. Queen Catherine of Aragon was past forty, and Pope Clement VII refused to end their marriage because Catherine’s nephew held him captive. As a result, Thomas Cromwell passed new laws making Henry head of the Church."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "One main cause of the Break with Rome was Henry VIII’s succession crisis. By 1527, Catherine of Aragon had only one surviving child, Princess Mary, and Henry feared civil war without a son. When he asked for an annulment, Pope Clement VII was trapped under Emperor Charles V, Catherine’s nephew, and blocked the trial. As a result, Henry rejected papal rule.\n\nA second cause was power and money. Thomas Cromwell used Parliament to pass the 1534 Act of Supremacy and dissolve over 800 monasteries from 1536 to 1540. Therefore, selling abbey land bought noble loyalty and broke Rome’s power."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "One urgent cause of the Break with Rome was Henry VIII’s succession crisis mixed with European politics. Though loyal to Catholic teaching in 1521, by 1527 Henry feared fresh civil war because Queen Catherine of Aragon was past forty with only Princess Mary surviving, while he also wanted to marry Anne Boleyn. When Henry sought an annulment using Leviticus, Pope Clement VII was held under the power of Emperor Charles V, Catherine’s nephew, and blocked a London trial. As a result, diplomatic deadlock pushed Henry to abandon Rome.\n\nA second decisive cause was royal power and wealth. From 1529 onward, Thomas Cromwell passed the 1533 Act in Restraint of Appeals and the 1534 Act of Supremacy, executing critics like Thomas More. Between 1536 and 1540 he dissolved over 800 monasteries and sold estates to gentry. Therefore, royal greed and legal control cemented England’s break permanently."
+            }
+          }
         }
       ],
       "right_page_task": {
@@ -2733,7 +2747,21 @@
               "Walsingham"
             ]
           },
-          "model_answer": "At the start of her reign in 1559, Elizabeth I worked carefully to build a cautious compromise rather than repeat Mary I’s burnings of nearly 300 Protestants. Through the Act of Supremacy, she chose the calmer title Supreme Governor instead of Supreme Head, while the Act of Uniformity’s Via Media kept traditional church robes and careful communion wording alongside one English prayer book. Though Catholic recusants who skipped Sunday church faced a 12d fine, Elizabeth famously refused to \"make windows into men’s souls,\" hoping outward conformity would keep peace.\n\nYet that calm changed sharply after Mary, Queen of Scots arrived in England in 1568. When northern Catholic lords held an outlawed Mass in Durham Cathedral during the 1569 Northern Earls Rebellion, and Pope Pius V’s 1570 Papal Bull ordered English Catholics to overthrow Elizabeth as a heretic, private faith became entangled with treason. Sir Francis Walsingham built a cipher-breaking spy network, intercepting coded beer-barrel letters during the 1586 Babington Plot and leading reluctant Elizabeth to sign Mary’s death warrant at Fotheringhay Castle in February 1587. Overall, the core 1559 Church settlement showed real continuity, yet Elizabeth’s stance toward Catholic rivals shifted drastically from quiet toleration to ruthless state survival."
+          "model_answer": "On the one hand, Elizabeth I clearly built her 1559 religious settlement on cautious compromise rather than persecution. Hoping to avoid repeating Mary I’s burnings of nearly 300 Protestants, the Act of Supremacy gave Elizabeth the calmer title Supreme Governor rather than Supreme Head. Meanwhile, the Act of Uniformity created a Via Media that blended one shared English prayer book with familiar church robes and carefully worded communion prayers. Although recusants who skipped Sunday services paid a 12d fine, Elizabeth famously refused to make windows into men’s souls.\n\nOn the other hand, real threats transformed that calm into confrontation by 1587. Once Mary, Queen of Scots arrived in 1568, Catholic dissidents had a rival claimant. The 1569 Northern Earls Rebellion and Pope Pius V’s 1570 papal bull urged English Catholics to overthrow Elizabeth as a heretic. Francis Walsingham built a cipher-breaking spy ring that trapped Mary in the 1586 Babington Plot, leading Elizabeth to sign her execution warrant at Fotheringhay in February 1587.\n\nOverall, the core 1559 Church settlement showed real continuity, yet policy toward Catholic threats shifted dramatically from quiet restraint to ruthless survival.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "On the one hand, Elizabeth’s 1559 settlement aimed for peace. She became Supreme Governor and kept traditional robes alongside one English prayer book, refusing to probe secret beliefs.\n\nOn the other hand, plots later made her harsher. After Mary, Queen of Scots arrived in 1568 and the Pope excommunicated Elizabeth in 1570, Walsingham uncovered the Babington Plot. Overall, Elizabeth kept her 1559 Church but grew far tougher on Catholic rivals."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "On the one hand, Elizabeth began her reign in 1559 with careful compromise. Learning from Mary I’s burnings, she took the softer title Supreme Governor and built a Via Media combining one English prayer book with familiar church robes. Though missing Sunday church brought a 12d fine, she refused to probe ordinary people’s private thoughts.\n\nOn the other hand, foreign and domestic threats pushed policy toward harsh confrontation. After Mary, Queen of Scots fled to England in 1568, the 1569 Northern Earls Rebellion and Pope Pius V’s 1570 bull turned faith into treason. Spymaster Francis Walsingham cracked coded letters in the 1586 Babington Plot, leading to Mary’s execution in February 1587.\n\nOverall, while the 1559 Church settlement itself remained steady, Elizabeth’s treatment of Catholic rivals shifted sharply from quiet toleration to firm state defence."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "On the one hand, Elizabeth I clearly built her 1559 religious settlement on cautious compromise rather than persecution. Hoping to avoid repeating Mary I’s burnings of nearly 300 Protestants, the Act of Supremacy gave Elizabeth the calmer title Supreme Governor rather than Supreme Head. Meanwhile, the Act of Uniformity created a Via Media that blended one shared English prayer book with familiar church robes and carefully worded communion prayers. Although recusants who skipped Sunday services paid a 12d fine, Elizabeth famously refused to make windows into men’s souls.\n\nOn the other hand, real threats transformed that calm into confrontation by 1587. Once Mary, Queen of Scots arrived in 1568, Catholic dissidents had a rival claimant. The 1569 Northern Earls Rebellion and Pope Pius V’s 1570 papal bull urged English Catholics to overthrow Elizabeth as a heretic. Francis Walsingham built a cipher-breaking spy ring that trapped Mary in the 1586 Babington Plot, leading Elizabeth to sign her execution warrant at Fotheringhay in February 1587.\n\nOverall, the core 1559 Church settlement showed real continuity, yet policy toward Catholic threats shifted dramatically from quiet restraint to ruthless survival."
+            }
+          }
         }
       ],
       "right_page_task": {
@@ -3945,12 +3973,6 @@
             "explanation": "Under the 1559 Act of Uniformity, every subject had to attend church every Sunday or pay a steep 12d fine as a recusant."
           },
           {
-            "stage": 3,
-            "question": "What was the Latin name for Elizabeth’s strategic religious compromise between Protestantism and Catholicism?",
-            "answer": "Via Media",
-            "explanation": "Via Media (\"The Middle Way\") balanced Protestant national doctrine with traditional ceremonies."
-          },
-          {
             "stage": 4,
             "question": "In what year did Pope Pius V issue the Papal Bull Regnans in Excelsis excommunicating Elizabeth?",
             "answer": "1570",
@@ -3969,6 +3991,12 @@
             "explanation": "Walsingham ran an extensive European espionage network, using ciphers to catch conspirators."
           },
           {
+            "stage": 2,
+            "question": "How did Elizabeth I respond when all but one of Queen Mary I's Catholic bishops refused to swear the 1559 loyalty oath?",
+            "answer": "She sacked the Catholic bishops and appointed moderate Protestants",
+            "explanation": "Elizabeth showed firm political resolve by dismissing Queen Mary I's defiant bishops and replacing them with moderate Protestants."
+          },
+          {
             "stage": 1,
             "tier": "schema",
             "question": "Why did Elizabeth I urgently need a careful religious compromise when taking the throne in 1558?",
@@ -3976,10 +4004,10 @@
             "explanation": "Mary I's burnings left deep divisions, with returning reformers demanding full Protestant change and Catholics resisting."
           },
           {
-            "stage": 2,
+            "stage": 3,
             "tier": "schema",
             "question": "How did Elizabeth I's religious settlement balance royal authority with leniency toward ordinary subjects?",
-            "answer": "It made Sunday attendance compulsory while refusing to police private secret thoughts",
+            "answer": "Church on Sunday was compulsory without probing secret thoughts",
             "explanation": "Elizabeth enforced outward conformity at Sunday worship so moderate Protestants and Catholics could share parish churches without violent persecution."
           },
           {
@@ -4611,7 +4639,21 @@
               "Protestant Wind"
             ]
           },
-          "model_answer": "English and Spanish commanders entered the Channel in July 1588 with sharply contrasting warships and fighting plans. Duke of Medina Sidonia’s 130 tall Spanish vessels sailed in a defensive crescent hoping to grapple enemy hulls and board with soldiers. By contrast, Lord Howard and Sir Francis Drake deployed faster, lower \"race-built\" galleons designed by Sir John Hawkins. Staying safely beyond boarding reach, nimble English ships battered Spanish hulls with rapid broadsides from long-range brass culverins, turning close-quarter strategy useless.\n\nLogistical weaknesses and Atlantic storms widened that tactical gap decisively. Drake’s April 1587 raid on Cadiz had already burned thirty ships and seasoned oak barrel staves, forcing Spanish coopers to store food and water in leaky green wood that rotted rations. When the Duke of Parma’s troops were delayed inland on 7 August, eight midnight English fireships panicked Spanish crews off Calais into cutting anchors and breaking formation. Battered at Gravelines on 8 August and blocked from the Channel, leaking ships forced round Scotland and Ireland suffered deadly gales—only sixty-seven vessels limped home. Comparing all three factors proves storms delivered the final blow only because English tactics and Spanish supply flaws had already crippled the Armada."
+          "model_answer": "English and Spanish commanders entered the Channel in 1588 with clashing tactics. Medina Sidonia’s 130 tall ships sailed in a crescent hoping to board English decks, yet Howard and Drake used faster race-built galleons to stay beyond reach and batter hulls with long-range brass culverins. Supply flaws worsened the gap after Drake’s 1587 Cadiz raid forced Spain to use leaky green barrels that rotted rations. When English fireships scattered the fleet off Calais, damaged vessels fled into deadly gales around Scotland and Ireland, leaving storms to finish what tactics and poor supplies began.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "English ships were faster than the tall Spanish galleons and attacked from far away with cannons. Spain also had poor supplies after Drake’s Cadiz raid, and fierce storms wrecked many fleeing ships near Scotland and Ireland."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "English tactics beat Spain’s boarding plan because nimble race-built galleons stayed outside grappling range and fired rapid long-range broadsides. Spanish weaknesses deepened that problem after Drake burned seasoned barrel wood at Cadiz in 1587, causing food to rot. Finally, midnight fireships broke formation at Calais, leaving damaged ships to sink in Atlantic storms around Scotland and Ireland."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "English and Spanish commanders entered the Channel in 1588 with clashing tactics. Medina Sidonia’s 130 tall ships sailed in a crescent hoping to board English decks, yet Howard and Drake used faster race-built galleons to stay beyond reach and batter hulls with long-range brass culverins. Supply flaws worsened the gap after Drake’s 1587 Cadiz raid forced Spain to use leaky green barrels that rotted rations. When English fireships scattered the fleet off Calais, damaged vessels fled into deadly gales around Scotland and Ireland, leaving storms to finish what tactics and poor supplies began."
+            }
+          }
         }
       ],
       "right_page_task": {
@@ -6394,7 +6436,21 @@
               "Bill of Rights"
             ]
           },
-          "model_answer": "Historians supporting John Morrill have persuasive evidence that bitter religious fear ignited the collapse of Stuart monarchy twice in fifty years. Eleven years of Charles I’s Personal Rule might have dragged on longer had Scottish Protestants not rebelled in 1640 against forced royal prayer books, bankrupting the Crown and forcing Charles to recall angry MPs. Forty-five years later, the 1660 Restoration cracked for the exact same reason: fear that Catholic King James II would dismantle Protestant England led seven leading nobles in 1688 to invite Dutch Protestant William of Orange to land at Torbay.\n\nConversely, Christopher Hill convincingly shows that money, power, and radical rights shaped what people actually fought for. Inland towns outraged by Ship Money rallied behind John Hampden in 1637, while Charles marching armed guards to arrest the Five MPs in January 1642 turned distrust into civil war. After the meritocratic New Model Army smashed Royalists at Naseby (1645), Colonel Rainsborough at Putney demanded government by consent, and Parliament’s 1649 trial executed Charles before the 1689 Bill of Rights banned unapproved royal taxes forever. Overall, I partly agree with Morrill: religious alarm lit the fuses in 1640 and 1688, yet Hill best explains why England permanently replaced Divine Right with parliamentary law."
+          "model_answer": "On the one hand, John Morrill offers strong evidence that bitter religious fear ignited the collapse of Stuart monarchy twice in fifty years. Eleven years of Charles I’s Personal Rule might have dragged on longer if Scottish Protestants had not rebelled in 1640 against forced prayer books, draining royal funds and forcing Charles to recall angry MPs. Forty-five years later, fear that Catholic King James II would dismantle Protestant England pushed seven leading nobles in 1688 to invite Dutch Protestant William of Orange to land at Torbay.\n\nOn the other hand, Christopher Hill convincingly shows that money, power, and rights drove what people fought to win. Inland towns furious over Ship Money backed John Hampden in 1637, and Charles marching armed guards to arrest the Five MPs in January 1642 sparked civil war. The New Model Army crushed Royalists at Naseby in 1645, Colonel Rainsborough demanded government by consent at Putney, and the 1689 Bill of Rights banned unapproved royal taxes forever.\n\nOverall, I partly agree with Morrill: religious alarm lit the fuses in 1640 and 1688, yet Hill best explains why England permanently replaced Divine Right with parliamentary law.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "On the one hand, John Morrill shows religious fear sparked crisis twice. Scottish protests against Charles I’s prayer book started war in 1640, and fear of Catholic King James II caused the 1688 revolution.\n\nOn the other hand, Christopher Hill focuses on taxes and Parliament’s rights, like Ship Money and the 1689 Bill of Rights. Overall, religious fear sparked both crises, while arguments over money and law changed who ruled England."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "On the one hand, John Morrill has strong evidence that religious fear ignited the collapse of Stuart monarchy twice. Charles I’s Personal Rule might have continued if Scottish Protestants had not rebelled against forced prayer books in 1640, forcing him to recall Parliament. Again in 1688, Protestant fears of Catholic King James II led seven nobles to invite William of Orange to England.\n\nOn the other hand, Christopher Hill shows money, rights, and power drove the conflict once fighting began. Anger over Ship Money in 1637, the arrest of Five MPs in 1642, and the 1649 trial of Charles ended with the 1689 Bill of Rights banning unapproved royal taxes.\n\nOverall, I partly agree with Morrill: religious fear lit the sparks, yet Hill explains why Parliament permanently replaced Divine Right with law."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "On the one hand, John Morrill offers strong evidence that bitter religious fear ignited the collapse of Stuart monarchy twice in fifty years. Eleven years of Charles I’s Personal Rule might have dragged on longer if Scottish Protestants had not rebelled in 1640 against forced prayer books, draining royal funds and forcing Charles to recall angry MPs. Forty-five years later, fear that Catholic King James II would dismantle Protestant England pushed seven leading nobles in 1688 to invite Dutch Protestant William of Orange to land at Torbay.\n\nOn the other hand, Christopher Hill convincingly shows that money, power, and rights drove what people fought to win. Inland towns furious over Ship Money backed John Hampden in 1637, and Charles marching armed guards to arrest the Five MPs in January 1642 sparked civil war. The New Model Army crushed Royalists at Naseby in 1645, Colonel Rainsborough demanded government by consent at Putney, and the 1689 Bill of Rights banned unapproved royal taxes forever.\n\nOverall, I partly agree with Morrill: religious alarm lit the fuses in 1640 and 1688, yet Hill best explains why England permanently replaced Divine Right with parliamentary law."
+            }
+          }
         }
       ],
       "right_page_task": {
@@ -8152,7 +8208,21 @@
               "Bill of Rights"
             ]
           },
-          "model_answer": "Read in sequence from 1534 to 1651, these primary sources reveal a dramatic struggle over whether kings, God, or Parliament held ultimate power. The 1534 Act of Supremacy made Henry VIII Supreme Head of the Church—yet crucially did so \"by authority of this present Parliament,\" giving MPs a permanent role in national law. By contrast, King James I’s 1610 speech dismissed limits by declaring monarchs \"God’s lieutenants upon earth.\" Published right after Charles I’s 1649 execution, Abraham Bosse’s 1651 Leviathan engraving captures the tension visually: the crowned sovereign grips both sword (secular state) and bishop’s crozier (Church), yet his entire torso is composed of tiny citizens—hinting that power ultimately rested on human consent.\n\nYet comparing the 1689 Bill of Rights with Mary Astell’s 1700 critique exposes both triumph and deep limits. After the Glorious Revolution, William and Mary accepted parliamentary supremacy, ending unapproved royal taxes and the royal veto after 170 years of turmoil. Still, Astell’s biting question—\"If all Men are born Free, how is it that all Women are born Slaves?\"—proves that constitutional liberty in 1689 empowered propertied men inside Westminster while leaving women subject to unequal laws. Taken together, these sources prove absolute monarchy died by 1689, yet true universal freedom lay far ahead."
+          "model_answer": "Read in order from 1534 to 1651, these sources show a sharp struggle over whether kings, God, or Parliament held ultimate power. The 1534 Act of Supremacy made Henry VIII Supreme Head by authority of Parliament, locking MPs into national law. Yet King James I’s 1610 speech insisted monarchs were God’s lieutenants upon earth. After Charles I’s 1649 execution, Abraham Bosse’s 1651 Leviathan engraving showed a sovereign gripping sword and crozier whose body consists of tiny citizens, hinting power rests on consent. Comparing the 1689 Bill of Rights with Mary Astell’s 1700 critique proves absolute monarchy died, yet equality for women remained far ahead.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "The 1534 Act of Supremacy gave Henry VIII Church power through Parliament, while James I claimed kings ruled under God in 1610. Later, the 1689 Bill of Rights limited monarchs, though Mary Astell argued women still lacked equal freedom."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "From 1534 to 1651, these sources trace a fierce clash over who held power. The 1534 Act of Supremacy made Henry VIII head of the Church through Parliament’s authority, yet James I’s 1610 speech claimed kings were God’s lieutenants. Hobbes’s 1651 Leviathan engraving showed a ruler formed from tiny citizens, hinting power rested on consent. By 1689 the Bill of Rights limited kings, yet Mary Astell in 1700 asked why women remained unequal."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "Read in order from 1534 to 1651, these sources show a sharp struggle over whether kings, God, or Parliament held ultimate power. The 1534 Act of Supremacy made Henry VIII Supreme Head by authority of Parliament, locking MPs into national law. Yet King James I’s 1610 speech insisted monarchs were God’s lieutenants upon earth. After Charles I’s 1649 execution, Abraham Bosse’s 1651 Leviathan engraving showed a sovereign gripping sword and crozier whose body consists of tiny citizens, hinting power rests on consent. Comparing the 1689 Bill of Rights with Mary Astell’s 1700 critique proves absolute monarchy died, yet equality for women remained far ahead."
+            }
+          }
         }
       ],
       "right_page_task": {

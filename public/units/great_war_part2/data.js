@@ -601,7 +601,21 @@ export default {
               "Jingoism"
             ]
           },
-          "model_answer": "One major cause of mass enlistment in autumn 1914 was the urgent moral appeal sparked by Britain’s military weakness and the invasion of Belgium. With no peacetime conscription and a regular British Expeditionary Force of just 120,000 men, War Secretary Lord Kitchener warned that industrial war would last three years and called for 500,000 volunteers. When Germany marched into neutral Belgium—dismissing the 1839 Treaty of London as a \"scrap of paper\" and burning Louvain’s medieval library—newspapers framed the conflict as a righteous crusade for international law. Local Pals Battalions from Accrington, Bradford, and Salford harnessed civic pride by letting workmates and friends enlist side by side.\n\nBeyond patriotism, everyday Edwardian poverty and coercive social pressure pushed hesitant youths into recruiting halls. Exhausting twelve-hour shifts in damp industrial cities made the King’s shilling, steady wages, hot meals, and sturdy leather boots genuinely tempting—especially amid rumours the fighting would finish by Christmas. Meanwhile, pointing Kitchener posters and the civilian White Feather Movement shamed men out of uniform as cowards on trams and streets. Together, moral outrage, mateship, economic relief, and public stigma turned a tiny island army into a mass volunteer force within weeks."
+          "model_answer": "One major cause of mass enlistment in autumn 1914 was military need and outrage over Belgium. With no peacetime conscription and a regular army of just 120,000 men, War Secretary Lord Kitchener warned that war would last three years and appealed for 500,000 volunteers. When Germany invaded neutral Belgium, dismissing the 1839 Treaty of London as a scrap of paper and burning Louvain’s library, newspapers called the war a crusade for law. Local Pals Battalions harnessed town pride by letting friends serve together. As a result, recruiting desks overflowed within weeks.\n\nA second cause was everyday poverty and sharp social pressure. Damp tenements and long shifts made army pay, hot meals, and boots tempting amid rumours war would end by Christmas. Meanwhile, pointing Kitchener posters and the White Feather Movement shamed men in civilian clothes as cowards. Therefore, economic hope and public stigma turned a tiny army into a mass volunteer force.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "Britain had no peacetime conscription in August 1914 and only 120,000 regular soldiers, so Lord Kitchener urgently called for 500,000 volunteers. Newspapers also angered young men with stories about the German invasion of Belgium and burned books at Louvain. Meanwhile, poverty, steady army pay, and white feathers shamed reluctant men into joining Pals Battalions quickly."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "One major cause of mass enlistment in 1914 was military need mixed with moral outrage. With no peacetime conscription and just 120,000 regulars, Lord Kitchener asked for 500,000 volunteers. Reports of Germany invading neutral Belgium and burning Louvain’s library turned the war into a crusade, while Pals Battalions let workmates join together. As a result, recruitment queues grew rapidly.\n\nA second cause was economic hope and social pressure. Low factory pay made hot meals, sturdy boots, and army wages attractive, while Kitchener posters and white feathers shamed men out of uniform as cowards. Therefore, both need and peer pressure drove mass volunteering."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "One major cause of mass enlistment in autumn 1914 was military need and outrage over Belgium. With no peacetime conscription and a regular army of just 120,000 men, War Secretary Lord Kitchener warned that war would last three years and appealed for 500,000 volunteers. When Germany invaded neutral Belgium, dismissing the 1839 Treaty of London as a scrap of paper and burning Louvain’s library, newspapers called the war a crusade for law. Local Pals Battalions harnessed town pride by letting friends serve together. As a result, recruiting desks overflowed within weeks.\n\nA second cause was everyday poverty and sharp social pressure. Damp tenements and long shifts made army pay, hot meals, and boots tempting amid rumours war would end by Christmas. Meanwhile, pointing Kitchener posters and the White Feather Movement shamed men in civilian clothes as cowards. Therefore, economic hope and public stigma turned a tiny army into a mass volunteer force."
+            }
+          }
         }
       ],
       "vocab_cloze_text": "In August 1914, Britain entered the conflict with a small professional army known as the [British Expeditionary Force]. To meet the demand for millions of soldiers, War Secretary [Lord Kitchener] launched an unprecedented recruitment drive. Enthusiastic [Jingoism] swept the nation as entire towns formed [Pals Battalions] to fight side-by-side. Behind the patriotic fanfare, however, civilian groups weaponised social shame by handing out the [White Feather] to men out of uniform, while working-class recruits often volunteered out of economic [Pragmatism] to escape grinding factory poverty.",
@@ -1806,6 +1820,12 @@ export default {
             "explanation": "Taking 'the King's Shilling' referred to the symbolic enlistment pay offered to working-class volunteers."
           },
           {
+            "stage": 4,
+            "question": "What harsh Edwardian working-class conditions made army life appear attractive to many poor labourers in 1914?",
+            "answer": "Low wages, damp tenement housing, and exhausting factory shifts",
+            "explanation": "For labourers trapped in low pay and damp tenements, the army promised regular meals, pay, and outdoor comradeship."
+          },
+          {
             "stage": 5,
             "question": "What symbol was handed to men in civilian clothes by the Order of the White Feather to publicly shame them?",
             "answer": "A white feather",
@@ -1815,7 +1835,7 @@ export default {
             "stage": 1,
             "tier": "schema",
             "question": "Why did Britain’s War Secretary urgently appeal for mass volunteers in August 1914?",
-            "answer": "Britain had no conscription laws and predicted three years of industrial warfare",
+            "answer": "Britain had no peacetime conscription laws and fighting would last three years",
             "explanation": "Unlike continental powers with huge conscript reserves, Britain fielded a tiny regular army and Kitchener foresaw a gruelling multi-year conflict."
           },
           {
@@ -1824,13 +1844,6 @@ export default {
             "question": "How did army recruitment appeal to both local pride and everyday survival for working-class men?",
             "answer": "Neighbours fought beside mates while escaping poverty for steady daily army wages",
             "explanation": "Local comradeship boosted unit morale while military life offered poor labourers reliable pay, hot meals, and sturdy clothing."
-          },
-          {
-            "stage": 5,
-            "tier": "schema",
-            "question": "Why did social pressure force even reluctant young men into uniform before conscription began?",
-            "answer": "Posters urged civic duty while street mockers made civilian clothes psychologically unbearable",
-            "explanation": "Iconic posters and public shaming by campaigners turned staying out of uniform into a painful social stigma."
           }
         ]
       },
@@ -2057,7 +2070,21 @@ export default {
               "Hindenburg Line"
             ]
           },
-          "model_answer": "Historians who agree with A. J. P. Taylor point to devastating mistakes on 1 July 1916 to argue that Field Marshal Haig deserves heavy blame for the Somme. Relying on a seven-day bombardment of 1.5 million shells that failed to shred twenty-yard belts of barbed wire, British commanders sent heavily laden lines across No Man’s Land at 7:30 a.m. German crews who had waited safely thirty feet underground hauled Maxim machine guns up the shafts and inflicted 57,470 British casualties—including 19,240 killed—in a single day, turning the assault into catastrophic attrition.\n\nConversely, Gary Sheffield argues convincingly that blaming Haig alone ignores both the industrial deadlock stretching 400 miles from the North Sea to Switzerland and the Allies’ urgent need to relieve France at Verdun. No European general had solved machine-gun defences or poor communications in 1916. After the Somme’s shock, British commanders deployed Mark I tanks at Flers-Courcelette in September 1916, refined flash-spotting and sound-ranging, synchronised creeping barrages, and used spotter aircraft—combined-arms tactics that smashed Germany’s Hindenburg Line during the 1918 Hundred Days Offensive. Overall, I partly agree with Taylor: Haig bears real responsibility for overconfidence on 1 July 1916, yet Sheffield’s learning-curve view better explains how the British Army adapted to win the war in 1918."
+          "model_answer": "On the one hand, historians backing A. J. P. Taylor point to devastating failures on 1 July 1916 to blame Field Marshal Haig for the Somme. Relying on a seven-day bombardment of 1.5 million shells that failed to shred thick barbed wire, commanders sent heavily laden lines walking across No Man’s Land at dawn. German crews who waited safely thirty feet underground climbed back up with Maxim machine guns and caused 57,470 British casualties, including 19,240 killed, in a single day.\n\nOn the other hand, Gary Sheffield argues convincingly that blaming Haig alone ignores both the 400-mile trench deadlock and the urgent duty to relieve France at Verdun. No European general had solved machine guns in 1916. After the Somme, British leaders deployed Mark I tanks at Flers-Courcelette, refined flash-spotting and sound-ranging, and linked infantry, creeping barrages, and spotter aircraft to smash Germany’s Hindenburg Line during the 1918 Hundred Days Offensive.\n\nOverall, I partly agree with Taylor: Haig deserves criticism for overconfidence on 1 July 1916, yet Sheffield’s learning-curve view better explains how the British Army won in 1918.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "On the one hand, A. J. P. Taylor blames Field Marshal Haig for catastrophic losses on 1 July 1916. The seven-day shelling left German wire uncut, and Britain lost 57,470 casualties in one day.\n\nOn the other hand, Gary Sheffield argues Haig helped Britain learn new tactics using tanks, creeping barrages, and aircraft to win in 1918.\n\nOverall, I partly agree with Taylor about 1916, though Sheffield better explains final victory in 1918."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "On the one hand, A. J. P. Taylor points to tragic mistakes on 1 July 1916 to blame Field Marshal Haig. A seven-day bombardment of 1.5 million shells failed to cut German barbed wire, while German crews waited safely underground. Emerging with Maxim machine guns, they caused 57,470 British casualties in one day, including 19,240 killed.\n\nOn the other hand, Gary Sheffield argues Haig faced an impossible stalemate along a 400-mile front while needing to relieve France at Verdun. After the Somme, British forces brought Mark I tanks to Flers-Courcelette, improved sound-ranging, and linked infantry with creeping barrages and aircraft to break the Hindenburg Line in 1918.\n\nOverall, I partly agree with Taylor: Haig bears blame for overconfidence in July 1916, yet Sheffield better explains how the army adapted to win."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "On the one hand, historians backing A. J. P. Taylor point to devastating failures on 1 July 1916 to blame Field Marshal Haig for the Somme. Relying on a seven-day bombardment of 1.5 million shells that failed to shred thick barbed wire, commanders sent heavily laden lines walking across No Man’s Land at dawn. German crews who waited safely thirty feet underground climbed back up with Maxim machine guns and caused 57,470 British casualties, including 19,240 killed, in a single day.\n\nOn the other hand, Gary Sheffield argues convincingly that blaming Haig alone ignores both the 400-mile trench deadlock and the urgent duty to relieve France at Verdun. No European general had solved machine guns in 1916. After the Somme, British leaders deployed Mark I tanks at Flers-Courcelette, refined flash-spotting and sound-ranging, and linked infantry, creeping barrages, and spotter aircraft to smash Germany’s Hindenburg Line during the 1918 Hundred Days Offensive.\n\nOverall, I partly agree with Taylor: Haig deserves criticism for overconfidence on 1 July 1916, yet Sheffield’s learning-curve view better explains how the British Army won in 1918."
+            }
+          }
         }
       ],
       "vocab_cloze_text": "Following the Battle of the Marne in 1914, both armies dug defensive trenches, creating an unbroken 400-mile [Stalemate]. Attacking troops faced deadly machine guns and massed [Artillery] across the shell-torn ground of [No Man's Land]. In flooded winter trenches, men suffered painful [Trench Foot] from standing in icy mud and severe mental trauma known as [Shell Shock]. Believing in a war of [Attrition], British Commander-in-Chief [Field Marshal Douglas Haig] sought to wear the enemy down, later pairing infantry with the [Creeping Barrage] to advance behind moving walls of shells.",
@@ -3468,18 +3495,17 @@ export default {
             "explanation": "British Mark I tanks entered combat for the first time at Flers-Courcelette in September 1916 to crush barbed wire."
           },
           {
+            "stage": 4,
+            "question": "Why did the seven-day British artillery bombardment fail to prevent heavy casualties on 1 July 1916?",
+            "answer": "Shrapnel failed to cut wire and defenders sheltered safely underground",
+            "explanation": "Shrapnel shells left German barbed wire uncut while machine-gunners waited safely inside deep reinforced underground shelters."
+          },
+          {
             "stage": 1,
             "tier": "schema",
             "question": "Why did the Western Front freeze into an unbroken fortified ditch line by late 1914?",
             "answer": "Rapid gunfire made open movement suicidal after outflanking armies reached the Channel coast",
             "explanation": "Once armies ran out of room to outflank at the coast, deadly machine guns and shelling forced infantry underground into continuous defensive lines."
-          },
-          {
-            "stage": 3,
-            "tier": "schema",
-            "question": "Why did prolonged life inside flooded chalk trenches damage soldiers both physically and mentally?",
-            "answer": "Freezing mud caused rotting toes while weeks of relentless shelling shattered nerves",
-            "explanation": "Standing in icy water triggered trench foot and amputations, while relentless heavy bombardments left thousands suffering severe psychological trauma."
           },
           {
             "stage": 4,
@@ -4362,7 +4388,21 @@ export default {
               "Imperial Censorship"
             ]
           },
-          "model_answer": "Across five continents, Britain’s four million imperial and Dominion personnel shared immense physical danger and kept the Allied war effort from collapsing. In autumn 1914, Indian Expeditionary Force troops shivered in thin cotton khaki to hold First Ypres—where Sepoy Khudadad Khan became the first South Asian winner of the Victoria Cross—just as ANZAC troops endured deadly cliffs at Gallipoli in April 1915. Yet roles differed sharply along racial lines: while white Dominion regiments received full combat assignments, War Office bans relegated 15,600 Caribbean volunteers in the British West Indies Regiment to hauling live shells on the Somme. Similarly, roughly 140,000 Chinese Labour Corps workers unloaded heavy 9.2-inch munitions at Boulogne and over one million African porters carried supplies across East Africa under lethal disease and fire.\n\nEven starker differences appeared in daily freedom and post-war memory. ANZAC sacrifice forged lasting national pride and white British soldiers received individual named headstones across France and Belgium. By contrast, British authorities confined Chinese labourers to guarded curfew camps with strict segregation, while over 100,000 dead East African porters and many South Asian labourers in Mesopotamia lay in unmarked graves. When London barred non-white veterans from the 1919 Victory Parade and denied equal pensions, imperial hierarchy erased the very global allies who had saved the war effort."
+          "model_answer": "Across five continents, Britain’s four million imperial and Dominion personnel shared deadly risks, from Indian soldiers holding First Ypres and ANZAC troops at Gallipoli to 140,000 Chinese Labour Corps workers and over one million African porters in East Africa. Yet treatment differed sharply along racial lines. While white Dominion regiments saw full combat and received named headstones, War Office bans relegated 15,600 Caribbean volunteers to hauling shells, guarded curfews confined Chinese workers, and over 100,000 African dead lay unmarked before London barred non-white veterans from the 1919 Victory Parade.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "Indian, ANZAC, Caribbean, Chinese, and African personnel all risked danger across global fronts. Yet white Dominion troops fought in combat with named graves, while many non-white workers faced segregation, unmarked graves, and unequal remembrance after 1919."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "Four million imperial and Dominion personnel shared immense wartime danger, from Indian soldiers holding First Ypres to ANZAC troops at Gallipoli and African porters in East Africa. Yet treatment differed sharply by race: War Office bans kept 15,600 Caribbean volunteers out of combat, Chinese labourers lived inside guarded curfew camps, and over 100,000 dead African porters received unmarked graves while London excluded non-white veterans from the 1919 Victory Parade."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "Across five continents, Britain’s four million imperial and Dominion personnel shared deadly risks, from Indian soldiers holding First Ypres and ANZAC troops at Gallipoli to 140,000 Chinese Labour Corps workers and over one million African porters in East Africa. Yet treatment differed sharply along racial lines. While white Dominion regiments saw full combat and received named headstones, War Office bans relegated 15,600 Caribbean volunteers to hauling shells, guarded curfews confined Chinese workers, and over 100,000 African dead lay unmarked before London barred non-white veterans from the 1919 Victory Parade."
+            }
+          }
         }
       ],
       "prologue": "While fighting raged in Europe, distant lands under British rule soon joined the struggle too. Crossing oceans to serve far from home, these overseas men would test what loyalty to an empire meant.",
@@ -5815,7 +5855,21 @@ export default {
               "Compulsory Rationing"
             ]
           },
-          "model_answer": "Between 1914 and 1918, total war transformed the power of the British state over ordinary citizens beyond recognition. Passed on 8 August 1914, the Defence of the Realm Act (DORA) gave ministers authority to censor news, cut pub hours, requisition factories, and try critics by court-martial. When the May 1915 Shell Crisis exposed frontline guns limited to four shells daily, David Lloyd George’s new Ministry of Munitions nationalised workshops and directed industrial output. In January 1916, Parliament broke centuries of tradition by passing compulsory conscription for unmarried men aged eighteen to forty-one, while German U-boats leaving just six weeks of wheat flour forced compulsory ration books for sugar, meat, butter, and jam in early 1918.\n\nWomen’s daily working lives transformed just as starkly, though old dangers and class limits endured. Nearly one million women entered heavy shell factories, producing 80% of all British shells—yet Canary Girls like Lilian Miles faced toxic TNT jaundice, green hair, crumbling teeth, and deadly blasts such as Silvertown (1917), which killed seventy-three people. Meanwhile, roughly 16,000 conscientious objectors who refused to kill still suffered harsh hostility, prison, and hard labour before local tribunals. Overall, total war dramatically reshaped British government, food, and women’s labour—even while danger, censorship, and sharp social pressure persisted throughout."
+          "model_answer": "On the one hand, total war transformed British state power over ordinary citizens between 1914 and 1918. Passed on 8 August 1914, the Defence of the Realm Act, known as DORA, let ministers censor news, cut pub hours, requisition factories, and use court-martials. After the May 1915 Shell Crisis left frontline guns short of shells, David Lloyd George’s Ministry of Munitions directed production. Then in January 1916 Parliament passed compulsory conscription for unmarried men, and German U-boat sinkings leaving just six weeks of flour forced ration books for sugar, meat, butter, and jam in early 1918.\n\nOn the other hand, women’s working lives changed dramatically while harsh dangers and old pressures endured. Nearly one million women entered shell factories, producing 80 percent of Britain’s shells, yet Canary Girls suffered toxic TNT poisoning and deadly blasts like Silvertown in 1917. Meanwhile, roughly 16,000 conscientious objectors endured hostility, prison, and hard labour.\n\nOverall, total war reshaped government control, food supply, and women’s work deeply, even though censorship, danger, and rigid social pressure persisted throughout.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "On the one hand, the state gained huge power between 1914 and 1918. DORA censored news and took over factories, conscription began in 1916, and ration books started in 1918.\n\nOn the other hand, nearly one million women worked in dangerous shell factories, though they still faced TNT poisoning and deadly blasts.\n\nOverall, total war deeply reshaped government power and women’s work, even while hardship and old dangers stayed."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "On the one hand, total war vastly expanded British state power from 1914 to 1918. DORA let ministers censor newspapers, shorten pub hours, and take over workshops. After the 1915 Shell Crisis, Lloyd George directed munitions output, Parliament passed conscription in January 1916, and U-boat threats forced ration books for sugar, meat, butter, and jam by early 1918.\n\nOn the other hand, daily life changed starkly for women while dangers and prejudice persisted. Almost one million women made 80 percent of British shells, yet Canary Girls suffered TNT poisoning and fatal blasts like Silvertown in 1917. Meanwhile, 16,000 conscientious objectors faced harsh hostility and hard labour.\n\nOverall, the First World War transformed British government and women’s labour greatly, though real risks and strict social pressures remained throughout."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "On the one hand, total war transformed British state power over ordinary citizens between 1914 and 1918. Passed on 8 August 1914, the Defence of the Realm Act, known as DORA, let ministers censor news, cut pub hours, requisition factories, and use court-martials. After the May 1915 Shell Crisis left frontline guns short of shells, David Lloyd George’s Ministry of Munitions directed production. Then in January 1916 Parliament passed compulsory conscription for unmarried men, and German U-boat sinkings leaving just six weeks of flour forced ration books for sugar, meat, butter, and jam in early 1918.\n\nOn the other hand, women’s working lives changed dramatically while harsh dangers and old pressures endured. Nearly one million women entered shell factories, producing 80 percent of Britain’s shells, yet Canary Girls suffered toxic TNT poisoning and deadly blasts like Silvertown in 1917. Meanwhile, roughly 16,000 conscientious objectors endured hostility, prison, and hard labour.\n\nOverall, total war reshaped government control, food supply, and women’s work deeply, even though censorship, danger, and rigid social pressure persisted throughout."
+            }
+          }
         }
       ],
       "prologue": "Back in Britain, quiet towns and villages far from the fighting soon felt the strain. Keeping armies supplied abroad meant testing how far leaders could control daily life at home.",
@@ -6515,7 +6569,7 @@ export default {
           {
             "stage": 1,
             "question": "Why did the British government enforce strict press censorship under DORA from August 1914?",
-            "answer": "To protect national morale and prevent espionage",
+            "answer": "To hide bad war news, guard morale, and stop spying",
             "explanation": "Under DORA, press censorship blacked out military setbacks and casualty details to sustain morale and guard military secrets."
           },
           {
@@ -6529,14 +6583,14 @@ export default {
             "stage": 3,
             "tier": "schema",
             "question": "Why did Parliament break with centuries of British tradition by passing conscription in January 1916?",
-            "answer": "Heavy Western Front slaughter had drained Britain’s pool of willing civilian volunteers",
+            "answer": "Heavy trench losses had drained Britain’s supply of eager volunteers",
             "explanation": "Sustaining mass casualties across 1915 left voluntary enlistment unable to fill the ranks, overriding deep objections to state compulsion."
           },
           {
             "stage": 4,
             "tier": "schema",
             "question": "Why did women filling artillery shells become vital to Britain’s war effort despite deadly workplace risks?",
-            "answer": "With millions of men overseas, nearly one million women kept heavy artillery supplied",
+            "answer": "With millions of men away in uniform, nearly one million women kept the guns firing",
             "explanation": "Despite chemical poisoning and lethal explosions, women munitions workers produced the vast majority of Britain's shells while men served at the front, helping pave the way for the February 1918 Representation of the People Act that enfranchised 8.4 million women aged thirty and over."
           }
         ]
@@ -7272,7 +7326,21 @@ export default {
               "Self-Determination"
             ]
           },
-          "model_answer": "Read together, the Treaty of Versailles and Evelyn Blücher’s November 1918 diary reveal why ordinary Germans viewed the 1919 settlement as an intolerable Diktat. Blücher’s Berlin entry captures immediate civilian dread over the continuing Allied blockade bringing \"a gradual death from exhaustion.\" Six months later, Article 231 pinned sole war guilt on Germany—justifying £6.6bn in reparations alongside losing 13% of European territory, all overseas colonies, and capping its army at 100,000 volunteers inside a demilitarised Rhineland. Outraged nationalists branded young Weimar politicians traitors for signing, poisoning German democracy from summer 1919.\n\nMeanwhile, Will Dyson’s May 1919 Daily Herald cartoon exposes allied blindness directly: as Clemenceau (\"The Tiger\"), Lloyd George, and Wilson stride past a crumpled \"PEACE TREATY\", the weeping child behind the pillar is labelled \"1940 Class\"—warning that angry children would fight a fresh war twenty years later. Strikingly, economist John Maynard Keynes feared a \"Carthaginian peace\" would wreck European trade, while French Marshal Foch called the treaty \"an armistice for twenty years\" for being too lenient. Add Ho Chi Minh’s ignored 1919 petition for self-determination and US Senate rejection of the League of Nations, and contemporary evidence proves the 1919 peace satisfied almost no one."
+          "model_answer": "Read together, Versailles Article 231 and Evelyn Blücher’s November 1918 diary explain why ordinary Germans branded the settlement a Diktat. Blücher recorded dread of the continuing blockade, while Article 231 forced sole war guilt alongside £6.6 billion in reparations, 13 percent land loss, lost colonies, and a 100,000-man army inside a demilitarised Rhineland. Will Dyson’s May 1919 Daily Herald cartoon captured Allied blindness sharply: Clemenceau, Lloyd George, and Wilson stride past a weeping child labelled 1940 Class. Add Keynes warning trade would collapse, Foch calling it a twenty-year armistice, Ho Chi Minh’s ignored petition, and US Senate rejection, and the clues prove almost no one trusted the 1919 peace.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "Versailles Article 231 blamed Germany for the war and imposed £6.6 billion in repayments, angering ordinary Germans. Will Dyson’s 1919 cartoon showed a crying child labelled 1940 Class, warning another war would follow within twenty years."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "Together, Versailles Article 231 and Evelyn Blücher’s November 1918 diary reveal why Germans condemned the peace as an unfair Diktat. War guilt, £6.6 billion in reparations, and cutting the army to 100,000 fuelled bitterness across Weimar Germany. Meanwhile, Will Dyson’s May 1919 cartoon warned of future war through a weeping child labelled 1940 Class, echoing Keynes’s fear of ruin and Foch’s warning of a twenty-year truce."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "Read together, Versailles Article 231 and Evelyn Blücher’s November 1918 diary explain why ordinary Germans branded the settlement a Diktat. Blücher recorded dread of the continuing blockade, while Article 231 forced sole war guilt alongside £6.6 billion in reparations, 13 percent land loss, lost colonies, and a 100,000-man army inside a demilitarised Rhineland. Will Dyson’s May 1919 Daily Herald cartoon captured Allied blindness sharply: Clemenceau, Lloyd George, and Wilson stride past a weeping child labelled 1940 Class. Add Keynes warning trade would collapse, Foch calling it a twenty-year armistice, Ho Chi Minh’s ignored petition, and US Senate rejection, and the clues prove almost no one trusted the 1919 peace."
+            }
+          }
         }
       ],
       "prologue": "When the guns fell silent in late 1918, a weary Europe stood among the ruins of war. Now the winning nations had to decide who should pay the price and whether peace could truly hold.",
