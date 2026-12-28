@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-28T17:30:23.681Z",
+  "updatedAt": "2026-12-28T17:41:58.799Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -2846,11 +2846,11 @@
       "uploadedAt": "2026-11-30T09:23:31.767Z"
     },
     "audio/lessons/american_west/lesson_6_b3.mp3": {
-      "sha256": "ecb82d6d8598e0df127d05969a9c2323c18157a851e50a141d3edfd0265f241f",
-      "md5": "6c0327253091598c0ce267eed95511bd",
-      "bytes": 229388,
-      "mtimeMs": 1795994152549,
-      "uploadedAt": "2026-11-30T09:23:31.772Z"
+      "sha256": "7246077f435702990f1fe743fd2eb53ef798caccc595fb17e420d651b3c77d9f",
+      "md5": "2bca775508c58f5c11559c2f80507bcb",
+      "bytes": 223149,
+      "mtimeMs": 1798479515743,
+      "uploadedAt": "2026-12-28T17:41:58.798Z"
     },
     "audio/lessons/american_west/lesson_5_b5.mp3": {
       "sha256": "b470d03bdfa9f1f2c292ad3a5ecab579c786ad7ca33b0ce2a9a4109734be3a35",
@@ -2930,11 +2930,11 @@
       "uploadedAt": "2026-11-30T09:23:31.839Z"
     },
     "audio/lessons/american_west/timings.json": {
-      "sha256": "7df22461602ec0761d6434314e8d99e2f4d11aa06fa7d0ad31a91a126ecddf23",
-      "md5": "daa594cbe4bf63125bbeb51204c2dc50",
-      "bytes": 23945,
-      "mtimeMs": 1798037373167,
-      "uploadedAt": "2026-12-23T14:52:42.435Z"
+      "sha256": "4c898aee56530c3c1072f2399eb25711a3b91348b1decb260202ae957202d2e2",
+      "md5": "af498850e612f380f70ace7dd2a9b899",
+      "bytes": 23944,
+      "mtimeMs": 1798479516597,
+      "uploadedAt": "2026-12-28T17:41:58.745Z"
     },
     "audio/lessons/american_west/lesson_8_b4.mp3": {
       "sha256": "4d11ca159b65490e8f7b43ba4110664da047681ce41a09f01259a11bd5444cbb",
@@ -246866,11 +246866,11 @@
       "uploadedAt": "2026-12-19T13:02:13.961Z"
     },
     "audio/lessons/cie_russia/lesson_7_b3.mp3": {
-      "sha256": "f7c65b075c3da6e41260b8d6258fb0e601ef49b3512a81b2c60cbc5a55461b11",
-      "md5": "5b4c81e4a3c3f8503b467c07fc68c7df",
-      "bytes": 186668,
-      "mtimeMs": 1797684945105,
-      "uploadedAt": "2026-12-19T13:02:13.983Z"
+      "sha256": "8a5c9090962f1f51fa2fb09ab44e84d1c88f9e4b36bf2a895d6769eab75e8a3a",
+      "md5": "c7c968780d9ea1f38e21db4bf84d4f01",
+      "bytes": 181005,
+      "mtimeMs": 1798479523317,
+      "uploadedAt": "2026-12-28T17:41:58.780Z"
     },
     "audio/lessons/cie_russia/lesson_7_b5.mp3": {
       "sha256": "ab0ccb7698bcbcd87861433f7cb492627d26e3b1887ce18a721ca52c653b024c",
@@ -246929,11 +246929,11 @@
       "uploadedAt": "2026-12-19T13:02:14.097Z"
     },
     "audio/lessons/cie_russia/timings.json": {
-      "sha256": "8217a399fd389c5baf5ff0922b494b120af29cc8b076919624005b9cbc278483",
-      "md5": "227bc335444dbf2e315b6c5b2809f9d5",
-      "bytes": 22538,
-      "mtimeMs": 1797771351874,
-      "uploadedAt": "2026-12-23T17:01:39.022Z"
+      "sha256": "90d945e2bd5f296328e44739d83e25af1941166927cfed4d6b631b2f912dd49e",
+      "md5": "a55cd83a4b32fbe9976196608af0525e",
+      "bytes": 20773,
+      "mtimeMs": 1798479523447,
+      "uploadedAt": "2026-12-28T17:41:58.799Z"
     },
     "audio/lessons/cie_russia/lesson_9_b3.mp3": {
       "sha256": "3f4525f97ad824bec97f5f4baaae19ff8c5d62cd46bdcdb47f6d6616ae006cc0",

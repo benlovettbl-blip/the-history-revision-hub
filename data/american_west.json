@@ -7931,10 +7931,10 @@
           "act_title": "Stage 3: John Iliff & Open-Range Ranching on the Great Plains — How did John Iliff pioneer open-range ranching in Colorado?",
           "paragraphs": [
             "<span class=\"para-ref\">[3.1]</span> Moving cattle from seasonal trail drives toward **changes in ranching**, entrepreneur **John Iliff** proved herds could be bred and fattened year-round directly on the northern **open range**. Buying exhausted trail cattle cheaply in Colorado from 1861, Iliff grazed 26,000 steers across unfenced public grassland along the South Platte River without needing long drives from Texas.",
-            "<span class=\"para-ref\">[3.2]</span> Iliff won lucrative contracts supplying **Denver** mining camps, Union Pacific railroad construction crews, and Lakota reservation agencies. Meanwhile, crossbreeding tough Longhorns with meatier **Hereford** bulls. Backed by eastern and Scottish **cattle barons** and new refrigerated railroad cars in the 1870s, vast open-range ranches spread across Wyoming, Montana, and Colorado as buffalo herds shrank."
+            "<span class=\"para-ref\">[3.2]</span> Iliff won lucrative contracts supplying **Denver** mining camps, Union Pacific railroad construction crews, and Lakota reservation agencies. Meanwhile, ranchers crossbred tough Longhorns with meatier **Hereford** bulls. Backed by eastern and Scottish **cattle barons** and new refrigerated railroad cars in the 1870s, vast open-range ranches spread across Wyoming, Montana, and Colorado as buffalo herds shrank."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Moving cattle from seasonal trail drives toward **changes in ranching**, entrepreneur **John Iliff** proved herds could be bred and fattened year-round directly on the northern **open range**. Buying exhausted trail cattle cheaply in Colorado from 1861, Iliff grazed 26,000 steers across unfenced public grassland along the South Platte River without needing long drives from Texas.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Iliff won lucrative contracts supplying **Denver** mining camps, Union Pacific railroad construction crews, and Lakota reservation agencies. Meanwhile, crossbreeding tough Longhorns with meatier **Hereford** bulls. Backed by eastern and Scottish **cattle barons** and new refrigerated railroad cars in the 1870s, vast open-range ranches spread across Wyoming, Montana, and Colorado as buffalo herds shrank.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Moving cattle from seasonal trail drives toward **changes in ranching**, entrepreneur **John Iliff** proved herds could be bred and fattened year-round directly on the northern **open range**. Buying exhausted trail cattle cheaply in Colorado from 1861, Iliff grazed 26,000 steers across unfenced public grassland along the South Platte River without needing long drives from Texas.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Iliff won lucrative contracts supplying **Denver** mining camps, Union Pacific railroad construction crews, and Lakota reservation agencies. Meanwhile, crossbreeding tough Longhorns with meatier **Hereford** bulls. Backed by eastern and Scottish **cattle barons** and new refrigerated railroad cars in the 1870s, vast open-range ranches spread across Wyoming, Montana, and Colorado as buffalo herds shrank.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Moving cattle from seasonal trail drives toward **changes in ranching**, entrepreneur **John Iliff** proved herds could be bred and fattened year-round directly on the northern **open range**. Buying exhausted trail cattle cheaply in Colorado from 1861, Iliff grazed 26,000 steers across unfenced public grassland along the South Platte River without needing long drives from Texas.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Iliff won lucrative contracts supplying **Denver** mining camps, Union Pacific railroad construction crews, and Lakota reservation agencies. Meanwhile, ranchers crossbred tough Longhorns with meatier **Hereford** bulls. Backed by eastern and Scottish **cattle barons** and new refrigerated railroad cars in the 1870s, vast open-range ranches spread across Wyoming, Montana, and Colorado as buffalo herds shrank.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Moving cattle from seasonal trail drives toward **changes in ranching**, entrepreneur **John Iliff** proved herds could be bred and fattened year-round directly on the northern **open range**. Buying exhausted trail cattle cheaply in Colorado from 1861, Iliff grazed 26,000 steers across unfenced public grassland along the South Platte River without needing long drives from Texas.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Iliff won lucrative contracts supplying **Denver** mining camps, Union Pacific railroad construction crews, and Lakota reservation agencies. Meanwhile, ranchers crossbred tough Longhorns with meatier **Hereford** bulls. Backed by eastern and Scottish **cattle barons** and new refrigerated railroad cars in the 1870s, vast open-range ranches spread across Wyoming, Montana, and Colorado as buffalo herds shrank.</p>",
           "concept_widget": {
             "cards": [
               {
@@ -7958,7 +7958,7 @@
             "eyebrow": "Cattle Boom Pioneers",
             "title": "Three Architects of the Beef Bonanza (1861–1870s)",
             "placement": "stage",
-            "prose_hash": "4b1c422f8e68"
+            "prose_hash": "d36918c3e1e0"
           },
           "pair_bridge": "Iliff water-monopoly tribute vs Montana ranch branding irons"
         },
@@ -8118,7 +8118,7 @@
             }
           ],
           "model_sentence": "<strong>John Iliff</strong> grazed herds year-round on Colorado’s <strong>open range</strong>, crossbred Longhorns with <strong>Hereford</strong> stock, and supplied miners, rail crews, and reservations aided by <strong>refrigerated railroad cars</strong>.",
-          "prose_hash": "c09f922af2"
+          "prose_hash": "e6329417ba"
         },
         {
           "step": 4,
@@ -8216,7 +8216,7 @@
             "connective": "That shift from trail driving to ranching transformed everyday life for working cowboys...",
             "exam_link": "Q3 Importance: Iliff created the northern Plains open-range ranching model.",
             "question": "How did John Iliff pioneer open-range ranching in Colorado?",
-            "prose_hash": "c09f922af2"
+            "prose_hash": "e6329417ba"
           },
           {
             "step": 4,

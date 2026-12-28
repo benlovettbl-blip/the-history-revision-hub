@@ -8563,7 +8563,7 @@ window.unitData = {
           "heading": "1924–1927: Socialism in One Country vs Permanent Revolution",
           "question": "Why did Stalin’s “Socialism in One Country” defeat Trotsky’s “Permanent?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Trotsky championed <strong>Permanent Revolution</strong>, arguing the USSR could only survive if Communism spread quickly across wealthy industrial Europe. Exhausted after years of world war, civil war, and famine, many Russians feared Trotsky’s ideas meant endless foreign fighting and fresh hardship.</p>\n<p><span class=\"para-ref\">[3.2]</span> Stalin offered a rival slogan—Socialism in One Country <strong>versus</strong> Permanent Revolution. He told Soviet citizens they were strong enough to build a modern, self-sufficient socialist nation inside their own borders without waiting for foreigners. Patriotic pride made Stalin’s message far more popular inside the party.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Trotsky championed <strong>Permanent Revolution</strong>, arguing the USSR could only survive if Communism spread quickly across wealthy industrial Europe. Exhausted after years of world war, civil war, and famine, many Russians feared Trotsky’s ideas meant endless foreign fighting and fresh hardship.</p>\n<p><span class=\"para-ref\">[3.2]</span> Stalin countered with a rival slogan, <strong>Socialism in One Country</strong>, directly opposing Permanent Revolution. He told Soviet citizens they were strong enough to build a modern, self-sufficient socialist nation inside their own borders without waiting for foreigners. Patriotic pride made Stalin’s message far more popular inside the party.</p>",
           "image": "/images/russia_soviet_union/l09_b3_trotsky_opposition_1927.jpg",
           "image_alt": "Leon Trotsky alongside Mikhail Kalinin greeting Red Army troops during the early Soviet era",
           "caption": "Leon Trotsky (right) with Mikhail Kalinin—despite Trotsky’s Civil War fame, party members feared his Permanent Revolution theory (Public Domain).",
@@ -8572,8 +8572,8 @@ window.unitData = {
           "trigger": "Exhausted Soviets backed Socialism in One Country versus Trotsky’s risky Permanent Revolution.",
           "desc": "Exhausted Soviets backed Socialism in One Country versus Trotsky’s risky Permanent Revolution.",
           "connective": "Armed with votes and slogans, Stalin calmly destroyed his rivals one group at a time.",
-          "prose_hash": "ada377ea35",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Trotsky championed <strong>Permanent Revolution</strong>, arguing the USSR could only survive if Communism spread quickly across wealthy industrial Europe. Exhausted after years of world war, civil war, and famine, many Russians feared Trotsky’s ideas meant endless foreign fighting and fresh hardship.</p>\n<p><span class=\"para-ref\">[3.2]</span> Stalin offered a rival slogan—Socialism in One Country <strong>versus</strong> Permanent Revolution. He told Soviet citizens they were strong enough to build a modern, self-sufficient socialist nation inside their own borders without waiting for foreigners. Patriotic pride made Stalin’s message far more popular inside the party.</p>",
+          "prose_hash": "7f2b1bea2b",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Trotsky championed <strong>Permanent Revolution</strong>, arguing the USSR could only survive if Communism spread quickly across wealthy industrial Europe. Exhausted after years of world war, civil war, and famine, many Russians feared Trotsky’s ideas meant endless foreign fighting and fresh hardship.</p>\n<p><span class=\"para-ref\">[3.2]</span> Stalin countered with a rival slogan, <strong>Socialism in One Country</strong>, directly opposing Permanent Revolution. He told Soviet citizens they were strong enough to build a modern, self-sufficient socialist nation inside their own borders without waiting for foreigners. Patriotic pride made Stalin’s message far more popular inside the party.</p>",
           "theme_heading": "Socialism in One Country vs Permanent Revolution",
           "act_title": "Socialism in One Country vs Permanent Revolution"
         },
@@ -8683,7 +8683,7 @@ window.unitData = {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did Stalin’s “Socialism in One Country” defeat Trotsky’s “Permanent?",
-          "prose_hash": "23ee8554c0"
+          "prose_hash": "7f2b1bea2b"
         },
         {
           "stage_num": 4,
@@ -8746,7 +8746,7 @@ window.unitData = {
             "desc": "Trotsky championed Permanent Revolution, arguing the USSR could only survive if Communism spread quickly across wealthy industrial Europe.",
             "connective": "Armed with votes and slogans, Stalin calmly destroyed his rivals one group at a time.",
             "step": 3,
-            "prose_hash": "23ee8554c0"
+            "prose_hash": "7f2b1bea2b"
           },
           {
             "stage": 4,
@@ -9707,7 +9707,7 @@ window.unitData = {
             "html": "Ambitious rivals mocked Stalin as a dull bureaucrat, overlooking his appointment in 1922 as General Secretary of the Communist Party.",
             "spoken": "Ambitious rivals mocked Stalin as a dull bureaucrat, overlooking his appointment in 1922 as General Secretary of the Communist Party. That role gave him control over hiring, promoting, transferring, and expelling party officials across every city and republic of the Soviet Union. Through the “Lenin Enrolment”, Stalin flooded the party with thousands of young, poorly educated workers grateful to him for their jobs and rations. Whenever Politburo rivals argued at party congresses, delegates loyal to Stalin cheered his speeches and voted down Trotsky every time.",
             "spokenText": "Ambitious rivals mocked Stalin as a dull bureaucrat, overlooking his appointment in 1922 as General Secretary of the Communist Party. That role gave him control over hiring, promoting, transferring, and expelling party officials across every city and republic of the Soviet Union. Through the “Lenin Enrolment”, Stalin flooded the party with thousands of young, poorly educated workers grateful to him for their jobs and rations. Whenever Politburo rivals argued at party congresses, delegates loyal to Stalin cheered his speeches and voted down Trotsky every time.",
-            "paired_prose_hash": "581f7538a1",
+            "paired_prose_hash": "7f2b1bea2b",
             "question": "Why did the job of General Secretary hand Stalin decisive control over party?",
             "img": "/images/russia_soviet_union/ki_stalin.jpg",
             "image": "/images/russia_soviet_union/ki_stalin.jpg",
