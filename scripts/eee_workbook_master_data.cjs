@@ -20,7 +20,7 @@ const EEE_BOOKLETS = {
   KT1: {
     id: 'KT1',
     keyTopicNum: 1,
-    totalPages: 16,
+    totalPages: 12,
     dateRange: '1558–1569',
     title: 'Key Topic 1: Queen, Government and Religion, 1558–69',
     subtitle: 'Accession Crisis, The 1559 Religious Settlement, Puritan & Catholic Challenges, and Mary, Queen of Scots',
@@ -51,7 +51,7 @@ const EEE_BOOKLETS = {
         appLessonId: 'lesson_1_1',
         slug: 'kt1.1-accession-1558',
         aliases: ['kt1.1-accession-1558', 'kt1.1', 'lesson_1_1'],
-        pages: 'pp. 2–3',
+        pages: 'pp. 4–5',
         textbookSpread: 'Textbook pp. 4–5',
         title: 'The Situation on Elizabeth’s Accession, 1558',
         enquiryQuestion:
@@ -115,7 +115,7 @@ const EEE_BOOKLETS = {
         appLessonId: 'lesson_1_2',
         slug: 'kt1.2-religious-settlement',
         aliases: ['kt1.2-religious-settlement', 'kt1.2', 'lesson_1_2'],
-        pages: 'pp. 4–5',
+        pages: 'pp. 6–7',
         textbookSpread: 'Textbook pp. 6–7',
         title: 'The ‘Settlement’ of Religion, 1559',
         enquiryQuestion:
@@ -179,7 +179,7 @@ const EEE_BOOKLETS = {
         appLessonId: 'lesson_1_3',
         slug: 'kt1.3-puritan-catholic-challenges',
         aliases: ['kt1.3-puritan-catholic-challenges', 'kt1.3', 'lesson_1_3'],
-        pages: 'pp. 6–7',
+        pages: 'pp. 8–9',
         textbookSpread: 'Textbook pp. 8–9',
         title: 'Challenge to the Religious Settlement, 1559–69',
         enquiryQuestion:
@@ -495,7 +495,7 @@ const EEE_BOOKLETS = {
   KT2: {
     id: 'KT2',
     keyTopicNum: 2,
-    totalPages: 16,
+    totalPages: 12,
     dateRange: '1569–1588',
     title: 'Key Topic 2: Challenges to Elizabeth at Home and Abroad, 1569–88',
     subtitle: 'Catholic Plots & Mary’s Execution, Anglo-Spanish Rivalry, Outbreak of War, and Defeat of the Armada',
@@ -526,7 +526,7 @@ const EEE_BOOKLETS = {
         appLessonId: 'lesson_2_1',
         slug: 'kt2.1-plots-and-revolts',
         aliases: ['kt2.1-plots-and-revolts', 'kt2.1', 'lesson_2_1'],
-        pages: 'pp. 2–3',
+        pages: 'pp. 4–5',
         textbookSpread: 'Textbook pp. 4–5',
         title: 'Plots and Revolts at Home, 1569–87',
         enquiryQuestion:
@@ -590,7 +590,7 @@ const EEE_BOOKLETS = {
         appLessonId: 'lesson_2_2',
         slug: 'kt2.2-relations-with-spain',
         aliases: ['kt2.2-relations-with-spain', 'kt2.2', 'lesson_2_2'],
-        pages: 'pp. 4–5',
+        pages: 'pp. 6–7',
         textbookSpread: 'Textbook pp. 6–7',
         title: 'Relations with Spain, 1569–85',
         enquiryQuestion:
@@ -654,7 +654,7 @@ const EEE_BOOKLETS = {
         appLessonId: 'lesson_2_3',
         slug: 'kt2.3-outbreak-of-war',
         aliases: ['kt2.3-outbreak-of-war', 'kt2.3', 'lesson_2_3'],
-        pages: 'pp. 6–7',
+        pages: 'pp. 8–9',
         textbookSpread: 'Textbook pp. 8–9',
         title: 'Outbreak of War with Spain, 1585–88',
         enquiryQuestion:
@@ -970,7 +970,7 @@ const EEE_BOOKLETS = {
   KT3: {
     id: 'KT3',
     keyTopicNum: 3,
-    totalPages: 16,
+    totalPages: 12,
     dateRange: '1558–1588',
     title: 'Key Topic 3: Elizabethan Society in the Age of Exploration, 1558–88',
     subtitle: 'Education & Leisure, Poverty & Vagabondage, Oceanic Exploration, and the Colonisation of Virginia',
@@ -1001,7 +1001,7 @@ const EEE_BOOKLETS = {
         appLessonId: 'lesson_3_1',
         slug: 'kt3.1-education-and-leisure',
         aliases: ['kt3.1-education-and-leisure', 'kt3.1', 'lesson_3_1'],
-        pages: 'pp. 2–3',
+        pages: 'pp. 4–5',
         textbookSpread: 'Textbook pp. 4–5',
         title: 'Education and Leisure, 1558–88',
         enquiryQuestion:
@@ -1065,7 +1065,7 @@ const EEE_BOOKLETS = {
         appLessonId: 'lesson_3_2',
         slug: 'kt3.2-poverty-and-vagabondage',
         aliases: ['kt3.2-poverty-and-vagabondage', 'kt3.2', 'lesson_3_2'],
-        pages: 'pp. 4–5',
+        pages: 'pp. 6–7',
         textbookSpread: 'Textbook pp. 6–7',
         title: 'The ‘Problem’ of the Poor, 1558–88',
         enquiryQuestion:
@@ -1129,7 +1129,7 @@ const EEE_BOOKLETS = {
         appLessonId: 'lesson_3_3',
         slug: 'kt3.3-exploration-and-drake',
         aliases: ['kt3.3-exploration-and-drake', 'kt3.3', 'lesson_3_3'],
-        pages: 'pp. 6–7',
+        pages: 'pp. 8–9',
         textbookSpread: 'Textbook pp. 8–9',
         title: 'Exploration and Voyages of Discovery, 1558–88',
         enquiryQuestion:

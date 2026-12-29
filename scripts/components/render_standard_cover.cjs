@@ -252,29 +252,29 @@ function renderStandardFrontCover({
       <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; flex-shrink: 0;">
         <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #0284c7; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-            <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">Q4(a) &bull; Features</strong>
+            <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">Q1(a)/(b) &bull; Features</strong>
             <span style="font-size: 7.5pt; font-weight: 900; background: #e0f2fe; color: #0369a1; padding: 0.5px 4px; border-radius: 2px;">4m (2&times;2m)</span>
           </div>
           <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.15;">
-            Two 2-mark features (Feature 1 &amp; Feature 2): identify a feature (1m) + specific detail (1m) (5 mins).
+            Two 2-mark features (1a &amp; 1b): identify a valid feature (1m) + specific supporting detail (1m) (5 mins).
           </div>
         </div>
         <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #0f766e; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-            <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">Q4(b) &bull; Explain Why</strong>
+            <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">Q2 &bull; Explain Why</strong>
             <span style="font-size: 7.5pt; font-weight: 900; background: #ccfbf1; color: #0f766e; padding: 0.5px 4px; border-radius: 2px;">12 Marks</span>
           </div>
           <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.15;">
-            3 PEEL causation paragraphs explaining <em>why</em>, adding own knowledge beyond the stimulus &mdash; no storytelling (15 mins).
+            3 linked causal paragraphs explaining <em>why</em>, adding own knowledge beyond the stimulus &mdash; no storytelling (15 mins).
           </div>
         </div>
         <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #b91c1c; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-            <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">Q4(c) &bull; Agree?</strong>
+            <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">Q3 / Q4 &bull; Agree?</strong>
             <span style="font-size: 7.5pt; font-weight: 900; background: #fee2e2; color: #b91c1c; padding: 0.5px 4px; border-radius: 2px;">16 Marks</span>
           </div>
           <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.15;">
-            Choose Q4(c)(i) or Q4(c)(ii) (0 SPaG). Write 3 balanced paragraphs (for &amp; against) and a clear verdict (25 mins).
+            Choose Q3 or Q4 (0 SPaG). Weigh both sides with own knowledge beyond bullets and reach a criteria-led verdict (25 mins).
           </div>
         </div>
       </div>`

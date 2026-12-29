@@ -3826,10 +3826,10 @@ export const UNIT_RESOURCES_CATALOG = {
       ],
     },
     workbook: {
-      title: 'Early Elizabethan England Pupil Workbooks (KT1–KT3)',
+      title: 'Early Elizabethan England Skills-First Workbooks (KT1–KT3 + 36p Master + Assessment Pack)',
       label: 'Pupil Workbook',
-      pages: '16 Pages / KT',
-      desc: 'Photocopier-ready 16-page double-page enquiry workbooks with paired Teacher Mark Schemes & WAGOLLs.',
+      pages: '3 × 12p (36p Master)',
+      desc: 'Photocopier-ready 12-page GCSE v3 Skills-First enquiry workbooks across KT1–KT3 with open 8.5mm notes, Paper 2B Skill Labs, Revision Timeline Spines, paired Teacher Mark Schemes, plus the separate 16-page Closed-Book Assessment Pack (Mini-Mocks, Bonus 16m Essays & Q1 Feature Bank — 0% overlap).',
       htmlUrl: '/units/eee/pupil_workbook_KT1.html',
       pdfUrl: '/pdfs/eee_pupil_workbook_KT1.pdf',
       downloadName: 'GCSE_Elizabethan_England_KT1_Pupil_Workbook.pdf',
@@ -3837,9 +3837,11 @@ export const UNIT_RESOURCES_CATALOG = {
       markSchemePdfUrl: '/pdfs/eee_pupil_workbook_KT1_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
       editions: [
-        { id: 'KT1', label: 'KT1: Queen, Government & Religion (16p)', pages: '16 Pages', htmlUrl: '/units/eee/pupil_workbook_KT1.html', pdfUrl: '/pdfs/eee_pupil_workbook_KT1.pdf', downloadName: 'GCSE_Elizabethan_England_KT1_Pupil_Workbook.pdf', msHtmlUrl: '/units/eee/pupil_workbook_KT1_markscheme.html', msPdfUrl: '/pdfs/eee_pupil_workbook_KT1_markscheme.pdf', msDownloadName: 'GCSE_Elizabethan_England_KT1_Workbook_Mark_Scheme.pdf' },
-        { id: 'KT2', label: 'KT2: Challenges at Home & Abroad (16p)', pages: '16 Pages', htmlUrl: '/units/eee/pupil_workbook_KT2.html', pdfUrl: '/pdfs/eee_pupil_workbook_KT2.pdf', downloadName: 'GCSE_Elizabethan_England_KT2_Pupil_Workbook.pdf', msHtmlUrl: '/units/eee/pupil_workbook_KT2_markscheme.html', msPdfUrl: '/pdfs/eee_pupil_workbook_KT2_markscheme.pdf', msDownloadName: 'GCSE_Elizabethan_England_KT2_Workbook_Mark_Scheme.pdf' },
-        { id: 'KT3', label: 'KT3: Society & Exploration (16p)', pages: '16 Pages', htmlUrl: '/units/eee/pupil_workbook_KT3.html', pdfUrl: '/pdfs/eee_pupil_workbook_KT3.pdf', downloadName: 'GCSE_Elizabethan_England_KT3_Pupil_Workbook.pdf', msHtmlUrl: '/units/eee/pupil_workbook_KT3_markscheme.html', msPdfUrl: '/pdfs/eee_pupil_workbook_KT3_markscheme.pdf', msDownloadName: 'GCSE_Elizabethan_England_KT3_Workbook_Mark_Scheme.pdf' },
+        { id: 'KT1', label: 'KT1: Queen, Government & Religion (12p)', pages: '12 Pages', htmlUrl: '/units/eee/pupil_workbook_KT1.html', pdfUrl: '/pdfs/eee_pupil_workbook_KT1.pdf', downloadName: 'GCSE_Elizabethan_England_KT1_Pupil_Workbook.pdf', msHtmlUrl: '/units/eee/pupil_workbook_KT1_markscheme.html', msPdfUrl: '/pdfs/eee_pupil_workbook_KT1_markscheme.pdf', msDownloadName: 'GCSE_Elizabethan_England_KT1_Workbook_Mark_Scheme.pdf' },
+        { id: 'KT2', label: 'KT2: Challenges at Home & Abroad (12p)', pages: '12 Pages', htmlUrl: '/units/eee/pupil_workbook_KT2.html', pdfUrl: '/pdfs/eee_pupil_workbook_KT2.pdf', downloadName: 'GCSE_Elizabethan_England_KT2_Pupil_Workbook.pdf', msHtmlUrl: '/units/eee/pupil_workbook_KT2_markscheme.html', msPdfUrl: '/pdfs/eee_pupil_workbook_KT2_markscheme.pdf', msDownloadName: 'GCSE_Elizabethan_England_KT2_Workbook_Mark_Scheme.pdf' },
+        { id: 'KT3', label: 'KT3: Society & Exploration (12p)', pages: '12 Pages', htmlUrl: '/units/eee/pupil_workbook_KT3.html', pdfUrl: '/pdfs/eee_pupil_workbook_KT3.pdf', downloadName: 'GCSE_Elizabethan_England_KT3_Pupil_Workbook.pdf', msHtmlUrl: '/units/eee/pupil_workbook_KT3_markscheme.html', msPdfUrl: '/pdfs/eee_pupil_workbook_KT3_markscheme.pdf', msDownloadName: 'GCSE_Elizabethan_England_KT3_Workbook_Mark_Scheme.pdf' },
+        { id: 'MASTER', label: 'Complete Course Skills Workbook (36p)', pages: '36 Pages', htmlUrl: '/units/eee/pupil_workbook_KT1.html', pdfUrl: '/pdfs/eee_pupil_workbook_MASTER.pdf', downloadName: 'GCSE_Elizabethan_England_Complete_Skills_Workbook_36p.pdf', msHtmlUrl: '/units/eee/pupil_workbook_KT1_markscheme.html', msPdfUrl: '/pdfs/eee_pupil_workbook_KT1_markscheme.pdf', msDownloadName: 'GCSE_Elizabethan_England_KT1_Workbook_Mark_Scheme.pdf' },
+        { id: 'Assessment Pack', label: 'Companion Closed-Book Assessment Pack (16p)', pages: '16 Pages', htmlUrl: '/units/eee/eee_assessment_pack.html', pdfUrl: '/pdfs/eee_assessment_pack.pdf', downloadName: 'GCSE_Elizabethan_England_Assessment_Pack_16p.pdf', msHtmlUrl: '/units/eee/eee_assessment_pack_markscheme.html', msPdfUrl: '/pdfs/eee_assessment_pack_markscheme.pdf', msDownloadName: 'GCSE_Elizabethan_England_Assessment_Pack_Mark_Scheme.pdf' },
       ],
     },
     retrieval: {

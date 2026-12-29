@@ -535,12 +535,16 @@ async function runSync(preferDataJs = false) {
         });
       }
       if (unitId === 'eee') {
-        console.log(`\n📚 Compiling 16-page Golden double-page workbooks & mark schemes for [eee]...`);
+        console.log(`\n📚 Compiling 12-page GCSE v3 Skills-First workbooks, mark schemes & 16p Assessment Pack for [eee]...`);
         execSync(`node scripts/render_eee_twopage_workbook.cjs all`, {
           stdio: 'inherit',
           cwd: ROOT_DIR,
         });
         execSync(`node scripts/render_eee_workbook_markschemes.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+        execSync(`node scripts/render_eee_assessment_pack.cjs`, {
           stdio: 'inherit',
           cwd: ROOT_DIR,
         });

@@ -134,6 +134,29 @@ const GCSE_EXAM_GUIDES = {
       },
     ],
   },
+  edexcel_p2_b4: {
+    label: 'Edexcel Paper 2 &bull; Option B4 (1HI0/B4)',
+    items: [
+      {
+        q: 'Q1(a)/(b)',
+        tariff: '4 marks &bull; 5 mins',
+        title: 'Describe Two Features',
+        tip: 'State two distinct historical features, each backed by specific supporting detail.',
+      },
+      {
+        q: 'Q2',
+        tariff: '12 marks &bull; 15 mins',
+        title: 'Explain Why&hellip; (3 Factors)',
+        tip: 'Write three linked causal paragraphs using both stimulus points plus own knowledge.',
+      },
+      {
+        q: 'Q3 / Q4',
+        tariff: '16 marks &bull; 25 mins',
+        title: 'How Far Do You Agree? (0 SPaG)',
+        tip: 'Weigh both sides with own knowledge beyond stimuli and reach a criteria-led verdict.',
+      },
+    ],
+  },
   edexcel_p3: {
     label: 'Edexcel Paper 3 &bull; Modern Depth Study',
     items: [
