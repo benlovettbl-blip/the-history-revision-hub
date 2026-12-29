@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-29T17:55:21.030Z",
+  "updatedAt": "2026-12-29T18:13:18.425Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -18951,6 +18951,216 @@
       "bytes": 2549167,
       "mtimeMs": 1798564441930,
       "uploadedAt": "2026-12-29T17:14:22.869Z"
+    },
+    "pdfs/aqa_cold_war_1min_revision_pack.pdf": {
+      "sha256": "72487ca411771652804e4788b203b295055f8491ebbd35c711ff747961f54e87",
+      "md5": "bf0aeb6ab3bea0ab04431157897a39cc",
+      "bytes": 1615898,
+      "mtimeMs": 1798567772624,
+      "uploadedAt": "2026-12-29T18:13:16.869Z"
+    },
+    "pdfs/aqa_america_opportunity_1min_revision_pack.pdf": {
+      "sha256": "062b9a0a6d28330b86dfb04f2493979b089b6d223865785f54e4f9fe38df10b2",
+      "md5": "b876fb4e080ffba8dd2ca8c7d8fdfae8",
+      "bytes": 1642842,
+      "mtimeMs": 1798567789885,
+      "uploadedAt": "2026-12-29T18:13:16.888Z"
+    },
+    "pdfs/aqa_conflict_asia_1min_revision_pack.pdf": {
+      "sha256": "5ce1826d813dba2f57db2eb5a3db44485f1dad8ad3807dad4ac21e32fea1d61f",
+      "md5": "7b3ed9098c36c2a922e317416dd45740",
+      "bytes": 1540630,
+      "mtimeMs": 1798567820672,
+      "uploadedAt": "2026-12-29T18:13:16.938Z"
+    },
+    "pdfs/aqa_conflict_interwar_1min_revision_pack.pdf": {
+      "sha256": "ad02f842e9beb4fa5f2edf53eef10e2706c626acd5b77086b5deb81de7e0a0e0",
+      "md5": "800e0f8b120f254b26706e2c463d7e25",
+      "bytes": 1759604,
+      "mtimeMs": 1798567755228,
+      "uploadedAt": "2026-12-29T18:13:16.973Z"
+    },
+    "pdfs/aqa_conflict_asia_1min_revision_cards.pdf": {
+      "sha256": "7fda6c9c7b6604c0d4249458ff8d2914c1b0f9fa19aea27037fb3cc3c9c9f61e",
+      "md5": "47cef14435c61c7012755bdd01f7d357",
+      "bytes": 2048320,
+      "mtimeMs": 1798567828603,
+      "uploadedAt": "2026-12-29T18:13:17.015Z"
+    },
+    "pdfs/aqa_america_opportunity_1min_revision_cards.pdf": {
+      "sha256": "23899eec0c3a6be8c4dd55646e09b2d4f1f521162e8c60aceddedb70563b4b85",
+      "md5": "c0d1a8b66f0b8a4f885865eeb8465667",
+      "bytes": 2160201,
+      "mtimeMs": 1798567799019,
+      "uploadedAt": "2026-12-29T18:13:17.035Z"
+    },
+    "pdfs/aqa_conflict_interwar_1min_revision_cards.pdf": {
+      "sha256": "b238573cbfa3c7c509e8a07dfe99e3ee1040dc47ff312fbbd66f6bc293257ef2",
+      "md5": "62424194d67f752e50735b3657913eaf",
+      "bytes": 2256420,
+      "mtimeMs": 1798567765878,
+      "uploadedAt": "2026-12-29T18:13:17.123Z"
+    },
+    "pdfs/aqa_cold_war_1min_revision_cards.pdf": {
+      "sha256": "8ffb269e02c355cd530b1e33e113e9624d5112fa64706518aba003a7f28953f0",
+      "md5": "dc3af8802039e80ff2a05fe5da6c0ead",
+      "bytes": 2121915,
+      "mtimeMs": 1798567782003,
+      "uploadedAt": "2026-12-29T18:13:17.174Z"
+    },
+    "pdfs/aqa_conflict_ww1_1min_revision_pack.pdf": {
+      "sha256": "9eeaae47aad3827de9cfaed6b8a34c0d255792aad7ff65976d645ffa7835802c",
+      "md5": "80d3147e20c83a584c9542370c43caad",
+      "bytes": 1740830,
+      "mtimeMs": 1798567807405,
+      "uploadedAt": "2026-12-29T18:13:17.300Z"
+    },
+    "pdfs/aqa_elizabethan_england_1min_revision_pack.pdf": {
+      "sha256": "bdbccb4670a5cf9d0a0dec4efe4cfd047fa3df492d4308b46cf3dbe8ba4746f2",
+      "md5": "b2e3a8680d79e640e4fbb493c1d10420",
+      "bytes": 1700195,
+      "mtimeMs": 1798567681263,
+      "uploadedAt": "2026-12-29T18:13:17.362Z"
+    },
+    "pdfs/aqa_elizabethan_england_1min_revision_cards.pdf": {
+      "sha256": "88233ee34844e911fa4cfa992551caec0318b3218d5a535052f118be5b9558e7",
+      "md5": "a25b2904cbfc3338ee00c7fc5b9f4b4a",
+      "bytes": 2436732,
+      "mtimeMs": 1798567700001,
+      "uploadedAt": "2026-12-29T18:13:17.420Z"
+    },
+    "pdfs/aqa_germany_1min_revision_pack.pdf": {
+      "sha256": "ffdf7cb4400fa7c301fdb7b9818d50165fc019fb7351056e0c08877e20ad5de0",
+      "md5": "c3bb171181f7c959caaef46fd4ca1e28",
+      "bytes": 1733411,
+      "mtimeMs": 1798567945820,
+      "uploadedAt": "2026-12-29T18:13:17.440Z"
+    },
+    "pdfs/aqa_germany_1min_revision_cards.pdf": {
+      "sha256": "c88db4e17ae6376e7c762de1e0242b9f4ce2be266cd0148f9469debbe2febcc4",
+      "md5": "6a6e6f9977bd52895be4ee4fbf7872ab",
+      "bytes": 2225948,
+      "mtimeMs": 1798567955078,
+      "uploadedAt": "2026-12-29T18:13:17.465Z"
+    },
+    "pdfs/aqa_conflict_ww1_1min_revision_cards.pdf": {
+      "sha256": "69a6a39f68c29099e7628f11319e61dbfb01efc8baf73ef96f95fbfdc66feba6",
+      "md5": "ba7628bd6fa131de82b85f6e4a98ad5f",
+      "bytes": 2239168,
+      "mtimeMs": 1798567813941,
+      "uploadedAt": "2026-12-29T18:13:17.488Z"
+    },
+    "pdfs/aqa_health_people_1min_revision_cards.pdf": {
+      "sha256": "301c8ff40b5145f0ed88a0da7545439584e14a90025e7090343897f2d43b63cc",
+      "md5": "a7f5024bd00fc1c758554d0cf47cd7ce",
+      "bytes": 2445530,
+      "mtimeMs": 1798567746548,
+      "uploadedAt": "2026-12-29T18:13:17.681Z"
+    },
+    "pdfs/aqa_health_people_1min_revision_pack.pdf": {
+      "sha256": "d835eaabe9c46903d87970e72008b3a18e052e7f46d884f3bfb789d08452e093",
+      "md5": "10ce7a057d16d09e9348972fe45514c6",
+      "bytes": 1745321,
+      "mtimeMs": 1798567737086,
+      "uploadedAt": "2026-12-29T18:13:17.731Z"
+    },
+    "pdfs/aqa_migration_empires_1min_revision_pack.pdf": {
+      "sha256": "bb0f345414ed5d07d4fd6d7bf45d6ded7e231209bfc15bfbbd504f19a484880d",
+      "md5": "47deb1992002caf8cb3c8f791a3a6982",
+      "bytes": 1773484,
+      "mtimeMs": 1798567850728,
+      "uploadedAt": "2026-12-29T18:13:17.754Z"
+    },
+    "pdfs/aqa_norman_england_1min_revision_pack.pdf": {
+      "sha256": "0b02890413b97a5c54694541da60f592b7548787a87d3f737879ca8d5b31d843",
+      "md5": "e041cb28ac29a21db6c4ef0111effa55",
+      "bytes": 1548946,
+      "mtimeMs": 1798567711287,
+      "uploadedAt": "2026-12-29T18:13:17.840Z"
+    },
+    "pdfs/aqa_norman_england_1min_revision_cards.pdf": {
+      "sha256": "e43d795cc7a862f0fe8143755b0b42c7e9eeaf1e7bee26543f44b1ed811c0d96",
+      "md5": "57cfca5a64bc9884e512e26536e62afa",
+      "bytes": 2274362,
+      "mtimeMs": 1798567723425,
+      "uploadedAt": "2026-12-29T18:13:17.891Z"
+    },
+    "pdfs/aqa_power_people_1min_revision_pack.pdf": {
+      "sha256": "0ae7ce88efc17ea50cf5daee43a3b07a7e9d1a621e08184b5e4ebd6aa52264ee",
+      "md5": "2142ad33d73da307e1b91d12a3f761af",
+      "bytes": 1785276,
+      "mtimeMs": 1798567836801,
+      "uploadedAt": "2026-12-29T18:13:17.913Z"
+    },
+    "pdfs/aqa_migration_empires_1min_revision_cards.pdf": {
+      "sha256": "ddb33fec4dfa325afb7099cf7e030717e28166b4d21b49a7726e04208d3769b7",
+      "md5": "fcc9b14a1cecf9fd9bf414dfc57949f3",
+      "bytes": 2447599,
+      "mtimeMs": 1798567860236,
+      "uploadedAt": "2026-12-29T18:13:17.963Z"
+    },
+    "pdfs/aqa_power_people_1min_revision_cards.pdf": {
+      "sha256": "509aeb1958486adabb24193bfab8d28bbf44c615681ecda5437fef7f692f6dc0",
+      "md5": "11d1ead46348acbf773d9fced20c92e0",
+      "bytes": 2464848,
+      "mtimeMs": 1798567844199,
+      "uploadedAt": "2026-12-29T18:13:18.021Z"
+    },
+    "pdfs/ocr_alexander_1min_revision_pack.pdf": {
+      "sha256": "82a48ff1cced33a19c19e231b0d29261602b5781a33b55843b7f3cb64d46e74d",
+      "md5": "8692624877d10b5a42f0bf84c932c195",
+      "bytes": 1763946,
+      "mtimeMs": 1798567884683,
+      "uploadedAt": "2026-12-29T18:13:18.143Z"
+    },
+    "pdfs/ocr_cleopatra_1min_revision_pack.pdf": {
+      "sha256": "185a9b4ab6d91e71b20c52a12992765befa3d1fa5fb824a224ad77c1b7fe11cf",
+      "md5": "105bb48b44d88239d380980c23c4e633",
+      "bytes": 1517609,
+      "mtimeMs": 1798567911770,
+      "uploadedAt": "2026-12-29T18:13:18.216Z"
+    },
+    "pdfs/ocr_cleopatra_1min_revision_cards.pdf": {
+      "sha256": "1453d0cad1404af4b0b1d77c29d794bb28b0d4443c042471eae39713dbc98ee0",
+      "md5": "eca5b57833af00cd19223685b3156661",
+      "bytes": 1984455,
+      "mtimeMs": 1798567979000,
+      "uploadedAt": "2026-12-29T18:13:18.239Z"
+    },
+    "pdfs/ocr_alexander_1min_revision_cards.pdf": {
+      "sha256": "f5c5d1ba79566b9d244734add4cb35ed6a856b384313251cb34d7b1ad453f902",
+      "md5": "15a27aa4fc33e02f43c9eaa4a2b28008",
+      "bytes": 2228684,
+      "mtimeMs": 1798567892809,
+      "uploadedAt": "2026-12-29T18:13:18.277Z"
+    },
+    "pdfs/ocr_foundations_of_rome_1min_revision_pack.pdf": {
+      "sha256": "b0ba20ab77d859bf83e0f30775da01febcf3e62cdb6dfc6f6f4d96fe9d00101b",
+      "md5": "7f10fbf82b24e298d59e68143a29eef7",
+      "bytes": 1644812,
+      "mtimeMs": 1798567898502,
+      "uploadedAt": "2026-12-29T18:13:18.293Z"
+    },
+    "pdfs/ocr_foundations_of_rome_1min_revision_cards.pdf": {
+      "sha256": "cfe0a24264e5974185a60b14d28f91c842648dcfe898907177ff2ffe7dc3ff54",
+      "md5": "2dea0a428645c6a774857853f98b19f5",
+      "bytes": 2097948,
+      "mtimeMs": 1798567905918,
+      "uploadedAt": "2026-12-29T18:13:18.381Z"
+    },
+    "pdfs/ocr_persian_empire_1min_revision_cards.pdf": {
+      "sha256": "cceae594f1fba08f3d86cf8fd6270e12a5c189dd91e4a024127293037955d9d1",
+      "md5": "27c1cdeb39f3cf5f7bb86fe963946d2c",
+      "bytes": 2054034,
+      "mtimeMs": 1798567877207,
+      "uploadedAt": "2026-12-29T18:13:18.396Z"
+    },
+    "pdfs/ocr_persian_empire_1min_revision_pack.pdf": {
+      "sha256": "ef5f1b1f18421432c9ce29ddca7d5fcc03f008d5144e683ac340134aa9231bab",
+      "md5": "de2e21e6bd7a76d3bdad282f7d4cd2c4",
+      "bytes": 1571011,
+      "mtimeMs": 1798567869957,
+      "uploadedAt": "2026-12-29T18:13:18.424Z"
     }
   }
 }

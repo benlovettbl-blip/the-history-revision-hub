@@ -305,7 +305,7 @@ function renderFrontCard(card, imgUri, opts, packMeta) {
     </div>`;
 }
 
-function renderBackCard(card, habits, brandUrl, rotate180, packMeta, mode) {
+function renderBackCard(card, habits, brandUrl, rotate180, packMeta, mode, cardQrMap) {
   const habitItems = habits
     .map(
       (h) => `
@@ -382,9 +382,9 @@ function renderBackCard(card, habits, brandUrl, rotate180, packMeta, mode) {
             <div class="pb-curator-copy">
               <div class="pb-curator-text"><strong>${esc(card.title)}:</strong> ${esc(card.curatorsNote)}</div>
               <div class="pb-credit">${esc(card.credit)}</div>
-              <div class="pb-qr-promo">HistoryStep · ${esc(packMeta.qrCaption)} (${esc(brandUrl)})</div>
+              <div class="pb-qr-promo">HistoryStep · ${esc(card.qrCaption || packMeta.qrCaption)} (${esc(brandUrl)})</div>
             </div>
-            <div class="pb-qr-box" aria-label="QR code to ${esc(packMeta.qrUrl)}">${packMeta.qrSvg}</div>
+            <div class="pb-qr-box" aria-label="QR code to ${esc(card.qrUrl || packMeta.qrUrl)}">${(cardQrMap && cardQrMap.get(card.num)) || card.qrSvg || packMeta.qrSvg}</div>
           </div>
         </div>
         <div class="pb-divider"></div>
@@ -397,7 +397,7 @@ function renderBlankCell(cls) {
   return `<div class="${cls} blank-slot"></div>`;
 }
 
-function buildDeckHtml({ docTitle, cards, imgMap, habits, brandUrl, opts, packMeta }) {
+function buildDeckHtml({ docTitle, cards, imgMap, cardQrMap, habits, brandUrl, opts, packMeta }) {
   const fontCss = buildFontFaceCss();
   const chunks = [];
   for (let i = 0; i < cards.length; i += 4) {
@@ -423,7 +423,7 @@ function buildDeckHtml({ docTitle, cards, imgMap, habits, brandUrl, opts, packMe
       const backCells = backOrder
         .map((c) =>
           c
-            ? renderBackCard(c, habits, brandUrl, rotate180, packMeta, opts.mode)
+            ? renderBackCard(c, habits, brandUrl, rotate180, packMeta, opts.mode, cardQrMap)
             : renderBlankCell('postcard-back')
         )
         .join('\n');
@@ -1094,7 +1094,7 @@ html, body { width: 210mm; height: 297mm; background: #ffffff; color: #111827; -
       <ul class="g-tips">
         <li><strong>20-Second Writing Routine:</strong> Tick 1–2 Historian Habits, write a brief specific sentence on the four open lines, sign and date.</li>
         <li><strong>Royal Mail OR Hand-Delivery:</strong> Default postal backs fit a <strong>63.5 × 38.1 mm</strong> label with a blank clear zone. Toggle <strong>Hand-Delivery Mode</strong> inside <strong>postcards.html</strong> for zero-postage blazer-pocket praise.</li>
-        <li><strong>Evergreen HistoryStep QR Code:</strong> Each card includes a crisp bottom-left QR code linking families straight to free revision, audio &amp; museum stories at <strong>historystep.co.uk</strong> — clear of the Royal Mail postal zone.</li>
+        <li><strong>Per-Card Audio Story QR Code:</strong> Every postcard carries its own crisp bottom-left QR code opening the picture’s narrated museum story on <strong>historystep.co.uk</strong> — zero login, zero ads, and clear of the Royal Mail postal zone.</li>
         <li><strong>8-Card Unit Packs:</strong> ${unitCount} curated 8-card unit packs (GCSE, KS3 &amp; KS2) are ready to print as two double-sided A4 card sheets.</li>
         <li><strong>Copier Drift Protection:</strong> Generous white gallery borders conceal minor 2–4 mm duplex shifts during school guillotine trimming.</li>
       </ul>
@@ -1165,13 +1165,17 @@ async function compileDeck(browser, { packLabel, docTitle, cards, habits, brandU
   verifyCommercialRights(cards, verifiedSet, packLabel);
 
   const imgMap = new Map();
+  const cardQrMap = new Map();
   for (const c of cards) {
     imgMap.set(c.num, await encodeImageDataUri(c.image, 1280, 88));
+    if (c.qrUrl || c.qrSvg) {
+      cardQrMap.set(c.num, await ensureQrSvg(c, packMeta.qrUrl));
+    }
   }
 
   const expectedSheets = Math.ceil(cards.length / 4);
   const expectedPages = expectedSheets * 2;
-  const html = buildDeckHtml({ docTitle, cards, imgMap, habits, brandUrl, opts, packMeta });
+  const html = buildDeckHtml({ docTitle, cards, imgMap, cardQrMap, habits, brandUrl, opts, packMeta });
   const tmpHtml = path.join(ROOT, 'temp_backups', `postcard_${packLabel}.html`);
   fs.mkdirSync(path.dirname(tmpHtml), { recursive: true });
   fs.writeFileSync(tmpHtml, html, 'utf8');

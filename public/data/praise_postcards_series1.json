@@ -48,7 +48,10 @@
       "accentHex": "#7c5a2b",
       "curatorsNote": "Carved across towering sandstone pylons beside the Nile, the Temple of Isis honoured one of ancient Egypt’s most beloved goddesses. In the 1970s, engineers moved every stone to higher ground above rising floodwaters.",
       "credit": "Photo: Warren LeMay · CC0 Public Domain",
-      "sourceUnit": "ks2_ancient_egypt"
+      "sourceUnit": "ks2_ancient_egypt",
+      "audioTourId": "philae_temple_isis",
+      "qrUrl": "https://historystep.co.uk/?view=gallery&piece=philae_temple_isis",
+      "qrCaption": "Scan for the audio story"
     },
     {
       "num": "02",
@@ -63,7 +66,10 @@
       "accentHex": "#1b4965",
       "curatorsNote": "Perched dramatically above the sparkling Aegean Sea, these gleaming marble columns welcomed Athenian ships returning from distant voyages. Sailors offered prayers to Poseidon on this headland before rounding the coast for home.",
       "credit": "Photo: George E. Koronaios · CC0 Public Domain",
-      "sourceUnit": "ks2_ancient_greece"
+      "sourceUnit": "ks2_ancient_greece",
+      "audioTourId": "cape_sounion_poseidon",
+      "qrUrl": "https://historystep.co.uk/?view=gallery&piece=cape_sounion_poseidon",
+      "qrCaption": "Scan for the audio story"
     },
     {
       "num": "03",
@@ -78,7 +84,10 @@
       "accentHex": "#7c4d12",
       "curatorsNote": "Majorcan mapmaker Abraham Cresques painted Emperor Mansa Musa crowned and holding a gleaming gold orb in 1375. Stories of Mali’s trans-Saharan wealth and Timbuktu’s great libraries had astonished travellers across the Mediterranean.",
       "credit": "Abraham Cresques (1375) · BnF · Public Domain",
-      "sourceUnit": "medieval_world_connected"
+      "sourceUnit": "medieval_world_connected",
+      "audioTourId": "catalan_atlas_mansa_musa_1375",
+      "qrUrl": "https://historystep.co.uk/?view=gallery&piece=catalan_atlas_mansa_musa_1375",
+      "qrCaption": "Scan for the audio story"
     },
     {
       "num": "04",
@@ -93,7 +102,10 @@
       "accentHex": "#1e4d5c",
       "curatorsNote": "Architect Pascal Coste created this hand-coloured 1840 plate capturing the soaring turquoise mosaic arches and sunlit courtyard pool of Isfahan. Skilled tile-makers turned intricate geometry into lasting monuments of beauty.",
       "credit": "Pascal Coste (1840) · Public Domain",
-      "sourceUnit": "ks2_early_islamic_baghdad"
+      "sourceUnit": "ks2_early_islamic_baghdad",
+      "audioTourId": "isfahan_shah_mosque_1840",
+      "qrUrl": "https://historystep.co.uk/?view=gallery&piece=isfahan_shah_mosque_1840",
+      "qrCaption": "Scan for the audio story"
     },
     {
       "num": "05",
@@ -108,7 +120,10 @@
       "accentHex": "#5c3d22",
       "curatorsNote": "Slanted oak posts and thick thatched roofs kept wind and winter frost out of Viking longhouses at Ribe, Denmark’s oldest trading town. Inside, families, merchants, and craftspeople gathered warmly around a central hearth.",
       "credit": "Photo: Sintakso · CC0 1.0 Public Domain",
-      "sourceUnit": "ks2_anglo_saxons_vikings"
+      "sourceUnit": "ks2_anglo_saxons_vikings",
+      "audioTourId": "ribe_viking_longhouse",
+      "qrUrl": "https://historystep.co.uk/?view=gallery&piece=ribe_viking_longhouse",
+      "qrCaption": "Scan for the audio story"
     },
     {
       "num": "06",
@@ -123,7 +138,10 @@
       "accentHex": "#2c3e5a",
       "curatorsNote": "Though famous as a tapestry, this nearly seventy-metre wool-on-linen chronicle is actually an embroidery, stitched by skilled English needleworkers. Here Duke William raises his helmet at Hastings to prove he is still alive.",
       "credit": "Musée de la Tapisserie de Bayeux · Public Domain",
-      "sourceUnit": "anglo_saxon_norman"
+      "sourceUnit": "anglo_saxon_norman",
+      "audioTourId": "bayeux_tapestry_1066",
+      "qrUrl": "https://historystep.co.uk/?view=gallery&piece=bayeux_tapestry_1066",
+      "qrCaption": "Scan for the audio story"
     },
     {
       "num": "07",
@@ -138,7 +156,10 @@
       "accentHex": "#6b3e1f",
       "curatorsNote": "Guild brass-casters in Benin City used the intricate lost-wax method to create gleaming plaques for the Oba’s palace pillars. Wearing tall coral-bead crowns, these two court chiefs stand against finely patterned river leaves.",
       "credit": "Photo: Vassil · British Museum · CC0",
-      "sourceUnit": "ks2_kingdom_of_benin"
+      "sourceUnit": "ks2_kingdom_of_benin",
+      "audioTourId": "benin_brass_plaque",
+      "qrUrl": "https://historystep.co.uk/?view=gallery&piece=benin_brass_plaque",
+      "qrCaption": "Scan for the audio story"
     },
     {
       "num": "08",
@@ -154,7 +175,10 @@
       "accentHex": "#5c1d24",
       "curatorsNote": "Painted to celebrate England’s survival against the Spanish Armada of 1588, every detail sends a political signal. The calm sea behind Elizabeth meets stormy wreckages, while her hand rests firmly over the Americas on a globe.",
       "credit": "Woburn Abbey / Royal Museums Greenwich · Public Domain",
-      "sourceUnit": "eee"
+      "sourceUnit": "eee",
+      "audioTourId": "gower_armada_portrait_1588",
+      "qrUrl": "https://historystep.co.uk/?view=gallery&piece=gower_armada_portrait_1588",
+      "qrCaption": "Scan for the audio story"
     },
     {
       "num": "09",
@@ -169,7 +193,10 @@
       "accentHex": "#3b2f2f",
       "curatorsNote": "Joseph Wright of Derby bathed this candlelit parlour in dramatic shadow as a travelling lecturer pumps air from a glass jar. Every face reacts differently—from fascinated wonder to anxious concern—capturing science entering everyday life.",
       "credit": "Joseph Wright of Derby · The National Gallery · Public Domain",
-      "sourceUnit": "masterpiece_gallery"
+      "sourceUnit": "masterpiece_gallery",
+      "audioTourId": "wright_air_pump",
+      "qrUrl": "https://historystep.co.uk/?view=gallery&piece=wright_air_pump",
+      "qrCaption": "Scan for the audio story"
     },
     {
       "num": "10",
@@ -184,7 +211,10 @@
       "accentHex": "#3d4f5f",
       "curatorsNote": "Opened over the River Severn in 1781, this graceful arch was the world’s first major bridge built from cast iron. Its engineers borrowed carpentry joints—dovetails and wedges—because nobody yet knew how to fasten iron spans.",
       "credit": "Thomas Frederick Burney · Yale Center for British Art · CC0",
-      "sourceUnit": "industrialisation_and_empire"
+      "sourceUnit": "industrialisation_and_empire",
+      "audioTourId": "iron_bridge_coalbrookdale",
+      "qrUrl": "https://historystep.co.uk/?view=gallery&piece=iron_bridge_coalbrookdale",
+      "qrCaption": "Scan for the audio story"
     },
     {
       "num": "11",
@@ -199,7 +229,10 @@
       "accentHex": "#4a4035",
       "curatorsNote": "J. M. W. Turner painted this blazing Great Western Railway locomotive thundering across Brunel’s brick viaduct at Maidenhead. Look closely ahead of the engine: a tiny painted hare sprints along the rails to outrun the new age.",
       "credit": "J. M. W. Turner (1844) · Public Domain",
-      "sourceUnit": "ks2_victorian_britain"
+      "sourceUnit": "ks2_victorian_britain",
+      "audioTourId": "turner_rain_steam_speed_1844",
+      "qrUrl": "https://historystep.co.uk/?view=gallery&piece=turner_rain_steam_speed_1844",
+      "qrCaption": "Scan for the audio story"
     },
     {
       "num": "12",
@@ -214,7 +247,10 @@
       "accentHex": "#254441",
       "curatorsNote": "William Simpson’s 1856 lithograph shows clean wooden floors, open windows, and orderly beds at the Barrack Hospital in Scutari. After returning home, Florence Nightingale pioneered statistical charts to prove that hygiene dramatically cuts hospital deaths.",
       "credit": "William Simpson (1856) · Library of Congress · Public Domain",
-      "sourceUnit": "edexcel_medicine"
+      "sourceUnit": "edexcel_medicine",
+      "audioTourId": "nightingale_scutari_1856",
+      "qrUrl": "https://historystep.co.uk/?view=gallery&piece=nightingale_scutari_1856",
+      "qrCaption": "Scan for the audio story"
     },
     {
       "num": "13",
@@ -229,7 +265,10 @@
       "accentHex": "#374151",
       "curatorsNote": "For twelve breathless seconds on a freezing North Carolina beach, Orville Wright flew 120 feet while his brother Wilbur ran alongside. A local coastguard, John Daniels, snapped the photograph on his very first attempt using a camera.",
       "credit": "Photo: John T. Daniels · Library of Congress · Public Domain",
-      "sourceUnit": "ks1_pioneers_flight_exploration"
+      "sourceUnit": "ks1_pioneers_flight_exploration",
+      "audioTourId": "kitty_hawk_flight_1903",
+      "qrUrl": "https://historystep.co.uk/?view=gallery&piece=kitty_hawk_flight_1903",
+      "qrCaption": "Scan for the audio story"
     },
     {
       "num": "14",
@@ -244,7 +283,10 @@
       "accentHex": "#1e293b",
       "curatorsNote": "Two operators of the Women’s Royal Naval Service feed paper tape through Colossus, the world’s first programmable electronic digital computer. Kept top secret for decades, these machines decrypted vital wartime messages in hours instead of weeks.",
       "credit": "GC&CS Official Photo · The National Archives · Crown Copyright Expired",
-      "sourceUnit": "ks2_ww2"
+      "sourceUnit": "ks2_ww2",
+      "audioTourId": "bletchley_colossus_1944",
+      "qrUrl": "https://historystep.co.uk/?view=gallery&piece=bletchley_colossus_1944",
+      "qrCaption": "Scan for the audio story"
     },
     {
       "num": "15",
@@ -259,7 +301,10 @@
       "accentHex": "#1e3a5f",
       "curatorsNote": "On 28 August 1963, roughly 250,000 peaceful demonstrators filled Washington D.C. calling for jobs, voting rights, and equal schooling. Civil rights leaders linked arms at the front before Dr Martin Luther King Jr. addressed the crowd.",
       "credit": "Rowland Scherman, USIA · US National Archives · Public Domain",
-      "sourceUnit": "usa"
+      "sourceUnit": "usa",
+      "audioTourId": "march_on_washington_1963",
+      "qrUrl": "https://historystep.co.uk/?view=gallery&piece=march_on_washington_1963",
+      "qrCaption": "Scan for the audio story"
     },
     {
       "num": "16",
@@ -274,10 +319,13 @@
       "accentHex": "#1f364d",
       "curatorsNote": "Under floodlights on 21 December 1989, a crane hoists a concrete slab from the Berlin Wall right beside the Brandenburg Gate. For twenty-eight years the barrier had divided one city, yet ordinary people helped bring it down peacefully.",
       "credit": "SSgt. F. Lee Corkran, USAF · US National Archives · Public Domain",
-      "sourceUnit": "cold_war"
+      "sourceUnit": "cold_war",
+      "audioTourId": "berlin_wall_crane_1989",
+      "qrUrl": "https://historystep.co.uk/?view=gallery&piece=berlin_wall_crane_1989",
+      "qrCaption": "Scan for the audio story"
     }
   ],
   "qrUrl": "https://historystep.co.uk/",
-  "qrCaption": "Free History revision & museum stories",
+  "qrCaption": "Scan for the audio story",
   "qrSvg": "<svg width=\"100%\" height=\"100%\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 25 25\" shape-rendering=\"crispEdges\"><path fill=\"#ffffff\" d=\"M0 0h25v25H0z\"/><path stroke=\"#000000\" d=\"M0 0.5h7m4 0h2m3 0h1m1 0h7M0 1.5h1m5 0h1m3 0h3m1 0h2m2 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h2m1 0h2m1 0h3m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h4m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h5m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h1m2 0h2m2 0h2m1 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M8 7.5h2m2 0h1M0 8.5h1m1 0h5m3 0h4m1 0h2m1 0h5M0 9.5h5m2 0h1m1 0h1m3 0h1m2 0h1m2 0h1m3 0h1M2 10.5h1m1 0h1m1 0h3m1 0h1m1 0h5m4 0h1m1 0h2M0 11.5h2m1 0h3m2 0h1m1 0h2m3 0h1m1 0h2m1 0h1m3 0h1M4 12.5h4m2 0h5m1 0h3m1 0h1m1 0h3M0 13.5h2m8 0h1m1 0h1m3 0h2m1 0h1m1 0h1m1 0h1M0 14.5h1m1 0h1m1 0h3m1 0h3m2 0h1m1 0h1m2 0h4m1 0h2M0 15.5h1m2 0h1m1 0h1m2 0h4m2 0h1m2 0h1m1 0h2m3 0h1M0 16.5h1m2 0h1m1 0h2m2 0h12m1 0h1M8 17.5h2m1 0h3m2 0h1m3 0h2M0 18.5h7m2 0h1m3 0h2m1 0h1m1 0h1m1 0h1m1 0h3M0 19.5h1m5 0h1m1 0h1m2 0h2m1 0h1m1 0h1m3 0h2M0 20.5h1m1 0h3m1 0h1m1 0h1m2 0h3m1 0h6m1 0h1M0 21.5h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m2 0h3m1 0h5M0 22.5h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h2m1 0h2m3 0h2m1 0h1M0 23.5h1m5 0h1m2 0h2m4 0h7m2 0h1M0 24.5h7m1 0h2m3 0h2m3 0h7\"/></svg>"
 }

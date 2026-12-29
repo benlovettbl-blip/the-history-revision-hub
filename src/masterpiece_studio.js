@@ -119,6 +119,17 @@ const MASTERPIECE_TOUR_IDS = {
   gentileschi_saint_catherine_1615: 'masterpiece_gentileschi_saint_catherine',
   butler_scotland_for_ever_1881: 'masterpiece_butler_scotland_for_ever',
   madox_brown_work_1865: 'masterpiece_madox_brown_work',
+  philae_temple_isis: 'masterpiece_philae_temple_isis',
+  cape_sounion_poseidon: 'masterpiece_cape_sounion_poseidon',
+  isfahan_shah_mosque_1840: 'masterpiece_isfahan_shah_mosque_1840',
+  ribe_viking_longhouse: 'masterpiece_ribe_viking_longhouse',
+  benin_brass_plaque: 'masterpiece_benin_brass_plaque',
+  iron_bridge_coalbrookdale: 'masterpiece_iron_bridge_coalbrookdale',
+  nightingale_scutari_1856: 'masterpiece_nightingale_scutari_1856',
+  kitty_hawk_flight_1903: 'masterpiece_kitty_hawk_flight_1903',
+  bletchley_colossus_1944: 'masterpiece_bletchley_colossus_1944',
+  march_on_washington_1963: 'masterpiece_march_on_washington_1963',
+  berlin_wall_crane_1989: 'masterpiece_berlin_wall_crane_1989',
 };
 
 // Razor-sharp 1-line teen intrigue hooks + Key Stage mapping (zero museum-placard bloat)
@@ -415,6 +426,61 @@ const GALLERY_CURATION_META = {
     stage: 'KS3',
     kind: 'painting',
     hook: 'Trench navvies bathed in sunlight, rich riders halted behind, and philosophers watching on one London street.',
+  },
+  philae_temple_isis: {
+    stage: 'KS2',
+    kind: 'photography',
+    hook: 'Towering Nile pylons sliced into 40,000 blocks and rebuilt above rising floodwaters.',
+  },
+  cape_sounion_poseidon: {
+    stage: 'KS2',
+    kind: 'photography',
+    hook: 'Sixteen-flute marble columns high above the Aegean guiding Athenian sailors home.',
+  },
+  isfahan_shah_mosque_1840: {
+    stage: 'KS2',
+    kind: 'painting',
+    hook: 'Soaring turquoise tile geometry painted so Europeans could gasp at Persian architecture.',
+  },
+  ribe_viking_longhouse: {
+    stage: 'KS2',
+    kind: 'photography',
+    hook: 'Slanted oak buttresses and sprouting turf ridges built to defeat North Sea gales.',
+  },
+  benin_brass_plaque: {
+    stage: 'KS2',
+    kind: 'artefact',
+    hook: 'Two Edo chiefs stepping straight out of solid lost-wax brass with a palace nail hole intact.',
+  },
+  iron_bridge_coalbrookdale: {
+    stage: 'KS3',
+    kind: 'painting',
+    hook: 'The world’s first cast-iron bridge locked together with wooden carpentry joints.',
+  },
+  nightingale_scutari_1856: {
+    stage: 'KS2',
+    kind: 'cartoon',
+    hook: 'No glowing lamp — Florence Nightingale holding reports inside a scrubbed, sunlit ward.',
+  },
+  kitty_hawk_flight_1903: {
+    stage: 'KS2',
+    kind: 'photography',
+    hook: 'Twelve freezing seconds off Carolina sand — snapped by a first-time photographer.',
+  },
+  bletchley_colossus_1944: {
+    stage: 'KS2',
+    kind: 'photography',
+    hook: 'Two Wrens running 5,000 characters a second through top-secret glass valves.',
+  },
+  march_on_washington_1963: {
+    stage: 'KS3',
+    kind: 'photography',
+    hook: 'Crisp printed signs and linked hands built the coalition behind the Dream speech.',
+  },
+  berlin_wall_crane_1989: {
+    stage: 'KS3',
+    kind: 'photography',
+    hook: 'A green crane plucks out a wall slab reading “Eventually every wall falls.”',
   },
 };
 
@@ -5085,6 +5151,17 @@ const HOMEPAGE_SPOTLIGHT_POOL_ALL = [
   'gentileschi_saint_catherine_1615',
   'butler_scotland_for_ever_1881',
   'madox_brown_work_1865',
+  'philae_temple_isis',
+  'cape_sounion_poseidon',
+  'isfahan_shah_mosque_1840',
+  'ribe_viking_longhouse',
+  'benin_brass_plaque',
+  'iron_bridge_coalbrookdale',
+  'nightingale_scutari_1856',
+  'kitty_hawk_flight_1903',
+  'bletchley_colossus_1944',
+  'march_on_washington_1963',
+  'berlin_wall_crane_1989',
 ];
 const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'holbein_ambassadors',
@@ -5117,6 +5194,17 @@ const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'gentileschi_saint_catherine_1615',
   'butler_scotland_for_ever_1881',
   'madox_brown_work_1865',
+  'philae_temple_isis',
+  'cape_sounion_poseidon',
+  'isfahan_shah_mosque_1840',
+  'ribe_viking_longhouse',
+  'benin_brass_plaque',
+  'iron_bridge_coalbrookdale',
+  'nightingale_scutari_1856',
+  'kitty_hawk_flight_1903',
+  'bletchley_colossus_1944',
+  'march_on_washington_1963',
+  'berlin_wall_crane_1989',
 ];
 
 function getSpotlightPool(ks2Only = false) {

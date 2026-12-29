@@ -11512,6 +11512,1546 @@
           "text": "Packed onto one sunlit 1850s Hampstead street, Work puts manual labourers, beggars, thinkers, and landlords under one harsh sky — asking who truly earns Britain’s wealth."
         }
       ]
+    },
+    {
+      "id": "masterpiece_philae_temple_isis",
+      "mode": "source_tour",
+      "title": "The Temple of Isis at Philae",
+      "eyebrow": "Ancient Egypt · Ptolemaic Era (c. 280 BC – AD 100)",
+      "image": "/images/upgraded/ks2-world/egypt_l6_blk3_philae_temple_of_isis.jpg",
+      "credit": "Photo: Warren LeMay · CC0 1.0 Public Domain (Temple of Isis, Agilkia Island, Aswan).",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the falcon-headed god Horus wearing Egypt’s double crown on the right tower — or press Listen.",
+        "targetX": 66,
+        "targetY": 44,
+        "radius": 15,
+        "hitText": "Sharp eyes — Horus stands tall in the double crown of Upper and Lower Egypt!",
+        "missText": "Look across at the giant right-hand tower just right of the central doorway..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did engineers in the 1970s cut this entire stone temple into 40,000 blocks and rebuild it on a higher island instead of leaving it beneath the Nile?",
+          "tip": "Weigh engineering cost against cultural memory: what do ancient buildings preserve that books alone cannot?"
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Built mainly under the Ptolemaic rulers after Alexander the Great, Philae remained one of the last temples where ancient Egyptian hieroglyphs were carved.",
+            "Its towering entrance pylons show gods Isis and Horus alongside a pharaoh dressed in traditional Egyptian regalia.",
+            "Between 1972 and 1980, UNESCO engineers surrounded Philae with a steel cofferdam, cut it into roughly 40,000 blocks, and rebuilt it on higher Agilkia Island."
+          ],
+          "task": "Write a 3-sentence museum label explaining why Philae matters to both ancient Egyptian history and modern conservation."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the goddess Isis wearing her sun-disk and cow horns, and Pin 2 on a clue that proves visitors still walk through this 2,000-year-old gateway today."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 54,
+          "y": 44,
+          "cue": "Isis relief",
+          "prompt": "Spot her sun-disk framed by cow horns above the doorway."
+        },
+        {
+          "num": 2,
+          "x": 66,
+          "y": 44,
+          "cue": "Horus relief",
+          "prompt": "Why is he shown wearing the double crown of Egypt?"
+        },
+        {
+          "num": 3,
+          "x": 79,
+          "y": 75,
+          "cue": "Granite boulder",
+          "prompt": "How does building straight onto solid bedrock help a temple last millennia?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Twin Sandstone Towers",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "warm, vivid British BBC Radio 4 curator opening with awe at towering sunlit sandstone",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 42,
+          "text": "Step straight into bright Egyptian sunlight beneath two colossal sloping stone towers — the great entrance pylons of the Temple of Isis at Philae, standing eighteen metres high."
+        },
+        {
+          "id": "b1",
+          "label": "2. Horus & Isis",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, engaging British historian explaining Ptolemaic Egyptian art",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.25,
+          "originX": 62,
+          "originY": 46,
+          "text": "Look right of the gateway: carved deep into the wall to trap stark black shadows stand Isis with her sun-disk and horns, beside falcon-headed Horus wearing the double crown of a united Egypt."
+        },
+        {
+          "id": "b2",
+          "label": "3. Greek Kings, Egyptian Clothes",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "curious, crisp British curator zooming onto the far right pharaoh carving",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.35,
+          "originX": 84,
+          "originY": 44,
+          "text": "And facing them at the far edge is a king raising his arm in royal greeting. Yet here is the brilliant twist: most of this temple was built by Greek-speaking Ptolemaic rulers — distant cousins of Cleopatra — wearing traditional Egyptian crowns to win local hearts."
+        },
+        {
+          "id": "b3",
+          "label": "4. Carved Onto Solid Rock",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "grounded, observant British historian pointing out the rounded granite outcrop below",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.2,
+          "originX": 79,
+          "originY": 75,
+          "text": "Drop your eye right to the bottom corner: that smooth rounded bulge is natural Aswan granite. Ancient builders sculpted their pylon right over living rock so the whole gateway felt anchored to the earth forever."
+        },
+        {
+          "id": "b4",
+          "label": "5. Moving an Entire Island",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "bright, storytelling British curator sharing the 1970s rescue",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2,
+          "originX": 22,
+          "originY": 76,
+          "text": "Yet look down at those modern travellers climbing the ramp. In the 1970s, rising waters behind the Aswan High Dam threatened to drown Philae completely. Engineers built a dry wall around it, sliced the temple into forty thousand numbered blocks, and rebuilt every stone on a higher island."
+        },
+        {
+          "id": "b5",
+          "label": "6. Last Echo of Hieroglyphs",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "warm, resonant British BBC Radio 4 closer pulling back over the whole temple",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Philae holds the very last dated Egyptian hieroglyph ever carved, in three ninety-four AD. Thanks to builders two millennia apart, stone that worshipped Isis still catches the desert sun today."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_cape_sounion_poseidon",
+      "mode": "source_tour",
+      "title": "Temple of Poseidon, Cape Sounion",
+      "eyebrow": "Ancient Greece · Athenian Marble Sanctuary (c. 444–440 BC)",
+      "image": "/units/ks2_ancient_greece/assets/cape_sounion_poseidon_aegean.jpg",
+      "credit": "Photo: George E. Koronaios · CC0 1.0 Public Domain (Cape Sounion, Attica, Greece).",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the distant sea island in the sparkling Aegean where Athenian sailors watched for home — or press Listen.",
+        "targetX": 15,
+        "targetY": 66,
+        "radius": 15,
+        "hitText": "Spot on — that rocky island guards the sea lane straight back to Athens!",
+        "missText": "Scan left out across the blue Aegean Sea below the temple terrace..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why would a proud sea-power like Athens spend a fortune placing a gleaming marble temple sixty metres above a windswept cliff instead of hiding it inside the city walls?",
+          "tip": "Think about BOTH religious devotion to Poseidon AND showing off Athenian wealth to passing merchant ships."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Built between 444 and 440 BC on the southern tip of Attica, this Doric temple honoured Poseidon, Greek god of the sea.",
+            "Each marble column has sixteen broad flutes rather than the usual twenty, protecting the stone against fierce salt-wind erosion.",
+            "Returning Athenian triremes and merchant ships saw these white columns gleaming above the Aegean before rounding the cape towards Piraeus."
+          ],
+          "task": "Write a 3-sentence wall plaque explaining how architecture, geography, and belief worked together at Cape Sounion."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the weathered stacked marble drums, and Pin 2 on the stepped foundation holding the temple flat on the cliff edge."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 78,
+          "y": 32,
+          "cue": "Doric columns",
+          "prompt": "Look closely: can you see the joins between stacked stone drums?"
+        },
+        {
+          "num": 2,
+          "x": 56,
+          "y": 62,
+          "cue": "Marble steps",
+          "prompt": "How did builders create a dead-level floor on a jagged hilltop?"
+        },
+        {
+          "num": 3,
+          "x": 15,
+          "y": 66,
+          "cue": "Aegean sea lane",
+          "prompt": "What would sailors feel spotting white marble after a stormy voyage?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Four Pillars Against the Sky",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "crisp, windswept British BBC Radio 4 curator opening high above the Aegean",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 1.85,
+          "originX": 78,
+          "originY": 32,
+          "text": "Four slender marble columns rise straight into a blazing Greek sky. Standing sixty metres above the waves at Cape Sounion, this is the sanctuary Athenians built for Poseidon, lord of the sea."
+        },
+        {
+          "id": "b1",
+          "label": "2. Built to Fight Salt Wind",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "observant, sharp British curator zooming in on the carved column grooves",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.5,
+          "originX": 77,
+          "originY": 36,
+          "text": "Zoom tightly onto those stacked stone drums. Count the grooves running vertically: Greek builders usually carved twenty sharp flutes into a Doric column — here they carved only sixteen, thicker and wider, so centuries of howling salt wind would not chip them away."
+        },
+        {
+          "id": "b2",
+          "label": "3. A Landmark for Sailors",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "vivid, clear British historian panning across the blue headland",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2,
+          "originX": 25,
+          "originY": 60,
+          "text": "Now swing your gaze far left across the Aegean. Every silver-laden warship and grain ship sailing home to Athens had to round this rocky point. Spotting bright white marble gleaming high on the cliff meant the open sea was behind you — home was near."
+        },
+        {
+          "id": "b3",
+          "label": "4. Stone Steps Over Rock",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, tactile British curator looking down at the marble terrace blocks",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 62,
+          "text": "Look down at that heavy stepped base. Builders carved local marble blocks right on the headland and locked them into a razor-flat platform so not a single column would slide downhill during an earthquake."
+        },
+        {
+          "id": "b4",
+          "label": "5. A City Showing Its Strength",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "reflective British historian tying Sounion to Pericles’ Athens",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 1.75,
+          "originX": 68,
+          "originY": 16,
+          "text": "Raised around four forty-four BC at the very same moment as the Parthenon in Athens, Sounion was more than a prayer house. It was a gleaming coastal billboard announcing to every rival fleet who ruled the eastern Mediterranean."
+        },
+        {
+          "id": "b5",
+          "label": "6. Stone Above the Waves",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "isPullBack": true,
+          "style": "warm, lyrical British BBC Radio 4 closer pulling back over cliff and sea",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Most of the roof and inner walls vanished long ago. Yet even a handful of sun-bleached columns, poised between blue rock and blue water, still whisper of the sailors who begged the sea for safe passage home."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_isfahan_shah_mosque_1840",
+      "mode": "source_tour",
+      "title": "Shah Mosque Courtyard, Isfahan",
+      "eyebrow": "Pascal Coste · 1840 Hand-Coloured Architectural Plate",
+      "image": "/images/upgraded/ks2-world/baghdad_l5_banner_islamic_courtyard_coste.jpg",
+      "credit": "Pascal Coste (1840), Monuments modernes de la Perse. Public Domain.",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the sunlit rectangular reflecting pool at the heart of the courtyard — or press Listen.",
+        "targetX": 58,
+        "targetY": 79,
+        "radius": 15,
+        "hitText": "Lovely eye — the calm pool mirrors the sky and cools the courtyard air!",
+        "missText": "Drop down into the golden paved square between the tiny robed figures..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did master tile-makers in Isfahan cover towering arches with glowing turquoise geometry and swirling calligraphy rather than pictures of kings?",
+          "tip": "Connect Islamic artistic traditions with mathematics, light, and how people feel entering a quiet courtyard."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Built in the early 1600s under Safavid ruler Shah Abbas I, Isfahan’s great mosque combined seven-colour glazed tiles with soaring vaulted gateways called iwans.",
+            "French architect Pascal Coste painted this exact measured plate in 1840 during a sketching expedition across Persia.",
+            "Tiny human figures standing by the central water basin show the monument’s breathtaking scale."
+          ],
+          "task": "Write a 3-sentence label explaining what this 1840 plate reveals about Islamic architecture and craftsmanship."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the giant turquoise entrance arch (iwan), and Pin 2 on a tiny figure whose height reveals how huge the courtyard really is."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 36,
+          "y": 58,
+          "cue": "Grand iwan",
+          "prompt": "Trace the pointed arch — how do colours shift from blue to gold?"
+        },
+        {
+          "num": 2,
+          "x": 25,
+          "y": 24,
+          "cue": "Minaret",
+          "prompt": "What practical and symbolic role do twin towers serve?"
+        },
+        {
+          "num": 3,
+          "x": 58,
+          "y": 79,
+          "cue": "Reflecting pool",
+          "prompt": "How does water cool a sunny courtyard in dry central Iran?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Turquoise Against Gold",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "warm, luminous British BBC Radio 4 art curator admiring delicate watercolour tiles",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 1.75,
+          "originX": 36,
+          "originY": 50,
+          "text": "Step out of the bright dusty streets of Isfahan into a canyon of turquoise, cobalt blue, and cream stone. French architect Pascal Coste painted this razor-sharp plate in eighteen forty so Europeans could gasp at its dazzling geometry."
+        },
+        {
+          "id": "b1",
+          "label": "2. Honeycomb Vaulting",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, fascinated British historian zooming deep inside the pointed archway",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.5,
+          "originX": 34,
+          "originY": 48,
+          "text": "Zoom right up into that towering vaulted arch — called an iwan. Every centimetre gleams with thousands of tiny hand-cut ceramic tiles arranged in floral vines and precise stars, creating a cool deep cave of shade that turns afternoon glare into soft blue glow."
+        },
+        {
+          "id": "b2",
+          "label": "3. Twin Towers & Great Dome",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "poised, vivid British curator gliding upward toward the dome and minarets",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.1,
+          "originX": 28,
+          "originY": 28,
+          "text": "Rising beside the arch are two slender minarets wrapped in diamond zigzags, framing the rounded double dome just behind. Built in the early sixteen hundreds, the inner dome was engineered so a quiet voice inside echoes cleanly to the farthest wall."
+        },
+        {
+          "id": "b3",
+          "label": "4. The Second Archway",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "observant British historian panning across to the right-hand iwan",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.15,
+          "originX": 80,
+          "originY": 44,
+          "text": "Now glance across the courtyard to the right. Notice that delicate timber pavilion perched squarely atop the second archway — a roofed balcony overlooking the whole square, blending sunlit brick, cool stone, and carved cedar wood."
+        },
+        {
+          "id": "b4",
+          "label": "5. Tiny People, Giant Scale",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "delighted British curator pointing at the pool and tiny figures below",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.2,
+          "originX": 55,
+          "originY": 82,
+          "text": "Look down at those two tiny figures chatting in dark robes beside the calm rectangular pool. Without them, your brain could easily misread the arches as house-sized — instead, they tower higher than a seven-storey building."
+        },
+        {
+          "id": "b5",
+          "label": "6. Mathematics Turned to Light",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "resonant, calm British BBC Radio 4 closer pulling back over the whole plate",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Coste’s plate reminds us why medieval and early modern Islamic cities stunned travellers from every continent. Master builders joined geometry, tile chemistry, shade, and running water into peaceful architecture meant to stop anyone in their tracks."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_ribe_viking_longhouse",
+      "mode": "source_tour",
+      "title": "Reconstructed Viking Longhouse, Ribe",
+      "eyebrow": "Viking Age · North Sea Trading Town (9th–10th Century Style)",
+      "image": "/units/ks2_anglo_saxons_vikings/assets/ribe_viking_longhouse.jpg",
+      "credit": "Photo: Sintakso · CC0 1.0 Public Domain (Ribe VikingeCenter, Denmark).",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the row of slanted oak buttress posts holding up the heavy thatched roof — or press Listen.",
+        "targetX": 22,
+        "targetY": 55,
+        "radius": 16,
+        "hitText": "Brilliant spot — those angled timbers brace the wall against howling North Sea gales!",
+        "missText": "Look along the shaded left wall right under the overhanging thatch..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why does a Viking home like this look so different from the cartoon horned-helmet raiders many people imagine?",
+          "tip": "List two clues from the walls, roof, or walkway that show craftsmanship, trade, and warm family life."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Ribe in Denmark was Scandinavia’s oldest trading town, linking North Sea merchants from Britain, Ireland, and the Baltic.",
+            "Archaeologists used buried post-holes, clay daub fragments, and charred timber to reconstruct this Viking townhouse accurately.",
+            "Notice there are zero glass windows — only small wooden shutters keeping winter heat inside around a central glowing hearth."
+          ],
+          "task": "Write a 3-sentence wall plaque explaining how archaeologists work out what a Viking home looked like when only ground stains survive."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the grass sprouting along the thatched ridge, and Pin 2 on the tiny window shutter that kept winter warmth trapped inside."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 22,
+          "y": 55,
+          "cue": "Slanted oak posts",
+          "prompt": "Why lean posts diagonally against the outside wall instead of standing them straight?"
+        },
+        {
+          "num": 2,
+          "x": 55,
+          "y": 18,
+          "cue": "Thatched ridge",
+          "prompt": "How thick would that reed roof need to be to stay watertight in winter rain?"
+        },
+        {
+          "num": 3,
+          "x": 43,
+          "y": 53,
+          "cue": "Shuttered window",
+          "prompt": "What gave light inside if there was no glass and no electric bulbs?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Built for Wind & Frost",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "warm, earthy British BBC Radio 4 curator introducing a real Viking timber home",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 1.5,
+          "originX": 46,
+          "originY": 48,
+          "text": "Forget movies of rough stone caves. This is what a skilled Viking home actually looked like — reconstructed in Ribe, Denmark’s oldest North Sea trading town, from real post-holes left in the soil a thousand years ago."
+        },
+        {
+          "id": "b1",
+          "label": "2. Angled Oak Braces",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "observant British curator zooming straight onto the slanted timber line",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.3,
+          "originX": 22,
+          "originY": 56,
+          "text": "Zoom straight onto that row of leaning oak posts along the side wall. A heavy wet roof pushes outward constantly — so Viking carpenters angled stout tree trunks inward like human shoulders, bracing the whole frame against fierce coastal gales."
+        },
+        {
+          "id": "b2",
+          "label": "3. Roofs That Breathe",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "tactile, clear British historian looking up at the steep dark thatch",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.2,
+          "originX": 55,
+          "originY": 20,
+          "text": "Look right up at the crest of that thick reed thatch: tiny shoots of green grass are sprouting along the ridge. Steep pitch sends freezing rain rushing off instantly, while packed straw traps heat like a giant woollen jumper."
+        },
+        {
+          "id": "b3",
+          "label": "4. No Glass, Just Shutters",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "curious British curator focusing on the dark square opening in the cream wall",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.5,
+          "originX": 43,
+          "originY": 53,
+          "text": "Find that tiny dark window cut through smooth lime-washed clay. Glass windows were practically unheard of for ordinary families. Inside, light came from a crackling central hearth and tiny oil lamps, with smoke curling softly out beneath the gable."
+        },
+        {
+          "id": "b4",
+          "label": "5. A Timber Boardwalk Street",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "lively British historian panning down to the wooden street planks",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2,
+          "originX": 50,
+          "originY": 86,
+          "text": "Down at your feet runs a wide planked oak walkway keeping muddy boots out of winter puddles. Across town, blacksmiths, amber-carvers, and glass-bead makers sold goods that sailed straight to York and Dublin."
+        },
+        {
+          "id": "b5",
+          "label": "6. Settlers, Makers & Families",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "isPullBack": true,
+          "style": "warm, memorable British BBC Radio 4 closer pulling back into blue sky",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Raiding made the headlines in medieval chronicles. Yet stand outside this tidy cream wall and woven willow fence, and you meet the quieter truth of the Viking Age — smart engineers, busy traders, and families simply staying warm."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_benin_brass_plaque",
+      "mode": "source_tour",
+      "title": "Royal Cast-Brass Plaque of Benin",
+      "eyebrow": "Kingdom of Benin · 16th-Century Edo Guild Cast Brass",
+      "image": "/units/ks2_kingdom_of_benin/assets/banner_unit_hero.jpg",
+      "credit": "Photo: Vassil · CC0 1.0 Public Domain (Sixteenth-century Benin Palace Brass Plaque).",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the ceremonial brass rattle or container held carefully by the left chief — or press Listen.",
+        "targetX": 42,
+        "targetY": 72,
+        "radius": 15,
+        "hitText": "Sharp eyes — sculpted right out in three-dimensional high relief from molten brass!",
+        "missText": "Look down between the two figures where the left chief raises his beaded wrist..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did the Oba of Benin order hundreds of gleaming brass plaques nailed across the wooden pillars of his palace?",
+          "tip": "Think about memory: if a kingdom records its history in metal sculpture rather than paper books, what happens when plaques are removed from home?"
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Cast by specialist guild metalworkers in Benin City (modern-day Nigeria) using the complex lost-wax method.",
+            "High coral-bead collars, tall crowns, and incised four-petal river-leaf backgrounds identify important court officials serving the Oba.",
+            "Circular nail holes along the edges prove these plaques once shone brightly in rows down the palace courtyard pillars."
+          ],
+          "task": "Write a 3-sentence museum label praising the skill of Benin’s casters and explaining what clues prove this plaque belonged on a palace pillar."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on a tiny circular nail hole along the top edge, and Pin 2 on the finely punched stipple dots around the river-leaf pattern."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 27,
+          "y": 28,
+          "cue": "Coral crown",
+          "prompt": "Notice the layered beaded rings — a badge of royal honour and trust."
+        },
+        {
+          "num": 2,
+          "x": 42,
+          "y": 72,
+          "cue": "Raised object",
+          "prompt": "Look how far the hand pops out in three-dimensional brass!"
+        },
+        {
+          "num": 3,
+          "x": 24,
+          "y": 9,
+          "cue": "Nail hole",
+          "prompt": "Proof this plaque was fixed upright to a wooden palace pillar."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Faces Cast in Metal",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "reverent, crisp British BBC Radio 4 curator admiring royal West African metalwork",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 46,
+          "text": "Meet two proud chiefs of the sixteenth-century Kingdom of Benin, stepping straight out of solid cast brass. European visitors who first saw Benin City’s palace compared its craftsmanship to the finest foundries in Italy."
+        },
+        {
+          "id": "b1",
+          "label": "2. High Coral Collars",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, respectful British historian explaining Edo court dress",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.3,
+          "originX": 28,
+          "originY": 44,
+          "text": "Zoom onto the left chief’s tall ribbed headdress and thick stacked collar covering his chin. Those represent precious red coral beads traded from the coast — a royal gift only the Oba, Benin’s king, could grant as a sign of high office."
+        },
+        {
+          "id": "b2",
+          "label": "3. The Lost-Wax Miracle",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "amazed British curator pointing out the floating three-dimensional wrist",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.45,
+          "originX": 40,
+          "originY": 72,
+          "text": "Look how far that left wrist and ceremonial vessel leap outward from the flat background. Casters sculpted the whole figure in soft beeswax over clay, packed it in mud, melted the wax out, and poured glowing liquid brass in without a single mistake — each plaque could be cast only once."
+        },
+        {
+          "id": "b3",
+          "label": "4. River-Leaf Patterns",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "quietly precise British historian focusing on the patterned background",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.25,
+          "originX": 56,
+          "originY": 22,
+          "text": "Between their shoulders, delicate incised four-petal river leaves float over thousands of tiny punched dots. In Edo art, river leaves honour Olokun, god of water, wealth, and fertility — wishing abundance to the royal court."
+        },
+        {
+          "id": "b4",
+          "label": "5. A Wall of Living History",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "thoughtful British curator noticing the top nail hole",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.4,
+          "originX": 28,
+          "originY": 14,
+          "text": "Spot that small round hole at the top left edge. Hundreds of these plaques were hammered straight onto towering wooden pillars inside the Oba’s palace. Walking past them was like reading Benin’s greatest history library in gleaming gold-brown brass."
+        },
+        {
+          "id": "b5",
+          "label": "6. Mastery Across Centuries",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "dignified, resonant British BBC Radio 4 closer pulling back over both chiefs",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Taken during Britain’s eighteen ninety-seven invasion of Benin City, these plaques became world-famous symbols of heritage and return. Look again at their calm gaze — enduring proof of a brilliant, deeply organised West African civilisation."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_iron_bridge_coalbrookdale",
+      "mode": "source_tour",
+      "title": "The Iron Bridge at Coalbrookdale",
+      "eyebrow": "Thomas Frederick Burney · c. 1780–1785 Watercolour",
+      "image": "/images/upgraded/ks3-empire-gw/ind_l1_banner_iron_bridge_coalbrookdale.jpg",
+      "credit": "Thomas Frederick Burney (1765–1785), Yale Center for British Art. Public Domain / CC0.",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the tiny horse-drawn carriage crossing right over the crest of the new iron arch — or press Listen.",
+        "targetX": 37,
+        "targetY": 57,
+        "radius": 14,
+        "hitText": "Sharp eyes — right at the summit of the world’s first major cast-iron bridge!",
+        "missText": "Trace upward from the river barge straight onto the thin top roadway of the arch..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did Industrial Revolution engineers build the world’s first big iron bridge using old wooden carpentry joints instead of inventing new bolts and rivets?",
+          "tip": "Compare familiar habits versus breakthrough materials: every new invention borrows shapes from the age before it."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Opened across the River Severn in Shropshire on New Year’s Day 1781, designed with ironmaster Abraham Darby III.",
+            "Each cast-iron rib weighs over five tonnes and connects using traditional wooden-style dovetails and wedges.",
+            "Artist Thomas Frederick Burney painted it shortly after completion — showing packhorses and sailing barges still working alongside the bold new arch."
+          ],
+          "task": "Write a 3-sentence label explaining what clues in Burney’s painting show Britain standing halfway between the old rural world and the Industrial Revolution."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the old packhorse train still walking the muddy bank, and Pin 2 on a river boat proving Coalbrookdale relied on water trade."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 44,
+          "y": 66,
+          "cue": "Cast-iron ribs",
+          "prompt": "Five curved iron arcs meet cleanly without a single stone keystone!"
+        },
+        {
+          "num": 2,
+          "x": 11,
+          "y": 81,
+          "cue": "Packhorses",
+          "prompt": "Why did iron goods still travel by horse and barge before railways existed?"
+        },
+        {
+          "num": 3,
+          "x": 7,
+          "y": 60,
+          "cue": "Smoking chimneys",
+          "prompt": "Soft curls of furnace smoke hint at the fiery ironworks hidden down the gorge."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Five Ribs Over Water",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, appreciative British BBC Radio 4 curator looking at a delicate Georgian watercolour",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 1.75,
+          "originX": 44,
+          "originY": 66,
+          "text": "It looks calm as a postcard — yet this delicate grey arch launched the modern world. Opened over the River Severn in seventeen eighty-one, it was the first major bridge on Earth ever built from cast iron."
+        },
+        {
+          "id": "b1",
+          "label": "2. Wooden Joints in Iron",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "curious, crisp British curator zooming tightly onto the arch latticework",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.5,
+          "originX": 46,
+          "originY": 62,
+          "text": "Zoom right under the deck. Nobody alive yet knew how to rivet or weld giant iron beams, so ironmaster Abraham Darby the Third’s team copied carpenters — locking five-tonne curved iron ribs together with wooden-style wedges, pegs, and dovetail joints."
+        },
+        {
+          "id": "b2",
+          "label": "3. Tiny Carriage on Top",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "lively British historian smiling at the tiny crossing carriage",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.5,
+          "originX": 37,
+          "originY": 57,
+          "text": "Look right at the very crest of the roadway: a tiny four-horse carriage glides safely thirty metres above the river. Before this bridge, ferry boats had to brave fierce winter floods — stopping iron, coal, and travellers dead."
+        },
+        {
+          "id": "b3",
+          "label": "4. Old World Beside New",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "observant British curator panning left to the packhorses and chimneys",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.25,
+          "originX": 11,
+          "originY": 78,
+          "text": "Swing left down the muddy towpath: three laden packhorses plod beside cottages sending soft wisps of coal smoke into the Shropshire sky. Remember, steam railways lay fifty years away — Britain’s newest miracle still relied on hooves and river sails."
+        },
+        {
+          "id": "b4",
+          "label": "5. A Floating Highway",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "calm, reflective British historian pointing at the calm water reflection",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.1,
+          "originX": 60,
+          "originY": 80,
+          "text": "Beneath the arch, tall-masted barges slip quietly along the Severn without lowering a sail — because that single clear iron span freed the whole river below from chunky stone piers."
+        },
+        {
+          "id": "b5",
+          "label": "6. The Iron Age Begins",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "isPullBack": true,
+          "style": "warm, resonant British BBC Radio 4 closer pulling back over the valley",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Georgian tourists flocked here just to stare and sketch — including young Thomas Burney, who died at only twenty. Nearly two hundred and fifty years later, the same quiet iron arch still spans the Severn, proof that curiosity bent metal into history."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_nightingale_scutari_1856",
+      "mode": "source_tour",
+      "title": "Florence Nightingale’s Ward at Scutari",
+      "eyebrow": "William Simpson · 1856 Hand-Coloured Lithograph",
+      "image": "/images/postcards/scutari_ward_loc_1856.jpg",
+      "credit": "William Simpson (1823–1899), Library of Congress. Public Domain.",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap Florence Nightingale holding white inspection papers beside an officer — or press Listen.",
+        "targetX": 30,
+        "targetY": 60,
+        "radius": 15,
+        "hitText": "Found her — crisp, calm, and checking reports in broad daylight!",
+        "missText": "Scan left of the central iron stove toward the woman in the dark Victorian dress..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did artist William Simpson draw spotless floorboards, wide-open windows, and spaced-out beds rather than the chaotic filth Nightingale actually met in November 1854?",
+          "tip": "Think about propaganda AND progress: this 1856 print shows the reformed ward — how reliable is a celebratory print as evidence of everyday wartime care?"
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "When Florence Nightingale reached Scutari in November 1854 during the Crimean War, far more soldiers died from typhus, cholera, and fever than from battle wounds.",
+            "She insisted on scrubbed floors, fresh air from propped windows, clean bedding, and careful statistics tracking every death.",
+            "War artist William Simpson printed this tidy 1856 view after her reforms — and Britain’s Sanitary Commission — slashed mortality."
+          ],
+          "task": "Write a 3-sentence label identifying two visible hygiene changes in the ward AND one caution about relying on a celebratory Victorian print."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on a propped-open arched window letting in fresh air, and Pin 2 on the iron stove pipe running across the ceiling."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 30,
+          "y": 60,
+          "cue": "Florence Nightingale",
+          "prompt": "Notice she holds written reports — not a romantic lamp!"
+        },
+        {
+          "num": 2,
+          "x": 86,
+          "y": 45,
+          "cue": "Open windows",
+          "prompt": "Why did Victorians believe fresh air prevented deadly ward fevers?"
+        },
+        {
+          "num": 3,
+          "x": 70,
+          "y": 70,
+          "cue": "Spaced wooden beds",
+          "prompt": "Compare tidy single beds with crowded straw pallets on cold stone."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Clean Air & Straight Rows",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, poised British BBC Radio 4 curator stepping into a calm Victorian print",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 1.55,
+          "originX": 52,
+          "originY": 56,
+          "text": "Forget the glowing oil-lamp legend for a moment. This eighteen fifty-six lithograph by war artist William Simpson shows the real secret behind Florence Nightingale’s revolution: scrubbed wood, tidy spacing, and crisp white sheets."
+        },
+        {
+          "id": "b1",
+          "label": "2. Reports, Not Just Comfort",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "sharp, engaging British historian zooming onto Nightingale left of centre",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.5,
+          "originX": 30,
+          "originY": 60,
+          "text": "Zoom straight onto the woman in dark wool beside the central stove. No lamp in sight — instead, Florence Nightingale holds crisp sheets of paper, briefing a uniformed officer. She fought army chaos with numbers, laundry logs, and proof."
+        },
+        {
+          "id": "b2",
+          "label": "3. Windows Wide Open",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "bright, observant British curator panning across to the tall arched windows",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.25,
+          "originX": 86,
+          "originY": 46,
+          "text": "Follow those bright white wedges of daylight across the raised wooden floor. Every tall window is swung open wide. Even before germ theory won wide acceptance, Nightingale knew stale air and unwashed blankets killed soldiers faster than cannonballs."
+        },
+        {
+          "id": "b3",
+          "label": "4. Heat & Order",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "grounded British historian pointing to the iron stove flue and slippers",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 45,
+          "text": "Look right across the ceiling: a long iron chimney pipe vents smoke safely outside from a glowing ward stove, while patients sit upright reading news from home. Down at left, tidy slippers rest neatly beneath the desk — a world away from the overflowing sewers Nightingale first encountered in eighteen fifty-four."
+        },
+        {
+          "id": "b4",
+          "label": "5. A Careful Source Warning",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "thoughtful British curator offering a quick historian’s check",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2,
+          "originX": 16,
+          "originY": 66,
+          "text": "Still, put on your detective hat. Simpson drew this calm, spotless ward to reassure anxious families back in Britain. It shows the ideal achieved after the Sanitary Commission flushed the drains — not every grim hour of that first bitter winter."
+        },
+        {
+          "id": "b5",
+          "label": "6. Evidence Saves Lives",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "warm, resonant British BBC Radio 4 closer pulling back over the entire ward",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Back in London, Nightingale turned those Scutari records into famous rose-shaped statistical charts that transformed hospitals across Britain. Compassion got her to the ward — hard evidence made her changes stick."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_kitty_hawk_flight_1903",
+      "mode": "source_tour",
+      "title": "First Powered Flight, Kitty Hawk",
+      "eyebrow": "John T. Daniels · 17 December 1903 Photograph",
+      "image": "/units/ks1_pioneers_flight_exploration/assets/wright_first_flight_1903.jpg",
+      "credit": "Photo: John T. Daniels, Library of Congress. Public Domain.",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the wooden launch rail resting across the cold sand — or press Listen.",
+        "targetX": 33,
+        "targetY": 62,
+        "radius": 15,
+        "hitText": "Brilliant spot — the Flyer slid down that sixty-foot wooden monorail into the freezing wind!",
+        "missText": "Look low across the grey beach sand beneath the left wingtip..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did two bicycle mechanics from Ohio solve powered flight when richly funded government professors crashed into rivers?",
+          "tip": "Compare building a home wind tunnel and testing hundreds of tiny glider wings against rushing straight to a heavy engine."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "At 10:35 am on 17 December 1903, Orville Wright flew 120 feet in twelve seconds over Kitty Hawk, North Carolina.",
+            "The Wright brothers used a sixty-foot wooden track because the sandy beach was too soft for wheels.",
+            "A local lifesaving-station coastguard, John T. Daniels, squeezed the rubber shutter bulb — his very first time ever taking a photograph."
+          ],
+          "task": "Write a 3-sentence wall plaque celebrating the moment humanity lifted off and explaining who captured this astonishing photo."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on Wilbur Wright running alongside after letting go of the wing, and Pin 2 on Orville lying flat to steer with his hips."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 54,
+          "y": 46,
+          "cue": "Orville Wright",
+          "prompt": "Why lie flat on his stomach instead of sitting up in a seat?"
+        },
+        {
+          "num": 2,
+          "x": 91,
+          "y": 52,
+          "cue": "Wilbur Wright",
+          "prompt": "Notice his bent posture — running flat-out to balance the wingtip!"
+        },
+        {
+          "num": 3,
+          "x": 51,
+          "y": 68,
+          "cue": "Wooden bench",
+          "prompt": "A tiny camp stool left right beside the launch point in 27 mph gusts."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Twelve Seconds That Changed Earth",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "hushed, crisp British BBC Radio 4 curator opening on a freezing Atlantic beach",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 1.55,
+          "originX": 56,
+          "originY": 46,
+          "text": "Ten thirty-five in the morning, seventeenth of December, nineteen oh three. A gale rattles across frozen Carolina sand — and for the very first time in history, a powered machine carrying a human pilot rises cleanly off the ground."
+        },
+        {
+          "id": "b1",
+          "label": "2. Lying Flat to Fly",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "amazed, close British curator zooming straight onto Orville between the cotton wings",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.55,
+          "originX": 54,
+          "originY": 46,
+          "text": "Zoom right between the twin white muslin wings. There is no cockpit, no leather seat, not even a steering wheel. Orville Wright lies flat on his stomach to cut wind drag — sliding his hips left and right inside a wooden cradle to twist the wingtips."
+        },
+        {
+          "id": "b2",
+          "label": "3. The Brother on the Sand",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "warm, affectionate British historian panning right to Wilbur Wright",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.35,
+          "originX": 91,
+          "originY": 52,
+          "text": "And there stands his older brother Wilbur, still leaning forward in a wool cap and overcoat. Moments earlier he had sprinted beside the wingtip to keep it level — then stepped back as the biplane roared out of his reach."
+        },
+        {
+          "id": "b3",
+          "label": "4. No Wheels — Just a Rail",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "sharp British curator pointing down at the wooden launch track and tools",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.2,
+          "originX": 34,
+          "originY": 62,
+          "text": "Drop your eye onto the beach. Soft dunes would swallow ordinary wheels, so these bicycle makers laid down a sixty-foot plank track. Notice the little wooden bench and tool box left behind — tiny signs of months spent tinkering in bitter wind."
+        },
+        {
+          "id": "b4",
+          "label": "5. A First-Time Photographer",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "delighted British historian sharing the story of John T. Daniels",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 50,
+          "text": "And who took the sharpest moment in modern technology? Local coastguard John Daniels, who had never used a camera in his life. Orville pointed it at the end of the track and told him: if anything happens, squeeze that rubber bulb."
+        },
+        {
+          "id": "b5",
+          "label": "6. From Twelve Seconds to the Stars",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "isPullBack": true,
+          "style": "quiet, awe-struck British BBC Radio 4 closer pulling back over the empty sky",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "That first hop lasted twelve seconds and travelled a hundred and twenty feet — shorter than a modern jumbo jet’s wing. Sixty-six years later, Neil Armstrong carried a scrap of that muslin wing straight onto the Moon."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_bletchley_colossus_1944",
+      "mode": "source_tour",
+      "title": "Codebreakers at Colossus",
+      "eyebrow": "Bletchley Park · Official GC&CS Photograph (1944)",
+      "image": "/units/ks2_ww2/assets/colossus_computer_bletchley.jpg",
+      "credit": "GC&CS Official Photograph · The National Archives · Crown Copyright Expired.",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the continuous loop of punched paper tape spinning over metal pulleys on the right — or press Listen.",
+        "targetX": 85,
+        "targetY": 36,
+        "radius": 16,
+        "hitText": "Spot on — that loop flew past light beams at 5,000 characters every second!",
+        "missText": "Scan right toward the second Wren operator beside the spinning metal wheels..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did the British government keep Colossus completely secret for thirty years after World War II ended — even from the families of the women who ran it?",
+          "tip": "Weigh giving public credit to wartime heroes against protecting codebreaking methods during the Cold War."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Built in secret at Bletchley Park using roughly 1,500–2,500 electronic valves by engineer Tommy Flowers’ team, Colossus Mark 2 broke the German High Command Lorenz cipher.",
+            "Trained operators from the Women’s Royal Naval Service (Wrens) ran the machines day and night, reading punched paper tape at 5,000 characters per second.",
+            "Intelligence from Colossus confirmed Hitler expected D-Day at Calais rather than Normandy, helping save thousands of Allied lives in June 1944."
+          ],
+          "task": "Write a 3-sentence wall plaque explaining how Colossus worked AND why historians now recognise the Wrens who operated it."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the sloping desk of switches in front of the left operator, and Pin 2 on the rows of glass valves lighting the central rack."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 25,
+          "y": 62,
+          "cue": "Switchboard desk",
+          "prompt": "Operators reprogrammed Colossus by flipping physical switches and plugs!"
+        },
+        {
+          "num": 2,
+          "x": 48,
+          "y": 52,
+          "cue": "Glass valve racks",
+          "prompt": "No microchips yet — glowing glass tubes powered every calculation."
+        },
+        {
+          "num": 3,
+          "x": 85,
+          "y": 36,
+          "cue": "Paper tape pulley",
+          "prompt": "A glued paper loop carried intercepted encrypted messages past a beam of light."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. The Secret That Won D-Day",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "crisp, dramatic British BBC Radio 4 curator opening inside top-secret Block F",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 46,
+          "text": "For thirty years after nineteen forty-five, almost nobody outside this room was allowed to know this machine existed. Meet Colossus at Bletchley Park — the world’s first programmable electronic digital computer."
+        },
+        {
+          "id": "b1",
+          "label": "2. Five Thousand Letters a Second",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "bright, precise British historian zooming onto the right-hand Wren and pulleys",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.35,
+          "originX": 84,
+          "originY": 36,
+          "text": "Look right at the woman in uniform carefully threading punched paper tape over spinning metal pulleys. That glued paper loop raced past an electric light beam at five thousand holes every second — reading top-secret Nazi High Command messages far faster than any human mind."
+        },
+        {
+          "id": "b2",
+          "label": "3. Rows of Glowing Valves",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "intrigued British curator panning across the massive central valve rack",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.35,
+          "originX": 48,
+          "originY": 50,
+          "text": "Swing left across the towering grey wall of steel. No tiny silicon microchips existed yet — engineer Tommy Flowers packed more than two thousand glowing glass valves into towering racks. Together, they crackled with heat like an electric radiator running day and night."
+        },
+        {
+          "id": "b3",
+          "label": "4. Programming by Hand",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "respectful, focused British historian looking at the left operator and switches",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.25,
+          "originX": 25,
+          "originY": 62,
+          "text": "Down at the left stands another operator of the Women’s Royal Naval Service, leaning over a slanted panel of switches and dials. Forget keyboards or touchscreens — these brilliant Wrens programmed Colossus by rewiring hanging cables and flipping hundreds of brass toggles by hand."
+        },
+        {
+          "id": "b4",
+          "label": "5. Protecting Normandy",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "steady, gripping British curator tying the photograph to June 1944",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 36,
+          "text": "Days before D-Day in June nineteen forty-four, messages broken by machines just like this proved Hitler had swallowed the Allied deception — leaving German reserve troops guarding Calais while beaches in Normandy stayed open."
+        },
+        {
+          "id": "b5",
+          "label": "6. Silence Kept for Decades",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "warm, appreciative British BBC Radio 4 closer pulling back across the whole room",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "After victory, most Colossus machines were broken up into scrap, and their operators signed lifelong promises of silence. Look closely at both women’s calm concentration — helping invent the digital age without ever expecting applause."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_march_on_washington_1963",
+      "mode": "source_tour",
+      "title": "The March on Washington",
+      "eyebrow": "Rowland Scherman · 28 August 1963 Photograph (USIA)",
+      "image": "/images/usa_march_on_washington_leaders.jpg",
+      "credit": "Rowland Scherman, US Information Agency · US National Archives · Public Domain.",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the smiling white-haired veteran organiser A. Philip Randolph holding hands right at the centre of the row — or press Listen.",
+        "targetX": 46,
+        "targetY": 42,
+        "radius": 14,
+        "hitText": "Brilliant spot — A. Philip Randolph had dreamed of this march since 1941!",
+        "missText": "Scan straight below the “WE DEMAND VOTING RIGHTS NOW!” sign..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did organisers print crisp matching placards demanding Jobs, Voting Rights, and Equal Schools — and why did labour leaders march hand in hand alongside civil rights leaders?",
+          "tip": "Think about how broad coalitions and unmistakable televised signs shift national opinion in a democracy."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "On 28 August 1963, roughly 250,000 peaceful demonstrators filled Washington D.C. for the March on Washington for Jobs and Freedom.",
+            "Photographed by USIA photographer Rowland Scherman, the front row shows coalition leaders Whitney Young, Roy Wilkins, A. Philip Randolph, Walter Reuther, and Arnold Aronson holding hands.",
+            "Later that afternoon at the Lincoln Memorial, Dr Martin Luther King Jr. delivered his famous “I Have a Dream” speech."
+          ],
+          "task": "Write a 3-sentence wall plaque analysing what the banners and joined hands reveal about the strength and strategy of the 1963 march."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on a placard demanding both economic AND voting rights, and Pin 2 on a pair of joined hands proving unity across organisations."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 46,
+          "y": 15,
+          "cue": "Voting Rights sign",
+          "prompt": "Matching professionally printed placards made demands crystal clear on TV!"
+        },
+        {
+          "num": 2,
+          "x": 46,
+          "y": 42,
+          "cue": "A. Philip Randolph",
+          "prompt": "A union elder who had threatened a Washington march twenty-two years earlier."
+        },
+        {
+          "num": 3,
+          "x": 66,
+          "y": 10,
+          "cue": "Jobs For All Now",
+          "prompt": "Remember the full march name: Jobs AND Freedom — equality needed fair wages too."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Signs Above the Crowd",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "resonant, energetic British BBC Radio 4 curator opening above a forest of placards",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 16,
+          "text": "Read that sharp black lettering towering above the crowd: End segregated rules in public schools. We demand voting rights now. Jobs for all now. August twenty-eighth, nineteen sixty-three — Washington D.C. is witnessing a turning point."
+        },
+        {
+          "id": "b1",
+          "label": "2. Notice the Word Jobs",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "sharp, observant British curator focusing on the matching printed banners",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.35,
+          "originX": 66,
+          "originY": 12,
+          "text": "People often forget the march’s full title: the March on Washington for Jobs and Freedom. Look closely at those identical printed signs — no scrawled cardboard here. Organisers crafted clean, dignified banners so television cameras across America could read every single demand instantly."
+        },
+        {
+          "id": "b2",
+          "label": "3. The Elder Statesman at the Centre",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "warm, respectful British historian zooming onto A. Philip Randolph",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.5,
+          "originX": 46,
+          "originY": 42,
+          "text": "Right beneath the voting-rights sign beams A. Philip Randolph, the grey-haired union leader who first proposed a march on Washington way back in nineteen forty-one. Twenty-two years later, he is finally watching his dream come true."
+        },
+        {
+          "id": "b3",
+          "label": "4. Hands Linked Across America",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "moved, precise British curator panning across the joined hands in the front row",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.25,
+          "originX": 54,
+          "originY": 60,
+          "text": "Follow their wrists down the front row. Randolph clasps hands with white labour boss Walter Reuther beside civil rights leaders Whitney Young, Roy Wilkins, and Arnold Aronson — every suit lapel sporting the exact same round march badge. Martin Luther King would deliver his famous speech later at the Lincoln Memorial, yet this frame captures the broad coalition that built it."
+        },
+        {
+          "id": "b4",
+          "label": "5. A Hundred Thousand Quiet Steps",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "reflective British historian panning across the densely packed faces behind",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.1,
+          "originX": 25,
+          "originY": 32,
+          "text": "Look behind the famous suits to the smiling eyes, sunglasses, and paper hats reading Fair Employment. Roughly two hundred and fifty thousand citizens packed the National Mall peacefully — proving calm moral courage could shake the White House and Congress."
+        },
+        {
+          "id": "b5",
+          "label": "6. Law Follows the March",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "isPullBack": true,
+          "style": "steady, resonant British BBC Radio 4 closer pulling back over the whole crowd",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Within two years, Congress passed both the Civil Rights Act of nineteen sixty-four and the Voting Rights Act of nineteen sixty-five. Yet look back at Rowland Scherman’s photograph — it began with ordinary people linking hands and holding their demands high enough for the whole nation to read."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_berlin_wall_crane_1989",
+      "mode": "source_tour",
+      "title": "Lifting the Berlin Wall",
+      "eyebrow": "SSgt. F. Lee Corkran · 21 December 1989 Photograph (USAF)",
+      "image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
+      "credit": "SSgt. F. Lee Corkran, US Air Force · US National Archives · Public Domain.",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the bright green crane hook lifting a concrete slice right out of the Berlin Wall — or press Listen.",
+        "targetX": 37,
+        "targetY": 42,
+        "radius": 15,
+        "hitText": "Got it — a single slice lifted clean out right before the Brandenburg Gate!",
+        "missText": "Trace upward from the vertical crack in the white painted concrete wall..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did the photographer wait for floodlights at night beside the Brandenburg Gate to shoot this single concrete slab hanging in mid-air?",
+          "tip": "Compare the Cold War symbol of division (28 years of watchtowers and armed concrete) with the peaceful German flag flying above it."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Built starting in August 1961, the Berlin Wall split one city — and divided families — for twenty-eight years.",
+            "After East German citizens poured peacefully through border gates on 9 November 1989, demolition work began around the Brandenburg Gate in December.",
+            "On the left concrete panel, red graffiti reads “Irgendwann fällt jede [Mauer]” — “Eventually every wall falls.”"
+          ],
+          "task": "Write a 3-sentence wall plaque combining the red graffiti, the hoisted slab, and the Brandenburg Gate to explain why 1989 became a global symbol of hope."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the painted red German slogan on the left wall, and Pin 2 on the East German guards quietly watching from the lowered barrier."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 31,
+          "y": 32,
+          "cue": "Mobile crane",
+          "prompt": "An East German crane lifting its own government’s most infamous barrier!"
+        },
+        {
+          "num": 2,
+          "x": 20,
+          "y": 56,
+          "cue": "Red graffiti",
+          "prompt": "“Irgendwann fällt jede...” — “Eventually every wall falls.”"
+        },
+        {
+          "num": 3,
+          "x": 76,
+          "y": 18,
+          "cue": "Quadriga & flag",
+          "prompt": "The horse-drawn chariot atop the Brandenburg Gate glows floodlit in darkness."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. A Gap in the Night",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "vivid, hushed British BBC Radio 4 curator opening beneath floodlit Berlin darkness",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 1.65,
+          "originX": 38,
+          "originY": 42,
+          "text": "December twenty-first, nineteen eighty-nine. Under harsh white floodlights in freezing Berlin air, a green mobile crane lowers its black-and-yellow hook — and plucks a solid slab right out of the world’s most infamous concrete barrier."
+        },
+        {
+          "id": "b1",
+          "label": "2. Eventually Every Wall Falls",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "quiet, moving British historian zooming onto the red graffiti left of the gap",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.35,
+          "originX": 20,
+          "originY": 56,
+          "text": "Look right beside the jagged crack painted onto the West Berlin side. Big red letters read Irgendwann fällt jede — German for “Eventually every wall falls.” Painted years before anyone dared believe it, those words are literally splitting open in real time."
+        },
+        {
+          "id": "b2",
+          "label": "3. Floodlit Brandenburg Gate",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "awed British curator gliding right across to the Brandenburg Gate",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2,
+          "originX": 72,
+          "originY": 32,
+          "text": "Beyond the opening rises the mighty Brandenburg Gate, bathed in eerie emerald light against the black sky. Right at the top gleams the chariot statue — and fluttering above it in darkness flies a proud flag where concrete had kept East and West apart for twenty-eight long years."
+        },
+        {
+          "id": "b3",
+          "label": "4. Guards Watching in Silence",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "thoughtful, measured British historian pointing at the figures on top of the wall",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.25,
+          "originX": 84,
+          "originY": 58,
+          "text": "Spot the three uniformed East German border guards perched calmly atop the right-hand ledge, shining pocket cameras and watching workers dismantle their own border. Not long before, crossing this empty strip meant risking a rifle shot."
+        },
+        {
+          "id": "b4",
+          "label": "5. Ordinary People Made It Possible",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "grounded British curator looking down at the cluster of civilians and officers",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 74,
+          "text": "Down in the glowing gap stand soldiers and officials in wool coats alongside ordinary onlookers — no riot shields, no tanks, just calm winter breath in cold air. Weeks of peaceful candlelight marches had opened what armies could not."
+        },
+        {
+          "id": "b5",
+          "label": "6. History Reopens a City",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "warm, resonant British BBC Radio 4 closer pulling back over wall and gate",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Three days later, Berliners celebrated Christmas strolling straight through that gate as one city again. One crane hook, one concrete slab — and the Cold War division of Europe was finally coming home."
+        }
+      ]
     }
   ]
 }

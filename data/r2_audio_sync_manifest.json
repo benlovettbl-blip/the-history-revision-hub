@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-29T17:51:34.809Z",
+  "updatedAt": "2026-12-29T18:16:10.173Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -5345,11 +5345,11 @@
       "uploadedAt": "2026-11-30T09:23:34.512Z"
     },
     "audio/lessons/crime_punishment/lesson_1_2_b5.mp3": {
-      "sha256": "fa7c2f41bf44943ceffc3295afa0bb39c28834873b2d04f20a389d3be92e139a",
-      "md5": "ef79d91375afcc26ec100c9428788170",
-      "bytes": 197612,
-      "mtimeMs": 1795993199970,
-      "uploadedAt": "2026-11-30T09:23:34.519Z"
+      "sha256": "02a95ca3529caf2b027d04c41435dcc9b976794e0bd98d0e3f3f49ffd7ab3db5",
+      "md5": "d6bd2573b4c87ad3e129c1b156854fbd",
+      "bytes": 208461,
+      "mtimeMs": 1798567262834,
+      "uploadedAt": "2026-12-29T18:16:09.312Z"
     },
     "audio/lessons/cold_war/lesson_4_b2.mp3": {
       "sha256": "5dd6336df311c18e3d2bce42070e943e2ce7e162c68c55ee4ead54086a22f0f3",
@@ -5758,11 +5758,11 @@
       "uploadedAt": "2026-11-30T09:23:34.973Z"
     },
     "audio/lessons/crime_punishment/lesson_4_3_b1.mp3": {
-      "sha256": "4a71a2ec31618464bd38b837223c97b3a6388d0aa7036340f8990690e99da166",
-      "md5": "a120d6bc848dd1bf912dd28967832e41",
-      "bytes": 265868,
-      "mtimeMs": 1796513728796,
-      "uploadedAt": "2026-12-05T23:38:18.879Z"
+      "sha256": "8aad29dbd725637db8c39daafe61c873e5350db38579d9cc35217873438c0661",
+      "md5": "31a02cd051c6e09fb9284b039ce3a52d",
+      "bytes": 220653,
+      "mtimeMs": 1798567272234,
+      "uploadedAt": "2026-12-29T18:16:09.441Z"
     },
     "audio/lessons/crime_punishment/lesson_4_2_b5.mp3": {
       "sha256": "f34ac5e5512c8042f6f32ecc2d8862c15408a4bba0350528fe18748a7c1c98e8",
@@ -5807,11 +5807,11 @@
       "uploadedAt": "2026-11-30T09:23:35.018Z"
     },
     "audio/lessons/crime_punishment/lesson_4_4_b1.mp3": {
-      "sha256": "64579ae58f03652974a8f93b28bc0b4064e1aa04c361d5642c6cf315570ed499",
-      "md5": "b30261a178d237eeb9c0b62e61857c31",
-      "bytes": 222860,
-      "mtimeMs": 1795993429971,
-      "uploadedAt": "2026-11-30T09:23:35.022Z"
+      "sha256": "f758b49bdb0e9ca5c4c802c82ff6e9225fc9acf3a9b0457b4d379ea10adeee17",
+      "md5": "11069f8127c6e0aa91e2a2b593f210b9",
+      "bytes": 220845,
+      "mtimeMs": 1798567280215,
+      "uploadedAt": "2026-12-29T18:16:09.323Z"
     },
     "audio/lessons/crime_punishment/lesson_4_4_b5.mp3": {
       "sha256": "e23d7dfe08ca304b0a6f98aad321312e86f4f3b148157886cab402d3e17ad5c0",
@@ -5954,11 +5954,11 @@
       "uploadedAt": "2026-11-30T09:23:35.189Z"
     },
     "audio/lessons/crime_punishment/timings.json": {
-      "sha256": "bd4335c526ca7db2a38a53c6a3b22494dbd21370d6c26212490fdce2054982cc",
-      "md5": "bee9b0d9ca2d7ecdafe630bbdc4f331e",
-      "bytes": 37325,
-      "mtimeMs": 1798045288771,
-      "uploadedAt": "2026-12-23T17:01:39.168Z"
+      "sha256": "9bcfe75b6de5ae6dcd4301f57a05adc835408558833d06543e71a03ee3573910",
+      "md5": "97789a502608bab15f7a83b13aa3336f",
+      "bytes": 37278,
+      "mtimeMs": 1798567282295,
+      "uploadedAt": "2026-12-29T18:16:09.366Z"
     },
     "audio/lessons/crime_punishment/lesson_5_4_b1.mp3": {
       "sha256": "797b90b0be2fabb0273afd8115830266bf77d739c983e6603d24b486a191d2cf",
@@ -6185,11 +6185,11 @@
       "uploadedAt": "2026-12-12T21:28:03.293Z"
     },
     "audio/lessons/edexcel_medicine/lesson_1_5_b5.mp3": {
-      "sha256": "b75c6a4787ad49257e543aa2f3052fd5b21bc142fa9cdafa8c73c8a72bd90f44",
-      "md5": "1235ab0a4637dd39e52424276700287b",
-      "bytes": 213260,
-      "mtimeMs": 1797110619439,
-      "uploadedAt": "2026-12-12T21:28:03.310Z"
+      "sha256": "204c71783418d43aa7cc51f7adf0c13fb9bc0db3051cec88f89d0894e05ae6f0",
+      "md5": "d56eee02fd44880814f87917740abaaf",
+      "bytes": 213549,
+      "mtimeMs": 1798567210293,
+      "uploadedAt": "2026-12-29T18:16:09.373Z"
     },
     "audio/lessons/edexcel_medicine/lesson_1_5_prologue.mp3": {
       "sha256": "7649fa244cf214a6cbb56ccd26397344431fdae818bb7b319ce2d00b2e82db7e",
@@ -6430,11 +6430,11 @@
       "uploadedAt": "2026-12-12T21:28:03.608Z"
     },
     "audio/lessons/edexcel_medicine/lesson_3_2_b5.mp3": {
-      "sha256": "5965516a56665ab7b52601b776323c1249bcfd74660d8b56be481715ca906ed4",
-      "md5": "cf7923e28271607cd683270a200ee221",
-      "bytes": 171404,
-      "mtimeMs": 1797110610201,
-      "uploadedAt": "2026-12-12T21:28:03.656Z"
+      "sha256": "68fc358c7a203063accc830d92d0b51fa18c7d0ef1c624b543ddb478afcaab98",
+      "md5": "83d532870655a78721b9f17a7366d275",
+      "bytes": 226701,
+      "mtimeMs": 1798567218604,
+      "uploadedAt": "2026-12-29T18:16:09.400Z"
     },
     "audio/lessons/edexcel_medicine/lesson_3_2_b1.mp3": {
       "sha256": "d17b7382fd35bd136fb2893ba3b67b659fa4879587485840bcd68186e44e90c2",
@@ -6465,11 +6465,11 @@
       "uploadedAt": "2026-12-12T21:28:03.572Z"
     },
     "audio/lessons/edexcel_medicine/lesson_3_1_b3.mp3": {
-      "sha256": "b8096436925778e7c4b63d556bc64ef37819b4360df65fcf2443f1047e07deee",
-      "md5": "bbb2ef0659a16f916caa6f0dece5da67",
-      "bytes": 186668,
-      "mtimeMs": 1797110606827,
-      "uploadedAt": "2026-12-12T21:28:03.703Z"
+      "sha256": "adeeb2887cc4979016e7c13cca4a45f94f527945e510d9ccc5db562215c6000d",
+      "md5": "53e91bd915f683010a3b0b198b55d8ab",
+      "bytes": 218829,
+      "mtimeMs": 1798567214564,
+      "uploadedAt": "2026-12-29T18:16:09.332Z"
     },
     "audio/lessons/edexcel_medicine/lesson_3_3_b1.mp3": {
       "sha256": "6883cc71cd961ae305c003e683fb7cf19988d3a70b7c321da686c4ca9949bc64",
@@ -6640,11 +6640,11 @@
       "uploadedAt": "2026-12-12T21:28:03.907Z"
     },
     "audio/lessons/edexcel_medicine/lesson_4_1_b5.mp3": {
-      "sha256": "ab3279db3930a748a8169d85bfeb85832f7521083986a6a40016326de2df9c6f",
-      "md5": "d56ea819ec9f4447e321bbd8ce047d68",
-      "bytes": 155084,
-      "mtimeMs": 1797110700342,
-      "uploadedAt": "2026-12-12T21:28:03.943Z"
+      "sha256": "b18eea09e80c655ec778b42af0587ca250a41b06a792173eab0701b241e9653f",
+      "md5": "f34f51e9b7510c06c8f325610db3842f",
+      "bytes": 202701,
+      "mtimeMs": 1798567222276,
+      "uploadedAt": "2026-12-29T18:16:09.338Z"
     },
     "audio/lessons/edexcel_medicine/lesson_4_2_b5.mp3": {
       "sha256": "1392633b16babb879e5a1de97d69f9d382eddd04055fbf246b21deba00d4a449",
@@ -6703,11 +6703,11 @@
       "uploadedAt": "2026-12-12T21:28:03.976Z"
     },
     "audio/lessons/edexcel_medicine/lesson_4_3_b4.mp3": {
-      "sha256": "ccf5396f397d6a5453286eb6eea06b31354b56131ea29c347967edebd91ed89b",
-      "md5": "18e2a906a5e282f9e6fc8ea52d705e93",
-      "bytes": 184076,
-      "mtimeMs": 1797110704892,
-      "uploadedAt": "2026-12-12T21:28:04.007Z"
+      "sha256": "0f6ca723732c02e29c67c0f8d74ace69a64a591f112d9bfa5040919bbd286175",
+      "md5": "b1e37121d952689659719a610bbd4830",
+      "bytes": 197613,
+      "mtimeMs": 1798567228537,
+      "uploadedAt": "2026-12-29T18:16:09.389Z"
     },
     "audio/lessons/edexcel_medicine/lesson_4_4_b1.mp3": {
       "sha256": "92ec662b3238292a9094cfa096c267705fd64139eb7b6ceaa02862a3e357ab47",
@@ -6738,11 +6738,11 @@
       "uploadedAt": "2026-12-12T21:28:04.026Z"
     },
     "audio/lessons/edexcel_medicine/lesson_4_3_b2.mp3": {
-      "sha256": "7b1b7e5715cbf3ebf4c0c23bc2cdd736f518c33f0897da9feaa6541b20153fcb",
-      "md5": "621de5eb7730349adad3d70f0dfdebfe",
-      "bytes": 200780,
-      "mtimeMs": 1797110703935,
-      "uploadedAt": "2026-12-12T21:28:03.985Z"
+      "sha256": "27d26be4caf7439156a0a0cd39ea68a365abd1f307548da039b6a2617aa04342",
+      "md5": "750e95cfa568fcb43ed7fb0d938473c2",
+      "bytes": 202221,
+      "mtimeMs": 1798567225910,
+      "uploadedAt": "2026-12-29T18:16:09.343Z"
     },
     "audio/lessons/edexcel_medicine/lesson_4_5_b1.mp3": {
       "sha256": "c90dd9182e1addcdf882f6b9510827a2a34897b413392f36b6fc7fdaa722fa60",
@@ -6780,11 +6780,11 @@
       "uploadedAt": "2026-12-12T21:28:03.990Z"
     },
     "audio/lessons/edexcel_medicine/lesson_4_5_b5.mp3": {
-      "sha256": "72ac3919463c1a2947cf17d2f829827707eea81fe63d35e6eab21a6cc9c1cbc3",
-      "md5": "677f643d698f85f7e7e82c4d0ff23897",
-      "bytes": 181004,
-      "mtimeMs": 1797110764283,
-      "uploadedAt": "2026-12-12T21:28:04.142Z"
+      "sha256": "e44b300a0bc7faee3631d6a1c35831aada9370c1c0e2eebbf8d00e5040211ffc",
+      "md5": "e0f40ba60ef8967c28c6fde4d77c54d1",
+      "bytes": 196461,
+      "mtimeMs": 1798567230978,
+      "uploadedAt": "2026-12-29T18:16:09.355Z"
     },
     "audio/lessons/edexcel_medicine/lesson_4_5_b4.mp3": {
       "sha256": "6aad19d9843dd3be8d5ff9a713ffee2b69525d28b2466b374ceec4f52b63a256",
@@ -6829,11 +6829,11 @@
       "uploadedAt": "2026-12-12T21:28:04.151Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_1_b3.mp3": {
-      "sha256": "b56f8ebc996755b39b6c4ac7dfd48bc89a8f1eac9bcd97b91a5fcddcfea7b831",
-      "md5": "c843ac95aae3f0c0663ef1830b427008",
-      "bytes": 183596,
-      "mtimeMs": 1797110766271,
-      "uploadedAt": "2026-12-12T21:28:04.160Z"
+      "sha256": "c56011ed3d8e9b1415146b1ffeff1cebe1ac04473c0219bdcc164bb9ba8baad8",
+      "md5": "c463615d4eaeda1c5b1ff56b04e8635a",
+      "bytes": 185133,
+      "mtimeMs": 1798567234891,
+      "uploadedAt": "2026-12-29T18:16:09.410Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_1_b5.mp3": {
       "sha256": "9fbb4a6351072167adf3551ef1e9883d909b900c27a6801469a78944f4dc51f5",
@@ -6969,11 +6969,11 @@
       "uploadedAt": "2026-12-12T21:28:04.322Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_4_b4.mp3": {
-      "sha256": "6d1bdece26aea3df5f00bc4ae8bb19b5d9fa20bad5da34a788f71c37477e232f",
-      "md5": "02bd3a86b44fb6f4beec43584fe77bef",
-      "bytes": 195501,
-      "mtimeMs": 1798045271768,
-      "uploadedAt": "2026-12-23T17:01:39.301Z"
+      "sha256": "d8258090915e3470914e2279225ba4daefc263528b97a7942e22d082494c31d1",
+      "md5": "5a51761264991a5068f14ec455512d05",
+      "bytes": 203949,
+      "mtimeMs": 1798567240704,
+      "uploadedAt": "2026-12-29T18:16:09.554Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_4_prologue.mp3": {
       "sha256": "88a1248a5005244f9138fac3248a3f412423a9537c5b923f4b20da1d43b49b6b",
@@ -7025,11 +7025,11 @@
       "uploadedAt": "2026-12-12T21:28:04.330Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_4_b1.mp3": {
-      "sha256": "fe4b547bb1868dba2d3ec8e2cc25c428bd01cff87e8830eaa71a97af7ec1e397",
-      "md5": "c226258725c97b673b8af1ed24e5f0b9",
-      "bytes": 200876,
-      "mtimeMs": 1797110756436,
-      "uploadedAt": "2026-12-12T21:28:04.370Z"
+      "sha256": "99088c11a87c2bc5a77522f4b101288a6794bd31a3107efd60778bde5aa5c7e5",
+      "md5": "a069db1f1253a429d9c36e1d96fdf925",
+      "bytes": 194157,
+      "mtimeMs": 1798567237977,
+      "uploadedAt": "2026-12-29T18:16:09.395Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_5_b5.mp3": {
       "sha256": "11889c20953109b7015e04d7a134378cabae7e7c9dfefb71dce1e4b442e0886f",
@@ -7067,11 +7067,11 @@
       "uploadedAt": "2026-12-12T21:28:04.498Z"
     },
     "audio/lessons/edexcel_medicine/timings.json": {
-      "sha256": "1a33526478ca361c5ce0fd60f71ee4b2612fb95d7ad59848adeece3608bae176",
-      "md5": "a461515459be084b9ddcdccc995c7032",
-      "bytes": 45076,
-      "mtimeMs": 1798045273060,
-      "uploadedAt": "2026-12-23T17:01:39.166Z"
+      "sha256": "fc4f5dfac0797ce8d94812677158bd5fc72b8c9ce1e170703d9b69937c3a36e4",
+      "md5": "b7b28d502c650a1b625528292bb13020",
+      "bytes": 45252,
+      "mtimeMs": 1798567253785,
+      "uploadedAt": "2026-12-29T18:16:09.430Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_6_prologue.mp3": {
       "sha256": "1012d691aa95586ecd710ecbe85f3acb6dce8cb36de1785c4b389b14022d044f",
@@ -7095,11 +7095,11 @@
       "uploadedAt": "2026-12-12T21:28:04.558Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_6_b5.mp3": {
-      "sha256": "7d35f313bd778e73bf7a2dfa3079e68fb0da6a49f702c3b2a10ec088c593cf0d",
-      "md5": "f1a6cefa0bcc0d992ccb9559bf64c223",
-      "bytes": 192236,
-      "mtimeMs": 1797110734521,
-      "uploadedAt": "2026-12-12T21:28:04.485Z"
+      "sha256": "6a51ed0557562cb1576a6ca8b14ad8355387fad9422b68c364a984b990b2ecc0",
+      "md5": "b100798e9ea02eb1bfe8b75d415b5772",
+      "bytes": 228141,
+      "mtimeMs": 1798567242850,
+      "uploadedAt": "2026-12-29T18:16:09.446Z"
     },
     "audio/lessons/eee/lesson_1_1_b2.mp3": {
       "sha256": "c58bc15422b74db52fad61563f52ec6bfab38ad0baaad3c7cdaaec1934ff6ddf",
@@ -11890,11 +11890,11 @@
       "uploadedAt": "2026-12-12T21:46:42.017Z"
     },
     "audio/lessons/migrants_britain/lesson_1_b3.mp3": {
-      "sha256": "298b087dae0f0dead489dc1b3e315001ea749f8be1a7fc093522eb3b79dee2ca",
-      "md5": "d8da7d2dc8f3b19e45c197f86eff9dac",
-      "bytes": 251468,
-      "mtimeMs": 1795993654834,
-      "uploadedAt": "2026-11-30T09:23:41.709Z"
+      "sha256": "c2aba05e01d12a7c75882f0d695d0c79d32dee6256bd84ac87b1480da6d7fd16",
+      "md5": "e2a0c9527e470c6a1514bbfe3ac5106b",
+      "bytes": 247725,
+      "mtimeMs": 1798567488879,
+      "uploadedAt": "2026-12-29T18:16:09.651Z"
     },
     "audio/lessons/migrants_britain/lesson_1_b2.mp3": {
       "sha256": "b820cb0142c64611da09b45c7b04c8a763ab8f9c7cd6906a5d1a225fb8253ee8",
@@ -12590,11 +12590,11 @@
       "uploadedAt": "2026-11-30T09:23:42.445Z"
     },
     "audio/lessons/migrants_britain/timings.json": {
-      "sha256": "4d6e5da4c57bc4f99e84fac8d7d97068c18e625d0cba872cb1a6d5a248a7f2d6",
-      "md5": "f0b58a1ffe834334f482f70fe436b627",
-      "bytes": 44575,
-      "mtimeMs": 1797614649156,
-      "uploadedAt": "2026-12-23T17:01:39.594Z"
+      "sha256": "1072ab390997591ca251c2ff146c00dde72c3cb710cf0f56b43c4b119c12bdf1",
+      "md5": "24bffe835d92ba8b89f5e70f5acd395d",
+      "bytes": 41065,
+      "mtimeMs": 1798567489181,
+      "uploadedAt": "2026-12-29T18:16:09.596Z"
     },
     "audio/lessons/migrants_britain/lesson_9_b2.mp3": {
       "sha256": "dbfb5ecfb2aa7177272f3b7d2c6e1399974f7def50a772d9187760ef5cb3b3d8",
@@ -15901,11 +15901,11 @@
       "uploadedAt": "2026-11-30T09:23:46.358Z"
     },
     "audio/lessons/usa/lesson_4_4_b2.mp3": {
-      "sha256": "ac7fcbed02dd5505fee00e910d7d918f79ad60ca1b7a8d9f0007f518f9acb37b",
-      "md5": "69bcecc4f13a1013352e8fcda6e49aaa",
-      "bytes": 250028,
-      "mtimeMs": 1795995697323,
-      "uploadedAt": "2026-11-30T09:23:46.362Z"
+      "sha256": "20ee1d6ee35886635f0c55440a22282984a1872320dae3b57eb637601c44c58f",
+      "md5": "7e64caf66d30e82764a6579535d1112d",
+      "bytes": 256365,
+      "mtimeMs": 1798567646130,
+      "uploadedAt": "2026-12-29T18:16:09.808Z"
     },
     "audio/lessons/usa/lesson_4_1_b4.mp3": {
       "sha256": "46bc7e7dba763176e651c723ebec5f611a9811dee90b4bc916d4020d711da57b",
@@ -15915,11 +15915,11 @@
       "uploadedAt": "2026-11-30T09:23:46.373Z"
     },
     "audio/lessons/usa/timings.json": {
-      "sha256": "c13295137b8fa6e3c776f7daad8247b592f38972904759b155bead5e3dd5a01d",
-      "md5": "e6fa9264e28244da5893aa4148f06aca",
-      "bytes": 29539,
-      "mtimeMs": 1798066872603,
-      "uploadedAt": "2026-12-23T23:23:37.927Z"
+      "sha256": "862a197640332608d322be14451c3293ff386595b7d12ebe16c88cd70b0410e3",
+      "md5": "a64ce6d26e54397fa19fb6906a1b4c6c",
+      "bytes": 29540,
+      "mtimeMs": 1798567647786,
+      "uploadedAt": "2026-12-29T18:16:09.817Z"
     },
     "audio/lessons/usa/lesson_4_4_b5.mp3": {
       "sha256": "8c6204a1ed1664dc649ec916d1395db3e5146951aaa5ab2640fc18bbc7164892",
@@ -16237,11 +16237,11 @@
       "uploadedAt": "2026-12-15T09:31:46.601Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_1_b3.mp3": {
-      "sha256": "b15a958b491192eac662b233a6db16ca1f197d6161a1282e8bc56d50b4399a55",
-      "md5": "3959082f5e40aefd84419831ca11dc33",
-      "bytes": 201932,
-      "mtimeMs": 1797322888820,
-      "uploadedAt": "2026-12-15T08:23:46.597Z"
+      "sha256": "7f03b9feb2cd6b7247a05111d103d356ab56d0f372a4d134df8f37920e64c21f",
+      "md5": "3c87accedf18d4ef7118423473f5a7f3",
+      "bytes": 185613,
+      "mtimeMs": 1798567609660,
+      "uploadedAt": "2026-12-29T18:16:10.091Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_1_b4.mp3": {
       "sha256": "4c18841df7d4c19a054c08fe291257e2d938df95fe4959cf72dace655fc261f6",
@@ -16412,11 +16412,11 @@
       "uploadedAt": "2026-12-15T09:31:46.990Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_1_b5.mp3": {
-      "sha256": "e8698146c8638517c68149cf39d1392775eeba6f51388b569077996fb3515804",
-      "md5": "5b720e56623d8d37d389250dc4f97424",
-      "bytes": 189068,
-      "mtimeMs": 1797322861591,
-      "uploadedAt": "2026-12-15T08:23:46.966Z"
+      "sha256": "c9a42cb1b1122d2597d3176fbea79656b51ba5868b6daf16f750a0cf6029f8b8",
+      "md5": "fccf4f8ebe33d4a140b8722104419954",
+      "bytes": 205965,
+      "mtimeMs": 1798567612449,
+      "uploadedAt": "2026-12-29T18:16:10.124Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_2_b2.mp3": {
       "sha256": "cbbab4e351436b3dcace63d69b1991bcabe900ac3d0a0189a3e354afa18b6d46",
@@ -16524,11 +16524,11 @@
       "uploadedAt": "2026-12-15T08:23:46.765Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_4_b2.mp3": {
-      "sha256": "91ed9cb29d407aaf21983532eac73114a62bf2b58dfa8e81b7492e6c64174a47",
-      "md5": "dc6a64f594d7b73cf5bb384ff04f45e6",
-      "bytes": 194924,
-      "mtimeMs": 1797322872089,
-      "uploadedAt": "2026-12-15T08:23:47.073Z"
+      "sha256": "8208665c16d7a2881ed6cf0d944cf702a393cb12d3eeaaab7b8b14979a6baf05",
+      "md5": "b4d94df9ce3165efe532012dac17710e",
+      "bytes": 191373,
+      "mtimeMs": 1798567615813,
+      "uploadedAt": "2026-12-29T18:16:10.167Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_4_prologue.mp3": {
       "sha256": "262acccc6657741f54261fb98b54821063a13e975c1bedc0d95314f800a32482",
@@ -16741,11 +16741,11 @@
       "uploadedAt": "2026-12-15T09:31:46.867Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_1_b4.mp3": {
-      "sha256": "42cfe40379ae55e0f2922a461fef7330a95b49457b488f41d12ce1d57cc3578d",
-      "md5": "e45966b3590f87b589b629b1684279af",
-      "bytes": 207212,
-      "mtimeMs": 1797323005616,
-      "uploadedAt": "2026-12-15T08:23:47.374Z"
+      "sha256": "f6ad57e67f17da308727a7e93b70db7ccd63b668df7c004d991219cdfd0d9d0d",
+      "md5": "69047fc318d01ccf3a741208d516e2f3",
+      "bytes": 205965,
+      "mtimeMs": 1798567618844,
+      "uploadedAt": "2026-12-29T18:16:10.150Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_1_b5.mp3": {
       "sha256": "307b5e875b112f55c7fa1de5f66902b0df944484b12a6560f80a1b3cb0a80a8b",
@@ -16853,11 +16853,11 @@
       "uploadedAt": "2026-12-15T08:23:47.603Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_4_b1.mp3": {
-      "sha256": "c6697b01f38c3d60972efd867cbe2f010be0b64de6d2dfb237942ea1142e886e",
-      "md5": "375a9caaa7474b4fbd3c459523187920",
-      "bytes": 211052,
-      "mtimeMs": 1797323011730,
-      "uploadedAt": "2026-12-15T08:23:47.527Z"
+      "sha256": "a5c869154bf5f14f9dd1e28581b99ee908caae6093a582c5589e1c47cb14f028",
+      "md5": "40236cbeca9a730efb2e5df52fb23e89",
+      "bytes": 224397,
+      "mtimeMs": 1798567622668,
+      "uploadedAt": "2026-12-29T18:16:10.135Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_3_prologue.mp3": {
       "sha256": "de5f746c2a39a74dddd364729cb16fb82fde36e5287c62a739ee01d1e87f0f86",
@@ -16951,11 +16951,11 @@
       "uploadedAt": "2026-11-30T09:23:47.558Z"
     },
     "audio/lessons/weimar_nazi_germany/timings.json": {
-      "sha256": "2d7fc331faade5476ce936aa0e96d00a03bdb448a4c9f718b9dabd9bf67dd40c",
-      "md5": "3b31b1dd95c1946f868f4992d805712d",
-      "bytes": 29097,
-      "mtimeMs": 1798067139934,
-      "uploadedAt": "2026-12-23T23:23:38.044Z"
+      "sha256": "e1d06421d32a4df0ef44fa2a8068937a29edbbeaf4d2108dc35545e7a07ba564",
+      "md5": "0e4b48d8da4b23302e23ce2ef360ee12",
+      "bytes": 29087,
+      "mtimeMs": 1798567630227,
+      "uploadedAt": "2026-12-29T18:16:10.173Z"
     },
     "audio/reading/first_british_empire/r2.mp3": {
       "sha256": "7cd6d5c36c52825e24f8c4923db2eb2facad279cde4248dcea3a6b86a58b846c",
@@ -71215,11 +71215,11 @@
       "uploadedAt": "2026-12-05T19:08:13.321Z"
     },
     "audio/lessons/russia_soviet_union/lesson_1_1_b4.mp3": {
-      "sha256": "138a80a67c93aee6aa6c53689c3e435659f0f471de39d8ed6a958972c8b3fde2",
-      "md5": "106c56160452ce1d29d15cd6dbe16f7d",
-      "bytes": 186860,
-      "mtimeMs": 1796497021634,
-      "uploadedAt": "2026-12-05T19:08:13.374Z"
+      "sha256": "c63757f4e4565c78ae115485a7a8184c6d258074d1d4373af51eb4264bca8e81",
+      "md5": "33932c68bf234ff3af1bc0a4c2d7b057",
+      "bytes": 198957,
+      "mtimeMs": 1798567784765,
+      "uploadedAt": "2026-12-29T18:16:09.697Z"
     },
     "audio/lessons/russia_soviet_union/lesson_1_2_prologue.mp3": {
       "sha256": "4c3e50816ce569f94815edac39501af98e4173808f337988b61a967fe8a75405",
@@ -71236,11 +71236,11 @@
       "uploadedAt": "2026-12-05T19:08:13.419Z"
     },
     "audio/lessons/russia_soviet_union/lesson_1_3_b1.mp3": {
-      "sha256": "e96db499d47f89c36f70e767d8a1036ef7abc5754e73065984e83ef33246f250",
-      "md5": "7279c6448eb8b8c25d368a7a951063b6",
-      "bytes": 203084,
-      "mtimeMs": 1796497049225,
-      "uploadedAt": "2026-12-05T19:08:13.424Z"
+      "sha256": "321a4926068d2bb38b649a60d64021b62aa74d96643852676126e07573679373",
+      "md5": "01b0f6ae3a790c04aaeddd39da624aca",
+      "bytes": 176589,
+      "mtimeMs": 1798567786160,
+      "uploadedAt": "2026-12-29T18:16:09.738Z"
     },
     "audio/lessons/russia_soviet_union/lesson_1_3_b3.mp3": {
       "sha256": "f1cb3740d2d96cd9be7b7bc1c0db5f7c3828dabf549ede014c93b1531ad8a49e",
@@ -71278,11 +71278,11 @@
       "uploadedAt": "2026-12-05T19:08:13.474Z"
     },
     "audio/lessons/russia_soviet_union/lesson_1_1_b2.mp3": {
-      "sha256": "0f95f5c414b39423647bd939840678b5d69f9bfa96a5fc27f8946c1d8f97fbf8",
-      "md5": "415b6c93dca89df167e4fd7e850a18a6",
-      "bytes": 187916,
-      "mtimeMs": 1796497015570,
-      "uploadedAt": "2026-12-05T19:08:13.476Z"
+      "sha256": "929ff22202ade8644ccffce07dfdc33707a9eaaa66a206e911f706a1c17c3587",
+      "md5": "72f82c5087a3c4f03b494636c1b3a459",
+      "bytes": 207501,
+      "mtimeMs": 1798567784056,
+      "uploadedAt": "2026-12-29T18:16:09.667Z"
     },
     "audio/lessons/russia_soviet_union/lesson_1_3_b4.mp3": {
       "sha256": "efbe480ba2bfa954da072800e2abbb134890a89d9a78116c1697ef76ef4993dc",
@@ -71460,11 +71460,11 @@
       "uploadedAt": "2026-12-15T10:52:34.999Z"
     },
     "audio/lessons/russia_soviet_union/lesson_2_4_b3.mp3": {
-      "sha256": "fde42fb4de0be1fb598350767ae68cd09bfb04411a829d117ca39e5265e446f7",
-      "md5": "e5dde45253da1f13d90587f8264ef242",
-      "bytes": 206060,
-      "mtimeMs": 1796497121274,
-      "uploadedAt": "2026-12-05T19:08:14.030Z"
+      "sha256": "c0b7327427105cd5ae0cccec70301ff79f6ac042ba9e47d389b35e5ad7cb94f9",
+      "md5": "359e80a39a99fbdb075e6dc03e0e39d4",
+      "bytes": 207693,
+      "mtimeMs": 1798567787191,
+      "uploadedAt": "2026-12-29T18:16:09.663Z"
     },
     "audio/lessons/russia_soviet_union/lesson_2_3_b5.mp3": {
       "sha256": "19261a1fcdb68e401f531995505b89cf2d28a7e4a602f39dd069eb417097eddc",
@@ -71579,18 +71579,18 @@
       "uploadedAt": "2026-12-05T19:08:14.258Z"
     },
     "audio/lessons/russia_soviet_union/lesson_3_2_b4.mp3": {
-      "sha256": "86a60bb27f63796f69aca4b7398ef1e02e0dfbee496e1dbc7d38ca598ebfff22",
-      "md5": "9d7d8eb78a06d86fb543a9a71ed22c40",
-      "bytes": 217389,
-      "mtimeMs": 1798066936688,
-      "uploadedAt": "2026-12-23T23:23:37.673Z"
+      "sha256": "ba0204157696616470d95ea67f5ed23da73bf48cdd80122e00626c8b59f25c1f",
+      "md5": "c0764b01fcfac56d434654b4580e6625",
+      "bytes": 217197,
+      "mtimeMs": 1798567789052,
+      "uploadedAt": "2026-12-29T18:16:09.798Z"
     },
     "audio/lessons/russia_soviet_union/lesson_3_1_b5.mp3": {
-      "sha256": "11249b7327f0e49f89ac40115a281c17f5ecd615b16854afc9a1f0d8d0c5dabf",
-      "md5": "c405d76e45cc20ed3e8cd9c9f6fe0832",
-      "bytes": 206252,
-      "mtimeMs": 1796497135823,
-      "uploadedAt": "2026-12-05T19:08:14.267Z"
+      "sha256": "cd66094895349838236635ecff2061bbe67c9588cb591f1c999afabd4fde0f43",
+      "md5": "fd7514c46cc350f90f3e32e98723aaad",
+      "bytes": 220557,
+      "mtimeMs": 1798567787874,
+      "uploadedAt": "2026-12-29T18:16:09.728Z"
     },
     "audio/lessons/russia_soviet_union/lesson_3_3_b2.mp3": {
       "sha256": "0caf6bd088b3754c29919667d034958004856276dfe446a4b83222777c0d73f6",
@@ -71642,11 +71642,11 @@
       "uploadedAt": "2026-12-05T19:08:14.395Z"
     },
     "audio/lessons/russia_soviet_union/lesson_3_4_b4.mp3": {
-      "sha256": "8dac92d81fe3c7f4d8324c53909ce6e616ebf1cc9fbde30df123af125090816f",
-      "md5": "937d6bfd774daf4af89744749915a615",
-      "bytes": 196940,
-      "mtimeMs": 1796497231090,
-      "uploadedAt": "2026-12-05T19:08:14.399Z"
+      "sha256": "8309e20465c6c53e0b8c2cce901d2c604fbe7863b1115e82ea83bcd2c1ffcdcf",
+      "md5": "fd7db60081e0204d31e83a6fb9eb5f65",
+      "bytes": 229197,
+      "mtimeMs": 1798567790663,
+      "uploadedAt": "2026-12-29T18:16:09.794Z"
     },
     "audio/lessons/russia_soviet_union/lesson_3_4_b3.mp3": {
       "sha256": "0ec65f40008a6ff2dcd3324f0c53a785df02bfdb9552d638aef214d9597a4fec",
@@ -71705,11 +71705,11 @@
       "uploadedAt": "2026-12-23T23:23:37.704Z"
     },
     "audio/lessons/russia_soviet_union/lesson_3_3_b5.mp3": {
-      "sha256": "6c249edbc62266b634344c2b727c38445316a0f89d681e9f02552e975aab6aca",
-      "md5": "cc49b590d93dd8d73681124da1e2d90a",
-      "bytes": 186572,
-      "mtimeMs": 1796497227653,
-      "uploadedAt": "2026-12-05T19:08:14.496Z"
+      "sha256": "746775db7a5f893a5466113bd057053e461c6456709fc50b16dda84b7a54ae7f",
+      "md5": "08e3748e4cc30c8832adeb4d3a005b66",
+      "bytes": 172077,
+      "mtimeMs": 1798567789804,
+      "uploadedAt": "2026-12-29T18:16:09.783Z"
     },
     "audio/lessons/russia_soviet_union/lesson_4_2_b1.mp3": {
       "sha256": "b41a3d66cf0dde63ebbd8b05b1745a49aba95f042f3c0a1464d0e7df26bb0059",
@@ -71754,11 +71754,11 @@
       "uploadedAt": "2026-12-23T23:23:37.752Z"
     },
     "audio/lessons/russia_soviet_union/lesson_4_3_b2.mp3": {
-      "sha256": "9dafe91d8fef80ece5487538d8dcb60bba3cddac1e278115e3b1657b5d85169b",
-      "md5": "9023c017dd7c8ac5fec5ae79f4273cf1",
-      "bytes": 208749,
-      "mtimeMs": 1798066942602,
-      "uploadedAt": "2026-12-23T23:23:37.864Z"
+      "sha256": "555eae1e2f6239e2cc53a003034ec26ca07c28460613720ae058c39db9376006",
+      "md5": "8d41e19d1392e8013e67681a97a1544c",
+      "bytes": 217485,
+      "mtimeMs": 1798567791705,
+      "uploadedAt": "2026-12-29T18:16:09.781Z"
     },
     "audio/lessons/russia_soviet_union/lesson_4_3_b1.mp3": {
       "sha256": "a22c9871b6d3ea4fc3357596cca4423f7c54f4c711607a4ae2e083722b49be2a",
@@ -71775,11 +71775,11 @@
       "uploadedAt": "2026-12-06T08:16:17.025Z"
     },
     "audio/lessons/russia_soviet_union/lesson_4_3_b4.mp3": {
-      "sha256": "7ff1cf3a8184af66663670aef7a182d7ca7a7fa7d1c90351631f85b8d3dee1cb",
-      "md5": "04f4203afd51c4a49f6f8d49429929e2",
-      "bytes": 191949,
-      "mtimeMs": 1798066922656,
-      "uploadedAt": "2026-12-23T23:23:37.815Z"
+      "sha256": "de2680730b6a6910bbeedb7a65d2ac048217f7c3e063f7c932fa53f5888e04db",
+      "md5": "932e6c92a750579fdd26a526759c8dd7",
+      "bytes": 217869,
+      "mtimeMs": 1798567792507,
+      "uploadedAt": "2026-12-29T18:16:09.777Z"
     },
     "audio/lessons/russia_soviet_union/lesson_4_3_prologue.mp3": {
       "sha256": "4076fe0cc10f5b0618df21bd2239070360f43e252473c81f305d8de3adbc4df1",
@@ -71796,11 +71796,11 @@
       "uploadedAt": "2026-12-23T23:23:37.836Z"
     },
     "audio/lessons/russia_soviet_union/lesson_4_4_b3.mp3": {
-      "sha256": "c51422c2a8927554ffcdd4223f74369bdd238430d44ba2be4b07d7d4d5356253",
-      "md5": "2d61ded85916e5d12d08f958b115644d",
-      "bytes": 186093,
-      "mtimeMs": 1798066924681,
-      "uploadedAt": "2026-12-23T23:23:37.845Z"
+      "sha256": "2e42482ba6095873a0ac3d83d476ddfb27f7b93fbb0fbcd83236571fb2d92930",
+      "md5": "18d9d5ca5ebad3ce18227762e4dcd9e3",
+      "bytes": 161709,
+      "mtimeMs": 1798567795364,
+      "uploadedAt": "2026-12-29T18:16:09.813Z"
     },
     "audio/lessons/russia_soviet_union/lesson_4_3_b3.mp3": {
       "sha256": "14471b7a3c8c6c2cc1ccb32520cb205b84b58aab8cf491a84a2cb69cb401ccfd",
@@ -71810,11 +71810,11 @@
       "uploadedAt": "2026-12-23T23:23:37.774Z"
     },
     "audio/lessons/russia_soviet_union/lesson_4_4_b1.mp3": {
-      "sha256": "899084e81e472d274d6787a0e651e164a1a03bbc1349653075f5167b57d67f85",
-      "md5": "dc9f35cff29a8c9880c64bb5d1c1b63b",
-      "bytes": 196653,
-      "mtimeMs": 1798066924072,
-      "uploadedAt": "2026-12-23T23:23:37.832Z"
+      "sha256": "e9ac55580d692c47b5e56e826c488c9c892fc443d37e81d8415f784bc0514716",
+      "md5": "d911737f33c2ed654ed65c4bebf14873",
+      "bytes": 216621,
+      "mtimeMs": 1798567794510,
+      "uploadedAt": "2026-12-29T18:16:09.748Z"
     },
     "audio/lessons/russia_soviet_union/lesson_4_3_b5.mp3": {
       "sha256": "a97315fe05b7ada2db0e084d5f6096d57b403bfc01ca58376601e782c53f7ac3",
@@ -71845,11 +71845,11 @@
       "uploadedAt": "2026-12-18T16:17:28.668Z"
     },
     "audio/lessons/russia_soviet_union/timings.json": {
-      "sha256": "850571b0b25bb67bf3809e9acf39186e91ae70e137d446b297fc0c354b0b94ea",
-      "md5": "a5eac1ace5b588a3a65ef0765f8e483e",
-      "bytes": 28354,
-      "mtimeMs": 1798508811544,
-      "uploadedAt": "2026-12-29T01:52:59.667Z"
+      "sha256": "03f96faab68c6916d79a995b33fa8d9dd319f2584229bcadaf688e14f1843927",
+      "md5": "e5376fedf0c784d38723778274a7cf26",
+      "bytes": 28400,
+      "mtimeMs": 1798567801470,
+      "uploadedAt": "2026-12-29T18:16:09.770Z"
     },
     "audio/lessons/russia_soviet_union/lesson_4_4_b4.mp3": {
       "sha256": "bcd44efbb9c6aeeefb236a5ff51d3b417e1c6002aae347a40c5b03f99b6e8241",
@@ -178161,11 +178161,11 @@
       "uploadedAt": "2026-12-15T10:52:33.873Z"
     },
     "audio/lessons/maos_china/timings.json": {
-      "sha256": "32790adf795f5f21facf7352d07b13c83b7f5b3f5cf70d4c9eef8fb5e70440da",
-      "md5": "a659ae18c5496f49ef54f386635a5ef4",
-      "bytes": 26917,
-      "mtimeMs": 1798067026939,
-      "uploadedAt": "2026-12-23T23:23:37.598Z"
+      "sha256": "a22d76f34a09a94d648bf73423a4943a5f9eaf045865515ff6cf357f15da9e2c",
+      "md5": "75d165b5aac07ac0e11db43047aa3047",
+      "bytes": 26919,
+      "mtimeMs": 1798567996346,
+      "uploadedAt": "2026-12-29T18:16:09.634Z"
     },
     "audio/lessons/maos_china/lesson_9_prologue.mp3": {
       "sha256": "8e16af20369ae330d0fb1fe69c35f96b0354098a60615a92643ecbb96c7a1285",
@@ -178875,11 +178875,11 @@
       "uploadedAt": "2026-12-15T10:52:35.638Z"
     },
     "audio/lessons/warfare_british_society/timings.json": {
-      "sha256": "c44d6a6a38f0856d3768737ab8cf38badd3d82b7d1f821e5e54abbfb7935b6c3",
-      "md5": "f5cd72374eeb0c2752e4de4d3c92a164",
-      "bytes": 36602,
-      "mtimeMs": 1798124807303,
-      "uploadedAt": "2026-12-24T15:07:03.594Z"
+      "sha256": "5be9b76f15f6427199845af0c9d93befb1fc7049b056658d1be13df8b68b2f98",
+      "md5": "b6c24f2a3bba8f7a265e9a0c24893321",
+      "bytes": 36694,
+      "mtimeMs": 1798567478756,
+      "uploadedAt": "2026-12-29T18:16:10.118Z"
     },
     "audio/lessons/warfare_british_society/lesson_8_prologue.mp3": {
       "sha256": "19d0b9060117bc3dc1ac2bbfffead1e183c4f687dc1a578c65c36ad494543345",
@@ -183817,11 +183817,11 @@
       "uploadedAt": "2026-12-12T21:46:41.440Z"
     },
     "audio/lessons/maos_china/lesson_1_b1.mp3": {
-      "sha256": "9b38613f5df7f6e093ffdd03b4261467ab093b9e2c77806f6668dbe9d6d9ae50",
-      "md5": "6310b13da412840bd83dcd239f99629a",
-      "bytes": 213644,
-      "mtimeMs": 1797111932680,
-      "uploadedAt": "2026-12-12T21:46:41.511Z"
+      "sha256": "d33f4f874c218e99fc79e3e30d21b3a3f8c8c683acedd8b7924b27dd89c12798",
+      "md5": "905ee05209e90e6b1ec1816822f1f4f8",
+      "bytes": 206157,
+      "mtimeMs": 1798567980378,
+      "uploadedAt": "2026-12-29T18:16:09.528Z"
     },
     "audio/lessons/maos_china/lesson_1_b3.mp3": {
       "sha256": "f131ad8e3eab50213172498b6d15936c0cbef550dbaf18e68ecbb7fcca4591b1",
@@ -183985,11 +183985,11 @@
       "uploadedAt": "2026-12-12T21:46:42.339Z"
     },
     "audio/lessons/warfare_british_society/lesson_1_b5.mp3": {
-      "sha256": "451fe0a5729c1c78a8b64f8ab25a97ed633c5b38172d920f8a6c7c0ab139a622",
-      "md5": "f0bfa6d213d45d32e670866e1b67bf1f",
-      "bytes": 158828,
-      "mtimeMs": 1797111971720,
-      "uploadedAt": "2026-12-12T21:46:42.362Z"
+      "sha256": "814af10003d9025c879d09c7b9e778c27ff5d2b7b58f7b7694dce0aadd97f1a4",
+      "md5": "10e8bfa043a58030c92474f80c5ffcd0",
+      "bytes": 184749,
+      "mtimeMs": 1798567440214,
+      "uploadedAt": "2026-12-29T18:16:09.836Z"
     },
     "audio/lessons/warfare_british_society/lesson_1_b3.mp3": {
       "sha256": "66d25fef10a786bf70ab16fa9a9b863cc4ccd51da461f46ee998e0f7f2f03346",
@@ -184013,11 +184013,11 @@
       "uploadedAt": "2026-12-12T21:46:42.374Z"
     },
     "audio/lessons/warfare_british_society/lesson_13_b3.mp3": {
-      "sha256": "5604ac9b4947235a5c6685a28d3adfe2ff5a02baca53bc23ada58e6bb594bc59",
-      "md5": "992028aa5c033c37ee5f7169bd3616fb",
-      "bytes": 164300,
-      "mtimeMs": 1797111947672,
-      "uploadedAt": "2026-12-12T21:46:42.387Z"
+      "sha256": "97e8b09e3f78aaa11e93b05160bb41f735d1270372a8491f85661546232bcd58",
+      "md5": "8df8028db0f42e581b7c49af5cbbd231",
+      "bytes": 191565,
+      "mtimeMs": 1798567461753,
+      "uploadedAt": "2026-12-29T18:16:09.893Z"
     },
     "audio/lessons/warfare_british_society/lesson_13_b1.mp3": {
       "sha256": "11d9cf71267deba1892ea898400d44a815d90987689937c7bdc772bcbc315d02",
@@ -184041,18 +184041,18 @@
       "uploadedAt": "2026-12-18T16:17:28.738Z"
     },
     "audio/lessons/warfare_british_society/lesson_13_b5.mp3": {
-      "sha256": "4b828baeac8d72269c7c11b11574124603a1f0ab1b1c5564e4eb94f23888760b",
-      "md5": "b6c86af67a7008dd681bde784188d6a3",
-      "bytes": 186188,
-      "mtimeMs": 1797111949172,
-      "uploadedAt": "2026-12-12T21:46:42.417Z"
+      "sha256": "025939897221d1f187ab2a32000b04dc7f27493f56af63a2a60a5aa76438b571",
+      "md5": "7b768e549b4b272e0483b7a1e7356b3b",
+      "bytes": 170925,
+      "mtimeMs": 1798567462699,
+      "uploadedAt": "2026-12-29T18:16:09.956Z"
     },
     "audio/lessons/warfare_british_society/lesson_13_b2.mp3": {
-      "sha256": "fa2bd2e31aa4330c09c611acdf220f6c61e5e20a1a751d949ad0502920a11d80",
-      "md5": "b35c32d22733fe3ffa5aa5ccdfeae08c",
-      "bytes": 177068,
-      "mtimeMs": 1797111946948,
-      "uploadedAt": "2026-12-12T21:46:42.422Z"
+      "sha256": "32d2f89647b90dd76c60c95ea9bd5534056bc4bdfece38e68202cfcc199ee8e5",
+      "md5": "3e03b1bfd59e2c2573fd13f8e00bc2b2",
+      "bytes": 184173,
+      "mtimeMs": 1798567460376,
+      "uploadedAt": "2026-12-29T18:16:09.922Z"
     },
     "audio/lessons/warfare_british_society/lesson_14_b5.mp3": {
       "sha256": "fab9a9c96f1fa02d46fad5b26d4a07b169c2e7d33e5c3c3b183587662a0344b8",
@@ -184132,11 +184132,11 @@
       "uploadedAt": "2026-12-12T21:46:42.546Z"
     },
     "audio/lessons/warfare_british_society/lesson_2_b2.mp3": {
-      "sha256": "6e4e6e131a1a91e4918ffca1903ff1543a6c1acf994cfaa0be078486a97cb7de",
-      "md5": "71222d043feebd94f319c48d068713e4",
-      "bytes": 161133,
-      "mtimeMs": 1798045134200,
-      "uploadedAt": "2026-12-23T17:01:39.754Z"
+      "sha256": "67cc507ed22f874ab379f609d1fc648fb37766826b4fc78c2d5c680af8b6f74b",
+      "md5": "ae0649f7e4e36427a47c34b99cc49f62",
+      "bytes": 182541,
+      "mtimeMs": 1798567442046,
+      "uploadedAt": "2026-12-29T18:16:09.978Z"
     },
     "audio/lessons/warfare_british_society/lesson_2_b3.mp3": {
       "sha256": "1a7da5b1c6a45ba6233ee73108193c3d6951c99ccc7e31bb08b05b269694529b",
@@ -189410,11 +189410,11 @@
       "uploadedAt": "2026-12-12T22:30:40.669Z"
     },
     "audio/lessons/maos_china/lesson_10_b4.mp3": {
-      "sha256": "6b9398692759e3f88e00c81bdd84cbf46478b9f72454029b09f387bb4b179cf5",
-      "md5": "98352738431373e2a4779409d14c4a72",
-      "bytes": 198381,
-      "mtimeMs": 1798066642600,
-      "uploadedAt": "2026-12-23T23:23:37.525Z"
+      "sha256": "ba5b9846487338269a1effc7d1f2dd86b798bb6718fe61d0a499a7a8d52a1506",
+      "md5": "45ed686b861b3fda62e3a78ae0859c33",
+      "bytes": 213261,
+      "mtimeMs": 1798567983733,
+      "uploadedAt": "2026-12-29T18:16:09.518Z"
     },
     "audio/lessons/maos_china/lesson_10_b3.mp3": {
       "sha256": "008de6135912be37ab884c965021cf731c9a5e198f868aecb41aaee6d2cfb73f",
@@ -189487,18 +189487,18 @@
       "uploadedAt": "2026-12-12T22:30:40.838Z"
     },
     "audio/lessons/maos_china/lesson_12_b1.mp3": {
-      "sha256": "9585d581532c52ab7f6be55e6224ba1878ef61a44a11c76b223da08315d06b55",
-      "md5": "e8fec8c7c51ce2f1551990837327dfaa",
-      "bytes": 191181,
-      "mtimeMs": 1798066644004,
-      "uploadedAt": "2026-12-23T23:23:37.479Z"
+      "sha256": "7b5e9b71c0e25aeb57e7f6e66bdf6c839980843c7097dfb6e3fa2763fd92b17d",
+      "md5": "7745f7fce9ba0d7a1a9998a6d994ba85",
+      "bytes": 173421,
+      "mtimeMs": 1798567985300,
+      "uploadedAt": "2026-12-29T18:16:09.491Z"
     },
     "audio/lessons/maos_china/lesson_13_b1.mp3": {
-      "sha256": "7ef199c981b1feade6cda108d53949e940101837d454a2e502be8b15bfd33ad5",
-      "md5": "409b22fdcc2766f41ebbb14c877bdecb",
-      "bytes": 191948,
-      "mtimeMs": 1797112080454,
-      "uploadedAt": "2026-12-12T22:30:40.848Z"
+      "sha256": "4743ff8977495644980a4e50d2550a27729c10f073b514f239d3b50e10e57b86",
+      "md5": "8ea0282132d11a6e89af9c0b0db69db1",
+      "bytes": 198765,
+      "mtimeMs": 1798567986127,
+      "uploadedAt": "2026-12-29T18:16:09.523Z"
     },
     "audio/lessons/maos_china/lesson_12_b4.mp3": {
       "sha256": "5887314d2fa577796c4091ba337e1150fd3c50ece5f1ffa6e4ec5806593be9ed",
@@ -189550,18 +189550,18 @@
       "uploadedAt": "2026-12-12T22:30:40.944Z"
     },
     "audio/lessons/maos_china/lesson_14_b5.mp3": {
-      "sha256": "d789e58a31be96106dbc67997cd0404b0bb55083d04bd8668a9aa9c6fb282b75",
-      "md5": "ee0bb6ba1a02d3c9a5dbeb66757b3d26",
-      "bytes": 186092,
-      "mtimeMs": 1797112108991,
-      "uploadedAt": "2026-12-12T22:30:40.957Z"
+      "sha256": "b077c97bbf2800b74d94a0f8afc60fd7b24818656aee8d237b1698596f4406d4",
+      "md5": "c48dd653bf30aa6ccc65198597418da2",
+      "bytes": 179373,
+      "mtimeMs": 1798567986819,
+      "uploadedAt": "2026-12-29T18:16:09.566Z"
     },
     "audio/lessons/maos_china/lesson_15_b1.mp3": {
-      "sha256": "7a426c746d95aefe9a4acfe1a5fc456c62a36df22f66df8b002a20ed4f0ae922",
-      "md5": "04767370b07381848a6aaaa848854313",
-      "bytes": 191948,
-      "mtimeMs": 1797112110023,
-      "uploadedAt": "2026-12-12T22:30:40.962Z"
+      "sha256": "12e4c787d21e51ad8aea1718e2adc177030cca4ae1aeb2a5d931f85bf9399d6c",
+      "md5": "74e62a644afffc511c02be7f325e9632",
+      "bytes": 187629,
+      "mtimeMs": 1798567987665,
+      "uploadedAt": "2026-12-29T18:16:09.600Z"
     },
     "audio/lessons/maos_china/lesson_14_b4.mp3": {
       "sha256": "cd3bb77f18c82518348b00619e3d2f4c8f706bc419b338150110a285aabeb7b2",
@@ -189585,18 +189585,18 @@
       "uploadedAt": "2026-12-12T22:30:40.990Z"
     },
     "audio/lessons/maos_china/lesson_15_b4.mp3": {
-      "sha256": "969846a1db01b90fa00413c76f77fd9359da674d42fd5c23230db52cd69f8966",
-      "md5": "c29b51b8cb85af71745201cc2861e274",
-      "bytes": 206445,
-      "mtimeMs": 1798066625708,
-      "uploadedAt": "2026-12-23T23:23:37.535Z"
+      "sha256": "646b794abc0d6699d8605880910faa31d848b2ecc31ae3ca956686a3c0a7ea6b",
+      "md5": "eac7e4956429294581aa6b340216be2a",
+      "bytes": 217773,
+      "mtimeMs": 1798567988728,
+      "uploadedAt": "2026-12-29T18:16:09.537Z"
     },
     "audio/lessons/maos_china/lesson_16_b1.mp3": {
-      "sha256": "58e0dbccafc12283d955ba8975a07b25c0ac2fc930ffa2fe2ae329ceb24f0e50",
-      "md5": "16ea205590407182f2239e2fa3bdf066",
-      "bytes": 205292,
-      "mtimeMs": 1797112117524,
-      "uploadedAt": "2026-12-12T22:30:41.029Z"
+      "sha256": "1c46467565dead9b66c01dd3e1e233ddcb2fc26257e90c278e39db43bdc51b2e",
+      "md5": "93bfb2ed979993b274ee45af4cbd2f38",
+      "bytes": 178509,
+      "mtimeMs": 1798567989672,
+      "uploadedAt": "2026-12-29T18:16:09.550Z"
     },
     "audio/lessons/maos_china/lesson_16_b2.mp3": {
       "sha256": "943e94cbbc5732d4ffd8e27dd536f1f209de6f5ac6d35eda42889fe6bedb0b24",
@@ -189613,11 +189613,11 @@
       "uploadedAt": "2026-12-12T22:30:41.067Z"
     },
     "audio/lessons/maos_china/lesson_16_b3.mp3": {
-      "sha256": "ac1d7e0c32bdf9ada0d1754053daaf38ce768cee44b1ab2593d8edec0a55d72f",
-      "md5": "82fa4622357e3b4486151842931314de",
-      "bytes": 190796,
-      "mtimeMs": 1797112120298,
-      "uploadedAt": "2026-12-12T22:30:41.073Z"
+      "sha256": "2ad43425bd6c05288187538cf82c46de0aba96545359b8122a6f80a75e543a56",
+      "md5": "c5d92e72ecbf3af55834afe6e37761d8",
+      "bytes": 178125,
+      "mtimeMs": 1798567990700,
+      "uploadedAt": "2026-12-29T18:16:09.579Z"
     },
     "audio/lessons/maos_china/lesson_16_b4.mp3": {
       "sha256": "39a462cc1831b1a4a1987a421bf46a4dd46507f55bb80660608ea6645deded10",
@@ -189655,11 +189655,11 @@
       "uploadedAt": "2026-12-12T22:30:41.182Z"
     },
     "audio/lessons/maos_china/lesson_16_b5.mp3": {
-      "sha256": "47614614d82a0ea0d654fc362c9c50794341dd343b8e63ec426c70736f5df16f",
-      "md5": "15eaf044565b99799a8366cafcf48ca5",
-      "bytes": 212397,
-      "mtimeMs": 1798066626845,
-      "uploadedAt": "2026-12-23T23:23:37.603Z"
+      "sha256": "6d8f90a917b9b642a2435ebde11f167269083b861004b274efa298fab849a9fa",
+      "md5": "4c27f6617e34e2ad0d8e751c9d3f2ac5",
+      "bytes": 195885,
+      "mtimeMs": 1798567991609,
+      "uploadedAt": "2026-12-29T18:16:09.558Z"
     },
     "audio/lessons/maos_china/lesson_6_b1.mp3": {
       "sha256": "1f02ad1596a246b37c043749c05a6c680e55e338f648f192288388696b92c7f9",
@@ -189732,18 +189732,18 @@
       "uploadedAt": "2026-12-23T23:23:37.940Z"
     },
     "audio/lessons/maos_china/lesson_8_b4.mp3": {
-      "sha256": "9dc20bb87c239ea9712d522ab4de48e3e7e709ff3d4236515600266bcbbdc50b",
-      "md5": "fdd5edd0a4e8049eecc6e4a18d31f9ff",
-      "bytes": 207116,
-      "mtimeMs": 1797112048892,
-      "uploadedAt": "2026-12-12T22:30:41.336Z"
+      "sha256": "35771f8c88555b6aecac3958a1145694217b61dd7bc021fb4fb6823bf36afe0e",
+      "md5": "1c6f3ffe5a97bb46dea5dc269c945c45",
+      "bytes": 201933,
+      "mtimeMs": 1798567982667,
+      "uploadedAt": "2026-12-29T18:16:09.592Z"
     },
     "audio/lessons/maos_china/lesson_8_b3.mp3": {
-      "sha256": "06b0a19cf6efcb74ec55a9cb73e4c55a840012a56a433315d35f1f39959fb925",
-      "md5": "de8c9885cd3a71595199449913dbdaef",
-      "bytes": 174764,
-      "mtimeMs": 1797112017005,
-      "uploadedAt": "2026-12-12T22:30:41.339Z"
+      "sha256": "3c4cc8438050cf42b902307eec42e03f1d177daeb35d7190303a524635b00e77",
+      "md5": "56df1b6874b02b49b786a139c7d05c05",
+      "bytes": 180237,
+      "mtimeMs": 1798567981648,
+      "uploadedAt": "2026-12-29T18:16:09.875Z"
     },
     "audio/lessons/maos_china/lesson_8_b2.mp3": {
       "sha256": "b19393076e0618c99abb3a1a4738034d6db561a6f3f6855d92f000cb10b2454e",
@@ -189809,18 +189809,18 @@
       "uploadedAt": "2026-12-12T22:30:43.948Z"
     },
     "audio/lessons/warfare_british_society/lesson_10_b1.mp3": {
-      "sha256": "b8bfc302b2c64e5c66c7a638792887904756c29834ca33fd471efba366c8af56",
-      "md5": "a574affca0985ef4517337191eb58268",
-      "bytes": 171980,
-      "mtimeMs": 1797112002826,
-      "uploadedAt": "2026-12-12T22:30:43.969Z"
+      "sha256": "f25fd28b368c6b1bea04706c481c27e400f0384c294ee2c2ff57d3bd03319afb",
+      "md5": "a38a0d2a5bf46981a591983591b7f305",
+      "bytes": 180429,
+      "mtimeMs": 1798567453639,
+      "uploadedAt": "2026-12-29T18:16:09.824Z"
     },
     "audio/lessons/warfare_british_society/lesson_11_b3.mp3": {
-      "sha256": "a371eb5f7065e7d1afd1a7b48e805d273549eebf3c663212447299e1980ad7a8",
-      "md5": "55210eac6d18280501ea72c502d6253d",
-      "bytes": 155276,
-      "mtimeMs": 1797112010611,
-      "uploadedAt": "2026-12-12T22:30:43.981Z"
+      "sha256": "2187236ee9aa8a9cb1249e54fa903d553a34273920e3a82ddf48f71516523905",
+      "md5": "2f32b669a87ca5eb04216cd8101eecfc",
+      "bytes": 182733,
+      "mtimeMs": 1798567455746,
+      "uploadedAt": "2026-12-29T18:16:09.887Z"
     },
     "audio/lessons/warfare_british_society/lesson_10_b4.mp3": {
       "sha256": "280f6c0099930a8fd6e57c83991c061f5fca7ae409e527eb92a9b7493dbd0bf2",
@@ -189886,11 +189886,11 @@
       "uploadedAt": "2026-12-18T16:17:28.734Z"
     },
     "audio/lessons/warfare_british_society/lesson_12_b4.mp3": {
-      "sha256": "6b86c43f2e06a0bc0a5223acc5d1dd29b405e814caf2b71fe439d70b57a5e983",
-      "md5": "c449cd0321e854e5696cf94caee73045",
-      "bytes": 147500,
-      "mtimeMs": 1797610616718,
-      "uploadedAt": "2026-12-18T16:17:28.741Z"
+      "sha256": "94be44cf174c970ac919ed054d7229978f86b8ef541047337c8ab0b3492d5b80",
+      "md5": "061340d0d2d50302054f6556dd0c0ca0",
+      "bytes": 159597,
+      "mtimeMs": 1798567458322,
+      "uploadedAt": "2026-12-29T18:16:09.941Z"
     },
     "audio/lessons/warfare_british_society/lesson_12_b5.mp3": {
       "sha256": "8cd06bf7a8a0c23a8aa0f390a8abc3260f08379b574db86bf7b9eeb2cc34e7f9",
@@ -189935,25 +189935,25 @@
       "uploadedAt": "2026-12-12T22:30:44.189Z"
     },
     "audio/lessons/warfare_british_society/lesson_17_b1.mp3": {
-      "sha256": "10713f95f01dd621a4ea54ef2b106d4fc64c3776299782cf13f2c70f0f71bccc",
-      "md5": "de91fabe55043c7faf4f1e294783ed0c",
-      "bytes": 154796,
-      "mtimeMs": 1797112060076,
-      "uploadedAt": "2026-12-12T22:30:44.194Z"
+      "sha256": "ab0a15ff5aa83466a50173c8a6d5ed9f5201ca1ff750baa5df29458ed0e92c7f",
+      "md5": "3d333f6439a175b05eb216f92ed6b2f5",
+      "bytes": 156621,
+      "mtimeMs": 1798567467960,
+      "uploadedAt": "2026-12-29T18:16:09.930Z"
     },
     "audio/lessons/warfare_british_society/lesson_16_b3.mp3": {
-      "sha256": "916190d53fa250e38550a63f237418f01a342f6496194e245e29946721eda28e",
-      "md5": "a5d4a003caac3801b5c95649dd25f176",
-      "bytes": 169388,
-      "mtimeMs": 1797112057298,
-      "uploadedAt": "2026-12-12T22:30:44.214Z"
+      "sha256": "ecc8e11398e92b594e6018e7214b4b40536b8059161a41f9bb54e0a37994a438",
+      "md5": "204b37ba5e4dd2ed2bf8d858465b6f73",
+      "bytes": 174285,
+      "mtimeMs": 1798567465522,
+      "uploadedAt": "2026-12-29T18:16:09.945Z"
     },
     "audio/lessons/warfare_british_society/lesson_17_b2.mp3": {
-      "sha256": "0abecdc4bf32ad7df89bdc38e2b006145abf8c181c28ced175f167a2ffc1b220",
-      "md5": "48edc5b6f07f4083695e07f38bf90155",
-      "bytes": 151341,
-      "mtimeMs": 1798045135667,
-      "uploadedAt": "2026-12-23T17:01:39.743Z"
+      "sha256": "e701479391ec90c567dceb6e9321c6294b0ab58a4fdd5182e610fd10b6350937",
+      "md5": "1c46da1f2c99d1e2f8245c0b434d3bcb",
+      "bytes": 155277,
+      "mtimeMs": 1798567413925,
+      "uploadedAt": "2026-12-29T18:16:09.934Z"
     },
     "audio/lessons/warfare_british_society/lesson_17_b3.mp3": {
       "sha256": "00228890f6b28c5c8a72bc5334af9cc79c325267baf4f2bc0c24173100a718b8",
@@ -189991,18 +189991,18 @@
       "uploadedAt": "2026-12-12T22:30:44.285Z"
     },
     "audio/lessons/warfare_british_society/lesson_18_b5.mp3": {
-      "sha256": "4d8c1ae2ff7ef69e8b95d48c9610dd760c7c55aef77e6c055c3664b28af6d7fd",
-      "md5": "060be0a63346e13f7a9e29fd43e69796",
-      "bytes": 186380,
-      "mtimeMs": 1797610621326,
-      "uploadedAt": "2026-12-18T16:17:28.849Z"
+      "sha256": "69e9897de847374f75109b2bfcdf690ec5df2840ac5f4065e7ca6b4bf80886c6",
+      "md5": "fbde2790754e824b162ccb00cc376a0b",
+      "bytes": 200685,
+      "mtimeMs": 1798567415479,
+      "uploadedAt": "2026-12-29T18:16:10.054Z"
     },
     "audio/lessons/warfare_british_society/lesson_19_b2.mp3": {
-      "sha256": "0ff3da104eb7c42f3d32f9841986d53b8aee33de290936b3f11747adbf7c59fb",
-      "md5": "59bb7f2582f498f8608eb68281fd3866",
-      "bytes": 142125,
-      "mtimeMs": 1798045136021,
-      "uploadedAt": "2026-12-23T17:01:39.828Z"
+      "sha256": "8a041bec8f7cb57d670146a624cbca2c846f20cb2d1b91efde3f00da562d3d73",
+      "md5": "e2631d0553fbb9acc0d67e07a22d0985",
+      "bytes": 159789,
+      "mtimeMs": 1798567416697,
+      "uploadedAt": "2026-12-29T18:16:09.961Z"
     },
     "audio/lessons/warfare_british_society/lesson_18_b1.mp3": {
       "sha256": "600fc9dcc84f96362aade73450ded28833705597cfedd77b1d7c5d4718e15d64",
@@ -190068,11 +190068,11 @@
       "uploadedAt": "2026-12-12T22:30:44.442Z"
     },
     "audio/lessons/warfare_british_society/lesson_20_b4.mp3": {
-      "sha256": "66f4529cba0b3ba513758f5ce6b2776e8b4aced9a1a915052940ec11cec8dfa7",
-      "md5": "4d027d393ba4e8187f17ebb4985ee6c7",
-      "bytes": 181484,
-      "mtimeMs": 1797112109708,
-      "uploadedAt": "2026-12-12T22:30:44.444Z"
+      "sha256": "2e17ce7364f9c6ca78652665908e912d87ca6c2b404402a5ad4d9ef57bffecb6",
+      "md5": "0a7ca696e034457fd6e93ccddd94c774",
+      "bytes": 188013,
+      "mtimeMs": 1798567418472,
+      "uploadedAt": "2026-12-29T18:16:09.996Z"
     },
     "audio/lessons/warfare_british_society/lesson_21_b1.mp3": {
       "sha256": "c9097648c1262651d26dda8d30d9169831fe2d71ac6c76d890280917462b51cf",
@@ -190117,11 +190117,11 @@
       "uploadedAt": "2026-12-12T22:30:44.516Z"
     },
     "audio/lessons/warfare_british_society/lesson_22_b1.mp3": {
-      "sha256": "2a39af9b5e4a18f05c254b0cc35cb03f19cbe1fb837aa876828278bd51540471",
-      "md5": "8a5989039a9f947e4825e7703e2d6699",
-      "bytes": 188108,
-      "mtimeMs": 1797610585134,
-      "uploadedAt": "2026-12-18T16:17:28.893Z"
+      "sha256": "a6a5574e9d789f5f02370a831c329155c9d8d887cf9bf784fef1d0987df80074",
+      "md5": "b3e4b6466f439838d082646e3df15984",
+      "bytes": 202221,
+      "mtimeMs": 1798567422211,
+      "uploadedAt": "2026-12-29T18:16:10.000Z"
     },
     "audio/lessons/warfare_british_society/lesson_22_b5.mp3": {
       "sha256": "a61c8e107cbae24c4bef1503af62b82adba13f82857285227889c508fc8cdb3d",
@@ -190131,25 +190131,25 @@
       "uploadedAt": "2026-12-18T16:17:28.934Z"
     },
     "audio/lessons/warfare_british_society/lesson_22_b2.mp3": {
-      "sha256": "5e67186985c25f7ea21524f8fc9715966e18b4cf3ecba0c58330c8877cbb5629",
-      "md5": "6b159df0e946fca49f25b7a1ded694b8",
-      "bytes": 163149,
-      "mtimeMs": 1798045136782,
-      "uploadedAt": "2026-12-23T17:01:39.778Z"
+      "sha256": "94f9e5b5b5af95a7c53a5955cd9dd88e25ca52f18a2b83542f5c841271496bd7",
+      "md5": "69fe821d27d1c9b187784e1df29a0fc7",
+      "bytes": 187437,
+      "mtimeMs": 1798567426776,
+      "uploadedAt": "2026-12-29T18:16:10.013Z"
     },
     "audio/lessons/warfare_british_society/lesson_4_b3.mp3": {
-      "sha256": "99cb0f48954c573c929e711da2d018275da1d14357cb2651849ae5691357f36c",
-      "md5": "9b637789879e4ba8ff132ace6d635be3",
-      "bytes": 160940,
-      "mtimeMs": 1797112028019,
-      "uploadedAt": "2026-12-12T22:30:44.576Z"
+      "sha256": "0cc2672dada27fc68249371eb2d808b6533b2f920128bede6155706fca80dc94",
+      "md5": "dfa0c4f49a646b7c299096c244a7cba5",
+      "bytes": 151341,
+      "mtimeMs": 1798567444449,
+      "uploadedAt": "2026-12-29T18:16:10.075Z"
     },
     "audio/lessons/warfare_british_society/lesson_22_b3.mp3": {
-      "sha256": "a368cccf83418cf526700a615ce196a35716437459a282bfe7790cdd515509ab",
-      "md5": "47e1a129745a9e552dc42e59419678e7",
-      "bytes": 169580,
-      "mtimeMs": 1797112073886,
-      "uploadedAt": "2026-12-12T22:30:44.584Z"
+      "sha256": "daf4a7fc18917e657f7b666dcb27873e539c500e6d179cd1f3ea5d33021dd52f",
+      "md5": "14de52d70999ef7f27bd96e8a008533d",
+      "bytes": 193005,
+      "mtimeMs": 1798567429279,
+      "uploadedAt": "2026-12-29T18:16:10.034Z"
     },
     "audio/lessons/warfare_british_society/lesson_4_b1.mp3": {
       "sha256": "2706308f510d0b2d13870cc1dd8dc2b9329a3ea895f9864abfc884ec94e99616",
@@ -190215,11 +190215,11 @@
       "uploadedAt": "2026-12-12T22:30:44.691Z"
     },
     "audio/lessons/warfare_british_society/lesson_5_b1.mp3": {
-      "sha256": "a4c1822cf3ed2612f3b9cf93054d3d6c88fdda850aa5cc6579fe08bf8a69b5e4",
-      "md5": "e7dd0c15e45de97b2cb45e892e86e1df",
-      "bytes": 181676,
-      "mtimeMs": 1797112031095,
-      "uploadedAt": "2026-12-12T22:30:44.707Z"
+      "sha256": "8f1f0045647c1c73f03aef3ef7129cc3ef9f517327f59952910aed86e30795ce",
+      "md5": "1b0c5d018979aa81de859f14029ddc6b",
+      "bytes": 183501,
+      "mtimeMs": 1798567447831,
+      "uploadedAt": "2026-12-29T18:16:10.041Z"
     },
     "audio/lessons/warfare_british_society/lesson_6_b4.mp3": {
       "sha256": "4c9ee118d889467309bcb92f4b718679f7dd57ed8ec39daa042f1e4c10452ab6",
@@ -190229,25 +190229,25 @@
       "uploadedAt": "2026-12-12T22:30:44.712Z"
     },
     "audio/lessons/warfare_british_society/lesson_6_b3.mp3": {
-      "sha256": "9d19d5c4236a7247dffb7ef9b5372e6b99a88f8319645ffef4915ca758ad22f5",
-      "md5": "87029d65354dda1801602f33c7b7a813",
-      "bytes": 157196,
-      "mtimeMs": 1797112038554,
-      "uploadedAt": "2026-12-12T22:30:44.715Z"
+      "sha256": "ad49be53a8dc2d183170e4dc95b893831df99c8e780b2dbd2b0baf654502a767",
+      "md5": "fa9064120f41f28ca148e3f47e7a5cf4",
+      "bytes": 158061,
+      "mtimeMs": 1798567452124,
+      "uploadedAt": "2026-12-29T18:16:10.128Z"
     },
     "audio/lessons/warfare_british_society/lesson_6_b2.mp3": {
-      "sha256": "a5a06e5bea67e475530395bf4e227c056f5eaf2690143a4461f3a13dbfaf5da3",
-      "md5": "bdf12885bec654fe79005f2a223f0c9f",
-      "bytes": 174668,
-      "mtimeMs": 1797112037428,
-      "uploadedAt": "2026-12-12T22:30:44.722Z"
+      "sha256": "a571dd4a5d350fa62a7c5070109207170bac6ea381de79a587a4187cd33cc09a",
+      "md5": "dd0b02cfec549bd5e1c26b00ef5cdb73",
+      "bytes": 168717,
+      "mtimeMs": 1798567450931,
+      "uploadedAt": "2026-12-29T18:16:10.100Z"
     },
     "audio/lessons/warfare_british_society/lesson_6_b1.mp3": {
-      "sha256": "9384c31ae53e3e7947d2045b39fe70a97039623c13e7bbc59f1972587cb88072",
-      "md5": "915ff05884dc2c05441215ee6cc7849b",
-      "bytes": 168812,
-      "mtimeMs": 1797112036536,
-      "uploadedAt": "2026-12-12T22:30:44.725Z"
+      "sha256": "e306e677e8f5adca79b9960f8731f9d2b0a7ad932b1e0a05a5e4454ed401b74a",
+      "md5": "ea78f82a7662c37b9fc19680b04ee1a4",
+      "bytes": 210477,
+      "mtimeMs": 1798567449944,
+      "uploadedAt": "2026-12-29T18:16:10.064Z"
     },
     "audio/lessons/warfare_british_society/lesson_6_b5.mp3": {
       "sha256": "703fbf417c93f306a5da13e4c395f8b5011fcbf153e5bcc0d48c6d00859c3562",

@@ -52,6 +52,10 @@ export const UNIT_SHORT_LABELS = {
   us_civil_rights: 'KS3 US Civil Rights',
   usa: 'Edexcel USA Civil Rights',
   aqa_conflict_asia: 'AQA Conflict in Asia',
+  ks2_ancient_greece: 'KS2 Ancient Greece',
+  ks2_early_islamic_baghdad: 'KS2 Early Islamic Baghdad',
+  ks2_kingdom_of_benin: 'KS2 Kingdom of Benin',
+  ks1_pioneers_flight_exploration: 'KS1 Pioneers of Flight',
   ks2_ww2: 'KS2 World War II',
 };
 
@@ -656,6 +660,29 @@ export const LESSON_MASTERPIECE_MAP = {
       kind: 'cartoon',
       shortTitle: 'Suffragette Jiu-Jitsu',
       duration: '1:20',
+    },
+  },
+  ks2_ancient_greece: {
+    lesson_2: {
+      id: 'cape_sounion_poseidon',
+      kind: 'artefact',
+      shortTitle: 'Temple of Poseidon',
+      duration: '1:45',
+    },
+  },
+  ks2_early_islamic_baghdad: {
+    lesson_5: {
+      id: 'isfahan_shah_mosque_1840',
+      shortTitle: 'Shah Mosque, Isfahan',
+      duration: '1:58',
+    },
+  },
+  ks2_kingdom_of_benin: {
+    lesson_3: {
+      id: 'benin_brass_plaque',
+      kind: 'artefact',
+      shortTitle: 'Benin Brass Plaque',
+      duration: '1:57',
     },
   },
   ks2_ancient_egypt: {
@@ -1395,6 +1422,76 @@ export const MASTERPIECE_IMAGE_INDEX = {
     shortTitle: 'Las Meninas',
     duration: '1:54',
     kind: 'painting',
+    ks2Safe: true,
+  },
+  egypt_l6_blk3_philae_temple_of_isis: {
+    id: 'philae_temple_isis',
+    shortTitle: 'Temple of Isis, Philae',
+    duration: '1:50',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  cape_sounion_poseidon_aegean: {
+    id: 'cape_sounion_poseidon',
+    shortTitle: 'Temple of Poseidon',
+    duration: '1:45',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  baghdad_l5_banner_islamic_courtyard_coste: {
+    id: 'isfahan_shah_mosque_1840',
+    shortTitle: 'Shah Mosque, Isfahan',
+    duration: '1:58',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  ribe_viking_longhouse: {
+    id: 'ribe_viking_longhouse',
+    shortTitle: 'Ribe Viking Longhouse',
+    duration: '1:51',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  ind_l1_banner_iron_bridge_coalbrookdale: {
+    id: 'iron_bridge_coalbrookdale',
+    shortTitle: 'The Iron Bridge',
+    duration: '1:55',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  scutari_ward_loc_1856: {
+    id: 'nightingale_scutari_1856',
+    shortTitle: 'Nightingale at Scutari',
+    duration: '1:58',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  wright_first_flight_1903: {
+    id: 'kitty_hawk_flight_1903',
+    shortTitle: 'First Flight, Kitty Hawk',
+    duration: '1:50',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  colossus_computer_bletchley: {
+    id: 'bletchley_colossus_1944',
+    shortTitle: 'Colossus Codebreakers',
+    duration: '1:53',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  usa_march_on_washington_leaders: {
+    id: 'march_on_washington_1963',
+    shortTitle: 'March on Washington',
+    duration: '2:10',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  cw_l12_banner_brandenburg_gate_wall_1989: {
+    id: 'berlin_wall_crane_1989',
+    shortTitle: 'Lifting the Berlin Wall',
+    duration: '2:05',
+    kind: 'artefact',
     ks2Safe: true,
   },
   bayeux_william_hastings_wide: {

@@ -3934,4 +3934,620 @@ export const MASTERPIECES_DATA = [
         'On the far right stand famous writer Thomas Carlyle (smiling in his wide-brimmed hat) and reformer F.D. Maurice, representing “brain-workers”—while the baby in front wears a black ribbon of mourning for a recently dead mother.',
     },
   },
+  {
+    "id": "philae_temple_isis",
+    "weekTitle": "Masterpiece Archive · Ancient Egypt",
+    "title": "The Temple of Isis at Philae",
+    "artist": "Ptolemaic Egyptian Builders (Photo: Warren LeMay)",
+    "artistDates": "c. 280 BC – AD 100",
+    "date": "c. 280 BC – AD 100",
+    "medium": "Carved sandstone temple pylons (photograph)",
+    "location": "Agilkia Island, Aswan, Egypt",
+    "dimensions": "First Pylon: 18 m × 45.5 m",
+    "image": "/images/upgraded/ks2-world/egypt_l6_blk3_philae_temple_of_isis.jpg",
+    "curatorBadge": "Ancient World · Ptolemaic Sanctuary & Rescue",
+    "curatorHook": "Twin towering pylons carved with Isis, Horus, and a Greek-speaking pharaoh — cut into 40,000 blocks in the 1970s to save them from rising Nile waters.",
+    "thematicLinks": [
+      "Ancient Egypt & Ptolemaic Rule",
+      "Hieroglyphs, Gods & Sacred Architecture",
+      "Modern Heritage Engineering (UNESCO Rescue)"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Spot three gods or royal figures carved deep into the right-hand tower. What details tell you they follow ancient Egyptian traditions?",
+        "teacherHint": "Isis wears her sun-disk and horns; falcon-headed Horus wears the double crown; the king raises his arm in royal salute."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why did Greek-speaking Ptolemaic rulers dress like ancient Egyptian pharaohs on temple walls?",
+        "teacherHint": "Ruling foreign kings needed legitimacy, priestly support, and continuity with thousands of years of Egyptian belief."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: Was it right to spend millions lifting Philae block by block onto a new island?",
+        "teacherHint": "Philae holds the very last dated Egyptian hieroglyph ever carved (AD 394)."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Look at the bottom-right corner of the right pylon — why is there a huge smooth rounded hump tucked straight inside the carved stone wall?",
+      "reveal": "It is natural Aswan granite bedrock! Ancient builders sculpted the wall directly over the living boulder so the gateway was anchored solidly to the island."
+    }
+  },
+  {
+    "id": "cape_sounion_poseidon",
+    "weekTitle": "Masterpiece Archive · Ancient Greece",
+    "title": "Temple of Poseidon, Cape Sounion",
+    "artist": "Classical Athenian Architects (Photo: George E. Koronaios)",
+    "artistDates": "c. 444–440 BC",
+    "date": "c. 444–440 BC",
+    "medium": "White Agrilesa marble Doric sanctuary (photograph)",
+    "location": "Cape Sounion, Attica, Greece",
+    "dimensions": "Cliff height: c. 60 m above Aegean Sea",
+    "image": "/units/ks2_ancient_greece/assets/cape_sounion_poseidon_aegean.jpg",
+    "curatorBadge": "Ancient Greece · Maritime Power & Belief",
+    "curatorHook": "Four sixteen-flute marble columns soaring sixty metres above the Aegean — guiding Athenian sailors home while signalling naval power.",
+    "thematicLinks": [
+      "Classical Athens & Periclean Building",
+      "Greek Gods, Sea Trade & Triremes",
+      "Doric Architecture & Coastal Weathering"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Look closely at the towering marble columns: what clues show they are stacked from separate stone drums rather than one solid pillar?",
+        "teacherHint": "Horizontal seams divide each column into heavy interlocking drums."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why build a gleaming marble temple sixty metres up a lonely sea cliff?",
+        "teacherHint": "Both thanking Poseidon for safe voyages AND advertising Athens’ wealth to every passing ship."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: Does architecture tell us more about what a city believed, or how it wanted rivals to see it?",
+        "teacherHint": "Sounion rose at the exact same moment as the Parthenon in Athens (444–440 BC)."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Why did the builders carve only 16 vertical grooves (flutes) into Sounion’s columns instead of the standard 20?",
+      "reveal": "Wider, thicker ridges resisted fierce salt-laden sea winds blowing off the Aegean far better than delicate sharp edges."
+    }
+  },
+  {
+    "id": "isfahan_shah_mosque_1840",
+    "weekTitle": "Masterpiece Archive · Islamic Architecture",
+    "title": "Shah Mosque Courtyard, Isfahan",
+    "artist": "Pascal Coste",
+    "artistDates": "1787–1879",
+    "date": "1840",
+    "medium": "Hand-coloured lithographic architectural plate",
+    "location": "Isfahan, Iran (plate from Monuments modernes de la Perse)",
+    "dimensions": "Architectural folio plate",
+    "image": "/images/upgraded/ks2-world/baghdad_l5_banner_islamic_courtyard_coste.jpg",
+    "curatorBadge": "Islamic World · Tilework, Geometry & Scale",
+    "curatorHook": "Soaring turquoise arches, twin diamond-patterned minarets, and tiny robed figures revealing a courtyard of breathtaking Safavid scale.",
+    "thematicLinks": [
+      "Islamic Art, Geometry & Tile Chemistry",
+      "Early Modern Safavid & Persian Cities",
+      "European Architectural Recording (19th Century)"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "How does Pascal Coste instantly show how enormous the blue tiled entrance arch is?",
+        "teacherHint": "Tiny dark-robed human figures stand beside the sunlit rectangular pool in the foreground."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "How do shade, water, and blue-and-gold tilework work together in a hot, dry climate?",
+        "teacherHint": "Deep vaulted iwans trap cool shade while the reflecting pool cools passing air and mirrors the sky."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: What can a painter’s measured architectural plate capture that a quick tourist snapshot might miss?",
+        "teacherHint": "Coste carefully balanced colour, symmetry, and geometry without harsh camera glare or lens distortion."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Glance right across the courtyard to the second smaller archway: what surprising wooden structure sits right on top of its tiled roof?",
+      "reveal": "A delicate raised timber pavilion (cupola/balcony) overlooking the entire square — blending warm carved cedar with glazed ceramic tile."
+    }
+  },
+  {
+    "id": "ribe_viking_longhouse",
+    "weekTitle": "Masterpiece Archive · Viking Age",
+    "title": "Reconstructed Viking Longhouse, Ribe",
+    "artist": "Ribe VikingeCenter Reconstruction (Photo: Sintakso)",
+    "artistDates": "9th–10th century style",
+    "date": "c. 900 (reconstruction)",
+    "medium": "Timber, wattle-and-daub & reed thatch (photograph)",
+    "location": "Ribe, Denmark",
+    "dimensions": "Full-scale archaeological reconstruction",
+    "image": "/units/ks2_anglo_saxons_vikings/assets/ribe_viking_longhouse.jpg",
+    "curatorBadge": "Viking Age · Archaeology & Daily Life",
+    "curatorHook": "Slanted oak buttresses, sprouting turf ridges, and small dark shutters — the real, warm home life behind medieval Viking headlines.",
+    "thematicLinks": [
+      "Anglo-Saxons, Vikings & North Sea Trade",
+      "Archaeological Reconstruction from Post-Holes",
+      "Medieval Timber Craft & Insulation"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Spot three smart building features designed to survive cold, wet North Sea winters.",
+        "teacherHint": "Steep thick reed thatch, slanted oak wind-braces, smooth lime-washed clay walls, and tiny shutters instead of drafty glass."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "If wooden houses rot away after a thousand years, how do archaeologists know what this Ribe house looked like?",
+        "teacherHint": "Post-holes stained into soil, charred daub fragments, plank walkways, and careful engineering tests."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: Does this house make you picture Vikings mainly as raiders, or as traders and builders?",
+        "teacherHint": "Ribe was Scandinavia’s oldest trading town, linked by ship straight to York and Dublin."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Why are the stout oak posts along the shaded left wall leaning inward at an angle instead of standing straight up?",
+      "reveal": "They act as diagonal buttresses, bracing the heavy roof weight against fierce coastal gales so the walls never buckle outward."
+    }
+  },
+  {
+    "id": "benin_brass_plaque",
+    "weekTitle": "Masterpiece Archive · Kingdom of Benin",
+    "title": "Royal Cast-Brass Plaque of Benin",
+    "artist": "Igun Eronmwon Royal Brass Casters Guild (Photo: Vassil)",
+    "artistDates": "16th century",
+    "date": "c. 1550",
+    "medium": "Lost-wax cast brass high relief (photograph)",
+    "location": "Kingdom of Benin (modern-day Nigeria)",
+    "dimensions": "Palace pillar relief plaque",
+    "image": "/units/ks2_kingdom_of_benin/assets/banner_unit_hero.jpg",
+    "curatorBadge": "West Africa · Lost-Wax Royal Mastery",
+    "curatorHook": "Two Edo court chiefs stepping straight out of solid molten brass — coral-bead collars, river-leaf backgrounds, and a palace nail hole intact.",
+    "thematicLinks": [
+      "Kingdom of Benin & Edo Guild Craft",
+      "Lost-Wax Casting Technology",
+      "Heritage, Empire & Museum Return Debates"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Look closely at the two figures: which details signal they held very high rank at the Oba’s royal court?",
+        "teacherHint": "Tall beaded coral crowns, stacked coral neck collars covering the chin, patterned cuffs, and ceremonial objects."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why was casting a single plaque by the lost-wax method such an extraordinary technical achievement?",
+        "teacherHint": "Every figure had to be carved in wax first, packed in clay, and poured in one flawless shot of molten brass — zero second chances."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: What happens to a kingdom’s history when hundreds of its palace records are carried overseas?",
+        "teacherHint": "Link respectfully to the 1897 British expedition and modern debates over returning Benin artworks."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Find the small dark circular hole near the top-left edge. What practical purpose did it serve inside Benin City’s palace?",
+      "reveal": "It was a nail hole! Hundreds of brass plaques were fastened upright in gleaming rows onto towering wooden palace pillars like a metal library of court history."
+    }
+  },
+  {
+    "id": "iron_bridge_coalbrookdale",
+    "weekTitle": "Masterpiece Archive · Industrial Revolution",
+    "title": "The Iron Bridge at Coalbrookdale",
+    "artist": "Thomas Frederick Burney",
+    "artistDates": "1765–1785",
+    "date": "c. 1780–1785",
+    "medium": "Watercolour on paper",
+    "location": "Yale Center for British Art, New Haven",
+    "dimensions": "Landscape watercolour",
+    "image": "/images/upgraded/ks3-empire-gw/ind_l1_banner_iron_bridge_coalbrookdale.jpg",
+    "curatorBadge": "Industrial Revolution · Birth of Iron Engineering",
+    "curatorHook": "The world’s first major cast-iron arch rising over packhorses and sailing barges — still pinned together using wooden carpentry joints.",
+    "thematicLinks": [
+      "Industrial Revolution & Ironmaking (Abraham Darby III)",
+      "Transport Before Steam Railways",
+      "Georgian Visual Culture & Tourism"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Find clues of BOTH the old rural world AND the new industrial age inside this single watercolour.",
+        "teacherHint": "Old: packhorses, wooden sailing barges, cottages. New: giant cast-iron arch, faint furnace smoke curls."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why did engineers copy wooden dovetail joints when building the world’s first great cast-iron bridge?",
+        "teacherHint": "Bolts, rivets, and welding for massive iron spans had not been perfected yet — innovators borrow shapes from familiar craft."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: Does Burney make the Industrial Revolution look exciting and peaceful, or noisy and polluting?",
+        "teacherHint": "Notice soft watercolour skies and tourists — unlike the blazing furnaces drawn by other visitors after dark."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Why didn’t Abraham Darby III drop massive stone piers into the middle of the River Severn to hold his iron deck up?",
+      "reveal": "A single sweeping clear span let tall-masted Severn barges glide underneath without stopping or risking collisions during winter floods."
+    }
+  },
+  {
+    "id": "nightingale_scutari_1856",
+    "weekTitle": "Masterpiece Archive · Medicine & Public Health",
+    "title": "Florence Nightingale’s Ward at Scutari",
+    "artist": "William Simpson (lith. E. Walker)",
+    "artistDates": "1823–1899",
+    "date": "1856",
+    "medium": "Hand-coloured tinted lithograph",
+    "location": "Library of Congress, Washington, D.C.",
+    "dimensions": "Crimean War folio plate",
+    "image": "/images/postcards/scutari_ward_loc_1856.jpg",
+    "curatorBadge": "Medicine · Hygiene, Evidence & Print Reliability",
+    "curatorHook": "No romantic lamp in sight — Florence Nightingale holding written reports inside a scrubbed, bright, ventilated hospital ward.",
+    "thematicLinks": [
+      "Crimean War Nursing & Hospital Reform",
+      "Miasma, Fresh Air & Sanitation Before Germ Theory",
+      "Source Reliability: Celebratory Victorian Prints"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "List three details inside the ward that prove cleanliness and order mattered here.",
+        "teacherHint": "Open arched windows, raised wooden floorboards, spaced iron/wooden beds with white sheets, slippers tidily tucked away."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why might a historian treat this 1856 print carefully as evidence of conditions at Scutari throughout the war?",
+        "teacherHint": "Printed in 1856 to reassure the British public, it shows the reformed ideal rather than the filthy chaos of November 1854."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: What changed hospitals more — kind bedside care, or Nightingale’s statistics proving hygiene slashed deaths?",
+        "teacherHint": "Her famous rose-shaped polar area diagrams forced Parliament and Army doctors to act."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Forget the famous “Lady with the Lamp” nickname: what is Florence Nightingale actually holding just left of the central stove?",
+      "reveal": "Crisp sheets of white paper — inspection reports and written records! Statistics and administration saved far more lives than walking at night alone."
+    }
+  },
+  {
+    "id": "kitty_hawk_flight_1903",
+    "weekTitle": "Masterpiece Archive · Pioneers of Flight",
+    "title": "First Powered Flight, Kitty Hawk",
+    "artist": "John T. Daniels",
+    "artistDates": "1873–1948",
+    "date": "17 December 1903",
+    "medium": "Gelatin silver print (Library of Congress)",
+    "location": "Kill Devil Hills, Kitty Hawk, North Carolina",
+    "dimensions": "Glass-plate negative photograph",
+    "image": "/units/ks1_pioneers_flight_exploration/assets/wright_first_flight_1903.jpg",
+    "curatorBadge": "Modern Science · Twelve Seconds That Changed Earth",
+    "curatorHook": "Orville Wright lies flat steering by hip cradle while Wilbur sprints behind — captured by a coastguard pressing a shutter for the very first time.",
+    "thematicLinks": [
+      "Pioneers of Flight & Twentieth-Century Invention",
+      "Scientific Method: Wind Tunnels & Trial-and-Error",
+      "Witness Photography in History"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Look right below the white lower wing: where are the wheels, and how did the aeroplane launch off soft beach sand?",
+        "teacherHint": "It has wooden skids instead of wheels and slid along a 60-foot wooden monorail track."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why did two bicycle-shop brothers beat richly funded universities to the first powered flight?",
+        "teacherHint": "Careful small-scale testing with homemade wind tunnels and hundreds of glider flights before fitting an engine."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: Only twelve seconds and 120 feet — why is this modest beach hop considered a massive turning point?",
+        "teacherHint": "Within 66 years, Neil Armstrong carried a piece of this exact muslin wing fabric onto the Moon."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Why isn’t Orville Wright sitting upright in a pilot’s chair between the wings?",
+      "reveal": "He lay flat on his stomach to reduce air drag, shifting his hips inside a wooden cradle wired to twist the wingtips and steer the Flyer."
+    }
+  },
+  {
+    "id": "bletchley_colossus_1944",
+    "weekTitle": "Masterpiece Archive · World War II & Computing",
+    "title": "Codebreakers at Colossus",
+    "artist": "GC&CS Official Photographer",
+    "artistDates": "1944",
+    "date": "1944",
+    "medium": "Official Crown photograph (The National Archives)",
+    "location": "Block F, Bletchley Park, Buckinghamshire",
+    "dimensions": "Archival black-and-white print",
+    "image": "/units/ks2_ww2/assets/colossus_computer_bletchley.jpg",
+    "curatorBadge": "WWII · Women, Secret Tech & Computing History",
+    "curatorHook": "Two Wrens feed punched paper tape past glowing glass valves at 5,000 letters a second — kept top secret for thirty years after VE Day.",
+    "thematicLinks": [
+      "World War II Home Front & D-Day Intelligence",
+      "Women’s Royal Naval Service (Wrens) at Bletchley Park",
+      "Birth of Electronic Digital Computing"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Compare Colossus with a modern laptop or phone: what parts here look completely unfamiliar?",
+        "teacherHint": "Loop of punched paper tape over metal pulleys, hanging patch cables, sloping bank of switches, rows of glowing glass valves."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why did the women operating Colossus stay completely silent about their wartime work until the 1970s?",
+        "teacherHint": "Cold War secrecy protected Britain’s codebreaking methods — meaning families never knew their role for decades."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: Who deserves more credit for D-Day’s secrecy — Tommy Flowers’ machine, or the trained Wrens keeping it running day and night?",
+        "teacherHint": "Great opportunity to highlight teamwork between engineers, mathematicians, and skilled operators."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Spot the huge continuous ribbon looping over spinning metal wheels beside the right-hand Wren. What was it made of?",
+      "reveal": "Glued punched paper tape! Beams of light shone through tiny holes at 5,000 characters per second to break German High Command Lorenz ciphers."
+    }
+  },
+  {
+    "id": "march_on_washington_1963",
+    "weekTitle": "Masterpiece Archive · US Civil Rights",
+    "title": "The March on Washington",
+    "artist": "Rowland Scherman (USIA)",
+    "artistDates": "b. 1937",
+    "date": "28 August 1963",
+    "medium": "Official USIA documentary photograph",
+    "location": "Washington, D.C. (US National Archives)",
+    "dimensions": "35 mm archival negative print",
+    "image": "/images/usa_march_on_washington_leaders.jpg",
+    "curatorBadge": "Civil Rights · Coalition, Discipline & Media Strategy",
+    "curatorHook": "Matching printed placards and linked hands — capturing the broad peaceful coalition behind the 1963 March for Jobs and Freedom.",
+    "thematicLinks": [
+      "US Civil Rights Movement (1954–1965)",
+      "Non-Violent Mass Protest & Television Visibility",
+      "Civil Rights Act (1964) & Voting Rights Act (1965)"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Read the three biggest placards overhead. Why do they demand BOTH jobs AND voting/school rights?",
+        "teacherHint": "Full march name: March on Washington for Jobs and Freedom — economic equality mattered alongside civil rights."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why did organisers print crisp matching signs and march arm in arm rather than carrying handwritten slogans?",
+        "teacherHint": "Clear, dignified unity built trust on national television across America and left Congress little room to dismiss the crowd."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: Most textbooks remember one speech from this day — what important truth does this wider photograph add?",
+        "teacherHint": "A 250,000-strong coalition spanning labour unions, faith groups, and civil rights veterans such as A. Philip Randolph."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Spot the smiling white-haired veteran leader right underneath “WE DEMAND VOTING RIGHTS NOW!” — how long had he been planning a march like this?",
+      "reveal": "Twenty-two years! Union organiser A. Philip Randolph first proposed a March on Washington way back in 1941."
+    }
+  },
+  {
+    "id": "berlin_wall_crane_1989",
+    "weekTitle": "Masterpiece Archive · Cold War Finale",
+    "title": "Lifting the Berlin Wall",
+    "artist": "SSgt. F. Lee Corkran (US Air Force)",
+    "artistDates": "Official USAF photograph",
+    "date": "21 December 1989",
+    "medium": "Official colour documentary photograph",
+    "location": "Brandenburg Gate, Berlin (US National Archives)",
+    "dimensions": "35 mm archival transparency",
+    "image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
+    "curatorBadge": "Cold War · The Wall Opens Peacefully",
+    "curatorHook": "Under bright floodlights, a green mobile crane plucks out a concrete slab painted “Eventually every wall falls” right before the Brandenburg Gate.",
+    "thematicLinks": [
+      "Fall of the Berlin Wall (9 November 1989)",
+      "Peaceful Citizen Protest & Collapse of Cold War Division",
+      "German Reunification (1990)"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Spot three details that show the old Cold War danger has suddenly turned calm.",
+        "teacherHint": "Crane lifting a wall slab out, East German border guards quietly watching with cameras, officials and onlookers chatting in the gap."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why did the photographer wait until night to frame the green crane against the floodlit Brandenburg Gate?",
+        "teacherHint": "Dramatic contrast highlights both the bright open gap and the historic German symbol towering behind it."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: What mattered more in bringing down the Wall — superpower diplomacy, or ordinary citizens marching peacefully?",
+        "teacherHint": "Connect Gorbachev’s non-intervention stance with massive peaceful protests across East Germany in autumn 1989."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Read the big red painted German words on the left white concrete panel — “Irgendwann fällt jede...” What do they translate to?",
+      "reveal": "“Eventually every wall falls” — painted before November 1989 and literally splitting open right beneath the crane hook."
+    }
+  },
 ];
