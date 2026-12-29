@@ -7365,17 +7365,17 @@
       "quiz": [
         {
           "stage": 1,
-          "question": "At which European universities did elite medieval physicians spend up to ten years studying Latin texts?",
-          "q": "At which European universities did elite medieval physicians spend up to ten years studying Latin texts?",
+          "question": "Why did a ten-year medieval university education rarely help physicians discover new treatments?",
+          "q": "Why did a ten-year medieval university education rarely help physicians discover new treatments?",
           "options": [
-            "Padua, Edinburgh, Berlin, or Harvard",
-            "Salerno, Vienna, Moscow, or Madrid",
-            "Oxford, Cambridge, Paris, or Bologna",
-            "Canterbury, York, Winchester, or Durham"
+            "Study taught Galen's rules without cutting open a human body.",
+            "Courses banned physicians from reading Latin books or star charts.",
+            "Students trained only for two years beside local town barbers.",
+            "Churches closed medical faculties before kings could licence doctors."
           ],
-          "answer": "Oxford, Cambridge, Paris, or Bologna",
-          "a": "Oxford, Cambridge, Paris, or Bologna",
-          "explanation": "Elite university physicians studied classical Latin medical texts and astrology for up to ten years at Oxford, Cambridge, Paris, or Bologna."
+          "answer": "Study taught Galen's rules without cutting open a human body.",
+          "a": "Study taught Galen's rules without cutting open a human body.",
+          "explanation": "Medieval university courses centred on lecturing from approved classical texts, leaving no room to test ideas through human dissection."
         },
         {
           "stage": 1,
@@ -8159,12 +8159,6 @@
         "items": [
           {
             "stage": 1,
-            "question": "At which European universities did elite medieval physicians spend up to ten years studying Latin texts?",
-            "answer": "Oxford, Cambridge, Paris, or Bologna",
-            "explanation": "Elite university physicians studied classical Latin medical texts and astrology for up to ten years at Oxford, Cambridge, Paris, or Bologna."
-          },
-          {
-            "stage": 1,
             "question": "Roughly how many university-trained physicians practised across all of England by 1300?",
             "answer": "Fewer than one hundred",
             "explanation": "Because training took up to a decade, fewer than one hundred university physicians practised in England by 1300."
@@ -8186,6 +8180,12 @@
             "question": "Which two famous London hospitals were operated by Catholic monks and nuns in the Middle Ages?",
             "answer": "St Bartholomew's and St Thomas'",
             "explanation": "Institutions such as St Bartholomew's and St Thomas' in London offered Christian charity to the poor and travellers."
+          },
+          {
+            "stage": 1,
+            "question": "Why did a ten-year medieval university education rarely help physicians discover new treatments?",
+            "answer": "Study taught Galen's rules without cutting open a human body.",
+            "explanation": "Medieval university courses centred on lecturing from approved classical texts, leaving no room to test ideas through human dissection."
           },
           {
             "stage": 2,
@@ -8492,7 +8492,7 @@
           "id": "block_5",
           "decimal": "[1.5.5]",
           "title": "Mass Burial Pits & Demographic Collapse",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> By winter 1349, London graveyards overflowed so badly that workers dug deep mass pits at East Smithfield, stacking coffins five deep. Between 1348 and 1350, roughly **1.5 to 2 million** people, over a third of England's population,died across town and countryside. Hundreds of lords were left desperate for farm workers.</p><p><span class=\"para-ref\">[5.2]</span> Acute worker shortages let surviving peasants demand higher pay and leave strict manors for richer estates. Parliament's harsh 1351 Statute of Labourers tried freezing wages, sparking anger before the 1381 Peasants' Revolt. Medicine had failed against the plague, yet the loss of life reshaped English society.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> By winter 1349, London graveyards overflowed so badly that workers dug deep mass pits at East Smithfield, stacking coffins five deep. Between 1348 and 1350, roughly **1.5 to 2 million** people, over a third of England's population, died across town and countryside. Hundreds of lords were left desperate for farm workers.</p><p><span class=\"para-ref\">[5.2]</span> Acute worker shortages let surviving peasants demand higher pay and leave strict manors for richer estates. Parliament's harsh 1351 Statute of Labourers tried freezing wages, sparking anger before the 1381 Peasants' Revolt. Medicine had failed against the plague, yet the loss of life reshaped English society.</p>",
           "image": "/images/edexcel_medicine/kt12/med_l1_5_b4_tournai_plague_coffin_burial_1349.jpg",
           "image_alt": "Fourteenth-century illuminated miniature by Pierart dou Tielt (1349) showing two hooded gravediggers lowering a wooden coffin on carrying poles into an open burial trench beside a shovel and grave slab",
           "caption": "Burying the Black Death Victims of Tournai (Illuminated miniature by Pierart dou Tielt in Gilles Li Muisis’s Chronicles, 1349, Royal Library of Belgium MS 13076–77, f. 24v): Overwhelmed churchyards gave way to mass plague trenches, triggering severe rural labour shortages across England.",
@@ -8531,7 +8531,7 @@
           ],
           "act": 5,
           "theme": "Mass Burial Pits & Demographic Collapse",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> By winter 1349, London graveyards overflowed so badly that workers dug deep mass pits at East Smithfield, stacking coffins five deep. Between 1348 and 1350, roughly **1.5 to 2 million** people, over a third of England's population,died across town and countryside. Hundreds of lords were left desperate for farm workers.</p><p><span class=\"para-ref\">[5.2]</span> Acute worker shortages let surviving peasants demand higher pay and leave strict manors for richer estates. Parliament's harsh 1351 Statute of Labourers tried freezing wages, sparking anger before the 1381 Peasants' Revolt. Medicine had failed against the plague, yet the loss of life reshaped English society.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> By winter 1349, London graveyards overflowed so badly that workers dug deep mass pits at East Smithfield, stacking coffins five deep. Between 1348 and 1350, roughly **1.5 to 2 million** people, over a third of England's population, died across town and countryside. Hundreds of lords were left desperate for farm workers.</p><p><span class=\"para-ref\">[5.2]</span> Acute worker shortages let surviving peasants demand higher pay and leave strict manors for richer estates. Parliament's harsh 1351 Statute of Labourers tried freezing wages, sparking anger before the 1381 Peasants' Revolt. Medicine had failed against the plague, yet the loss of life reshaped English society.</p>",
           "concept_widget": {
             "layout": "ripple",
             "placement": "post_stage_5",
@@ -8555,7 +8555,7 @@
               }
             ],
             "discussion_prompt": "Why did early town quarantine rules accidentally worsen Black Death deaths inside medieval English homes?",
-            "prose_hash": "6e1980f4a970"
+            "prose_hash": "d1d1d3e923ef"
           }
         }
       ],
@@ -9063,7 +9063,7 @@
           "dates": "1349–1350",
           "question": "How did losing a third of England’s people weaken feudal serfdom?",
           "questionHeading": "How did losing a third of England’s people weaken feudal serfdom?",
-          "prose_hash": "cea4d3debf"
+          "prose_hash": "62744f5db1"
         }
       ],
       "causal_domino_spine": {
@@ -9133,7 +9133,7 @@
             "desc": "Churchyards overflowed within months, forcing London authorities to open vast emergency mass trenches at East Smithfield to bury thousands of stacked corpses.",
             "connective": "Wiped out 30% to 50% of England’s total population, creating severe agricultural labour shortages and sparking the long-term breakdown of the feudal system.",
             "question": "How did losing a third of England’s people weaken feudal serfdom?",
-            "prose_hash": "cea4d3debf"
+            "prose_hash": "62744f5db1"
           }
         ]
       },
@@ -9324,18 +9324,18 @@
           "explanation": "In June 1348, a merchant ship from Gascony docked at Melcombe Regis in Dorset, bringing the Black Death to England."
         },
         {
-          "stage": 1,
-          "question": "From which wine-trading region had the plague-carrying merchant cog sailed before docking in Dorset?",
-          "q": "From which wine-trading region had the plague-carrying merchant cog sailed before docking in Dorset?",
+          "stage": 3,
+          "question": "What strict religious self-punishment did groups perform in 1348 to beg God to end the Black Death?",
+          "q": "What strict religious self-punishment did groups perform in 1348 to beg God to end the Black Death?",
           "options": [
-            "Gascony",
-            "Venice",
-            "Flanders",
-            "Constantinople"
+            "Barefoot flagellants whipped themselves in market streets",
+            "Parish priests locked church doors against all visitors",
+            "Villagers burned town wells and drained harbour docks",
+            "Town guilds boiled woollen cloaks inside vinegar vats"
           ],
-          "answer": "Gascony",
-          "a": "Gascony",
-          "explanation": "International maritime trade carried the plague across the Channel aboard a merchant cog sailing from Gascony."
+          "answer": "Barefoot flagellants whipped themselves in market streets",
+          "a": "Barefoot flagellants whipped themselves in market streets",
+          "explanation": "Believing the Black Death was God’s punishment for sin, flagellants marched between towns whipping themselves until they bled."
         },
         {
           "stage": 1,
@@ -10092,15 +10092,21 @@
           },
           {
             "stage": 1,
-            "question": "From which wine-trading region had the plague-carrying merchant cog sailed before docking in Dorset?",
-            "answer": "Gascony",
-            "explanation": "International maritime trade carried the plague across the Channel aboard a merchant cog sailing from Gascony."
+            "question": "Which microscopic bacterium actually caused the 1348 Black Death pandemic?",
+            "answer": "Yersinia pestis",
+            "explanation": "Unseen by medieval people, the bacterium Yersinia pestis lived in black rats and spread via rat fleas."
           },
           {
             "stage": 2,
             "question": "Which lethal form of the plague attacked the lungs and spread directly through bloody coughing?",
             "answer": "Pneumonic plague",
             "explanation": "Pneumonic plague infected the lungs, causing victims to cough blood and aerosolise bacteria into shared air."
+          },
+          {
+            "stage": 3,
+            "question": "What strict religious self-punishment did groups perform in 1348 to beg God to end the Black Death?",
+            "answer": "Barefoot flagellants whipped themselves in market streets",
+            "explanation": "Believing the Black Death was God’s punishment for sin, flagellants marched between towns whipping themselves until they bled."
           },
           {
             "stage": 3,
@@ -10132,13 +10138,6 @@
             "question": "Why did coughing lung infection wipe out whole rural households faster than groin swellings?",
             "answer": "Coughing sprayed bacteria directly into shared cottage air without needing rat flea bites",
             "explanation": "While bubonic plague depended on flea bites from shipborne black rats, pneumonic plague attacked the lungs and passed directly from person to person through breathing."
-          },
-          {
-            "stage": 3,
-            "tier": "schema",
-            "question": "Why did medieval cures and locking houses shut fail to stop plague deaths?",
-            "answer": "No medieval remedy stopped Yersinia pestis, while quarantine trapped rats inside",
-            "explanation": "Every remedy targeted divine wrath or foul air instead of Yersinia pestis, and boarding up timber homes kept people shut inside with plague-carrying rodents."
           },
           {
             "stage": 5,
@@ -16215,17 +16214,17 @@
         },
         {
           "stage": 3,
-          "question": "In what year and city did William Harvey publish his masterpiece De Motu Cordis?",
-          "q": "In what year and city did William Harvey publish his masterpiece De Motu Cordis?",
+          "question": "In what year did William Harvey publish his book proving that the heart pumps blood around the body?",
+          "q": "In what year did William Harvey publish his book proving that the heart pumps blood around the body?",
           "options": [
-            "1543 in Basel",
-            "1628 in Frankfurt",
-            "1665 in London",
-            "1676 in Oxford"
+            "1628",
+            "1543",
+            "1665",
+            "1796"
           ],
-          "answer": "1628 in Frankfurt",
-          "a": "1628 in Frankfurt",
-          "explanation": "In 1628, Harvey published De Motu Cordis (On the Motion of the Heart and Blood) in Frankfurt."
+          "answer": "1628",
+          "a": "1628",
+          "explanation": "In 1628, William Harvey published his proof that the heart acts as a muscular pump circulating blood continuously in one direction."
         },
         {
           "stage": 3,
@@ -17602,9 +17601,9 @@
           },
           {
             "stage": 3,
-            "question": "In what year and city did William Harvey publish his masterpiece De Motu Cordis?",
-            "answer": "1628 in Frankfurt",
-            "explanation": "In 1628, Harvey published De Motu Cordis (On the Motion of the Heart and Blood) in Frankfurt."
+            "question": "In what year did William Harvey publish his book proving that the heart pumps blood around the body?",
+            "answer": "1628",
+            "explanation": "In 1628, William Harvey published his proof that the heart acts as a muscular pump circulating blood continuously in one direction."
           },
           {
             "stage": 3,
@@ -19689,7 +19688,7 @@
             "eyebrow": "Causal Breakthrough Chain",
             "title": "From Miasma to Microbe Hunting (c.1861–1883)",
             "placement": "post_stage_5",
-            "prose_hash": "d238da4a33c1"
+            "prose_hash": "159ba52281c8"
           }
         },
         {
@@ -19737,7 +19736,7 @@
           "act": 3,
           "title": "British Medical Scepticism and John Tyndall (1867–1876)",
           "theme_heading": "British Medical Scepticism and John Tyndall (1867–1876)",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Even so, **Pasteur's Germ Theory** met stubborn resistance for over a decade in Britain. Leading London doctor Charlton Bastian defended spontaneous generation, arguing diseases grew inside human tissue. Old-school doctors also ignored Pasteur because he was a chemist studying wine rather than a hospital doctor.</p><p><span class=\"para-ref\">[3.2]</span> Senior British physicians clung to bad-air ideas rather than admit error. Views shifted in the 1870s after physicist **John Tyndall** used light beams to prove dust carried germs. Meanwhile, surgeon **Joseph Lister** cut ward deaths using clean dressings.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Even so, **Pasteur's Germ Theory** met stubborn resistance for over a decade in Britain. Leading London doctor Charlton Bastian defended spontaneous generation, arguing diseases grew inside human tissue. Old-school doctors also ignored Pasteur because he was a chemist studying wine rather than a hospital doctor.</p><p><span class=\"para-ref\">[3.2]</span> Senior British physicians clung to bad-air ideas rather than admit error. Views shifted in the 1870s after physicist **John Tyndall** used light beams to prove dust carried germs. Meanwhile, surgeon **Joseph Lister** cut ward deaths using **carbolic-soaked antiseptic dressings**. Soon **Pasteur’s vaccines** against chicken cholera, anthrax, and rabies proved germ theory could prevent deadly diseases.</p>",
           "sources": [
             {
               "id": "med_l11_source_tyndall_vs_bastian",
@@ -19781,7 +19780,7 @@
               "story_bridge": "Compare Charlton Bastian's stubborn resistance with physicist John Tyndall's optical dust tests to see why British doctors resisted Pasteur into the 1870s."
             }
           ],
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Even so, **Pasteur's Germ Theory** met stubborn resistance for over a decade in Britain. Leading London doctor Charlton Bastian defended spontaneous generation, arguing diseases grew inside human tissue. Old-school doctors also ignored Pasteur because he was a chemist studying wine rather than a hospital doctor.</p><p><span class=\"para-ref\">[3.2]</span> Senior British physicians clung to bad-air ideas rather than admit error. Views shifted in the 1870s after physicist **John Tyndall** used light beams to prove dust carried germs. Meanwhile, surgeon **Joseph Lister** cut ward deaths using clean dressings.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Even so, **Pasteur's Germ Theory** met stubborn resistance for over a decade in Britain. Leading London doctor Charlton Bastian defended spontaneous generation, arguing diseases grew inside human tissue. Old-school doctors also ignored Pasteur because he was a chemist studying wine rather than a hospital doctor.</p><p><span class=\"para-ref\">[3.2]</span> Senior British physicians clung to bad-air ideas rather than admit error. Views shifted in the 1870s after physicist **John Tyndall** used light beams to prove dust carried germs. Meanwhile, surgeon **Joseph Lister** cut ward deaths using **carbolic-soaked antiseptic dressings**. Soon **Pasteur’s vaccines** against chicken cholera, anthrax, and rabies proved germ theory could prevent deadly diseases.</p>",
           "theme": "British Medical Scepticism and John Tyndall (1867–1876)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[3.1]</span> Even so, **Pasteur's Germ Theory** met stubborn resistance for over a decade in Britain. Leading London doctor Charlton Bastian defended spontaneous generation, arguing diseases grew inside human tissue. Old-school doctors also ignored Pasteur because he was a chemist studying wine rather than a hospital doctor.</p>",
@@ -20376,7 +20375,7 @@
           "dates": "1867–1876",
           "question": "Why did British doctors refuse to believe germs caused human illness?",
           "questionHeading": "Why did British doctors refuse to believe germs caused human illness?",
-          "prose_hash": "0130a624e3"
+          "prose_hash": "30126fa299"
         },
         {
           "step": 4,
@@ -20484,7 +20483,7 @@
             "desc": "Prominent London physicians led by Dr Henry Bastian vehemently rejected Pasteur’s findings, dismissing him as a mere chemist and insisting germs were harmless bystanders in human tissue.",
             "connective": "Delayed British acceptance until physicist John Tyndall delivered lectures demonstrating airborne bacterial dust, bridging French chemistry and British medical pathology.",
             "question": "Why did British doctors refuse to believe germs caused human illness?",
-            "prose_hash": "0130a624e3"
+            "prose_hash": "30126fa299"
           },
           {
             "step": 4,
@@ -21701,14 +21700,14 @@
                 "title": "Global Smallpox Eradication"
               }
             ],
-            "prose_hash": "d8b53b6710ff"
+            "prose_hash": "c2725e807969"
           }
         },
         {
           "act": 5,
           "title": "Compulsory Vaccination and Eradication (1853–1871)",
           "theme_heading": "Compulsory Vaccination and Eradication (1853–1871)",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Because outbreaks still hit unvaccinated towns, Parliament passed the **1853 Compulsory Vaccination Act** for all babies. Working-class parents and the **Anti-Vaccination League** protested angrily, seeing fines and forced jabs as state bullying over family choices.</p><p><span class=\"para-ref\">[5.2]</span> Under the stricter **1871 Act** (enforced from **1872**), parish **vaccination officers** tracked birth lists and fined parents who refused. Angry marches broke out in Leicester and London, yet enforced vaccination crushed British smallpox deaths. World campaigns finally wiped out smallpox globally by **1980**.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Because outbreaks still hit unvaccinated towns, Parliament passed the **1853 Compulsory Vaccination Act** for all babies. Working-class parents and the **Anti-Vaccination League** protested angrily, seeing fines and forced jabs as state bullying over family choices.</p><p><span class=\"para-ref\">[5.2]</span> Under the stricter **1871 Act** (enforced from **1872**), parish **vaccination officers** tracked birth lists and fined parents who refused. Angry marches broke out in Leicester and London, yet fines and **1871** parish checks drove infant uptake sharply upward, crushing British smallpox deaths. Parliament added a conscience opt-out in **1898** as opposition faded. World campaigns finally wiped out smallpox globally by **1980**.</p>",
           "sources": [
             {
               "id": "med_l12_source_compulsory_vax_clash",
@@ -21752,7 +21751,7 @@
               "story_bridge": "Contrast official compulsion arguments with the 1871 Anti-Vaccination League to understand why forced baby jabs sparked protests in Leicester even as deaths fell."
             }
           ],
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Because outbreaks still hit unvaccinated towns, Parliament passed the **1853 Compulsory Vaccination Act** for all babies. Working-class parents and the **Anti-Vaccination League** protested angrily, seeing fines and forced jabs as state bullying over family choices.</p><p><span class=\"para-ref\">[5.2]</span> Under the stricter **1871 Act** (enforced from **1872**), parish **vaccination officers** tracked birth lists and fined parents who refused. Angry marches broke out in Leicester and London, yet enforced vaccination crushed British smallpox deaths. World campaigns finally wiped out smallpox globally by **1980**.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Because outbreaks still hit unvaccinated towns, Parliament passed the **1853 Compulsory Vaccination Act** for all babies. Working-class parents and the **Anti-Vaccination League** protested angrily, seeing fines and forced jabs as state bullying over family choices.</p><p><span class=\"para-ref\">[5.2]</span> Under the stricter **1871 Act** (enforced from **1872**), parish **vaccination officers** tracked birth lists and fined parents who refused. Angry marches broke out in Leicester and London, yet fines and **1871** parish checks drove infant uptake sharply upward, crushing British smallpox deaths. Parliament added a conscience opt-out in **1898** as opposition faded. World campaigns finally wiped out smallpox globally by **1980**.</p>",
           "theme": "Compulsory Vaccination and Eradication (1853–1871)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[5.1]</span> Because outbreaks still hit unvaccinated towns, Parliament passed the **1853 Compulsory Vaccination Act** for all babies. Working-class parents and the **Anti-Vaccination League** protested angrily, seeing fines and forced jabs as state bullying over family choices.</p>",
@@ -22304,7 +22303,7 @@
           "dates": "1853–1871",
           "question": "Why did making vaccination compulsory spark fierce public protests?",
           "questionHeading": "Why did making vaccination compulsory spark fierce public protests?",
-          "prose_hash": "8972172487"
+          "prose_hash": "21a8c7b241"
         }
       ],
       "causal_domino_spine": {
@@ -22374,7 +22373,7 @@
             "desc": "Parliament made infant vaccination compulsory in 1853 and introduced strict fines for non-compliance in 1867, sparking the mass Anti-Vaccination League in Leicester and London.",
             "connective": "Despite fierce civil liberties protests, enforced infant vaccination crushed national smallpox death rates from over 40,000 per decade to virtually zero, proving the power of preventive state health policy.",
             "question": "Why did making vaccination compulsory spark fierce public protests?",
-            "prose_hash": "8972172487"
+            "prose_hash": "21a8c7b241"
           }
         ]
       },
@@ -22507,32 +22506,32 @@
       },
       "quiz": [
         {
-          "stage": 1,
-          "question": "Roughly how many people in Britain died annually from smallpox during the eighteenth century?",
-          "q": "Roughly how many people in Britain died annually from smallpox during the eighteenth century?",
+          "stage": 3,
+          "question": "Why did Edward Jenner face fierce opposition from inoculators and the Royal Society after 1796?",
+          "q": "Why did Edward Jenner face fierce opposition from inoculators and the Royal Society after 1796?",
           "options": [
-            "Fewer than five hundred annually",
-            "Around two thousand annually",
-            "Roughly forty thousand people annually",
-            "Over one million annually"
+            "Jenner could not explain vaccination, and inoculators feared losing money.",
+            "Parliament fined country doctors who studied blisters on dairymaids.",
+            "Royal Society journals proved cowpox sparked worse smallpox deaths.",
+            "French rulers banned English vaccines across mainland European ports."
           ],
-          "answer": "Roughly forty thousand people annually",
-          "a": "Roughly forty thousand people annually",
-          "explanation": "Smallpox was eighteenth-century Britain's most terrifying epidemic killer, claiming around 40,000 lives each year."
+          "answer": "Jenner could not explain vaccination, and inoculators feared losing money.",
+          "a": "Jenner could not explain vaccination, and inoculators feared losing money.",
+          "explanation": "Many critics rejected vaccination because Jenner lacked a germ explanation and private inoculators stood to lose profitable fees."
         },
         {
-          "stage": 1,
-          "question": "Who introduced smallpox variolation (inoculation) to England from the Ottoman Empire in 1721?",
-          "q": "Who introduced smallpox variolation (inoculation) to England from the Ottoman Empire in 1721?",
+          "stage": 2,
+          "question": "What mild cattle disease gave dairymaids immunity against deadly smallpox, inspiring Jenner’s vaccination?",
+          "q": "What mild cattle disease gave dairymaids immunity against deadly smallpox, inspiring Jenner’s vaccination?",
           "options": [
-            "Florence Nightingale",
-            "Lady Mary Wortley Montagu",
-            "Marie Curie",
-            "Rosalind Franklin"
+            "Cowpox",
+            "Typhus",
+            "Anthrax",
+            "Cholera"
           ],
-          "answer": "Lady Mary Wortley Montagu",
-          "a": "Lady Mary Wortley Montagu",
-          "explanation": "Aristocratic traveller Lady Mary Wortley Montagu brought variolation to England in 1721."
+          "answer": "Cowpox",
+          "a": "Cowpox",
+          "explanation": "Edward Jenner noticed dairymaids who caught harmless cowpox from cattle never developed deadly smallpox during local outbreaks."
         },
         {
           "stage": 1,
@@ -22564,17 +22563,17 @@
         },
         {
           "stage": 2,
-          "question": "In what year and county did country physician Edward Jenner carry out the first cowpox vaccination?",
-          "q": "In what year and county did country physician Edward Jenner carry out the first cowpox vaccination?",
+          "question": "In what year did Edward Jenner prove cowpox prevented smallpox, and who was his young patient?",
+          "q": "In what year did Edward Jenner prove cowpox prevented smallpox, and who was his young patient?",
           "options": [
-            "1721 in Middlesex",
-            "1840 in Kent",
-            "1796 in Gloucestershire",
-            "1853 in Lancashire"
+            "1796 — James Phipps",
+            "1721 — Sarah Nelmes",
+            "1840 — Louis Pasteur",
+            "1853 — John Snow"
           ],
-          "answer": "1796 in Gloucestershire",
-          "a": "1796 in Gloucestershire",
-          "explanation": "In May 1796 in rural Gloucestershire, Edward Jenner empirically tested dairy folklore linking cowpox to smallpox immunity."
+          "answer": "1796 — James Phipps",
+          "a": "1796 — James Phipps",
+          "explanation": "In May 1796, Edward Jenner inoculated eight-year-old James Phipps with cowpox matter and later proved he was immune to smallpox."
         },
         {
           "stage": 2,
@@ -23272,28 +23271,10 @@
         "derived_from_prev": true,
         "items": [
           {
-            "stage": 1,
-            "question": "Roughly how many people in Britain died annually from smallpox during the eighteenth century?",
-            "answer": "Roughly forty thousand people annually",
-            "explanation": "Smallpox was eighteenth-century Britain's most terrifying epidemic killer, claiming around 40,000 lives each year."
-          },
-          {
-            "stage": 1,
-            "question": "Who introduced smallpox variolation (inoculation) to England from the Ottoman Empire in 1721?",
-            "answer": "Lady Mary Wortley Montagu",
-            "explanation": "Aristocratic traveller Lady Mary Wortley Montagu brought variolation to England in 1721."
-          },
-          {
             "stage": 2,
-            "question": "In what year and county did country physician Edward Jenner carry out the first cowpox vaccination?",
-            "answer": "1796 in Gloucestershire",
-            "explanation": "In May 1796 in rural Gloucestershire, Edward Jenner empirically tested dairy folklore linking cowpox to smallpox immunity."
-          },
-          {
-            "stage": 2,
-            "question": "From which dairymaid's cowpox pustules did Edward Jenner extract fresh pus in May 1796?",
-            "answer": "Sarah Nelmes",
-            "explanation": "Jenner took cowpox pus from blisters on dairymaid Sarah Nelmes to vaccinate eight-year-old James Phipps."
+            "question": "What mild cattle disease gave dairymaids immunity against deadly smallpox, inspiring Jenner’s vaccination?",
+            "answer": "Cowpox",
+            "explanation": "Edward Jenner noticed dairymaids who caught harmless cowpox from cattle never developed deadly smallpox during local outbreaks."
           },
           {
             "stage": 4,
@@ -23302,30 +23283,46 @@
             "explanation": "Parliament voted grants totalling £30,000 to Jenner to support the Royal Jennerian Society and free London vaccinations."
           },
           {
+            "stage": 4,
+            "question": "Which European military leader vaccinated his entire army and praised Jenner as humanity's benefactor?",
+            "answer": "Napoleon Bonaparte",
+            "explanation": "Across the Channel, Napoleon Bonaparte ordered the French army vaccinated and honoured Jenner's discovery."
+          },
+          {
+            "stage": 4,
+            "question": "What did the landmark 1840 Vaccination Act provide for infants across Britain?",
+            "answer": "Free smallpox vaccination for every baby out of local taxes",
+            "explanation": "The 1840 Vaccination Act provided free infant vaccination paid for out of local poor rates."
+          },
+          {
             "stage": 5,
             "question": "Which landmark statute made smallpox vaccination compulsory for all British infants within three months of birth?",
             "answer": "The Compulsory Vaccination Act (1853)",
             "explanation": "The 1853 Compulsory Vaccination Act mandated infant vaccination within three months, backed by legal fines."
           },
           {
-            "stage": 3,
-            "question": "Why did the Royal Society refuse to publish Edward Jenner's vaccination paper in 1798?",
-            "answer": "Jenner could not explain biologically how cowpox vaccination worked",
-            "explanation": "Because Germ Theory was unknown, Jenner could not explain the biological mechanism behind immunity."
+            "stage": 1,
+            "question": "Why could only wealthy merchants and aristocrats afford the popular 1760s Suttonian inoculation method?",
+            "answer": "Private doctors charged steep fees for weeks of shut-in care",
+            "explanation": "Lucrative Suttonian clinics charged high fees, excluding poor families from preventative inoculation."
           },
           {
             "stage": 1,
-            "tier": "schema",
-            "question": "Why was old live smallpox inoculation far riskier for towns than Jenner’s cowpox method?",
-            "answer": "Live smallpox pus killed 2–3% of patients and sparked fresh outbreaks",
-            "explanation": "Traditional variolation kept patients dangerously contagious in crowded slums, whereas cowpox protected individuals safely without spreading smallpox."
+            "question": "Why was smallpox variolation a severe danger to both patients and surrounding communities?",
+            "answer": "Live smallpox matter killed 2–3% of patients and sparked fresh epidemics",
+            "explanation": "Using live smallpox matter gave patients real smallpox, killing two to three percent and infecting neighbours."
           },
           {
-            "stage": 4,
-            "tier": "schema",
-            "question": "Why did Parliament grant public funds and outlaw older inoculation methods despite early Royal Society doubts?",
-            "answer": "Falling smallpox deaths proved cowpox safer and cheaper than variolation that spread lethal outbreaks",
-            "explanation": "Even before Germ Theory explained immunity, dramatic declines in deaths and army successes convinced MPs to fund free clinics and criminalise variolation."
+            "stage": 3,
+            "question": "Why did Edward Jenner face fierce opposition from inoculators and the Royal Society after 1796?",
+            "answer": "Jenner could not explain vaccination, and inoculators feared losing money.",
+            "explanation": "Many critics rejected vaccination because Jenner lacked a germ explanation and private inoculators stood to lose profitable fees."
+          },
+          {
+            "stage": 5,
+            "question": "Why did working-class parents and the Anti-Vaccination League resist the 1853 compulsory law?",
+            "answer": "They saw fines and forced jabs as state bullying over family choices",
+            "explanation": "Resisters condemned mandatory infant vaccination and fines as an unjust state intrusion into family liberty."
           },
           {
             "stage": 5,
@@ -24388,18 +24385,18 @@
           "explanation": "Doctors wore blood-stiffened operating coats straight from post-mortem autopsies without washing their hands."
         },
         {
-          "stage": 1,
-          "question": "Which satirical Charles Dickens character symbolised the drunken, untrained reputation of pre-modern nurses?",
-          "q": "Which satirical Charles Dickens character symbolised the drunken, untrained reputation of pre-modern nurses?",
+          "stage": 2,
+          "question": "Which filthy Crimean army hospital did Florence Nightingale reform with thirty-eight nurses in 1854?",
+          "q": "Which filthy Crimean army hospital did Florence Nightingale reform with thirty-eight nurses in 1854?",
           "options": [
-            "Sarah Nelmes",
-            "Lady Montagu",
-            "Bertha Röntgen",
-            "Betsy Prig"
+            "Scutari",
+            "Crimea Gate",
+            "St Bartholomew’s",
+            "Netley Abbey"
           ],
-          "answer": "Betsy Prig",
-          "a": "Betsy Prig",
-          "explanation": "Dickens' character 'Betsy Prig' reflected the low status of untrained nurses linked to drunkenness and neglect."
+          "answer": "Scutari",
+          "a": "Scutari",
+          "explanation": "After press reports exposed filthy army wards at Scutari in 1854, Florence Nightingale led thirty-eight nurses to scrub wards and clear drains."
         },
         {
           "stage": 1,
@@ -25127,9 +25124,9 @@
         "items": [
           {
             "stage": 2,
-            "question": "Which Minister for War invited Florence Nightingale to lead thirty-eight volunteer nurses to Scutari?",
-            "answer": "Sidney Herbert",
-            "explanation": "Minister for War Sidney Herbert asked Florence Nightingale to take thirty-eight nurses to Scutari in late 1854."
+            "question": "Which filthy Crimean army hospital did Florence Nightingale reform with thirty-eight nurses in 1854?",
+            "answer": "Scutari",
+            "explanation": "After press reports exposed filthy army wards at Scutari in 1854, Florence Nightingale led thirty-eight nurses to scrub wards and clear drains."
           },
           {
             "stage": 3,
@@ -29200,8 +29197,8 @@
           "act": 5,
           "title": "Genetic Screening & The Treatment Gap (2000s–Present)",
           "theme_heading": "Genetic Screening & The Treatment Gap (2000s–Present)",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Cheap DNA swabs like **BRCA1/2 gene tests** soon helped women with family cancer histories spot high risk early and choose surgery before tumours grew. Gene testing pushed care away from late rescue toward spotting personal risk years ahead.</p><p><span class=\"para-ref\">[5.2]</span> Yet while doctors can read DNA faults from a simple spit swab, fixing broken genes inside billions of living body cells stays far harder. A stubborn **treatment gap** still sits between spotting faulty genes fast and curing them safely inside patients.</p>",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Cheap DNA swabs like **BRCA1/2 gene tests** soon helped women with family cancer histories spot high risk early and choose surgery before tumours grew. Gene testing pushed care away from late rescue toward spotting personal risk years ahead.</p><p><span class=\"para-ref\">[5.2]</span> Yet while doctors can read DNA faults from a simple spit swab, fixing broken genes inside billions of living body cells stays far harder. A stubborn **treatment gap** still sits between spotting faulty genes fast and curing them safely inside patients.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Cheap DNA swabs like **BRCA1/2 gene tests** soon helped women with family cancer histories spot high risk early and choose surgery before tumours grew. Gene testing pushed care away from late rescue toward spotting personal risk years ahead. Doctors also used embryo screening and early **gene-therapy trials** for conditions such as **cystic fibrosis** and **sickle cell disease**.</p><p><span class=\"para-ref\">[5.2]</span> Yet while doctors can read DNA faults from a simple spit swab, fixing broken genes inside billions of living body cells stays far harder. A stubborn **treatment gap** still sits between spotting faulty genes fast and curing them safely inside patients.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Cheap DNA swabs like **BRCA1/2 gene tests** soon helped women with family cancer histories spot high risk early and choose surgery before tumours grew. Gene testing pushed care away from late rescue toward spotting personal risk years ahead. Doctors also used embryo screening and early **gene-therapy trials** for conditions such as **cystic fibrosis** and **sickle cell disease**.</p><p><span class=\"para-ref\">[5.2]</span> Yet while doctors can read DNA faults from a simple spit swab, fixing broken genes inside billions of living body cells stays far harder. A stubborn **treatment gap** still sits between spotting faulty genes fast and curing them safely inside patients.</p>",
           "theme": "Genetic Screening & The Treatment Gap (2000s–Present)",
           "sources": [
             {
@@ -29263,7 +29260,7 @@
             "outcome": "Genetics transformed early risk prediction far faster than routine curative gene therapies.",
             "title": "Genetic Diagnosis Breakthroughs vs The Clinical Treatment Gap",
             "placement": "post_stage_5",
-            "prose_hash": "b3d7206b6e27"
+            "prose_hash": "c12598358aa3"
           },
           "image": "/images/edexcel_medicine/kt4/med_kt4_1_b5_dna_3d_helix_model.jpg",
           "caption": "Clean three-dimensional colour-coded scale model of the DNA double helix, showing the twisted sugar-phosphate strands and paired chemical bases that modern genetic screening tests read. (Photo: Luxs96, CC BY-SA 4.0)",
@@ -29906,7 +29903,7 @@
           "dates": "2000s–Present",
           "question": "Why did understanding causes outpace finding cures?",
           "questionHeading": "Why did understanding causes outpace finding cures?",
-          "prose_hash": "6a06901ee4"
+          "prose_hash": "cdd0374484"
         }
       ],
       "causal_domino_spine": {
@@ -29976,7 +29973,7 @@
             "desc": "Genetic knowledge enabled rapid predictive screening for hereditary cancer risks (such as faulty BRCA1/BRCA2 breast cancer genes) and personalised preventative medicine.",
             "connective": "However, correcting defective genes inside living human bodies via gene therapy has proven notoriously complex, leaving a persistent historical gap between causal understanding and therapeutic cures.",
             "question": "Why did understanding causes outpace finding cures?",
-            "prose_hash": "6a06901ee4"
+            "prose_hash": "cdd0374484"
           }
         ]
       },
@@ -30124,17 +30121,17 @@
         },
         {
           "stage": 1,
-          "question": "Whose 1866 pea-plant cross-breeding experiments on heredity were rediscovered by scientists in 1900?",
-          "q": "Whose 1866 pea-plant cross-breeding experiments on heredity were rediscovered by scientists in 1900?",
+          "question": "Which modern medical advance after 1953 aimed to fix faulty genes directly inside a patient’s cells?",
+          "q": "Which modern medical advance after 1953 aimed to fix faulty genes directly inside a patient’s cells?",
           "options": [
-            "Louis Pasteur",
-            "Gregor Mendel",
-            "Paul Ehrlich",
-            "Robert Hooke"
+            "Gene therapy",
+            "Bloodletting",
+            "Immunotherapy",
+            "X-ray imaging"
           ],
-          "answer": "Gregor Mendel",
-          "a": "Gregor Mendel",
-          "explanation": "Gregor Mendel's pea-plant experiments proved traits were inherited in predictable mathematical ratios via genes."
+          "answer": "Gene therapy",
+          "a": "Gene therapy",
+          "explanation": "Once DNA’s structure was mapped, researchers began exploring gene therapy to repair inherited genetic faults, though progress remained slow."
         },
         {
           "stage": 1,
@@ -31457,9 +31454,9 @@
           },
           {
             "stage": 1,
-            "question": "Whose 1866 pea-plant cross-breeding experiments on heredity were rediscovered by scientists in 1900?",
-            "answer": "Gregor Mendel",
-            "explanation": "Gregor Mendel's pea-plant experiments proved traits were inherited in predictable mathematical ratios via genes."
+            "question": "Which modern medical advance after 1953 aimed to fix faulty genes directly inside a patient’s cells?",
+            "answer": "Gene therapy",
+            "explanation": "Once DNA’s structure was mapped, researchers began exploring gene therapy to repair inherited genetic faults, though progress remained slow."
           },
           {
             "stage": 2,
@@ -32082,18 +32079,18 @@
           "explanation": "Dense bone shadows hid soft internal tissues on flat 2D X-rays, prompting the invention of CT scanning."
         },
         {
-          "stage": 3,
-          "question": "Which British electrical engineer invented the CT body scanner at EMI in 1971?",
-          "q": "Which British electrical engineer invented the CT body scanner at EMI in 1971?",
+          "stage": 2,
+          "question": "Why did modern NHS hospitals switch from large open cuts to keyhole surgery using slim optical tubes?",
+          "q": "Why did modern NHS hospitals switch from large open cuts to keyhole surgery using slim optical tubes?",
           "options": [
-            "Godfrey Hounsfield",
-            "Sir John Charnley",
-            "Norman Heatley",
-            "John Tyndall"
+            "Ended risky open surgery, helping patients heal faster with less pain.",
+            "Replaced all hospital anaesthetics inside modern British operating rooms.",
+            "Stopped X-ray machines from scanning bones behind chest ribs.",
+            "Let doctors repair faulty inherited genes during one quick visit."
           ],
-          "answer": "Godfrey Hounsfield",
-          "a": "Godfrey Hounsfield",
-          "explanation": "In 1971, British engineer Godfrey Hounsfield developed Computerised Tomography (CT) scanning systems at EMI."
+          "answer": "Ended risky open surgery, helping patients heal faster with less pain.",
+          "a": "Ended risky open surgery, helping patients heal faster with less pain.",
+          "explanation": "Keyhole surgery using flexible endoscopes spared patients large open incisions, reducing bleeding, pain, infection, and hospital stays."
         },
         {
           "stage": 3,
@@ -32750,7 +32747,7 @@
           "act": 2,
           "title": "Gerhard Domagk & Prontosil (1932–1935)",
           "theme_heading": "Gerhard Domagk & Prontosil (1932–1935)",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Because Salvarsan 606 could not cure everyday blood poisoning, German doctor **Gerhard Domagk** tested hundreds of bright leather dyes at Bayer labs. In **1932**, Domagk found red **Prontosil** killed deadly strep germs in mice while sparing healthy organs. In 1935, he used it to save his own dying daughter after a needle prick.</p><p><span class=\"para-ref\">[2.2]</span> French scientists in Paris soon found Prontosil's active ingredient, **sulphonamide**, proving lab-made pills worked far beyond syphilis. Cheap sulphonamide pills slashed deaths from childbed fever, scarlet fever, and lung infections across the late 1930s, opening the age of **antibiotics**.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Because Salvarsan 606 could not cure everyday blood poisoning, German doctor **Gerhard Domagk** tested hundreds of bright leather dyes at Bayer labs. In **1932**, Domagk found red **Prontosil** killed deadly strep germs in mice while sparing healthy organs. In 1935, he used it to save his own dying daughter after a needle prick.</p><p><span class=\"para-ref\">[2.2]</span> French scientists in Paris soon found Prontosil's active ingredient, **sulphonamide**, proving lab-made pills worked far beyond syphilis. Cheap sulphonamide pills slashed deaths from childbed fever, scarlet fever, and lung infections across the late 1930s, opening the age of **synthetic antibacterial drugs** and paving the way for true antibiotics.</p>",
           "sources": [
             {
               "id": "med_l18_source_domagk_prontosil_1935",
@@ -32779,7 +32776,7 @@
               "story_bridge": "Read Gerhard Domagk's 1935 clinical paper to verify how red dye trials proved lab chemicals could defeat deadly streptococcal infections inside living bodies."
             }
           ],
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Because Salvarsan 606 could not cure everyday blood poisoning, German doctor **Gerhard Domagk** tested hundreds of bright leather dyes at Bayer labs. In **1932**, Domagk found red **Prontosil** killed deadly strep germs in mice while sparing healthy organs. In 1935, he used it to save his own dying daughter after a needle prick.</p><p><span class=\"para-ref\">[2.2]</span> French scientists in Paris soon found Prontosil's active ingredient, **sulphonamide**, proving lab-made pills worked far beyond syphilis. Cheap sulphonamide pills slashed deaths from childbed fever, scarlet fever, and lung infections across the late 1930s, opening the age of **antibiotics**.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Because Salvarsan 606 could not cure everyday blood poisoning, German doctor **Gerhard Domagk** tested hundreds of bright leather dyes at Bayer labs. In **1932**, Domagk found red **Prontosil** killed deadly strep germs in mice while sparing healthy organs. In 1935, he used it to save his own dying daughter after a needle prick.</p><p><span class=\"para-ref\">[2.2]</span> French scientists in Paris soon found Prontosil's active ingredient, **sulphonamide**, proving lab-made pills worked far beyond syphilis. Cheap sulphonamide pills slashed deaths from childbed fever, scarlet fever, and lung infections across the late 1930s, opening the age of **synthetic antibacterial drugs** and paving the way for true antibiotics.</p>",
           "theme": "Gerhard Domagk & Prontosil (1932–1935)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[2.1]</span> Because Salvarsan 606 could not cure everyday blood poisoning, German doctor **Gerhard Domagk** tested hundreds of bright leather dyes at Bayer labs. In **1932**, Domagk found red **Prontosil** killed deadly strep germs in mice while sparing healthy organs. In 1935, he used it to save his own dying daughter after a needle prick.</p>",
@@ -32809,7 +32806,7 @@
           "act": 4,
           "title": "Aneurin Bevan & The Launch of the NHS (1945–1948)",
           "theme_heading": "Aneurin Bevan & The Launch of the NHS (1945–1948)",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Britain's biggest shift in **care and treatment** arrived after 1945, when Health Minister **Aneurin Bevan** built the **NHS**. Over ninety percent of doctors first opposed state rules through the **British Medical Association**, fearing lost freedom and lower pay.</p><p><span class=\"para-ref\">[4.2]</span> Bevan won doctors over by letting GPs keep per-patient fees and letting consultants keep private pay beds inside hospitals. Launched on **5 July 1948**, the NHS was **free at the point** of use. Soon the impact of the NHS gave everyone improved access to care and **mass vaccinations** against polio and diphtheria.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Britain's biggest shift in **care and treatment** arrived after 1945, when Health Minister **Aneurin Bevan** built the **NHS**. Over ninety percent of doctors first opposed state rules through the **British Medical Association**, fearing lost freedom and lower pay.</p><p><span class=\"para-ref\">[4.2]</span> Bevan won doctors over by letting GPs keep per-patient fees and letting consultants keep private pay beds inside hospitals. Launched on **5 July 1948**, the NHS was **free at the point** of use. Soon the impact of the NHS gave everyone improved access to care and **mass vaccinations** against polio, diphtheria, tuberculosis (**BCG**), **MMR**, and **HPV**.</p>",
           "image": "/images/bevan_first_day_nhs_1948.jpg",
           "image_alt": "Minister of Health Aneurin Bevan visiting 13-year-old Sylvia Beckingham, the first NHS patient, at Park Hospital, Manchester, on 5 July 1948",
           "caption": "The Launch of the NHS (5 July 1948): Health Minister Aneurin Bevan visits the first NHS patient at Park Hospital, Davyhulme, Manchester, celebrating the principle that medical care should be free at the point of delivery.",
@@ -32888,7 +32885,7 @@
               "story_bridge": "Study Geoff Charles's 1949 photo of Aneurin Bevan beside the NHS launch leaflet to trace how preserving consultant pay-beds broke the BMA doctors' boycott."
             }
           ],
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Britain's biggest shift in **care and treatment** arrived after 1945, when Health Minister **Aneurin Bevan** built the **NHS**. Over ninety percent of doctors first opposed state rules through the **British Medical Association**, fearing lost freedom and lower pay.</p><p><span class=\"para-ref\">[4.2]</span> Bevan won doctors over by letting GPs keep per-patient fees and letting consultants keep private pay beds inside hospitals. Launched on **5 July 1948**, the NHS was **free at the point** of use. Soon the impact of the NHS gave everyone improved access to care and **mass vaccinations** against polio and diphtheria.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Britain's biggest shift in **care and treatment** arrived after 1945, when Health Minister **Aneurin Bevan** built the **NHS**. Over ninety percent of doctors first opposed state rules through the **British Medical Association**, fearing lost freedom and lower pay.</p><p><span class=\"para-ref\">[4.2]</span> Bevan won doctors over by letting GPs keep per-patient fees and letting consultants keep private pay beds inside hospitals. Launched on **5 July 1948**, the NHS was **free at the point** of use. Soon the impact of the NHS gave everyone improved access to care and **mass vaccinations** against polio, diphtheria, tuberculosis (**BCG**), **MMR**, and **HPV**.</p>",
           "theme": "Aneurin Bevan & The Launch of the NHS (1945–1948)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[4.1]</span> Britain's biggest shift in **care and treatment** arrived after 1945, when Health Minister **Aneurin Bevan** built the **NHS**. Over ninety percent of doctors first opposed state rules through the **British Medical Association**, fearing lost freedom and lower pay.</p>",
@@ -33531,7 +33528,7 @@
           "dates": "1932–1935",
           "question": "How did Prontosil prove synthetic drugs could kill microbes?",
           "questionHeading": "How did Prontosil prove synthetic drugs could kill microbes?",
-          "prose_hash": "a9b16080ac"
+          "prose_hash": "c5f109f4ef"
         },
         {
           "step": 3,
@@ -33595,7 +33592,7 @@
           "dates": "1945–1948",
           "question": "How did Bevan compromise to persuade resistant doctors?",
           "questionHeading": "How did Bevan compromise to persuade resistant doctors?",
-          "prose_hash": "5c9f58d548"
+          "prose_hash": "c21a375877"
         },
         {
           "step": 5,
@@ -33658,7 +33655,7 @@
             "desc": "In 1932, German pathologist Gerhard Domagk discovered that a bright red industrial leather dye called Prontosil neutralised lethal streptococcus bacterial infections in laboratory mice.",
             "connective": "Tested it successfully on his own daughter dying of severe blood poisoning in 1935, sparking the discovery of sulphonamide \"sulphonamide drugs\" that slashed maternal puerperal fever deaths by 60%.",
             "question": "How did Prontosil prove synthetic drugs could kill microbes?",
-            "prose_hash": "a9b16080ac"
+            "prose_hash": "c5f109f4ef"
           },
           {
             "step": 3,
@@ -33685,7 +33682,7 @@
             "desc": "Minister of Health Aneurin Bevan overcame fierce resistance from the British Medical Association by famously \"stuffing their mouths with gold\"—allowing senior hospital consultants to maintain private practice beds.",
             "connective": "Launched the National Health Service on 5 July 1948 at Park Hospital Manchester, nationalising 2,688 hospitals and guaranteeing healthcare free at the point of clinical delivery funded by direct taxation.",
             "question": "How did Bevan compromise to persuade resistant doctors?",
-            "prose_hash": "5c9f58d548"
+            "prose_hash": "c21a375877"
           },
           {
             "step": 5,
@@ -36660,7 +36657,7 @@
           "act": 5,
           "title": "Government Statutory Action",
           "theme_heading": "Government Statutory Action",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Poor survival once lung cancer spread led Whitehall to pair hospital care with firm **government action**, since stopping smoking saved far more lives than late cures. Following earlier TV ad bans, England's **2007 smoking ban** outlawed smoking in all enclosed workplaces, pubs, and public transport.</p><p><span class=\"para-ref\">[5.2]</span> In **2016**, Parliament enforced drab **plain tobacco packs** covered in grim health warnings to remove youth appeal, alongside banning smoking in cars with children. Backed by plans for a **smoke-free generation** law, stopping young people lighting their first cigarette stays Britain's strongest shield.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Poor survival once lung cancer spread led Whitehall to pair hospital care with firm **government action**, since stopping smoking saved far more lives than late cures. Following earlier TV ad bans, England's **2007 smoking ban** outlawed smoking in all enclosed workplaces, pubs, and public transport.</p><p><span class=\"para-ref\">[5.2]</span> In **2015**, England and Wales banned smoking in cars carrying children. In **2016**, Parliament enforced drab **plain tobacco packs** covered in grim health warnings to remove youth appeal. Backed by plans for a **smoke-free generation** law, stopping young people lighting their first cigarette stays Britain's strongest shield.</p>",
           "sources": [
             {
               "id": "source_e_govt_antismoking_combined",
@@ -36694,7 +36691,7 @@
               "story_bridge": "Examine this Gatwick plain-packaging display paired with the Health Act 2006 to trace how Parliament escalated from health warnings to strict legal bans."
             }
           ],
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Poor survival once lung cancer spread led Whitehall to pair hospital care with firm **government action**, since stopping smoking saved far more lives than late cures. Following earlier TV ad bans, England's **2007 smoking ban** outlawed smoking in all enclosed workplaces, pubs, and public transport.</p><p><span class=\"para-ref\">[5.2]</span> In **2016**, Parliament enforced drab **plain tobacco packs** covered in grim health warnings to remove youth appeal, alongside banning smoking in cars with children. Backed by plans for a **smoke-free generation** law, stopping young people lighting their first cigarette stays Britain's strongest shield.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Poor survival once lung cancer spread led Whitehall to pair hospital care with firm **government action**, since stopping smoking saved far more lives than late cures. Following earlier TV ad bans, England's **2007 smoking ban** outlawed smoking in all enclosed workplaces, pubs, and public transport.</p><p><span class=\"para-ref\">[5.2]</span> In **2015**, England and Wales banned smoking in cars carrying children. In **2016**, Parliament enforced drab **plain tobacco packs** covered in grim health warnings to remove youth appeal. Backed by plans for a **smoke-free generation** law, stopping young people lighting their first cigarette stays Britain's strongest shield.</p>",
           "theme": "Government Statutory Action",
           "paragraphs": [
             "<p><span class=\"para-ref\">[5.1]</span> Poor survival once lung cancer spread led Whitehall to pair hospital care with firm **government action**, since stopping smoking saved far more lives than late cures. Following earlier TV ad bans, England's **2007 smoking ban** outlawed smoking in all enclosed workplaces, pubs, and public transport.</p>",
@@ -36729,7 +36726,7 @@
             "title": "Escalating UK Laws Against Lung Cancer",
             "placement": "stage",
             "continuity_anchor": "Prevention stayed vastly more effective than trying to cure advanced lung cancer once it spread.",
-            "prose_hash": "b0fbe611905a"
+            "prose_hash": "5a53a1583664"
           }
         }
       ],
@@ -37357,7 +37354,7 @@
           "dates": "Government Bans & Law",
           "question": "Why did Britain pass the 2007 smoking ban and 2016 plain-pack laws?",
           "questionHeading": "Why did Britain pass the 2007 smoking ban and 2016 plain-pack laws?",
-          "prose_hash": "da6f19d420",
+          "prose_hash": "70c4808e1f",
           "theme": "Government Bans & Law"
         }
       ],
@@ -37431,7 +37428,7 @@
             "question": "Why did Britain pass the 2007 smoking ban and 2016 plain-pack laws?",
             "trigger": "Because lung cancer remains hard to cure once advanced, Parliament banned TV cigarette ads (1965), all tobacco promotion (2002), indoor workplace/pub smoking (2007), smoking in cars with children (2015), and branded packs (2016).",
             "desc": "Because lung cancer remains hard to cure once advanced, Parliament banned TV cigarette ads (1965), all tobacco promotion (2002), indoor workplace/pub smoking (2007), smoking in cars with children (2015), and branded packs (2016).",
-            "prose_hash": "da6f19d420",
+            "prose_hash": "70c4808e1f",
             "theme": "Government Bans & Law",
             "dates": "Government Bans & Law"
           }
@@ -38507,7 +38504,7 @@
           "act": 3,
           "title": "The Trench System & Evacuation Bottlenecks (1915–1918)",
           "theme_heading": "The Trench System & Evacuation Bottlenecks (1915–1918)",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Each British sector relied on that three-line **trench system** to rotate tired soldiers safely out of danger. Fresh relief troops, hot food, and ammunition marched forward along narrow zig-zag **communication trenches** linking front dugouts to rear supply roads.</p><p><span class=\"para-ref\">[3.2]</span> Yet nonstop German shelling battered local roads and railways, breaking **transport and communications infrastructure** when urgent **medical treatment** could not wait. Incoming relief troops crammed into flooded ditches and collided with outgoing stretcher squads at tight corners. Broken tracks and deep mud stretched short carries to four to six hours.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> At Ypres flashpoints like **Hill 60** and **Hooge**, flooded chalk craters and narrow duckboard tracks bottlenecked supplies. Fresh troops, hot food, and ammunition pushed forward along narrow-gauge **light railways** and zig-zag **communication trenches**.</p><p><span class=\"para-ref\">[3.2]</span> Yet nonstop German shelling battered local roads and railways, breaking **transport and communications infrastructure** when urgent **medical treatment** could not wait. Incoming relief troops crammed into flooded ditches and collided with outgoing stretcher squads at tight corners. Broken tracks and deep mud stretched short carries to four to six hours.</p>",
           "sources": [
             {
               "id": "med_l21_source_b",
@@ -38558,7 +38555,7 @@
               "story_bridge": "Examine Frank Hurley's Passchendaele duckboard photograph alongside the RAMC diary to see why wheeled ambulances could never cross cratered Flanders mud."
             }
           ],
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Each British sector relied on that three-line **trench system** to rotate tired soldiers safely out of danger. Fresh relief troops, hot food, and ammunition marched forward along narrow zig-zag **communication trenches** linking front dugouts to rear supply roads.</p><p><span class=\"para-ref\">[3.2]</span> Yet nonstop German shelling battered local roads and railways, breaking **transport and communications infrastructure** when urgent **medical treatment** could not wait. Incoming relief troops crammed into flooded ditches and collided with outgoing stretcher squads at tight corners. Broken tracks and deep mud stretched short carries to four to six hours.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> At Ypres flashpoints like **Hill 60** and **Hooge**, flooded chalk craters and narrow duckboard tracks bottlenecked supplies. Fresh troops, hot food, and ammunition pushed forward along narrow-gauge **light railways** and zig-zag **communication trenches**.</p><p><span class=\"para-ref\">[3.2]</span> Yet nonstop German shelling battered local roads and railways, breaking **transport and communications infrastructure** when urgent **medical treatment** could not wait. Incoming relief troops crammed into flooded ditches and collided with outgoing stretcher squads at tight corners. Broken tracks and deep mud stretched short carries to four to six hours.</p>",
           "theme": "The Trench System & Evacuation Bottlenecks (1915–1918)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[3.1]</span> Each British sector relied on that three-line **trench system** to rotate tired soldiers safely out of danger. Fresh relief troops, hot food, and ammunition marched forward along narrow zig-zag **communication trenches** linking front dugouts to rear supply roads.</p>",
@@ -39087,7 +39084,7 @@
           "questionHeading": "Why did narrow communication trenches create acute bottlenecks for stretchers?",
           "para_ref": "[3.1–3.2]",
           "paraRef": "[3.1–3.2]",
-          "prose_hash": "63b38b7bda",
+          "prose_hash": "5cf6619d7e",
           "theme": "Evacuation Bottlenecks",
           "dates": "Evacuation Bottlenecks"
         },
@@ -39207,7 +39204,7 @@
             "desc": "The Western Front system comprised frontline firing trenches, support lines 80 yards back, reserve lines, and narrow zig-zag communication trenches connecting to the rear.",
             "connective": "Severe congestion from incoming troop columns, ammunition crates, and muddy right-angle corners created acute bottlenecks for stretcher bearers evacuating haemorrhaging casualties.",
             "question": "Why did narrow communication trenches create acute bottlenecks for stretchers?",
-            "prose_hash": "63b38b7bda",
+            "prose_hash": "5cf6619d7e",
             "theme": "Evacuation Bottlenecks",
             "dates": "Evacuation Bottlenecks"
           },
@@ -43792,17 +43789,17 @@
         },
         {
           "stage": 4,
-          "question": "From what durable material was the Brodie helmet pressed?",
-          "q": "From what durable material was the Brodie helmet pressed?",
+          "question": "How did issuing the Brodie steel helmet from late 1915 reduce Western Front head injuries?",
+          "q": "How did issuing the Brodie steel helmet from late 1915 reduce Western Front head injuries?",
           "options": [
-            "Thick cast iron lined internally with lead aprons",
-            "A single sheet of hardened pressed steel",
-            "Pressed layers of hardened boiled ox leather",
-            "Heavy hammered pewter plate painted olive green"
+            "It deflected shrapnel bursts, cutting fatal head wounds by around 80%.",
+            "It sealed soldiers’ ears against chlorine gas fumes inside shallow trenches.",
+            "It kept muddy Flanders rainwater from soaking through woollen army coats.",
+            "It replaced wooden stretchers by protecting shoulders during casualty evacuation."
           ],
-          "answer": "A single sheet of hardened pressed steel",
-          "a": "A single sheet of hardened pressed steel",
-          "explanation": "Pressing each Brodie helmet from one sheet of hardened pressed steel provided strong overhead protection."
+          "answer": "It deflected shrapnel bursts, cutting fatal head wounds by around 80%.",
+          "a": "It deflected shrapnel bursts, cutting fatal head wounds by around 80%.",
+          "explanation": "Wide-rimmed Brodie steel helmets replaced cloth caps, deflecting overhead shrapnel and slashing fatal penetrating head wounds dramatically."
         },
         {
           "stage": 4,
@@ -44433,7 +44430,7 @@
           "act": 1,
           "title": "Stretcher Bearers & Frontline Retrieval (1914–1918)",
           "theme_heading": "Stretcher Bearers & Frontline Retrieval (1914–1918)",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Saving lives on the Western Front depended on the **RAMC** and trained **nurses** running a rapid **chain of evacuation**. Frontline rescue began with battalion **stretcher bearers**, just sixteen men per battalion working in four-man squads, joined during muddy Somme and Passchendaele battles by extra RAMC bearers.</p><p><span class=\"para-ref\">[1.2]</span> Climbing into No Man's Land, unarmed bearers braved machine-gun and artillery fire across shell craters and wire. Hauling heavy stretchers through flooded ditches turned every carry into exhausting work. On the spot, bearers gave **morphine** for pain and basic bandages before carrying casualties 200 yards back to the **aid post**.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Saving lives on the Western Front depended on the **Royal Army Medical Corps (RAMC)** and trained **nurses** running a rapid **chain of evacuation**. Frontline rescue began with battalion **stretcher bearers**, just sixteen men per battalion working in four-man squads, joined during muddy Somme and Passchendaele battles by extra RAMC bearers.</p><p><span class=\"para-ref\">[1.2]</span> Climbing into No Man's Land, unarmed bearers braved machine-gun and artillery fire across shell craters and wire. Hauling heavy stretchers through flooded ditches turned every carry into exhausting work. On the spot, bearers gave **morphine** for pain and basic bandages before carrying casualties 200 yards back to the **aid post**.</p>",
           "sources": [
             {
               "id": "med_l24_source_a",
@@ -44462,7 +44459,7 @@
               "story_bridge": "Study this August 1917 Passchendaele photograph to appreciate the exhaustion of six unarmed bearers wading knee-deep to haul one wounded soldier from No Man's Land."
             }
           ],
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Saving lives on the Western Front depended on the **RAMC** and trained **nurses** running a rapid **chain of evacuation**. Frontline rescue began with battalion **stretcher bearers**, just sixteen men per battalion working in four-man squads, joined during muddy Somme and Passchendaele battles by extra RAMC bearers.</p><p><span class=\"para-ref\">[1.2]</span> Climbing into No Man's Land, unarmed bearers braved machine-gun and artillery fire across shell craters and wire. Hauling heavy stretchers through flooded ditches turned every carry into exhausting work. On the spot, bearers gave **morphine** for pain and basic bandages before carrying casualties 200 yards back to the **aid post**.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Saving lives on the Western Front depended on the **Royal Army Medical Corps (RAMC)** and trained **nurses** running a rapid **chain of evacuation**. Frontline rescue began with battalion **stretcher bearers**, just sixteen men per battalion working in four-man squads, joined during muddy Somme and Passchendaele battles by extra RAMC bearers.</p><p><span class=\"para-ref\">[1.2]</span> Climbing into No Man's Land, unarmed bearers braved machine-gun and artillery fire across shell craters and wire. Hauling heavy stretchers through flooded ditches turned every carry into exhausting work. On the spot, bearers gave **morphine** for pain and basic bandages before carrying casualties 200 yards back to the **aid post**.</p>",
           "theme": "Stretcher Bearers & Frontline Retrieval (1914–1918)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[1.1]</span> Saving lives on the Western Front depended on the **RAMC** and trained **nurses** running a rapid **chain of evacuation**. Frontline rescue began with battalion **stretcher bearers**, just sixteen men per battalion working in four-man squads, joined during muddy Somme and Passchendaele battles by extra RAMC bearers.</p>",
@@ -44656,7 +44653,7 @@
           "act": 4,
           "title": "Casualty Clearing Stations & Surgical Triage (1914–1918)",
           "theme_heading": "Casualty Clearing Stations & Surgical Triage (1914–1918)",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Seven to twelve miles behind the front near railway lines stood the **Casualty Clearing Station** (CCS). Staffed by RAMC surgeons, trained **QAIMNS military nurses**, **VAD** volunteer nurses, and **FANY** volunteer drivers and helpers, each CCS held up to a thousand men. Nurses comforted shocked patients, watched for infection, and prepared operating rooms round the clock.</p><p><span class=\"para-ref\">[4.2]</span> Doctors at the CCS ran strict **three-way triage**, sorting arrivals into walking wounded, minor cases returning to duty, and urgent emergencies needing **life-saving surgery**. Operating close to the front stopped deadly wound infections before men travelled any further.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Seven to twelve miles behind the front near railway lines stood the **Casualty Clearing Station** (CCS). Staffed by RAMC surgeons, trained **QAIMNS military nurses**, **Voluntary Aid Detachment (VAD)** nurses, and **First Aid Nursing Yeomanry (FANY)** drivers and helpers, each CCS held up to a thousand men. Nurses comforted shocked patients, watched for infection, and prepared operating rooms round the clock.</p><p><span class=\"para-ref\">[4.2]</span> Doctors at the CCS ran strict **three-way triage**, sorting arrivals into walking wounded, minor cases returning to duty, and urgent emergencies needing **life-saving surgery**. Operating close to the front stopped deadly wound infections before men travelled any further.</p>",
           "isReversed": true,
           "sources": [
             {
@@ -44686,7 +44683,7 @@
               "story_bridge": "Read a surgical sister's 1917 account from Remy Siding to trace how three-way CCS triage directed urgent abdominal and fracture cases straight to operating tables."
             }
           ],
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Seven to twelve miles behind the front near railway lines stood the **Casualty Clearing Station** (CCS). Staffed by RAMC surgeons, trained **QAIMNS military nurses**, **VAD** volunteer nurses, and **FANY** volunteer drivers and helpers, each CCS held up to a thousand men. Nurses comforted shocked patients, watched for infection, and prepared operating rooms round the clock.</p><p><span class=\"para-ref\">[4.2]</span> Doctors at the CCS ran strict **three-way triage**, sorting arrivals into walking wounded, minor cases returning to duty, and urgent emergencies needing **life-saving surgery**. Operating close to the front stopped deadly wound infections before men travelled any further.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Seven to twelve miles behind the front near railway lines stood the **Casualty Clearing Station** (CCS). Staffed by RAMC surgeons, trained **QAIMNS military nurses**, **Voluntary Aid Detachment (VAD)** nurses, and **First Aid Nursing Yeomanry (FANY)** drivers and helpers, each CCS held up to a thousand men. Nurses comforted shocked patients, watched for infection, and prepared operating rooms round the clock.</p><p><span class=\"para-ref\">[4.2]</span> Doctors at the CCS ran strict **three-way triage**, sorting arrivals into walking wounded, minor cases returning to duty, and urgent emergencies needing **life-saving surgery**. Operating close to the front stopped deadly wound infections before men travelled any further.</p>",
           "theme": "Casualty Clearing Stations & Surgical Triage (1914–1918)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[4.1]</span> Seven to twelve miles behind the front near railway lines stood the **Casualty Clearing Station** (CCS). Staffed by RAMC surgeons, trained **QAIMNS military nurses**, and **FANY** volunteer drivers and helpers, each CCS held up to a thousand men. Nurses comforted shocked patients, watched for infection, and prepared operating rooms round the clock.</p>",
@@ -44854,7 +44851,7 @@
               }
             ],
             "discussion_prompt": "Why did Casualty Clearing Stations become the most decisive stage for saving badly wounded soldiers?",
-            "prose_hash": "d34e8ad0a3f7"
+            "prose_hash": "5f055253e123"
           }
         }
       ],
@@ -45236,7 +45233,7 @@
           "questionHeading": "Why was stretcher-bearer retrieval under fire so slow and exhausting?",
           "para_ref": "[1.1–1.2]",
           "paraRef": "[1.1–1.2]",
-          "prose_hash": "f4b86c4d3b",
+          "prose_hash": "adbc8f9859",
           "theme": "Stretcher Bearers",
           "dates": "Stretcher Bearers"
         },
@@ -45338,7 +45335,7 @@
           "questionHeading": "How did Casualty Clearing Stations use triage and nurses to save urgent cases?",
           "para_ref": "[4.1–4.2]",
           "paraRef": "[4.1–4.2]",
-          "prose_hash": "5d0559b55b",
+          "prose_hash": "8985d2dda4",
           "theme": "Casualty Clearing",
           "dates": "Casualty Clearing"
         },
@@ -45391,7 +45388,7 @@
             "question": "Why was stretcher-bearer retrieval under fire so slow and exhausting?",
             "trigger": "Sixteen regimental bearers per battalion (reinforced by RAMC Field Ambulance squads) braved shellfire, zig-zag traverses, and waist-deep mud—often needing 6–8 men per stretcher at Passchendaele.",
             "desc": "Sixteen regimental bearers per battalion (reinforced by RAMC Field Ambulance squads) braved shellfire, zig-zag traverses, and waist-deep mud—often needing 6–8 men per stretcher at Passchendaele.",
-            "prose_hash": "f4b86c4d3b",
+            "prose_hash": "adbc8f9859",
             "theme": "Stretcher Bearers",
             "dates": "Stretcher Bearers"
           },
@@ -45433,7 +45430,7 @@
             "question": "How did Casualty Clearing Stations use triage and nurses to save urgent cases?",
             "trigger": "Positioned 7–12 miles back beside railway sidings out of ordinary shell range, CCS hubs sorted arrivals via 3-way triage and performed urgent debridement, X-rays, and blood transfusions before fatal gas gangrene set in.",
             "desc": "Positioned 7–12 miles back beside railway sidings out of ordinary shell range, CCS hubs sorted arrivals via 3-way triage and performed urgent debridement, X-rays, and blood transfusions before fatal gas gangrene set in.",
-            "prose_hash": "5d0559b55b",
+            "prose_hash": "8985d2dda4",
             "theme": "Casualty Clearing",
             "dates": "Casualty Clearing",
             "summary": "Near railheads, CCS units used three-way triage, treated minor wounds, and stabilised emergency life-threatening cases with trained nurses."
@@ -48849,7 +48846,7 @@
           "act": 5,
           "title": "Harold Gillies & Plastic Reconstruction (1917–1918)",
           "theme_heading": "Harold Gillies & Plastic Reconstruction (1917–1918)",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Bullets and shrapnel also tore away jaws, noses, and cheeks whenever soldiers peered above trench tops. In **1917**, New Zealand surgeon **Harold Gillies** opened **Queen's Hospital** in Sidcup, Kent. There he led over eleven thousand operations on scarred servicemen alongside dental teams and mask-makers.</p><p><span class=\"para-ref\">[5.2]</span> To stop skin grafts rotting, Gillies invented **tubed pedicle** grafting, stitching chest or forehead skin into a living tube. Keeping the flap attached preserved live **blood flow** until new facial vessels grew. Wartime blood banks, brain surgery, and living grafts reshaped peacetime medicine after 1918.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Bullets and shrapnel also tore away jaws, noses, and cheeks whenever soldiers peered above trench tops. In **1917**, New Zealand surgeon **Harold Gillies** opened **Queen's Hospital** in Sidcup, Kent. There he led over eleven thousand operations on scarred servicemen alongside dental teams and mask-makers.</p><p><span class=\"para-ref\">[5.2]</span> To stop skin grafts rotting, Gillies invented **tubed pedicle** grafting, stitching chest or forehead skin into a living tube. Keeping the flap attached preserved live **blood flow** until new facial vessels grew. Historians trace these breakthroughs using national **army records**, **national newspapers**, **government reports**, and **medical articles**, paired with local **personal accounts**, **photographs**, **hospital records**, and **army statistics** — framing sharp **follow-up questions**.</p>",
           "image": "/images/edexcel_medicine/kt5/med_kt5_l56_b4_gillies_tubed_pedicle_l0050370.jpg",
           "sources": [
             {
@@ -48882,7 +48879,7 @@
               "story_bridge": "Inspect Sir Harold Gillies's 1920 title page and Sidcup account to see how tubed pedicle flaps preserved live blood flow across eleven thousand facial operations."
             }
           ],
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Bullets and shrapnel also tore away jaws, noses, and cheeks whenever soldiers peered above trench tops. In **1917**, New Zealand surgeon **Harold Gillies** opened **Queen's Hospital** in Sidcup, Kent. There he led over eleven thousand operations on scarred servicemen alongside dental teams and mask-makers.</p><p><span class=\"para-ref\">[5.2]</span> To stop skin grafts rotting, Gillies invented **tubed pedicle** grafting, stitching chest or forehead skin into a living tube. Keeping the flap attached preserved live **blood flow** until new facial vessels grew. Wartime blood banks, brain surgery, and living grafts reshaped peacetime medicine after 1918.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Bullets and shrapnel also tore away jaws, noses, and cheeks whenever soldiers peered above trench tops. In **1917**, New Zealand surgeon **Harold Gillies** opened **Queen's Hospital** in Sidcup, Kent. There he led over eleven thousand operations on scarred servicemen alongside dental teams and mask-makers.</p><p><span class=\"para-ref\">[5.2]</span> To stop skin grafts rotting, Gillies invented **tubed pedicle** grafting, stitching chest or forehead skin into a living tube. Keeping the flap attached preserved live **blood flow** until new facial vessels grew. Historians trace these breakthroughs using national **army records**, **national newspapers**, **government reports**, and **medical articles**, paired with local **personal accounts**, **photographs**, **hospital records**, and **army statistics** — framing sharp **follow-up questions**.</p>",
           "theme": "Harold Gillies & Plastic Reconstruction (1917–1918)",
           "image_alt": "Six-part clinical diagram from Major Harold Gillies’s Plastic Surgery of the Face (1920) titled Principles: With Pedicle tubed (Author’s Method), tracing incision, rolled chest-to-cheek skin tube, flap suture, and unrolling",
           "caption": "Principles of the \"Tubed Pedicle\" Skin Graft (Major H. D. Gillies, Plastic Surgery of the Face, 1920, Wellcome Collection L0050370): By stitching a strip of healthy chest or neck skin into a sealed, blood-fed tube before swinging it onto a shattered cheek or jaw, Gillies prevented bacterial infection at Queen’s Hospital, Sidcup.",
@@ -49430,7 +49427,7 @@
           "questionHeading": "How did the tubed pedicle technique prevent skin grafts from rotting and dying?",
           "para_ref": "[5.1–5.2]",
           "paraRef": "[5.1–5.2]",
-          "prose_hash": "78e5100362"
+          "prose_hash": "5ad659c690"
         }
       ],
       "causal_domino_spine": {
@@ -49500,7 +49497,7 @@
             "desc": "New Zealand surgeon Harold Gillies established a specialised facial reconstruction hospital at Queen’s Hospital, Sidcup, in 1917 to rebuild jaws and faces destroyed by bullet fire and shrapnel.",
             "connective": "Invented the \"tubed pedicle\" graft, rolling skin into living tubes connected to the chest to preserve blood supply until the new facial graft established its own circulation, completing over 11,000 pioneering plastic operations.",
             "question": "How did the tubed pedicle technique prevent skin grafts from rotting and dying?",
-            "prose_hash": "78e5100362"
+            "prose_hash": "5ad659c690"
           }
         ]
       },
@@ -50040,18 +50037,18 @@
           "explanation": "At Cambrai in November 1917, eleven of twenty dying casualties transfused by Robertson survived."
         },
         {
-          "stage": 4,
-          "question": "Which pioneering American neurosurgeon transformed battlefield brain surgery at Passchendaele in 1917?",
-          "q": "Which pioneering American neurosurgeon transformed battlefield brain surgery at Passchendaele in 1917?",
+          "stage": 2,
+          "question": "How did discovering blood groups in 1901 help First World War medics give safer transfusions?",
+          "q": "How did discovering blood groups in 1901 help First World War medics give safer transfusions?",
           "options": [
-            "Harvey Cushing",
-            "Harold Gillies",
-            "Robert Jones",
-            "Sir John Charnley"
+            "Army depots stored universal Type O blood ahead of major attacks.",
+            "Surgeons mixed strong carbolic acid into donor bottles before attacks.",
+            "Medics kept unchilled blood inside open canvas buckets near trenches.",
+            "Doctors transfused blood strictly inside quiet British home hospitals."
           ],
-          "answer": "Harvey Cushing",
-          "a": "Harvey Cushing",
-          "explanation": "Operating at a Casualty Clearing Station during Passchendaele in 1917, Harvey Cushing revolutionised neurosurgery."
+          "answer": "Army depots stored universal Type O blood ahead of major attacks.",
+          "a": "Army depots stored universal Type O blood ahead of major attacks.",
+          "explanation": "Identifying blood groups let doctors avoid lethal clumping by storing universal Type O donor blood ahead of major attacks."
         },
         {
           "stage": 4,

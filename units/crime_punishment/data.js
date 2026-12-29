@@ -2332,7 +2332,7 @@ window.unitData = {
             "<span class=\"para-ref\">[5.1]</span> Norman punishment intensified **deterrence** and **retribution** whenever royal authority was defied. During the **Harrying of the North** in 1069–70, William’s troops burned crops and villages across Yorkshire, causing devastating famine. Although William initially favoured corporal blinding and castration, **capital punishment** soon expanded for poaching, theft, and rebellion.",
             "<span class=\"para-ref\">[5.2]</span> Fugitives aged over fourteen who fled **the hue and cry** and ignored court summonses were proclaimed **outlaws**. Placed outside legal protection, outlaws could be killed on sight without penalty, while fleeing women were declared \"waived\". Dispossessed bands hid inside greenwood forests as **folklaw** robbers, inspiring later **Robin Hood** legends."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Norman punishment intensified **deterrence** and **retribution** whenever royal authority was defied. During the Harrying of the North in 1069–70, William’s troops burned crops and villages across Yorkshire, causing devastating famine. Although William initially favoured corporal blinding and castration, **capital punishment** soon expanded for poaching, theft, and rebellion.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Fugitives aged over fourteen who fled **the hue and cry** and ignored court summonses were proclaimed **outlaws**. Placed outside legal protection, outlaws could be killed on sight without penalty, while fleeing women were declared \"waived\". Dispossessed bands hid inside greenwood forests as **folklaw** robbers, inspiring later **Robin Hood** legends.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Norman punishment intensified **deterrence** and **retribution** whenever royal authority was defied. During the Harrying of the North in 1069–70, William’s troops burned crops and villages across Yorkshire, causing devastating famine. Although William initially favoured corporal blinding and castration, **capital punishment** soon expanded for poaching, theft, and rebellion.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Fugitives aged over fourteen who fled **the hue and cry** and ignored court summonses were proclaimed **outlaws**. Placed outside legal protection, outlaws could be killed on sight without penalty, while fleeing women were declared \"waived\". Dispossessed bands hid inside greenwood forests as **outlaw** robbers, inspiring later **Robin Hood** legends.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Norman punishment intensified **deterrence** and **retribution** whenever royal authority was defied. During the Harrying of the North in 1069–70, William’s troops burned crops and villages across Yorkshire, causing devastating famine. Although William initially favoured corporal blinding and castration, **capital punishment** soon expanded for poaching, theft, and rebellion.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Fugitives aged over fourteen who fled **the hue and cry** and ignored court summonses were proclaimed **outlaws**. Placed outside legal protection, outlaws could be killed on sight without penalty, while fleeing women were declared \"waived\". Dispossessed bands hid inside greenwood forests as **folklaw** robbers, inspiring later **Robin Hood** legends.</p>",
           "isReversed": false,
           "image": "/images/crime_punishment/kt1_domesday_book_page.jpg",
@@ -7022,17 +7022,17 @@ window.unitData = {
         },
         {
           "stage": 1,
-          "question": "Why was Protestant gentlewoman Anne Askew burned at Smithfield in July 1546?",
-          "q": "Why was Protestant gentlewoman Anne Askew burned at Smithfield in July 1546?",
+          "question": "Why was Catholic Sir Thomas More executed for treason in 1535?",
+          "q": "Why was Catholic Sir Thomas More executed for treason in 1535?",
           "options": [
-            "Racked in the Tower and burned at the stake for Protestant heresy",
-            "Stealing communion silver plate from Westminster Abbey in London",
-            "Plotting with Guy Fawkes to blow up Parliament with gunpowder barrels",
-            "Leading an armed Kentish smuggling gang along the Sussex coastline"
+            "He rejected Henry VIII’s Royal Supremacy over the Church",
+            "He plotted with Guy Fawkes to blow up Parliament",
+            "He refused to pay twenty-pound monthly recusancy fines",
+            "He published an illustrated pamphlet attacking sturdy beggars"
           ],
-          "answer": "Racked in the Tower and burned at the stake for Protestant heresy",
-          "a": "Racked in the Tower and burned at the stake for Protestant heresy",
-          "explanation": "Askew endured illegal racking in the Tower before her heresy execution."
+          "answer": "He rejected Henry VIII’s Royal Supremacy over the Church",
+          "a": "He rejected Henry VIII’s Royal Supremacy over the Church",
+          "explanation": "Breaking with Rome fused Church and state, so denying Henry’s supremacy became treason."
         },
         {
           "stage": 1,
@@ -8461,17 +8461,17 @@ window.unitData = {
         },
         {
           "stage": 2,
-          "question": "How did Thomas Harman’s 1567 printed book shape gentry attitudes toward vagabondage?",
-          "q": "How did Thomas Harman’s 1567 printed book shape gentry attitudes toward vagabondage?",
+          "question": "How did the 1495 Vagabonds Act punish able-bodied vagrants compared with the 1572 Act?",
+          "q": "How did the 1495 Vagabonds Act punish able-bodied vagrants compared with the 1572 Act?",
           "options": [
-            "Claimed beggars formed a criminal underworld speaking secret cant slang",
-            "Urged Tudor MPs to abolish public whipping and build warm parish almshouses",
-            "Proved mathematically that sheep enclosures caused widespread rural poverty",
-            "Defended suspected Catholic recusants from heavy twenty-pound monthly fines"
+            "Stocks for three days, whereas 1572 ordered whipping, ear-piercing, and hanging",
+            "Branding with a hot V and slavery, whereas 1572 offered parish alms",
+            "Seven years’ transportation to Australia, whereas 1572 imposed modest fines",
+            "Hard labour in stone quarries, whereas 1572 freed first-time wanderers"
           ],
-          "answer": "Claimed beggars formed a criminal underworld speaking secret cant slang",
-          "a": "Claimed beggars formed a criminal underworld speaking secret cant slang",
-          "explanation": "Cheap print spread moral panic about \"counterfeit cranks\" and \"sturdy beggars\"."
+          "answer": "Stocks for three days, whereas 1572 ordered whipping, ear-piercing, and hanging",
+          "a": "Stocks for three days, whereas 1572 ordered whipping, ear-piercing, and hanging",
+          "explanation": "Tudor statutes escalated from stocks (1495) to whipping, ear-piercing, and hanging (1572)."
         },
         {
           "stage": 2,
@@ -9754,9 +9754,9 @@ window.unitData = {
           },
           {
             "stage": 2,
-            "question": "How did Thomas Harman’s 1567 printed book shape gentry attitudes toward vagabondage?",
-            "answer": "Claimed beggars formed a criminal underworld speaking secret cant slang",
-            "explanation": "Cheap print spread moral panic about \"counterfeit cranks\" and \"sturdy beggars\"."
+            "question": "How did the 1495 Vagabonds Act punish able-bodied vagrants compared with the 1572 Act?",
+            "answer": "Stocks for three days, whereas 1572 ordered whipping, ear-piercing, and hanging",
+            "explanation": "Tudor statutes escalated from stocks (1495) to whipping, ear-piercing, and hanging (1572)."
           },
           {
             "stage": 2,
@@ -11312,17 +11312,17 @@ window.unitData = {
         },
         {
           "stage": 3,
-          "question": "Who was the eighty-year-old one-legged Manningtree widow first interrogated by Hopkins in March 1645?",
-          "q": "Who was the eighty-year-old one-legged Manningtree widow first interrogated by Hopkins in March 1645?",
+          "question": "How did Matthew Hopkins profit while operating as self-styled \"Witchfinder General\" across East Anglia?",
+          "q": "How did Matthew Hopkins profit while operating as self-styled \"Witchfinder General\" across East Anglia?",
           "options": [
-            "Elizabeth Clarke",
-            "Anne Askew",
-            "Elizabeth Fry",
-            "Ruth Ellis"
+            "Without parliamentary warrant, he charged parishes up to £23 in fees",
+            "Parliament paid him a fixed £100 salary from royal forest fines",
+            "He claimed half of every accused witch’s stolen land and silver",
+            "Local churches awarded him a royal knighthood and parish tithes"
           ],
-          "answer": "Elizabeth Clarke",
-          "a": "Elizabeth Clarke",
-          "explanation": "Kept awake for nights on end, Clarke’s delirious confession launched the Essex hunt."
+          "answer": "Without parliamentary warrant, he charged parishes up to £23 in fees",
+          "a": "Without parliamentary warrant, he charged parishes up to £23 in fees",
+          "explanation": "Hopkins toured East Anglia charging steep fees and expenses with no official warrant."
         },
         {
           "stage": 3,
@@ -14103,17 +14103,17 @@ window.unitData = {
         },
         {
           "stage": 3,
-          "question": "Which Dorset landowner-magistrate and Whig Home Secretary worked together to prosecute the Tolpuddle men?",
-          "q": "Which Dorset landowner-magistrate and Whig Home Secretary worked together to prosecute the Tolpuddle men?",
+          "question": "Why was the 1797 Unlawful Oaths Act originally passed thirty-seven years before Tolpuddle?",
+          "q": "Why was the 1797 Unlawful Oaths Act originally passed thirty-seven years before Tolpuddle?",
           "options": [
-            "Squire James Frampton and Home Secretary Lord Melbourne",
-            "Home Secretary Sir Robert Peel and reformer John Howard",
-            "Commissioner Sir Charles Warren and Frederick Abberline",
-            "Magistrate Henry Fielding and Prime Minister William Pitt"
+            "To stop sailors mutinying in the Royal Navy by swearing secret oaths",
+            "To ban rural farmworkers from forming peaceful local trade unions",
+            "To punish armed highwaymen attacking mail coaches after sunset",
+            "To outlaw Catholic priests hearing secret confessions in manor houses"
           ],
-          "answer": "Squire James Frampton and Home Secretary Lord Melbourne",
-          "a": "Squire James Frampton and Home Secretary Lord Melbourne",
-          "explanation": "Frampton wrote to Melbourne seeking a fast legal weapon to deter rural unions."
+          "answer": "To stop sailors mutinying in the Royal Navy by swearing secret oaths",
+          "a": "To stop sailors mutinying in the Royal Navy by swearing secret oaths",
+          "explanation": "Melbourne bent an old naval mutiny law to crush legal Tolpuddle union organisers."
         },
         {
           "stage": 3,
@@ -15359,12 +15359,6 @@ window.unitData = {
           },
           {
             "stage": 3,
-            "question": "Which Dorset landowner-magistrate and Whig Home Secretary worked together to prosecute the Tolpuddle men?",
-            "answer": "Squire James Frampton and Home Secretary Lord Melbourne",
-            "explanation": "Frampton wrote to Melbourne seeking a fast legal weapon to deter rural unions."
-          },
-          {
-            "stage": 3,
             "question": "Under which earlier statute were the six Tolpuddle men actually convicted in March 1834?",
             "answer": "The 1797 Unlawful Oaths (Mutiny) Act against secret oaths",
             "explanation": "Originally passed against naval mutineers at Spithead/Nore in 1797."
@@ -15386,6 +15380,12 @@ window.unitData = {
             "question": "How did the 1736 Witchcraft Act redefine people who claimed to cast spells or tell fortunes?",
             "answer": "Downgraded claiming magical powers to petty fraud carrying one year in prison",
             "explanation": "MPs no longer believed real demonic magic was possible."
+          },
+          {
+            "stage": 3,
+            "question": "Why was the 1797 Unlawful Oaths Act originally passed thirty-seven years before Tolpuddle?",
+            "answer": "To stop sailors mutinying in the Royal Navy by swearing secret oaths",
+            "explanation": "Melbourne bent an old naval mutiny law to crush legal Tolpuddle union organisers."
           },
           {
             "stage": 1,
@@ -19651,17 +19651,17 @@ window.unitData = {
       "quiz": [
         {
           "stage": 1,
-          "question": "Where and in what year was Britain’s first Neighbourhood Watch scheme established?",
-          "q": "Where and in what year was Britain’s first Neighbourhood Watch scheme established?",
+          "question": "Which 2002 law introduced salaried Police Community Support Officers (PCSOs) to patrol beats?",
+          "q": "Which 2002 law introduced salaried Police Community Support Officers (PCSOs) to patrol beats?",
           "options": [
-            "Mollington, Cheshire, in 1982",
-            "Whitechapel, London, in 1888",
-            "Borstal, Kent, in 1902",
-            "Narborough, Leicestershire, in 1984"
+            "The 2002 Police Reform Act",
+            "The 1998 Crime and Disorder Act",
+            "The 1974 Police Computer Act",
+            "The 1829 Metropolitan Police Act"
           ],
-          "answer": "Mollington, Cheshire, in 1982",
-          "a": "Mollington, Cheshire, in 1982",
-          "explanation": "Set up by local residents with Cheshire Constabulary to deter domestic burglary."
+          "answer": "The 2002 Police Reform Act",
+          "a": "The 2002 Police Reform Act",
+          "explanation": "PCSOs restored visible foot patrols in tougher estates where Neighbourhood Watch struggled."
         },
         {
           "stage": 1,
@@ -20468,7 +20468,7 @@ window.unitData = {
             "<span class=\"para-ref\">[1.1]</span> Comparing the treatment of Conscientious Objectors in the First and Second World Wars shows how wartime crisis briefly criminalised pacifist belief. Under the **March 1916 Military Service Act**, First World War conscription called unmarried and married men into the army. Around **16,000** religious Quakers, pacifists, and socialists refused combat, yet biased **military tribunals** granted barely four hundred unconditional exemptions.",
             "<span class=\"para-ref\">[1.2]</span> Roughly 12,000 **alternativists** accepted non-fighting roles such as stretcher-bearing in the Friends’ Ambulance Unit or Non-Combatant Corps. However, around 1,500 **absolutists** refused all military orders and endured solitary cells and granite-quarry hard labour at **Dartmoor** and Dyce, where seventy-three died. Campaigners handed objectors **white feathers** in the street, and Parliament stripped imprisoned men of the vote until 1926."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Comparing the treatment of Conscientious Objectors in the First and Second World Wars shows how wartime crisis briefly criminalised pacifist belief. Under the **March 1916 Military Service Act**, First World War conscription called unmarried men into the army before a second Act in May 1916 extended conscription to married men. Around **16,000** religious Quakers, pacifists, and socialists refused combat, yet biased **military tribunals** granted barely four hundred unconditional exemptions.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Roughly 12,000 **alternativists** accepted non-fighting roles such as stretcher-bearing in the Friends’ Ambulance Unit or Non-Combatant Corps. However, around 1,500 **absolutists** refused all military orders and endured solitary cells and granite-quarry hard labour at Dartmoor and Dyce, where seventy-three died. Campaigners handed objectors **white feathers** in the street, and Parliament stripped imprisoned men of the vote until 1926.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Under the **March 1916 Military Service Act**, First World War conscription called unmarried men into the army before a second Act in May 1916 extended conscription to married men. Around **16,000** Quakers, pacifists, and socialists refused combat, yet biased **military tribunals** granted barely four hundred unconditional exemptions.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Roughly 12,000 **alternativists** accepted non-fighting roles such as stretcher-bearing in the Friends’ Ambulance Unit or Non-Combatant Corps. However, around 1,500 **absolutists** refused all military orders and endured hard labour at prisons like Dartmoor and Dyce; seventy-three died in custody or soon after release. Campaigners handed objectors **white feathers** in the street, and Parliament stripped imprisoned men of the vote until 1926.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Comparing the treatment of Conscientious Objectors in the First and Second World Wars shows how wartime crisis briefly criminalised pacifist belief. Under the **March 1916 Military Service Act**, First World War conscription called unmarried men into the army before a second Act in May 1916 extended conscription to married men. Around **16,000** religious Quakers, pacifists, and socialists refused combat, yet biased **military tribunals** granted barely four hundred unconditional exemptions.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Roughly 12,000 **alternativists** accepted non-fighting roles such as stretcher-bearing in the Friends’ Ambulance Unit or Non-Combatant Corps. However, around 1,500 **absolutists** refused all military orders and endured solitary cells and granite-quarry hard labour at Dartmoor and Dyce, where seventy-three died. Campaigners handed objectors **white feathers** in the street, and Parliament stripped imprisoned men of the vote until 1926.</p>",
           "isReversed": false,
           "image": "/images/crime_punishment/kt4_ww1_conscientious_objectors_dyce_dartmoor.jpg",
@@ -21013,9 +21013,9 @@ window.unitData = {
         "items": [
           {
             "stage": 1,
-            "question": "Where and in what year was Britain’s first Neighbourhood Watch scheme established?",
-            "answer": "Mollington, Cheshire, in 1982",
-            "explanation": "Set up by local residents with Cheshire Constabulary to deter domestic burglary."
+            "question": "Which 2002 law introduced salaried Police Community Support Officers (PCSOs) to patrol beats?",
+            "answer": "The 2002 Police Reform Act",
+            "explanation": "PCSOs restored visible foot patrols in tougher estates where Neighbourhood Watch struggled."
           },
           {
             "stage": 2,
@@ -21168,17 +21168,17 @@ window.unitData = {
         },
         {
           "stage": 2,
-          "question": "Why did the British government treat Conscientious Objectors much less harshly in 1939–45 than in 1916–18?",
-          "q": "Why did the British government treat Conscientious Objectors much less harshly in 1939–45 than in 1916–18?",
+          "question": "What constructive non-combat roles did exempted Conscientious Objectors carry out in the Second World War?",
+          "q": "What constructive non-combat roles did exempted Conscientious Objectors carry out in the Second World War?",
           "options": [
-            "Ashamed of First World War prison deaths and determined to contrast liberty with Nazi tyranny",
-            "Britain faced zero enemy aerial bombing or naval invasion threats during the Second World War",
-            "The British Army already had far too many volunteers on active duty in 1940",
-            "Parliament repealed military conscription laws across Britain in May 1940"
+            "Farm work, hospitals, Blitz civil defence, ambulance crews, and bomb disposal",
+            "Leading armed infantry raids, tank regiments, and Royal Navy convoys",
+            "Serving as prison warders enforcing silent cell labour at Pentonville",
+            "Running civilian judge-led tribunals and drafting wartime press laws"
           ],
-          "answer": "Ashamed of First World War prison deaths and determined to contrast liberty with Nazi tyranny",
-          "a": "Ashamed of First World War prison deaths and determined to contrast liberty with Nazi tyranny",
-          "explanation": "Crucial causal explanation for 12-mark CO questions!"
+          "answer": "Farm work, hospitals, Blitz civil defence, ambulance crews, and bomb disposal",
+          "a": "Farm work, hospitals, Blitz civil defence, ambulance crews, and bomb disposal",
+          "explanation": "Replaces a duplicate WWII tribunal question with specific WWII CO alternative service roles."
         },
         {
           "stage": 2,
@@ -21894,7 +21894,7 @@ window.unitData = {
             "<span class=\"para-ref\">[1.1]</span> Across early twentieth-century Britain, MPs steadily narrowed the **death penalty** long before full abolition of the death penalty arrived. The **1908 Children Act** barred hanging children under sixteen, and the 1922 Infanticide Act spared mothers suffering post-birth mental distress. Next, the **1933 Children and Young Persons Act** raised the minimum execution age to eighteen.",
             "<span class=\"para-ref\">[1.2]</span> Public faith that British courts never executed an innocent person shattered after **Timothy Evans** was hanged in **1950** for murders at **10 Rillington Place**, London. Evans had been convicted of strangling his wife Beryl and baby daughter Geraldine. In 1953, police discovered six strangled women hidden by chief prosecution witness **John Christie**, winning Evans a posthumous pardon in 1966."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across early twentieth-century Britain, MPs steadily narrowed the **death penalty** long before full abolition of the death penalty arrived. The **1908 Children Act** barred hanging children under sixteen, and the 1922 Infanticide Act spared mothers suffering post-birth mental distress. Next, the **1933 Children and Young Persons Act** raised the minimum execution age to eighteen.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Public faith that British courts never executed an innocent person shattered after **Timothy Evans** was hanged in **1950** for murders at 10 Rillington Place, London. Evans had been convicted of strangling his wife Beryl and baby daughter Geraldine. In 1953, police discovered six strangled women hidden by chief prosecution witness John Christie, winning Evans a posthumous pardon in 1966.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across early twentieth-century Britain, MPs steadily narrowed the **death penalty** long before full abolition arrived. The **1908 Children Act** barred hanging children under sixteen, and the 1922 Infanticide Act spared mothers suffering post-birth mental distress. Next, the **1933 Children and Young Persons Act** raised the minimum execution age to eighteen.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Public faith that British courts never executed an innocent person shattered after **Timothy Evans** was hanged in **1950** for murders at 10 Rillington Place, London. Evans had been convicted of strangling his wife Beryl and baby daughter Geraldine. In 1953, police discovered six strangled women hidden by chief prosecution witness John Christie, winning Evans a posthumous pardon in 1966.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across early twentieth-century Britain, MPs steadily narrowed the **death penalty** long before full abolition of the death penalty arrived. The **1908 Children Act** barred hanging children under sixteen, and the 1922 Infanticide Act spared mothers suffering post-birth mental distress. Next, the **1933 Children and Young Persons Act** raised the minimum execution age to eighteen.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Public faith that British courts never executed an innocent person shattered after **Timothy Evans** was hanged in **1950** for murders at 10 Rillington Place, London. Evans had been convicted of strangling his wife Beryl and baby daughter Geraldine. In 1953, police discovered six strangled women hidden by chief prosecution witness John Christie, winning Evans a posthumous pardon in 1966.</p>",
           "isReversed": false,
           "image": "/images/crime_punishment/kt3_tyburn_public_execution_hogarth.jpg",
@@ -22003,7 +22003,7 @@ window.unitData = {
             "eyebrow": "Legislative Chain (1950–1998)",
             "title": "How Britain Abolished Capital Punishment",
             "placement": "post_stage_5",
-            "prose_hash": "5e3d595b786e"
+            "prose_hash": "80fb3c9b148c"
           }
         },
         {
@@ -28840,17 +28840,17 @@ window.unitData = {
         },
         {
           "stage": 1,
-          "question": "Roughly how many house-to-house police handbills (\"To the Occupier\") were distributed across Whitechapel in 1888?",
-          "q": "Roughly how many house-to-house police handbills (\"To the Occupier\") were distributed across Whitechapel in 1888?",
+          "question": "Which two investigative tools did the Met only adopt after the 1888 Whitechapel murders?",
+          "q": "Which two investigative tools did the Met only adopt after the 1888 Whitechapel murders?",
           "options": [
-            "80,000 handbills",
-            "500 handbills",
-            "Two million handbills",
-            "Zero handbills"
+            "Alphonse Bertillon’s physical measurement cards and faster station telephones",
+            "Horse-mounted Bow Street patrols and unpaid parish night watchmen",
+            "Medieval tithing responsibility rolls and trial by hot iron",
+            "Public stocks outside parish churches and written Benefit of Clergy tests"
           ],
-          "answer": "80,000 handbills",
-          "a": "80,000 handbills",
-          "explanation": "Supplemented by over 2,000 lodging-house interviews and soup-kitchen inquiries."
+          "answer": "Alphonse Bertillon’s physical measurement cards and faster station telephones",
+          "a": "Alphonse Bertillon’s physical measurement cards and faster station telephones",
+          "explanation": "Only after 1888 did the Met introduce Bertillon measurement cards and faster station telephones."
         },
         {
           "stage": 1,
@@ -29045,17 +29045,17 @@ window.unitData = {
         },
         {
           "stage": 5,
-          "question": "Where are Scotland Yard’s original confidential 1888 CID investigation reports and suspect files preserved?",
-          "q": "Where are Scotland Yard’s original confidential 1888 CID investigation reports and suspect files preserved?",
+          "question": "In a Whitechapel follow-up enquiry, what exact step comes before selecting a specific archival source?",
+          "q": "In a Whitechapel follow-up enquiry, what exact step comes before selecting a specific archival source?",
           "options": [
-            "National Archives MEPO 3 and HO 144 records of crimes and police investigations",
-            "William I’s 1086 Domesday Book survey of shire landholdings and royal tax dues",
-            "Anglo-Saxon hundred court tithing rolls and surviving parish compurgation oaths",
-            "Dr Barnardo’s Stepney Causeway boys’ home admission registers"
+            "Formulating targeted follow-up questions from a single clue in the source",
+            "Deciding which London newspaper editor invented the most hoax letters",
+            "Assuming sensational street pamphlets prove the exact killer’s identity",
+            "Counting total annual executions recorded at the Old Bailey court"
           ],
-          "answer": "National Archives MEPO 3 and HO 144 records of crimes and police investigations",
-          "a": "National Archives MEPO 3 and HO 144 records of crimes and police investigations",
-          "explanation": "Includes Inspector Abberline’s reports, handbills, and hoax letters."
+          "answer": "Formulating targeted follow-up questions from a single clue in the source",
+          "a": "Formulating targeted follow-up questions from a single clue in the source",
+          "explanation": "Paper 1 Q2(b) starts with a targeted follow-up question drawn from a specific detail in the source."
         },
         {
           "stage": 5,

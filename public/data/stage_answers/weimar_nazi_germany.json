@@ -107,7 +107,7 @@
       },
       {
         "stage": 3,
-        "prose_hash": "dce6cb9ba5",
+        "prose_hash": "505fb236c9",
         "question_hash": "bbf8fb5c96",
         "passage": [
           {
@@ -152,7 +152,7 @@
           }
         ],
         "watch_out": "The Ebert-Groener Pact saved Weimar from communist revolt in 1918, but keeping monarchist officers left the Republic vulnerable to right-wing coups later.",
-        "prose_fp": "46df66f8"
+        "prose_fp": "6e818e1a"
       },
       {
         "stage": 4,
@@ -1161,7 +1161,7 @@
       },
       {
         "stage": 5,
-        "prose_hash": "38b886a857",
+        "prose_hash": "a4d2895f62",
         "question_hash": "cf6fb20068",
         "passage": [
           {
@@ -1173,8 +1173,8 @@
             "bullet": "Led by Captain Ernst Röhm, SA men guarded Nazi speakers, handed out leaflets, and smashed SPD and Communist meetings"
           },
           {
-            "hint": "50,000-strong private army",
-            "bullet": "By autumn 1923, the SA numbered over 50,000 armed men → tempted Hitler into trying to seize power by force"
+            "hint": "~15,000-strong private army",
+            "bullet": "By autumn 1923, the SA numbered roughly 15,000 men, linked with wider nationalist militias → tempted Hitler into trying to seize power by force"
           }
         ],
         "context": [
@@ -1202,7 +1202,7 @@
           }
         ],
         "watch_out": "Do not confuse the SA and SS—the SA Brownshirts were Röhm’s mass street force from 1921, whereas Hitler formed the SS in 1925.",
-        "prose_fp": "a18cfdf5"
+        "prose_fp": "2e273cd3"
       }
     ],
     "lesson_2_2": [
@@ -1727,7 +1727,7 @@
       },
       {
         "stage": 2,
-        "prose_hash": "f2089d3045",
+        "prose_hash": "d29d59891a",
         "question_hash": "65b1ca972f",
         "passage": [
           {
@@ -1768,7 +1768,7 @@
           }
         ],
         "watch_out": "Keep the 1932–1933 Chancellors in strict order—Brüning fell in May 1932, Papen served June–November, Schleicher took over in December, then Hitler in January.",
-        "prose_fp": "c64a661d"
+        "prose_fp": "883b0962"
       },
       {
         "stage": 3,
@@ -3035,8 +3035,8 @@
           }
         ],
         "watch_out": "Nazi family policy was not universally pro-birth—it boosted healthy Aryan births while forcibly sterilising over 400,000 disabled or deemed-unfit Germans.",
-        "prose_hash": "da455dedb8",
-        "prose_fp": "97bc2afe",
+        "prose_hash": "2570c2ed15",
+        "prose_fp": "c362e479",
         "question_hash": "d22824fed3"
       },
       {
@@ -3585,8 +3585,8 @@
           }
         ],
         "watch_out": "German Jews were under 1% of the 1933 population—early SA boycotts targeted shops before July 1933 laws began forced sterilisation.",
-        "prose_hash": "114464f8c4",
-        "prose_fp": "a1e7a2b1",
+        "prose_hash": "62e4391a7c",
+        "prose_fp": "d169e277",
         "question_hash": "b8fc4328ed"
       },
       {

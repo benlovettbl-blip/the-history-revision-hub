@@ -378,12 +378,12 @@ window.unitData = {
           "heading": "Stage 1: Truce Collapse & Opening Balance (1945–1946)",
           "date": "1945–1946",
           "title": "Relative Strengths & Weaknesses",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> When Japan surrendered in August 1945, bitter rivalry immediately resumed between <strong>Chiang Kai-shek</strong> and his <strong>Guomindang</strong> government and <strong>Mao Zedong</strong>’s Chinese Communist Party (CCP). Although American envoy Patrick Hurley brokered talks at Chongqing, neither side trusted the other. Full-scale Civil War erupted across northern China in summer 1946.</p><p><span class=\"para-ref\">[1.2]</span> Weighing the <strong>relative strengths and weaknesses</strong> at the start of the Civil War favoured Chiang. The Guomindang commanded nearly three million troops, modern United States rifles, planes, and every major industrial city. Yet Nationalist corruption and war-weariness ran deep, whereas the CCP held around one million disciplined soldiers rooted across northern villages.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> When Japan surrendered in August 1945, bitter rivalry immediately resumed between <strong>Chiang Kai-shek</strong> and his <strong>Guomindang</strong> government and <strong>Mao Zedong</strong>’s Chinese Communist Party (CCP). Although American envoy Patrick Hurley brokered talks at Chongqing, neither side trusted the other. Full-scale Civil War erupted across northern China in summer 1946.</p><p><span class=\"para-ref\">[1.2]</span> At the start of the Civil War, the balance of <strong>relative strengths and weaknesses</strong> favoured Chiang. The Guomindang commanded nearly three million troops, modern United States rifles, planes, and every major industrial city. Yet Nationalist corruption and war-weariness ran deep, whereas the CCP held around one million disciplined soldiers rooted across northern villages.</p>",
           "image": "/images/maos_china/l01_b1_yanan_mao_1945.jpg",
           "image_alt": "US envoy Patrick Hurley sitting alongside Mao Zedong at Yan’an during late-1945 peace negotiations",
           "caption": "US ambassador Patrick Hurley with Mao Zedong during the brief 1945 truce talks before full-scale Civil War resumed (Public Domain).",
           "prose_hash": "2f874371ef",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> When Japan surrendered in August 1945, bitter rivalry immediately resumed between <strong>Chiang Kai-shek</strong> and his <strong>Guomindang</strong> government and <strong>Mao Zedong</strong>’s Chinese Communist Party (CCP). Although American envoy Patrick Hurley brokered talks at Chongqing, neither side trusted the other. Full-scale Civil War erupted across northern China in summer 1946.</p><p><span class=\"para-ref\">[1.2]</span> Weighing the <strong>relative strengths and weaknesses</strong> at the start of the Civil War favoured Chiang. The Guomindang commanded nearly three million troops, modern United States rifles, planes, and every major industrial city. Yet Nationalist corruption and war-weariness ran deep, whereas the CCP held around one million disciplined soldiers rooted across northern villages.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> When Japan surrendered in August 1945, bitter rivalry immediately resumed between <strong>Chiang Kai-shek</strong> and his <strong>Guomindang</strong> government and <strong>Mao Zedong</strong>’s Chinese Communist Party (CCP). Although American envoy Patrick Hurley brokered talks at Chongqing, neither side trusted the other. Full-scale Civil War erupted across northern China in summer 1946.</p><p><span class=\"para-ref\">[1.2]</span> At the start of the Civil War, the balance of <strong>relative strengths and weaknesses</strong> favoured Chiang. The Guomindang commanded nearly three million troops, modern United States rifles, planes, and every major industrial city. Yet Nationalist corruption and war-weariness ran deep, whereas the CCP held around one million disciplined soldiers rooted across northern villages.</p>",
           "theme_heading": "Relative Strengths & Weaknesses",
           "act_title": "Relative Strengths & Weaknesses"
         },
@@ -485,7 +485,7 @@ window.unitData = {
           "connective": "Faced with those odds",
           "level_4": "At the start of the Civil War, the Guomindang outnumbered the CCP three-to-one with US weapons and cities, whereas Mao held one million rural fighters.",
           "spec_focus": "Relative strengths & weaknesses of the CCP & the Guomindang at start of the Civil War.",
-          "prose_hash": "2f874371ef",
+          "prose_hash": "3fd8657e5a",
           "heading": "How did the CCP and Guomindang compare when Civil War began in 1945?"
         },
         {
@@ -1502,7 +1502,7 @@ window.unitData = {
             "summary": "In 1945–46, Chiang’s Guomindang enjoyed massive numerical, urban, and American military advantages over the CCP, yet suffered deep corruption.",
             "connective": "Faced with those odds",
             "paraRef": "[1.1]–[1.2]",
-            "prose_hash": "2f874371ef"
+            "prose_hash": "3fd8657e5a"
           },
           {
             "step": 2,
@@ -9659,12 +9659,12 @@ window.unitData = {
           "heading": "Stage 3: Breaking Up Communes & Household Plots (1962–1965)",
           "date": "1962–1965",
           "title": "Features of Rural Reform",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Under <strong>Liu and Deng</strong>, between 1962 and 1965 key features of rural <strong>economic reform</strong> rapidly dismantled Great Leap extremes. Communal canteens were shut down permanently, giant communes shrank to roughly one-third their 1958 size, and everyday production returned to small thirty-household village <strong>production teams</strong>.</p><p><span class=\"para-ref\">[3.2]</span> Critically, households regained small <strong>private farming</strong> plots alongside pigs and chickens, winning permission to sell surplus vegetables at reopened rural markets. Some Anhui provinces even tested contracting whole fields to single families—sparking an astonishing surge in food supplies within two harvests.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Under <strong>Liu and Deng</strong>, rural <strong>economic reform</strong> between 1962 and 1965 rapidly dismantled Great Leap extremes. Communal canteens were shut down permanently, giant communes shrank to roughly one-third their 1958 size, and everyday production returned to small thirty-household village <strong>production teams</strong>.</p><p><span class=\"para-ref\">[3.2]</span> Critically, households regained small <strong>private farming</strong> plots alongside pigs and chickens, winning permission to sell surplus vegetables at reopened rural markets. Counties in Anhui province even tested contracting whole fields to single families—sparking an astonishing surge in food supplies within two harvests.</p>",
           "image": "/images/maos_china/l08_b3_anhui_commune_1965.jpg",
           "image_alt": "Orderly cultivated rural farmland in Anhui province during the 1960s agricultural recovery",
           "caption": "Orderly rural farmland in Anhui province—where family household plots helped revive grain harvests after 1962 (Public Domain).",
           "prose_hash": "9f3f0d7509",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Under <strong>Liu and Deng</strong>, between 1962 and 1965 key features of rural <strong>economic reform</strong> rapidly dismantled Great Leap extremes. Communal canteens were shut down permanently, giant communes shrank to roughly one-third their 1958 size, and everyday production returned to small thirty-household village <strong>production teams</strong>.</p><p><span class=\"para-ref\">[3.2]</span> Critically, households regained small <strong>private farming</strong> plots alongside pigs and chickens, winning permission to sell surplus vegetables at reopened rural markets. Some Anhui provinces even tested contracting whole fields to single families—sparking an astonishing surge in food supplies within two harvests.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Under <strong>Liu and Deng</strong>, rural <strong>economic reform</strong> between 1962 and 1965 rapidly dismantled Great Leap extremes. Communal canteens were shut down permanently, giant communes shrank to roughly one-third their 1958 size, and everyday production returned to small thirty-household village <strong>production teams</strong>.</p><p><span class=\"para-ref\">[3.2]</span> Critically, households regained small <strong>private farming</strong> plots alongside pigs and chickens, winning permission to sell surplus vegetables at reopened rural markets. Counties in Anhui province even tested contracting whole fields to single families—sparking an astonishing surge in food supplies within two harvests.</p>",
           "plate_tabs": [
             {
               "label": "Anhui Commune",
@@ -9687,9 +9687,9 @@ window.unitData = {
           "heading": "Stage 4: Industrial Discipline, Experts & Daqing Oil (1962–1965)",
           "date": "1962–1965",
           "title": "Industrial & Financial Reform",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Parallel reasons for and features of <strong>economic reform</strong> between 1962 and 1965 transformed factories and finance. Soviet technicians had departed in 1960 and backyard steel had failed. Facing idle plants, Liu, Deng, and Chen Yun closed twenty-five thousand loss-making workshops and sent twenty million surplus migrants back to countryside farms.</p><p><span class=\"para-ref\">[4.2]</span> Inside surviving factories, Party slogans gave way to trained engineers, strict bookkeeping, and piece-rate wage bonuses rewarding skilled productivity. Meanwhile, discovering vast reserves at the <strong>Daqing Oilfield</strong> made China self-sufficient in oil by 1965—replacing Moscow dependence with real industrial output.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Parallel <strong>economic reforms</strong> between 1962 and 1965 transformed factories and finance. Soviet technicians had departed in 1960 and backyard steel had failed. Facing idle plants, Liu, Deng, and Chen Yun closed twenty-five thousand loss-making workshops and sent twenty million surplus migrants back to countryside farms.</p><p><span class=\"para-ref\">[4.2]</span> Inside surviving factories, Party slogans gave way to trained engineers, strict bookkeeping, and piece-rate wage bonuses rewarding skilled productivity. Meanwhile, discovering vast reserves at the <strong>Daqing Oilfield</strong> made China self-sufficient in oil by 1965—replacing Moscow dependence with real industrial output.</p>",
           "prose_hash": "87fa4c1f9a",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Parallel reasons for and features of <strong>economic reform</strong> between 1962 and 1965 transformed factories and finance. Soviet technicians had departed in 1960 and backyard steel had failed. Facing idle plants, Liu, Deng, and Chen Yun closed twenty-five thousand loss-making workshops and sent twenty million surplus migrants back to countryside farms.</p><p><span class=\"para-ref\">[4.2]</span> Inside surviving factories, Party slogans gave way to trained engineers, strict bookkeeping, and piece-rate wage bonuses rewarding skilled productivity. Meanwhile, discovering vast reserves at the <strong>Daqing Oilfield</strong> made China self-sufficient in oil by 1965—replacing Moscow dependence with real industrial output.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Parallel <strong>economic reforms</strong> between 1962 and 1965 transformed factories and finance. Soviet technicians had departed in 1960 and backyard steel had failed. Facing idle plants, Liu, Deng, and Chen Yun closed twenty-five thousand loss-making workshops and sent twenty million surplus migrants back to countryside farms.</p><p><span class=\"para-ref\">[4.2]</span> Inside surviving factories, Party slogans gave way to trained engineers, strict bookkeeping, and piece-rate wage bonuses rewarding skilled productivity. Meanwhile, discovering vast reserves at the <strong>Daqing Oilfield</strong> made China self-sufficient in oil by 1965—replacing Moscow dependence with real industrial output.</p>",
           "theme_heading": "Industrial & Financial Reform",
           "act_title": "Industrial & Financial Reform"
         },
@@ -9784,7 +9784,7 @@ window.unitData = {
           "connective": "At the same time in cities",
           "level_4": "Features of rural economic reform closed canteens, shrank communes, restored 30-family production teams, and allowed private plots and village markets.",
           "spec_focus": "Reasons for & features of, economic reform (1962–65) under Liu & Deng (rural).",
-          "prose_hash": "9f3f0d7509",
+          "prose_hash": "d4ced53a45",
           "heading": "What were the main features of rural economic reform between 1962 and 1965?"
         },
         {
@@ -9802,7 +9802,7 @@ window.unitData = {
           "connective": "By 1965 results showed",
           "level_4": "Industrial reform shut 25,000 weak workshops, sent 20m workers back to farms, restored engineers and wage bonuses, and built Daqing oil self-sufficiency.",
           "spec_focus": "Reasons for & features of, economic reform (1962–65) under Liu & Deng (urban).",
-          "prose_hash": "87fa4c1f9a",
+          "prose_hash": "98b5e41c4a",
           "heading": "How did Liu and Deng reform industry and finance from 1962 to 1965?"
         },
         {
@@ -11227,7 +11227,7 @@ window.unitData = {
             "summary": "Communal canteens closed, communes shrank to a third, small 30-family production teams managed work, and households farmed private plots for market.",
             "connective": "At the same time in cities",
             "paraRef": "[3.1]–[3.2]",
-            "prose_hash": "9f3f0d7509"
+            "prose_hash": "d4ced53a45"
           },
           {
             "step": 4,
@@ -11240,7 +11240,7 @@ window.unitData = {
             "summary": "Shutting 25,000 weak workshops and returning 20m migrants to farms, Liu and Deng restored engineers, piece-rate bonuses, and Daqing oil production.",
             "connective": "By 1965 results showed",
             "paraRef": "[4.1]–[4.2]",
-            "prose_hash": "87fa4c1f9a"
+            "prose_hash": "98b5e41c4a"
           },
           {
             "step": 5,
@@ -12677,12 +12677,12 @@ window.unitData = {
           "heading": "Stage 4: Red Terror & Public Humiliation (1966–1967)",
           "date": "Aug 1966–1967",
           "title": "The Use of Terror",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Across campuses and alleys, <strong>the use of terror</strong> spiralled brutally out of control during Red August 1966. Anyone branded one of the <strong>Five Black Categories</strong>, including former landlords, rich peasants, rightists, teachers, and doctors, faced midnight house raids and violent <strong>struggle sessions</strong> inside schoolyards. Police stood back as Red Guards seized private homes.</p><p><span class=\"para-ref\">[4.2]</span> Victims were paraded beneath heavy wooden placards, forced into painful jet-plane crouching postures, and beaten with brass-buckled leather belts. Beijing’s beloved novelist <strong>Lao She</strong> drowned himself after brutal Red Guard beatings, while thousands of teachers and elderly citizens were killed or driven to suicide across China’s cities.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Across campuses and alleys, <strong>the use of terror</strong> spiralled brutally out of control during Red August 1966. Anyone branded one of the <strong>Five Black Categories</strong>, including former landlords, rich peasants, counter-revolutionaries, bad elements, and rightists—alongside attacked teachers and doctors— faced midnight house raids and violent <strong>struggle sessions</strong> inside schoolyards. Police stood back as Red Guards seized private homes.</p><p><span class=\"para-ref\">[4.2]</span> Victims were paraded beneath heavy wooden placards, forced into painful jet-plane crouching postures, and beaten with brass-buckled leather belts. Beijing’s beloved novelist <strong>Lao She</strong> drowned himself after brutal Red Guard beatings, while thousands of teachers and elderly citizens were killed or driven to suicide across China’s cities.</p>",
           "image": "/images/maos_china/atlas/maos_china_era_3_cultural_rev_1966_76.svg",
           "image_alt": "GIS map showing Beijing Red Guard rallies, Shanghai January Storm, Wuhan Incident, Nanchang exile, and Mongolia",
           "caption": "Reference Map: Cultural Revolution flashpoints from Beijing and Shanghai to Wuhan and frontier provinces (1966–76).",
           "prose_hash": "92cd429a1d",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Across campuses and alleys, <strong>the use of terror</strong> spiralled brutally out of control during Red August 1966. Anyone branded one of the <strong>Five Black Categories</strong>, including former landlords, rich peasants, rightists, teachers, and doctors, faced midnight house raids and violent <strong>struggle sessions</strong> inside schoolyards. Police stood back as Red Guards seized private homes.</p><p><span class=\"para-ref\">[4.2]</span> Victims were paraded beneath heavy wooden placards, forced into painful jet-plane crouching postures, and beaten with brass-buckled leather belts. Beijing’s beloved novelist <strong>Lao She</strong> drowned himself after brutal Red Guard beatings, while thousands of teachers and elderly citizens were killed or driven to suicide across China’s cities.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Across campuses and alleys, <strong>the use of terror</strong> spiralled brutally out of control during Red August 1966. Anyone branded one of the <strong>Five Black Categories</strong>, including former landlords, rich peasants, counter-revolutionaries, bad elements, and rightists—alongside attacked teachers and doctors— faced midnight house raids and violent <strong>struggle sessions</strong> inside schoolyards. Police stood back as Red Guards seized private homes.</p><p><span class=\"para-ref\">[4.2]</span> Victims were paraded beneath heavy wooden placards, forced into painful jet-plane crouching postures, and beaten with brass-buckled leather belts. Beijing’s beloved novelist <strong>Lao She</strong> drowned himself after brutal Red Guard beatings, while thousands of teachers and elderly citizens were killed or driven to suicide across China’s cities.</p>",
           "theme_heading": "The Use of Terror",
           "act_title": "The Use of Terror"
         },
@@ -12793,7 +12793,7 @@ window.unitData = {
           "connective": "Once rivals were crushed",
           "level_4": "The use of terror featured house raids, struggle sessions, heavy placards, and belt beatings—driving Beijing novelist Lao She and thousands to their deaths.",
           "spec_focus": "The use of terror (1966–67).",
-          "prose_hash": "37df8843a1",
+          "prose_hash": "9fc120a347",
           "heading": "How did the Red Terror target teachers, writers, and citizens in 1966–67?"
         },
         {
@@ -13673,7 +13673,7 @@ window.unitData = {
             "summary": "Targeting \"black elements,\" Red Guards conducted raids and violent struggle sessions with placards and belts, driving writer Lao She and thousands to death.",
             "connective": "Once rivals were crushed",
             "paraRef": "[4.1]–[4.2]",
-            "prose_hash": "37df8843a1"
+            "prose_hash": "9fc120a347"
           },
           {
             "step": 5,
@@ -15136,12 +15136,12 @@ window.unitData = {
           "heading": "Stage 1: Ending the Red Guards & PLA Order (1967–1968)",
           "date": "1967–1968",
           "title": "End of Red Guards & PLA Order",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> By mid-1968, key causes of the end of the Red Guards forced Mao’s hand. Factional street battles had halted railways and coal mines, while tension along the northern frontier flared into the deadly <strong>1969 Ussuri River</strong> border clash with Soviet troops. Fearing both anarchy and invasion, Mao ordered restoration of order by the <strong>People’s Liberation Army (PLA)</strong>.</p><p><span class=\"para-ref\">[1.2]</span> Armed soldiers occupied university campuses and disarmed rival youth gangs; at Tsinghua University, PLA-backed teams crushed stubborn student resistance directly. Simultaneously, PLA officers chaired provincial Revolutionary Committees, restoring factory discipline and halting street fighting through blunt military authority.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> By mid-1968, factional street battles had halted railways and coal mines, forcing Mao to act. Urgency deepened after the deadly <strong>1969 Ussuri River</strong> border clash with Soviet troops. Fearing both anarchy and invasion, Mao ordered restoration of order by the <strong>People’s Liberation Army (PLA)</strong>.</p><p><span class=\"para-ref\">[1.2]</span> Armed soldiers occupied university campuses and disarmed rival youth gangs; at Tsinghua University, PLA-backed teams crushed stubborn student resistance directly. Simultaneously, PLA officers chaired provincial Revolutionary Committees, restoring factory discipline and halting street fighting through blunt military authority.</p>",
           "image": "/images/maos_china/l12_b1_beijing_rev_committee_1967.jpg",
           "image_alt": "Mass rally celebrating establishment of the army-backed Beijing Revolutionary Committee in 1967",
           "caption": "Founding of the Beijing Revolutionary Committee at Workers’ Stadium as military-backed committees replaced purged offices (Public Domain).",
           "prose_hash": "8e54d1ea38",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> By mid-1968, key causes of the end of the Red Guards forced Mao’s hand. Factional street battles had halted railways and coal mines, while tension along the northern frontier flared into the deadly <strong>1969 Ussuri River</strong> border clash with Soviet troops. Fearing both anarchy and invasion, Mao ordered restoration of order by the <strong>People’s Liberation Army (PLA)</strong>.</p><p><span class=\"para-ref\">[1.2]</span> Armed soldiers occupied university campuses and disarmed rival youth gangs; at Tsinghua University, PLA-backed teams crushed stubborn student resistance directly. Simultaneously, PLA officers chaired provincial Revolutionary Committees, restoring factory discipline and halting street fighting through blunt military authority.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> By mid-1968, factional street battles had halted railways and coal mines, forcing Mao to act. Urgency deepened after the deadly <strong>1969 Ussuri River</strong> border clash with Soviet troops. Fearing both anarchy and invasion, Mao ordered restoration of order by the <strong>People’s Liberation Army (PLA)</strong>.</p><p><span class=\"para-ref\">[1.2]</span> Armed soldiers occupied university campuses and disarmed rival youth gangs; at Tsinghua University, PLA-backed teams crushed stubborn student resistance directly. Simultaneously, PLA officers chaired provincial Revolutionary Committees, restoring factory discipline and halting street fighting through blunt military authority.</p>",
           "theme_heading": "End of Red Guards & PLA Order",
           "act_title": "End of Red Guards & PLA Order"
         },
@@ -15247,7 +15247,7 @@ window.unitData = {
           "connective": "Having disarmed cities",
           "level_4": "Causes of ending the Red Guards included stalled railways, Soviet border fears, and smashed rivals, prompting restoration of order by the PLA across universities and factories.",
           "spec_focus": "Causes of end of the Red Guards & restoration of order by the PLA.",
-          "prose_hash": "d5fe50c0e8",
+          "prose_hash": "588bfcc5d2",
           "heading": "Why did Mao end the Red Guards and bring in the PLA by 1968?"
         },
         {
@@ -15478,12 +15478,12 @@ window.unitData = {
           "stage": 1,
           "q": "Why did Mao finally order the end of the Red Guards by mid-1968?",
           "options": [
-            "Factional fighting halted trains and coal while Soviet border risks grew",
+            "Factional fighting halted railways and coal mines; later border clash deepened urgency",
             "Disillusioned students refused to carry quotations from the Little Red Book",
             "Nationalist troops crossed the strait and occupied coastal Shanghai",
             "Urban schools reopened calmly, leaving militias with nothing to do"
           ],
-          "answer": "Factional fighting halted trains and coal while Soviet border risks grew",
+          "answer": "Factional fighting halted railways and coal mines; later border clash deepened urgency",
           "explanation": "Once Party rivals were purged, ongoing street fights crippled transport and endangered defence against the USSR."
         },
         {
@@ -16689,7 +16689,7 @@ window.unitData = {
             "summary": "With railways halted, Soviet border tension rising, and CCP rivals already beaten, Mao ordered the PLA to disarm gangs and run Revolutionary Committees.",
             "connective": "Having disarmed cities",
             "paraRef": "[1.1]–[1.2]",
-            "prose_hash": "d5fe50c0e8"
+            "prose_hash": "588bfcc5d2"
           },
           {
             "step": 2,
@@ -16899,12 +16899,12 @@ window.unitData = {
           "heading": "Stage 1: State Propaganda Posters, Radio & Mass Media (1949–1976)",
           "date": "1949–1976",
           "title": "Propaganda Across Daily Life",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> From 1949 onward, seamless state <strong>propaganda</strong> surrounded every Chinese citizen from waking until sleep. Through Chen Boda’s Central Propaganda Department, the <em>People’s Daily</em> newspaper and village blackboard bulletins broadcast uniform CCP slogans across China. Street-corner loudspeakers praised collective labour and self-sacrifice daily.</p><p><span class=\"para-ref\">[1.2]</span> Vivid woodcut posters plastered railway platforms and factory canteens. Even illiterate peasants absorbed the exact message fed to university clerks. Cinema newsreels, wall murals, and children’s storybooks turned campaigns from Korea to the Great Leap into simple battles pitting heroic workers against class enemies.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> From 1949 onward, seamless state <strong>propaganda</strong> surrounded every Chinese citizen from waking until sleep. Through Lu Dingyi’s Central Propaganda Department, the <em>People’s Daily</em> newspaper and village blackboard bulletins broadcast uniform CCP slogans across China. Street-corner loudspeakers praised collective labour and self-sacrifice daily.</p><p><span class=\"para-ref\">[1.2]</span> Vivid woodcut posters plastered railway platforms and factory canteens. Even illiterate peasants absorbed the exact message fed to university clerks. Cinema newsreels, wall murals, and children’s storybooks turned campaigns from Korea to the Great Leap into simple battles pitting heroic workers against class enemies.</p>",
           "image": "/images/maos_china/l13_b1_sunshine_mao_poster.jpg",
           "image_alt": "Colourful Chinese propaganda poster depicting Chairman Mao Zedong Thought shining like sunbeams over enthusiastic crowds",
           "caption": "Cultural Revolution poster declaring that \"The Sunshine of Mao Zedong Thought Illuminates the Path\"—combining bright mass artwork with political devotion (CC BY 2.0).",
           "prose_hash": "cde0ebcf0b",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> From 1949 onward, seamless state <strong>propaganda</strong> surrounded every Chinese citizen from waking until sleep. Through Chen Boda’s Central Propaganda Department, the <em>People’s Daily</em> newspaper and village blackboard bulletins broadcast uniform CCP slogans across China. Street-corner loudspeakers praised collective labour and self-sacrifice daily.</p><p><span class=\"para-ref\">[1.2]</span> Vivid woodcut posters plastered railway platforms and factory canteens. Even illiterate peasants absorbed the exact message fed to university clerks. Cinema newsreels, wall murals, and children’s storybooks turned campaigns from Korea to the Great Leap into simple battles pitting heroic workers against class enemies.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> From 1949 onward, seamless state <strong>propaganda</strong> surrounded every Chinese citizen from waking until sleep. Through Lu Dingyi’s Central Propaganda Department, the <em>People’s Daily</em> newspaper and village blackboard bulletins broadcast uniform CCP slogans across China. Street-corner loudspeakers praised collective labour and self-sacrifice daily.</p><p><span class=\"para-ref\">[1.2]</span> Vivid woodcut posters plastered railway platforms and factory canteens. Even illiterate peasants absorbed the exact message fed to university clerks. Cinema newsreels, wall murals, and children’s storybooks turned campaigns from Korea to the Great Leap into simple battles pitting heroic workers against class enemies.</p>",
           "theme_heading": "Propaganda Across Daily Life",
           "act_title": "Propaganda Across Daily Life"
         },
@@ -17010,7 +17010,7 @@ window.unitData = {
           "connective": "Paired with silence",
           "level_4": "CCP propaganda used posters, radio loudspeakers, and newspapers like the People’s Daily to broadcast uniform slogans across cities and illiterate villages alike.",
           "spec_focus": "Propaganda across daily life.",
-          "prose_hash": "cde0ebcf0b",
+          "prose_hash": "12265a72ab",
           "heading": "How did CCP propaganda shape daily life for citizens across China?"
         },
         {
@@ -17905,7 +17905,7 @@ window.unitData = {
             "summary": "Newspapers, loudspeakers, vivid posters, and newsreels flooded daily life with simple slogans glorifying collective sacrifice and vilifying class enemies.",
             "connective": "Paired with silence",
             "paraRef": "[1.1]–[1.2]",
-            "prose_hash": "cde0ebcf0b"
+            "prose_hash": "12265a72ab"
           },
           {
             "step": 2,
@@ -18055,7 +18055,7 @@ window.unitData = {
           {
             "stage": 1,
             "question": "Why did Mao finally order the end of the Red Guards by mid-1968?",
-            "answer": "Factional fighting halted trains and coal while Soviet border risks grew",
+            "answer": "Factional fighting halted railways and coal mines; later border clash deepened urgency",
             "explanation": "Once Party rivals were purged, ongoing street fights crippled transport and endangered defence against the USSR."
           },
           {
@@ -18169,7 +18169,7 @@ window.unitData = {
           "heading": "Stage 5: Genuine Gains vs Persistent Patriarchy (1949–1976)",
           "date": "1949–1976",
           "title": "Double Burden & Limits",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Measuring overall causes of changes in the <strong>status of women</strong> under Mao shows huge gains in law, literacy, and jobs alongside persistent male pay and power gaps. Ending foot binding and child marriage let millions enter classrooms and state factories independently.</p><p><span class=\"para-ref\">[5.2]</span> Nevertheless, true equality stayed unfinished beneath Mao’s slogans. Rural communes still awarded women fewer daily work-points than men, paying eight versus ten. Urban mills paid lower textile wages, under thirteen percent of CCP members were female, and mothers shouldered full-time labour plus an exhausting <strong>double burden</strong> of evening cooking and housework.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Overall, Mao’s policies transformed the <strong>status of women</strong>, bringing huge gains in law, literacy, and jobs alongside persistent male pay and power gaps. Ending foot binding and child marriage let millions enter classrooms and state factories independently.</p><p><span class=\"para-ref\">[5.2]</span> Nevertheless, true equality stayed unfinished beneath Mao’s slogans. Rural communes still awarded women fewer daily work-points than men, paying eight versus ten. Urban mills paid lower textile wages, under thirteen percent of CCP members were female, and mothers shouldered full-time labour plus an exhausting <strong>double burden</strong> of evening cooking and housework.</p>",
           "concept_widget": {
             "placement": "post_stage_5",
             "layout": "continuity",
@@ -18226,7 +18226,7 @@ window.unitData = {
             "discussion_prompt": "Did Mao’s government genuinely liberate Chinese women out of equality principles, or mainly to pull female labour into factories and communes?"
           },
           "prose_hash": "863c829d54",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Measuring overall causes of changes in the <strong>status of women</strong> under Mao shows huge gains in law, literacy, and jobs alongside persistent male pay and power gaps. Ending foot binding and child marriage let millions enter classrooms and state factories independently.</p><p><span class=\"para-ref\">[5.2]</span> Nevertheless, true equality stayed unfinished beneath Mao’s slogans. Rural communes still awarded women fewer daily work-points than men, paying eight versus ten. Urban mills paid lower textile wages, under thirteen percent of CCP members were female, and mothers shouldered full-time labour plus an exhausting <strong>double burden</strong> of evening cooking and housework.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Overall, Mao’s policies transformed the <strong>status of women</strong>, bringing huge gains in law, literacy, and jobs alongside persistent male pay and power gaps. Ending foot binding and child marriage let millions enter classrooms and state factories independently.</p><p><span class=\"para-ref\">[5.2]</span> Nevertheless, true equality stayed unfinished beneath Mao’s slogans. Rural communes still awarded women fewer daily work-points than men, paying eight versus ten. Urban mills paid lower textile wages, under thirteen percent of CCP members were female, and mothers shouldered full-time labour plus an exhausting <strong>double burden</strong> of evening cooking and housework.</p>",
           "theme_heading": "Double Burden & Limits",
           "act_title": "Double Burden & Limits"
         }
@@ -18319,7 +18319,7 @@ window.unitData = {
           "connective": "Across schools and clinics next",
           "level_4": "Although legal equality and female employment grew greatly, lower rural work-points (8 vs 10), scarce Party power (<13%), and unpaid housework preserved gender gaps.",
           "spec_focus": "Causes & limits of changes in the status of women under Mao.",
-          "prose_hash": "863c829d54",
+          "prose_hash": "8ea5724221",
           "heading": "Why did inequality persist despite genuine legal gains for women under Mao?"
         }
       ],
@@ -19194,7 +19194,7 @@ window.unitData = {
             "summary": "Despite ending foot binding and boosting jobs and schooling, women still earned fewer rural work-points, held few Party seats, and carried a double burden.",
             "connective": "Across schools and clinics next",
             "paraRef": "[5.1]–[5.2]",
-            "prose_hash": "863c829d54"
+            "prose_hash": "8ea5724221"
           }
         ]
       },
@@ -19352,9 +19352,9 @@ window.unitData = {
           "heading": "Stage 1: Causes of Education Reform & Mass Literacy (1949–1965)",
           "date": "1949–1965",
           "title": "Causes of Changes in Education",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> In 1949, over eighty percent of Chinese peasants could not read their own names. Illiteracy crippled factory plans and prevented villagers from reading Party posters. Driven by economic modernisation and spreading ideological loyalty, key <strong>causes of changes in education</strong> required literate citizens across towns and villages.</p><p><span class=\"para-ref\">[1.2]</span> Therefore, the CCP expanded free primary schooling, winter peasant night classes, and factory study rooms rapidly. Enrolments more than tripled by 1957, bringing boys and girls into village classrooms. Textbooks taught reading and arithmetic alongside patriotic stories praising Chairman Mao, collectivisation, and manual labour.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> In 1949, over eighty percent of Chinese peasants could not read their own names. Illiteracy crippled factory plans and prevented villagers from reading Party posters. Economic modernisation and spreading ideological loyalty both drove major <strong>changes in education</strong>, requiring literate citizens across towns and villages.</p><p><span class=\"para-ref\">[1.2]</span> Therefore, the CCP expanded free primary schooling, winter peasant night classes, and factory study rooms rapidly. Enrolments more than tripled by 1957, bringing boys and girls into village classrooms. Textbooks taught reading and arithmetic alongside patriotic stories praising Chairman Mao, collectivisation, and manual labour.</p>",
           "prose_hash": "f1609a0f28",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> In 1949, over eighty percent of Chinese peasants could not read their own names. Illiteracy crippled factory plans and prevented villagers from reading Party posters. Driven by economic modernisation and spreading ideological loyalty, key <strong>causes of changes in education</strong> required literate citizens across towns and villages.</p><p><span class=\"para-ref\">[1.2]</span> Therefore, the CCP expanded free primary schooling, winter peasant night classes, and factory study rooms rapidly. Enrolments more than tripled by 1957, bringing boys and girls into village classrooms. Textbooks taught reading and arithmetic alongside patriotic stories praising Chairman Mao, collectivisation, and manual labour.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In 1949, over eighty percent of Chinese peasants could not read their own names. Illiteracy crippled factory plans and prevented villagers from reading Party posters. Economic modernisation and spreading ideological loyalty both drove major <strong>changes in education</strong>, requiring literate citizens across towns and villages.</p><p><span class=\"para-ref\">[1.2]</span> Therefore, the CCP expanded free primary schooling, winter peasant night classes, and factory study rooms rapidly. Enrolments more than tripled by 1957, bringing boys and girls into village classrooms. Textbooks taught reading and arithmetic alongside patriotic stories praising Chairman Mao, collectivisation, and manual labour.</p>",
           "theme_heading": "Causes of Changes in Education",
           "act_title": "Causes of Changes in Education"
         },
@@ -19391,12 +19391,12 @@ window.unitData = {
           "heading": "Stage 4: Causes of Health Reform & Barefoot Doctors (1949–1976)",
           "date": "1949–1976",
           "title": "Health Provision & Barefoot Doctors",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> In 1949, cholera, tuberculosis, and water parasites kept life expectancy near thirty-five years. Urgent causes of changes in health provision drove Patriotic Hygiene Campaigns against flies, rats, and stagnant ditches alongside mass smallpox vaccinations. Yet nearly ninety per cent of doctors and health funding served cities while over eighty per cent of citizens farmed villages.</p><p><span class=\"para-ref\">[4.2]</span> Furious at this gap, Mao issued his <strong>June 26 Directive</strong> in 1965 attacking the Ministry of Urban Gentlemen. Funded by each village’s <strong>Cooperative Medical Scheme</strong>, communes trained over one million young farmers as <strong>barefoot doctors</strong> for three to six months, delivering vaccines, antibiotics, and herbal acupuncture.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> In 1949, cholera, tuberculosis, and water parasites kept life expectancy near thirty-five years. Urgent public-health needs drove major <strong>changes in health provision</strong>, starting with Patriotic Hygiene Campaigns against flies, rats, and stagnant ditches alongside mass smallpox vaccinations. Yet nearly ninety per cent of doctors and health funding served cities while over eighty per cent of citizens farmed villages.</p><p><span class=\"para-ref\">[4.2]</span> Furious at this gap, Mao issued his <strong>June 26 Directive</strong> in 1965 attacking the Ministry of Urban Gentlemen. Funded by each village’s <strong>Cooperative Medical Scheme</strong>, communes trained over one million young farmers as <strong>barefoot doctors</strong> for three to six months, delivering vaccines, antibiotics, and herbal acupuncture.</p>",
           "image": "/images/maos_china/l15_b4_barefoot_doctor_manual.jpg",
           "image_alt": "Original 1969 Shanghai medical handbook entitled Barefoot Doctor’s Manual used across rural commune clinics",
           "caption": "1969 Shanghai edition of the Barefoot Doctor’s Manual—combining Western antiseptics, basic diagnosis, and traditional herbal remedies for rural peasants (Public Domain).",
           "prose_hash": "0ac1a2f295",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> In 1949, cholera, tuberculosis, and water parasites kept life expectancy near thirty-five years. Urgent causes of changes in health provision drove Patriotic Hygiene Campaigns against flies, rats, and stagnant ditches alongside mass smallpox vaccinations. Yet nearly ninety per cent of doctors and health funding served cities while over eighty per cent of citizens farmed villages.</p><p><span class=\"para-ref\">[4.2]</span> Furious at this gap, Mao issued his <strong>June 26 Directive</strong> in 1965 attacking the Ministry of Urban Gentlemen. Funded by each village’s <strong>Cooperative Medical Scheme</strong>, communes trained over one million young farmers as <strong>barefoot doctors</strong> for three to six months, delivering vaccines, antibiotics, and herbal acupuncture.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> In 1949, cholera, tuberculosis, and water parasites kept life expectancy near thirty-five years. Urgent public-health needs drove major <strong>changes in health provision</strong>, starting with Patriotic Hygiene Campaigns against flies, rats, and stagnant ditches alongside mass smallpox vaccinations. Yet nearly ninety per cent of doctors and health funding served cities while over eighty per cent of citizens farmed villages.</p><p><span class=\"para-ref\">[4.2]</span> Furious at this gap, Mao issued his <strong>June 26 Directive</strong> in 1965 attacking the Ministry of Urban Gentlemen. Funded by each village’s <strong>Cooperative Medical Scheme</strong>, communes trained over one million young farmers as <strong>barefoot doctors</strong> for three to six months, delivering vaccines, antibiotics, and herbal acupuncture.</p>",
           "theme_heading": "Health Provision & Barefoot Doctors",
           "act_title": "Health Provision & Barefoot Doctors"
         },
@@ -19498,7 +19498,7 @@ window.unitData = {
           "connective": "Breaking the script barrier",
           "level_4": "With 80% peasant illiteracy blocking economic plans and propaganda, key causes of changes in education pushed the CCP to triple primary enrolments and run winter classes.",
           "spec_focus": "Causes of changes in education.",
-          "prose_hash": "f1609a0f28",
+          "prose_hash": "a6263f34cb",
           "heading": "Why did the CCP expand primary schooling and adult night classes after 1949?"
         },
         {
@@ -19552,7 +19552,7 @@ window.unitData = {
           "connective": "Judging health results",
           "level_4": "Facing rampant infectious disease and urban hospital bias, Mao launched hygiene campaigns and trained over a million barefoot doctors to reach neglected rural communes.",
           "spec_focus": "Causes of changes in health provision; barefoot doctors.",
-          "prose_hash": "f3dc49cba4",
+          "prose_hash": "78cd40cd8e",
           "heading": "Why did Mao reform health provision and train over a million barefoot doctors?"
         },
         {
@@ -20454,7 +20454,7 @@ window.unitData = {
             "summary": "With over 80% illiterate in 1949, Beijing tripled primary places and ran peasant winter classes to boost modern industry and spread Party loyalty.",
             "connective": "Breaking the script barrier",
             "paraRef": "[1.1]–[1.2]",
-            "prose_hash": "f1609a0f28"
+            "prose_hash": "a6263f34cb"
           },
           {
             "step": 2,
@@ -20493,7 +20493,7 @@ window.unitData = {
             "summary": "Facing 35-year life expectancy and rural clinic shortages, Beijing launched hygiene drives and trained over a million barefoot doctors in basic rural care.",
             "connective": "Judging health results",
             "paraRef": "[4.1]–[4.2]",
-            "prose_hash": "f3dc49cba4"
+            "prose_hash": "78cd40cd8e"
           },
           {
             "step": 5,
@@ -20664,9 +20664,9 @@ window.unitData = {
           "heading": "Stage 1: Causes of Attacks on Traditional Culture (1949–1976)",
           "date": "1949–1976",
           "title": "Attacking Traditional Culture",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> From 1949, Marxist doctrine viewed old art and customs as landlord tools keeping peasants obedient. Mao’s regime therefore drove intense causes of attacks on traditional culture in Chinese towns and countryside. Traditional Peking operas of emperors alongside rural clan genealogies faced sweeping bans.</p><p><span class=\"para-ref\">[1.2]</span> During the 1966 Four Olds frenzy, Red Guards smashed stone shrines, burnt classical scrolls, and raided homes for porcelain. Meanwhile, rural campaigns tore down lineage halls that preserved old family ties. Erasing traditional memories aimed to clear citizens’ minds purely for socialist loyalty.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> From 1949, Marxist doctrine viewed old art and customs as landlord tools keeping peasants obedient. Mao’s regime therefore launched intense attacks on traditional culture in Chinese towns and countryside. Traditional Peking operas of emperors alongside rural clan genealogies faced sweeping bans.</p><p><span class=\"para-ref\">[1.2]</span> During the 1966 Four Olds frenzy, Red Guards smashed stone shrines, burnt classical scrolls, and raided homes for porcelain. Meanwhile, rural campaigns tore down lineage halls that preserved old family ties. Erasing traditional memories aimed to clear citizens’ minds purely for socialist loyalty.</p>",
           "prose_hash": "6de19f3eca",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> From 1949, Marxist doctrine viewed old art and customs as landlord tools keeping peasants obedient. Mao’s regime therefore drove intense causes of attacks on traditional culture in Chinese towns and countryside. Traditional Peking operas of emperors alongside rural clan genealogies faced sweeping bans.</p><p><span class=\"para-ref\">[1.2]</span> During the 1966 Four Olds frenzy, Red Guards smashed stone shrines, burnt classical scrolls, and raided homes for porcelain. Meanwhile, rural campaigns tore down lineage halls that preserved old family ties. Erasing traditional memories aimed to clear citizens’ minds purely for socialist loyalty.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> From 1949, Marxist doctrine viewed old art and customs as landlord tools keeping peasants obedient. Mao’s regime therefore launched intense attacks on traditional culture in Chinese towns and countryside. Traditional Peking operas of emperors alongside rural clan genealogies faced sweeping bans.</p><p><span class=\"para-ref\">[1.2]</span> During the 1966 Four Olds frenzy, Red Guards smashed stone shrines, burnt classical scrolls, and raided homes for porcelain. Meanwhile, rural campaigns tore down lineage halls that preserved old family ties. Erasing traditional memories aimed to clear citizens’ minds purely for socialist loyalty.</p>",
           "theme_heading": "Attacking Traditional Culture",
           "act_title": "Attacking Traditional Culture"
         },
@@ -20704,9 +20704,9 @@ window.unitData = {
           "heading": "Stage 3: Attacks on Christianity & Foreign Churches (1949–1976)",
           "date": "1949–1976",
           "title": "Suppression of Christianity",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Deep political suspicion drove sweeping causes of attacks on <strong>Christianity</strong> alongside all organised religion after 1949. Viewing Catholic and Protestant churches as Western imperialist tools, especially once the 1950 Korean War began, Beijing acted fast. The CCP expelled foreign missionaries, closed church schools, and seized mission property.</p><p><span class=\"para-ref\">[3.2]</span> Chinese Christians faced pressure to join state-run \"Three-Self Patriotic\" committees severing Vatican links, while defiant priests faced Laogai prisons. During the Cultural Revolution, Red Guards burnt Bibles and shut chapels entirely, pushing surviving believers into hidden house meetings.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Deep political suspicion drove sweeping attacks on <strong>Christianity</strong> alongside all organised religion after 1949. Viewing Catholic and Protestant churches as Western imperialist tools, especially once the 1950 Korean War began, Beijing acted fast. The CCP expelled foreign missionaries, closed church schools, and seized mission property.</p><p><span class=\"para-ref\">[3.2]</span> Chinese Christians faced pressure to join state-run \"Three-Self Patriotic\" committees severing Vatican links, while defiant priests faced Laogai prisons. During the Cultural Revolution, Red Guards burnt Bibles and shut chapels entirely, pushing surviving believers into hidden house meetings.</p>",
           "prose_hash": "d95cc12b87",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Deep political suspicion drove sweeping causes of attacks on <strong>Christianity</strong> alongside all organised religion after 1949. Viewing Catholic and Protestant churches as Western imperialist tools, especially once the 1950 Korean War began, Beijing acted fast. The CCP expelled foreign missionaries, closed church schools, and seized mission property.</p><p><span class=\"para-ref\">[3.2]</span> Chinese Christians faced pressure to join state-run \"Three-Self Patriotic\" committees severing Vatican links, while defiant priests faced Laogai prisons. During the Cultural Revolution, Red Guards burnt Bibles and shut chapels entirely, pushing surviving believers into hidden house meetings.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Deep political suspicion drove sweeping attacks on <strong>Christianity</strong> alongside all organised religion after 1949. Viewing Catholic and Protestant churches as Western imperialist tools, especially once the 1950 Korean War began, Beijing acted fast. The CCP expelled foreign missionaries, closed church schools, and seized mission property.</p><p><span class=\"para-ref\">[3.2]</span> Chinese Christians faced pressure to join state-run \"Three-Self Patriotic\" committees severing Vatican links, while defiant priests faced Laogai prisons. During the Cultural Revolution, Red Guards burnt Bibles and shut chapels entirely, pushing surviving believers into hidden house meetings.</p>",
           "theme_heading": "Suppression of Christianity",
           "act_title": "Suppression of Christianity"
         },
@@ -20731,7 +20731,7 @@ window.unitData = {
           "heading": "Stage 5: Islam, Minority Faiths & Quiet Survival (1949–1976)",
           "date": "1949–1976",
           "title": "Islam & Persistent Beliefs",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Strategic border politics shaped causes of attacks on <strong>Islam</strong> across western Xinjiang and Ningxia, home to Uyghur and Hui Muslims. Initially cautious to steady frontier regions, Beijing formed state-controlled <strong>Buddhist and Islamic Patriotic Associations</strong> to supervise clergy and curb foreign ties. After 1966, Red Guards escalated repression fiercely.</p><p><span class=\"para-ref\">[5.2]</span> Militants shut mosques, burned Qurans, beat imams, and forced pork farming in some Muslim districts. All five faiths threatened the CCP’s total ideological monopoly and personal loyalty to Chairman Mao. Yet hidden prayers, family rituals, and ancestor memories endured quietly inside private homes until Mao’s death.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Strategic border politics shaped attacks on <strong>Islam</strong> across western Xinjiang and Ningxia, home to Uyghur and Hui Muslims. Initially cautious to steady frontier regions, Beijing formed state-controlled <strong>Buddhist and Islamic Patriotic Associations</strong> to supervise clergy and curb foreign ties. After 1966, Red Guards escalated repression fiercely.</p><p><span class=\"para-ref\">[5.2]</span> Militants shut mosques, burned Qurans, beat imams, and forced pork farming in some Muslim districts. All five faiths threatened the CCP’s total ideological monopoly and personal loyalty to Chairman Mao. Yet hidden prayers, family rituals, and ancestor memories endured quietly inside private homes until Mao’s death.</p>",
           "concept_widget": {
             "placement": "post_stage_5",
             "layout": "continuity",
@@ -20788,7 +20788,7 @@ window.unitData = {
             "discussion_prompt": "Why did Mao’s followers attack private ancestor tablets and classical Peking opera alongside foreign Christian churches and Confucianism?"
           },
           "prose_hash": "5c81e0b91e",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Strategic border politics shaped causes of attacks on <strong>Islam</strong> across western Xinjiang and Ningxia, home to Uyghur and Hui Muslims. Initially cautious to steady frontier regions, Beijing formed state-controlled <strong>Buddhist and Islamic Patriotic Associations</strong> to supervise clergy and curb foreign ties. After 1966, Red Guards escalated repression fiercely.</p><p><span class=\"para-ref\">[5.2]</span> Militants shut mosques, burned Qurans, beat imams, and forced pork farming in some Muslim districts. All five faiths threatened the CCP’s total ideological monopoly and personal loyalty to Chairman Mao. Yet hidden prayers, family rituals, and ancestor memories endured quietly inside private homes until Mao’s death.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Strategic border politics shaped attacks on <strong>Islam</strong> across western Xinjiang and Ningxia, home to Uyghur and Hui Muslims. Initially cautious to steady frontier regions, Beijing formed state-controlled <strong>Buddhist and Islamic Patriotic Associations</strong> to supervise clergy and curb foreign ties. After 1966, Red Guards escalated repression fiercely.</p><p><span class=\"para-ref\">[5.2]</span> Militants shut mosques, burned Qurans, beat imams, and forced pork farming in some Muslim districts. All five faiths threatened the CCP’s total ideological monopoly and personal loyalty to Chairman Mao. Yet hidden prayers, family rituals, and ancestor memories endured quietly inside private homes until Mao’s death.</p>",
           "theme_heading": "Islam & Persistent Beliefs",
           "act_title": "Islam & Persistent Beliefs"
         }
@@ -20809,7 +20809,7 @@ window.unitData = {
           "connective": "Replacing old art with",
           "level_4": "Attacks on traditional culture in towns and countryside targeted old operas, paintings, and clan halls seen as landlord-era distractions blocking socialist loyalty.",
           "spec_focus": "Causes of attacks on traditional culture in towns & countryside.",
-          "prose_hash": "6de19f3eca",
+          "prose_hash": "e8bf6ad8bf",
           "heading": "Why did Mao’s regime attack traditional culture in Chinese towns and countryside?"
         },
         {
@@ -20845,7 +20845,7 @@ window.unitData = {
           "connective": "Targeting Chinese traditions too",
           "level_4": "Seeing Christianity as a tool of Western imperialism during the Korean War, Beijing expelled missionaries, forced state-controlled Patriotic churches, and shut chapels in 1966.",
           "spec_focus": "Causes of attacks on Christianity.",
-          "prose_hash": "d95cc12b87",
+          "prose_hash": "22f7b6ad65",
           "heading": "Why and how did the CCP attack Christian churches after 1949?"
         },
         {
@@ -20881,7 +20881,7 @@ window.unitData = {
           "connective": "Completing 1945–76 Paper 3",
           "level_4": "Fear of frontier separatism drove attacks closing Islamic mosques and desecrating Qurans after 1966, though hidden worship and family memory survived until 1976.",
           "spec_focus": "Causes of attacks on Islam & cultural survival.",
-          "prose_hash": "2b09e31d9a",
+          "prose_hash": "b7dd1473cb",
           "heading": "Why were Muslim mosques attacked and how did quiet religious faith survive Mao?"
         }
       ],
@@ -22253,7 +22253,7 @@ window.unitData = {
             "summary": "Viewing old operas, scrolls, and clan halls as feudal tools protecting landlord power, the CCP and Red Guards smashed traditional heritage in towns and villages.",
             "connective": "Replacing old art with",
             "paraRef": "[1.1]–[1.2]",
-            "prose_hash": "6de19f3eca"
+            "prose_hash": "e8bf6ad8bf"
           },
           {
             "step": 2,
@@ -22279,7 +22279,7 @@ window.unitData = {
             "summary": "Seen as Western imperialist spies during the Korean War, foreign missionaries were expelled while patriotic churches, priests, and Bibles faced fierce purges.",
             "connective": "Targeting Chinese traditions too",
             "paraRef": "[3.1]–[3.2]",
-            "prose_hash": "d95cc12b87"
+            "prose_hash": "22f7b6ad65"
           },
           {
             "step": 4,
@@ -22305,7 +22305,7 @@ window.unitData = {
             "summary": "Fearing western border separatism, Red Guards closed mosques and desecrated Qurans, yet quiet household faith survived across China until Mao’s death.",
             "connective": "Completing 1945–76 Paper 3",
             "paraRef": "[5.1]–[5.2]",
-            "prose_hash": "2b09e31d9a"
+            "prose_hash": "b7dd1473cb"
           }
         ]
       },

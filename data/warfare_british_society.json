@@ -616,8 +616,8 @@
             "<span class=\"para-ref\">[5.1]</span> Across English warfare from 1250 to 1500, continuity sat beside sharp change. High social rank still determined army command as kings trusted wealthy landowners to lead retainers. Yet beneath royal banners, the actual shape of <strong>combat</strong> turned upside down.",
             "<span class=\"para-ref\">[5.2]</span> Foot archers made up three-quarters to four-fifths of Henry V’s army at Agincourt, proving yeomen toppled proud knights. Slow reload speed suited static castle walls better than moving troops, so gunpowder cannon changed sieges faster than field battles before 1500."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across English warfare from 1250 to 1500, continuity sat beside sharp change. High social rank still determined army command as kings trusted wealthy landowners to lead retainers. Yet beneath royal banners, the actual shape of <strong>combat</strong> turned upside down.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Foot archers made up three-quarters to four-fifths of Henry V’s army at Agincourt, proving yeomen toppled proud knights. Slow reload speed suited static castle walls better than moving troops, so gunpowder cannon changed sieges faster than field battles before 1500.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across English warfare from 1250 to 1500, continuity sat beside sharp change. High social rank still determined army command as kings trusted wealthy landowners to lead retainers. Yet beneath royal banners, the actual shape of <strong>combat</strong> turned upside down.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Foot archers made up three-quarters to four-fifths of Henry V’s army at Agincourt, proving yeomen toppled proud knights. Slow reload speed suited static castle walls better than moving troops, so gunpowder cannon changed sieges faster than field battles before 1500.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across English warfare from 1250 to 1500, continuity sat beside sharp change. High social rank still determined army command as kings trusted wealthy landowners to lead retainers. Yet beneath royal banners, the actual shape of <strong>combat</strong> turned upside down.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Foot archers made up three-quarters to four-fifths of Henry V’s army at Agincourt, proving yeomen toppled proud knights. Slow reload speed suited static castle walls better than moving troops, so heavy cannon shattered siege walls like Harfleur (1415) and Castillon (1453) far sooner than they reshaped moving field battles before 1500.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across English warfare from 1250 to 1500, continuity sat beside sharp change. High social rank still determined army command as kings trusted wealthy landowners to lead retainers. Yet beneath royal banners, the actual shape of <strong>combat</strong> turned upside down.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Foot archers made up three-quarters to four-fifths of Henry V’s army at Agincourt, proving yeomen toppled proud knights. Slow reload speed suited static castle walls better than moving troops, so heavy cannon shattered siege walls like Harfleur (1415) and Castillon (1453) far sooner than they reshaped moving field battles before 1500.</p>",
           "level_4": "Combat changed sharply as longbows, schiltrons, and cannon cut cavalry ratios from one-quarter to roughly one-tenth, though feudal social hierarchy still kept noble lords in command.",
           "isReversed": false,
           "concept_widget": {
@@ -649,7 +649,7 @@
             "title": "Continuity and Change in English Warfare, 1250–1500",
             "placement": "stage",
             "continuity_anchor": "High social rank still decided army command, as kings trusted wealthy landowners to lead retainers.",
-            "prose_hash": "b21fe6699b0e"
+            "prose_hash": "aa45c5584c39"
           }
         }
       ],
@@ -732,7 +732,7 @@
           "trigger": "Infantry Dominance Over Cavalry, reshaping army ratios permanently.",
           "desc": "continuity & change • infantry • archers • cannon • social command",
           "connective": "Left infantry and archers numbering nearly four to one over nobles while social rank still ruled command.",
-          "prose_hash": "b21fe6699b"
+          "prose_hash": "aa45c5584c"
         }
       ],
       "causal_domino_spine": {
@@ -802,7 +802,7 @@
             "desc": "continuity & change • infantry • archers • cannon • social command",
             "connective": "Left infantry and archers numbering nearly four to one over nobles while social rank still ruled command.",
             "question": "How far had English warfare genuinely changed between 1250 and 1500?",
-            "prose_hash": "b21fe6699b"
+            "prose_hash": "aa45c5584c"
           }
         ]
       },
@@ -1819,8 +1819,8 @@
             "<span class=\"para-ref\">[2.1]</span> Faced with French wars, traditional feudal summonses largely died out after 1327 in favour of paid contract armies. Royal clerks signed formal written indentures with noble captains promising fixed numbers of mounted archers and men-at-arms.",
             "<span class=\"para-ref\">[2.2]</span> Regular pay transformed <strong>recruitment</strong> and loyalty. Archers earned 6 pence a day—double a carpenter’s wage—and men served as seasoned retinues for months with a share of ransoms. Paid contract armies stayed tougher and better disciplined than short-term feudal levies."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Faced with French wars, traditional feudal summonses largely died out after 1327 in favour of paid contract armies and hired <strong>mercenaries</strong>. Royal clerks signed formal written indentures with noble captains promising fixed numbers of mounted archers and men-at-arms.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Regular pay transformed <strong>recruitment</strong> and loyalty. Archers earned 6 pence a day—double a carpenter’s wage—and men served as seasoned retinues for months with a share of ransoms. Paid contract armies stayed tougher and better disciplined than short-term feudal levies.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Faced with French wars, traditional feudal summonses largely died out after 1327 in favour of paid contract armies and hired <strong>mercenaries</strong>. Royal clerks signed formal written indentures with noble captains promising fixed numbers of mounted archers and men-at-arms.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Regular pay transformed <strong>recruitment</strong> and loyalty. Archers earned 6 pence a day—double a carpenter’s wage—and men served as seasoned retinues for months with a share of ransoms. Paid contract armies stayed tougher and better disciplined than short-term feudal levies.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Faced with French wars, traditional feudal summonses largely died out after 1327 in favour of paid contract armies and hired <strong>mercenaries</strong>. Royal clerks signed formal written indentures with noble captains promising fixed numbers of mounted archers and men-at-arms.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Regular pay transformed <strong>recruitment</strong> and loyalty. Archers earned 6 pence a day—double a carpenter’s wage—and men served as seasoned retinues for months with a share of ransoms. Unlike forty-day feudal levies, paid retinues served overseas for whole campaigns, giving English kings tougher, better-disciplined armies throughout the Hundred Years’ War.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Faced with French wars, traditional feudal summonses largely died out after 1327 in favour of paid contract armies and hired <strong>mercenaries</strong>. Royal clerks signed formal written indentures with noble captains promising fixed numbers of mounted archers and men-at-arms.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Regular pay transformed <strong>recruitment</strong> and loyalty. Archers earned 6 pence a day—double a carpenter’s wage—and men served as seasoned retinues for months with a share of ransoms. Unlike forty-day feudal levies, paid retinues served overseas for whole campaigns, giving English kings tougher, better-disciplined armies throughout the Hundred Years’ War.</p>",
           "level_4": "Using scutage cash and parliament taxes, kings signed written indentures paying captains and archers steady daily wages so armies stayed disciplined abroad all year.",
           "isReversed": true,
           "image": "/images/warfare_british_society/l02_b1_archery_butts_luttrell.jpg",
@@ -1966,7 +1966,7 @@
           "trigger": "Hundred Years’ War Indentures, hiring professional soldiers on written wages.",
           "desc": "recruitment • indentures • King’s wages • Hundred Years War",
           "connective": "Replaced reluctant forty-day amateurs with paid veteran retinues serving for full campaign seasons.",
-          "prose_hash": "d68db5bdc9"
+          "prose_hash": "53ab24e9f9"
         },
         {
           "stage": 3,
@@ -2045,7 +2045,7 @@
             "desc": "recruitment • indentures • King’s wages • Hundred Years War",
             "connective": "Replaced reluctant forty-day amateurs with paid veteran retinues serving for full campaign seasons.",
             "question": "Why did paid contracts replace feudal recruitment after 1327?",
-            "prose_hash": "d68db5bdc9"
+            "prose_hash": "53ab24e9f9"
           },
           {
             "step": 3,
@@ -4438,8 +4438,8 @@
             "<span class=\"para-ref\">[3.1]</span> For three tense hours at Agincourt neither side moved, while hungry Englishmen hoped France would attack first. Suddenly, veteran commander Sir Thomas Erpingham gave the advance order under Henry’s orders, and archers loosed over 60,000 arrows a minute from 250 yards.",
             "<span class=\"para-ref\">[3.2]</span> Proud French nobles shoved common crossbowmen to the rear and launched an unplanned cavalry charge through muddy furrows. Impaled on stakes under blinding volleys, panicked stallions crashed straight back into their own advancing footmen, leaving France defenceless."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For three tense hours at Agincourt neither side moved, while hungry Englishmen hoped France would attack first. Suddenly, veteran commander Sir Thomas Erpingham gave the advance order under Henry’s orders, and archers loosed over 60,000 arrows a minute from 250 yards.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Proud French nobles shoved common crossbowmen to the rear and launched an unplanned cavalry charge through muddy furrows. Impaled on stakes under blinding volleys, panicked stallions crashed straight back into their own advancing footmen, leaving France defenceless.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For three tense hours at Agincourt neither side moved, while hungry Englishmen hoped France would attack first. Suddenly, veteran commander Sir Thomas Erpingham gave the advance order under Henry’s orders, and archers loosed over 60,000 arrows a minute from 250 yards.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Proud French nobles shoved common crossbowmen to the rear and launched an unplanned cavalry charge through muddy furrows. Impaled on stakes under blinding volleys, panicked stallions crashed straight back into their own advancing footmen, leaving France defenceless.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For three tense hours at Agincourt neither side moved, while hungry Englishmen hoped France would attack first. Suddenly, veteran commander Sir Thomas Erpingham gave the signal to advance on Henry’s order, and archers loosed over 60,000 arrows a minute from 250 yards.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Proud French nobles shoved common crossbowmen to the rear and launched an unplanned cavalry charge through muddy furrows. Impaled on stakes under blinding volleys, panicked stallions crashed straight back into their own advancing footmen, leaving France defenceless.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For three tense hours at Agincourt neither side moved, while hungry Englishmen hoped France would attack first. Suddenly, veteran commander Sir Thomas Erpingham gave the signal to advance on Henry’s order, and archers loosed over 60,000 arrows a minute from 250 yards.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Proud French nobles shoved common crossbowmen to the rear and launched an unplanned cavalry charge through muddy furrows. Impaled on stakes under blinding volleys, panicked stallions crashed straight back into their own advancing footmen, leaving France defenceless.</p>",
           "level_4": "When Henry marched forward within 250 yards and opened arrow fire, furious French knights charged on heavy horses, bogged down in mud, crashed onto sharpened stakes, and panicked backwards.",
           "isReversed": false,
           "concept_widget": {
@@ -4473,7 +4473,7 @@
             "eyebrow": "Agincourt Turning Point",
             "title": "How Henry V Provoked France’s Fatal Charge",
             "placement": "stage",
-            "prose_hash": "e002717f7a7d"
+            "prose_hash": "4593e2639175"
           }
         },
         {
@@ -4585,7 +4585,7 @@
           "trigger": "Advance to 250 Yards, baiting impatient French lords into a fatal trap.",
           "desc": "Sir Thomas Erpingham • longbow • French cavalry fail • mud",
           "connective": "Tempted impatient French knights to gallop uphill into stakes under blinding arrow hail.",
-          "prose_hash": "e002717f7a"
+          "prose_hash": "4593e26391"
         },
         {
           "stage": 4,
@@ -4661,7 +4661,7 @@
             "desc": "Sir Thomas Erpingham • longbow • French cavalry fail • mud",
             "connective": "Tempted impatient French knights to gallop uphill into stakes under blinding arrow hail.",
             "question": "Why did France’s proud cavalry charge fail completely at Agincourt?",
-            "prose_hash": "e002717f7a"
+            "prose_hash": "4593e26391"
           },
           {
             "step": 4,
@@ -5879,8 +5879,8 @@
             "<span class=\"para-ref\">[1.1]</span> Early in the sixteenth century, English kings prized the longbow, yet firearms crossed from Europe and altered <strong>warfare</strong>. In 1595, Queen Elizabeth ordered county militias to retire bows for <strong>new muskets</strong>. Archers needed ten years of growth, whereas ordinary recruits learned musket drill in three weeks rather than ten years—reshaping army <strong>composition</strong>.",
             "<span class=\"para-ref\">[1.2]</span> This gunpowder <strong>weaponry</strong> transformed combat despite flaws. Matchlocks weighed twenty pounds, used wooden props, and pierced armour at eighty yards. However, rain and wind ruined loose powder and slow-match sparks, forcing forty-two drill steps to fire once per minute."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Early in the sixteenth century, English kings prized the longbow, yet firearms crossed from Europe and altered <strong>warfare</strong>. In 1595, Queen Elizabeth ordered county militias to retire bows for <strong>new muskets</strong>. Archers needed ten years of growth, whereas ordinary recruits learned musket drill in three weeks rather than ten years—reshaping army <strong>composition</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> This gunpowder <strong>weaponry</strong> transformed combat despite flaws. Matchlocks weighed twenty pounds, used wooden props, and pierced armour at eighty yards. However, rain and wind ruined loose powder and slow-match sparks, forcing forty-two drill steps to fire once per minute.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Early in the sixteenth century, English kings prized the longbow, yet firearms crossed from Europe and altered <strong>warfare</strong>. In 1595, Queen Elizabeth ordered county militias to retire bows for <strong>new muskets</strong>. Archers needed ten years of growth, whereas ordinary recruits learned musket drill in three weeks rather than ten years—reshaping army <strong>composition</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> This gunpowder <strong>weaponry</strong> transformed combat despite flaws. Matchlocks weighed twenty pounds, used wooden props, and pierced armour at eighty yards. However, rain and wind ruined loose powder and slow-match sparks, forcing forty-two drill steps to fire once per minute.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Early in the sixteenth century, English kings prized the longbow, yet firearms crossed from Europe and altered <strong>warfare</strong>. In 1595, Queen Elizabeth ordered county militias to retire bows for <strong>new muskets</strong>. Archers needed ten years of growth, whereas ordinary recruits learned musket drill in three weeks—reshaping army <strong>composition</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> This gunpowder <strong>weaponry</strong> transformed combat despite flaws. Matchlocks weighed twenty pounds, used wooden props, and pierced armour at eighty yards. However, rain and wind ruined loose powder and slow-match sparks, forcing forty-two drill steps to fire once per minute.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Early in the sixteenth century, English kings prized the longbow, yet firearms crossed from Europe and altered <strong>warfare</strong>. In 1595, Queen Elizabeth ordered county militias to retire bows for <strong>new muskets</strong>. Archers needed ten years of growth, whereas ordinary recruits learned musket drill in three weeks—reshaping army <strong>composition</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> This gunpowder <strong>weaponry</strong> transformed combat despite flaws. Matchlocks weighed twenty pounds, used wooden props, and pierced armour at eighty yards. However, rain and wind ruined loose powder and slow-match sparks, forcing forty-two drill steps to fire once per minute.</p>",
           "level_4": "Even though matchlock muskets shot slower than longbows, governments replaced bows officially by 1595 because recruits learned gun drill in weeks and lead bullets penetrated plate armour.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l05_cameo_matchlock_musket.jpg",
@@ -6030,7 +6030,7 @@
           "trigger": "Replacing Yew Bows (1595), arming footmen with cheap mass-trained firearms.",
           "desc": "musketeer • new muskets • matchlock • continuity & change",
           "connective": "Replaced decades of boyhood archery practice with drills anyone could learn in weeks.",
-          "prose_hash": "e17d1e797c"
+          "prose_hash": "68927c058f"
         },
         {
           "stage": 2,
@@ -6112,7 +6112,7 @@
             "desc": "musketeer • new muskets • matchlock • continuity & change",
             "connective": "Replaced decades of boyhood archery practice with drills anyone could learn in weeks.",
             "question": "Why did early modern English armies replace the longbow with muskets?",
-            "prose_hash": "e17d1e797c"
+            "prose_hash": "68927c058f"
           },
           {
             "step": 2,
@@ -7162,8 +7162,8 @@
             "<span class=\"para-ref\">[1.1]</span> Under Tudor Queen Elizabeth’s Militia Act (1558), county Lords Lieutenant took charge of shire readiness. From 1573, the Crown picked sturdy locals for monthly drill inside elite <strong>Trained Bands</strong>. For foreign wars, magistrates forced poor unemployed beggars into ranks.",
             "<span class=\"para-ref\">[1.2]</span> When the English Civil Wars began in 1642, rural musters failed badly. Except for London (around 6,000–8,000 armed citizens), country Trained Bands drilled rarely, hated leaving home shires, and spent musters drinking. Forced conscripts deserted both Royalists and Parliament."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Under Tudor Queen Elizabeth’s Militia Act (1558), county Lords Lieutenant took charge of shire readiness. From 1573, the Crown picked sturdy locals for monthly drill inside elite <strong>Trained Bands</strong>. For foreign wars, magistrates forced poor unemployed beggars into ranks.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When the English Civil Wars began in 1642, rural musters failed badly. Except for London (around 6,000–8,000 armed citizens), country Trained Bands drilled rarely, hated leaving home shires, and spent musters drinking. Forced conscripts deserted both Royalists and Parliament.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Under Tudor Queen Elizabeth’s Militia Act (1558), county Lords Lieutenant took charge of shire readiness. From 1573, the Crown picked sturdy locals for monthly drill inside elite <strong>Trained Bands</strong>. For foreign wars, magistrates forced poor unemployed beggars into ranks.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When the English Civil Wars began in 1642, rural musters failed badly. Except for London (around 6,000–8,000 armed citizens), country Trained Bands drilled rarely, hated leaving home shires, and spent musters drinking. Forced conscripts deserted both Royalists and Parliament.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Under Tudor Queen Elizabeth’s Militia Act (1558), county Lords Lieutenant took charge of shire readiness. From 1573, the Crown picked sturdy locals for monthly drill inside elite <strong>Trained Bands</strong>. For foreign wars, magistrates forced poor unemployed beggars into ranks.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When the English Civil Wars began in 1642, rural musters failed badly. Except for London (around 6,000–8,000 armed citizens), country Trained Bands drilled rarely, hated leaving home shires, and spent musters drinking. County levies stayed tied to local squires and obsolete arms, whereas London’s Trained Bands held firm at Turnham Green in 1642. Forced conscripts deserted both sides.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Under Tudor Queen Elizabeth’s Militia Act (1558), county Lords Lieutenant took charge of shire readiness. From 1573, the Crown picked sturdy locals for monthly drill inside elite <strong>Trained Bands</strong>. For foreign wars, magistrates forced poor unemployed beggars into ranks.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When the English Civil Wars began in 1642, rural musters failed badly. Except for London (around 6,000–8,000 armed citizens), country Trained Bands drilled rarely, hated leaving home shires, and spent musters drinking. County levies stayed tied to local squires and obsolete arms, whereas London’s Trained Bands held firm at Turnham Green in 1642. Forced conscripts deserted both sides.</p>",
           "level_4": "Under the 1558 Militia Act, Lords Lieutenant called monthly musters, forming elite county Trained Bands after 1573, though poor men bribed officers or marched half-trained.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l06_b1_trained_bands_london.jpg",
@@ -7181,8 +7181,8 @@
             "<span class=\"para-ref\">[2.1]</span> By late 1644, bloody draws proved noble Parliamentary generals lacked the ruthless will to beat King Charles. Parliament passed the Self-Denying Ordinance in 1645. This law forced MPs and Lords to resign military commands so professional officers could take over.",
             "<span class=\"para-ref\">[2.2]</span> Alongside this came the <strong>New Model Army</strong>, launched in February 1645 under thirty-three-year-old General Sir Thomas Fairfax. Exempted to lead horse, Oliver Cromwell’s brilliant leadership of disciplined Ironsides cavalry proved indispensable across 22,000 Westminster-paid troops."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> By late 1644, bloody draws proved noble Parliamentary generals lacked the ruthless will to beat King Charles. Parliament passed the Self-Denying Ordinance in 1645. This law forced MPs and Lords to resign military commands so professional officers could take over.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Alongside this came the <strong>New Model Army</strong>, launched in February 1645 under thirty-three-year-old General Sir Thomas Fairfax. Exempted to lead horse, Oliver Cromwell’s brilliant leadership of disciplined Ironsides cavalry proved indispensable across 22,000 Westminster-paid troops.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> By late 1644, bloody draws proved noble Parliamentary generals lacked the ruthless will to beat King Charles. Parliament passed the Self-Denying Ordinance in 1645. This law forced MPs and Lords to resign military commands so professional officers could take over.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Alongside this came the <strong>New Model Army</strong>, launched in February 1645 under thirty-three-year-old General Sir Thomas Fairfax. Exempted to lead horse, Oliver Cromwell’s brilliant leadership of disciplined Ironsides cavalry proved indispensable across 22,000 Westminster-paid troops.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> By late 1644, bloody draws proved noble Parliamentary generals lacked the ruthless will to beat King Charles. Parliament passed the Self-Denying Ordinance in 1645. This law forced MPs and Lords to resign military commands so professional officers could take over.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Alongside this came the <strong>New Model Army</strong>, launched in February 1645 under thirty-three-year-old General Sir Thomas Fairfax. Exempted to lead the cavalry, Oliver Cromwell turned his disciplined Ironsides into a decisive force across 22,000 Westminster-paid troops.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> By late 1644, bloody draws proved noble Parliamentary generals lacked the ruthless will to beat King Charles. Parliament passed the Self-Denying Ordinance in 1645. This law forced MPs and Lords to resign military commands so professional officers could take over.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Alongside this came the <strong>New Model Army</strong>, launched in February 1645 under thirty-three-year-old General Sir Thomas Fairfax. Exempted to lead the cavalry, Oliver Cromwell turned his disciplined Ironsides into a decisive force across 22,000 Westminster-paid troops.</p>",
           "level_4": "Frustrated by cautious noble generals refusing to defeat Charles I, Parliament passed the Self-Denying Ordinance and founded a full-time national New Model Army under Fairfax and Cromwell.",
           "isReversed": true,
           "image": "/images/warfare_british_society/l06_cameo_thomas_fairfax.jpg",
@@ -7200,8 +7200,8 @@
             "<span class=\"para-ref\">[3.1]</span> Under Cromwell’s promotion rule—choosing merit over birth—Parliament’s <strong>New Model Army</strong> put skilled yeomen and tradesmen into officer sashes. Cromwell promoted skilled, committed men on merit ahead of noble birth, valuing plain captains ahead of idle earls.",
             "<span class=\"para-ref\">[3.2]</span> Foot troops wore Venetian red coats (Redcoats) under strict Laws of War banning camp vices. Swearing brought fines, drunkenness earned wooden horse rides, while desertion or looting brought tongue-boring or execution. Steady 8 pence daily pay cut desertion."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Under Cromwell’s promotion rule—choosing merit over birth—Parliament’s <strong>New Model Army</strong> put skilled yeomen and tradesmen into officer sashes. Cromwell promoted skilled, committed men on merit ahead of noble birth, valuing plain captains ahead of idle earls.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Foot troops wore Venetian red coats (Redcoats) under strict Laws of War banning camp vices. Swearing brought fines, drunkenness earned wooden horse rides, while desertion or looting brought tongue-boring or execution. Steady 8 pence daily pay cut desertion.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Under Cromwell’s promotion rule—choosing merit over birth—Parliament’s <strong>New Model Army</strong> put skilled yeomen and tradesmen into officer sashes. Cromwell promoted skilled, committed men on merit ahead of noble birth, valuing plain captains ahead of idle earls.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Foot troops wore Venetian red coats (Redcoats) under strict Laws of War banning camp vices. Swearing brought fines, drunkenness earned wooden horse rides, while desertion or looting brought tongue-boring or execution. Steady 8 pence daily pay cut desertion.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Under Cromwell’s promotion rule—choosing merit over birth—Parliament’s <strong>New Model Army</strong> put skilled yeomen and tradesmen into officer sashes. He promoted committed tradesmen officers like Thomas Rainsborough ahead of idle earls, funding reliable training through regular Parliamentary taxation.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Foot troops wore Venetian red coats (Redcoats) under strict Laws of War banning camp vices. Swearing brought fines, drunkenness earned wooden horse rides, while desertion or looting brought tongue-boring or execution. Steady 8 pence daily pay cut desertion.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Under Cromwell’s promotion rule—choosing merit over birth—Parliament’s <strong>New Model Army</strong> put skilled yeomen and tradesmen into officer sashes. He promoted committed tradesmen officers like Thomas Rainsborough ahead of idle earls, funding reliable training through regular Parliamentary taxation.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Foot troops wore Venetian red coats (Redcoats) under strict Laws of War banning camp vices. Swearing brought fines, drunkenness earned wooden horse rides, while desertion or looting brought tongue-boring or execution. Steady 8 pence daily pay cut desertion.</p>",
           "level_4": "Fairfax and Cromwell promoted captains on merit rather than noble birth, paid 8d a day regularly, dressed footmen in Venetian red coats, and flogged deserters or plunderers.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l06_b3_lobster_helmet_ironside.jpg",
@@ -7313,7 +7313,7 @@
           "trigger": "1558 Militia Act, replacing feudal array with shire Trained Bands.",
           "desc": "Trained Bands • Elizabethan militia • early modern recruitment",
           "connective": "Gave England local county part-timers who trained poorly and refused marching abroad.",
-          "prose_hash": "3fd6a63caf"
+          "prose_hash": "831dad0238"
         },
         {
           "stage": 2,
@@ -7329,7 +7329,7 @@
           "trigger": "Self-Denying Ordinance (1645), removing noble amateurs from Parliament’s commands.",
           "desc": "New Model Army • 1645 • Thomas Fairfax • Self-Denying Ordinance",
           "connective": "Replaced sleepy local associations with England’s first national full-time fighting force.",
-          "prose_hash": "078ea6ff66"
+          "prose_hash": "a48477fcd7"
         },
         {
           "stage": 3,
@@ -7345,7 +7345,7 @@
           "trigger": "Cromwell’s Promotion Rule, choosing brave godly soldiers ahead of aristocrats.",
           "desc": "promotion on merit • discipline • Ironsides • uniform red coats",
           "connective": "Put skilled tradesmen, butchers, and yeomen into officer sashes while banning camp vices.",
-          "prose_hash": "7438e19f46"
+          "prose_hash": "205d15dde1"
         },
         {
           "stage": 4,
@@ -7395,7 +7395,7 @@
             "desc": "Trained Bands • Elizabethan militia • early modern recruitment",
             "connective": "Gave England local county part-timers who trained poorly and refused marching abroad.",
             "question": "How did Tudor recruitment work before the English Civil Wars?",
-            "prose_hash": "3fd6a63caf"
+            "prose_hash": "831dad0238"
           },
           {
             "step": 2,
@@ -7408,7 +7408,7 @@
             "desc": "New Model Army • 1645 • Thomas Fairfax • Self-Denying Ordinance",
             "connective": "Replaced sleepy local associations with England’s first national full-time fighting force.",
             "question": "Why did Parliament establish the New Model Army in February 1645?",
-            "prose_hash": "078ea6ff66"
+            "prose_hash": "a48477fcd7"
           },
           {
             "step": 3,
@@ -7421,7 +7421,7 @@
             "desc": "promotion on merit • discipline • Ironsides • uniform red coats",
             "connective": "Put skilled tradesmen, butchers, and yeomen into officer sashes while banning camp vices.",
             "question": "How did leadership, pay, and discipline make the New Model Army unique?",
-            "prose_hash": "7438e19f46"
+            "prose_hash": "205d15dde1"
           },
           {
             "step": 4,
@@ -12511,8 +12511,8 @@
             "<span class=\"para-ref\">[1.1]</span> Before 1870, Britain avoided conscription and relied on volunteer <strong>recruitment</strong>. Recruiting sergeants tricked poor men into twenty-one years (later twelve years) inside grim barracks, keeping redcoat conditions miserable. Harsh flogging, low pay, and heavy barrack drinking bred rough reputations.",
             "<span class=\"para-ref\">[1.2]</span> Worse still, aristocratic officer command stayed blocked by wealth. Dukes simply bought army commissions openly with thousands of pounds—an amateur command exposed badly in Crimean humiliation and Indian Mutiny shocks before Prussia’s rapid industrialised victory over France."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 1870, Britain avoided conscription and relied on volunteer <strong>recruitment</strong>. Recruiting sergeants tricked poor men into twenty-one years (later twelve years) inside grim barracks, keeping redcoat conditions miserable. Harsh flogging, low pay, and heavy barrack drinking bred rough reputations.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Worse still, aristocratic officer command stayed blocked by wealth. Dukes simply bought army commissions openly with thousands of pounds—an amateur command exposed badly in Crimean humiliation and Indian Mutiny shocks before Prussia’s rapid industrialised victory over France.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 1870, Britain avoided conscription and relied on volunteer <strong>recruitment</strong>. Recruiting sergeants tricked poor men into twenty-one years (later twelve years) inside grim barracks, keeping redcoat conditions miserable. Harsh flogging, low pay, and heavy barrack drinking bred rough reputations.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Worse still, aristocratic officer command stayed blocked by wealth. Dukes simply bought army commissions openly with thousands of pounds—an amateur command exposed badly in Crimean humiliation and Indian Mutiny shocks before Prussia’s rapid industrialised victory over France.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 1870, Britain avoided conscription and relied on volunteer <strong>recruitment</strong>. Recruiting sergeants tricked poor men into twenty-one years (later twelve years) inside grim barracks, keeping redcoat conditions miserable. Harsh flogging, low pay, and heavy barrack drinking bred rough reputations.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Worse still, aristocratic officer command stayed blocked by wealth. Wealthy gentlemen bought army commissions openly for thousands of pounds—an amateur system that shut out poor talent and stood exposed in Crimean humiliation and Indian Mutiny shocks before Prussia’s rapid industrialised victory over France.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 1870, Britain avoided conscription and relied on volunteer <strong>recruitment</strong>. Recruiting sergeants tricked poor men into twenty-one years (later twelve years) inside grim barracks, keeping redcoat conditions miserable. Harsh flogging, low pay, and heavy barrack drinking bred rough reputations.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Worse still, aristocratic officer command stayed blocked by wealth. Wealthy gentlemen bought army commissions openly for thousands of pounds—an amateur system that shut out poor talent and stood exposed in Crimean humiliation and Indian Mutiny shocks before Prussia’s rapid industrialised victory over France.</p>",
           "level_4": "Before 1870, poor soldiers tricked into taking the King’s Shilling signed up for twenty-one years on low pay under brutal flogging, while untrained aristocrats bought senior officer commissions with cash.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l10_b1_edward_cardwell.jpg",
@@ -12640,7 +12640,7 @@
           "trigger": "Crimean Humiliation & Indian Mutiny, exposing poorly run amateur command.",
           "desc": "pre-Cardwell recruitment • purchase of commissions • flogging • 21-year service",
           "connective": "Kept redcoat conditions miserable while letting wealthy dukes buy officer ranks outright.",
-          "prose_hash": "cd7d234055"
+          "prose_hash": "df5a91565d"
         },
         {
           "stage": 2,
@@ -12722,7 +12722,7 @@
             "desc": "pre-Cardwell recruitment • purchase of commissions • flogging • 21-year service",
             "connective": "Kept redcoat conditions miserable while letting wealthy dukes buy officer ranks outright.",
             "question": "Why did British recruitment and leadership face criticism before 1870?",
-            "prose_hash": "cd7d234055"
+            "prose_hash": "df5a91565d"
           },
           {
             "step": 2,
@@ -13811,8 +13811,8 @@
             "<span class=\"para-ref\">[3.1]</span> Seeing wounded carts move back at four o’clock, Marshal Michel Ney thought Wellington was retreating. Ney attacked without infantry or close horse-artillery to blast open the squares, hurling 9,000 horsemen blindly uphill.",
             "<span class=\"para-ref\">[3.2]</span> Waiting above stood twenty hollow four-deep <strong>infantry squares</strong> armed with flintlock Brown Bess smoothbore muskets and socket bayonets. Panicked horses swerved down alleys between bayonet walls as steady British volleys tore them apart. Unsupported French cavalry broke itself across twelve doomed waves."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Seeing wounded carts move back at four o’clock, Marshal Michel Ney thought Wellington was retreating. Ney attacked without infantry or close horse-artillery to blast open the squares, hurling 9,000 horsemen blindly uphill.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Waiting above stood twenty hollow four-deep <strong>infantry squares</strong> armed with flintlock Brown Bess smoothbore muskets and socket bayonets. Panicked horses swerved down alleys between bayonet walls as steady British volleys tore them apart. Unsupported French cavalry broke itself across twelve doomed waves.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Seeing wounded carts move back at four o’clock, Marshal Michel Ney thought Wellington was retreating. Ney attacked without infantry or close horse-artillery to blast open the squares, hurling 9,000 horsemen blindly uphill.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Waiting above stood twenty hollow four-deep <strong>infantry squares</strong> armed with flintlock Brown Bess smoothbore muskets and socket bayonets. Panicked horses swerved down alleys between bayonet walls as steady British volleys tore them apart. Unsupported French cavalry broke itself across twelve doomed waves.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Seeing wounded carts move back at four o’clock, Marshal Michel Ney thought Wellington was retreating. Ney attacked without infantry or close horse-artillery to blast open the squares, hurling 9,000 horsemen blindly uphill.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Waiting above stood twenty hollow four-deep <strong>infantry squares</strong> armed with flintlock Brown Bess smoothbore muskets and socket bayonets. Panicked horses swerved down alleys between bayonet walls as steady British volleys tore them apart. Unsupported French cavalry broke itself across twelve doomed waves—though tightly packed squares remained vulnerable whenever close-range horse artillery opened fire.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Seeing wounded carts move back at four o’clock, Marshal Michel Ney thought Wellington was retreating. Ney attacked without infantry or close horse-artillery to blast open the squares, hurling 9,000 horsemen blindly uphill.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Waiting above stood twenty hollow four-deep <strong>infantry squares</strong> armed with flintlock Brown Bess smoothbore muskets and socket bayonets. Panicked horses swerved down alleys between bayonet walls as steady British volleys tore them apart. Unsupported French cavalry broke itself across twelve doomed waves—though tightly packed squares remained vulnerable whenever close-range horse artillery opened fire.</p>",
           "level_4": "Mistaking British stretcher evacuations for retreat, Marshal Ney hurled twelve unsupported waves of heavy French cavalry uphill—which horses refused to pierce against four-deep Brown Bess infantry squares bristling with bayonets.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l11_b3_scots_greys_waterloo.jpg",
@@ -13920,7 +13920,7 @@
                 "value_label": "~50,000 fallen"
               }
             ],
-            "prose_hash": "f2ad0c8f8c75"
+            "prose_hash": "1edb037af295"
           }
         }
       ],
@@ -13971,7 +13971,7 @@
           "trigger": "Hollow 20-Square Formation, repelling twelve French massed cavalry waves.",
           "desc": "infantry squares • bayonet • Brown Bess • Marshal Ney",
           "connective": "Left French cavalry milling harmlessly round steel squares without infantry or artillery backup.",
-          "prose_hash": "139fde9144"
+          "prose_hash": "89b320de19"
         },
         {
           "stage": 4,
@@ -14047,7 +14047,7 @@
             "desc": "infantry squares • bayonet • Brown Bess • Marshal Ney",
             "connective": "Left French cavalry milling harmlessly round steel squares without infantry or artillery backup.",
             "question": "Why couldn’t French cavalry break Wellington’s British infantry squares?",
-            "prose_hash": "139fde9144"
+            "prose_hash": "89b320de19"
           },
           {
             "step": 4,
@@ -15130,8 +15130,8 @@
             "<span class=\"para-ref\">[4.1]</span> Leading the Charge of the Light Brigade down North Valley, Lord Cardigan guided ~670 riders into a 1.25-mile crossfire gauntlet. Russian artillery and riflemen fired directly from both left and right ridges plus the far end at point-blank range.",
             "<span class=\"para-ref\">[4.2]</span> Captain Nolan spurred across trying to turn them before shrapnel killed him. Despite ~245 casualties and over 360 horses down, courageous riders reached the enemy batteries before French Chasseurs d’Afrique covered survivors back."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Leading the Charge of the Light Brigade down North Valley, Lord Cardigan guided around 670 riders into a 1.25-mile crossfire gauntlet. Russian artillery and riflemen fired directly from both left and right ridges plus the far end at point-blank range.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Captain Nolan spurred across trying to turn them before shrapnel killed him. Despite roughly 245 casualties and over 360 horses down, courageous riders reached the enemy batteries before French Chasseurs d’Afrique covered survivors back.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Leading the Charge of the Light Brigade down North Valley, Lord Cardigan guided around 670 riders into a 1.25-mile crossfire gauntlet. Russian artillery and riflemen fired directly from both left and right ridges plus the far end at point-blank range.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Captain Nolan spurred across trying to turn them before shrapnel killed him. Despite roughly 245 casualties and over 360 horses down, courageous riders reached the enemy batteries before French Chasseurs d’Afrique covered survivors back.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Leading the Charge of the Light Brigade down North Valley, Lord Cardigan guided around 670 riders into a 1.25-mile crossfire gauntlet. Russian artillery and riflemen fired directly from the Causeway and Fedioukine Heights plus the far valley batteries at point-blank range.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Captain Nolan spurred across trying to turn them before shrapnel killed him. Despite roughly 245 casualties and over 360 horses down, courageous riders reached the enemy batteries before French Chasseurs d’Afrique covered survivors back, leaving barely 195 horsemen fit for duty.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Leading the Charge of the Light Brigade down North Valley, Lord Cardigan guided around 670 riders into a 1.25-mile crossfire gauntlet. Russian artillery and riflemen fired directly from the Causeway and Fedioukine Heights plus the far valley batteries at point-blank range.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Captain Nolan spurred across trying to turn them before shrapnel killed him. Despite roughly 245 casualties and over 360 horses down, courageous riders reached the enemy batteries before French Chasseurs d’Afrique covered survivors back, leaving barely 195 horsemen fit for duty.</p>",
           "level_4": "Lord Cardigan led ~670 Light Brigade riders over a mile down flat North Valley under heavy Russian cannon and rifle fire from three sides, reaching the far guns before fighting bravely back.",
           "isReversed": true,
           "concept_widget": {
@@ -15165,7 +15165,7 @@
             "eyebrow": "Command Failure",
             "title": "Four Links in the Balaclava Blunder (1854)",
             "placement": "stage",
-            "prose_hash": "4c9dbea5a0ba"
+            "prose_hash": "5e65e6524bdd"
           }
         },
         {
@@ -15274,7 +15274,7 @@
           "trigger": "1.25-Mile Crossfire Gauntlet, tearing riders apart on three sides.",
           "desc": "Charge of the Light Brigade • North Valley • crossfire • Russian artillery",
           "connective": "Cut down courageous riders at point-blank range despite reaching enemy batteries at valley’s end.",
-          "prose_hash": "4c9dbea5a0"
+          "prose_hash": "5e65e6524b"
         },
         {
           "stage": 5,
@@ -15347,7 +15347,7 @@
             "desc": "Charge of the Light Brigade • North Valley • crossfire • Russian artillery",
             "connective": "Cut down courageous riders at point-blank range despite reaching enemy batteries at valley’s end.",
             "question": "What happened during the Charge of the Light Brigade down North Valley?",
-            "prose_hash": "4c9dbea5a0"
+            "prose_hash": "5e65e6524b"
           },
           {
             "step": 5,
@@ -16571,8 +16571,8 @@
             "<span class=\"para-ref\">[2.1]</span> Tracking <strong>composition of the army</strong> since 1900 shows horse cavalry vanished into tanks while support branches outnumber fighters. Motor vehicles, jets, and rapid artillery demand ceaseless fuel, spare parts, food, and shell deliveries—creating today’s huge Royal <strong>logistics corps</strong>.",
             "<span class=\"para-ref\">[2.2]</span> Modern motor and air transport reshaped deployment as heavy convoys and giant military airlift planes move troops worldwide within hours. Equally vital, Britain formed <strong>specialised bomb disposal units</strong> during the 1940–41 Blitz to defuse delayed-action unexploded German bombs beneath cities."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Tracking <strong>composition of the army</strong> since 1900 shows horse cavalry vanished into tanks while support branches outnumber fighters. Motor vehicles, jets, and rapid artillery demand ceaseless fuel, spare parts, food, and shell deliveries—creating today’s huge Royal <strong>logistics corps</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Modern motor and air transport reshaped deployment as heavy convoys and giant military airlift planes move troops worldwide within hours. Equally vital, Britain formed <strong>specialised bomb disposal units</strong> during the 1940–41 Blitz to defuse delayed-action unexploded German bombs beneath cities.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Tracking <strong>composition of the army</strong> since 1900 shows horse cavalry vanished into tanks while support branches outnumber fighters. Motor vehicles, jets, and rapid artillery demand ceaseless fuel, spare parts, food, and shell deliveries—creating today’s huge Royal <strong>logistics corps</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Modern motor and air transport reshaped deployment as heavy convoys and giant military airlift planes move troops worldwide within hours. Equally vital, Britain formed <strong>specialised bomb disposal units</strong> during the 1940–41 Blitz to defuse delayed-action unexploded German bombs beneath cities.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Tracking <strong>composition of the army</strong> since 1900 shows horse cavalry vanished into tanks while support branches outnumber fighters. Motor vehicles, jets, and rapid artillery demand ceaseless fuel, spare parts, food, and shell deliveries—creating today’s huge <strong>Royal Logistic Corps</strong> (formed in 1993 from earlier supply corps).</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Modern motor and air transport reshaped deployment as heavy convoys and giant military airlift planes move troops worldwide within hours. Equally vital, Britain formed Royal Engineers <strong>specialised bomb disposal units</strong> during the 1940–41 Blitz to defuse delayed-action unexploded German bombs beneath cities.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Tracking <strong>composition of the army</strong> since 1900 shows horse cavalry vanished into tanks while support branches outnumber fighters. Motor vehicles, jets, and rapid artillery demand ceaseless fuel, spare parts, food, and shell deliveries—creating today’s huge <strong>Royal Logistic Corps</strong> (formed in 1993 from earlier supply corps).</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Modern motor and air transport reshaped deployment as heavy convoys and giant military airlift planes move troops worldwide within hours. Equally vital, Britain formed Royal Engineers <strong>specialised bomb disposal units</strong> during the 1940–41 Blitz to defuse delayed-action unexploded German bombs beneath cities.</p>",
           "level_4": "Modern mechanised units needed constant fuel, shells, and food moved via motor and air transport by massive logistics corps, while Blitz bombs and later IEDs created specialised bomb disposal units.",
           "isReversed": true,
           "image": "/images/warfare_british_society/l13_b3_bomb_disposal_london.jpg",
@@ -16590,8 +16590,8 @@
             "<span class=\"para-ref\">[3.1]</span> From 1939 onward, radio waves and jet engines altered battle strategy. Britain’s coastal Chain Home <strong>radar</strong> tracked incoming German bombers in 1940, letting outnumbered Spitfires intercept cleanly. Soon control of skies—air superiority—could paralyse enemy tank movements on the ground below.",
             "<span class=\"para-ref\">[3.2]</span> In August 1945, <strong>nuclear weapons</strong> devastated Hiroshima and Nagasaki, ending World War Two. Once Britain (1952) and the USSR built atomic bombs, <strong>nuclear weapons</strong> deterred direct all-out war between rival superpowers out of mutual fear."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> From 1939 onward, radio waves and jet engines altered battle strategy. Britain’s coastal Chain Home <strong>radar</strong> tracked incoming German bombers in 1940, letting outnumbered Spitfires intercept cleanly. Soon control of skies—air superiority—could paralyse enemy tank movements on the ground below.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In August 1945, <strong>nuclear weapons</strong> devastated Hiroshima and Nagasaki, ending World War Two. Once Britain (1952) and the USSR built atomic bombs, <strong>nuclear weapons</strong> deterred direct all-out war between rival superpowers out of mutual fear.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> From 1939 onward, radio waves and jet engines altered battle strategy. Britain’s coastal Chain Home <strong>radar</strong> tracked incoming German bombers in 1940, letting outnumbered Spitfires intercept cleanly. Soon control of skies—air superiority—could paralyse enemy tank movements on the ground below.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In August 1945, <strong>nuclear weapons</strong> devastated Hiroshima and Nagasaki, ending World War Two. Once Britain (1952) and the USSR built atomic bombs, <strong>nuclear weapons</strong> deterred direct all-out war between rival superpowers out of mutual fear.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> From 1939 onward, radio waves and jet aircraft—such as the Gloster Meteor and later Cold War jets—transformed speed, range, and battle strategy. Britain’s coastal Chain Home <strong>radar</strong> tracked incoming German bombers in 1940, letting outnumbered Spitfires intercept cleanly. Soon control of skies—air superiority—could paralyse enemy tank movements on the ground below.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In August 1945, <strong>nuclear weapons</strong> devastated Hiroshima and Nagasaki, ending World War Two. Once Britain (1952) and the USSR built atomic bombs, they deterred direct all-out war between rival superpowers out of mutual fear.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> From 1939 onward, radio waves and jet aircraft—such as the Gloster Meteor and later Cold War jets—transformed speed, range, and battle strategy. Britain’s coastal Chain Home <strong>radar</strong> tracked incoming German bombers in 1940, letting outnumbered Spitfires intercept cleanly. Soon control of skies—air superiority—could paralyse enemy tank movements on the ground below.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In August 1945, <strong>nuclear weapons</strong> devastated Hiroshima and Nagasaki, ending World War Two. Once Britain (1952) and the USSR built atomic bombs, they deterred direct all-out war between rival superpowers out of mutual fear.</p>",
           "level_4": "Robert Watson-Watt’s Chain Home radar warned RAF fighters of incoming German bombers in 1940, while 1945 nuclear weapons created Cold War deterrence where superpowers feared mutual nuclear ruin.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l13_cameo_chain_home_radar.jpg",
@@ -16629,8 +16629,8 @@
             "<span class=\"para-ref\">[5.1]</span> Despite satellites and stealth jets, dealing with guerrilla warfare in the twenty-first century during post-invasion insurgencies blunted high-tech edge in urban streets. Open mass formations would be wiped out swiftly by aircraft, drones, and GPS shells. Fighters hid inside civilian towns where heavy bombing risked killing innocents and breeding fresh anger.",
             "<span class=\"para-ref\">[5.2]</span> Using buried roadside IEDs triggered by mobile phones, insurgents hit patrols across Iraqi and Afghan lanes. That threat forced armies onto foot patrols, local trust-building, and specialised bomb disposal units (EOD), armoured patrols, and intelligence specialists."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Despite satellites and stealth jets, dealing with guerrilla warfare in the twenty-first century during post-invasion insurgencies blunted high-tech edge in urban streets. Open mass formations would be wiped out swiftly by aircraft, drones, and GPS shells. Fighters hid inside civilian towns where heavy bombing risked killing innocents and breeding fresh anger.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Using buried roadside IEDs triggered by mobile phones, insurgents hit patrols across Iraqi and Afghan lanes. That threat forced armies onto foot patrols, local trust-building, and specialised bomb disposal units (EOD), armoured patrols, and intelligence specialists.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Despite satellites and stealth jets, dealing with guerrilla warfare in the twenty-first century during post-invasion insurgencies blunted high-tech edge in urban streets. Open mass formations would be wiped out swiftly by aircraft, drones, and GPS shells. Fighters hid inside civilian towns where heavy bombing risked killing innocents and breeding fresh anger.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Using buried roadside IEDs triggered by mobile phones, insurgents hit patrols across Iraqi and Afghan lanes. That threat forced armies onto foot patrols, local trust-building, and specialised bomb disposal units (EOD), armoured patrols, and intelligence specialists.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Despite satellites and stealth jets, dealing with guerrilla warfare in the twenty-first century during post-invasion insurgencies blunted high-tech edge in urban streets. Open mass formations would be wiped out swiftly by aircraft, drones, and GPS shells. Fighters hid inside civilian towns where heavy bombing risked killing innocents and breeding fresh anger.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Using buried roadside IEDs triggered by mobile phones, insurgents hit patrols across Iraqi and Afghan lanes. That threat forced armies onto armoured vehicles, foot patrols building local trust, intelligence specialists, and bomb-disposal (EOD) teams.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Despite satellites and stealth jets, dealing with guerrilla warfare in the twenty-first century during post-invasion insurgencies blunted high-tech edge in urban streets. Open mass formations would be wiped out swiftly by aircraft, drones, and GPS shells. Fighters hid inside civilian towns where heavy bombing risked killing innocents and breeding fresh anger.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Using buried roadside IEDs triggered by mobile phones, insurgents hit patrols across Iraqi and Afghan lanes. That threat forced armies onto armoured vehicles, foot patrols building local trust, intelligence specialists, and bomb-disposal (EOD) teams.</p>",
           "level_4": "Dealing with guerrilla warfare in the twenty-first century proved hard because insurgents blended into crowded civilians without uniforms, planted cheap homemade IEDs, and used internet propaganda.",
           "isReversed": false,
           "concept_widget": {
@@ -16661,7 +16661,7 @@
             "outcome": "Superior satellites and stealth jets cannot win post-invasion peace without EOD, intelligence, and civilian trust.",
             "title": "High-Tech Airpower vs 21st-Century Guerrilla Warfare",
             "placement": "stage",
-            "prose_hash": "892ca1e953da"
+            "prose_hash": "8ec4907e7852"
           }
         }
       ],
@@ -16696,7 +16696,7 @@
           "trigger": "Millions of Tons of Shells & Unexploded Bombs, demanding specialist support branches.",
           "desc": "composition of the army • logistics corps • specialised bomb disposal units • motor & air transport",
           "connective": "Put more uniformed personnel behind steering wheels, supply depots, and bomb probes than rifles.",
-          "prose_hash": "b0ca4fa973"
+          "prose_hash": "a068394f9a"
         },
         {
           "stage": 3,
@@ -16712,7 +16712,7 @@
           "trigger": "1935 Chain Home Radar & 1945 Atomic Bombs, ending old mass-battle assumptions.",
           "desc": "radar • aircraft • nuclear weapons • deterrence",
           "connective": "Replaced human skyline spotters with radio waves and hung city-wiping warheads over politics.",
-          "prose_hash": "3a46095c1e"
+          "prose_hash": "58d977d424"
         },
         {
           "stage": 4,
@@ -16744,7 +16744,7 @@
           "trigger": "Post-Invasion Insurgencies & IEDs, blunting high-tech edge in urban streets.",
           "desc": "guerrilla warfare • twenty-first century • IEDs • bomb disposal",
           "connective": "Forced armies back onto foot patrols, local trust-building, and bomb-disposal robotics.",
-          "prose_hash": "892ca1e953"
+          "prose_hash": "8ec4907e78"
         }
       ],
       "causal_domino_spine": {
@@ -16775,7 +16775,7 @@
             "desc": "composition of the army • logistics corps • specialised bomb disposal units • motor & air transport",
             "connective": "Put more uniformed personnel behind steering wheels, supply depots, and bomb probes than rifles.",
             "question": "Why did army composition shift to logistics corps and bomb disposal?",
-            "prose_hash": "b0ca4fa973"
+            "prose_hash": "a068394f9a"
           },
           {
             "step": 3,
@@ -16788,7 +16788,7 @@
             "desc": "radar • aircraft • nuclear weapons • deterrence",
             "connective": "Replaced human skyline spotters with radio waves and hung city-wiping warheads over politics.",
             "question": "How did radar and nuclear weapons reshape military strategy after 1939?",
-            "prose_hash": "3a46095c1e"
+            "prose_hash": "58d977d424"
           },
           {
             "step": 4,
@@ -16814,7 +16814,7 @@
             "desc": "guerrilla warfare • twenty-first century • IEDs • bomb disposal",
             "connective": "Forced armies back onto foot patrols, local trust-building, and bomb-disposal robotics.",
             "question": "Why did high-tech superpowers struggle with 21st-century guerrilla war?",
-            "prose_hash": "892ca1e953"
+            "prose_hash": "8ec4907e78"
           }
         ]
       },
@@ -20429,8 +20429,8 @@
             "<span class=\"para-ref\">[3.1]</span> Coalition victory owed just as much to <strong>surveillance techniques</strong>. During raging sandstorms, radar and orbital sensors tracked Iraqi tank convoys straight through dust to direct GPS bombs. Above highways, unmanned Predator drones loitered silently aloft sending real-time target video and firing precision missiles without risking pilots.",
             "<span class=\"para-ref\">[3.2]</span> Inside command tents, digital \"Blue Force\" screens displayed friendly positions continuously on screens, sharply reducing accidental friendly-fire clashes. Meanwhile, airborne jammers drowned enemy radio channels while psychological messages urged desertion."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Coalition victory owed just as much to <strong>surveillance techniques</strong>. During raging sandstorms, radar and orbital sensors tracked Iraqi tank convoys straight through dust to direct GPS bombs. Above highways, unmanned Predator drones loitered silently aloft sending real-time target video and firing precision missiles without risking pilots.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Inside command tents, digital \"Blue Force\" screens displayed friendly positions continuously on screens, sharply reducing accidental friendly-fire clashes. Meanwhile, airborne jammers drowned enemy radio channels while psychological messages urged desertion.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Coalition victory owed just as much to <strong>surveillance techniques</strong>. During raging sandstorms, radar and orbital sensors tracked Iraqi tank convoys straight through dust to direct GPS bombs. Above highways, unmanned Predator drones loitered silently aloft sending real-time target video and firing precision missiles without risking pilots.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Inside command tents, digital \"Blue Force\" screens displayed friendly positions continuously on screens, sharply reducing accidental friendly-fire clashes. Meanwhile, airborne jammers drowned enemy radio channels while psychological messages urged desertion.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Coalition victory owed just as much to <strong>surveillance techniques</strong>. During raging sandstorms, radar and orbital sensors tracked Iraqi tank convoys straight through dust to direct GPS bombs. Above highways, unmanned Predator drones loitered silently aloft sending real-time target video and firing precision missiles without risking pilots.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Inside command tents, digital \"Blue Force\" tracking and satellite links displayed friendly positions continuously on live maps, sharply reducing accidental friendly-fire clashes. Meanwhile, airborne jammers drowned enemy radio channels while psychological messages urged desertion.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Coalition victory owed just as much to <strong>surveillance techniques</strong>. During raging sandstorms, radar and orbital sensors tracked Iraqi tank convoys straight through dust to direct GPS bombs. Above highways, unmanned Predator drones loitered silently aloft sending real-time target video and firing precision missiles without risking pilots.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Inside command tents, digital \"Blue Force\" tracking and satellite links displayed friendly positions continuously on live maps, sharply reducing accidental friendly-fire clashes. Meanwhile, airborne jammers drowned enemy radio channels while psychological messages urged desertion.</p>",
           "level_4": "Spy satellites, radar-mapping J-STARS aircraft, and unmanned Predator drones watched Iraqi tank movements around the clock even through blinding desert sandstorms, directing smart strikes in minutes.",
           "isReversed": false,
           "concept_widget": {
@@ -20461,7 +20461,7 @@
             ],
             "title": "Three Layers of Coalition Surveillance & Command (2003)",
             "placement": "stage",
-            "prose_hash": "14dbe199f1b7"
+            "prose_hash": "37dc5b4f98b6"
           }
         },
         {
@@ -20527,7 +20527,7 @@
             "eyebrow": "Two-Act Iraq Verdict",
             "title": "21-Day Conventional Win vs Six-Year Insurgency & Political Fallout",
             "placement": "post_stage_5",
-            "prose_hash": "01a72a380a1b"
+            "prose_hash": "7e43df5d4321"
           }
         }
       ],
@@ -20578,7 +20578,7 @@
           "trigger": "Orbital Spying & Unmanned Drones, guiding troops instantly through sandstorms.",
           "desc": "surveillance techniques • satellites • unmanned drones • digital battlefield",
           "connective": "Eliminated blind ambush zones so commanders tracked Iraqi tank columns continuously from the sky.",
-          "prose_hash": "14dbe199f1"
+          "prose_hash": "37dc5b4f98"
         },
         {
           "stage": 4,
@@ -20654,7 +20654,7 @@
             "desc": "surveillance techniques • satellites • unmanned drones • digital battlefield",
             "connective": "Eliminated blind ambush zones so commanders tracked Iraqi tank columns continuously from the sky.",
             "question": "How did modern surveillance techniques secure Coalition dominance in 2003?",
-            "prose_hash": "14dbe199f1"
+            "prose_hash": "37dc5b4f98"
           },
           {
             "step": 4,
@@ -21870,8 +21870,8 @@
             "<span class=\"para-ref\">[1.1]</span> On 3 September 1939, air-raid theorists warned bombers would always get through and destroy cities swiftly. Nowhere concentrated power like London. As the seat of <strong>national government</strong>, Westminster held Parliament, Whitehall war ministries, Buckingham Palace, and the Bank of England.",
             "<span class=\"para-ref\">[1.2]</span> Beyond politics, London held roughly 8.6 million residents—over one in five Britons. Its unmatched <strong>significance as a target</strong> meant knocking out railways, power plants, and communications could shatter British morale overnight."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On 3 September 1939, air-raid theorists warned bombers would always get through and destroy cities swiftly. Nowhere concentrated power like London. As the seat of <strong>national government</strong>, Westminster held Parliament, Whitehall war ministries, Buckingham Palace, and the Bank of England.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Beyond politics, London held roughly 8.6 million residents—over one in five Britons. Its unmatched <strong>significance as a target</strong> meant knocking out railways, power plants, and communications could shatter British morale overnight.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On 3 September 1939, air-raid theorists warned bombers would always get through and destroy cities swiftly. Nowhere concentrated power like London. As the seat of <strong>national government</strong>, Westminster held Parliament, Whitehall war ministries, Buckingham Palace, and the Bank of England.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Beyond politics, London held roughly 8.6 million residents—over one in five Britons. Its unmatched <strong>significance as a target</strong> meant knocking out railways, power plants, and communications could shatter British morale overnight.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On 3 September 1939, air-raid theorists warned bombers would always get through and destroy cities swiftly. Nowhere concentrated power like London. As the seat of <strong>national government</strong>, Westminster held Parliament, Whitehall war ministries, Buckingham Palace, and the Bank of England.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Beyond politics, London held roughly 8.6 million residents—over one in five Britons. Its unmatched <strong>significance as a target</strong> meant knocking out the Admiralty, BBC Broadcasting House, rail termini, and power stations could shatter British morale overnight.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On 3 September 1939, air-raid theorists warned bombers would always get through and destroy cities swiftly. Nowhere concentrated power like London. As the seat of <strong>national government</strong>, Westminster held Parliament, Whitehall war ministries, Buckingham Palace, and the Bank of England.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Beyond politics, London held roughly 8.6 million residents—over one in five Britons. Its unmatched <strong>significance as a target</strong> meant knocking out the Admiralty, BBC Broadcasting House, rail termini, and power stations could shatter British morale overnight.</p>",
           "level_4": "Housing Britain’s Parliament, Whitehall ministries, the Bank of England, and the Royal Family, plus 8.6 million residents, London’s significance as a target lay in breaking British command and civilian morale.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l17_b1_thames_docks_aerial.jpg",
@@ -21889,8 +21889,8 @@
             "<span class=\"para-ref\">[2.1]</span> East of Tower Bridge stretched East End docks (Stepney, Poplar, West Ham, docks), mills, and war factories. Handling 40%+ (nearly half of UK seaborne imports), London’s <strong>importance as a port</strong> and industrial centre fed the nation’s economy.",
             "<span class=\"para-ref\">[2.2]</span> Geography gave heightened <strong>accessibility for German bombers</strong> after Germany conquered France and Belgium in June 1940, putting airfields 30 minutes across the Channel. At night, bright moonlight reflected cleanly off the unmistakable loops of the River Thames straight onto docks."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> East of Tower Bridge stretched East End docks (Stepney, Poplar, and West Ham), mills, and war factories. Handling 40%+ (nearly half of UK seaborne imports), London’s <strong>importance as a port</strong> and industrial centre fed the nation’s economy.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Geography gave heightened <strong>accessibility for German bombers</strong> after Germany conquered France and Belgium in June 1940, putting airfields 30 minutes across the Channel. At night, bright moonlight reflected cleanly off the unmistakable loops of the River Thames straight onto docks.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> East of Tower Bridge stretched East End docks (Stepney, Poplar, and West Ham), mills, and war factories. Handling 40%+ (nearly half of UK seaborne imports), London’s <strong>importance as a port</strong> and industrial centre fed the nation’s economy.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Geography gave heightened <strong>accessibility for German bombers</strong> after Germany conquered France and Belgium in June 1940, putting airfields 30 minutes across the Channel. At night, bright moonlight reflected cleanly off the unmistakable loops of the River Thames straight onto docks.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> East of Tower Bridge stretched East End docks (Stepney, Poplar, and West Ham), mills, and war factories. Handling over forty per cent—nearly half—of Britain’s seaborne imports through the Royal and West India Docks, London’s <strong>importance as a port</strong> and industrial centre fed the nation’s economy.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Geography gave heightened <strong>accessibility for German bombers</strong> after Germany conquered France and Belgium in June 1940, putting airfields 30 minutes across the Channel. At night, bright moonlight reflected cleanly off the unmistakable loops of the River Thames straight onto docks.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> East of Tower Bridge stretched East End docks (Stepney, Poplar, and West Ham), mills, and war factories. Handling over forty per cent—nearly half—of Britain’s seaborne imports through the Royal and West India Docks, London’s <strong>importance as a port</strong> and industrial centre fed the nation’s economy.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Geography gave heightened <strong>accessibility for German bombers</strong> after Germany conquered France and Belgium in June 1940, putting airfields 30 minutes across the Channel. At night, bright moonlight reflected cleanly off the unmistakable loops of the River Thames straight onto docks.</p>",
           "level_4": "East London formed Britain’s busiest port and industrial centre—importing food, oil, and munitions—while France’s fall in June 1940 left high accessibility for German bombers flying across the Channel along the shining Thames.",
           "isReversed": true,
           "image": "/images/warfare_british_society/atlas/wb_atlas_era_5_london_ww2_1939_45.svg",
@@ -21996,7 +21996,7 @@
           "trigger": "Outbreak of WWII (3 Sept 1939), placing Britain’s capital on the aerial frontline.",
           "desc": "national government • significance as a target • morale • Parliament",
           "connective": "Put Whitehall ministries, Buckingham Palace, and London’s huge population squarely in German bomb sights.",
-          "prose_hash": "3b621a6f5a"
+          "prose_hash": "7125e0ddab"
         },
         {
           "stage": 2,
@@ -22012,7 +22012,7 @@
           "trigger": "Fall of France (June 1940), bringing German bombers within 30 minutes’ flight.",
           "desc": "port & industrial centre • accessibility for German bombers • Thames Estuary",
           "connective": "Turned East End wharves and factories into bright moonlit navigation targets from occupied Calais.",
-          "prose_hash": "bf1af0ea4d"
+          "prose_hash": "227986316f"
         },
         {
           "stage": 3,
@@ -22078,7 +22078,7 @@
             "desc": "national government • significance as a target • morale • Parliament",
             "connective": "Put Whitehall ministries, Buckingham Palace, and London’s huge population squarely in German bomb sights.",
             "question": "Why did London’s role in government make it a prime target?",
-            "prose_hash": "3b621a6f5a"
+            "prose_hash": "7125e0ddab"
           },
           {
             "step": 2,
@@ -22091,7 +22091,7 @@
             "desc": "port & industrial centre • accessibility for German bombers • Thames Estuary",
             "connective": "Turned East End wharves and factories into bright moonlit navigation targets from occupied Calais.",
             "question": "Why did East End industry heighten London’s exposure after June 1940?",
-            "prose_hash": "bf1af0ea4d"
+            "prose_hash": "227986316f"
           },
           {
             "step": 3,
@@ -23442,8 +23442,8 @@
             "<span class=\"para-ref\">[5.1]</span> Measuring total scale of attack & extent of devastation across 1940–45 reveals over 30,000 London deaths (~50,000+ injured) and over one million homes damaged (~116,000 demolished beyond repair). Press censorship stopped German intelligence correcting rocket aim AND prevented panic—claiming \"gas mains burst.\"",
             "<span class=\"para-ref\">[5.2]</span> By May 1945, over a million ruined houses permanently transformed East London’s housing maps and docks for decades. City offices round St Paul’s burned flat, and Stepney and West Ham lost two-fifths of their homes."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across five years of raids from 1940 to 1945, the scale of attack and extent of devastation left over 30,000 Londoners dead and more than 50,000 injured. Bombs damaged over one million homes, demolishing around 116,000 beyond repair. Press censorship stopped German intelligence from correcting rocket aim and prevented panic by claiming that \"gas mains burst.\"</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By May 1945, over a million ruined houses permanently transformed East London’s housing maps and docks for decades. City offices round St Paul’s burned flat, and Stepney and West Ham lost two-fifths of their homes.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across five years of raids from 1940 to 1945, the scale of attack and extent of devastation left over 30,000 Londoners dead and more than 50,000 injured. Bombs damaged over one million homes, demolishing around 116,000 beyond repair. Press censorship stopped German intelligence from correcting rocket aim and prevented panic by claiming that \"gas mains burst.\"</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By May 1945, over a million ruined houses permanently transformed East London’s housing maps and docks for decades. City offices round St Paul’s burned flat, and Stepney and West Ham lost two-fifths of their homes.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across five years of raids from 1940 to 1945, the scale of attack and extent of devastation left over 30,000 Londoners dead and more than 50,000 injured. Bombs damaged over one million homes, demolishing around 116,000 beyond repair. Press censorship stopped German intelligence from correcting rocket aim and prevented panic by claiming early **V2 rocket** strikes in September 1944 were \"gas-main explosions.\"</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By May 1945, over a million ruined houses permanently transformed East London’s housing maps and docks for decades. City offices round St Paul’s burned flat, and Stepney and West Ham lost two-fifths of their homes.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across five years of raids from 1940 to 1945, the scale of attack and extent of devastation left over 30,000 Londoners dead and more than 50,000 injured. Bombs damaged over one million homes, demolishing around 116,000 beyond repair. Press censorship stopped German intelligence from correcting rocket aim and prevented panic by claiming early **V2 rocket** strikes in September 1944 were \"gas-main explosions.\"</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By May 1945, over a million ruined houses permanently transformed East London’s housing maps and docks for decades. City offices round St Paul’s burned flat, and Stepney and West Ham lost two-fifths of their homes.</p>",
           "level_4": "Between Sept 1940 and March 1945, attacks killed ~30,000 Londoners, badly wounded 50,000+, destroyed or damaged over a million Greater London buildings—especially in Stepney, Poplar, Bermondsey, and the City.",
           "isReversed": false,
           "concept_widget": {
@@ -23482,7 +23482,7 @@
                 "value_label": "30,000+ dead"
               }
             ],
-            "prose_hash": "54f31622b21e"
+            "prose_hash": "5990a74978ac"
           }
         }
       ],
@@ -23565,7 +23565,7 @@
           "trigger": "Over 30,000 London Deaths, reshaping East End and City streets for decades.",
           "desc": "scale of attack • extent of devastation • 30,000 dead • homelessness",
           "connective": "Left a million houses ruined and transformed East London’s docks and housing maps permanently.",
-          "prose_hash": "54f31622b2"
+          "prose_hash": "5dc1710569"
         }
       ],
       "causal_domino_spine": {
@@ -23635,7 +23635,7 @@
             "desc": "scale of attack • extent of devastation • 30,000 dead • homelessness",
             "connective": "Left a million houses ruined and transformed East London’s docks and housing maps permanently.",
             "question": "What was the total scale of physical devastation inflicted on London by 1945?",
-            "prose_hash": "54f31622b2"
+            "prose_hash": "5dc1710569"
           }
         ]
       },
@@ -24869,8 +24869,8 @@
             "<span class=\"para-ref\">[2.1]</span> Before officials acted, Stepney locals organised the Fruit and Wool Exchange cellar—called <strong>‘Mickey’s shelter’</strong>. Up to 5,000 East Enders squeezed inside because they felt far safer under heavy concrete warehouse arches than crumbling brick street sheds.",
             "<span class=\"para-ref\">[2.2]</span> A bombed-out local optician and his wife, Mickey and Doris Davies, raised donations to fund a medical clinic, canteen, and bunks. Their clean citizen leadership convinced Lord Horder’s committee and ministers to appoint marshals, toilets, bunks, and ticketing widely."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Before officials acted, Stepney locals organised the Fruit and Wool Exchange cellar—called <strong>‘Mickey’s shelter’</strong>. Up to 5,000 East Enders squeezed inside because they felt far safer under heavy concrete warehouse arches than crumbling brick street sheds.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> A bombed-out local optician and his wife, Mickey and Doris Davies, raised donations to fund a medical clinic, canteen, and bunks. Their clean citizen leadership convinced Lord Horder’s committee and ministers to appoint marshals, toilets, bunks, and ticketing widely.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Before officials acted, Stepney locals organised the Fruit and Wool Exchange cellar—called <strong>‘Mickey’s shelter’</strong>. Up to 5,000 East Enders squeezed inside because they felt far safer under heavy concrete warehouse arches than crumbling brick street sheds.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> A bombed-out local optician and his wife, Mickey and Doris Davies, raised donations to fund a medical clinic, canteen, and bunks. Their clean citizen leadership convinced Lord Horder’s committee and ministers to appoint marshals, toilets, bunks, and ticketing widely.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Before officials acted, In 1940, Stepney and Spitalfields locals organised the Fruit and Wool Exchange cellar—called <strong>‘Mickey’s shelter’</strong>. Up to 5,000 East Enders squeezed inside because they felt far safer under heavy concrete warehouse arches than crumbling brick street sheds.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> A bombed-out local optician and his wife, Mickey and Doris Davies, raised donations to fund a medical clinic, canteen, and bunks. Their clean citizen leadership convinced Lord Horder’s committee and ministers to appoint marshals, toilets, bunks, and ticketing widely.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Before officials acted, In 1940, Stepney and Spitalfields locals organised the Fruit and Wool Exchange cellar—called <strong>‘Mickey’s shelter’</strong>. Up to 5,000 East Enders squeezed inside because they felt far safer under heavy concrete warehouse arches than crumbling brick street sheds.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> A bombed-out local optician and his wife, Mickey and Doris Davies, raised donations to fund a medical clinic, canteen, and bunks. Their clean citizen leadership convinced Lord Horder’s committee and ministers to appoint marshals, toilets, bunks, and ticketing widely.</p>",
           "level_4": "When up to 5,000 Stepney people jammed into the foul Fruit and Wool Exchange cellar, local optician Mickey Davies and wife Doris collected donations to build bunks, a medical clinic, canteens, and marshals—inspiring Lord Horder’s national shelter reforms.",
           "isReversed": true,
           "image": "/images/warfare_british_society/l19_b1_stepney_basement_shelter.jpg",
@@ -25018,7 +25018,7 @@
           "trigger": "5,000 Crowded Inside Fruit & Wool Exchange Basement Without Toilets.",
           "desc": "‘Mickey’s shelter’ • Stepney • Mickey Davies • Fruit and Wool Exchange",
           "connective": "Turned a chaotic warehouse cellar into a clean citizen-run clinic that inspired national rules.",
-          "prose_hash": "b29caba254"
+          "prose_hash": "c053db302a"
         },
         {
           "stage": 3,
@@ -25097,7 +25097,7 @@
             "desc": "‘Mickey’s shelter’ • Stepney • Mickey Davies • Fruit and Wool Exchange",
             "connective": "Turned a chaotic warehouse cellar into a clean citizen-run clinic that inspired national rules.",
             "question": "How did Mickey and Doris Davies transform ‘Mickey’s shelter’?",
-            "prose_hash": "b29caba254"
+            "prose_hash": "c053db302a"
           },
           {
             "step": 3,
@@ -26408,8 +26408,8 @@
             "<span class=\"para-ref\">[4.1]</span> Between 1940 and 1944, Londoners crowded buzzing <strong>dancehalls</strong> for emotional escape at Hammersmith Palais and Café de Paris. Yet peril struck on 8 March 1941 when a bomb shattered Café de Paris, killing bandleader Ken Johnson and 34 guests.",
             "<span class=\"para-ref\">[4.2]</span> Pubs changed too: more young women earned independent war wages and visited pubs comfortably alongside regulars, bringing own jars during severe shortages of drinking glasses, beer, and spirits. In July 1944 while Wapping soldier Patsy Duggan was home on leave playing pub piano for mates, a V1 Doodlebug hit the street and wrecked his house."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between 1940 and 1944, Londoners crowded buzzing <strong>dancehalls</strong> for emotional escape at Hammersmith Palais and Café de Paris. Yet peril struck on 8 March 1941 when a bomb shattered Café de Paris, killing bandleader Ken Johnson and 34 guests.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Pubs changed too: more young women earned independent war wages and visited pubs comfortably alongside regulars, bringing own jars during severe shortages of drinking glasses, beer, and spirits. In July 1944 while Wapping soldier Patsy Duggan was home on leave playing pub piano for mates, a V1 Doodlebug hit the street and wrecked his house.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between 1940 and 1944, Londoners crowded buzzing <strong>dancehalls</strong> for emotional escape at Hammersmith Palais and Café de Paris. Yet peril struck on 8 March 1941 when a bomb shattered Café de Paris, killing bandleader Ken Johnson and 34 guests.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Pubs changed too: more young women earned independent war wages and visited pubs comfortably alongside regulars, bringing own jars during severe shortages of drinking glasses, beer, and spirits. In July 1944 while Wapping soldier Patsy Duggan was home on leave playing pub piano for mates, a V1 Doodlebug hit the street and wrecked his house.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between 1940 and 1944, Londoners crowded buzzing <strong>dancehalls</strong> for emotional escape at Hammersmith Palais and Café de Paris. Yet peril struck on 8 March 1941 when a bomb shattered Café de Paris, killing bandleader Ken Johnson and 34 guests.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Pubs changed too: more young women earned independent war wages and visited pubs comfortably alongside regulars, bringing their own jars during severe shortages of drinking glasses, beer, and spirits. In July 1944 while Wapping soldier Patsy Duggan was home on leave playing pub piano for mates, a V1 Doodlebug hit the street and wrecked his house.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between 1940 and 1944, Londoners crowded buzzing <strong>dancehalls</strong> for emotional escape at Hammersmith Palais and Café de Paris. Yet peril struck on 8 March 1941 when a bomb shattered Café de Paris, killing bandleader Ken Johnson and 34 guests.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Pubs changed too: more young women earned independent war wages and visited pubs comfortably alongside regulars, bringing their own jars during severe shortages of drinking glasses, beer, and spirits. In July 1944 while Wapping soldier Patsy Duggan was home on leave playing pub piano for mates, a V1 Doodlebug hit the street and wrecked his house.</p>",
           "level_4": "Well-paid war workers and visiting Allied soldiers packed glittering West End dancehalls like Hammersmith Palais and Café de Paris alongside lively local pubs—even after a March 1941 bomb killed 34 dancers at Café de Paris.",
           "isReversed": true,
           "concept_widget": {
@@ -26440,7 +26440,7 @@
             "eyebrow": "Wartime Leisure (1939–45)",
             "title": "How Leisure Kept Londoners Resilient Under Bombs",
             "placement": "stage",
-            "prose_hash": "991087cbbb52"
+            "prose_hash": "8f6177067fa9"
           }
         },
         {
@@ -26553,7 +26553,7 @@
           "trigger": "Youth Wages & Urgent Romance, packing dancehalls despite direct bomb danger.",
           "desc": "dancehalls • pubs • Café de Paris • young women",
           "connective": "Turned wartime dancefloors and sing-song pubs into glittering escapes that ended tragically on 8 March 1941.",
-          "prose_hash": "991087cbbb"
+          "prose_hash": "8f6177067f"
         },
         {
           "stage": 5,
@@ -26626,7 +26626,7 @@
             "desc": "dancehalls • pubs • Café de Paris • young women",
             "connective": "Turned wartime dancefloors and sing-song pubs into glittering escapes that ended tragically on 8 March 1941.",
             "question": "Why were London’s dancehalls and pubs popular—and risky—in 1940–44?",
-            "prose_hash": "991087cbbb"
+            "prose_hash": "8f6177067f"
           },
           {
             "step": 5,
@@ -29364,8 +29364,8 @@
             "<span class=\"para-ref\">[1.1]</span> After the September 1940 Battle of Britain stalemate, Hitler replaced daylight RAF dogfights with city terror to force a British surrender. Hitler targeted London to wreck key docks and shatter civilian morale before invasion, turning the nature & purpose of the Blitz directly onto Operation Sealion—Germany’s cancelled sea landing.",
             "<span class=\"para-ref\">[1.2]</span> Switching off Kent gave battered RAF Kent airfields and Fighter Command vital recovery weeks to defeat invasion cleanly. Later in 1944–45, Hitler’s V1 and V2 strikes served merely as retaliation for Allied bombing and desperate attempts to disrupt D-Day morale late in war."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After the September 1940 Battle of Britain stalemate, Hitler replaced daylight RAF dogfights with city terror to force a British surrender. Hitler targeted London to wreck key docks and shatter civilian morale before invasion, turning the nature and purpose of the Blitz directly onto Operation Sealion—Germany’s cancelled sea landing.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Switching off Kent gave battered RAF Kent airfields and Fighter Command vital recovery weeks to defeat invasion cleanly. Later in 1944–45, Hitler’s V1 and V2 strikes served merely as retaliation for Allied bombing and desperate attempts to disrupt D-Day morale late in war.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After the September 1940 Battle of Britain stalemate, Hitler replaced daylight RAF dogfights with city terror to force a British surrender. Hitler targeted London to wreck key docks and shatter civilian morale before invasion, turning the nature and purpose of the Blitz directly onto Operation Sealion—Germany’s cancelled sea landing.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Switching off Kent gave battered RAF Kent airfields and Fighter Command vital recovery weeks to defeat invasion cleanly. Later in 1944–45, Hitler’s V1 and V2 strikes served merely as retaliation for Allied bombing and desperate attempts to disrupt D-Day morale late in war.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After the September 1940 Battle of Britain stalemate, Hitler replaced daylight RAF dogfights with city terror to force a British surrender. Hitler targeted London to wreck key docks and shatter civilian morale before invasion, turning the nature and purpose of the Blitz directly onto Operation Sealion—Germany’s cancelled sea landing.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Switching off Kent gave battered RAF airfields and Fighter Command vital recovery weeks to defeat invasion cleanly. Later in 1944–45, Hitler’s V1 and V2 strikes served merely as retaliation for Allied bombing and desperate attempts to punish Britain and drain morale after D-Day (June and September 1944).</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After the September 1940 Battle of Britain stalemate, Hitler replaced daylight RAF dogfights with city terror to force a British surrender. Hitler targeted London to wreck key docks and shatter civilian morale before invasion, turning the nature and purpose of the Blitz directly onto Operation Sealion—Germany’s cancelled sea landing.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Switching off Kent gave battered RAF airfields and Fighter Command vital recovery weeks to defeat invasion cleanly. Later in 1944–45, Hitler’s V1 and V2 strikes served merely as retaliation for Allied bombing and desperate attempts to punish Britain and drain morale after D-Day (June and September 1944).</p>",
           "level_4": "Unable to smash RAF Fighter Command ahead of Operation Sealion invasion, Germany launched the 1940–41 Blitz to wreck East End ports and terrify Londoners into begging for peace—and returned with V1/V2 vengeance bombs in 1944 to punish Britain.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l22_b3_lcc_bomb_damage_map.jpg",
@@ -29383,8 +29383,8 @@
             "<span class=\"para-ref\">[2.1]</span> Ministry of Information (MOI) uplift campaigns framed ordinary grit as patriotic duty through catchy slogans like \"Keep Calm and Carry On\" and brave milkman photos. Photographer Fred Morley posed an assistant dressed in a milkman’s white coat stepping cheerfully over rubble.",
             "<span class=\"para-ref\">[2.2]</span> Roaring cinema <strong>newsreels</strong> celebrated firemen and St Paul’s surviving Blitz smoke. A 7 October 1940 Mass Observation report confirmed that once real Blitz raids hit, weary Londoners increasingly welcomed cheering upbeat propaganda reels for courage."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Ministry of Information (MOI) uplift campaigns framed ordinary grit as patriotic duty through active slogans like \"London Can Take It\" and \"Your Courage, Your Cheerfulness, Your Resolution\". Photographer Fred Morley posed an assistant dressed in a milkman’s white coat stepping cheerfully over rubble.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Roaring cinema <strong>newsreels</strong> celebrated firemen and St Paul’s surviving Blitz smoke. A 7 October 1940 Mass Observation report confirmed that once real Blitz raids hit, weary Londoners increasingly welcomed cheering upbeat propaganda reels for courage.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Ministry of Information (MOI) uplift campaigns framed ordinary grit as patriotic duty through active slogans like \"London Can Take It\" and \"Your Courage, Your Cheerfulness, Your Resolution\". Photographer Fred Morley posed an assistant dressed in a milkman’s white coat stepping cheerfully over rubble.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Roaring cinema <strong>newsreels</strong> celebrated firemen and St Paul’s surviving Blitz smoke. A 7 October 1940 Mass Observation report confirmed that once real Blitz raids hit, weary Londoners increasingly welcomed cheering upbeat propaganda reels for courage.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Ministry of Information (MOI) uplift campaigns framed ordinary grit as patriotic duty through Humphrey Jennings’s film <em>London Can Take It!</em> (October 1940) and posters like \"Your Courage, Your Cheerfulness, Your Resolution\"—though that early poster drew resentment for its bossy tone. Photographer Fred Morley posed an assistant dressed in a milkman’s white coat stepping cheerfully over rubble.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Roaring cinema <strong>newsreels</strong> celebrated firemen and St Paul’s surviving Blitz smoke. A 7 October 1940 Mass Observation report confirmed that once real Blitz raids hit, weary Londoners increasingly welcomed cheering upbeat propaganda reels for courage.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Ministry of Information (MOI) uplift campaigns framed ordinary grit as patriotic duty through Humphrey Jennings’s film <em>London Can Take It!</em> (October 1940) and posters like \"Your Courage, Your Cheerfulness, Your Resolution\"—though that early poster drew resentment for its bossy tone. Photographer Fred Morley posed an assistant dressed in a milkman’s white coat stepping cheerfully over rubble.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Roaring cinema <strong>newsreels</strong> celebrated firemen and St Paul’s surviving Blitz smoke. A 7 October 1940 Mass Observation report confirmed that once real Blitz raids hit, weary Londoners increasingly welcomed cheering upbeat propaganda reels for courage.</p>",
           "level_4": "Britain’s Ministry of Information shaped attitudes through uplifting \"Carry On London\" posters, staged photos like the calm London milkman walking past rubble, upbeat radio talks, and self-censored cinema newsreels.",
           "isReversed": true,
           "image": "/images/warfare_british_society/l22_cameo_moi_blitz_poster.jpg",
@@ -29402,8 +29402,8 @@
             "<span class=\"para-ref\">[3.1]</span> Alongside Blitz propaganda ran quiet <strong>censorship</strong>. Through confidential \"D-Notice\" requests and voluntary self-censorship, editors withheld real tolls inside <strong>South Hallsville School (1940)</strong> and 173 crushed victims at <strong>Bethnal Green (1943)</strong>.",
             "<span class=\"para-ref\">[3.2]</span> In 1944–45, censors hid V2 target streets to prevent German intelligence calibrating rocket range onto central Whitehall using British press reports. Yet suppressing disaster counts backfired locally: citizens stopped trusting vague papers and spread angrier rumours inside shops and tubes."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside Blitz propaganda ran quiet <strong>censorship</strong>. Through confidential \"D-Notice\" requests and voluntary self-censorship, editors withheld real tolls inside <strong>South Hallsville School (1940)</strong> and 173 crushed victims at <strong>Bethnal Green (1943)</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In 1944–45, censors hid V2 target streets to prevent German intelligence calibrating rocket range onto central Whitehall using British press reports. Yet suppressing disaster counts backfired locally: citizens stopped trusting vague papers and spread angrier rumours inside shops and tubes.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside Blitz propaganda ran quiet <strong>censorship</strong>. Through confidential \"D-Notice\" requests and voluntary self-censorship, editors withheld real tolls inside <strong>South Hallsville School (1940)</strong> and 173 crushed victims at <strong>Bethnal Green (1943)</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In 1944–45, censors hid V2 target streets to prevent German intelligence calibrating rocket range onto central Whitehall using British press reports. Yet suppressing disaster counts backfired locally: citizens stopped trusting vague papers and spread angrier rumours inside shops and tubes.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside Blitz propaganda ran quiet <strong>censorship</strong>. Through confidential \"D-Notice\" requests and voluntary self-censorship, editors withheld real tolls inside <strong>South Hallsville School (1940)</strong> and 173 crushed victims at <strong>Bethnal Green (1943)</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In 1944–45, Ministry of Information censors hid V2 target streets—blaming \"gas mains\"— to prevent German intelligence calibrating rocket range onto central Whitehall using British press reports. Yet suppressing disaster counts backfired locally: citizens stopped trusting vague papers and spread angrier rumours inside shops and tubes.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside Blitz propaganda ran quiet <strong>censorship</strong>. Through confidential \"D-Notice\" requests and voluntary self-censorship, editors withheld real tolls inside <strong>South Hallsville School (1940)</strong> and 173 crushed victims at <strong>Bethnal Green (1943)</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In 1944–45, Ministry of Information censors hid V2 target streets—blaming \"gas mains\"— to prevent German intelligence calibrating rocket range onto central Whitehall using British press reports. Yet suppressing disaster counts backfired locally: citizens stopped trusting vague papers and spread angrier rumours inside shops and tubes.</p>",
           "level_4": "Instead of clumsy arrests, Britain used voluntary press self-censorship and D-Notices hiding disaster sites like South Hallsville (1940), Bethnal Green (1943), and exact 1944 V2 street coordinates so neither enemy aim nor public morale benefited.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l22_b1_bbc_newsreel_camera.jpg",
@@ -29518,7 +29518,7 @@
           "trigger": "Battle of Britain Stalemate (Sept 1940), shifting bombs onto cities to break will.",
           "desc": "nature & purpose of the Blitz • Operation Sealion • morale target • 1944 V-revenge",
           "connective": "Replaced failing daylight RAF dogfights with city terror designed to force a British surrender.",
-          "prose_hash": "8cee08b219"
+          "prose_hash": "89dbed8f3f"
         },
         {
           "stage": 2,
@@ -29534,7 +29534,7 @@
           "trigger": "MOI Uplift Campaigns, framing ordinary grit as patriotic duty.",
           "desc": "government use of propaganda • Keep Calm • newsreels • St Pauls",
           "connective": "Turned bomb survival into catchy slogans, brave milkman photos, and roaring cinema reels.",
-          "prose_hash": "f717793eb9"
+          "prose_hash": "48e3224d4b"
         },
         {
           "stage": 3,
@@ -29550,7 +29550,7 @@
           "trigger": "Voluntary Press Self-Censorship, deleting South Hallsville and V2 locations.",
           "desc": "government use of censorship • self-censorship • BBC • morale gaps",
           "connective": "Kept German spies blind and hid panicked crushes—yet sometimes backfired into angry rumours.",
-          "prose_hash": "5c1ed84f1d"
+          "prose_hash": "c8c78b8328"
         },
         {
           "stage": 4,
@@ -29600,7 +29600,7 @@
             "desc": "nature & purpose of the Blitz • Operation Sealion • morale target • 1944 V-revenge",
             "connective": "Replaced failing daylight RAF dogfights with city terror designed to force a British surrender.",
             "question": "What was the strategic purpose behind Germany’s Blitz on London (1940–45)?",
-            "prose_hash": "8cee08b219"
+            "prose_hash": "89dbed8f3f"
           },
           {
             "step": 2,
@@ -29613,7 +29613,7 @@
             "desc": "government use of propaganda • Keep Calm • newsreels • St Pauls",
             "connective": "Turned bomb survival into catchy slogans, brave milkman photos, and roaring cinema reels.",
             "question": "How did government propaganda actively shape public attitudes about the Blitz?",
-            "prose_hash": "f717793eb9"
+            "prose_hash": "48e3224d4b"
           },
           {
             "step": 3,
@@ -29626,7 +29626,7 @@
             "desc": "government use of censorship • self-censorship • BBC • morale gaps",
             "connective": "Kept German spies blind and hid panicked crushes—yet sometimes backfired into angry rumours.",
             "question": "Why did ministers use press censorship alongside Blitz propaganda?",
-            "prose_hash": "5c1ed84f1d"
+            "prose_hash": "c8c78b8328"
           },
           {
             "step": 4,

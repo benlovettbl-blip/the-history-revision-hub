@@ -571,8 +571,8 @@ const unitData = {
         {
           "title": "Armistice & Ebert-Groener Pact",
           "act": 3,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Taking office amid Berlin marches, moderate socialist Chancellor **Friedrich Ebert** acted fast to stop total collapse. On 10 November 1918, Ebert made a secret phone deal with **General Wilhelm Groener** of the Imperial Army. Groener pledged the army would crush communist revolts if Ebert kept old army ranks and discipline intact.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> At dawn on 11 November 1918, civilian envoy **Matthias Erzberger** entered a French rail car in Compiègne forest and signed the **armistice**. Fighting stopped at once, yet generals like Hindenburg dodged blame for defeat. Letting civilian democrats sign surrender gave nationalists a lasting weapon against the infant republic.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Taking office amid Berlin marches, moderate socialist Chancellor **Friedrich Ebert** acted fast to stop total collapse. On 10 November 1918, Ebert made a secret phone deal with **General Wilhelm Groener** of the Imperial Army. Groener pledged the army would crush communist revolts if Ebert kept old army ranks and discipline intact.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> At dawn on 11 November 1918, civilian envoy **Matthias Erzberger** entered a French rail car in Compiègne forest and signed the **armistice**. Fighting stopped at once, yet generals like Hindenburg dodged blame for defeat. Letting civilian democrats sign surrender gave nationalists a lasting weapon against the infant republic.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Taking office amid Berlin marches, moderate socialist Chancellor **Friedrich Ebert** acted fast to stop total collapse. On 10 November 1918, Ebert made a secret phone deal with **General Wilhelm Groener** of the Imperial Army. Groener pledged the army would crush communist revolts if Ebert kept old army ranks and discipline intact.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> At dawn on 11 November 1918, civilian envoy **Matthias Erzberger** signed the **armistice** inside a French rail car in Compiègne forest. Fighting stopped at once, yet generals like Hindenburg dodged blame for defeat. Letting civilian democrats sign surrender gave nationalists a lasting weapon against the infant republic.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Taking office amid Berlin marches, moderate socialist Chancellor **Friedrich Ebert** acted fast to stop total collapse. On 10 November 1918, Ebert made a secret phone deal with **General Wilhelm Groener** of the Imperial Army. Groener pledged the army would crush communist revolts if Ebert kept old army ranks and discipline intact.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> At dawn on 11 November 1918, civilian envoy **Matthias Erzberger** signed the **armistice** inside a French rail car in Compiègne forest. Fighting stopped at once, yet generals like Hindenburg dodged blame for defeat. Letting civilian democrats sign surrender gave nationalists a lasting weapon against the infant republic.</p>",
           "sources": [],
           "act_title": "Stage 3: Why did Ebert form a secret pact with the Imperial Army leadership?",
           "paragraphs": [
@@ -788,21 +788,21 @@ const unitData = {
           "explanation": "Meanwhile in Berlin, desperate to preempt communist revolutionaries from establishing a Soviet republic, Social Democratic leader Philipp Scheidemann proclamation announced the birth of the German Republic from a Reichstag window, handing provisional authority to SPD chancellor Friedrich Ebert to restore domestic order."
         },
         {
-          "stage": 2,
+          "stage": 3,
           "stages": [
             1,
-            2
+            3
           ],
           "tier": "schema",
           "question": "Why did military leaders escape public blame while democrats took the smear for defeat in 1918?",
           "options": [
-            "Naval mutiny forced surrender, yet civilian politicians signed the peace and armistice",
-            "Kaiser Wilhelm II returned from Dutch exile to testify against socialist leaders",
-            "Allied armies occupied Berlin before any German generals knew about the mutiny",
-            "The Reichstag voted unanimously to disband the entire officer corps in October"
+            "Generals dodged blame by letting civilian democrats sign the armistice.",
+            "Kaiser Wilhelm testified openly against moderate socialist politicians.",
+            "Allied forces marched into Berlin before generals heard of surrender.",
+            "Reichstag MPs voted unanimously to disband the German officer corps."
           ],
-          "answer": "Naval mutiny forced surrender, yet civilian politicians signed the peace and armistice",
-          "explanation": "By stepping aside as naval revolt ended the war, Imperial generals left civilian democrats to sign the surrender and absorb nationalist hatred."
+          "answer": "Generals dodged blame by letting civilian democrats sign the armistice.",
+          "explanation": "Hindenburg and Ludendorff knew the war was lost, yet let civilian democrats sign the Armistice, fuelling the false “stab-in-the-back” myth."
         },
         {
           "stage": 2,
@@ -1406,7 +1406,7 @@ const unitData = {
           "dates": "11 Nov 1918",
           "question": "Why did Ebert form a secret pact with the Imperial Army leadership?",
           "questionHeading": "Why did Ebert form a secret pact with the Imperial Army leadership?",
-          "prose_hash": "764720faca"
+          "prose_hash": "1eca275eda"
         },
         {
           "step": 4,
@@ -1514,7 +1514,7 @@ const unitData = {
             "desc": "Ebert’s provisional government signed the Armistice ending the war, and concluded a secret telephone pact with General Groener to preserve army discipline.",
             "connective": "Secured army backing to suppress left-wing uprisings, but left the traditional imperial officer corps entrenched within the new democratic republic.",
             "question": "Why did Ebert form a secret pact with the Imperial Army leadership?",
-            "prose_hash": "764720faca"
+            "prose_hash": "1eca275eda"
           },
           {
             "step": 4,
@@ -2164,10 +2164,10 @@ const unitData = {
             "explanation": "Assuming power amid violent street fighting in Berlin, Social Democratic leader Friedrich Ebert chancellor sought desperately to stabilise the collapsing state."
           },
           {
-            "stage": 3,
-            "question": "Which German politician signed the Armistice on behalf of the Republic?",
-            "answer": "Matthias Erzberger",
-            "explanation": "The following morning, the Compiègne armistice signed by civilian politician Matthias Erzberger in a railway carriage ended the First World War."
+            "stage": 4,
+            "question": "What percentage of eligible voters turned out across Germany for the January 1919 National Assembly elections?",
+            "answer": "Eighty-three percent",
+            "explanation": "An extraordinary eighty-three percent voter turnout in January 1919 gave moderate pro-republican parties a strong democratic mandate."
           },
           {
             "stage": 5,
@@ -2188,11 +2188,11 @@ const unitData = {
             "explanation": "Violent street fighting and strikes in Berlin forced parliamentarians to meet 150 miles south in the peaceful cultural town of Weimar."
           },
           {
-            "stage": 2,
+            "stage": 3,
             "tier": "schema",
             "question": "Why did military leaders escape public blame while democrats took the smear for defeat in 1918?",
-            "answer": "Naval mutiny forced surrender, yet civilian politicians signed the peace and armistice",
-            "explanation": "By stepping aside as naval revolt ended the war, Imperial generals left civilian democrats to sign the surrender and absorb nationalist hatred."
+            "answer": "Generals dodged blame by letting civilian democrats sign the armistice.",
+            "explanation": "Hindenburg and Ludendorff knew the war was lost, yet let civilian democrats sign the Armistice, fuelling the false “stab-in-the-back” myth."
           },
           {
             "stage": 3,
@@ -6698,17 +6698,17 @@ const unitData = {
         },
         {
           "stage": 1,
-          "question": "How many modern homes were constructed between 1924 and 1931 using state subsidies to alleviate the housing shortage?",
-          "q": "How many modern homes were constructed between 1924 and 1931 using state subsidies to alleviate the housing shortage?",
+          "question": "How was the 1927 Unemployment Insurance Act funded to pay jobless workers?",
+          "q": "How was the 1927 Unemployment Insurance Act funded to pay jobless workers?",
           "options": [
-            "Under 10,000 homes",
-            "Over 2 million modern homes",
-            "Roughly 50,000 homes",
-            "Over 10 million homes"
+            "3% wage deductions split between bosses and staff.",
+            "Emergency cash loans sent weekly from American banks.",
+            "Special gold taxes levied strictly upon rural landowners.",
+            "Printing fresh Rentenmark notes inside Berlin state mints."
           ],
-          "answer": "Over 2 million modern homes",
-          "a": "Over 2 million modern homes",
-          "explanation": "The Weimar state funded extensive public housing, constructing over 2 million modern homes between 1924 and 1931."
+          "answer": "3% wage deductions split between bosses and staff.",
+          "a": "3% wage deductions split between bosses and staff.",
+          "explanation": "Funded by 3% wage deductions shared by employers and workers, the 1927 Act promised weekly jobless pay for over 17 million Germans."
         },
         {
           "stage": 1,
@@ -6796,17 +6796,17 @@ const unitData = {
         },
         {
           "stage": 1,
-          "question": "By what percentage did 'real wages' for German workers rise between 1925 and 1928?",
-          "q": "By what percentage did 'real wages' for German workers rise between 1925 and 1928?",
+          "question": "Which groups still felt squeezed during Weimar’s Golden Years despite higher worker wages?",
+          "q": "Which groups still felt squeezed during Weimar’s Golden Years despite higher worker wages?",
           "options": [
-            "75%",
-            "10%",
-            "25%",
-            "50%"
+            "Debt-hit farmers, shopkeepers, and clerks",
+            "Foreign bankers, generals, and big store bosses",
+            "Factory owners, city mayors, and cabinet chiefs",
+            "Retired judges, ambassadors, and navy admirals"
           ],
-          "answer": "25%",
-          "a": "25%",
-          "explanation": "Real wages rose by over 10% and reached 25% gains by 1928 as factory output rebounded after Stresemann's currency reforms."
+          "answer": "Debt-hit farmers, shopkeepers, and clerks",
+          "a": "Debt-hit farmers, shopkeepers, and clerks",
+          "explanation": "While hourly real wages rose 25% between 1925 and 1928, debt-hit farmers and middle-class shopkeepers and clerks still felt squeezed by taxes."
         },
         {
           "stage": 1,
@@ -8399,12 +8399,6 @@ const unitData = {
             "explanation": "In 1927, the Reichstag passed landmark 1927 Unemployment Insurance legislation, guaranteeing weekly state benefits to over seventeen million workers during periods of temporary unemployment."
           },
           {
-            "stage": 1,
-            "question": "How many modern homes were constructed between 1924 and 1931 using state subsidies to alleviate the housing shortage?",
-            "answer": "Over 2 million modern homes",
-            "explanation": "The Weimar state funded extensive public housing, constructing over 2 million modern homes between 1924 and 1931."
-          },
-          {
             "stage": 2,
             "question": "What term was used by the media to describe young, independent, fashion-conscious women in the 1920s?",
             "answer": "The 'New Woman' (Neue Frau)",
@@ -8427,6 +8421,12 @@ const unitData = {
             "question": "What was the name of the new movement in art that painted the gritty reality of everyday German life?",
             "answer": "New Objectivity (Neue Sachlichkeit)",
             "explanation": "Disillusioned by the horrors of the First World War and rapid urban commercialism, German painters pioneered the celebrated Neue Sachlichkeit art (New Objectivity) movement across major German cities during the nineteen-twenties."
+          },
+          {
+            "stage": 4,
+            "question": "Name two famous German artists associated with the New Objectivity movement.",
+            "answer": "George Grosz and Otto Dix",
+            "explanation": "Influential master painter Otto Dix expressionism depicted mutilated veteran amputees and the visceral psychological trauma of trench warfare, while satirical genius George Grosz satire mocked the moral hypocrisy of capitalist elites and greedy generals in unsparing drawings and canvas oil paintings, establishing Weimar visual culture as the most biting, socially conscious artistic renaissance anywhere in twentieth-century Europe."
           },
           {
             "stage": 5,
@@ -8702,8 +8702,8 @@ const unitData = {
         {
           "title": "Formation of the Sturmabteilung (SA)",
           "act": 5,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To guard Munich beer halls for the **National Socialist German Workers’ Party** (NSDAP), Hitler formed a storm squad in August 1921. Named the **Sturmabteilung** (**SA**), it drew jobless ex-soldiers, students, and ex-Freikorps fighters. Stormtroopers wore cheap surplus brown shirts, earning the nickname Brownshirts, with heavy leather boots.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Led by scarred war officer Captain **Ernst Röhm**, the **SA** protected Nazi speakers and handed out leaflets. Carrying clubs and brass knuckles, stormtroopers also smashed rival socialist and communist meetings across Munich. By autumn 1923, Röhm’s private army topped 50,000 armed men, tempting Hitler to seize power by force.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To guard Munich beer halls for the **National Socialist German Workers’ Party** (NSDAP), Hitler formed a storm squad in August 1921. Named the **Sturmabteilung** (**SA**), it drew jobless ex-soldiers, students, and ex-Freikorps fighters. Stormtroopers wore cheap surplus brown shirts, earning the nickname Brownshirts, with heavy leather boots.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Led by scarred war officer Captain **Ernst Röhm**, the **SA** protected Nazi speakers and handed out leaflets. Carrying clubs and brass knuckles, stormtroopers also smashed rival socialist and communist meetings across Munich. By autumn 1923, Röhm’s private army topped 50,000 armed men, tempting Hitler to seize power by force.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To guard Munich beer halls for the **National Socialist German Workers’ Party** (NSDAP), Hitler formed a storm squad in August 1921. Named the **Sturmabteilung** (**SA**), it drew jobless ex-soldiers, students, and ex-Freikorps fighters. Stormtroopers wore cheap surplus brown shirts, earning the nickname Brownshirts, with heavy leather boots.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Led by scarred war officer Captain **Ernst Röhm**, the **SA** protected Nazi speakers and handed out leaflets. Carrying clubs and brass knuckles, stormtroopers also smashed rival socialist and communist meetings across Munich. By autumn 1923, Röhm’s private army reached roughly 15,000 men, linked with wider nationalist militias, tempting Hitler to seize power by force.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To guard Munich beer halls for the **National Socialist German Workers’ Party** (NSDAP), Hitler formed a storm squad in August 1921. Named the **Sturmabteilung** (**SA**), it drew jobless ex-soldiers, students, and ex-Freikorps fighters. Stormtroopers wore cheap surplus brown shirts, earning the nickname Brownshirts, with heavy leather boots.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Led by scarred war officer Captain **Ernst Röhm**, the **SA** protected Nazi speakers and handed out leaflets. Carrying clubs and brass knuckles, stormtroopers also smashed rival socialist and communist meetings across Munich. By autumn 1923, Röhm’s private army reached roughly 15,000 men, linked with wider nationalist militias, tempting Hitler to seize power by force.</p>",
           "sources": [
             {
               "id": "weimar_l5_source_d",
@@ -9571,7 +9571,7 @@ const unitData = {
           "step": 5,
           "question": "What role did organised paramilitary violence play in protecting meetings?",
           "questionHeading": "What role did organised paramilitary violence play in protecting meetings?",
-          "prose_hash": "bcecdf6e6c"
+          "prose_hash": "03ae9fb688"
         }
       ],
       "causal_domino_spine": {
@@ -9641,7 +9641,7 @@ const unitData = {
             "desc": "Hitler established the SA under Captain Ernst Röhm, dressing ex-soldiers in brown shirts to protect meetings and assault left-wing opponents.",
             "connective": "Institutionalised political violence on the streets, turning the NSDAP into a feared regional paramilitary force ready for armed insurrection.",
             "question": "What role did organised paramilitary violence play in protecting meetings?",
-            "prose_hash": "bcecdf6e6c"
+            "prose_hash": "03ae9fb688"
           }
         ]
       },
@@ -10408,17 +10408,17 @@ const unitData = {
         },
         {
           "stage": 1,
-          "question": "Which Bavarian state commissioner was held at gunpoint by Hitler inside the Bürgerbräukeller Beer Hall on 8 November 1923?",
-          "q": "Which Bavarian state commissioner was held at gunpoint by Hitler inside the Bürgerbräukeller Beer Hall on 8 November 1923?",
+          "question": "How many Nazi stormtroopers were killed when police stopped the Munich Putsch march?",
+          "q": "How many Nazi stormtroopers were killed when police stopped the Munich Putsch march?",
           "options": [
-            "Franz von Papen",
-            "Heinrich Brüning",
-            "Gustav von Kahr",
-            "Gustav Stresemann"
+            "Sixteen stormtroopers",
+            "Six stormtroopers",
+            "Sixty stormtroopers",
+            "Two hundred stormtroopers"
           ],
-          "answer": "Gustav von Kahr",
-          "a": "Gustav von Kahr",
-          "explanation": "Firing a pistol into the ceiling of the Bürgerbräukeller on 8 November 1923, Hitler coerced Bavarian commissioner Gustav von Kahr at gunpoint to back his putsch."
+          "answer": "Sixteen stormtroopers",
+          "a": "Sixteen stormtroopers",
+          "explanation": "On 9 November 1923, armed police blocked the Nazi march in Munich, killing sixteen stormtroopers and crushing the revolt."
         },
         {
           "stage": 1,
@@ -12485,18 +12485,18 @@ const unitData = {
           "explanation": "Because Weimar prosperity depended heavily on short-term American credits, US banks recalling their loans wiped out German capital reserves and bankrupted tens of thousands of firms."
         },
         {
-          "stage": 1,
-          "question": "By what percentage did German industrial factory production plummet after American loans were recalled following the Wall Street Crash?",
-          "q": "By what percentage did German industrial factory production plummet after American loans were recalled following the Wall Street Crash?",
+          "stage": 2,
+          "question": "What harsh economic policy made Chancellor Brüning deeply unpopular between 1930 and 1932?",
+          "q": "What harsh economic policy made Chancellor Brüning deeply unpopular between 1930 and 1932?",
           "options": [
-            "Forty percent",
-            "Five percent",
-            "Twelve percent",
-            "Ninety-five percent"
+            "Cut state wages, raised taxes, and slashed jobless pay",
+            "Printed trillions of marks to double factory wages",
+            "Invaded French Ruhr steelworks to seize coal taxes",
+            "Banned all German imports from Britain and America"
           ],
-          "answer": "Forty percent",
-          "a": "Forty percent",
-          "explanation": "Bank failures and frozen credit caused German factory output to drop by forty percent, driving registered unemployment toward six million."
+          "answer": "Cut state wages, raised taxes, and slashed jobless pay",
+          "a": "Cut state wages, raised taxes, and slashed jobless pay",
+          "explanation": "Brüning raised taxes and slashed welfare benefits during mass unemployment, earning the bitter nickname the “Hunger Chancellor”."
         },
         {
           "stage": 2,
@@ -14838,15 +14838,15 @@ const unitData = {
           },
           {
             "stage": 2,
-            "question": "By 1932, how many Germans were unemployed?",
-            "answer": "6 million",
-            "explanation": "By winter 1932, German unemployment exploded into a devastating social catastrophe, leaving over 6 million unemployed registered workers without income."
+            "question": "What harsh economic policy made Chancellor Brüning deeply unpopular between 1930 and 1932?",
+            "answer": "Cut state wages, raised taxes, and slashed jobless pay",
+            "explanation": "Brüning raised taxes and slashed welfare benefits during mass unemployment, earning the bitter nickname the “Hunger Chancellor”."
           },
           {
             "stage": 2,
-            "question": "Which constitutional clause did Brüning and President Hindenburg use to bypass the Reichstag and rule by decree?",
-            "answer": "Article 48",
-            "explanation": "When the Reichstag rejected his harsh spending cuts, Brüning dissolved parliament and governed through presidential emergency decrees under Article 48, fatally normalising authoritarian rule without democratic parliamentary consent."
+            "question": "By 1932, how many Germans were unemployed?",
+            "answer": "6 million",
+            "explanation": "By winter 1932, German unemployment exploded into a devastating social catastrophe, leaving over 6 million unemployed registered workers without income."
           },
           {
             "stage": 3,
@@ -15469,8 +15469,8 @@ const unitData = {
         {
           "title": "General von Schleicher’s Failed Chancellor Gamble",
           "act": 2,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Back in May 1932, Hindenburg had named upper-class schemer **Franz von Papen** to lead an unelected ‘Cabinet of Barons’. Hoping to buy Nazi backing in parliament, Papen lifted the ban on the **SA**, sparking bloody summer street riots. He also used decrees to sack Prussia’s elected socialist state cabinet.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Opposed by nearly ninety percent of MPs even after November’s poll, Papen urged Hindenburg to rule by military force. Defence chief **General Kurt von Schleicher** warned army rule would spark civil war and strikes. Hindenburg replaced Papen with Schleicher in **December 1932**, leaving bitter Papen plotting revenge as **Vice-Chancellor**.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Back in May 1932, Hindenburg had named upper-class schemer **Franz von Papen** to lead an unelected ‘Cabinet of Barons’. Hoping to buy Nazi backing in parliament, Papen lifted the ban on the **SA**, sparking bloody summer street riots. He also used decrees to sack Prussia’s elected socialist state cabinet.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Opposed by nearly ninety percent of MPs even after November’s poll, Papen urged Hindenburg to rule by military force. Defence chief **General Kurt von Schleicher** warned army rule would spark civil war and strikes. Hindenburg replaced Papen with Schleicher in **December 1932**, leaving bitter Papen plotting revenge as **Vice-Chancellor**.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Back in May 1932, Hindenburg had named upper-class schemer **Franz von Papen** to lead an unelected ‘Cabinet of Barons’. Hoping to buy Nazi backing in parliament, Papen lifted the ban on the **SA**, sparking bloody summer street riots. He also used decrees to sack Prussia’s elected socialist state cabinet.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Opposed by nearly ninety percent of MPs even after November’s poll, Papen urged Hindenburg to rule by military force. Defence chief **General Kurt von Schleicher** warned army rule would spark civil war and strikes. Hindenburg replaced Papen with Schleicher in **December 1932**, leaving bitter Papen plotting revenge from outside the cabinet.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Back in May 1932, Hindenburg had named upper-class schemer **Franz von Papen** to lead an unelected ‘Cabinet of Barons’. Hoping to buy Nazi backing in parliament, Papen lifted the ban on the **SA**, sparking bloody summer street riots. He also used decrees to sack Prussia’s elected socialist state cabinet.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Opposed by nearly ninety percent of MPs even after November’s poll, Papen urged Hindenburg to rule by military force. Defence chief **General Kurt von Schleicher** warned army rule would spark civil war and strikes. Hindenburg replaced Papen with Schleicher in **December 1932**, leaving bitter Papen plotting revenge from outside the cabinet.</p>",
           "sources": [],
           "act_title": "Stage 2: General von Schleicher’s Failed Chancellor Gamble",
           "paragraphs": [
@@ -16384,7 +16384,7 @@ const unitData = {
           "step": 2,
           "question": "Why did Schleicher’s policies alienate powerful conservative barons?",
           "questionHeading": "Why did Schleicher’s policies alienate powerful conservative barons?",
-          "prose_hash": "184127d71a"
+          "prose_hash": "6938298c8c"
         },
         {
           "stage": 3,
@@ -16526,7 +16526,7 @@ const unitData = {
             "desc": "Opposed by nearly ninety percent of MPs, Papen urged military rule, so General Kurt von Schleicher warned of civil war and replaced him in December 1932.",
             "connective": "Left bitter Papen plotting revenge as Vice-Chancellor.",
             "question": "Why did Schleicher’s policies alienate powerful conservative barons?",
-            "prose_hash": "184127d71a"
+            "prose_hash": "6938298c8c"
           },
           {
             "step": 3,
@@ -19700,17 +19700,17 @@ const unitData = {
         },
         {
           "stage": 2,
-          "question": "What secret state police force operated out of Prinz-Albrecht-Straße in Berlin using widespread citizen denunciations?",
-          "q": "What secret state police force operated out of Prinz-Albrecht-Straße in Berlin using widespread citizen denunciations?",
+          "question": "What was the name of the Nazi secret state police force that relied on informers to spy on ordinary Germans?",
+          "q": "What was the name of the Nazi secret state police force that relied on informers to spy on ordinary Germans?",
           "options": [
             "The Gestapo",
             "The Kripo",
-            "The Schutzstaffel",
-            "The Ordnungspolizei"
+            "The Freikorps",
+            "The Reichstag"
           ],
           "answer": "The Gestapo",
           "a": "The Gestapo",
-          "explanation": "The Gestapo (Geheime Staatspolizei), based at Prinz-Albrecht-Straße, relied heavily on voluntary citizen denunciations to police the population."
+          "explanation": "Too small to watch everyone alone, the Gestapo relied heavily on tips and denunciations from ordinary citizens to crush dissent."
         },
         {
           "stage": 3,
@@ -21090,9 +21090,9 @@ const unitData = {
           },
           {
             "stage": 2,
-            "question": "What secret state police force operated out of Prinz-Albrecht-Straße in Berlin using widespread citizen denunciations?",
+            "question": "What was the name of the Nazi secret state police force that relied on informers to spy on ordinary Germans?",
             "answer": "The Gestapo",
-            "explanation": "The Gestapo (Geheime Staatspolizei), based at Prinz-Albrecht-Straße, relied heavily on voluntary citizen denunciations to police the population."
+            "explanation": "Too small to watch everyone alone, the Gestapo relied heavily on tips and denunciations from ordinary citizens to crush dissent."
           },
           {
             "stage": 3,
@@ -23732,17 +23732,17 @@ const unitData = {
       "quiz": [
         {
           "stage": 1,
-          "question": "What is the term for low-level, non-violent opposition, such as telling an anti-Nazi joke or working slowly?",
-          "q": "What is the term for low-level, non-violent opposition, such as telling an anti-Nazi joke or working slowly?",
+          "question": "What quiet everyday forms did discontent take inside Nazi Germany rather than open treason?",
+          "q": "What quiet everyday forms did discontent take inside Nazi Germany rather than open treason?",
           "options": [
-            "Subversion",
-            "Active Resistance",
-            "Passive Resistance",
-            "Gleichschaltung"
+            "Everyday grumbling, private jokes, or dodging the Nazi salute",
+            "Armed street uprisings led by Berlin factory unions",
+            "Open mass rallies outside Gestapo offices every weekend",
+            "Public newspaper attacks praising forbidden foreign leaders"
           ],
-          "answer": "Passive Resistance",
-          "a": "Passive Resistance",
-          "explanation": "Between 1933 and 1939, overt political resistance remained remarkably rare among ordinary Germans."
+          "answer": "Everyday grumbling, private jokes, or dodging the Nazi salute",
+          "a": "Everyday grumbling, private jokes, or dodging the Nazi salute",
+          "explanation": "Most Germans avoided open treason out of fear, keeping daily discontent to grumbling, private jokes, or dodging the Hitler salute."
         },
         {
           "stage": 1,
@@ -25552,9 +25552,9 @@ const unitData = {
         "items": [
           {
             "stage": 1,
-            "question": "What is the term for low-level, non-violent opposition, such as telling an anti-Nazi joke or working slowly?",
-            "answer": "Passive Resistance",
-            "explanation": "Between 1933 and 1939, overt political resistance remained remarkably rare among ordinary Germans."
+            "question": "What quiet everyday forms did discontent take inside Nazi Germany rather than open treason?",
+            "answer": "Everyday grumbling, private jokes, or dodging the Nazi salute",
+            "explanation": "Most Germans avoided open treason out of fear, keeping daily discontent to grumbling, private jokes, or dodging the Hitler salute."
           },
           {
             "stage": 1,
@@ -25814,8 +25814,8 @@ const unitData = {
         {
           "title": "Forced Sterilisation & Hereditary Health Law",
           "act": 4,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Nazi motherhood rules had a cruel dark side for women deemed ‘unfit’ to have children. Passed in July 1933, the Hereditary Health Law set up over two hundred **Genetic Health Courts** run by Nazi doctors and judges. These courts ordered forced sterilisation for people classed as having inherited illnesses or disabilities.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Between 1934 and 1939, **over 400,000 citizens** were sterilised by force, half of them women diagnosed with inherited blindness, deafness, epilepsy, or schizophrenia. In October 1935, the Marriage Health Law also forced engaged couples to get **genetic fitness certificates** from state doctors, turning love into racial screening.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Nazi motherhood rules had a cruel dark side for women deemed ‘unfit’ to have children. Passed in July 1933, the Hereditary Health Law set up over two hundred **Genetic Health Courts** run by Nazi doctors and judges. These courts ordered forced sterilisation for people classed as having inherited illnesses or disabilities.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Between 1934 and 1939, **over 400,000 citizens** were sterilised by force, half of them women diagnosed with inherited blindness, deafness, epilepsy, or schizophrenia. In October 1935, the Marriage Health Law also forced engaged couples to get **genetic fitness certificates** from state doctors, turning love into racial screening.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Nazi motherhood rules had a cruel dark side for women deemed ‘unfit’ to have children. Passed in July 1933, the Hereditary Health Law set up over two hundred **Genetic Health Courts** run by Nazi doctors and judges. These courts ordered forced sterilisation for people classed as having inherited illnesses or disabilities.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Over **300,000 citizens** were sterilised by 1939—reaching roughly 400,000 by 1945— half of them women diagnosed with inherited blindness, deafness, epilepsy, or schizophrenia. In October 1935, the Marriage Health Law also forced engaged couples to get **genetic fitness certificates** from state doctors, turning love into racial screening.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Nazi motherhood rules had a cruel dark side for women deemed ‘unfit’ to have children. Passed in July 1933, the Hereditary Health Law set up over two hundred **Genetic Health Courts** run by Nazi doctors and judges. These courts ordered forced sterilisation for people classed as having inherited illnesses or disabilities.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Over **300,000 citizens** were sterilised by 1939—reaching roughly 400,000 by 1945— half of them women diagnosed with inherited blindness, deafness, epilepsy, or schizophrenia. In October 1935, the Marriage Health Law also forced engaged couples to get **genetic fitness certificates** from state doctors, turning love into racial screening.</p>",
           "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l13_b3_sterilisation_law_1933.jpg",
           "image_alt": "1934 Munich title page of the official medical-legal commentary on the Law for the Prevention of Hereditarily Diseased Offspring of 14 July 1933 by Arthur Gütt, Ernst Rüdin, and Falk Ruttke",
           "caption": "Law for the Prevention of Hereditarily Diseased Offspring (14 July 1933): Official 1934 medical-legal handbook authored by Interior Ministry racial hygienist Dr Arthur Gütt, psychiatrist Ernst Rüdin, and jurist Falk Ruttke, guiding Hereditary Health Courts that forcibly sterilised over 400,000 German citizens.",
@@ -26192,17 +26192,17 @@ const unitData = {
         },
         {
           "stage": 5,
-          "question": "Did female employment go up or down between 1933 and 1939? (Give the statistics if you can).",
-          "q": "Did female employment go up or down between 1933 and 1939? (Give the statistics if you can).",
+          "question": "How did the number of German women in paid work change between 1933 and 1939 despite Nazi propaganda?",
+          "q": "How did the number of German women in paid work change between 1933 and 1939 despite Nazi propaganda?",
           "options": [
-            "It dropped to zero by 1939",
-            "It went down, falling from 14.6 million to 11.6 million",
-            "It stayed exactly the same",
-            "It went up, rising from 11.6 million to 14.6 million"
+            "It rose from around 11.6 million to 14.6 million as rearmament created labour shortages.",
+            "It plunged from 14.6 million to 11.6 million as marriage loans kept all mothers home.",
+            "It stayed completely unchanged at 11.6 million throughout the entire pre-war Nazi era.",
+            "It fell close to zero once the 1936 Four-Year Plan banned women from factory jobs."
           ],
-          "answer": "It went up, rising from 11.6 million to 14.6 million",
-          "a": "It went up, rising from 11.6 million to 14.6 million",
-          "explanation": "Consequently, women factory workers expand rapidly, pushing female employment to 14.6 million by May 1939."
+          "answer": "It rose from around 11.6 million to 14.6 million as rearmament created labour shortages.",
+          "a": "It rose from around 11.6 million to 14.6 million as rearmament created labour shortages.",
+          "explanation": "Despite urging women back to the kitchen, rearmament created severe labour shortages that pushed female employment up to 14.6 million by 1939."
         },
         {
           "stage": 5,
@@ -26681,7 +26681,7 @@ const unitData = {
           "step": 4,
           "question": "How did eugenics legislation enforce biological selection on German families?",
           "questionHeading": "How did eugenics legislation enforce biological selection on German families?",
-          "prose_hash": "e8bb5fb00d",
+          "prose_hash": "76ff310403",
           "theme": "Eugenic Sterilisation"
         },
         {
@@ -26780,7 +26780,7 @@ const unitData = {
             "desc": "The 1933 Sterilisation Law forced over 300,000 women diagnosed with mental or physical disabilities to undergo compulsory surgical sterilisation.",
             "connective": "Enforced biological selection, denying reproductive rights to citizens judged outside the racial community.",
             "question": "How did eugenics legislation enforce biological selection on German families?",
-            "prose_hash": "e8bb5fb00d",
+            "prose_hash": "76ff310403",
             "theme": "Eugenic Sterilisation"
           },
           {
@@ -31663,7 +31663,7 @@ const unitData = {
           "id": "block_1",
           "decimal": "[4.4.1]",
           "title": "Aryan Supremacy, April Boycott & 1933 Law",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Nazi racial beliefs twisted Social Darwinism into a strict race ladder placing Nordic Aryans, the **<em>Herrenvolk</em>** (‘master race’), above ‘subhuman’ **<em>Untermenschen</em>** like Jews, Slavs, and Roma. Party theorists claimed Germany’s national fold (<em>Volksgemeinschaft</em>) would decay unless ‘alien’ blood and inherited illness were wiped out.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> State attacks on Jews began in **April 1933** when SA stormtroopers blocked shop doors in a nationwide boycott of Jewish shops and businesses. Days later, the **Civil Service Act** fired Jewish teachers, judges, and state clerks. In July 1933, the Law for the Prevention of Hereditarily Diseased Offspring ordered forced surgery for about 400,000 disabled people.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Nazi racial beliefs twisted Social Darwinism into a strict race ladder placing Nordic Aryans, the **<em>Herrenvolk</em>** (‘master race’), above ‘subhuman’ **<em>Untermenschen</em>** like Jews, Slavs, and Roma. Party theorists claimed Germany’s national fold (<em>Volksgemeinschaft</em>) would decay unless ‘alien’ blood and inherited illness were wiped out.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> State attacks on Jews began in **April 1933** when SA stormtroopers blocked shop doors in a nationwide boycott of Jewish shops and businesses. Days later, the **Civil Service Act** fired Jewish teachers, judges, and state clerks. In July 1933, the Law for the Prevention of Hereditarily Diseased Offspring ordered forced sterilisation for over 300,000 disabled people by 1939—roughly 400,000 by 1945.</p>",
           "theme_heading": "Aryan Supremacy, April Boycott & 1933 Law",
           "sources": [
             {
@@ -31699,7 +31699,7 @@ const unitData = {
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Nazi racial beliefs twisted Social Darwinism into a strict race ladder placing Nordic Aryans, the **<em>Herrenvolk</em>** (‘master race’), above ‘subhuman’ **<em>Untermenschen</em>** like Jews, Slavs, and Roma. Party theorists claimed Germany’s national fold (<em>Volksgemeinschaft</em>) would decay unless ‘alien’ blood and inherited illness were wiped out.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> State attacks on Jews began in **April 1933** when SA stormtroopers blocked shop doors in a nationwide boycott of Jewish shops and businesses. Days later, the **Civil Service Act** fired Jewish teachers, judges, and state clerks. In July 1933, the Law for the Prevention of Hereditarily Diseased Offspring ordered forced surgery for about 400,000 disabled people.</p>"
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Nazi racial beliefs twisted Social Darwinism into a strict race ladder placing Nordic Aryans, the **<em>Herrenvolk</em>** (‘master race’), above ‘subhuman’ **<em>Untermenschen</em>** like Jews, Slavs, and Roma. Party theorists claimed Germany’s national fold (<em>Volksgemeinschaft</em>) would decay unless ‘alien’ blood and inherited illness were wiped out.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> State attacks on Jews began in **April 1933** when SA stormtroopers blocked shop doors in a nationwide boycott of Jewish shops and businesses. Days later, the **Civil Service Act** fired Jewish teachers, judges, and state clerks. In July 1933, the Law for the Prevention of Hereditarily Diseased Offspring ordered forced surgery for about 400,000 disabled people.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Nazi racial beliefs twisted Social Darwinism into a strict race ladder placing Nordic Aryans, the **<em>Herrenvolk</em>** (‘master race’), above ‘subhuman’ **<em>Untermenschen</em>** like Jews, Slavs, and Roma. Party theorists claimed Germany’s national fold (<em>Volksgemeinschaft</em>) would decay unless ‘alien’ blood and inherited illness were wiped out.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> State attacks on Jews began in **April 1933** when SA stormtroopers blocked shop doors in a nationwide boycott of Jewish shops and businesses. Days later, the **Civil Service Act** fired Jewish teachers, judges, and state clerks. In July 1933, the Law for the Prevention of Hereditarily Diseased Offspring ordered forced sterilisation for over 300,000 disabled people by 1939—roughly 400,000 by 1945.</p>",
           "act": 1,
           "act_title": "Stage 1: Aryan Supremacy & The April Anti-Jewish Boycott",
           "concept_widget": {
@@ -31710,7 +31710,7 @@ const unitData = {
             "placement": "post_stage_5",
             "bands": [
               {
-                "detail": "SA shop boycotts and Civil Service dismissals struck Jews; 400,000 disabled people faced forced sterilisation.",
+                "detail": "SA shop boycotts and Civil Service dismissals struck Jews; over 300,000 disabled people faced forced sterilisation by 1939 (~400,000 by 1945).",
                 "horizon": "1933 • Early Purges",
                 "title": "Boycotts, Dismissals & Sterilisation"
               },
@@ -31730,7 +31730,7 @@ const unitData = {
                 "title": "Kristallnacht, Fines & Forced Flight"
               }
             ],
-            "prose_hash": "0e8c6c4f3c6e"
+            "prose_hash": "5710eb54ca02"
           }
         },
         {
@@ -32971,7 +32971,7 @@ const unitData = {
           "step": 1,
           "question": "How did Nazi boycotts, job purges, and sterilisation begin in 1933?",
           "questionHeading": "How did Nazi boycotts, job purges, and sterilisation begin in 1933?",
-          "prose_hash": "e66332c615"
+          "prose_hash": "e838709b99"
         },
         {
           "stage": 2,
@@ -33137,7 +33137,7 @@ const unitData = {
             "desc": "On 1 April 1933, SA pickets boycotted Jewish shops before the Civil Service Act purged Jewish officials, and the July 1933 law empowered Hereditary Health Courts to forcibly sterilise ~400,000 people with disabilities.",
             "connective": "Marked the shift from street intimidation to statutory state discrimination and eugenic coercion.",
             "question": "How did Nazi boycotts, job purges, and sterilisation begin in 1933?",
-            "prose_hash": "e66332c615"
+            "prose_hash": "e838709b99"
           },
           {
             "step": 2,
