@@ -16,25 +16,45 @@
     "medium": "Pen, ink, and grey wash on European paper",
     "provenanceTrail": "Drawn aboard HMS Endeavour in the South Pacific → copied for Joseph Banks → kept in the British Library, London"
   },
+  "objectImage": {
+    "src": "/images/tupaia_map_1769.jpg",
+    "width": 1280,
+    "height": 860,
+    "alt": "Tupaia’s Chart of the Pacific Ocean (c. 1769), pen, ink, and grey wash copy made for Joseph Banks aboard HMS Endeavour showing over 70 islands radiating from Tahiti and Ra’iatea (British Library Add MS 21593 C).",
+    "caption": "British Library Add MS 21593 C (c. 1769). Click any numbered pin (01–04) on the chart or any clue card below to inspect how Tupaia’s chart works.",
+    "printCaption": "British Library Add MS 21593 C (c. 1769). Match numbered pins (01–04) on the chart to Clues 01–04."
+  },
   "anatomyHeading": "Anatomy of the Chart — Four Ways to Read One Object",
   "anatomyCallouts": [
     {
       "code": "Clue 01",
+      "pinX": 58,
+      "pinY": 52,
+      "pinLabel": "01",
       "label": "Centre Point: Tahiti & Ra’iatea, Not London",
       "detail": "European maps locked the world onto grid lines measured from London. Tupaia placed Tahiti and sacred Ra’iatea in the middle, fanning voyaging routes out like spokes from home."
     },
     {
       "code": "Clue 02",
+      "pinX": 46.5,
+      "pinY": 45.5,
+      "pinLabel": "02",
       "label": "The Word ‘Avatea’ in the Middle",
       "detail": "In the centre sits the Tahitian word avatea (midday sun—north from Tahiti). Cook’s crew mistook it for a compass north arrow, scrambling how Europeans read surrounding island directions."
     },
     {
       "code": "Clue 03",
+      "pinX": 28.5,
+      "pinY": 35.5,
+      "pinLabel": "03",
       "label": "74 Drawn Islands — Over 130 Named",
       "detail": "Without a single book, brass instrument, or magnetic compass, Tupaia named over 130 islands across 2,000 miles from the Marquesas to Fiji. He drew 74 directly onto Endeavour’s paper."
     },
     {
       "code": "Clue 04",
+      "pinX": 84,
+      "pinY": 42.5,
+      "pinLabel": "04",
       "label": "Two Hands on One Sheet of Paper",
       "detail": "Tupaia’s first pencil draft is lost. The surviving British Library copy was traced by Cook and botanist Joseph Banks, so historians must separate Tupaia’s spoken routes from European ink labels."
     }

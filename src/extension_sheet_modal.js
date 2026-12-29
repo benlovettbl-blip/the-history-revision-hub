@@ -46,6 +46,20 @@ function sanitizeHttpUrl(rawUrl) {
   return '';
 }
 
+function resolvePrintAssetUrl(rawPath) {
+  const resolved = getAssetUrl(rawPath);
+  if (!resolved) return '';
+  if (
+    resolved.startsWith('/') &&
+    typeof window !== 'undefined' &&
+    window.location?.origin &&
+    /^https?:/i.test(window.location.origin)
+  ) {
+    return `${window.location.origin}${resolved}`;
+  }
+  return resolved;
+}
+
 function readLocalVerdictDraft(slug) {
   try {
     if (typeof localStorage === 'undefined') return '';
@@ -429,11 +443,12 @@ function renderArchivalLedgerHTML(data) {
 
 function renderObjectBiographyHTML(data) {
   const profile = data.objectProfile;
+  const objImg = data.objectImage && data.objectImage.src ? data.objectImage : null;
   const callouts = Array.isArray(data.anatomyCallouts) ? data.anatomyCallouts : [];
   const clash = Array.isArray(data.knowledgeClash) ? data.knowledgeClash : [];
   let html = '';
 
-  if (profile || callouts.length > 0) {
+  if (profile || objImg || callouts.length > 0) {
     const objCounterLabel = data.anatomyCounterLabel || 'Chart Clues';
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-ext-obj-heading">
@@ -454,6 +469,39 @@ function renderObjectBiographyHTML(data) {
                 <p class="hh-w2-helper-note" style="margin:0;">${escHtml(data.anatomyHelperNote || 'Click each chart hotspot below to uncover how Tupaia’s Pacific chart actually works.')}</p>
                 <span class="hh-w2-counter" data-w1-obj-counter="1" data-w1-obj-counter-label="${escHtml(objCounterLabel)}">${escHtml(objCounterLabel)}: 0 / ${callouts.length}</span>
               </div>`
+            : ''
+        }
+        ${
+          objImg
+            ? `<figure class="hh-ext-obj-plate">
+                <div class="hh-ext-obj-stage">
+                  <img
+                    class="hh-ext-obj-img"
+                    src="${escHtml(getAssetUrl(objImg.src))}"
+                    alt="${escHtml(objImg.alt || data.title || 'Historical artefact')}"
+                    ${objImg.width ? `width="${Number(objImg.width)}"` : ''}
+                    ${objImg.height ? `height="${Number(objImg.height)}"` : ''}
+                    decoding="async"
+                  />
+                  ${callouts
+                    .map((c, idx) => {
+                      if (typeof c.pinX !== 'number' || typeof c.pinY !== 'number') return '';
+                      const pinText = c.pinLabel || String(idx + 1).padStart(2, '0');
+                      const pinAria = `${c.code || `Clue ${idx + 1}`}: ${c.label || ''}`;
+                      return `<button
+                        type="button"
+                        class="hh-ext-obj-pin"
+                        data-w1-obj-pin="${idx}"
+                        style="left:${c.pinX}%;top:${c.pinY}%;"
+                        aria-label="${escHtml(pinAria)}"
+                        aria-pressed="false"
+                        title="${escHtml(pinAria)}"
+                      ><span class="hh-ext-obj-pin-num">${escHtml(pinText)}</span></button>`;
+                    })
+                    .join('')}
+                </div>
+                ${objImg.caption ? `<figcaption class="hh-ext-obj-caption">${escHtml(objImg.caption)}</figcaption>` : ''}
+              </figure>`
             : ''
         }
         <div class="hh-ext-quad-grid">
@@ -1221,8 +1269,13 @@ function renderFormatBodyPrintHTML(data) {
 
   if (fmt === 'object_biography') {
     const profile = data.objectProfile;
+    const objImg = data.objectImage && data.objectImage.src ? data.objectImage : null;
     const callouts = Array.isArray(data.anatomyCallouts) ? data.anatomyCallouts.slice(0, 4) : [];
     const clash = Array.isArray(data.knowledgeClash) ? data.knowledgeClash.slice(0, 2) : [];
+    const imgRatio =
+      objImg && Number(objImg.width) > 0 && Number(objImg.height) > 0
+        ? `${Number(objImg.width)} / ${Number(objImg.height)}`
+        : '1280 / 860';
     return `
       <section class="p-sec">
         <h2 class="sec-title">${escHtml(data.anatomyHeading || 'Anatomy of the Artefact')}</h2>
@@ -1235,21 +1288,59 @@ function renderFormatBodyPrintHTML(data) {
               </div>`
             : ''
         }
-        <div class="grid-2">
-          ${callouts
-            .map(
-              (c, i) => `
-              <article class="p-box">
-                <div class="p-box-head">
-                  <span class="p-tag">${escHtml(c.code || `Feature ${i + 1}`)}</span>
-                  <h3>${escHtml(c.label || '')}</h3>
+        ${
+          objImg
+            ? `<div class="p-obj-split">
+                <figure class="p-obj-plate">
+                  <div class="p-obj-stage">
+                    <img
+                      class="p-obj-img"
+                      src="${escHtml(resolvePrintAssetUrl(objImg.src))}"
+                      alt="${escHtml(objImg.alt || data.title || 'Historical artefact')}"
+                      style="aspect-ratio: ${imgRatio};"
+                    />
+                    ${callouts
+                      .map((c, i) => {
+                        if (typeof c.pinX !== 'number' || typeof c.pinY !== 'number') return '';
+                        const pinText = c.pinLabel || String(i + 1).padStart(2, '0');
+                        return `<span class="p-obj-pin" style="left:${c.pinX}%;top:${c.pinY}%;">${escHtml(pinText)}</span>`;
+                      })
+                      .join('')}
+                  </div>
+                  ${objImg.printCaption || objImg.caption ? `<figcaption class="p-obj-cap">${escHtml(objImg.printCaption || objImg.caption)}</figcaption>` : ''}
+                </figure>
+                <div class="p-obj-clues">
+                  ${callouts
+                    .map(
+                      (c, i) => `
+                      <article class="p-box p-obj-clue">
+                        <div class="p-box-head">
+                          <span class="p-tag">${escHtml(c.code || `Feature ${i + 1}`)}</span>
+                          <h3>${escHtml(c.label || '')}</h3>
+                        </div>
+                        <p>${escHtml(c.detail || '')}</p>
+                      </article>
+                    `,
+                    )
+                    .join('')}
                 </div>
-                <p>${escHtml(c.detail || '')}</p>
-              </article>
-            `,
-            )
-            .join('')}
-        </div>
+              </div>`
+            : `<div class="grid-2">
+                ${callouts
+                  .map(
+                    (c, i) => `
+                    <article class="p-box">
+                      <div class="p-box-head">
+                        <span class="p-tag">${escHtml(c.code || `Feature ${i + 1}`)}</span>
+                        <h3>${escHtml(c.label || '')}</h3>
+                      </div>
+                      <p>${escHtml(c.detail || '')}</p>
+                    </article>
+                  `,
+                  )
+                  .join('')}
+              </div>`
+        }
       </section>
       ${
         clash.length > 0
@@ -1761,6 +1852,73 @@ export function buildExtensionPrintDocumentHTML(data, savedNote = '') {
       font-size: ${isDenseDebate ? '6.2pt' : '6.8pt'} !important;
       color: #333333;
     }
+    .p-obj-split {
+      display: grid;
+      grid-template-columns: 78mm 1fr;
+      gap: 2.8mm;
+      align-items: start;
+    }
+    .p-obj-plate {
+      margin: 0;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .p-obj-stage {
+      position: relative;
+      width: 100%;
+      border: 0.75pt solid #000000;
+      background: #ffffff;
+      overflow: hidden;
+    }
+    .p-obj-img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .p-obj-pin {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      width: 4.6mm;
+      height: 4.6mm;
+      border-radius: 999px;
+      background: #000000;
+      color: #ffffff;
+      border: 0.8pt solid #ffffff;
+      box-shadow: 0 0 0 0.45pt #000000;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 5.8pt;
+      font-weight: 700;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .p-obj-cap {
+      margin: 1mm 0 0 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 6.5pt;
+      line-height: 1.28;
+      color: #222222;
+    }
+    .p-obj-clues {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5mm;
+    }
+    .p-obj-clue {
+      padding: 1.5mm 2mm !important;
+    }
+    .p-obj-clue .p-box-head {
+      margin-bottom: 0.45mm !important;
+    }
+    .p-obj-clue .p-box-head h3 {
+      font-size: 7.9pt !important;
+      line-height: 1.16 !important;
+    }
+    .p-obj-clue p {
+      font-size: 7.2pt !important;
+      line-height: 1.24 !important;
+    }
     .p-table {
       width: 100%;
       border-collapse: collapse;
@@ -2094,14 +2252,37 @@ export async function printExtensionSheetBySlug(slug, options = {}) {
   iframe.onload = () => {
     try {
       const win = iframe.contentWindow;
+      const doc = iframe.contentDocument || win?.document;
       if (!win) return;
       win.addEventListener('afterprint', cleanup, { once: true });
-      setTimeout(() => {
+      const triggerPrint = () => {
         try {
           win.focus();
           win.print();
         } catch (_) {}
-      }, 60);
+      };
+      const imgs = doc ? Array.from(doc.querySelectorAll('img')) : [];
+      if (imgs.length === 0) {
+        setTimeout(triggerPrint, 60);
+        return;
+      }
+      let printed = false;
+      const safePrint = () => {
+        if (printed) return;
+        printed = true;
+        triggerPrint();
+      };
+      const imgReady = imgs.map((img) => {
+        if (img.complete) {
+          return typeof img.decode === 'function' ? img.decode().catch(() => {}) : Promise.resolve();
+        }
+        return new Promise((resolve) => {
+          img.addEventListener('load', () => resolve(), { once: true });
+          img.addEventListener('error', () => resolve(), { once: true });
+        });
+      });
+      Promise.allSettled(imgReady).then(() => setTimeout(safePrint, 60));
+      setTimeout(safePrint, 800);
     } catch (_) {
       cleanup();
     }
@@ -2258,28 +2439,72 @@ export function bindWave1InteractiveHandlers(dialog, data) {
     });
   }
 
-  // 7. Tupaia Chart / Object Biography Hotspot Cards (object_biography)
+  // 7. Tupaia Chart / Object Biography Hotspot Cards & Map Pins (object_biography)
   const objCards = dialog.querySelectorAll('[data-w1-obj-card]');
+  const objPins = dialog.querySelectorAll('[data-w1-obj-pin]');
   if (objCards.length > 0) {
     const counter = dialog.querySelector('[data-w1-obj-counter]');
     const counterLabel = counter?.getAttribute('data-w1-obj-counter-label') || 'Chart Clues';
     const checked = new Set();
+    let activeIdx = null;
+
+    const getCardByIdx = (idx) => dialog.querySelector(`[data-w1-obj-card="${idx}"]`);
+    const getPinByIdx = (idx) => dialog.querySelector(`[data-w1-obj-pin="${idx}"]`);
+
+    const syncActiveHighlights = () => {
+      objCards.forEach((c) => c.classList.toggle('is-active', activeIdx !== null && c.getAttribute('data-w1-obj-card') === activeIdx));
+      objPins.forEach((p) => p.classList.toggle('is-active', activeIdx !== null && p.getAttribute('data-w1-obj-pin') === activeIdx));
+    };
+
+    const setCardState = (idx, isOpen, { setActive = true, scrollCard = false } = {}) => {
+      const card = getCardByIdx(idx);
+      const pin = getPinByIdx(idx);
+      if (!card) return;
+      const detail = card.querySelector('.hh-w1-card-detail');
+      const pill = card.querySelector('.hh-w1-tap-pill');
+      card.classList.toggle('is-inspected', isOpen);
+      card.setAttribute('aria-pressed', isOpen ? 'true' : 'false');
+      if (detail) {
+        if (isOpen) detail.removeAttribute('hidden');
+        else detail.setAttribute('hidden', '');
+      }
+      if (pill) pill.textContent = isOpen ? 'Inspected' : 'Tap to inspect';
+      if (pin) {
+        pin.classList.toggle('is-inspected', isOpen);
+        pin.setAttribute('aria-pressed', isOpen ? 'true' : 'false');
+      }
+      if (isOpen) checked.add(idx);
+      else checked.delete(idx);
+      if (setActive) {
+        activeIdx = isOpen ? idx : activeIdx === idx ? null : activeIdx;
+      }
+      syncActiveHighlights();
+      if (counter) counter.textContent = `${counterLabel}: ${checked.size} / ${objCards.length}`;
+      if (scrollCard && isOpen) {
+        card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    };
+
     objCards.forEach((card) => {
       card.addEventListener('click', () => {
         const idx = card.getAttribute('data-w1-obj-card');
-        const detail = card.querySelector('.hh-w1-card-detail');
-        const pill = card.querySelector('.hh-w1-tap-pill');
-        const willOpen = !card.classList.contains('is-inspected');
-        card.classList.toggle('is-inspected', willOpen);
-        card.setAttribute('aria-pressed', willOpen ? 'true' : 'false');
-        if (detail) {
-          if (willOpen) detail.removeAttribute('hidden');
-          else detail.setAttribute('hidden', '');
+        const isCurrentlyOpen = card.classList.contains('is-inspected');
+        setCardState(idx, !isCurrentlyOpen, { setActive: true, scrollCard: false });
+      });
+    });
+
+    objPins.forEach((pin) => {
+      pin.addEventListener('click', () => {
+        const idx = pin.getAttribute('data-w1-obj-pin');
+        const card = getCardByIdx(idx);
+        const isCurrentlyOpen = Boolean(card && card.classList.contains('is-inspected'));
+        if (!isCurrentlyOpen) {
+          setCardState(idx, true, { setActive: true, scrollCard: true });
+        } else if (activeIdx !== idx) {
+          setCardState(idx, true, { setActive: true, scrollCard: true });
+        } else {
+          setCardState(idx, false, { setActive: true, scrollCard: false });
         }
-        if (pill) pill.textContent = willOpen ? 'Inspected' : 'Tap to inspect';
-        if (willOpen) checked.add(idx);
-        else checked.delete(idx);
-        if (counter) counter.textContent = `${counterLabel}: ${checked.size} / ${objCards.length}`;
       });
     });
   }

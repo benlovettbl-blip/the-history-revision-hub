@@ -231,7 +231,7 @@ for (const uid of activeUnitIds) {
 console.log(`Checked ${entries.length} manifest entries against ${activeUnitIds.length} active units.`);
 
 // Puppeteer 1-page A4 print gate for all 35 new sheets + 3 pilot spot checks
-const SPOT_PILOTS = new Set(['henry_cort_iron_debate', 'ks2_sutton_hoo_detective', 'stalin_famine_red_pen']);
+const SPOT_PILOTS = new Set(['henry_cort_iron_debate', 'tupaia_pacific_chart', 'ks2_sutton_hoo_detective', 'stalin_famine_red_pen']);
 const printTargets = loadedSheets.filter((s) => !PILOT_SLUGS.has(s.entry.slug) || SPOT_PILOTS.has(s.entry.slug));
 
 const chromeCandidates = [
