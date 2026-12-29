@@ -30,8 +30,8 @@ export const ARMADA_2027_META = {
   optionLabel: 'Elizabethan England, c1568–1603',
   paperShort: 'Paper 2B',
   spineCode: 'AQA · 8145 · 2BC',
-  archiveStampRef: 'CATALOGUE REF: HS-AQA27-1588',
-  archiveStampNote: 'NO NORTHERN DEEP-WATER PORT · 16 MARKS, 0 SPaG.',
+  archiveStampRef: 'FOR 2027 AQA GCSE EXAMS (8145/2B/C)',
+  archiveStampNote: 'PAPER 2 (AM): 28 MAY 2027 · 16 MARKS · 0 SPaG',
   ownerLostLine:
     'If found, return before Drake floats eight fireships into your pencil case.',
   retestCuratorNote:
@@ -44,16 +44,19 @@ export const ARMADA_2027_META = {
   accentCream: '#faf6fb',
   studioQrUrl:
     'https://historystep.co.uk/?unit=aqa_elizabethan_england&lesson=lesson_13&site=2027',
-  voiceLabel: 'British Female Historian',
+  voiceLabel: 'narrated',
   voiceMeta:
-    'British Female Historian · 9 Free Studio Audio Guides (1 Master Guide + 8 Map Stops)',
+    '9 free narrated audio guides (1 full overview + 8 map stops)',
   coverImage: '/images/aqa_elizabethan_england/l12_banner_spanish_armada.jpg',
   coverCaption:
-    'Cornelis Claesz van Wieringen (c. 1620–25): The Spanish Armada in the English Channel, 1588 (Rijksmuseum, CC0 1.0)',
+    'Cornelis Claesz van Wieringen (c. 1620–25): The Spanish Armada in the English Channel, 1588',
+  backCoverV2Spec: 'AQA 8145/2B/C · 16 MARKS · 0 SPaG',
+  backCoverV2Lead:
+    'Master the compulsory <b>2027 AQA Historic Environment 16-mark essay</b> (0 SPaG) in one 60-page A4 workbook &mdash; all 7 AQA criteria, 3 tactical maps, blurt spreads, free audio, and 6 Grade 9 essays.',
   backCoverLead:
     'Master the compulsory <b>2027 AQA Historic Environment 16-mark essay (0 SPaG)</b> in one calm 60-page A4 workbook &mdash; all 7 AQA criteria, 3 tactical maps, 60 quiz questions, 6 Grade 9 essays, 6 ruled writing pages, and free Studio audio.',
   backCoverDisclaimer:
-    'Independent study guide aligned to AQA GCSE History (8145/2B/C: Elizabethan England, c1568–1603 — 2027 Historic Environment); not endorsed by, sponsored by, or affiliated with AQA. 100% genuine museum archives &amp; original HistoryStep maps &mdash; cover: Cornelis Claesz van Wieringen (c. 1620–25, Rijksmuseum, CC0 1.0).',
+    'Independent study guide aligned to AQA GCSE History (8145/2B/C: Elizabethan England, c1568–1603 — 2027 Historic Environment); not endorsed by, sponsored by, or affiliated with AQA.<br>Cover: Cornelis Claesz van Wieringen, The Spanish Armada in the English Channel (c. 1620–25, Public Domain).',
   kdpKeywords: [
     'aqa gcse history spanish armada 2027',
     'aqa 8145 historic environment 2027 workbook',
@@ -66,19 +69,19 @@ export const ARMADA_2027_META = {
   crossSell: [
     {
       title: 'The Battle of Hastings (1066) — 2027',
-      meta: 'AQA 8145/2B/A · 60p · 16m Masterclass',
+      meta: 'AQA 8145/2B/A · 60p · 16-Mark Masterclass',
     },
     {
       title: 'AQA Elizabethan England, c1568–1603',
-      meta: 'Free Studio, Maps & Audio · historystep.co.uk',
+      meta: 'Free Online Lessons, Maps & Audio · historystep.co.uk',
     },
     {
       title: 'AQA Norman England, c1066–c1100',
-      meta: 'Free Studio, Maps & Audio · historystep.co.uk',
+      meta: 'Free Online Lessons, Maps & Audio · historystep.co.uk',
     },
     {
-      title: '2027 Studio Audio Guide (9 MP3s)',
-      meta: 'Zero Logins · Scan QR on Page 5',
+      title: '2027 Audio Guide (9 Narrated Tracks)',
+      meta: 'Free · No Login · Scan QR on Page 5',
     },
   ],
   // 100% PD / CC0 1.0 / Hub IP commercial image manifest (ZERO CC BY-SA, ZERO mislabelled Vroom 1600)
@@ -487,7 +490,7 @@ export const ARMADA_2027_PHASES = [
     dates: '29 July – 4 August 1588',
     mapSvgPath: '/images/aqa_elizabethan_england/armada_phase1_channel_crescent.svg',
     mapCaption:
-      'HistoryStep Natural Earth Chart & Crescent Inset (Hub IP · Monochrome). Scan p. 5 QR for colour map & audio.',
+      'HistoryStep Campaign Map & Crescent Formation Inset.',
     summary:
       'English warships warped out of Plymouth at night to seize the upwind weather gauge against Medina Sidonia’s 7-mile defensive crescent, driving Spain past Portland Bill and the Isle of Wight into the Dover Strait.',
     hotspots: [
@@ -516,7 +519,7 @@ export const ARMADA_2027_PHASES = [
     mapSvgPath: '/images/aqa_elizabethan_england/armada_phase2_calais_fireships.svg',
     audioStopsCount: 2,
     mapCaption:
-      'HistoryStep Natural Earth Chart & Shoals Cross-Section (Hub IP · Monochrome). Scan p. 5 QR for colour map & audio.',
+      'HistoryStep Campaign Map & Flemish Shoals Cross-Section.',
     summary:
       'Anchored off Calais without Parma’s invasion army, Spain’s formation shattered when eight pitch-soaked English fireships drifted downwind at midnight — forcing captains to cut irreplaceable heavy storm anchors.',
     hotspots: [
@@ -527,7 +530,7 @@ export const ARMADA_2027_PHASES = [
       },
       {
         label: '2. Flemish Shoals & Dunkirk Blockade',
-        note: 'Shallow Flemish sandbanks blocked deep-draft Spanish galleons while Justin of Nassau’s flat-bottomed Dutch flyboats — backed by Elizabeth’s 1585 Treaty of Nonsuch — pinned ~17,000 troops inside Dunkirk.',
+        note: 'Shallow Flemish sandbanks blocked deep-draught Spanish galleons while Justin of Nassau’s flat-bottomed Dutch flyboats — backed by Elizabeth’s 1585 Treaty of Nonsuch — pinned ~17,000 troops inside Dunkirk.',
         hint: 'Link shallow sandbanks, Justin of Nassau’s flyboats, Parma’s ~17,000 troops, and the 1585 Treaty of Nonsuch.',
       },
       {
@@ -558,7 +561,7 @@ export const ARMADA_2027_PHASES = [
       },
       {
         label: '3. Scotland & Ireland Storm Wrecks',
-        note: 'Driven north into the Atlantic without storm anchors and short of fresh water after Drake’s 1587 Cadiz raid, 25+ ships wrecked in September gales — celebrated on Dutch Flavit Jehovah medals.',
+        note: 'Driven north into the Atlantic without storm anchors and short of fresh water after Drake’s 1587 Cadiz raid, 24+ ships wrecked in September gales — celebrated on Dutch Flavit Jehovah medals.',
         hint: 'Why did anchorless hulls wreck in September gales — and how did Flavit Jehovah medals spin it?',
       },
     ],
@@ -570,43 +573,43 @@ export const ARMADA_2027_GALLERY = [
   {
     path: '/images/aqa_elizabethan_england/l12_pine_armada_crescent.jpg',
     title: 'Crescent Formation (Plate II)',
-    caption: 'John Pine & C. Lemprière (1739, after 1590 tapestries). Shows tight defensive half-moon facing nimble English squadrons. Met CC0 1.0.',
+    caption: 'John Pine & C. Lemprière (1739, after 1590 tapestries). Shows tight defensive half-moon facing nimble English squadrons.',
     size: 'normal',
   },
   {
     path: '/images/aqa_elizabethan_england/l12_siege_of_antwerp_1585.jpg',
     title: 'Flanders Blockade (Antwerp)',
-    caption: 'Jan Luyken (1679, depicting 1584–85 Siege of Antwerp). Illustrates Flanders war & coastal blockade trapping Parma’s army. Rijksmuseum, PD.',
+    caption: 'Jan Luyken (1679, depicting 1584–85 Siege of Antwerp). Illustrates Flanders war & coastal blockade trapping Parma’s army.',
     size: 'normal',
   },
   {
     path: '/images/aqa_elizabethan_england/l12_pine_armada_calais.jpg',
     title: 'Calais Fireships (7–8 Aug)',
-    caption: 'John Pine (1739). Midnight blazing English hulks drifting downwind into crowded Spanish anchorage off Calais. Rijksmuseum, CC0 1.0.',
+    caption: 'John Pine (1739). Midnight blazing English hulks drifting downwind into crowded Spanish anchorage off Calais.',
     size: 'normal',
   },
   {
     path: '/images/aqa_elizabethan_england/l12_gravelines_broadsides.jpg',
     title: 'Battle of Gravelines (8 Aug)',
-    caption: 'Anonymous English School (late 16th c.). Close-range broadsides shattering scattered galleons off Flanders sands. PD.',
+    caption: 'Anonymous English School (late 16th c.). Close-range broadsides shattering scattered galleons off Flanders sands.',
     size: 'normal',
   },
   {
     path: '/images/aqa_elizabethan_england/l12_drake_cadiz_1587.jpg',
     title: 'Cadiz Raid Chart (April 1587)',
-    caption: 'Contemporary William Borough manuscript chart, State Paper Office. Shows harbour where Drake burned seasoned barrel staves. PD.',
+    caption: 'Contemporary William Borough manuscript chart, State Paper Office. Shows harbour where Drake burned seasoned barrel staves.',
     size: 'normal',
   },
   {
     path: '/images/aqa_elizabethan_england/l12_elizabeth_tilbury_speech.jpg',
     title: 'Tilbury Speech (9 Aug OS)',
-    caption: '19th-c. hand-coloured illustration depicting Elizabeth I addressing militia at Tilbury Fort (19 Aug NS). BM, PD.',
+    caption: '19th-c. hand-coloured illustration depicting Elizabeth I addressing militia at Tilbury Fort (19 Aug NS).',
     size: 'cameo-tall',
   },
   {
     path: '/images/aqa_elizabethan_england/l12_armada_thanksgiving_st_pauls.jpg',
     title: 'St Paul’s Thanksgiving',
-    caption: '19th-c. engraving ("T. R.") depicting November 1588 victory procession to St Paul’s Cathedral. PD.',
+    caption: '19th-c. engraving ("T. R.") depicting November 1588 victory procession to St Paul’s Cathedral.',
     size: 'cameo-wide',
   },
 ];
@@ -777,8 +780,8 @@ export const ARMADA_2027_QUIZ_SECTIONS = [
       { q: 'Why did England’s 1589 Counter-Armada against Portugal fail?', a: 'Struck by heavy <b>disease and storm losses</b>.', era: 'C7' },
       { q: 'Until what year did the wider Anglo-Spanish war actually continue?', a: 'Continued until peace in <b>1604</b>.', era: 'C7' },
       { q: 'Which English trading company grew from post-1588 maritime confidence?', a: 'The <b>East India Company</b> (1600).', era: 'C7' },
-      { q: 'In what decade were John Pine’s famous Armada engravings published?', a: 'Published in <b>1739</b> after 1590s tapestries.', era: 'C7' },
-      { q: 'In which century was van Wieringen’s Armada marine painting created?', a: 'Early <b>17th century</b> (c. 1620–25).', era: 'C7' },
+      { q: 'In which two later years did Philip II send further Armadas that were scattered by gales?', a: '<b>1596 and 1597</b>, showing war did not end in 1588.', era: 'C7' },
+      { q: 'Which famous English warship was captured by Spain’s rebuilt Atlantic fleet in 1591?', a: '<b>Revenge</b>, proving Spanish sea power remained formidable.', era: 'C7' },
       { q: 'What range advantage did long-barrelled English culverins hold over heavier Spanish cannon?', a: 'Fired smaller shot at <b>longer range</b> with flatter paths.', era: 'C7' },
     ],
   },
@@ -827,7 +830,7 @@ export const ARMADA_2027_WORKED_MODELS = [
       'In conclusion, September gales wrecked roughly a third of the Armada and shallow Flemish sands ruined Spain’s invasion junction, yet weather did not outweigh human military skill. Storms finished off a beaten fleet only because English seamanship, Calais fireships, Gravelines gunnery, and Dutch blockaders trapped Spain without anchors, repairs, or a northern port.',
     ],
     verdictLabel: 'Level 4 (16/16 · 0 SPaG)',
-    criteriaHit: ['Location: Dover Strait, Solent, Flemish shoals, Scotland & Ireland', 'Function: Escort blocked by sea & coastal defence', 'Structure & Design: Ply-tide breakout, race-built hulls, 4-wheel carriages', 'People: Howard, Drake, Hawkins, Nassau, Parma, Elizabeth', 'Culture & Events: Nonsuch 1585, Tilbury militia'],
+    criteriaHit: ['Location: Dover Strait, Solent, Flemish shoals, Scotland & Ireland', 'Function: Escort blocked by sea & coastal defence', 'Structure & Design: Plymouth tide breakout, race-built hulls, 4-wheel carriages', 'People: Howard, Drake, Hawkins, Nassau, Parma, Elizabeth', 'Culture & Events: Nonsuch 1585, Tilbury militia'],
     l3ToL4Note: 'Strongest AQA judgement distinguishes destruction from defeat: Atlantic weather caused the biggest shipwreck count, while human tactics created the anchorless crisis at Calais that made those storms lethal.',
   },
 ];
@@ -873,7 +876,7 @@ export const ARMADA_2027_UNSEEN_PACKS = [
     ],
     paragraphs: [
       'A study of the 1588 Spanish Armada gives strong evidence that strong royal leadership and Protestant resolve rallied Elizabethan England during acute danger. On 9 August Old Style, 19 August New Style, Queen Elizabeth rode before up to sixteen thousand militia gathered by the Earl of Leicester behind earthworks and a river chain boom at Tilbury, wearing burnished steel breastplate armour over white velvet. Backed by Burghley and Walsingham’s Privy Council coordinating coastal warning beacons from Cornwall to London, her appearance projected fearless majesty across Europe. Crucially, Philip II’s gamble that English Catholics would rise against a heretic queen failed; memories of northern plots such as Babington in 1586 had hardened loyalty, and Catholic gentry joined county militias to defend England. Later, November’s St Paul’s Thanksgiving and Dutch Flavit Jehovah victory medals cast survival as divine Protestant favour.',
-      'Yet treating 1588 purely as a triumph of flawless unity overlooks serious practical strains and internal friction. At sea, English captains sometimes clashed sharply; on 31 July Drake briefly broke night watch to capture the crippled treasure ship Rosario, angering Martin Frobisher. English warships also ran dangerously short of gunpowder during Channel chases, while sour beer, poor victualling, and outbreak of typhus killed thousands of sailors in home ports straight after the fighting ended. Nor did victory produce lasting security: the 1589 Counter-Armada collapsed off Portugal and expensive Spanish warfare continued until 1604, triggering steep 1590s tax resentment.',
+      'Yet treating 1588 purely as a triumph of flawless unity overlooks serious practical strains and internal friction. At sea, English captains sometimes clashed sharply; on 31 July Drake briefly broke night watch to capture the crippled treasure ship Rosario, angering Martin Frobisher. English warships also ran dangerously short of gunpowder during Channel chases, while sour beer, poor victualling, and an outbreak of typhus killed thousands of sailors in home ports straight after the fighting ended. Nor did victory produce lasting security: the 1589 Counter-Armada collapsed off Portugal and expensive Spanish warfare continued until 1604, triggering steep 1590s tax resentment.',
       'Moreover, unity and morale alone could never stop one hundred and thirty Spanish vessels crossing Dover Strait. England survived chiefly through hard material factors: Sir John Hawkins’s decade-long redesign of race-built galleons, compact four-wheeled truck carriages out-reloading Spanish siege carts at Gravelines, Justin of Nassau’s Dutch flyboats sealing Dunkirk under the 1585 Treaty of Nonsuch, and September Atlantic gales smashing anchorless hulls off Scotland and Ireland.',
       'In conclusion, the Armada campaign clearly shows strong royal leadership and genuine cross-faith national loyalty strengthening home defence from beacon hills to Tilbury Fort. However, propaganda masked real supply flaws, captain rivalries, and post-1588 war costs, meaning faith and leadership rallied the country while naval engineering, Dutch allies, and storms actually won the sea fight.',
     ],

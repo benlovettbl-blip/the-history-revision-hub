@@ -1076,14 +1076,14 @@
           "question": "How did the Soviet economic system differ fundamentally from American capitalism?",
           "q": "How did the Soviet economic system differ fundamentally from American capitalism?",
           "options": [
-            "One-party rule under Joseph Stalin with a state-run economy",
-            "Businesses competed freely on private stock markets",
-            "Voters chose between rival political parties every four years",
-            "Foreign trade was left entirely to private entrepreneurs"
+            "Western capitalism meant private firms; Soviet communism meant one-party rule.",
+            "Western capitalism banned free votes; Soviet communism promoted private stock markets.",
+            "Both powers backed free multiparty elections and privately owned banks.",
+            "Western capitalism abolished trade; Soviet communism relied on private farms."
           ],
-          "answer": "One-party rule under Joseph Stalin with a state-run economy",
-          "a": "One-party rule under Joseph Stalin with a state-run economy",
-          "explanation": "Soviet communism abolished private enterprise in favour of state ownership and Communist Party monopoly."
+          "answer": "Western capitalism meant private firms; Soviet communism meant one-party rule.",
+          "a": "Western capitalism meant private firms; Soviet communism meant one-party rule.",
+          "explanation": "Communism rejected private business in favour of state ownership and central five-year plans, clashing directly with US free-market capitalism."
         },
         {
           "stage": 1,
@@ -2632,8 +2632,8 @@
           {
             "stage": 1,
             "question": "How did the Soviet economic system differ fundamentally from American capitalism?",
-            "answer": "One-party rule under Joseph Stalin with a state-run economy",
-            "explanation": "Soviet communism abolished private enterprise in favour of state ownership and Communist Party monopoly."
+            "answer": "Western capitalism meant private firms; Soviet communism meant one-party rule.",
+            "explanation": "Communism rejected private business in favour of state ownership and central five-year plans, clashing directly with US free-market capitalism."
           },
           {
             "stage": 3,
@@ -4315,17 +4315,17 @@
         },
         {
           "stage": 2,
-          "question": "What were the American and British codenames for the 1948–49 Berlin Airlift?",
-          "q": "What were the American and British codenames for the 1948–49 Berlin Airlift?",
+          "question": "What vital supplies did Allied transport planes fly into West Berlin around the clock in 1948–49?",
+          "q": "What vital supplies did Allied transport planes fly into West Berlin around the clock in 1948–49?",
           "options": [
-            "Operation Vittles (US) and Operation Plainfare (UK)",
-            "Operation Overlord and Operation Barbarossa",
-            "Operation Rolling Thunder and Operation Focus",
-            "Operation Cyclone and Operation Able Archer"
+            "13,000 tons of coal and flour daily",
+            "Tanks, heavy shells, and fighter jets",
+            "Steel girders, cement, and warplanes",
+            "Gold bullion, banknotes, and grain seed"
           ],
-          "answer": "Operation Vittles (US) and Operation Plainfare (UK)",
-          "a": "Operation Vittles (US) and Operation Plainfare (UK)",
-          "explanation": "USAF Operation Vittles and RAF Operation Plainfare sustained West Berlin for nearly eleven months."
+          "answer": "13,000 tons of coal and flour daily",
+          "a": "13,000 tons of coal and flour daily",
+          "explanation": "Allied aircraft landed roughly every 90 seconds, delivering vital food, coal, fuel, and medicine to keep 2.1 million West Berliners alive."
         },
         {
           "stage": 2,
@@ -5672,9 +5672,9 @@
           },
           {
             "stage": 2,
-            "question": "What were the American and British codenames for the 1948–49 Berlin Airlift?",
-            "answer": "Operation Vittles (US) and Operation Plainfare (UK)",
-            "explanation": "USAF Operation Vittles and RAF Operation Plainfare sustained West Berlin for nearly eleven months."
+            "question": "What vital supplies did Allied transport planes fly into West Berlin around the clock in 1948–49?",
+            "answer": "13,000 tons of coal and flour daily",
+            "explanation": "Allied aircraft landed roughly every 90 seconds, delivering vital food, coal, fuel, and medicine to keep 2.1 million West Berliners alive."
           },
           {
             "stage": 3,
@@ -5740,17 +5740,17 @@
         },
         {
           "stage": 1,
-          "question": "What were the initials of Hungary’s hated Communist state security police under Rákosi?",
-          "q": "What were the initials of Hungary’s hated Communist state security police under Rákosi?",
+          "question": "What happened to Stalin’s bronze statue in Budapest when students marched on 23 October 1956?",
+          "q": "What happened to Stalin’s bronze statue in Budapest when students marched on 23 October 1956?",
           "options": [
-            "ÁVH",
-            "Stasi",
-            "CIA",
-            "NKVD"
+            "Students sawed it down to its empty boots.",
+            "Soviet troops shipped it safely back to Moscow.",
+            "Hungarians gilded it gold to praise new reforms.",
+            "Church leaders locked it inside St Stephen’s Hall."
           ],
-          "answer": "ÁVH",
-          "a": "ÁVH",
-          "explanation": "The ÁVH arrested over 380,000 Hungarians and executed thousands of suspected opponents."
+          "answer": "Students sawed it down to its empty boots.",
+          "a": "Students sawed it down to its empty boots.",
+          "explanation": "Demanding free votes during the 1956 Hungarian Uprising, Budapest students tore down Stalin’s towering bronze statue, leaving only his boots."
         },
         {
           "stage": 1,
@@ -5848,17 +5848,17 @@
         },
         {
           "stage": 3,
-          "question": "Alongside protecting the Soviet buffer zone, what political pressure pushed Khrushchev to launch Operation Whirlwind in November 1956?",
-          "q": "Alongside protecting the Soviet buffer zone, what political pressure pushed Khrushchev to launch Operation Whirlwind in November 1956?",
+          "question": "Alongside protecting the Soviet buffer zone, what political pressure pushed Khrushchev to send tanks into Hungary in November 1956?",
+          "q": "Alongside protecting the Soviet buffer zone, what political pressure pushed Khrushchev to send tanks into Hungary in November 1956?",
           "options": [
             "Kremlin hawks and Chinese leader Mao Zedong pressed Khrushchev to hold the bloc",
             "The United Nations Security Council ordered Moscow to restore order in Budapest",
-            "President Eisenhower privately urged Khrushchev to crush Nagy's government",
-            "Austria threatened to close its border if Hungary became neutral"
+            "President Eisenhower privately urged Khrushchev to crush Nagy’s government",
+            "Austria threatened to close its border if Hungary became a neutral nation"
           ],
           "answer": "Kremlin hawks and Chinese leader Mao Zedong pressed Khrushchev to hold the bloc",
           "a": "Kremlin hawks and Chinese leader Mao Zedong pressed Khrushchev to hold the bloc",
-          "explanation": "Khrushchev faced intense pressure from Kremlin hardliners and Chinese leader Mao Zedong, who demanded decisive military force to stop Hungary from weakening the Communist bloc."
+          "explanation": "Soviet hardliners and Mao Zedong urged Khrushchev not to look weak after the Secret Speech, pushing him to crush Nagy’s reforms."
         },
         {
           "stage": 3,
@@ -7454,9 +7454,9 @@
           },
           {
             "stage": 1,
-            "question": "What were the initials of Hungary’s hated Communist state security police under Rákosi?",
-            "answer": "ÁVH",
-            "explanation": "The ÁVH arrested over 380,000 Hungarians and executed thousands of suspected opponents."
+            "question": "What happened to Stalin’s bronze statue in Budapest when students marched on 23 October 1956?",
+            "answer": "Students sawed it down to its empty boots.",
+            "explanation": "Demanding free votes during the 1956 Hungarian Uprising, Budapest students tore down Stalin’s towering bronze statue, leaving only his boots."
           },
           {
             "stage": 2,
@@ -7466,9 +7466,9 @@
           },
           {
             "stage": 3,
-            "question": "Alongside protecting the Soviet buffer zone, what political pressure pushed Khrushchev to launch Operation Whirlwind in November 1956?",
+            "question": "Alongside protecting the Soviet buffer zone, what political pressure pushed Khrushchev to send tanks into Hungary in November 1956?",
             "answer": "Kremlin hawks and Chinese leader Mao Zedong pressed Khrushchev to hold the bloc",
-            "explanation": "Khrushchev faced intense pressure from Kremlin hardliners and Chinese leader Mao Zedong, who demanded decisive military force to stop Hungary from weakening the Communist bloc."
+            "explanation": "Soviet hardliners and Mao Zedong urged Khrushchev not to look weak after the Secret Speech, pushing him to crush Nagy’s reforms."
           },
           {
             "stage": 4,
@@ -9251,18 +9251,18 @@
           "explanation": "Soviet purchases of Cuban sugar alongside shipments of crude oil, machinery, and conventional weapons tied Havana to Moscow."
         },
         {
-          "stage": 2,
-          "question": "What was the name of the CIA-trained force of 1,400 Cuban exiles that landed at the Bay of Pigs in April 1961?",
-          "q": "What was the name of the CIA-trained force of 1,400 Cuban exiles that landed at the Bay of Pigs in April 1961?",
+          "stage": 3,
+          "question": "What naval tactic did President Kennedy order around Cuba in October 1962 to stop Soviet missile ships arriving?",
+          "q": "What naval tactic did President Kennedy order around Cuba in October 1962 to stop Soviet missile ships arriving?",
           "options": [
-            "Brigade 2506",
-            "Operation Vittles",
-            "The Lublin Committee",
-            "The ÁVH"
+            "A 500-mile naval quarantine around Cuba",
+            "An immediate full invasion across Havana",
+            "A nuclear missile strike on Cuban pads",
+            "An airborne parachute drop onto Santiago"
           ],
-          "answer": "Brigade 2506",
-          "a": "Brigade 2506",
-          "explanation": "Trained in Guatemala by the CIA, 1,400 Cuban exiles of Brigade 2506 landed at the Bay of Pigs on 17 April 1961."
+          "answer": "A 500-mile naval quarantine around Cuba",
+          "a": "A 500-mile naval quarantine around Cuba",
+          "explanation": "Rejecting airstrikes, Kennedy ordered a naval “quarantine” around Cuba so Soviet ships carrying missile parts could not reach port."
         },
         {
           "stage": 2,
@@ -10707,21 +10707,21 @@
           },
           {
             "stage": 2,
-            "question": "What was the name of the CIA-trained force of 1,400 Cuban exiles that landed at the Bay of Pigs in April 1961?",
-            "answer": "Brigade 2506",
-            "explanation": "Trained in Guatemala by the CIA, 1,400 Cuban exiles of Brigade 2506 landed at the Bay of Pigs on 17 April 1961."
-          },
-          {
-            "stage": 2,
             "question": "How quickly did Castro’s 20,000 Cuban troops defeat the CIA-backed Bay of Pigs landing in April 1961?",
             "answer": "Within 72 hours",
             "explanation": "Deprived of US air cover and popular Cuban support, Brigade 2506 surrendered within 72 hours with 1,189 exiles captured."
           },
           {
+            "stage": 2,
+            "question": "What ideological declaration did Fidel Castro make in December 1961 following the Bay of Pigs invasion?",
+            "answer": "Declared Cuba Communist (Marxist-Leninist)",
+            "explanation": "Convinced Washington would invade again with regular US troops, Castro declared himself a Marxist-Leninist in December 1961 and sought Soviet protection."
+          },
+          {
             "stage": 3,
-            "question": "What was the name of President Kennedy’s secret crisis committee convened during the Thirteen Days?",
-            "answer": "ExComm",
-            "explanation": "The Executive Committee of the National Security Council (ExComm) debated airstrikes, invasion, diplomacy, and naval quarantine."
+            "question": "What naval tactic did President Kennedy order around Cuba in October 1962 to stop Soviet missile ships arriving?",
+            "answer": "A 500-mile naval quarantine around Cuba",
+            "explanation": "Rejecting airstrikes, Kennedy ordered a naval “quarantine” around Cuba so Soviet ships carrying missile parts could not reach port."
           },
           {
             "stage": 4,
@@ -10785,18 +10785,18 @@
           "explanation": "After police beatings and stagnation discredited Novotný, Brezhnev expected Russian-educated Communist Dubček to revive socialism's popularity safely."
         },
         {
-          "stage": 1,
-          "question": "What were the initials of Czechoslovakia’s feared Communist secret police?",
-          "q": "What were the initials of Czechoslovakia’s feared Communist secret police?",
+          "stage": 2,
+          "question": "Which political right did Dubček restore in spring 1968 that alarmed Moscow most?",
+          "q": "Which political right did Dubček restore in spring 1968 that alarmed Moscow most?",
           "options": [
-            "StB",
-            "ÁVH",
-            "CIA",
-            "ARVN"
+            "Ending press, radio, and TV censorship",
+            "Leaving the Warsaw Pact alliance immediately",
+            "Placing American missiles inside Prague parks",
+            "Selling Czech steelworks to West German banks"
           ],
-          "answer": "StB",
-          "a": "StB",
-          "explanation": "The StB (Státní bezpečnost) enforced strict press censorship and arrested critics of Novotný’s Stalinist regime."
+          "answer": "Ending press, radio, and TV censorship",
+          "a": "Ending press, radio, and TV censorship",
+          "explanation": "Abolishing censorship unleashed fierce public criticism of Communism on TV and in print, terrifying Brezhnev and neighbouring rulers."
         },
         {
           "stage": 1,
@@ -10869,18 +10869,18 @@
           "explanation": "Adopted in April 1968, the Action Programme abolished censorship, rehabilitated purge victims, and decentralised economic planning."
         },
         {
-          "stage": 2,
-          "question": "Which Czechoslovak economist led plans for market decentralisation and consumer production in 1968?",
-          "q": "Which Czechoslovak economist led plans for market decentralisation and consumer production in 1968?",
+          "stage": 3,
+          "question": "Why did Dubček promise in 1968 that Czechoslovakia would NOT leave the Warsaw Pact?",
+          "q": "Why did Dubček promise in 1968 that Czechoslovakia would NOT leave the Warsaw Pact?",
           "options": [
-            "Ota Šik",
-            "Nikolai Novikov",
-            "George Kennan",
-            "Lavrentiy Beria"
+            "He remembered Soviet tanks crushing Imre Nagy in Hungary in 1956.",
+            "Czechoslovakia already held NATO protection alongside West Germany.",
+            "He trusted Stalin personally to guard Czech economic independence.",
+            "He planned to merge Czech armies with neutral Austria."
           ],
-          "answer": "Ota Šik",
-          "a": "Ota Šik",
-          "explanation": "Economist Ota Šik designed market-socialist reforms allowing factories greater freedom to meet consumer demand and trade."
+          "answer": "He remembered Soviet tanks crushing Imre Nagy in Hungary in 1956.",
+          "a": "He remembered Soviet tanks crushing Imre Nagy in Hungary in 1956.",
+          "explanation": "Remembering Hungary’s fate in 1956, Dubček repeatedly promised Moscow that Czechoslovakia would remain loyal to Communism and the Warsaw Pact."
         },
         {
           "stage": 3,
@@ -12285,28 +12285,16 @@
         "derived_from_prev": true,
         "items": [
           {
-            "stage": 1,
-            "question": "What were the initials of Czechoslovakia’s feared Communist secret police?",
-            "answer": "StB",
-            "explanation": "The StB (Státní bezpečnost) enforced strict press censorship and arrested critics of Novotný’s Stalinist regime."
+            "stage": 2,
+            "question": "Which political right did Dubček restore in spring 1968 that alarmed Moscow most?",
+            "answer": "Ending press, radio, and TV censorship",
+            "explanation": "Abolishing censorship unleashed fierce public criticism of Communism on TV and in print, terrifying Brezhnev and neighbouring rulers."
           },
           {
             "stage": 2,
             "question": "Who replaced Antonín Novotný as First Secretary of the Czechoslovak Communist Party on 5 January 1968?",
             "answer": "Alexander Dubček",
             "explanation": "Reform-minded Slovak Communist Alexander Dubček became First Secretary in January 1968 with Brezhnev’s initial acquiescence."
-          },
-          {
-            "stage": 2,
-            "question": "What famous slogan summed up Alexander Dubček’s goal during the 1968 Prague Spring?",
-            "answer": "\"Socialism with a human face\"",
-            "explanation": "Dubček wanted to keep socialism while removing fear, censorship, and StB repression so citizens willingly supported the system."
-          },
-          {
-            "stage": 3,
-            "question": "Which 1956 Eastern Bloc leader’s fatal mistake was Dubček determined NOT to repeat?",
-            "answer": "Imre Nagy in Hungary",
-            "explanation": "Imre Nagy’s November 1956 announcement leaving the Warsaw Pact had triggered immediate Soviet invasion and Nagy’s execution."
           },
           {
             "stage": 4,
@@ -12319,6 +12307,18 @@
             "question": "Which two hardline Eastern Bloc neighbours pressed Brezhnev hardest to crush Dubček’s reforms?",
             "answer": "Walter Ulbricht (GDR) and Władysław Gomułka (Poland)",
             "explanation": "East Germany’s Ulbricht and Poland’s Gomułka feared uncensored Czech reforms would spark uprisings in their own states."
+          },
+          {
+            "stage": 1,
+            "question": "How did Comecon policies damage ordinary Czechoslovak living standards during the 1960s?",
+            "answer": "Prioritising heavy industry for Moscow over consumer goods",
+            "explanation": "Comecon required Czechoslovakia to supply raw materials and heavy machinery to the USSR rather than producing domestic consumer goods."
+          },
+          {
+            "stage": 3,
+            "question": "Why did Dubček promise in 1968 that Czechoslovakia would NOT leave the Warsaw Pact?",
+            "answer": "He remembered Soviet tanks crushing Imre Nagy in Hungary in 1956.",
+            "explanation": "Remembering Hungary’s fate in 1956, Dubček repeatedly promised Moscow that Czechoslovakia would remain loyal to Communism and the Warsaw Pact."
           },
           {
             "stage": 5,
@@ -12352,17 +12352,17 @@
       "quiz": [
         {
           "stage": 1,
-          "question": "Why did the Soviet Politburo vote for armed intervention in Czechoslovakia after the Čierna nad Tisou and Bratislava summits in August 1968?",
-          "q": "Why did the Soviet Politburo vote for armed intervention in Czechoslovakia after the Čierna nad Tisou and Bratislava summits in August 1968?",
+          "question": "Why did Soviet leaders decide to invade Czechoslovakia in August 1968 despite Dubček’s promise to stay in the Warsaw Pact?",
+          "q": "Why did Soviet leaders decide to invade Czechoslovakia in August 1968 despite Dubček’s promise to stay in the Warsaw Pact?",
           "options": [
-            "Czechoslovakia had formally announced its immediate withdrawal from the Warsaw Pact alliance",
-            "They decided Dubček would never restore press bans or quiet critics",
-            "West German armoured units had crossed into northern Bohemia to defend the reformers",
-            "President Ludvík Svoboda secretly invited Red Army divisions to arrest Alexander Dubček"
+            "Dubček would never restore press bans or quiet anti-Soviet critics.",
+            "Czechoslovakia had formally quit the Warsaw Pact defence alliance.",
+            "West German tank divisions crossed into northern Bohemia directly.",
+            "American bombers threatened Prague unless Moscow sent troops in."
           ],
-          "answer": "They decided Dubček would never restore press bans or quiet critics",
-          "a": "They decided Dubček would never restore press bans or quiet critics",
-          "explanation": "Although Dubček never tried to leave the Warsaw Pact, the summits convinced Brezhnev and the Politburo that he would not restore press censorship or curb anti-Soviet criticism."
+          "answer": "Dubček would never restore press bans or quiet anti-Soviet critics.",
+          "a": "Dubček would never restore press bans or quiet anti-Soviet critics.",
+          "explanation": "Despite Dubček’s loyalty pledges, Brezhnev and neighbouring leaders feared free speech and democratic reforms would unravel Soviet control."
         },
         {
           "stage": 1,
@@ -12398,18 +12398,18 @@
           "explanation": "Troops from the USSR, Poland, Hungary, and Bulgaria crossed the border while Romania refused to take part."
         },
         {
-          "stage": 1,
-          "question": "What order did President Ludvík Svoboda give the Czechoslovak army on 20–21 August 1968?",
-          "q": "What order did President Ludvík Svoboda give the Czechoslovak army on 20–21 August 1968?",
+          "stage": 4,
+          "question": "What immediate fate befell Alexander Dubček when Soviet troops entered Prague in August 1968?",
+          "q": "What immediate fate befell Alexander Dubček when Soviet troops entered Prague in August 1968?",
           "options": [
-            "Stay in barracks and hold their fire",
-            "Fight street-by-street across Prague",
-            "Invade East Germany immediately",
-            "Appeal for NATO paratroopers"
+            "Flown to Russia and forced to sign the Moscow Protocol",
+            "Tried secretly in Budapest and executed beside Imre Nagy",
+            "Escaped safely to West Berlin to lead exile broadcasts",
+            "Defeated Soviet tanks and stayed party chief until 1980"
           ],
-          "answer": "Stay in barracks and hold their fire",
-          "a": "Stay in barracks and hold their fire",
-          "explanation": "Keeping the Czechoslovak army in barracks prevented a futile military bloodbath against 500,000 Warsaw Pact soldiers."
+          "answer": "Flown to Russia and forced to sign the Moscow Protocol",
+          "a": "Flown to Russia and forced to sign the Moscow Protocol",
+          "explanation": "Soviet troops arrested Dubček and flew him to Moscow to sign the Moscow Protocol; unlike Nagy, he lived and was demoted after 1969."
         },
         {
           "stage": 2,
@@ -12455,17 +12455,17 @@
         },
         {
           "stage": 3,
-          "question": "In which Soviet newspaper was the justification known as the Brezhnev Doctrine first published in September 1968?",
-          "q": "In which Soviet newspaper was the justification known as the Brezhnev Doctrine first published in September 1968?",
+          "question": "Why did China strongly condemn the August 1968 Soviet invasion of Czechoslovakia?",
+          "q": "Why did China strongly condemn the August 1968 Soviet invasion of Czechoslovakia?",
           "options": [
-            "Pravda",
-            "Litreární listy",
-            "Izvestia Weekly",
-            "L’Humanité"
+            "China feared Moscow might use the Brezhnev Doctrine to justify invading China.",
+            "China wanted Czechoslovakia to join NATO and trade freely with Washington.",
+            "China had sent troops to defend Prague alongside American tank divisions.",
+            "China opposed East German tourism entering Czech spa towns each summer."
           ],
-          "answer": "Pravda",
-          "a": "Pravda",
-          "explanation": "Pravda published the doctrine on 26 September 1968 before Brezhnev proclaimed it formally in Warsaw in November 1968."
+          "answer": "China feared Moscow might use the Brezhnev Doctrine to justify invading China.",
+          "a": "China feared Moscow might use the Brezhnev Doctrine to justify invading China.",
+          "explanation": "With Sino-Soviet tensions boiling over, Beijing feared Moscow’s claim to intervene in “wayward” socialist states could be aimed at China."
         },
         {
           "stage": 3,
@@ -14150,33 +14150,33 @@
           },
           {
             "stage": 3,
-            "question": "In which Soviet newspaper was the justification known as the Brezhnev Doctrine first published in September 1968?",
-            "answer": "Pravda",
-            "explanation": "Pravda published the doctrine on 26 September 1968 before Brezhnev proclaimed it formally in Warsaw in November 1968."
-          },
-          {
-            "stage": 3,
             "question": "What core rule did the 1968 Brezhnev Doctrine impose on every Warsaw Pact satellite state?",
             "answer": "Maintain one-party Communist rule and Warsaw Pact membership",
             "explanation": "The Brezhnev Doctrine declared Warsaw Pact states had a duty to intervene militarily whenever one-party socialism was threatened."
           },
           {
             "stage": 4,
-            "question": "Which 20-year-old Prague student set himself alight in Wenceslas Square on 16 January 1969 in protest?",
-            "answer": "Jan Palach",
-            "explanation": "History student Jan Palach set himself on fire in Wenceslas Square in January 1969 to rouse citizens against returning censorship."
+            "question": "What immediate fate befell Alexander Dubček when Soviet troops entered Prague in August 1968?",
+            "answer": "Flown to Russia and forced to sign the Moscow Protocol",
+            "explanation": "Soviet troops arrested Dubček and flew him to Moscow to sign the Moscow Protocol; unlike Nagy, he lived and was demoted after 1969."
           },
           {
             "stage": 1,
-            "question": "Why did the Soviet Politburo vote for armed intervention in Czechoslovakia after the Čierna nad Tisou and Bratislava summits in August 1968?",
-            "answer": "They decided Dubček would never restore press bans or quiet critics",
-            "explanation": "Although Dubček never tried to leave the Warsaw Pact, the summits convinced Brezhnev and the Politburo that he would not restore press censorship or curb anti-Soviet criticism."
+            "question": "Why did Soviet leaders decide to invade Czechoslovakia in August 1968 despite Dubček’s promise to stay in the Warsaw Pact?",
+            "answer": "Dubček would never restore press bans or quiet anti-Soviet critics.",
+            "explanation": "Despite Dubček’s loyalty pledges, Brezhnev and neighbouring leaders feared free speech and democratic reforms would unravel Soviet control."
           },
           {
             "stage": 2,
             "question": "How did ordinary Czechoslovaks respond to Dubček’s call for peaceful passive resistance in August 1968?",
             "answer": "Painting out road signs, spinning arrows back toward Moscow, and running secret radio",
             "explanation": "Citizens removed or repainted road signs to confuse tank columns, argued with soldiers in Russian, and broadcast from hidden studios."
+          },
+          {
+            "stage": 3,
+            "question": "Why did China strongly condemn the August 1968 Soviet invasion of Czechoslovakia?",
+            "answer": "China feared Moscow might use the Brezhnev Doctrine to justify invading China.",
+            "explanation": "With Sino-Soviet tensions boiling over, Beijing feared Moscow’s claim to intervene in “wayward” socialist states could be aimed at China."
           },
           {
             "stage": 5,
@@ -14353,18 +14353,18 @@
           "explanation": "An American Apollo capsule docked with a Soviet Soyuz spacecraft on 17 July 1975 in a televised symbol of Détente."
         },
         {
-          "stage": 3,
-          "question": "Which two commanders shook hands through the open orbital hatch during the July 1975 docking?",
-          "q": "Which two commanders shook hands through the open orbital hatch during the July 1975 docking?",
+          "stage": 4,
+          "question": "Why did critics argue the 1975 Helsinki Accords offered weak guarantees of human rights in Eastern Europe?",
+          "q": "Why did critics argue the 1975 Helsinki Accords offered weak guarantees of human rights in Eastern Europe?",
           "options": [
-            "Thomas Stafford and Alexei Leonov",
-            "Neil Armstrong and Yuri Gagarin",
-            "John Glenn and Valentina Tereshkova",
-            "Buzz Aldrin and Gherman Titov"
+            "Moscow dismissed Basket 3 rights pledges as empty words.",
+            "Basket 3 banned dissidents from printing newsletters or protests.",
+            "Western states refused to recognise European post-war borders.",
+            "President Ford withdrew the accords from Senate approval."
           ],
-          "answer": "Thomas Stafford and Alexei Leonov",
-          "a": "Thomas Stafford and Alexei Leonov",
-          "explanation": "US commander Thomas Stafford and Soviet cosmonaut Alexei Leonov shook hands in orbit live on global television."
+          "answer": "Moscow dismissed Basket 3 rights pledges as empty words.",
+          "a": "Moscow dismissed Basket 3 rights pledges as empty words.",
+          "explanation": "Although dissidents used Basket 3 to shame Moscow, Helsinki was a non-binding pledge rather than enforceable international law."
         },
         {
           "stage": 3,
@@ -15765,22 +15765,23 @@
             "explanation": "An American Apollo capsule docked with a Soviet Soyuz spacecraft on 17 July 1975 in a televised symbol of Détente."
           },
           {
-            "stage": 4,
-            "question": "What did Basket 1 of the August 1975 Helsinki Accords establish regarding Europe?",
-            "answer": "European borders were inviolable, recognising East Germany",
-            "explanation": "Basket 1 formally accepted Europe’s post-1945 frontiers and recognised Communist East Germany, fulfilling a long-held Soviet diplomatic goal."
-          },
-          {
-            "stage": 5,
-            "question": "Which issue did President Jimmy Carter place at the heart of US foreign policy from January 1977?",
-            "answer": "Human rights",
-            "explanation": "Carter wrote to dissident Andrei Sakharov and linked Soviet trade to human rights, angering Brezhnev."
-          },
-          {
             "stage": 5,
             "question": "In which two African countries did Soviet-backed Communist interventions anger US Senators in the late 1970s?",
             "answer": "Angola and Ethiopia",
             "explanation": "Soviet arms and Cuban troops in Angola and Ethiopia convinced US hawks that Moscow was exploiting Détente."
+          },
+          {
+            "stage": 4,
+            "question": "Why did critics argue the 1975 Helsinki Accords offered weak guarantees of human rights in Eastern Europe?",
+            "answer": "Moscow dismissed Basket 3 rights pledges as empty words.",
+            "explanation": "Although dissidents used Basket 3 to shame Moscow, Helsinki was a non-binding pledge rather than enforceable international law."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did the 1975 European security conference produce both a Soviet gain and an unexpected setback?",
+            "answer": "Basket 1 confirmed borders while Basket 3 human rights shamed Moscow",
+            "explanation": "Basket 1 recognised Moscow's Eastern European borders, yet Basket 3 human rights commitments gave dissidents legal grounds to expose Soviet repression."
           },
           {
             "stage": 5,
@@ -15794,17 +15795,17 @@
       "quiz": [
         {
           "stage": 1,
-          "question": "Which April 1978 coup first brought the pro-Soviet Communist PDPA party to power in Afghanistan?",
-          "q": "Which April 1978 coup first brought the pro-Soviet Communist PDPA party to power in Afghanistan?",
+          "question": "What name was given to the Afghan guerrilla fighters armed by the USA to fight Soviet troops?",
+          "q": "What name was given to the Afghan guerrilla fighters armed by the USA to fight Soviet troops?",
           "options": [
-            "The Saur Revolution",
-            "The Prague Spring",
-            "The Velvet Revolution",
-            "The Bay of Pigs"
+            "The Mujahideen",
+            "The Viet Cong",
+            "The Solidarnosc",
+            "The Red Brigades"
           ],
-          "answer": "The Saur Revolution",
-          "a": "The Saur Revolution",
-          "explanation": "In April 1978 the Saur Revolution installed Communist leader Nur Muhammad Taraki in Kabul, sparking fierce Islamic resistance."
+          "answer": "The Mujahideen",
+          "a": "The Mujahideen",
+          "explanation": "Backed by billions in US weapons and aid, Muslim guerrilla fighters known as the Mujahideen waged a fierce war against Soviet occupation."
         },
         {
           "stage": 1,
@@ -15897,17 +15898,17 @@
         },
         {
           "stage": 2,
-          "question": "What was the codename of the covert CIA programme channelling money and weapons to the Afghan Mujahideen?",
-          "q": "What was the codename of the covert CIA programme channelling money and weapons to the Afghan Mujahideen?",
+          "question": "Why did the Soviet war in Afghanistan turn into a costly ten-year quagmire during the 1980s?",
+          "q": "Why did the Soviet war in Afghanistan turn into a costly ten-year quagmire during the 1980s?",
           "options": [
-            "Operation Cyclone",
-            "Operation Vittles",
-            "Operation Mongoose",
-            "Operation Barbarossa"
+            "Secret cash and guns slipped via Pakistan armed the Mujahideen.",
+            "NATO armies invaded Kabul directly across Iran’s western border.",
+            "Soviet jets ran out of fuel within six months of arrival.",
+            "Chinese troops occupied northern Soviet oilfields until 1989."
           ],
-          "answer": "Operation Cyclone",
-          "a": "Operation Cyclone",
-          "explanation": "Under CIA Operation Cyclone, Washington funnelled arms and funds via Pakistan to bleed Soviet forces in Afghanistan."
+          "answer": "Secret cash and guns slipped via Pakistan armed the Mujahideen.",
+          "a": "Secret cash and guns slipped via Pakistan armed the Mujahideen.",
+          "explanation": "Supplying US arms and training helped Mujahideen guerrillas bleed Soviet finances, morale, and troops for almost a decade."
         },
         {
           "stage": 3,
@@ -17249,9 +17250,9 @@
         "items": [
           {
             "stage": 1,
-            "question": "Which April 1978 coup first brought the pro-Soviet Communist PDPA party to power in Afghanistan?",
-            "answer": "The Saur Revolution",
-            "explanation": "In April 1978 the Saur Revolution installed Communist leader Nur Muhammad Taraki in Kabul, sparking fierce Islamic resistance."
+            "question": "What name was given to the Afghan guerrilla fighters armed by the USA to fight Soviet troops?",
+            "answer": "The Mujahideen",
+            "explanation": "Backed by billions in US weapons and aid, Muslim guerrilla fighters known as the Mujahideen waged a fierce war against Soviet occupation."
           },
           {
             "stage": 1,
@@ -18965,17 +18966,17 @@
         },
         {
           "stage": 1,
-          "question": "Who became the Eastern Bloc’s first non-communist Prime Minister since 1948 in Poland in August 1989?",
-          "q": "Who became the Eastern Bloc’s first non-communist Prime Minister since 1948 in Poland in August 1989?",
+          "question": "On what exact date did crowds finally break through and open the Berlin Wall?",
+          "q": "On what exact date did crowds finally break through and open the Berlin Wall?",
           "options": [
-            "Tadeusz Mazowiecki",
-            "Erich Honecker",
-            "Nicolae Ceaușescu",
-            "Egon Krenz"
+            "9 November 1989",
+            "13 August 1961",
+            "26 June 1963",
+            "25 December 1991"
           ],
-          "answer": "Tadeusz Mazowiecki",
-          "a": "Tadeusz Mazowiecki",
-          "explanation": "Solidarity adviser Tadeusz Mazowiecki became Polish Prime Minister, proving Gorbachev would tolerate non-communist governments."
+          "answer": "9 November 1989",
+          "a": "9 November 1989",
+          "explanation": "After East Germany bungled a travel-rule announcement, jubilant crowds poured through the Berlin Wall crossings on 9 November 1989."
         },
         {
           "stage": 1,
@@ -19011,18 +19012,18 @@
           "explanation": "As thousands fled via Hungary and marched in East German cities, Gorbachev refused troop intervention, toppling Honecker and triggering the 9 November breach."
         },
         {
-          "stage": 2,
-          "question": "Who replaced hardliner Erich Honecker as East German leader in October 1989 shortly before the Wall fell?",
-          "q": "Who replaced hardliner Erich Honecker as East German leader in October 1989 shortly before the Wall fell?",
+          "stage": 5,
+          "question": "On what date did Mikhail Gorbachev resign and the Soviet Union formally dissolve?",
+          "q": "On what date did Mikhail Gorbachev resign and the Soviet Union formally dissolve?",
           "options": [
-            "Egon Krenz",
-            "Walter Ulbricht",
-            "Helmut Kohl",
-            "Willy Brandt"
+            "25 December 1991",
+            "9 November 1989",
+            "8 December 1987",
+            "20 August 1991"
           ],
-          "answer": "Egon Krenz",
-          "a": "Egon Krenz",
-          "explanation": "The East German Politburo replaced Honecker with Egon Krenz in October 1989 in a failed attempt to calm public protests."
+          "answer": "25 December 1991",
+          "a": "25 December 1991",
+          "explanation": "Following the failed August coup and republic independence votes, Gorbachev resigned on 25 December 1991, ending the Soviet Union."
         },
         {
           "stage": 2,

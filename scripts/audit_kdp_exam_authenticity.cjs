@@ -377,17 +377,17 @@ const DEFAULT_RAPID_RECAP_DIR = path.join(ROOT, 'data', 'rapid_recap');
 const PAPER_RULES = {
   // ---- Pearson Edexcel GCSE (9-1) 1HI0 — Paper 1 (Thematic + Historic Environment) ----
   edexcel_medicine: { board: 'edexcel_1hi0', specCode: '11', paper: 'p1', label: 'Edexcel Paper 1 (Option 11)', maxYear: 2026, publishedLock: true },
-  crime_punishment: { board: 'edexcel_1hi0', specCode: '10', paper: 'p1', label: 'Edexcel Paper 1 (Option 10)', maxYear: 2026 },
+  crime_punishment: { board: 'edexcel_1hi0', specCode: '10', paper: 'p1', label: 'Edexcel Paper 1 (Option 10)', maxYear: 2026, publishedLock: true },
   warfare_british_society: { board: 'edexcel_1hi0', specCode: '12', paper: 'p1', label: 'Edexcel Paper 1 (Option 12)', maxYear: 2026 },
   migrants_britain: { board: 'edexcel_1hi0', specCode: '13', paper: 'p1', label: 'Edexcel Paper 1 (Option 13)', maxYear: 2026 },
   // ---- Pearson Edexcel GCSE (9-1) 1HI0 — Paper 2B (British Depth Study) ----
-  eee: { board: 'edexcel_1hi0', specCode: 'B4', paper: 'p2b', label: 'Edexcel Paper 2B (Option B4)', maxYear: 1588 },
+  eee: { board: 'edexcel_1hi0', specCode: 'B4', paper: 'p2b', label: 'Edexcel Paper 2B (Option B4)', maxYear: 1588, publishedLock: true },
   anglo_saxon_norman: { board: 'edexcel_1hi0', specCode: 'B1', paper: 'p2b', label: 'Edexcel Paper 2B (Option B1)', maxYear: 1088 },
   richard_and_john: { board: 'edexcel_1hi0', specCode: 'B2', paper: 'p2b', label: 'Edexcel Paper 2B (Option B2)', maxYear: 1216 },
   henry_viii_ministers: { board: 'edexcel_1hi0', specCode: 'B3', paper: 'p2b', label: 'Edexcel Paper 2B (Option B3)', maxYear: 1540 },
   // ---- Pearson Edexcel GCSE (9-1) 1HI0 — Paper 2P (Period Study) ----
-  cme_new: { board: 'edexcel_1hi0', specCode: 'P5', paper: 'p2p', label: 'Edexcel Paper 2P (Option P5)', maxYear: 1995 },
-  gcse_cold_war: { board: 'edexcel_1hi0', specCode: 'P4', paper: 'p2p', label: 'Edexcel Paper 2P (Option P4)', maxYear: 1991 },
+  cme_new: { board: 'edexcel_1hi0', specCode: 'P5', paper: 'p2p', label: 'Edexcel Paper 2P (Option P5)', maxYear: 1995, publishedLock: true },
+  gcse_cold_war: { board: 'edexcel_1hi0', specCode: 'P4', paper: 'p2p', label: 'Edexcel Paper 2P (Option P4)', maxYear: 1991, publishedLock: true },
   spain_new_world: { board: 'edexcel_1hi0', specCode: 'P1', paper: 'p2p', label: 'Edexcel Paper 2P (Option P1)', maxYear: 1555 },
   british_america: { board: 'edexcel_1hi0', specCode: 'P2', paper: 'p2p', label: 'Edexcel Paper 2P (Option P2)', maxYear: 1783 },
   american_west: { board: 'edexcel_1hi0', specCode: 'P3', paper: 'p2p', label: 'Edexcel Paper 2P (Option P3)', maxYear: 1895 },

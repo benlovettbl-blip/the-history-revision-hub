@@ -54,10 +54,10 @@ export const WEIMAR_META = {
   paperShort: 'Paper 3',
   optionShort: 'Option 31',
   spineCode: 'P3 · 31',
-  archiveStampRef: 'CATALOGUE REF: HS-31-1918',
-  archiveStampNote: '100% REAL ARCHIVES · 0% AI-GENERATED PHOTOS.',
+  archiveStampRef: 'EDEXCEL GCSE HISTORY (1HI0/31)',
+  archiveStampNote: 'PAPER 3 · 52 MARKS (INC. 4 SPaG)',
   ownerLostLine:
-    'If found, please return to the owner above promptly before their next mock.',
+    'If found, please return promptly to the owner above before their next mock.',
   retestCuratorNote:
     'Curator’s note: Even historians double-check whether the Dawes Plan was 1924 and the Young Plan was 1929. Write your tricky ones here.',
   examinerWarning:
@@ -92,10 +92,16 @@ export const WEIMAR_META = {
   practiceShortTitle: 'Unseen Paper 3 + Grade 9 Models',
   practiceFullBlurb:
     'Exam Technique Cheat Sheet, 6 Annotated Models, full 52-mark Unseen Paper + 8 Ruled Writing Pages, Grade 9 Answers & Instant Feedback QR.',
+  backCoverV2Spec: 'EDEXCEL 1HI0/31 · PAPER 3 (52 MARKS)',
+  backCoverV2Lead:
+    'Everything you need for <b>Edexcel Weimar &amp; Nazi Germany</b> (1918&ndash;39) in one 96-page A4 workbook &mdash; crisp topic notes, blurt sheets, free audio, and a full unseen Paper 3 mock.',
+  backCoverPillar3Title: 'Quizzes &amp; Unseen Mock',
+  backCoverPillar3Desc:
+    '120 quick-fire quiz questions with answers, 6 Grade 9 models, and a full 52-mark Paper 3.',
   backCoverLead:
     'Everything you need for <b>Edexcel Paper 3 (Option 31)</b> in one calm 96-page workbook &mdash; updated for 2026+ exams, combining clear notes, blurt sheets, quick-fire quizzes, a full unseen mock, and free audio.',
   backCoverDisclaimer:
-    'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 3 (Option 31, 2026 onwards); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. 100% genuine museum archives &mdash; cover: Reichstag, Berlin (9 Nov 1918), Public Domain.',
+    'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 3 (Option 31, 2026+); not endorsed by or affiliated with Pearson Education Ltd. Cover: Reichstag, Berlin (9 November 1918), Public Domain.',
   backCoverKts: [
     { id: 'KT 1', sub: 'Weimar Republic<br>1918–1929' },
     { id: 'KT 2', sub: 'Hitler’s Rise<br>1919–1933' },

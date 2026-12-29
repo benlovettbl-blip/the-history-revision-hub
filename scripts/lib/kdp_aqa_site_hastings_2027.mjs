@@ -34,8 +34,8 @@ export const HASTINGS_2027_META = {
   optionLabel: 'Norman England, c1066–c1100',
   paperShort: 'Paper 2B',
   spineCode: 'AQA · 8145 · 2BA',
-  archiveStampRef: 'CATALOGUE REF: HS-AQA27-1066',
-  archiveStampNote: 'HIGH GROUND HELD FOR 6 HOURS · 16 MARKS, 0 SPaG.',
+  archiveStampRef: 'FOR 2027 AQA GCSE EXAMS (8145/2B/A)',
+  archiveStampNote: 'PAPER 2 (AM): 28 MAY 2027 · 16 MARKS · 0 SPaG',
   ownerLostLine:
     'If found, do not leave the ridge to chase it — return to the owner above.',
   retestCuratorNote:
@@ -48,16 +48,19 @@ export const HASTINGS_2027_META = {
   accentCream: '#f6f8fc',
   studioQrUrl:
     'https://historystep.co.uk/?unit=aqa_norman_england&lesson=lesson_13&site=2027',
-  voiceLabel: 'British Male Historian',
+  voiceLabel: 'narrated',
   voiceMeta:
-    'British Male Historian · 10 Free Studio Audio Guides (1 Master Guide + 9 Map Stops)',
+    '10 free narrated audio guides (1 full overview + 9 map stops)',
   coverImage: '/images/aqa_norman_england/l02_bayeux_infantry_cavalry.jpg',
   coverCaption:
-    'The Bayeux Tapestry (c. 1070s): Anglo-Saxon housecarls locking shields against charging Norman cavalry (Public Domain)',
+    'The Bayeux Tapestry (c. 1070s): Anglo-Saxon housecarls locking shields against charging Norman cavalry',
+  backCoverV2Spec: 'AQA 8145/2B/A · 16 MARKS · 0 SPaG',
+  backCoverV2Lead:
+    'Master the compulsory <b>2027 AQA Historic Environment 16-mark essay</b> (0 SPaG) in one 60-page A4 workbook &mdash; all 7 AQA criteria, 3 tactical maps, blurt spreads, free audio, and 6 Grade 9 essays.',
   backCoverLead:
     'Master the compulsory <b>2027 AQA Historic Environment 16-mark essay (0 SPaG)</b> in one calm 60-page A4 workbook &mdash; all 7 AQA criteria, 3 tactical maps, 60 quiz questions, 6 Grade 9 essays, 6 ruled writing pages, and free Studio audio.',
   backCoverDisclaimer:
-    'Independent study guide aligned to AQA GCSE History (8145/2B/A: Norman England, c1066–c1100 — 2027 Historic Environment); not endorsed by, sponsored by, or affiliated with AQA. 100% genuine museum archives &amp; original HistoryStep maps &mdash; cover: The Bayeux Tapestry (c. 1070s, Musée de la Tapisserie de Bayeux, Public Domain).',
+    'Independent study guide aligned to AQA GCSE History (8145/2B/A: Norman England, c1066–c1100 — 2027 Historic Environment); not endorsed by, sponsored by, or affiliated with AQA.<br>Cover: The Bayeux Tapestry (c. 1070s, Public Domain).',
   kdpKeywords: [
     'aqa gcse history battle of hastings 2027',
     'aqa 8145 historic environment 2027 workbook',
@@ -70,19 +73,19 @@ export const HASTINGS_2027_META = {
   crossSell: [
     {
       title: 'The Spanish Armada (1588) — 2027',
-      meta: 'AQA 8145/2B/C · 60p · 16m Masterclass',
+      meta: 'AQA 8145/2B/C · 60p · 16-Mark Masterclass',
     },
     {
       title: 'AQA Norman England, c1066–c1100',
-      meta: 'Free Studio, Maps & Audio · historystep.co.uk',
+      meta: 'Free Online Lessons, Maps & Audio · historystep.co.uk',
     },
     {
       title: 'AQA Elizabethan England, c1568–1603',
-      meta: 'Free Studio, Maps & Audio · historystep.co.uk',
+      meta: 'Free Online Lessons, Maps & Audio · historystep.co.uk',
     },
     {
-      title: '2027 Studio Audio Guide (10 MP3s)',
-      meta: 'Zero Logins · Scan QR on Page 5',
+      title: '2027 Audio Guide (10 Narrated Tracks)',
+      meta: 'Free · No Login · Scan QR on Page 5',
     },
   ],
   // 100% Public Domain / HistoryStep Hub IP manifest (ZERO CC BY-SA, ZERO he_2027_battle_abbey_senlac_ridge.jpg)
@@ -265,7 +268,7 @@ export const HASTINGS_2027_CRITERIA = [
     pillars: [
       {
         tag: 'THE RIDGE',
-        headline: 'Senlac Crest (~275 ft ASL)',
+        headline: 'Senlac Crest (~275 ft high)',
         items: [
           { t: 'Steep 750-Metre Crest', d: 'Senlac Ridge stretched roughly **750 metres east-west**, rising sharply to **~275 ft above sea level**.', l: 'Steep gradient drained warhorse momentum before contact with shields.' },
           { t: 'Housecarl Shieldwall', d: 'Elite **housecarls** stood packed front-row swinging **two-handed Danish axes** downward at riders.', l: 'Broke lances and horses alike, holding firm for roughly **six hours**.' },
@@ -283,9 +286,9 @@ export const HASTINGS_2027_CRITERIA = [
       },
       {
         tag: 'OPPOSITE HILL',
-        headline: 'Telham Hill (~337–360 ft ASL) & Traps',
+        headline: 'Telham Hill (~337–360 ft) & Traps',
         items: [
-          { t: 'Telham Assembly Ridge', d: 'Higher **Telham Hill (~337–360 ft ASL)** sat opposite Senlac across a wet valley floor.', l: 'Gave William clear panoramic vision to coordinate three army arms.' },
+          { t: 'Telham Assembly Ridge', d: 'Higher **Telham Hill (~337–360 ft above sea level)** sat opposite Senlac across a wet valley floor.', l: 'Gave William clear panoramic vision to coordinate three army arms.' },
           { t: 'Exposed Lower Slopes', d: 'Open ground **below Telham Hill** offered zero shield cover once English fyrdmen chased downhill.', l: 'Turned defensive high ground into a fatal trap during feigned retreats.' },
           { t: 'Steep Return Climb', d: 'Tiring English peasants trying to run **back up Senlac’s mud** got cut down from behind.', l: 'Same steep slope that protected them now blocked their escape.' },
         ],
@@ -517,13 +520,13 @@ export const HASTINGS_2027_PHASES = [
     dates: '14 October 1066, c. 09:00–14:00',
     mapSvgPath: '/images/aqa_norman_england/hastings_phase2_senlac_shieldwall.svg',
     mapCaption:
-      'HistoryStep Topographic Plan & Elevation Profile (Hub IP · Monochrome). Scan p. 5 QR for colour map & audio.',
+      'HistoryStep Battlefield Plan & Senlac Ridge Elevation Profile.',
     summary:
-      'Locked shield-to-shield along Senlac’s ~275 ft ASL crest above boggy stream valleys, Harold’s housecarls blunted uphill Norman charges for ~6 hours — until Breton panic sparked William’s decisive helmet rally.',
+      'Locked shield-to-shield along Senlac’s ~275 ft crest above boggy stream valleys, Harold’s housecarls blunted uphill Norman charges for ~6 hours — until Breton panic sparked William’s decisive helmet rally.',
     hotspots: [
       {
-        label: '1. Senlac Ridge Crest (~275 ft ASL)',
-        note: 'Harold’s housecarls locked shields across ~750 metres of steep sandstone crest (~275 ft ASL), swinging two-handed Danish axes downward to break heavy cavalry momentum for six hours.',
+        label: '1. Senlac Ridge Crest (~275 ft high)',
+        note: 'Harold’s housecarls locked shields across ~750 metres of steep sandstone crest (~275 ft above sea level), swinging two-handed Danish axes downward to break heavy cavalry momentum for six hours.',
         hint: 'How did 750m of steep sandstone crest and Danish axes cancel heavy cavalry speed?',
       },
       {
@@ -571,49 +574,49 @@ export const HASTINGS_2027_GALLERY = [
   {
     path: '/images/aqa_norman_england/l01_bayeux_harold_coronation.jpg',
     title: 'Harold’s Coronation (Scene 30)',
-    caption: 'Bayeux Tapestry (c. 1070s). Shows Stigand beside crowned Harold — framing contested 1066 legitimacy. PD.',
+    caption: 'Bayeux Tapestry (c. 1070s). Shows Stigand beside crowned Harold — framing contested 1066 legitimacy.',
     size: 'normal',
   },
   {
     path: '/images/aqa_norman_england/ki_harald_hardrada.jpg',
     title: 'Stamford Bridge (25 Sept)',
-    caption: 'Peter Nicolai Arbo (1870, d. 1892). Illustrates Viking threat that exhausted Harold before racing south. PD.',
+    caption: 'Peter Nicolai Arbo (1870). Illustrates the Viking threat that exhausted Harold before racing south.',
     size: 'normal',
   },
   {
     path: '/images/aqa_norman_england/l02_bayeux_norman_fleet.jpg',
     title: 'Landing at Pevensey (Scene 38)',
-    caption: 'Bayeux Tapestry (c. 1070s). Norman warhorses & ships crossing unopposed (“AD PEVENE[S]”). PD.',
+    caption: 'Bayeux Tapestry (c. 1070s). Norman warhorses & ships crossing unopposed (“AD PEVENE[S]”).',
     size: 'normal',
   },
   {
     path: '/images/aqa_norman_england/l02_bayeux_hastings_motte.jpg',
     title: 'Hastings Fort (Scene 45)',
-    caption: 'Bayeux Tapestry (c. 1070s). Norman troops raising the timber motte-and-bailey castle at Hastings. PD.',
+    caption: 'Bayeux Tapestry (c. 1070s). Norman troops raising the timber motte-and-bailey castle at Hastings.',
     size: 'normal',
   },
   {
     path: '/images/aqa_norman_england/l02_bayeux_william_unmasks.jpg',
     title: 'William’s Helmet Rally (Scene 55)',
-    caption: 'Bayeux Tapestry (c. 1070s). Duke William lifting his nasal helmet to stop Breton cavalry panic. PD.',
+    caption: 'Bayeux Tapestry (c. 1070s). Duke William lifting his nasal helmet to stop Breton cavalry panic.',
     size: 'normal',
   },
   {
     path: '/images/aqa_norman_england/l02_bayeux_harold_death.jpg',
     title: 'Harold’s Fall (Scene 57)',
-    caption: 'Bayeux Tapestry (c. 1070s). “Harold Rex Interfectus Est” — collapse of English resistance at dusk. PD.',
+    caption: 'Bayeux Tapestry (c. 1070s). “Harold Rex Interfectus Est” — collapse of English resistance at dusk.',
     size: 'normal',
   },
   {
     path: '/images/aqa_norman_england/he_2027_battle_abbey_pd.jpg',
     title: 'Battle Abbey Ruins (1865)',
-    caption: '1865 engraving of later Victorian Abbot’s Hall over Battle Abbey ruins. Tradition & the Battle Abbey Chronicle place the high altar over Harold’s fall. PD.',
+    caption: '1865 engraving of later Victorian Abbot’s Hall over Battle Abbey ruins. Tradition & the Battle Abbey Chronicle place the high altar over Harold’s fall.',
     size: 'wide-span',
   },
 ];
 
 export const HASTINGS_2027_LINKER = [
-  ['Steep 750m ridge crest (~275 ft ASL) with marshy flanks', 'Forced Normans into frontal uphill charges where housecarls negated cavalry speed.'],
+  ['Steep 750m ridge crest (~275 ft high) with marshy flanks', 'Forced Normans into frontal uphill charges where housecarls negated cavalry speed.'],
   ['Dense Anderida Weald woodland behind the Saxon line', 'Blocked William’s inland march yet hindered orderly English retreat once broken.'],
   ['Ruined Roman walls of Pevensey & Hastings timber fort', 'Secured Normandy’s supply line and provoked Harold into fighting early.'],
   ['Battle Abbey high altar (tradition / Chronicle)', 'Stamped papal penance and permanent Norman religious legitimacy onto Sussex soil.'],
@@ -721,8 +724,8 @@ export const HASTINGS_2027_QUIZ_SECTIONS = [
     badge: 'SET 3',
     questions: [
       { q: 'Roughly how long was the sandstone ridge crest at Senlac?', a: 'About <b>750 metres</b> running east-west.', era: 'C3' },
-      { q: 'Roughly how high above sea level stood Senlac Ridge?', a: 'Around <b>275 feet ASL</b> above wet valleys.', era: 'C3' },
-      { q: 'Name the higher hill standing directly opposite Senlac Ridge.', a: '<b>Telham Hill</b>, rising roughly 337–360 feet ASL.', era: 'C3' },
+      { q: 'Roughly how high above sea level stood Senlac Ridge?', a: 'Around <b>275 feet</b> high, overlooking boggy valleys.', era: 'C3' },
+      { q: 'Name the higher hill standing directly opposite Senlac Ridge.', a: '<b>Telham Hill</b> (around 337–360 feet).', era: 'C3' },
       { q: 'What wet natural features blocked Norman cavalry sweeping round Harold’s flanks?', a: '<b>Marshy stream valleys</b> on both sides.', era: 'C3' },
       { q: 'How did woodland behind Harold’s rear affect retreating English troops at dusk?', a: 'It <b>trapped fleeing soldiers</b> in darkness.', era: 'C3' },
       { q: 'What defensive tactic stood shoulder to shoulder along Senlac’s crest?', a: 'An interlocked <b>shield-to-shield line</b>.', era: 'C3' },
@@ -801,7 +804,7 @@ export const HASTINGS_2027_WORKED_MODELS = [
       'Overall, while Senlac Ridge’s steep slopes created six hours of stalemate and Stamford Bridge fatigue weakened Harold’s army beforehand, William’s steady nerve and combined-arms use of feigned retreats and plunging archery proved the decisive catalyst that cracked an unbroken shieldwall—remembered later when William founded Benedictine Battle Abbey, where contemporary tradition and the Battle Abbey Chronicle place the high altar over the spot where Harold fell.',
     ],
     verdictLabel: 'Level 4 (16/16 · 0 SPaG)',
-    criteriaHit: ['Location: Pevensey, Stamford Bridge, Senlac, London track', 'Function: Blocking London vs forcing decisive win', 'Structure & Terrain: 750m ridge (~275 ft ASL), Telham (~337–360 ft), marshy flanks', 'People: William, Harold, Hardrada, Edwin & Morcar', 'Culture & Legacy: Nasal helmet, kite shields, Battle Abbey Chronicle'],
+    criteriaHit: ['Location: Pevensey, Stamford Bridge, Senlac, London track', 'Function: Blocking London vs forcing decisive win', 'Structure & Terrain: 750m ridge (~275 ft), Telham (~337–360 ft), marshy flanks', 'People: William, Harold, Hardrada, Edwin & Morcar', 'Culture & Legacy: Nasal helmet, kite shields, Battle Abbey Chronicle'],
     l3ToL4Note: 'Notice exact site calibration: qualifies Battle Abbey’s altar through tradition & the Chronicle, and shows how William converted midday Breton panic into calculated afternoon feigned retreats.',
   },
   {
@@ -845,7 +848,7 @@ export const HASTINGS_2027_UNSEEN_PACKS = [
     stem: '‘Preparation and cross-Channel logistics before 14 October were the main reason William defeated Harold at Hastings.’ How far does a study of the Battle of Hastings support this statement? Explain your answer. You should refer to the Battle of Hastings and your contextual knowledge. [16 marks]',
     planPrompts: [
       'Factor 1 (Logistics & Prep): St-Valery muster, horses/timber kit, papal banner, Pevensey Roman walls (28 Sept), Hastings motte-and-bailey.',
-      'Factor 2 (Battlefield Tactics & Terrain): Senlac ~275 ft ASL held ~6 hrs; helmet rally, Telham archery & feigned retreats broke deadlock.',
+      'Factor 2 (Battlefield Tactics & Terrain): Senlac (~275 ft) held ~6 hrs; helmet rally, Telham archery & feigned retreats broke deadlock.',
       'Factor 3 (English Weaknesses): 8 Sept fyrd release, Stamford Bridge (~190 mi N / ~250 mi S), missing Edwin & Morcar, Harold’s dusk fall.',
       'Sustained Verdict: Did preparation win the battle, or just bring William intact to Senlac Ridge?',
     ],
@@ -882,7 +885,7 @@ export const HASTINGS_2027_UNSEEN_PACKS = [
     selfCheck: [
       'Contrasted Norman combined arms & gear vs housecarl shieldwall & axes?',
       'Used Stamford Bridge (25 Sept) to challenge the “outdated” label?',
-      'Linked Senlac terrain (~275 ft ASL) to 6 hours of defensive success?',
+      'Linked Senlac terrain (~275 ft) to 6 hours of defensive success?',
       'Judged system flexibility against fatigue and missing fyrd discipline?',
     ],
   },
@@ -921,7 +924,7 @@ export const HASTINGS_2027_NIGHT_BEFORE = [
   ['28 Sept 1066', 'Pevensey Roman walls unopposed landing'],
   ['14 Oct 1066', '9-hour Battle of Hastings on Senlac Ridge'],
   ['~750 metres', 'East-west sandstone ridge length'],
-  ['~275 ft ASL', 'Height of Senlac Ridge crest'],
+  ['~275 ft', 'Height of Senlac Ridge above sea level'],
   ['~337–360 ft', 'Height of Telham Hill opposite Senlac'],
   ['~6 hours', 'Shieldwall held against uphill cavalry'],
   ['Scene 45', 'Bayeux Hastings timber motte-and-bailey'],

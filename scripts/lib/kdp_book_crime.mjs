@@ -78,10 +78,10 @@ export const CRIME_META = {
     'For Edexcel GCSE (1HI0/10): c1000–present, Whitechapel, 120 Qs & Mock',
   specCode: 'Option 10 (1HI0/10)',
   spineCode: 'P1 · 10',
-  archiveStampRef: 'CATALOGUE REF: HS-P10-1000',
-  archiveStampNote: 'STRICTLY c1000–PRESENT · ZERO OCR c1250 BLEED.',
+  archiveStampRef: 'EDEXCEL GCSE HISTORY (1HI0/10)',
+  archiveStampNote: 'PAPER 1 · 52 MARKS (INC. 4 SPaG)',
   ownerLostLine:
-    'If found, raise the Hue and Cry across the nearest tithing (or return to the owner above — no Wergild required).',
+    'If found, please return promptly to the owner above before their next mock.',
   retestCuratorNote:
     'Curator’s note: Even sharp Year 11s mix up the Tolpuddle Martyrs with WW1 Conscientious Objectors or claim English witches were burned. Park your tricky facts here.',
   examinerWarning:
@@ -121,10 +121,16 @@ export const CRIME_META = {
   practiceShortTitle: 'Unseen Paper 1 + Whitechapel Map',
   practiceFullBlurb:
     'Whitechapel Map, Q2(b) Archive Matcher, 1,000-Year Matrix, 4 Models, Unseen 52m Paper 1 + 8 Writing Pages & QR.',
+  backCoverV2Spec: 'EDEXCEL 1HI0/10 · PAPER 1 (52 MARKS)',
+  backCoverV2Lead:
+    'Everything you need for <b>Edexcel Crime &amp; Punishment</b> (c1000&ndash;present &amp; Whitechapel) in one 98-page A4 workbook &mdash; crisp topic notes, blurt sheets, free audio, and a full unseen Paper 1 mock.',
+  backCoverPillar3Title: 'Quizzes &amp; Unseen Mock',
+  backCoverPillar3Desc:
+    '120 quick-fire quiz questions with answers, Whitechapel map, 4 Grade 9 models, and a full 52-mark Paper 1.',
   backCoverLead:
     'Everything you need <b>for Edexcel Paper 1 (Option 10)</b> in one calm 98-page workbook &mdash; 21 blurt spreads, Whitechapel map, 120 quiz questions, unseen mock &amp; free audio.',
   backCoverDisclaimer:
-    'Independent guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 1 (Option 10, 2026+); not endorsed by Pearson/Edexcel. Cover: Bow Street Office, Rowlandson &amp; Pugin (1808, Public Domain).',
+    'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 1 (Option 10, 2026+); not endorsed by or affiliated with Pearson Education Ltd.<br>Cover: Bow Street Office, Rowlandson &amp; Pugin (1808), British Library / Wikimedia Commons (Public Domain).',
   backCoverKts: [
     { id: 'KT 1', sub: 'Medieval<br>c1000–1500' },
     { id: 'KT 2', sub: 'Early Modern<br>c1500–1700' },

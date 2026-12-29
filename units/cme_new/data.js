@@ -6134,17 +6134,17 @@ export default {
         },
         {
           "stage": 1,
-          "question": "How many Egyptian soldiers and policemen were killed during Israel's February 1955 Gaza raid?",
-          "q": "How many Egyptian soldiers and policemen were killed during Israel's February 1955 Gaza raid?",
+          "question": "What major political and military impact did Israel’s 1955 Gaza Raid have on Nasser?",
+          "q": "What major political and military impact did Israel’s 1955 Gaza Raid have on Nasser?",
           "options": [
-            "5 Egyptian soldiers",
-            "250 Egyptian soldiers",
-            "1,000 Egyptian soldiers",
-            "38 Egyptian soldiers"
+            "It exposed Egypt’s weakness and drove Nasser to seek modern arms",
+            "It forced Nasser to sign an immediate peace treaty with Israel",
+            "It persuaded Britain to keep troops permanently inside Suez bases",
+            "It ended Palestinian guerrilla raids across the Gaza border forever"
           ],
-          "answer": "38 Egyptian soldiers",
-          "a": "38 Egyptian soldiers",
-          "explanation": "The deaths of 38 Egyptian troops in Gaza humiliated Nasser before his officer corps and drove his search for modern arms."
+          "answer": "It exposed Egypt’s weakness and drove Nasser to seek modern arms",
+          "a": "It exposed Egypt’s weakness and drove Nasser to seek modern arms",
+          "explanation": "Operation Black Arrow stung Nasser’s pride before his officers and sparked his quest for jets and tanks."
         },
         {
           "stage": 2,
@@ -6190,17 +6190,17 @@ export default {
         },
         {
           "stage": 2,
-          "question": "What Egyptian export did Nasser trade in September 1955 for 200 MiG-15 jets and 300 tanks?",
-          "q": "What Egyptian export did Nasser trade in September 1955 for 200 MiG-15 jets and 300 tanks?",
+          "question": "Why did President Nasser turn away from Washington and London for weapons in 1955?",
+          "q": "Why did President Nasser turn away from Washington and London for weapons in 1955?",
           "options": [
-            "Sinai uranium",
-            "Mediterranean timber",
-            "Refined steel",
-            "Egyptian cotton"
+            "Western powers demanded Egypt join anti-Soviet Cold War defence pacts",
+            "Britain refused to trade modern fighter jets for Egyptian cotton",
+            "Israel had already bought every tank produced inside Western Europe",
+            "The United Nations banned Egypt from importing any military aircraft"
           ],
-          "answer": "Egyptian cotton",
-          "a": "Egyptian cotton",
-          "explanation": "Nasser bartered Egyptian cotton for Soviet-built MiG-15 fighters and tanks supplied via Czechoslovakia in September 1955."
+          "answer": "Western powers demanded Egypt join anti-Soviet Cold War defence pacts",
+          "a": "Western powers demanded Egypt join anti-Soviet Cold War defence pacts",
+          "explanation": "Refusing Cold War strings, Nasser championed non-alignment and turned to the Czechoslovak Arms Deal."
         },
         {
           "stage": 3,
@@ -9606,17 +9606,17 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Who led the May 1964 Palestinian congress in East Jerusalem that founded the PLO?",
-          "q": "Who led the May 1964 Palestinian congress in East Jerusalem that founded the PLO?",
+          "question": "What did the 1964 PLO National Charter declare about Israel and displaced refugees?",
+          "q": "What did the 1964 PLO National Charter declare about Israel and displaced refugees?",
           "options": [
-            "George Habash",
-            "Sheikh Ahmed Yassin",
-            "Ahmad Shukeiri",
-            "Anwar Sadat"
+            "It declared Israel invalid and gave refugees an official national voice",
+            "It recognised Israel’s 1949 borders in exchange for Gaza autonomy",
+            "It urged Palestinian refugees to resettle permanently in European cities",
+            "It disbanded all Arab League oversight over Palestinian political groups"
           ],
-          "answer": "Ahmad Shukeiri",
-          "a": "Ahmad Shukeiri",
-          "explanation": "Backed by Nasser’s Cairo Summit, diplomat Ahmad Shukeiri chaired the May 1964 East Jerusalem congress establishing the PLO."
+          "answer": "It declared Israel invalid and gave refugees an official national voice",
+          "a": "It declared Israel invalid and gave refugees an official national voice",
+          "explanation": "The 1964 Charter rejected Israel’s creation while establishing the PLO as a Palestinian political body."
         },
         {
           "stage": 2,
@@ -11512,17 +11512,17 @@ export default {
         },
         {
           "stage": 3,
-          "question": "At what time on 5 June 1967 did the Israeli Air Force launch its surprise pre-emptive strike?",
-          "q": "At what time on 5 June 1967 did the Israeli Air Force launch its surprise pre-emptive strike?",
+          "question": "How did nearly 200 Israeli jets evade Egyptian radar during Operation Focus on 5 June 1967?",
+          "q": "How did nearly 200 Israeli jets evade Egyptian radar during Operation Focus on 5 June 1967?",
           "options": [
-            "7:45 am",
-            "4:00 am",
-            "12:00 noon",
-            "6:30 pm"
+            "They flew low over the Mediterranean under strict radio silence",
+            "They crossed high above Saudi Arabia disguised as passenger airliners",
+            "They launched surprise missile barrages from submarines off Alexandria",
+            "They flew eastward from Jordan using captured Arab identification codes"
           ],
-          "answer": "7:45 am",
-          "a": "7:45 am",
-          "explanation": "Israel attacked at 7:45 am Israeli time (8:45 am Egyptian time), catching air bases unawares."
+          "answer": "They flew low over the Mediterranean under strict radio silence",
+          "a": "They flew low over the Mediterranean under strict radio silence",
+          "explanation": "Skimming metres above the Mediterranean in radio silence let Israeli jets strike unannounced."
         },
         {
           "stage": 3,
@@ -11540,17 +11540,17 @@ export default {
         },
         {
           "stage": 3,
-          "question": "What specialised weapon did Israel use to disable Egyptian airfields during the opening strike?",
-          "q": "What specialised weapon did Israel use to disable Egyptian airfields during the opening strike?",
+          "question": "Why did Israel’s opening strike on 5 June 1967 catch Egyptian airbases unguarded?",
+          "q": "Why did Israel’s opening strike on 5 June 1967 catch Egyptian airbases unguarded?",
           "options": [
-            "Chemical gas shells",
-            "Torpedoes",
-            "Runway-cratering penetration bombs",
-            "Napalm incendiary flares"
+            "Dawn patrols had just landed and commanders sat in Cairo traffic",
+            "Soviet pilots had abandoned every Egyptian base the night before",
+            "Heavy desert sandstorms blinded Egyptian guards until late afternoon",
+            "A UN ceasefire order had grounded Egypt’s jets for one week"
           ],
-          "answer": "Runway-cratering penetration bombs",
-          "a": "Runway-cratering penetration bombs",
-          "explanation": "Rocket-boosted concrete-penetration bombs cratered runways, preventing jets from taking off."
+          "answer": "Dawn patrols had just landed and commanders sat in Cairo traffic",
+          "a": "Dawn patrols had just landed and commanders sat in Cairo traffic",
+          "explanation": "Timing caught planes parked on runways and senior Egyptian officers away from their posts."
         },
         {
           "stage": 3,
@@ -12352,12 +12352,6 @@ export default {
           },
           {
             "stage": 3,
-            "question": "At what time on 5 June 1967 did the Israeli Air Force launch its surprise pre-emptive strike?",
-            "answer": "7:45 am",
-            "explanation": "Israel attacked at 7:45 am Israeli time (8:45 am Egyptian time), catching air bases unawares."
-          },
-          {
-            "stage": 3,
             "question": "In the 1967 Six-Day War, approximately how many Egyptian combat aircraft were destroyed on the first morning?",
             "answer": "Over 300",
             "explanation": "Israel destroyed more than 300 Egyptian aircraft on the ground in under three hours."
@@ -12367,6 +12361,12 @@ export default {
             "question": "What were the 'Three Noes' declared by Arab leaders at the Khartoum Resolution in September 1967?",
             "answer": "No peace with Israel, no recognition of Israel, no negotiations with Israel",
             "explanation": "The Arab League summit at Khartoum in September 1967 adopted the famous 'Three Noes' policy, refusing peace, recognition, or bilateral negotiations with Israel."
+          },
+          {
+            "stage": 3,
+            "question": "How did nearly 200 Israeli jets evade Egyptian radar during Operation Focus on 5 June 1967?",
+            "answer": "They flew low over the Mediterranean under strict radio silence",
+            "explanation": "Skimming metres above the Mediterranean in radio silence let Israeli jets strike unannounced."
           },
           {
             "stage": 4,
@@ -15125,17 +15125,17 @@ export default {
         },
         {
           "stage": 4,
-          "question": "At which airbase near Munich did German police attempt a bungled ambush to rescue the Israeli hostages?",
-          "q": "At which airbase near Munich did German police attempt a bungled ambush to rescue the Israeli hostages?",
+          "question": "How many Israeli athletes and coaches were killed in total during the 1972 Munich attack?",
+          "q": "How many Israeli athletes and coaches were killed in total during the 1972 Munich attack?",
           "options": [
-            "Fürstenfeldbruck",
-            "Tempelhof",
-            "Ramstein",
-            "Frankfurt"
+            "11 Israeli athletes and coaches",
+            "2 Israeli athletes and coaches",
+            "28 Israeli athletes and coaches",
+            "5 Israeli athletes and coaches"
           ],
-          "answer": "Fürstenfeldbruck",
-          "a": "Fürstenfeldbruck",
-          "explanation": "The firefight occurred at Fürstenfeldbruck NATO airbase."
+          "answer": "11 Israeli athletes and coaches",
+          "a": "11 Israeli athletes and coaches",
+          "explanation": "Two Israelis were killed in the Olympic Village and nine hostages died during the failed rescue."
         },
         {
           "stage": 4,
@@ -17112,17 +17112,17 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Which Soviet-supplied anti-aircraft missile created a protective umbrella over Egyptian canal crossings?",
-          "q": "Which Soviet-supplied anti-aircraft missile created a protective umbrella over Egyptian canal crossings?",
+          "question": "What was the codename and purpose of President Nixon’s October 1973 emergency airlift to Israel?",
+          "q": "What was the codename and purpose of President Nixon’s October 1973 emergency airlift to Israel?",
           "options": [
-            "Scud-B",
-            "SAM-6",
-            "Stinger",
-            "Patriot"
+            "Operation Nickel Grass, airlifting 22,000 tonnes of American arms",
+            "Operation Focus, destroying Egyptian aircraft parked on Sinai runways",
+            "Operation Kadesh, capturing Egyptian bases across the Sinai Peninsula",
+            "Operation Black Arrow, retaliating against border raids inside Gaza"
           ],
-          "answer": "SAM-6",
-          "a": "SAM-6",
-          "explanation": "Mobile Soviet SAM-6 missile batteries shot down numerous Israeli jets in the opening days."
+          "answer": "Operation Nickel Grass, airlifting 22,000 tonnes of American arms",
+          "a": "Operation Nickel Grass, airlifting 22,000 tonnes of American arms",
+          "explanation": "Launched on 14 October 1973, Nickel Grass countered Soviet resupply to Egypt and Syria."
         },
         {
           "stage": 4,
@@ -18149,9 +18149,9 @@ export default {
           },
           {
             "stage": 4,
-            "question": "Which Soviet-supplied anti-aircraft missile created a protective umbrella over Egyptian canal crossings?",
-            "answer": "SAM-6",
-            "explanation": "Mobile Soviet SAM-6 missile batteries shot down numerous Israeli jets in the opening days."
+            "question": "What was the codename and purpose of President Nixon’s October 1973 emergency airlift to Israel?",
+            "answer": "Operation Nickel Grass, airlifting 22,000 tonnes of American arms",
+            "explanation": "Launched on 14 October 1973, Nickel Grass countered Soviet resupply to Egypt and Syria."
           },
           {
             "stage": 5,

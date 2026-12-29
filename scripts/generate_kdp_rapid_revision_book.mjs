@@ -253,10 +253,18 @@ const BOOK_META = {
     bookStrap: 'THE 1-MIN KNOWLEDGE & BLURT REVISION BOOK',
     specCode: 'Option 11 (1HI0/11)',
     spineCode: 'P1 · 11',
-    archiveStampRef: 'CATALOGUE REF: HS-11-1250',
-    archiveStampNote: 'APPROVED BY 0 OF 4 HUMOURS (GALEN NOT CONSULTED).',
+    archiveStampRef: 'EDEXCEL GCSE HISTORY (1HI0/11)',
+    archiveStampNote: 'PAPER 1 · 52 MARKS (INC. 4 SPaG)',
+    backCoverV2Spec: 'EDEXCEL 1HI0/11 · PAPER 1 (52 MARKS)',
+    backCoverV2Lead:
+      'Everything you need for <b>Edexcel Medicine Through Time</b> (c1250&ndash;present &amp; The Western Front) in one 104-page A4 workbook &mdash; crisp topic notes, blurt sheets, free audio, and a full unseen mock.',
+    backCoverPillar3Title: 'Quizzes &amp; Unseen Mock',
+    backCoverPillar3Desc:
+      '120 quick-fire quiz questions with answers, 6 Grade 9 models, and a full 52-mark Paper 1.',
+    backCoverDisclaimer:
+      'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 1 (Option 11, 2026+); not endorsed by or affiliated with Pearson Education Ltd. Cover: William Simpson, One of the Wards of the Hospital at Scutari (1856).',
     ownerLostLine:
-      'If found, do not treat with leeches — return to the owner above immediately.',
+      'If found, please return promptly to the owner above before their next mock.',
     retestCuratorNote:
       'Curator’s note: Even historians double-check whether Lister’s carbolic acid was 1865 and Koch’s anthrax was 1876. Write your tricky ones here.',
     examinerWarning:
@@ -3214,7 +3222,7 @@ function renderBackInsidePage({ meta, lessonCount, pageNo, totalPages }) {
     <div class="bi-feedback">
       <b>Spotted a typo or want another exam-board unit?</b> Email <b>contact@historystep.co.uk</b> &mdash; every suggestion helps us improve future editions. Explore free online audio, interactive quizzes, and revision tools at <b>historystep.co.uk</b>.
     </div>
-    <div class="bi-signoff">Curator&rsquo;s sign-off: If you&rsquo;ve actually worked through all ${totalPages} pages, you&rsquo;re already ahead of 90% of the exam hall. Now close the book and get some sleep.</div>
+    <div class="bi-signoff">Wishing you steady nerves, clear links, and every success in your GCSE History exams &mdash; <b>HistoryStep</b>.</div>
 
     <footer class="footer">
       <span>historystep.co.uk &middot; contact@historystep.co.uk</span>
@@ -5890,7 +5898,7 @@ ${pages.join('\n')}
 // FULL-COLOUR WRAPAROUND KDP COVER PDF (EXACT SPINE + BARCODE RESERVE)
 // =========================================================================
 
-function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
+function buildWrapCoverHtml({ data, meta, colorUri, totalPages, spreadLeftUri = '', spreadRightUri = '' }) {
   const spineIn = totalPages * SPINE_PER_PAGE_IN;
   const coverWIn = BLEED_IN + TRIM_W_IN + spineIn + TRIM_W_IN + BLEED_IN;
   const coverHIn = BLEED_IN + TRIM_H_IN + BLEED_IN;
@@ -5907,11 +5915,36 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
   const spineCode =
     meta.spineCode ||
     `${String(meta.paperShort || 'Paper 1').replace(/Paper\s*/i, 'P')} · ${String(meta.optionShort || '11').replace(/Option\s*/i, '')}`;
-  const archiveStampRef =
-    meta.archiveStampRef ||
-    `CATALOGUE REF: HS-${String(meta.optionShort || 'GCSE').replace(/Option\s*/i, '').replace(/\s+/g, '').toUpperCase()}`;
-  const archiveStampNote =
-    meta.archiveStampNote || '100% REAL MUSEUM ARCHIVES · ZERO AI ARTWORK.';
+  const paperShortUpper = String(meta.paperShort || 'Paper 1').toUpperCase();
+  const optionShortUpper = String(meta.optionShort || 'Option 11').toUpperCase();
+  const v2SpecLine =
+    meta.backCoverV2Spec ||
+    `${String(meta.archiveStampRef || 'EDEXCEL GCSE HISTORY').replace('EDEXCEL GCSE HISTORY', 'EDEXCEL').replace(/[()]/g, '').replace(/\s+/g, ' ').trim()} · ${paperShortUpper}`;
+  const v2Kts = Array.isArray(meta.backCoverKts)
+    ? meta.backCoverKts
+    : [
+        { id: 'KT 1', sub: 'Medieval<br>c1250–1500' },
+        { id: 'KT 2', sub: 'Renaissance<br>c1500–1700' },
+        { id: 'KT 3', sub: '18th &amp; 19th C.<br>c1700–1900' },
+        { id: 'KT 4', sub: 'Modern<br>c1900–present' },
+        { id: 'KT 5', sub: 'Western Front<br>1914–1918' },
+      ];
+  const allSeriesBooks = [
+    { id: 'edexcel_medicine', label: 'Medicine Through Time (c1250–present)' },
+    { id: 'weimar_nazi_germany', label: 'Weimar &amp; Nazi Germany (1918–39)' },
+    { id: 'gcse_cold_war', label: 'Superpower Relations &amp; the Cold War (1941–91)' },
+    { id: 'eee', label: 'Early Elizabethan England (1558–88)' },
+    { id: 'crime_punishment', label: 'Crime &amp; Punishment (c1000–present)' },
+    { id: 'cme_new', label: 'Conflict in the Middle East (1945–95)' },
+  ].filter((b) => b.id !== meta.unitId);
+  const seriesLine1 = allSeriesBooks
+    .slice(0, 3)
+    .map((b) => `<span class="bk-series-item">${b.label}</span>`)
+    .join('<span class="bk-dot">&middot;</span>');
+  const seriesLine2 = allSeriesBooks
+    .slice(3)
+    .map((b) => `<span class="bk-series-item">${b.label}</span>`)
+    .join('<span class="bk-dot">&middot;</span>');
 
   const css = `
     ${fontFacesCss()}
@@ -5934,314 +5967,399 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       height: ${coverHmm.toFixed(3)}mm;
     }
 
-    /* ---------------- BACK COVER V3.1 (SCANNABLE, ZERO WALL OF TEXT) ---------------- */
+    /* ---------------- BACK COVER EDITORIAL V2 (UNBOXED, REAL SPREAD MOCKUP) ---------------- */
     .back-panel {
       display: flex;
       flex-direction: column;
       height: ${coverHmm.toFixed(3)}mm;
       background: ${meta.accentCream};
       padding-left: ${bleedMm.toFixed(3)}mm;
-      padding-bottom: ${bleedMm.toFixed(3)}mm;
+      padding-top: 0;
+      padding-bottom: 0;
       position: relative;
+      overflow: hidden;
     }
     .bk-mast {
+      height: ${(16.5 + bleedMm).toFixed(3)}mm;
       background: ${meta.accentNavy};
-      color: #ffffff;
-      height: ${(22 + bleedMm).toFixed(3)}mm;
-      padding: ${(bleedMm + 2).toFixed(3)}mm 11mm 2mm 11mm;
+      border-bottom: 1.5mm solid ${meta.accentGold};
       margin-left: -${bleedMm.toFixed(3)}mm;
-      padding-left: ${(bleedMm + 11).toFixed(3)}mm;
+      padding: ${bleedMm.toFixed(3)}mm 13mm 0 ${(bleedMm + 13).toFixed(3)}mm;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border-bottom: 1.8mm solid ${meta.accentGold};
+      flex-shrink: 0;
     }
-    .bk-mast-series {
-      font-size: 9pt;
+    .bk-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 2.5mm;
+    }
+    .bk-brand-icon {
+      width: 9.2mm;
+      height: 9.2mm;
+      border-radius: 1.9mm;
+      border: 0.75pt solid ${meta.accentGold};
+      background: #0b132b;
+      display: block;
+      flex-shrink: 0;
+    }
+    .bk-brand-word {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 14pt;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1;
+      letter-spacing: 0.01em;
+    }
+    .bk-brand-word b {
+      color: ${meta.accentGold};
+      font-weight: 700;
+    }
+    .bk-mast-meta {
+      font-size: 8.1pt;
       font-weight: 800;
       letter-spacing: 0.08em;
+      text-transform: uppercase;
       color: ${meta.accentGold};
       white-space: nowrap;
     }
-    .bk-inner {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      padding: 6.8mm 11mm 7.5mm 12.5mm;
+    .bk-hero {
+      background: ${meta.accentCream};
+      padding: 6.2mm 13mm 5.5mm;
+      flex-shrink: 0;
     }
-    .bk-hook {
-      font-family: 'Lora', Georgia, serif;
-      font-size: 23pt;
-      font-weight: 700;
-      line-height: 1.1;
-      color: ${meta.accentNavy};
-      margin-bottom: 2.2mm;
-    }
-    .bk-lead {
-      font-size: 10pt;
-      line-height: 1.38;
-      color: #1f2937;
-      margin-bottom: 4.2mm;
-    }
-    .bk-sec-lbl {
-      font-size: 7.8pt;
+    .bk-eyebrow {
+      font-size: 7.5pt;
       font-weight: 800;
-      letter-spacing: 0.11em;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
+      color: #9a6b16;
+    }
+    .bk-headline {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 27.5pt;
+      font-weight: 700;
+      line-height: 1.05;
       color: ${meta.accentNavy};
-      border-bottom: 1.2pt solid ${meta.accentGold};
-      padding-bottom: 1.2mm;
-      margin-bottom: 2.6mm;
+      margin: 1.6mm 0 2.4mm;
+      letter-spacing: -0.01em;
     }
-    /* Visual Open-Book Facing Spread Schematic */
-    .bk-spread-wrap {
-      background: #ffffff;
-      border: 1.1pt solid ${meta.accentNavy};
-      border-radius: 1.8mm;
-      padding: 2.8mm;
-      margin-bottom: 4.4mm;
-      box-shadow: 0 1.2mm 3mm rgba(15, 36, 62, 0.08);
+    .bk-pitch {
+      font-size: 9.4pt;
+      line-height: 1.42;
+      color: #1e293b;
+      max-width: 184mm;
     }
-    .bk-spread-book {
+    .bk-pitch b {
+      color: ${meta.accentNavy};
+      font-weight: 700;
+    }
+    .bk-hero-rule {
+      border: none;
+      border-top: 0.75pt solid ${meta.accentGold};
+      margin: 4mm 0 3.8mm;
+    }
+    .bk-pillars {
       display: grid;
-      grid-template-columns: 1fr 2.2mm 1fr;
-      align-items: stretch;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
     }
-    .bk-pg {
-      border: 0.85pt solid #94a3b8;
-      border-radius: 1mm;
-      padding: 3mm 3.4mm;
-      background: #ffffff;
-      display: flex;
-      flex-direction: column;
-      gap: 2mm;
+    .bk-pillar {
+      padding-right: 4.5mm;
     }
-    .bk-pg-r { background: #fafaf9; }
-    .bk-pg-gutter {
-      background: linear-gradient(90deg, rgba(15,36,62,0.08), rgba(15,36,62,0.22), rgba(15,36,62,0.08));
+    .bk-pillar + .bk-pillar {
+      border-left: 0.6pt solid #d6cfc2;
+      padding-left: 4.8mm;
     }
-    .bk-pg-head {
+    .bk-pillar:last-child {
+      padding-right: 0;
+    }
+    .bk-pillar-num {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 13pt;
+      font-weight: 700;
+      color: #9a6b16;
+      line-height: 1;
+      margin-bottom: 1.3mm;
+    }
+    .bk-pillar-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 10.2pt;
+      font-weight: 700;
+      color: ${meta.accentNavy};
+      line-height: 1.18;
+      margin-bottom: 1.2mm;
+    }
+    .bk-pillar-desc {
+      font-size: 8.1pt;
+      line-height: 1.38;
+      color: #475569;
+    }
+    .bk-showcase {
+      background: #f0ebe0;
+      border-top: 0.6pt solid #dcd5c5;
+      border-bottom: 0.6pt solid #dcd5c5;
+      margin-left: -${bleedMm.toFixed(3)}mm;
+      padding: 4.8mm 13mm 5mm ${(bleedMm + 13).toFixed(3)}mm;
+      flex-shrink: 0;
+    }
+    .bk-showcase-head {
       display: flex;
       justify-content: space-between;
-      align-items: center;
-      border-bottom: 1.2pt solid ${meta.accentNavy};
-      padding-bottom: 1.2mm;
+      align-items: baseline;
     }
-    .bk-pg-tag {
-      font-size: 7.3pt;
+    .bk-sec-title {
+      font-size: 7.6pt;
       font-weight: 800;
-      letter-spacing: 0.07em;
-      color: ${meta.accentNavy};
+      letter-spacing: 0.1em;
       text-transform: uppercase;
-    }
-    .bk-pg-badge {
-      background: ${meta.accentGold};
       color: ${meta.accentNavy};
-      font-size: 6.5pt;
-      font-weight: 800;
-      padding: 0.5mm 1.8mm;
-      border-radius: 0.6mm;
     }
-    .bk-pg-badge-dark {
-      background: ${meta.accentNavy};
-      color: #ffffff;
-    }
-    .bk-mini-pillars {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.4mm;
-    }
-    .bk-mini-p {
-      border: 0.65pt solid #cbd5e1;
-      border-top: 1.6pt solid ${meta.accentNavy};
-      border-radius: 0.7mm;
-      padding: 1.4mm 1.5mm;
-      background: #f8fafc;
-    }
-    .bk-mini-p b { display: block; font-size: 6.7pt; color: ${meta.accentNavy}; margin-bottom: 0.5mm; }
-    .bk-mini-p span { display: block; font-size: 6.2pt; line-height: 1.22; color: #475569; }
-    .bk-mini-verdict {
-      border-left: 2pt solid ${meta.accentGold};
-      background: ${meta.accentCream};
-      padding: 1.3mm 2mm;
-      font-size: 6.6pt;
-      line-height: 1.25;
-      color: #1e293b;
-    }
-    .bk-mini-lines {
-      display: flex;
-      flex-direction: column;
-      gap: 2.3mm;
-      padding: 0.8mm 0;
-    }
-    .bk-mini-ln {
-      height: 2.2mm;
-      border-bottom: 0.65pt solid #94a3b8;
-      font-size: 6.3pt;
-      color: #475569;
-      line-height: 1;
-    }
-    .bk-spread-steps {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 2.5mm;
-      margin-top: 2.8mm;
-      padding-top: 2.4mm;
-      border-top: 0.7pt dashed #cbd5e1;
-    }
-    .bk-st {
-      font-size: 7.4pt;
-      line-height: 1.28;
-      color: #334155;
-    }
-    .bk-st b { color: ${meta.accentNavy}; }
-
-    /* 2x2 Feature Card Grid (Replaces Dense Bullet Wall) */
-    .bk-feat-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2.8mm;
-      margin-bottom: 4.4mm;
-    }
-    .bk-fcard {
-      background: #ffffff;
-      border: 0.95pt solid #cbd5e1;
-      border-top: 2.6pt solid ${meta.accentNavy};
-      border-radius: 1.5mm;
-      padding: 3mm 3.6mm;
-    }
-    .bk-fcard-gold { border-top-color: ${meta.accentGold}; }
-    .bk-fcard-kicker {
-      font-size: 6.7pt;
+    .bk-sec-sub {
+      font-size: 7.2pt;
       font-weight: 800;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: #b45309;
+      color: #9a6b16;
+    }
+    .bk-showcase-grid {
+      display: grid;
+      grid-template-columns: 106mm 1fr;
+      gap: 7mm;
+      align-items: center;
+      margin-top: 2.8mm;
+    }
+    .bk-book-mockup {
+      position: relative;
+      display: flex;
+      width: 106mm;
+      height: 75mm;
+      background: #ffffff;
+      box-shadow:
+        0 3mm 8mm rgba(15, 36, 62, 0.2),
+        0 1mm 2.2mm rgba(15, 36, 62, 0.12);
+      border: 0.5pt solid #cbd5e1;
+      border-radius: 0.4mm;
+      overflow: hidden;
+    }
+    .bk-book-mockup img {
+      width: 53mm;
+      height: 75mm;
+      display: block;
+      object-fit: contain;
+      background: #ffffff;
+    }
+    .bk-book-spine-shadow {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(
+        90deg,
+        rgba(15, 36, 62, 0) 44%,
+        rgba(15, 36, 62, 0.06) 47.5%,
+        rgba(15, 36, 62, 0.22) 50%,
+        rgba(15, 36, 62, 0.06) 52.5%,
+        rgba(15, 36, 62, 0) 56%
+      );
+    }
+    .bk-book-caption {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      margin-top: 1.8mm;
+      text-align: center;
+      font-size: 6.9pt;
+      font-weight: 600;
+      color: #475569;
+    }
+    .bk-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 4.8mm;
+    }
+    .bk-step {
+      display: grid;
+      grid-template-columns: 6mm 1fr;
+      gap: 2.8mm;
+      align-items: start;
+    }
+    .bk-step-badge {
+      width: 5.6mm;
+      height: 5.6mm;
+      border-radius: 50%;
+      background: ${meta.accentNavy};
+      color: ${meta.accentGold};
+      font-size: 7.4pt;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 0.3mm;
+    }
+    .bk-step-body h4 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 9.8pt;
+      font-weight: 700;
+      color: ${meta.accentNavy};
+      line-height: 1.18;
       margin-bottom: 0.9mm;
     }
-    .bk-fcard h3 {
-      font-family: 'Lora', Georgia, serif;
-      font-size: 10.6pt;
-      font-weight: 700;
-      line-height: 1.18;
-      color: ${meta.accentNavy};
-      margin-bottom: 1.3mm;
-    }
-    .bk-fcard p {
-      font-size: 7.9pt;
-      line-height: 1.33;
+    .bk-step-body p {
+      font-size: 8.2pt;
+      line-height: 1.38;
       color: #334155;
     }
-
-    .bk-kts-grid {
+    .bk-meta-band {
+      flex: 1;
+      background: ${meta.accentCream};
+      padding: 4mm 13mm 3.8mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .bk-topics-label {
+      font-size: 7.1pt;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: ${meta.accentNavy};
+      margin-bottom: 2.3mm;
+    }
+    .bk-topics-row {
       display: grid;
-      grid-template-columns: repeat(${Array.isArray(meta.backCoverKts) ? meta.backCoverKts.length : 5}, 1fr);
-      gap: 2.2mm;
-      margin-bottom: 3.4mm;
+      grid-template-columns: repeat(${v2Kts.length}, 1fr);
+      align-items: stretch;
     }
-    .bk-kt-pill {
-      background: #ffffff;
-      border: 0.9pt solid ${meta.accentNavy};
-      border-radius: 1.2mm;
-      padding: 2.3mm 1.8mm;
+    .bk-topic-item {
       text-align: center;
+      padding: 0.6mm 2mm;
     }
-    .bk-kt-pill b { display: block; font-size: 8.1pt; font-weight: 800; color: ${meta.accentNavy}; }
-    .bk-kt-pill span { display: block; font-size: 6.6pt; line-height: 1.22; color: #475569; margin-top: 0.6mm; }
-
-    /* Bottom Back-Cover Row: Try-Audio QR Card + Disclaimer (left) | Pure White Barcode Zone (right) */
-    .bk-bottom {
-      margin-top: auto;
+    .bk-topic-item + .bk-topic-item {
+      border-left: 0.6pt solid #d6cfc2;
+    }
+    .bk-topic-item b {
+      display: block;
+      font-size: 8.2pt;
+      font-weight: 800;
+      color: ${meta.accentNavy};
+      line-height: 1.2;
+    }
+    .bk-topic-item span {
+      display: block;
+      font-size: 7pt;
+      color: #475569;
+      margin-top: 0.6mm;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+    .bk-meta-rule {
+      border: none;
+      border-top: 0.5pt solid #dcd5c5;
+      margin: 3.4mm 0 3.2mm;
+    }
+    .bk-series-label {
+      font-size: 7.1pt;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #9a6b16;
+      margin-bottom: 1.4mm;
+    }
+    .bk-series-list {
+      font-size: 7.8pt;
+      line-height: 1.48;
+      color: #334155;
+    }
+    .bk-dot {
+      color: ${meta.accentGold};
+      font-weight: 800;
+      margin: 0 1.3mm;
+    }
+    .bk-series-item {
+      white-space: nowrap;
+    }
+    .bk-footer {
+      height: ${(52 + bleedMm).toFixed(3)}mm;
+      background: ${meta.accentNavy};
+      border-top: 1.5mm solid ${meta.accentGold};
+      margin-left: -${bleedMm.toFixed(3)}mm;
+      padding: 4.5mm 7mm ${(6.5 + bleedMm).toFixed(3)}mm ${(bleedMm + 13).toFixed(3)}mm;
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
-      gap: 5.5mm;
+      gap: 6.5mm;
+      flex-shrink: 0;
     }
-    .bk-qr-meta {
+    .bk-footer-left {
+      flex: 1;
+      height: 100%;
       display: flex;
       flex-direction: column;
-      gap: 1.9mm;
-      max-width: 119mm;
+      justify-content: space-between;
+      min-width: 0;
     }
-    .bk-health-warn {
-      font-family: 'Lora', Georgia, serif;
-      font-style: italic;
-      font-size: 6.8pt;
-      line-height: 1.24;
-      color: ${meta.accentNavy};
-    }
-    .bk-health-warn b {
-      font-style: normal;
-      font-family: 'Inter', sans-serif;
-      font-size: 6.2pt;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: #b45309;
-    }
-    .bk-qr-card {
+    .bk-qr-row {
       display: flex;
       align-items: center;
-      gap: 3.4mm;
-      background: #ffffff;
-      border: 1.1pt solid ${meta.accentNavy};
-      border-left: 3.2pt solid ${meta.accentGold};
-      border-radius: 1.4mm;
-      padding: 2.5mm 3mm;
+      gap: 3.8mm;
     }
     .bk-qr {
       width: 21mm;
       height: 21mm;
-      padding: 0.9mm;
       background: #ffffff;
-      border: 0.85pt solid ${meta.accentNavy};
+      padding: 1mm;
+      border-radius: 1mm;
       flex-shrink: 0;
     }
     .bk-qr svg { width: 100%; height: 100%; display: block; }
+    .bk-qr-copy { min-width: 0; }
     .bk-qr-kicker {
       font-size: 6.5pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.085em;
       text-transform: uppercase;
-      color: #b45309;
-      margin-bottom: 0.5mm;
+      color: ${meta.accentGold};
+      margin-bottom: 0.7mm;
+      white-space: nowrap;
     }
-    .bk-qr-txt b { display: block; font-size: 8.6pt; color: ${meta.accentNavy}; margin-bottom: 0.6mm; line-height: 1.18; }
-    .bk-qr-txt span { font-size: 7.3pt; line-height: 1.3; color: #334155; display: block; }
-    .bk-disclaim { font-size: 6.5pt; line-height: 1.32; color: #475569; }
-    /* KDP MANDATORY PURE SOLID WHITE BARCODE RESERVE (56 × 34 mm, >=6.35mm from spine & bottom trim) */
-    .bk-barcode-col {
+    .bk-qr-head {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 10.2pt;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.18;
+      margin-bottom: 0.9mm;
+    }
+    .bk-qr-desc {
+      font-size: 7.5pt;
+      line-height: 1.34;
+      color: #dbe4f0;
+    }
+    .bk-qr-desc b {
+      color: #ffffff;
+      font-weight: 700;
+    }
+    .bk-disclaim {
+      border-top: 0.5pt solid rgba(255, 255, 255, 0.2);
+      padding-top: 2mm;
+      font-size: 6.05pt;
+      line-height: 1.36;
+      color: #b8c7db;
+    }
+    .bk-footer-right {
+      flex-shrink: 0;
       display: flex;
       flex-direction: column;
       align-items: flex-end;
-      gap: 1.5mm;
-      flex-shrink: 0;
-      margin-right: -4.65mm; /* aligns right edge exactly 6.35mm from spine fold */
+      gap: 1.8mm;
     }
-    .bk-archive-stamp {
-      width: 56mm;
-      background: #ffffff;
-      border: 0.85pt solid ${meta.accentNavy};
-      border-left: 2.8pt solid ${meta.accentGold};
-      border-radius: 0.9mm;
-      padding: 1.3mm 2mm;
-      text-align: left;
-    }
-    .bk-as-ref {
-      font-size: 5.9pt;
+    .bk-spec-code {
+      font-size: 6.35pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
-      color: ${meta.accentNavy};
+      letter-spacing: 0.07em;
       text-transform: uppercase;
-      line-height: 1.15;
-    }
-    .bk-as-note {
-      font-size: 5.75pt;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-      color: #b45309;
-      line-height: 1.22;
-      margin-top: 0.35mm;
+      color: ${meta.accentGold};
+      white-space: nowrap;
     }
     .kdp-barcode-reserve {
       width: 56mm;
@@ -6572,118 +6690,120 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
 </head>
 <body>
   <div class="wrap">
-    <!-- BACK COVER V3.1 -->
+    <!-- BACK COVER EDITORIAL V2 -->
     <div class="back-panel">
-      <div class="bk-mast">
-        <span class="hs-brand-lockup">
-          <img class="hs-brand-icon hs-brand-icon-sm" src="${logoSvgUri}" alt="HistoryStep">
-          <span class="hs-brand-word hs-brand-word-sm">History<b>Step</b></span>
-        </span>
-        <span class="bk-mast-series">FOR EDEXCEL GCSE (9&ndash;1) &middot; ${esc((meta.paperShort || 'PAPER 1').toUpperCase())}</span>
-      </div>
-      <div class="bk-inner">
-        <h2 class="bk-hook">Stop highlighting.<br>Start remembering.</h2>
-        <p class="bk-lead">${meta.backCoverLead || `Everything you need for <b>Edexcel Paper 1 (Option 11)</b> in one calm ${totalPages}-page workbook &mdash; updated for 2026+ exams, combining clear notes, blurt sheets, quick-fire quizzes, a full unseen mock, and free audio.`}</p>
+      <header class="bk-mast">
+        <div class="bk-brand">
+          <img class="bk-brand-icon" src="${logoSvgUri}" alt="HistoryStep">
+          <span class="bk-brand-word">History<b>Step</b></span>
+        </div>
+        <div class="bk-mast-meta">Edexcel GCSE (9&ndash;1) History &middot; ${esc(paperShortUpper)} &middot; ${esc(optionShortUpper)}</div>
+      </header>
 
-        <div class="bk-sec-lbl">How Every 2-Page Facing Spread Works</div>
-        <div class="bk-spread-wrap">
-          <div class="bk-spread-book">
-            <div class="bk-pg">
-              <div class="bk-pg-head">
-                <span class="bk-pg-tag">Left Page &middot; Notes</span>
-                <span class="bk-pg-badge">QR AUDIO</span>
-              </div>
-              <div class="bk-mini-pillars">
-                <div class="bk-mini-p"><b>Pillar 1</b><span>3 bolded dates &amp; &rarr; link</span></div>
-                <div class="bk-mini-p"><b>Pillar 2</b><span>3 bolded names &amp; &rarr; link</span></div>
-                <div class="bk-mini-p"><b>Pillar 3</b><span>3 bolded facts &amp; &rarr; link</span></div>
-              </div>
-              <div class="bk-mini-verdict"><b>Verdict + Or Argue:</b> Grade 7&ndash;9 judgement + 2 offline <i>Going Deeper</i> stretch clues.</div>
-            </div>
-            <div class="bk-pg-gutter"></div>
-            <div class="bk-pg bk-pg-r">
-              <div class="bk-pg-head">
-                <span class="bk-pg-tag">Right Page &middot; Blurt</span>
-                <span class="bk-pg-badge bk-pg-badge-dark">8.5mm LINES</span>
-              </div>
-              <div class="bk-mini-lines">
-                <div class="bk-mini-ln">Cover Left Page &amp; write facts from memory&hellip;</div>
-                <div class="bk-mini-ln">Explain why each factor mattered&hellip;</div>
-                <div class="bk-mini-ln">Tick your verdict &amp; write a counter-point&hellip;</div>
-              </div>
-              <div class="bk-mini-verdict"><b>Green-Pen Fix:</b> Lift the cover sheet straight away &amp; fix every gap immediately.</div>
-            </div>
+      <section class="bk-hero">
+        <div class="bk-eyebrow">Written by an Experienced UK GCSE History Teacher</div>
+        <h2 class="bk-headline">Stop highlighting.<br>Start remembering.</h2>
+        <p class="bk-pitch">${meta.backCoverV2Lead || meta.backCoverLead || `Everything you need for <b>Edexcel ${esc(meta.displayTitle)}</b> in one ${totalPages}-page A4 workbook &mdash; crisp topic notes, blurt sheets, free audio, and full unseen exam practice.`}</p>
+        <hr class="bk-hero-rule">
+        <div class="bk-pillars">
+          <div class="bk-pillar">
+            <div class="bk-pillar-num">01</div>
+            <div class="bk-pillar-title">Notes &amp; Free Audio</div>
+            <p class="bk-pillar-desc">${data.lessons.length} one-minute topic summaries, each with a QR code for narrated audio recaps.</p>
           </div>
-          <div class="bk-spread-steps">
-            <div class="bk-st"><b>1. Read or Listen:</b> Study the Left Page &mdash; or scan the QR for 1-min audio.</div>
-            <div class="bk-st"><b>2. Cover &amp; Blurt:</b> Hide the Left Page and recall from memory on the Right.</div>
-            <div class="bk-st"><b>3. Fix in Green:</b> Uncover immediately, tick wins, and lock weak facts in.</div>
+          <div class="bk-pillar">
+            <div class="bk-pillar-num">02</div>
+            <div class="bk-pillar-title">Active Blurt Recall</div>
+            <p class="bk-pillar-desc">Cover the left page, write what you remember on the right, then fix gaps in green pen.</p>
+          </div>
+          <div class="bk-pillar">
+            <div class="bk-pillar-num">03</div>
+            <div class="bk-pillar-title">${meta.backCoverPillar3Title || 'Quizzes &amp; Unseen Mock'}</div>
+            <p class="bk-pillar-desc">${meta.backCoverPillar3Desc || '120 quick-fire quiz questions with answers, annotated Grade 9 models, and full unseen exam practice.'}</p>
           </div>
         </div>
+      </section>
 
-        <div class="bk-sec-lbl">What&rsquo;s Inside This ${totalPages}-Page A4 Revision Book</div>
-        <div class="bk-feat-grid">
-          <div class="bk-fcard">
-            <div class="bk-fcard-kicker">Active Recall Core</div>
-            <h3>${data.lessons.length} Facing Blurt Spreads</h3>
-            <p>All ${meta.ktCountLabel || '5'} Key Topics (${data.lessons.length * 9} explained specifics), Who&rsquo;s Who Dossier, 15 Anchor Dates, Spaced-Recall Tracker &amp; 25-Row Re-Test List.</p>
+      <section class="bk-showcase">
+        <div class="bk-showcase-head">
+          <span class="bk-sec-title">Inside Every 2-Page Spread</span>
+          <span class="bk-sec-sub">${totalPages} A4 Pages &middot; 100% Usable Offline</span>
+        </div>
+        <div class="bk-showcase-grid">
+          <div>
+            <div class="bk-book-mockup">
+              ${spreadLeftUri ? `<img src="${spreadLeftUri}" alt="Left page: 1-Min Notes with QR code">` : ''}
+              ${spreadRightUri ? `<img src="${spreadRightUri}" alt="Right page: Blurt from Memory">` : ''}
+              <div class="bk-book-spine-shadow"></div>
+            </div>
+            <div class="bk-book-caption">
+              <span>Left page &middot; 1-Min Notes + QR</span>
+              <span>Right page &middot; Blurt from Memory</span>
+            </div>
           </div>
-          <div class="bk-fcard bk-fcard-gold">
-            <div class="bk-fcard-kicker">Zero Apps &middot; Zero Logins</div>
-            <h3>Free Audio on Every Topic</h3>
-            <p>Scan any spread QR on a phone for narrated British Studio 1-Min Audio Recaps &amp; Interactive Hide &amp; Blurt &mdash; also works 100% offline.</p>
-          </div>
-          <div class="bk-fcard bk-fcard-gold">
-            <div class="bk-fcard-kicker">Beat the Forgetting Curve</div>
-            <h3>120 Quick-Fire Quiz Qs + Key</h3>
-            <p>${esc(meta.backCoverQuizBlurb || 'Quick-fire recall questions across every era with a full Answer Key at the back — ideal for solo checking or testing with family or friends.')}</p>
-          </div>
-          <div class="bk-fcard">
-            <div class="bk-fcard-kicker">2026+ Exam Ready</div>
-            <h3>${esc(meta.practiceShortTitle || 'Unseen Paper 1 + Grade 9 Models')}</h3>
-            <p>${esc(meta.practiceFullBlurb || 'Exam Technique Cheat Sheet, 6 Annotated Models, full 52-mark Unseen Paper + 8 Ruled Writing Pages, Grade 9 Answers & Instant Feedback QR.')}</p>
+          <div class="bk-steps">
+            <div class="bk-step">
+              <div class="bk-step-badge">1</div>
+              <div class="bk-step-body">
+                <h4>Read or listen</h4>
+                <p>Study the left page, or scan the QR for a 1-minute audio recap.</p>
+              </div>
+            </div>
+            <div class="bk-step">
+              <div class="bk-step-badge">2</div>
+              <div class="bk-step-body">
+                <h4>Cover &amp; blurt</h4>
+                <p>Hide the notes and write out every key date, name, and link on the right.</p>
+              </div>
+            </div>
+            <div class="bk-step">
+              <div class="bk-step-badge">3</div>
+              <div class="bk-step-body">
+                <h4>Fix in green pen</h4>
+                <p>Uncover straight away, tick what stuck, and lock weak facts in.</p>
+              </div>
+            </div>
           </div>
         </div>
+      </section>
 
-        <div class="bk-sec-lbl">All ${meta.ktCountLabel || '5'} Edexcel ${esc(meta.optionShort || 'Option 11')} Key Topics Covered (2026 Onwards)</div>
-        <div class="bk-kts-grid">
-          ${(
-            Array.isArray(meta.backCoverKts)
-              ? meta.backCoverKts
-              : [
-                  { id: 'KT 1', sub: 'Medieval<br>c1250–1500' },
-                  { id: 'KT 2', sub: 'Renaissance<br>c1500–1700' },
-                  { id: 'KT 3', sub: '18th &amp; 19th C.<br>c1700–1900' },
-                  { id: 'KT 4', sub: 'Modern<br>c1900–present' },
-                  { id: 'KT 5', sub: 'Western Front<br>1914–1918' },
-                ]
-          )
-            .map((k) => `<div class="bk-kt-pill"><b>${esc(k.id)}</b><span>${k.sub}</span></div>`)
+      <section class="bk-meta-band">
+        <div class="bk-topics-label">All ${v2Kts.length} Edexcel ${esc(optionShortUpper)} Topics Covered</div>
+        <div class="bk-topics-row">
+          ${v2Kts
+            .map((k) => {
+              const parts = String(k.sub || '').split(/<br\s*\/?>/i);
+              const title = parts[0] || k.id;
+              const dates = parts.slice(1).join(' ');
+              return `<div class="bk-topic-item"><b>${title}</b><span>${dates}</span></div>`;
+            })
             .join('\n          ')}
         </div>
+        <hr class="bk-meta-rule">
+        <div class="bk-series-label">Also in the HistoryStep Edexcel GCSE Series</div>
+        <p class="bk-series-list">
+          ${seriesLine1}<br>
+          ${seriesLine2}
+        </p>
+      </section>
 
-        <div class="bk-bottom">
-          <div class="bk-qr-meta">
-            <div class="bk-qr-card">
-              <div class="bk-qr">${qrSvg(hubUrl)}</div>
-              <div class="bk-qr-txt">
-                <div class="bk-qr-kicker">Try It Right Now &middot; Zero Logins</div>
-                <b>Scan to Hear a Free 1-Min Audio Recap</b>
-                <span>Point your phone camera here to test our British Studio audio &amp; interactive Hide &amp; Blurt at <b style="display:inline;font-size:7.3pt;white-space:nowrap;">historystep.co.uk</b></span>
-              </div>
+      <footer class="bk-footer">
+        <div class="bk-footer-left">
+          <div class="bk-qr-row">
+            <div class="bk-qr">${qrSvg(hubUrl)}</div>
+            <div class="bk-qr-copy">
+              <div class="bk-qr-kicker">Free Audio Companion &middot; No Account Needed</div>
+              <div class="bk-qr-head">Scan to hear a free 1-Min Audio Recap</div>
+              <p class="bk-qr-desc">Point your phone camera here to try narrated audio recaps &amp; interactive blurt at <b>historystep.co.uk</b></p>
             </div>
-            <div class="bk-health-warn"><b>Examiner side effects:</b> ${esc(meta.examinerWarning || 'May include accidentally remembering exact dates in June.')}</div>
-            <div class="bk-disclaim">${meta.backCoverDisclaimer || 'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 1 (Option 11, 2026 onwards); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. 100% genuine museum archives &mdash; cover: William Simpson (1856, Public Domain), Wellcome Collection M0007724 / Adam Cuerden (CC BY 4.0).'}</div>
           </div>
-          <div class="bk-barcode-col">
-            <div class="bk-archive-stamp">
-              <div class="bk-as-ref">${esc(archiveStampRef)}</div>
-              <div class="bk-as-note">${esc(archiveStampNote)}</div>
-            </div>
-            <div class="kdp-barcode-reserve" aria-label="KDP barcode reserve zone"></div>
-          </div>
+          <div class="bk-disclaim">${meta.backCoverDisclaimer || 'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 1 (Option 11, 2026+); not endorsed by or affiliated with Pearson Education Ltd. Cover: William Simpson, One of the Wards of the Hospital at Scutari (1856).'}</div>
         </div>
-      </div>
+        <div class="bk-footer-right">
+          <div class="bk-spec-code">${esc(v2SpecLine)}</div>
+          <div class="kdp-barcode-reserve" aria-label="KDP barcode reserve zone"></div>
+        </div>
+      </footer>
     </div>
 
     <!-- SPINE (PRINTED TEXT UNLOCKED AT >=79 PAGES) -->
@@ -7267,14 +7387,11 @@ async function compileBook(args) {
   fs.writeFileSync(path.join(outDir, 'COMMERCIAL_RIGHTS_AUDIT.json'), JSON.stringify(rightsSummary, null, 2), 'utf8');
   console.log(`[KDP] ✅ Commercial copyright gate PASSED (${rightsAudit.images.length} image(s), 0 SA/NC/3D blocks)`);
 
-  const { html: coverHtml, dimensions: dims } = buildWrapCoverHtml({ data, meta, colorUri, totalPages });
-
   const tmpDir = path.join(ROOT, 'temp_backups', `kdp_tmp_${meta.unitId}`);
   fs.mkdirSync(tmpDir, { recursive: true });
   const interiorHtmlPath = path.join(tmpDir, 'interior.html');
   const coverHtmlPath = path.join(tmpDir, 'cover.html');
   fs.writeFileSync(interiorHtmlPath, interiorHtml, 'utf8');
-  fs.writeFileSync(coverHtmlPath, coverHtml, 'utf8');
 
   const interiorFile = `${meta.fileBase}-Interior-${totalPages}p.pdf`;
   const coverFile = `${meta.fileBase}-Cover-${totalPages}p.pdf`;
@@ -7290,6 +7407,7 @@ async function compileBook(args) {
 
   const problems = [];
   let longestIdx = 0;
+  let dims = null;
 
   try {
     // 1. COMPILE & AUDIT INTERIOR PDF
@@ -7559,6 +7677,29 @@ async function compileBook(args) {
         }
       }
     }
+
+    // Dynamically capture Spread 1 (pp. 6 & 7) for the Editorial V2 back cover open-book mockup
+    const p6El = await page.$('.page[data-page="6"]');
+    const p7El = await page.$('.page[data-page="7"]');
+    const p6Raw = p6El ? await p6El.screenshot() : null;
+    const p7Raw = p7El ? await p7El.screenshot() : null;
+    const spreadLeftUri = p6Raw
+      ? `data:image/png;base64,${(await sharp(p6Raw).resize({ width: 900, withoutEnlargement: true }).png({ compressionLevel: 9 }).toBuffer()).toString('base64')}`
+      : '';
+    const spreadRightUri = p7Raw
+      ? `data:image/png;base64,${(await sharp(p7Raw).resize({ width: 900, withoutEnlargement: true }).png({ compressionLevel: 9 }).toBuffer()).toString('base64')}`
+      : '';
+
+    let coverHtml;
+    ({ html: coverHtml, dimensions: dims } = buildWrapCoverHtml({
+      data,
+      meta,
+      colorUri,
+      totalPages,
+      spreadLeftUri,
+      spreadRightUri,
+    }));
+    fs.writeFileSync(coverHtmlPath, coverHtml, 'utf8');
 
     await page.pdf({
       path: interiorPdfPath,

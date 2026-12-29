@@ -73,10 +73,10 @@ export const COLD_WAR_META = {
   paperShort: 'Paper 2',
   optionShort: 'Option P4',
   spineCode: 'P2 · P4',
-  archiveStampRef: 'CATALOGUE REF: HS-P4-1941',
-  archiveStampNote: 'DECLASSIFIED · CONTAINS ZERO KOREAN WAR.',
+  archiveStampRef: 'EDEXCEL GCSE HISTORY (1HI0/P4)',
+  archiveStampNote: 'PAPER 2 · 32 MARKS · 0 SPaG',
   ownerLostLine:
-    'If found, do not cable Moscow or Washington — return to the owner above before their next mock.',
+    'If found, please return promptly to the owner above before their next mock.',
   retestCuratorNote:
     'Curator’s note: Even historians double-check whether Cominform was 1947 and Comecon was 1949. Write your tricky ones here.',
   examinerWarning:
@@ -113,10 +113,16 @@ export const COLD_WAR_META = {
   practiceShortTitle: '2 Unseen Papers + 6-Map Atlas',
   practiceFullBlurb:
     '6-Map Cold War Atlas, Summits & Leaders Guide, Trap Buster, 4 Annotated Models, TWO full 32-mark Unseen Paper 2P Mocks + Writing Pages & Feedback QRs.',
+  backCoverV2Spec: 'EDEXCEL 1HI0/P4 · PAPER 2 (32 MARKS)',
+  backCoverV2Lead:
+    'Everything you need for <b>Edexcel Superpower Relations &amp; the Cold War</b> (1941&ndash;91) in one 96-page A4 workbook &mdash; crisp topic notes, blurt sheets, 6 maps, free audio, and two unseen mocks.',
+  backCoverPillar3Title: 'Maps, Quizzes &amp; 2 Mocks',
+  backCoverPillar3Desc:
+    '120 quick-fire quiz questions with answers, a 6-map atlas, Grade 9 models, and two 32-mark mocks.',
   backCoverLead:
     'Everything you need <b>for Edexcel Paper 2 (Option P4)</b> in one calm 96-page workbook &mdash; updated for 2025/2026+ exams (1h 50m timing &amp; Q1a/1b format), with 12 blurt spreads, 6 maps, 120 quiz Qs, TWO unseen mocks, 18-fact night-before sheet, and free audio.',
   backCoverDisclaimer:
-    'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 2 (Option P4, 2026 onwards); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. 100% genuine archives &mdash; cover: Reagan &amp; Gorbachev signing the INF Treaty, White House (8 Dec 1987), White House Photographic Office / U.S. National Archives NAID 198588, Public Domain.',
+    'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 2 (Option P4, 2026+); not endorsed by or affiliated with Pearson Education Ltd. Cover: INF Treaty signing, White House (8 Dec 1987), Public Domain.',
   backCoverKts: [
     { id: 'KT 1', sub: 'Origins of Cold War<br>1941–1958' },
     { id: 'KT 2', sub: 'Cold War Crises<br>1958–1970' },

@@ -530,6 +530,8 @@ export const MEDICINE_QUIZ_CURATION = {
     /\bhow quickly did citrated blood deteriorate\b/i,
     /\blive plucked hens or warm dried toads\b/i,
     /\bhow many dedicated stretcher bearers\b/i,
+    /\bhealthy eight-year-old boy vaccinated by Edward Jenner\b/i,
+    /\bBy roughly what percentage did the Brodie helmet reduce\b/i,
   ],
   extraItemsByLesson: {
     lesson_1_2: [
@@ -603,6 +605,19 @@ export const MEDICINE_QUIZ_CURATION = {
       /Robert Koch/i,
       /solid agar jelly|methyl violet|isolating waterborne germs in 1883/i,
     ],
+    lesson_3_2: [
+      /James Phipps/i,
+      /inoculators feared/i,
+      /safer and cheaper|outlaw older inoculation/i,
+      /free infant jabs|1840/i,
+    ],
+    lesson_3_3: [
+      /Scutari.*1854|crimean army hospital/i,
+      /Notes on Nursing/i,
+      /St Thomas/i,
+      /blood-stiff coats/i,
+      /Victorian brick hospital design/i,
+    ],
     lesson_3_4: [
       /James Young Simpson|chloroform/i,
       /mortality in Glasgow within three years/i,
@@ -612,13 +627,20 @@ export const MEDICINE_QUIZ_CURATION = {
     lesson_3_5: [
       /Broad Street water pump|spot map/i,
       /1875 Public Health Act.*legal duty|1848 health law fail/i,
+      /Bazalgette/i,
       /Disraeli/i,
       /1858.*sewers|Great Stink/i,
+    ],
+    lesson_4_1: [
+      /Haemophilia/i,
+      /Rosalind Franklin/i,
+      /Watson and Crick prove DNA/i,
+      /X-ray beams solve/i,
     ],
     lesson_4_2: [
       /everyday lifestyle factors/i,
       /simple blood tests|diabetes.*anaemia/i,
-      /Godfrey Hounsfield|CT body scanner/i,
+      /Fibre-optic endoscopes/i,
       /MRI scanners/i,
     ],
     lesson_4_3: [
@@ -652,7 +674,7 @@ export const MEDICINE_QUIZ_CURATION = {
     lesson_5_3: [
       /chlorine gas/i,
       /mustard gas|Small Box Respirator/i,
-      /Brodie helmet/i,
+      /Brodie steel helmet/i,
       /manured.*soil|tetanus and gas gangrene/i,
     ],
     lesson_5_4: [
@@ -668,7 +690,8 @@ export const MEDICINE_QUIZ_CURATION = {
     lesson_5_6: [
       /Captain Oswald Robertson/i,
       /citrate and sugar|up to four weeks/i,
-      /Harvey Cushing|Harold Gillies/i,
+      /pioneering skin-grafting technique.*Harold Gillies|Harold Gillies/i,
+      /discovering blood groups in 1901/i,
     ],
   },
   itemPolishes: {
@@ -741,18 +764,31 @@ export const WEIMAR_QUIZ_CURATION = {
   excludePatterns: [
     /^translate those three words into english/i,
     /\bcabinet of barons\b.*\bhindenburg appoint/i,
+    /\bwhy did female employment rise to 14\.6 million by 1939\b/i,
   ],
-  extraItemsByLesson: {},
+  extraItemsByLesson: {
+    lesson_1_3: [
+      {
+        sectionKey: 'synoptic',
+        q: 'What 1929 agreement cut Germany’s reparations bill from £6.6 billion to £2 billion?',
+        a: 'The Young Plan',
+        keywords: ['Young Plan'],
+        tier: 'anchor',
+      },
+    ],
+  },
   priorityByLesson: {
     lesson_1_1: [
       /Kiel/i,
       /Friedrich Ebert/i,
+      /escape public blame/i,
       /Proportional Representation.*Article 48|combine to undermine Weimar democracy/i,
       /Proportional Representation$/i,
       /General Groener/i,
     ],
     lesson_1_2: [
       /Treaty of Versailles.*100,000|Article 231/i,
+      /Diktat/i,
       /Spartacist League/i,
       /Kapp Putsch.*General Strike|March 1920/i,
       /Ruhr crisis escalate into hyperinflation/i,
@@ -761,9 +797,10 @@ export const WEIMAR_QUIZ_CURATION = {
     lesson_1_3: [
       /Gustav Stresemann/i,
       /Rentenmark/i,
-      /Young Plan/i,
-      /Locarno Pact/i,
       /League of Nations/i,
+      /Kellogg/i,
+      /Locarno Pact/i,
+      /Young Plan/i,
     ],
     lesson_1_4: [
       /Unemployment Insurance Act/i,
@@ -782,6 +819,7 @@ export const WEIMAR_QUIZ_CURATION = {
     lesson_2_2: [
       /November 1923.*Munich Putsch|Munich Putsch take place/i,
       /Mein Kampf/i,
+      /Lebensraum/i,
       /Bamberg Conference.*1926|year was the Bamberg Conference/i,
       /Führerprinzip/i,
       /2\.6% of the vote in May 1928/i,
@@ -808,11 +846,12 @@ export const WEIMAR_QUIZ_CURATION = {
       /Führer|military oath altered/i,
     ],
     lesson_3_2: [
+      /Dachau/i,
+      /Confessional Church.*Martin Niemöller|Martin Niemöller/i,
       /30,000 secret state police|Gestapo/i,
       /People's Court/i,
       /Concordat/i,
       /Reich Church/i,
-      /Confessional Church.*Martin Niemöller|Martin Niemöller/i,
     ],
     lesson_3_3: [
       /Joseph Goebbels.*1933/i,
@@ -858,6 +897,10 @@ export const WEIMAR_QUIZ_CURATION = {
     ],
   },
   itemPolishes: {
+    "what german geopolitical term in mein kampf described hitler's goal of conquering 'living space' in eastern europe and russia?": {
+      q: "What German term described Hitler's goal of conquering 'living space' in Eastern Europe and Russia?",
+      keywords: ['Lebensraum'],
+    },
     'by 1932, how many germans were unemployed?': {
       a: '6 million Germans (nearly one-third of workers)',
       keywords: ['6 million Germans'],
@@ -942,7 +985,28 @@ export const WEIMAR_QUIZ_CURATION = {
 // =========================================================================
 
 export const COLD_WAR_QUIZ_CURATION = {
+  excludePatterns: [
+    /\bOperation Vittles\b/i,
+    /\bBrigade 2506\b/i,
+    /\bSaur Revolution\b/i,
+    /\bOperation Cyclone\b/i,
+    /\bEgon Krenz\b/i,
+    /\bTadeusz Mazowiecki\b/i,
+    /\bOta Šik\b/i,
+    /\bLudvík Svoboda\b/i,
+    /\bThomas Stafford\b/i,
+    /\bČierna nad Tisou\b/i,
+  ],
   extraItemsByLesson: {
+    lesson_3: [
+      {
+        sectionKey: 'kt1',
+        q: 'What term described the US Cold War policy of stopping Communism spreading to any new countries?',
+        a: 'Containment',
+        keywords: ['Containment'],
+        tier: 'anchor',
+      },
+    ],
     lesson_6: [
       {
         sectionKey: 'synoptic',
@@ -951,21 +1015,35 @@ export const COLD_WAR_QUIZ_CURATION = {
         keywords: ['Outer Space Treaty', '1967', 'Non-Proliferation Treaty'],
         tier: 'schema',
       },
+      {
+        sectionKey: 'kt2',
+        q: 'How did the United States first discover Soviet nuclear missile sites being built in Cuba in October 1962?',
+        a: 'U-2 spy plane photographs',
+        keywords: ['U-2 spy plane photographs'],
+        tier: 'anchor',
+      },
+      {
+        sectionKey: 'synoptic',
+        q: 'What crucial concession did Khrushchev make to end the October 1962 Cuban Missile Crisis?',
+        a: 'He dismantled and removed Soviet nuclear missiles from Cuba.',
+        keywords: ['dismantled', 'removed Soviet nuclear missiles'],
+        tier: 'schema',
+      },
     ],
   },
   priorityByLesson: {
     lesson_1: [/Tehran/i, /Yalta/i, /Potsdam/i, /atomic bomb/i],
-    lesson_2: [/Long Telegram|Novikov/i, /Truman Doctrine/i, /Marshall Plan|Dollar imperialism/i, /Cominform|Comecon/i],
+    lesson_2: [/Long Telegram|Novikov/i, /Truman Doctrine/i, /Dollar imperialism/i, /Marshall Plan/i, /Cominform|Comecon/i],
     lesson_3: [/Berlin Blockade|airlift/i, /\bNATO\b/i, /\bFRG\b|\bGDR\b/i, /Warsaw Pact/i],
     lesson_4: [/Imre Nagy/i, /Hungarian/i],
-    lesson_5: [/Vienna.*1961|brain drain/i, /13 August 1961|Berlin Wall/i, /Ich bin ein Berliner/i, /Checkpoint Charlie/i],
-    lesson_6: [/Bay of Pigs/i, /Cuban Missile|Jupiter/i, /hotline/i, /Limited Test Ban Treaty/i],
+    lesson_5: [/Vienna.*1961/i, /brain drain/i, /Paris Summit/i, /13 August 1961|Berlin Wall/i, /Ich bin ein Berliner/i, /Checkpoint Charlie/i],
+    lesson_6: [/Bay of Pigs/i, /naval tactic did President Kennedy|500-mile naval quarantine/i, /Cuban Missile|Jupiter/i, /hotline/i, /Limited Test Ban Treaty/i],
     lesson_7: [/Prague Spring|Dubček/i],
     lesson_8: [/Brezhnev Doctrine/i],
     lesson_9: [/SALT 1/i, /Helsinki Accords/i, /SALT 2/i],
-    lesson_10: [/Carter Doctrine/i, /Moscow Summer Olympics|boycott/i, /SDI|Strategic Defence/i],
+    lesson_10: [/Carter Doctrine/i, /Evil Empire/i, /Moscow Summer Olympics|boycott/i, /SDI|Strategic Defence/i],
     lesson_11: [/Perestroika|Glasnost/i, /INF Treaty/i],
-    lesson_12: [/Sinatra Doctrine/i, /Berlin Wall.*1989|Egon Krenz/i, /August 1991|Boris Yeltsin/i],
+    lesson_12: [/Sinatra Doctrine/i, /9 November 1989/i, /25 December 1991/i, /Boris Yeltsin/i],
   },
   itemPolishes: {
     'how did sporting boycotts and us military expansion reflect the renewed cold war after 1979?': {
@@ -989,7 +1067,7 @@ export const COLD_WAR_QUIZ_CURATION = {
 
 export const EEE_QUIZ_CURATION = {
   banRe:
-    /which of the following|which statement|which option|all of the above|none of the above|select the|tick the|source [a-e]\b|this (?:source|poster|photo|photograph|image|cartoon|extract|graph|chart|speech|document|map|portrait|painting|woodcut)|shown above|above extract|in the box|in the passage|as shown|refer to|1601|1599|globe theatre|essex rebellion|how widespread was illiteracy|quietly give way over the silver crucifix|refused to conform to Parker'?s dress code in 1566|fatal flaw undermined Philip II.?s plan to link Medina Sidonia/i,
+    /which of the following|which statement|which option|all of the above|none of the above|select the|tick the|source [a-e]\b|this (?:source|poster|photo|photograph|image|cartoon|extract|graph|chart|speech|document|map|portrait|painting|woodcut)|shown above|above extract|in the box|in the passage|as shown|refer to|1601|1599|globe theatre|essex rebellion|how widespread was illiteracy|quietly give way over the silver crucifix|refused to conform to Parker'?s dress code in 1566|fatal flaw undermined Philip II.?s plan to link Medina Sidonia|Nicholas Owen|Scholemaster|hornbook|Isle of Wight|log and line|conformal cylindrical/i,
   transformQuestion: (qt) =>
     qt
       .replace(/as the head of the Church of England/i, 'as Supreme Governor of the Church of England')
@@ -1008,11 +1086,11 @@ export const EEE_QUIZ_CURATION = {
     lesson_2_1: [/Northern Earls/i, /Ridolfi/i, /Walsingham/i, /Babington/i, /execution|1587/i],
     lesson_2_2: [/privateer|Drake/i, /commercial|rivalry/i],
     lesson_2_3: [/Treaty of Nonsuch/i, /Robert Dudley/i, /Singeing the King of Spain|Cadiz/i],
-    lesson_2_4: [/Medina Sidonia|crescent/i, /fireship|Gravelines/i],
-    lesson_3_1: [/Petty schools|grammar school/i, /Bear-baiting|Football/i, /The Theatre|Groundlings/i],
+    lesson_2_4: [/Medina Sidonia|crescent/i, /Eight blazing fireships|fireship/i, /Gravelines/i],
+    lesson_3_1: [/Petty schools|grammar school/i, /Hunting and hawking/i, /Bear-baiting|Football/i, /The Theatre/i, /Groundlings/i],
     lesson_3_2: [/1572 Vagabonds Act|compulsory poor rate/i, /enclosure|inflation/i],
-    lesson_3_3: [/astrolabe|galleon|quadrant/i, /circumnavigat|Golden Hind/i],
-    lesson_3_4: [/Raleigh|Virginia/i, /Roanoke/i],
+    lesson_3_3: [/astrolabe|galleon|quadrant/i, /John Hawkins trade in the 1560s/i, /circumnavigat|Golden Hind/i],
+    lesson_3_4: [/Raleigh|Virginia/i, /second Roanoke colony of 1587/i, /Roanoke/i],
   },
 };
 

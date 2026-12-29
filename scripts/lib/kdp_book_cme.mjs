@@ -73,10 +73,10 @@ export const CME_META = {
   paperShort: 'Paper 2',
   optionShort: 'Option P5',
   spineCode: 'P2 · P5',
-  archiveStampRef: 'CATALOGUE REF: HS-P5-1945',
-  archiveStampNote: 'EXAMINER NOTE: CALM, BALANCED & STRICTLY PRE-NOV 1995.',
+  archiveStampRef: 'EDEXCEL GCSE HISTORY (1HI0/P5)',
+  archiveStampNote: 'PAPER 2 · 32 MARKS · 0 SPaG',
   ownerLostLine:
-    'If found, return promptly and neutrally to the owner above before their next mock.',
+    'If found, please return promptly to the owner above before their next mock.',
   retestCuratorNote:
     'Curator’s note: Even historians double-check whether UN Resolution 242 was 1967 and Resolution 338 was 1973. Write your tricky ones here.',
   examinerWarning:
@@ -113,10 +113,16 @@ export const CME_META = {
   practiceShortTitle: '2 Unseen Papers + 4-Map Atlas',
   practiceFullBlurb:
     '4-Map Territorial Atlas, Dual-Perspective Glossary, 4 Annotated Models, TWO full 32-mark Unseen Paper 2P Mocks + Writing Pages & Feedback QRs.',
+  backCoverV2Spec: 'EDEXCEL 1HI0/P5 · PAPER 2 (32 MARKS)',
+  backCoverV2Lead:
+    'Everything you need for <b>Edexcel Conflict in the Middle East</b> (1945&ndash;95) in one calm, balanced 96-page A4 workbook &mdash; crisp topic notes, blurt sheets, 4-map atlas, free audio, and two unseen mocks.',
+  backCoverPillar3Title: 'Quizzes &amp; 2 Unseen Mocks',
+  backCoverPillar3Desc:
+    '120 quick-fire quiz questions with answers, 4-map atlas, 4 Grade 9 models, and two 32-mark Paper 2P mocks.',
   backCoverLead:
     'Everything you need <b>for Edexcel Paper 2 (Option P5)</b> in one calm, balanced 96-page workbook &mdash; updated for 2026+ exams, with 16 blurt spreads, 4-page engraved atlas (2 facing spreads), 120 quiz questions, TWO unseen mocks, and free audio.',
   backCoverDisclaimer:
-    'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 2 (Option P5, 2026 onwards); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. Impartiality compliant with Education Act 1996 ss.406&ndash;407. Cover: Camp David Accords signing, White House (17 Sep 1978), U.S. National Archives NAID 181393, Public Domain.',
+    'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 2 (Option P5, 2026+); not endorsed by Pearson Education Ltd. Education Act 1996 ss.406&ndash;407.<br>Cover: Camp David Accords signing, White House (17 Sep 1978), U.S. National Archives NAID 181393 (Public Domain).',
   backCoverKts: [
     { id: 'KT 1', sub: 'Birth of Israel<br>1945–1963' },
     { id: 'KT 2', sub: 'Escalating Conflict<br>1964–1973' },

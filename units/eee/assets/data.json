@@ -1073,17 +1073,17 @@
         },
         {
           "stage": 3,
-          "question": "Which Scottish Protestant reformer published the polemic 'The First Blast of the Trumpet Against the Monstrous Regiment of Women' in 1558?",
-          "q": "Which Scottish Protestant reformer published the polemic 'The First Blast of the Trumpet Against the Monstrous Regiment of Women' in 1558?",
+          "question": "Which Scottish Protestant reformer attacked female monarchs in 1558, arguing women were unfit to rule?",
+          "q": "Which Scottish Protestant reformer attacked female monarchs in 1558, arguing women were unfit to rule?",
           "options": [
-            "John Calvin",
             "John Knox",
+            "John Calvin",
             "Martin Luther",
             "Thomas Cranmer"
           ],
           "answer": "John Knox",
           "a": "John Knox",
-          "explanation": "John Knox argued that female political authority was unnatural and contrary to scripture."
+          "explanation": "John Knox’s 1558 pamphlet argued that a woman ruling a kingdom went against nature and Scripture, sharpening pressure on Elizabeth to marry."
         },
         {
           "stage": 3,
@@ -2073,9 +2073,9 @@
           },
           {
             "stage": 3,
-            "question": "Which Scottish Protestant reformer published the polemic 'The First Blast of the Trumpet Against the Monstrous Regiment of Women' in 1558?",
+            "question": "Which Scottish Protestant reformer attacked female monarchs in 1558, arguing women were unfit to rule?",
             "answer": "John Knox",
-            "explanation": "John Knox argued that female political authority was unnatural and contrary to scripture."
+            "explanation": "John Knox’s 1558 pamphlet argued that a woman ruling a kingdom went against nature and Scripture, sharpening pressure on Elizabeth to marry."
           },
           {
             "stage": 4,
@@ -4754,17 +4754,17 @@
         },
         {
           "stage": 3,
-          "question": "What architectural features were built into wealthy Catholic manor houses by Nicholas Owen to conceal covert priests?",
-          "q": "What architectural features were built into wealthy Catholic manor houses by Nicholas Owen to conceal covert priests?",
+          "question": "What hidden spaces were built inside wealthy Catholic manor houses to conceal secret priests from searchers?",
+          "q": "What hidden spaces were built inside wealthy Catholic manor houses to conceal secret priests from searchers?",
           "options": [
             "Priest holes",
-            "Belfry chambers",
-            "Sconce bunkers",
-            "Moat redoubts"
+            "Chancel vaults",
+            "Pulpit lofts",
+            "Shrine cellars"
           ],
           "answer": "Priest holes",
           "a": "Priest holes",
-          "explanation": "Cleverly disguised priest holes allowed Jesuit and seminary priests to evade royal pursuivants."
+          "explanation": "Wealthy Catholic families hid outlawed Jesuit and seminary priests inside secret priest holes built behind panelling or fireplaces."
         },
         {
           "stage": 3,
@@ -5774,9 +5774,9 @@
           },
           {
             "stage": 3,
-            "question": "What architectural features were built into wealthy Catholic manor houses by Nicholas Owen to conceal covert priests?",
+            "question": "What hidden spaces were built inside wealthy Catholic manor houses to conceal secret priests from searchers?",
             "answer": "Priest holes",
-            "explanation": "Cleverly disguised priest holes allowed Jesuit and seminary priests to evade royal pursuivants."
+            "explanation": "Wealthy Catholic families hid outlawed Jesuit and seminary priests inside secret priest holes built behind panelling or fireplaces."
           },
           {
             "stage": 3,
@@ -7181,18 +7181,18 @@
           "explanation": "Scandal over Darnley's killing and Mary's rapid marriage to Bothwell alienated Scottish lords, triggering her surrender, abdication, and flight to England."
         },
         {
-          "q": "Why was Mary, Queen of Scots’ marriage to Lord Darnley in 1565 alarming for Elizabeth?",
+          "q": "Why could Elizabeth neither let Mary, Queen of Scots, go free nor keep her safely in England?",
           "options": [
-            "Darnley commanded a veteran French garrison defending Edinburgh Castle",
-            "It produced a son, James, strengthening her Tudor succession claim",
-            "The match brought Mary vast Spanish silver revenues from the Low Countries",
-            "It fulfilled the Pope's demand to unite Catholic Scotland and Ireland"
+            "Freeing her risked invasion; keeping her invited Catholic plots.",
+            "Sending troops restored Mary safely onto France’s throne.",
+            "Scottish Protestants offered to crown Elizabeth in Edinburgh.",
+            "Parliament ordered Elizabeth to free Mary for Spanish gold."
           ],
-          "answer": "It produced a son, James, strengthening her Tudor succession claim",
-          "explanation": "Giving birth to a healthy son, James, made Catholic Mary look even more attractive as a rival claimant while Elizabeth had no child.",
-          "question": "Why was Mary, Queen of Scots’ marriage to Lord Darnley in 1565 alarming for Elizabeth?",
-          "a": "It produced a son, James, strengthening her Tudor succession claim",
-          "stage": 2
+          "answer": "Freeing her risked invasion; keeping her invited Catholic plots.",
+          "explanation": "Mary trapped Elizabeth in an impossible dilemma: freeing her risked French invasion, restoring her wrecked Scottish ties, and keeping her invited plots.",
+          "question": "Why could Elizabeth neither let Mary, Queen of Scots, go free nor keep her safely in England?",
+          "a": "Freeing her risked invasion; keeping her invited Catholic plots.",
+          "stage": 3
         },
         {
           "q": "Who did Mary marry three months after Lord Darnley’s murder in 1567, outraging Scottish nobles?",
@@ -8218,10 +8218,22 @@
             "explanation": "Mary returned to Scotland in 1561 to assume direct monarchical rule over a Protestant realm."
           },
           {
+            "stage": 2,
+            "question": "Who did Mary marry three months after Lord Darnley’s murder in 1567, outraging Scottish nobles?",
+            "answer": "The Earl of Bothwell",
+            "explanation": "Bothwell was widely believed to have murdered Darnley, so marrying him convinced Scottish lords of Mary’s guilt."
+          },
+          {
             "stage": 4,
             "question": "Who ruled Scotland as Regent for infant King James VI following Mary's forced abdication?",
             "answer": "The Earl of Moray",
             "explanation": "Mary's Protestant illegitimate half-brother, James Stewart, Earl of Moray, became Regent."
+          },
+          {
+            "stage": 4,
+            "question": "What formal judicial inquiry was convened between October 1568 and January 1569 to examine Mary's complicity in Darnley's death?",
+            "answer": "The York and Westminster Inquiries",
+            "explanation": "Commissioners met at York and Westminster to hear evidence presented by Regent Moray against Mary."
           },
           {
             "stage": 5,
@@ -8230,10 +8242,10 @@
             "explanation": "Robert Dudley exposed the plot in September 1569, prompting Elizabeth to send the Duke of Norfolk to the Tower."
           },
           {
-            "stage": 2,
-            "question": "Why was Mary, Queen of Scots’ marriage to Lord Darnley in 1565 alarming for Elizabeth?",
-            "answer": "It produced a son, James, strengthening her Tudor succession claim",
-            "explanation": "Giving birth to a healthy son, James, made Catholic Mary look even more attractive as a rival claimant while Elizabeth had no child."
+            "stage": 3,
+            "question": "Why could Elizabeth neither let Mary, Queen of Scots, go free nor keep her safely in England?",
+            "answer": "Freeing her risked invasion; keeping her invited Catholic plots.",
+            "explanation": "Mary trapped Elizabeth in an impossible dilemma: freeing her risked French invasion, restoring her wrecked Scottish ties, and keeping her invited plots."
           },
           {
             "stage": 3,
@@ -8242,24 +8254,11 @@
             "explanation": "Executing or returning an anointed queen risked setting a dangerous example against monarchy and angering Catholic Europe."
           },
           {
-            "stage": 3,
-            "question": "Why did Elizabeth rule out helping Mary regain the Scottish throne by force?",
-            "answer": "It would destroy England’s friendly border with Protestant Scotland",
-            "explanation": "Restoring a Catholic ruler in Scotland risked reviving the Auld Alliance with France on England’s northern border."
-          },
-          {
             "stage": 2,
             "tier": "schema",
             "question": "Why did scandal in Scotland between 1565 and 1567 turn Mary from a rival queen into a dangerous fugitive?",
             "answer": "Her suspected role in Darnley's murder and marrying Bothwell provoked Protestant nobles into rebellion",
             "explanation": "Scandal over Darnley's killing and Mary's rapid marriage to Bothwell alienated Scottish lords, triggering her surrender, abdication, and flight to England."
-          },
-          {
-            "stage": 3,
-            "tier": "schema",
-            "question": "Why did Mary's arrival in England create an insoluble security dilemma for Elizabeth in 1568?",
-            "answer": "Restoring her harmed Scottish alliances, freeing her risked invasion, yet keeping her invited plots",
-            "explanation": "Every option carried grave risks: restoring Mary alienated Scotland, releasing her to France invited invasion, and detaining her gave English Catholics a figurehead."
           },
           {
             "stage": 4,
@@ -15544,18 +15543,18 @@
           "explanation": "The Armada was ordered to protect Parma's flat-bottomed invasion barges crossing the Channel to Kent."
         },
         {
-          "stage": 1,
-          "question": "Which island did Medina Sidonia attempt to capture as a safe deep-water anchorage before being repulsed by English gunfire?",
-          "q": "Which island did Medina Sidonia attempt to capture as a safe deep-water anchorage before being repulsed by English gunfire?",
+          "stage": 3,
+          "question": "Why did Spanish galleons struggle to reload their heavy cannons quickly during the 1588 sea battles?",
+          "q": "Why did Spanish galleons struggle to reload their heavy cannons quickly during the 1588 sea battles?",
           "options": [
-            "The Channel Islands",
-            "The Isle of Wight",
-            "The Isle of Man",
-            "Anglesey"
+            "Clumsy two-wheeled carts and mismatched shot slowed Spanish gunners badly.",
+            "Spanish ships ran out of powder before entering the Channel.",
+            "English vessels fought only at night behind thick sea fog.",
+            "Philip ordered cannons locked shut until Parma reached Kent."
           ],
-          "answer": "The Isle of Wight",
-          "a": "The Isle of Wight",
-          "explanation": "Fierce fighting off the Isle of Wight on 25 July forced the Armada to continue toward Calais."
+          "answer": "Clumsy two-wheeled carts and mismatched shot slowed Spanish gunners badly.",
+          "a": "Clumsy two-wheeled carts and mismatched shot slowed Spanish gunners badly.",
+          "explanation": "Clumsy two-wheeled gun carriages slowed Spanish reloading, letting English gunners fire far more rapidly during the Channel fight and Gravelines."
         },
         {
           "stage": 4,
@@ -17197,18 +17196,18 @@
       ],
       "quiz": [
         {
-          "stage": 1,
-          "question": "What basic wooden educational tool consisting of an alphabet sheet under protective transparent animal horn was used by Tudor children?",
-          "q": "What basic wooden educational tool consisting of an alphabet sheet under protective transparent animal horn was used by Tudor children?",
+          "stage": 4,
+          "question": "Which wealthy Elizabethan pastimes involved chasing deer on horseback or flying trained birds of prey?",
+          "q": "Which wealthy Elizabethan pastimes involved chasing deer on horseback or flying trained birds of prey?",
           "options": [
-            "A slate board",
-            "A hornbook",
-            "A chapbook",
-            "A printed missal"
+            "Hunting and hawking",
+            "Football and bear-baiting",
+            "Cock-fighting and wrestling",
+            "Playhouse jigs and bowls"
           ],
-          "answer": "A hornbook",
-          "a": "A hornbook",
-          "explanation": "Children learned the alphabet and the Lord's Prayer from small wooden hornbooks."
+          "answer": "Hunting and hawking",
+          "a": "Hunting and hawking",
+          "explanation": "Wealthy Elizabethan nobles enjoyed hunting deer and hawking, whereas ordinary villagers watched bear-baiting, plays, or rough football."
         },
         {
           "stage": 1,
@@ -17314,18 +17313,18 @@
           "explanation": "Boys entering urban crafts and commerce followed petty-to-apprenticeship routes learning arithmetic, book-keeping, and trades."
         },
         {
-          "stage": 3,
-          "question": "Which educational humanist and royal tutor authored 'The Scholemaster' (1570), advocating gentle teaching over the birch rod?",
-          "q": "Which educational humanist and royal tutor authored 'The Scholemaster' (1570), advocating gentle teaching over the birch rod?",
+          "stage": 1,
+          "question": "What small home-based schools taught young girls of the middling sort basic reading, writing, and household skills?",
+          "q": "What small home-based schools taught young girls of the middling sort basic reading, writing, and household skills?",
           "options": [
-            "Desiderius Erasmus",
-            "Roger Ascham",
-            "John Foxe",
-            "William Shakespeare"
+            "Dame schools",
+            "Grammar schools",
+            "Petty schools",
+            "Inns of Court"
           ],
-          "answer": "Roger Ascham",
-          "a": "Roger Ascham",
-          "explanation": "Roger Ascham criticised the rampant physical cruelty and beatings common in Tudor grammar schools."
+          "answer": "Dame schools",
+          "a": "Dame schools",
+          "explanation": "Girls could not attend grammar schools or universities, so middling-sort daughters often learned basic reading and sewing at local dame schools."
         },
         {
           "stage": 3,
@@ -18371,15 +18370,15 @@
         "items": [
           {
             "stage": 1,
-            "question": "What basic wooden educational tool consisting of an alphabet sheet under protective transparent animal horn was used by Tudor children?",
-            "answer": "A hornbook",
-            "explanation": "Children learned the alphabet and the Lord's Prayer from small wooden hornbooks."
-          },
-          {
-            "stage": 1,
             "question": "How widespread was illiteracy among ordinary labourers in Elizabethan England?",
             "answer": "Widespread illiteracy",
             "explanation": "Most ordinary labourers signed legal documents with marks rather than signatures."
+          },
+          {
+            "stage": 1,
+            "question": "What elementary schools held in a teacher's home taught boys of the middling sort basic reading, writing, and arithmetic?",
+            "answer": "Petty schools",
+            "explanation": "Boys from yeoman and merchant families attended local petty schools before progressing to grammar schools or apprenticeships."
           },
           {
             "stage": 2,
@@ -18389,27 +18388,27 @@
           },
           {
             "stage": 3,
-            "question": "Which educational humanist and royal tutor authored 'The Scholemaster' (1570), advocating gentle teaching over the birch rod?",
-            "answer": "Roger Ascham",
-            "explanation": "Roger Ascham criticised the rampant physical cruelty and beatings common in Tudor grammar schools."
-          },
-          {
-            "stage": 3,
             "question": "Which two universities provided higher education in Elizabethan England for clergymen, physicians, and statesmen?",
             "answer": "Oxford and Cambridge",
             "explanation": "Oxford and Cambridge were the sole universities in England, organised into autonomous colleges."
           },
           {
             "stage": 4,
-            "question": "What brutal popular blood sport involved setting mastiffs upon a chained bear in a wooden amphitheatre in Southwark?",
-            "answer": "Bear-baiting",
-            "explanation": "Bear-baiting was an immensely popular commercial spectator sport attended by all classes, including Queen Elizabeth."
+            "question": "Which wealthy Elizabethan pastimes involved chasing deer on horseback or flying trained birds of prey?",
+            "answer": "Hunting and hawking",
+            "explanation": "Wealthy Elizabethan nobles enjoyed hunting deer and hawking, whereas ordinary villagers watched bear-baiting, plays, or rough football."
           },
           {
             "stage": 5,
             "question": "What was the name of the first purpose-built permanent public theatre in London, opened by James Burbage in Shoreditch in 1576?",
             "answer": "The Theatre",
             "explanation": "James Burbage constructed 'The Theatre' outside London's city boundary to escape municipal regulation."
+          },
+          {
+            "stage": 3,
+            "question": "How were the children of the titled Elizabethan nobility educated rather than attending town grammar schools?",
+            "answer": "At home by private tutors",
+            "explanation": "Noble boys and girls were taught privately in aristocratic households by learned tutors in languages, history, and courtly skills."
           },
           {
             "stage": 2,
@@ -21038,17 +21037,17 @@
         },
         {
           "stage": 1,
-          "question": "Which Flemish cartographer published the revolutionary conformal cylindrical map projection in 1569 that allowed navigators to plot straight rhumb lines?",
-          "q": "Which Flemish cartographer published the revolutionary conformal cylindrical map projection in 1569 that allowed navigators to plot straight rhumb lines?",
+          "question": "Which cartographer published a 1569 world map using longitude and latitude lines to help sailors plot accurate ocean routes?",
+          "q": "Which cartographer published a 1569 world map using longitude and latitude lines to help sailors plot accurate ocean routes?",
           "options": [
-            "Jodocus Hondius",
-            "Abraham Ortelius",
             "Gerardus Mercator",
-            "Augustine Ryther"
+            "Francis Drake",
+            "John Hawkins",
+            "Walter Raleigh"
           ],
           "answer": "Gerardus Mercator",
           "a": "Gerardus Mercator",
-          "explanation": "Mercator's projection revolutionised ocean navigation by preserving true compass bearings."
+          "explanation": "Mercator’s 1569 world map let Elizabethan navigators draw straight compass lines across vast oceans, making long voyages far more accurate."
         },
         {
           "stage": 1,
@@ -21065,18 +21064,18 @@
           "explanation": "Mariners used brass astrolabes, marine quadrants, and Davis’s back-staff to measure the sun or Polaris above the horizon."
         },
         {
-          "stage": 1,
-          "question": "Which translated 1561 Spanish manual spread mathematical navigation skills among Elizabethan sea captains?",
-          "q": "Which translated 1561 Spanish manual spread mathematical navigation skills among Elizabethan sea captains?",
+          "stage": 2,
+          "question": "How did lowering ship forecastles help Elizabethan race-built galleons sail oceans better?",
+          "q": "How did lowering ship forecastles help Elizabethan race-built galleons sail oceans better?",
           "options": [
-            "The Art of Navigation",
-            "Discourse on Western Planting",
-            "The Scholemaster",
-            "A Caveat for Common Cursitors"
+            "Sliced wind drag and left roomier holds for food and water.",
+            "Removed heavy bronze cannons so vessels carried twice the silk.",
+            "Replaced triangular stern sails with tall medieval wooden masts.",
+            "Allowed ships to cross oceans without plotting ship latitude."
           ],
-          "answer": "The Art of Navigation",
-          "a": "The Art of Navigation",
-          "explanation": "English translations of Spanish texts like The Art of Navigation (1561) taught mathematical open-ocean navigation."
+          "answer": "Sliced wind drag and left roomier holds for food and water.",
+          "a": "Sliced wind drag and left roomier holds for food and water.",
+          "explanation": "John Hawkins’s sleek race-built galleons cut wind drag, handled Atlantic swells smoothly, and carried months of supplies."
         },
         {
           "stage": 2,
@@ -21256,18 +21255,18 @@
           "stage": 4
         },
         {
-          "stage": 1,
-          "question": "What navigational method used a knotted rope tied to a wooden float thrown overboard to calculate ship speed in knots?",
-          "q": "What navigational method used a knotted rope tied to a wooden float thrown overboard to calculate ship speed in knots?",
+          "stage": 3,
+          "question": "What lucrative transatlantic cargo did John Hawkins trade in the 1560s, sparking early clashes with Spain?",
+          "q": "What lucrative transatlantic cargo did John Hawkins trade in the 1560s, sparking early clashes with Spain?",
           "options": [
-            "Dead reckoning",
-            "Lead and line",
-            "The traverse board",
-            "The log and line"
+            "Enslaved Africans sold in Spanish colonies for silver and sugar",
+            "English woollen cloth traded freely inside Lisbon harbours",
+            "Fresh Baltic timber shipped straight to Seville shipyards",
+            "Scottish coal barrels delivered for Spanish island forts"
           ],
-          "answer": "The log and line",
-          "a": "The log and line",
-          "explanation": "Sailors counted the knots passing through their hands against a 30-second sand hourglass."
+          "answer": "Enslaved Africans sold in Spanish colonies for silver and sugar",
+          "a": "Enslaved Africans sold in Spanish colonies for silver and sugar",
+          "explanation": "John Hawkins broke Spain’s trading monopoly by forcing the sale of enslaved Africans in the Caribbean, escalating tension between England and Spain."
         },
         {
           "stage": 5,
@@ -22203,9 +22202,9 @@
           },
           {
             "stage": 1,
-            "question": "Which Flemish cartographer published the revolutionary conformal cylindrical map projection in 1569 that allowed navigators to plot straight rhumb lines?",
+            "question": "Which cartographer published a 1569 world map using longitude and latitude lines to help sailors plot accurate ocean routes?",
             "answer": "Gerardus Mercator",
-            "explanation": "Mercator's projection revolutionised ocean navigation by preserving true compass bearings."
+            "explanation": "Mercator’s 1569 world map let Elizabethan navigators draw straight compass lines across vast oceans, making long voyages far more accurate."
           },
           {
             "stage": 2,
@@ -22214,16 +22213,16 @@
             "explanation": "Hawkins sheared off high forecastles, extended keels, and mounted heavy broadside armaments."
           },
           {
-            "stage": 2,
-            "question": "What triangular sails mounted on the mizzenmast gave race-built galleons agile windward tacking?",
-            "answer": "Triangular lateen sails",
-            "explanation": "Combining square main sails with triangular lateen sails gave English race-built galleons speed and agile windward handling."
-          },
-          {
             "stage": 4,
             "question": "Which North American Pacific territory did Francis Drake claim for Elizabeth during his voyage?",
             "answer": "Nova Albion",
             "explanation": "In June 1579 Drake landed on California’s coast, naming it Nova Albion and claiming it for Queen Elizabeth."
+          },
+          {
+            "stage": 2,
+            "question": "How did lowering ship forecastles help Elizabethan race-built galleons sail oceans better?",
+            "answer": "Sliced wind drag and left roomier holds for food and water.",
+            "explanation": "John Hawkins’s sleek race-built galleons cut wind drag, handled Atlantic swells smoothly, and carried months of supplies."
           },
           {
             "stage": 3,
@@ -23619,31 +23618,31 @@
         },
         {
           "stage": 3,
-          "question": "Which flagship of the 1585 Roanoke expedition ran aground, destroying the colonists' grain and seed food supplies?",
-          "q": "Which flagship of the 1585 Roanoke expedition ran aground, destroying the colonists' grain and seed food supplies?",
+          "question": "Why did tension climb fast between hungry English settlers and local Indigenous peoples in 1585?",
+          "q": "Why did tension climb fast between hungry English settlers and local Indigenous peoples in 1585?",
           "options": [
-            "The Golden Hind",
-            "The Tiger",
-            "The Revenge",
-            "The Ark Royal"
+            "Food dwindled and English illnesses killed local villagers.",
+            "English farmers traded too much grain for Spanish horses.",
+            "Indigenous peoples sailed English warships back to Plymouth.",
+            "Raleigh ordered colonists to burn their wooden fort immediately."
           ],
-          "answer": "The Tiger",
-          "a": "The Tiger",
-          "explanation": "Losing their food supply left the colonists completely dependent upon local Secotan tribes for survival."
+          "answer": "Food dwindled and English illnesses killed local villagers.",
+          "a": "Food dwindled and English illnesses killed local villagers.",
+          "explanation": "As winter supplies ran low, colonists depended on Indigenous maize while unfamiliar English diseases devastated nearby villages."
         },
         {
-          "stage": 3,
-          "question": "What vital supplies were ruined by seawater when the Tiger struck a sandbar at Ocracoke Inlet in June 1585?",
-          "q": "What vital supplies were ruined by seawater when the Tiger struck a sandbar at Ocracoke Inlet in June 1585?",
+          "stage": 5,
+          "question": "Why did the second Roanoke colony of 1587 (led by John White) vanish by the time supply ships returned in 1590?",
+          "q": "Why did the second Roanoke colony of 1587 (led by John White) vanish by the time supply ships returned in 1590?",
           "options": [
-            "Seed corn, salt, dried peas, and gunpowder",
-            "Gold bars, silk cloth, and silver plate",
-            "Spanish cannon, horses, and brick kilns",
-            "Printing presses, Latin Bibles, and wool bales"
+            "Elizabeth held every ship against the 1588 Spanish Armada.",
+            "Severe winter ice trapped White’s fleet inside Plymouth harbour.",
+            "Parliament banned any second voyage after the 1586 failure.",
+            "Spanish pirates sank all three relief ships off Calais."
           ],
-          "answer": "Seed corn, salt, dried peas, and gunpowder",
-          "a": "Seed corn, salt, dried peas, and gunpowder",
-          "explanation": "Flooding aboard the flagship Tiger ruined the colonists’ seed corn and preserved food, leaving them dependent on Algonquian harvests."
+          "answer": "Elizabeth held every ship against the 1588 Spanish Armada.",
+          "a": "Elizabeth held every ship against the 1588 Spanish Armada.",
+          "explanation": "When John White sought supplies in England, every ship was seized for the 1588 Spanish Armada, stranding Roanoke until 1590."
         },
         {
           "q": "What happened after flagship The Tiger hit a sandbar in 1585 and seawater ruined its seed corn?",

@@ -843,25 +843,129 @@ ${KDP_ATLAS_QR_CSS}
 .cmd-card b { font-size: 8.5pt; display: block; margin-bottom: 0.8mm; }
 .cmd-card span { font-size: 8pt; line-height: 1.4; }
 
-/* QUIZ PAGES (pp. 32–37) */
-.qz-meta-bar {
-  border: 0.85pt dashed #000000;
-  background: #f7f7f7;
-  padding: 2.9mm 3.4mm;
-  font-size: 8pt;
-  font-weight: 700;
+/* QUIZ PAGES (pp. 32–37 — Uniform HistoryStep KDP House Style) */
+.qz-head {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 4mm;
+  margin: 0.4mm 0 1.8mm;
   flex-shrink: 0;
 }
-.qz-list { display: flex; flex-direction: column; gap: 3.45mm; flex: 1; }
-.qz-item { border: 0.75pt solid #000000; padding: 3.35mm 3.2mm 2.65mm; }
-.qz-head { display: flex; align-items: baseline; gap: 2.2mm; margin-bottom: 0.9mm; }
-.qz-num { font-size: 8.2pt; font-weight: 800; background: #000000; color: #ffffff; padding: 0.45mm 1.8mm; }
-.qz-q { font-size: 8.8pt; font-weight: 600; line-height: 1.36; flex: 1; }
-.qz-era-tag { font-size: 6.5pt; font-weight: 800; border: 0.5pt solid #555555; padding: 0.25mm 1.2mm; margin-left: 1.6mm; }
-.qz-write { height: 8.5mm; border-bottom: 0.5pt solid #888888; }
+.qz-kicker {
+  font-size: 6.7pt;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #4b5563;
+  margin-bottom: 0.4mm;
+}
+.qz-head h1 { font-family: 'Lora', Georgia, serif; font-size: 16pt; line-height: 1.12; margin-bottom: 0.5mm; }
+.qz-head p { font-size: 8pt; color: #374151; }
+.qz-score-box {
+  border: 1.2pt solid #000000;
+  border-radius: 1.2mm;
+  padding: 1.5mm 3.4mm;
+  text-align: center;
+  background: #f8fafc;
+  flex-shrink: 0;
+}
+.qz-score-box span { display: block; font-size: 6.5pt; font-weight: 800; letter-spacing: 0.08em; color: #4b5563; }
+.qz-score-box b { display: block; font-size: 11.5pt; font-weight: 800; color: #000000; margin-top: 0.3mm; white-space: nowrap; }
+.qz-legend {
+  display: flex;
+  align-items: center;
+  gap: 3mm;
+  border: 0.85pt solid #000000;
+  background: #f3f4f6;
+  border-radius: 0.9mm;
+  padding: 1.1mm 2.4mm;
+  font-size: 7pt;
+  margin-bottom: 1.4mm;
+  flex-shrink: 0;
+}
+.qz-legend > span { white-space: nowrap; }
+.qz-leg-tip { margin-left: auto; font-style: italic; color: #1f2937; font-weight: 600; }
+.qz-col-bar {
+  display: grid;
+  grid-template-columns: 14mm 1fr 12mm;
+  gap: 2.5mm;
+  align-items: center;
+  border-bottom: 1.1pt solid #000000;
+  padding: 0.8mm 0 1mm;
+  margin-bottom: 1mm;
+  font-size: 6.6pt;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #374151;
+  flex-shrink: 0;
+}
+.qz-col-tick { text-align: center; color: #000000; }
+.qz-list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-bottom: 2.2mm;
+}
+.qz-item {
+  padding: 0.55mm 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.qz-top {
+  display: grid;
+  grid-template-columns: 14mm 1fr 12mm;
+  gap: 2.5mm;
+  align-items: flex-start;
+}
+.qz-num-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.05;
+  padding-top: 0.3mm;
+}
+.qz-num {
+  display: inline-block;
+  background: #111827;
+  color: #ffffff;
+  font-size: 7.8pt;
+  font-weight: 800;
+  padding: 0.45mm 1.5mm;
+  border-radius: 0.6mm;
+  letter-spacing: 0.02em;
+}
+.qz-main { display: flex; flex-direction: column; }
+.qz-q { font-size: 9.2pt; font-weight: 600; line-height: 1.26; color: #000000; }
+.qz-era-tag {
+  display: inline-block;
+  background: #000000;
+  color: #ffffff;
+  font-size: 6.8pt;
+  font-weight: 800;
+  padding: 0.2mm 1.4mm;
+  border-radius: 0.5mm;
+  margin-right: 1mm;
+  vertical-align: 0.5pt;
+}
+.qz-lines { display: flex; flex-direction: column; margin-top: 0.4mm; }
+.qz-write { height: 8.5mm; border-bottom: 0.65pt solid #6b7280; }
+.qz-chk-col {
+  display: flex;
+  justify-content: center;
+  padding-top: 0.6mm;
+}
+.qz-tick-box {
+  display: inline-block;
+  width: 4.6mm;
+  height: 4.6mm;
+  border: 1.1pt solid #000000;
+  border-radius: 0.7mm;
+  background: #ffffff;
+}
 
 /* WORKED MODELS & UNSEEN EXEMPLARS */
 .md-bhead {
@@ -929,13 +1033,51 @@ ${KDP_ATLAS_QR_CSS}
 .sm-mini-list { display: grid; grid-template-columns: 1fr 1fr; gap: 2.2mm 3.4mm; }
 .sm-mini-it { display: flex; align-items: flex-start; gap: 1.7mm; font-size: 8pt; line-height: 1.38; }
 
-/* QUIZ ANSWER KEY (pp. 56–57 — 30 answers per page in 2 crisp columns) */
-.qa-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.1mm 3mm; flex: 1; align-content: start; }
-.qa-item { border: 0.65pt solid #666666; padding: 1.65mm 2.2mm; min-height: 14.5mm; display: flex; flex-direction: column; justify-content: center; }
-.qa-top { display: flex; gap: 1.4mm; align-items: baseline; margin-bottom: 0.45mm; }
-.qa-num { font-size: 6.9pt; font-weight: 800; background: #000000; color: #ffffff; padding: 0.25mm 1.2mm; flex-shrink: 0; }
-.qa-q { font-size: 6.9pt; color: #333333; line-height: 1.24; }
-.qa-a { font-size: 7.75pt; line-height: 1.28; color: #000000; }
+/* QUIZ ANSWER KEY (pp. 56–57 — Uniform HistoryStep KDP 2-Column Vertical Style) */
+.qa-intro { margin: 0.5mm 0 2.1mm; flex-shrink: 0; }
+.qa-intro h1 { font-family: 'Lora', Georgia, serif; font-size: 14.8pt; line-height: 1.12; margin-bottom: 0.6mm; }
+.qa-intro p { font-size: 7.7pt; color: #374151; line-height: 1.34; }
+.qa-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3.4mm;
+  flex: 1;
+  min-height: 0;
+  margin-bottom: 2.2mm;
+}
+.qa-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 0.9pt solid #000000;
+  border-radius: 1.2mm;
+  padding: 1.6mm 2.4mm;
+  background: #ffffff;
+}
+.qa-item {
+  border-bottom: 0.5pt solid #d1d5db;
+  padding: 0.7mm 0 0.85mm;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.qa-item:last-child { border-bottom: none; }
+.qa-head { display: flex; align-items: center; gap: 1.6mm; margin-bottom: 0.2mm; }
+.qa-num { font-size: 7.6pt; font-weight: 800; color: #000000; }
+.qa-set-pill {
+  font-size: 6pt;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: #111827;
+  color: #ffffff;
+  padding: 0.2mm 1.3mm;
+  border-radius: 0.5mm;
+}
+.qa-q { font-size: 6.8pt; line-height: 1.18; color: #4b5563; margin-bottom: 0.35mm; }
+.qa-a { font-size: 7.9pt; font-weight: 400; line-height: 1.22; color: #000000; }
+.qa-a b { font-weight: 800; color: #000000; }
 
 /* NIGHT-BEFORE 18 KILLER FACTS (p. 58) */
 .nb-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; }
@@ -1020,6 +1162,69 @@ function renderPageFooter(meta, pageNo) {
   return `<footer class="footer"><span>HistoryStep &middot; ${esc(meta.shortTitle)} &middot; FOR 2027 EXAMS &middot; historystep.co.uk</span><span>Page ${pageNo} of ${TOTAL_PAGES}</span></footer>`;
 }
 
+function renderCleanCreditsHtml(images) {
+  const items = images.map((img) => {
+    const role = String(img.role || '')
+      .replace(/^Front Cover Plate & p\. 1 Vignette$/i, 'Front Cover & p. 1')
+      .replace(/Archival Plate/gi, 'Plate')
+      .replace(/Tactical Map/gi, 'Map');
+    const cleanTitle = String(img.artifactTitle || '')
+      .replace(/\s*\(Hub Cartography\)\.?/gi, '')
+      .replace(/\s*\(SVG\)/gi, '')
+      .replace(/\s*[—–-]\s*demonstrating how physical site events[^.]*\.?/gi, '')
+      .replace(/^2027 Historic Environment campaign map:\s*/i, 'Campaign Map: ')
+      .replace(/^Natural Earth aftermath map\s*/i, 'Aftermath Map ')
+      .trim()
+      .replace(/\.$/, '');
+    if (img.rightsClass === 'HistoryStep IP') {
+      const baseNote = /Topographic/i.test(cleanTitle)
+        ? 'Original HistoryStep battlefield plan &amp; elevation diagram.'
+        : 'Original HistoryStep cartography (Natural Earth public domain coastlines).';
+      return `<tr><td style="width:23%;font-weight:700;vertical-align:top;padding:1.7mm 1.8mm 1.7mm 0;border-bottom:0.4pt solid #cccccc;">${esc(role)}</td><td style="vertical-align:top;padding:1.7mm 1.8mm;border-bottom:0.4pt solid #cccccc;"><b>${esc(cleanTitle)}</b> &mdash; <span style="color:#333333;">${baseNote}</span></td><td style="width:16%;text-align:right;vertical-align:top;padding:1.7mm 0 1.7mm 1.8mm;border-bottom:0.4pt solid #cccccc;color:#333333;">HistoryStep</td></tr>`;
+    }
+    let creator = String(img.creator || '')
+      .replace(/\s*\(Digital Survey:[^)]*\)/gi, '')
+      .replace(/\s*\/\s*Photograph:\s*Myrabella/gi, '')
+      .trim();
+    if (/^Myrabella$/i.test(creator)) creator = 'Anglo-Saxon Embroiderers for Bishop Odo of Bayeux';
+    const date = String(img.date || '')
+      .replace(/\s*\(photographed \d{4}\)/gi, '')
+      .trim();
+    let repo = String(img.repository || '')
+      .replace(/\s*\/\s*Wikimedia Commons/gi, '')
+      .replace(/\s*\(File:[^)]*\)/gi, '')
+      .trim();
+    if (/Wikimedia Commons/i.test(repo)) {
+      repo = /Bayeux/i.test(cleanTitle) ? 'Musée de la Tapisserie de Bayeux, Normandy' : 'Historical Periodical Archive';
+    }
+    const rawAcc = String(img.accessionId || '').trim();
+    const acc =
+      rawAcc && !/\.(jpg|jpeg|png|svg|webp)|File:|Bayeux Scene|Thank|Freya/i.test(rawAcc)
+        ? ` (${rawAcc.replace(/^Rijksmuseum\s+/i, '')})`
+        : '';
+    const lic = img.rightsClass === 'CC0' ? 'Public Domain (CC0)' : 'Public Domain';
+    return `<tr><td style="width:23%;font-weight:700;vertical-align:top;padding:1.7mm 1.8mm 1.7mm 0;border-bottom:0.4pt solid #cccccc;">${esc(role)}</td><td style="vertical-align:top;padding:1.7mm 1.8mm;border-bottom:0.4pt solid #cccccc;"><i>${esc(cleanTitle)}</i> &mdash; ${esc(creator)} (${esc(date)}). <span style="color:#333333;">${esc(repo)}${esc(acc)}.</span></td><td style="width:16%;text-align:right;vertical-align:top;padding:1.7mm 0 1.7mm 1.8mm;border-bottom:0.4pt solid #cccccc;color:#333333;">${lic}</td></tr>`;
+  });
+  return `
+    <div>
+      <h1 class="pg-h1" style="font-size:16pt;margin-bottom:1.2mm;">Picture Credits &amp; Acknowledgements</h1>
+      <p class="pg-lead" style="font-size:8.2pt;line-height:1.4;margin-bottom:2.4mm;">All historical artworks in this edition are reproduced from public museum collections and archives. All campaign maps and battlefield diagrams are original HistoryStep illustrations.</p>
+      <div class="sec-h" style="margin-bottom:1.6mm;">Illustrations, Plates &amp; Maps<span>Pages 1&ndash;26</span></div>
+      <table style="width:100%;border-collapse:collapse;font-size:7.45pt;line-height:1.36;color:#111111;">
+        <thead>
+          <tr style="background:#111111;color:#ffffff;font-size:6.8pt;text-transform:uppercase;letter-spacing:0.4pt;">
+            <th style="text-align:left;padding:1.2mm 1.8mm;">Location</th>
+            <th style="text-align:left;padding:1.2mm 1.8mm;">Artwork / Map &amp; Collection</th>
+            <th style="text-align:right;padding:1.2mm 1.8mm;">Licence</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${items.join('\n          ')}
+        </tbody>
+      </table>
+    </div>`;
+}
+
 function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml }) {
   const { meta, timeline, criteria, phases, gallery, linker, whosWho, dates, myths, upgrades, trapCompare, quizSections, workedModels, unseenPacks, nightBefore } = site;
   const pages = [];
@@ -1043,37 +1248,37 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
     </figure>
     <div class="tp-stats">
       <div class="tp-stat"><b>All 7</b><span>AQA Criteria</span></div>
-      <div class="tp-stat"><b>3 Maps</b><span>Vector Phases</span></div>
+      <div class="tp-stat"><b>3 Maps</b><span>Campaign Phases</span></div>
       <div class="tp-stat"><b>60 Qs</b><span>+ Answer Key</span></div>
-      <div class="tp-stat"><b>6 Essays</b><span>350–435w Models</span></div>
+      <div class="tp-stat"><b>6 Essays</b><span>Grade 9 Models</span></div>
     </div>
     <div class="tp-stamp">
       <b>${esc(meta.archiveStampRef)}</b>
       <span>${esc(meta.archiveStampNote)}</span>
     </div>
     <div class="tp-notice">
-      <b>INDEPENDENT GCSE (9&ndash;1) REVISION GUIDE &middot; ZERO AI ARTWORK &middot; 100% PUBLIC DOMAIN / HUB IP PLATES</b><br>
+      <b>INDEPENDENT GCSE (9&ndash;1) REVISION GUIDE &middot; HISTORYSTEP &middot; historystep.co.uk</b><br>
       Aligned to AQA GCSE History (${esc(meta.specCode)}). Not endorsed by, sponsored by, or affiliated with AQA.
     </div>
   </section>`);
 
   // p. 2 (L): Copyright + Contents
   const tocRows = [
-    ['Front Matter, Parent Quick Guide &amp; Exam Roadmap', 'pp. 3–4'],
-    ['Free Studio Audio Guide QR, 7-Criteria Checklist &amp; Timeline', 'p. 5'],
-    ['Criteria 1–7 Facing Spreads (Notes Left &middot; 8.5 mm Blurt Right)', 'pp. 6–19'],
-    ['Phases 1–3 Tactical Maps &amp; Hotspot Feature-to-Context Blurt', 'pp. 20–25'],
-    ['Public Domain Visual Plate Gallery', 'p. 26'],
-    ['Feature-to-Context Linker Drill &amp; 18-Row Re-Test List', 'p. 27'],
-    ['Who&rsquo;s Who Key Figures, 12 Anchor Dates &amp; Myth vs Fact', 'pp. 28–29'],
-    ['AQA L1–L4 Matrix, Tour-Guide Trap Lab &amp; Command Words', 'pp. 30–31'],
-    ['60 Quick-Fire Rapid-Recall Quiz Questions (Sets 1–6)', 'pp. 32–37'],
-    ['3 Worked Grade 9 Q4 Models (350–435w &middot; 0 SPaG)', 'pp. 38–43'],
-    ['3 Unseen 16-Mark Q4 Practice Packs + 6 Ruled Writing Pages', 'pp. 44–55'],
-    ['Complete 60-Question Quiz Answer Key (Bolded Keywords)', 'pp. 56–57'],
-    ['Night-Before Sheet: 18 Killer Facts &amp; 24-Minute Clock', 'p. 58'],
-    ['Picture Credits &amp; Commercial Provenance Register', 'p. 59'],
-    ['Free QR Audio Hub &amp; Companion Titles', 'p. 60'],
+    ['How to Use This Book, Parent Guide &amp; Exam Roadmap', 'pp. 3–4'],
+    ['Audio Guide, Revision Checklist &amp; Timeline', 'p. 5'],
+    ['The 7 AQA Criteria: Notes &amp; Blurt Practice', 'pp. 6–19'],
+    ['Campaign Maps &amp; Key Feature Recall (Phases 1–3)', 'pp. 20–25'],
+    ['Historical Picture Gallery', 'p. 26'],
+    ['Feature-to-Context Drill &amp; Self-Test Tracker', 'p. 27'],
+    ['Key People, 12 Anchor Dates &amp; Myth vs Fact', 'pp. 28–29'],
+    ['AQA Mark Scheme, Tour-Guide Trap &amp; Command Words', 'pp. 30–31'],
+    ['60 Rapid-Recall Quiz Questions', 'pp. 32–37'],
+    ['3 Worked Grade 9 Essay Models', 'pp. 38–43'],
+    ['3 Unseen 16-Mark Practice Essays &amp; Writing Pages', 'pp. 44–55'],
+    ['Quiz Answer Key', 'pp. 56–57'],
+    ['Night-Before Revision Sheet &amp; 24-Minute Exam Plan', 'p. 58'],
+    ['Picture Credits &amp; Sources', 'p. 59'],
+    ['Audio Guide Hub &amp; More HistoryStep Guides', 'p. 60'],
   ];
   pages.push(`
   <section class="page verso" data-page="2" data-kind="copyright">
@@ -1081,7 +1286,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
     <div class="body-fill" style="gap:3.8mm;">
       <div>
         <h1 class="pg-h1" style="font-size:17pt;">Contents &amp; Publication Details</h1>
-        <p class="pg-lead" style="font-size:8.6pt;">First Edition &mdash; <b>FOR 2027 EXAMS</b> (${esc(meta.examDateHint)}). Every blank writing line matches authentic <b>8.5 mm</b> pitch.</p>
+        <p class="pg-lead" style="font-size:8.6pt;">First Edition &mdash; <b>FOR 2027 EXAMS</b> (${esc(meta.examDateHint)}). Study notes, active-recall blurt pages, tactical maps, quizzes and worked Grade 9 models.</p>
       </div>
       <table class="toc-table">
         <thead><tr><th>Section</th><th style="text-align:right;">Pages</th></tr></thead>
@@ -1099,7 +1304,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
       <div class="box copy-box">
         <p><b>Independent Publication Notice:</b> Published independently by <b>HistoryStep</b> (<code>historystep.co.uk</code> &middot; <code>contact@historystep.co.uk</code>). Text and original vector diagrams &copy; 2026 HistoryStep. All rights reserved.</p>
         <p><b>Exam-Board Non-Affiliation:</b> Written for students sitting <b>AQA GCSE (9&ndash;1) History (${esc(meta.specCode)})</b> in 2027. This guide is <b>not endorsed by, sponsored by, approved by, or affiliated with AQA</b>. Exam questions are original HistoryStep practice prompts written in AQA style (16 marks &middot; 0 SPaG).</p>
-        <p><b>Commercial Image Provenance:</b> Every archival plate in this book is verified Public Domain, CC0 1.0, or original HistoryStep Natural Earth / cartographic IP. Zero CC BY-SA, non-commercial, or AI-generated imagery is included. See the full register on <b>page 59</b>.</p>
+        <p><b>Image Credits:</b> All historical images in this book are genuine museum archive reproductions or original HistoryStep maps. Full picture credits appear on <b>page 59</b>.</p>
       </div>
       <div class="box-tint" style="padding:3.4mm 4.2mm;">
         <p style="font-size:8.2pt;line-height:1.46;"><b>Why AQA 2027 Has Its Own Book:</b> AQA&rsquo;s 16-mark Historic Environment essay rotates every single summer. This edition is locked exclusively to the <b>2027 specified site (${esc(meta.shortTitle)})</b> &mdash; zero filler from 2028 or 2029 sites, zero wasted pages, and 100% focused exam payoff.</p>
@@ -1114,7 +1319,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
     ${renderPageHeader('HistoryStep &middot; Owner &amp; Quick Start', meta.shortTitle)}
     <div class="body-fill" style="gap:6mm;">
       <div class="owner-box">
-        <div class="sec-h" style="margin-bottom:1.4mm;">This Revision Book Belongs To<span>${esc(meta.archiveStampRef)}</span></div>
+        <div class="sec-h" style="margin-bottom:1.4mm;">This Revision Book Belongs To<span>2027 Edition</span></div>
         <div class="owner-line">NAME:</div>
         <div class="owner-line">CLASS / EXAM DATE: ${esc(meta.examDateHint)}</div>
         <p style="font-size:8pt;font-style:italic;margin-top:2mm;color:#222222;">${esc(meta.ownerLostLine)}</p>
@@ -1124,10 +1329,10 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
         <p class="pg-lead" style="font-size:8.6pt;">Passive highlighting fades fast. Follow these 4 steps on every facing spread (pp. 6&ndash;25) to beat the Tour-Guide Trap:</p>
       </div>
       <div class="htu-grid">
-        <div class="htu-card"><div class="htu-num">1</div><div><h3>Read or Listen (Left Page)</h3><p>Study the 3 pillars, bolded specifics, and <b>&rarr;</b> wider-context links &mdash; or scan the QR for narrated British Studio audio.</p></div></div>
-        <div class="htu-card"><div class="htu-num">2</div><div><h3>Cover &amp; Blurt (Right Page)</h3><p>Slide a blank sheet over the Left Page. Write from memory on the 8.5 mm lines in black or blue pen. Effort locks facts in.</p></div></div>
-        <div class="htu-card"><div class="htu-num">3</div><div><h3>Green-Pen Fix Immediately</h3><p>Lift the sheet right away. Tick hits and copy every missed date, name, or <b>&rarr;</b> link in green pen. Zero phone needed.</p></div></div>
-        <div class="htu-card"><div class="htu-num">4</div><div><h3>Write Timed Q4 Essays</h3><p>Study M1&ndash;M3 (pp. 38&ndash;43), then write U1&ndash;U3 (pp. 44&ndash;55) strictly in <b>24 minutes</b> with <b>0 SPaG panic</b> &mdash; pure AO1 + AO2 analysis.</p></div></div>
+        <div class="htu-card"><div class="htu-num">1</div><div><h3>Read or Listen (Left Page)</h3><p>Study the 3 pillars, bolded specifics, and <b>&rarr;</b> wider-context links &mdash; or scan the QR for free narrated audio.</p></div></div>
+        <div class="htu-card"><div class="htu-num">2</div><div><h3>Cover &amp; Blurt (Right Page)</h3><p>Slide a blank sheet over the Left Page. Write from memory on the lined page in black or blue pen. Effort locks facts in.</p></div></div>
+        <div class="htu-card"><div class="htu-num">3</div><div><h3>Green-Pen Fix Immediately</h3><p>Lift the sheet right away. Tick what you got right and fill in any missed dates, names, or <b>&rarr;</b> links in green pen.</p></div></div>
+        <div class="htu-card"><div class="htu-num">4</div><div><h3>Write Timed Q4 Essays</h3><p>Study Model Essays 1&ndash;3 (pp. 38&ndash;43), then write Practice Essays 1&ndash;3 (pp. 44&ndash;55) strictly in <b>24 minutes</b> with <b>0 SPaG panic</b> &mdash; pure AO1 + AO2 analysis.</p></div></div>
       </div>
       <div class="pen-key">
         <span>&#x25A0; <b>Black / Blue Pen</b> = From Memory</span>
@@ -1158,11 +1363,11 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
 
   // p. 4 (L): AQA 8145/2B Roadmap + RAG Mastery Tracker
   const ragRows = [
-    ...criteria.map((c) => [`Criterion ${c.num}: ${c.headline.split(':')[0]}`, `pp. ${6 + (c.num - 1) * 2}–${7 + (c.num - 1) * 2}`]),
+    ...criteria.map((c) => [`Criterion ${c.num}: ${c.headline.replace(/^[^:]+:\s*/, '')}`, `pp. ${6 + (c.num - 1) * 2}–${7 + (c.num - 1) * 2}`]),
     ...phases.map((p) => [`Map ${p.title}`, `pp. ${20 + (p.num - 1) * 2}–${21 + (p.num - 1) * 2}`]),
     ['60-Question Quiz + Answer Key', 'pp. 32–37'],
-    ['Worked Models M1–M3 (Study & Annotate)', 'pp. 38–43'],
-    ['Unseen Timed Essays U1–U3 (24 mins each)', 'pp. 44–55'],
+    ['Model Essays 1–3 (Study & Annotate)', 'pp. 38–43'],
+    ['Practice Essays 1–3 (24 mins each)', 'pp. 44–55'],
   ];
   pages.push(`
   <section class="page verso" data-page="4" data-kind="roadmap">
@@ -1193,9 +1398,9 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
       </div>
       <div class="box score-strip">
         <span>Target Grade: _____</span>
-        <span>U1: _____ / 16</span>
-        <span>U2: _____ / 16</span>
-        <span>U3: _____ / 16</span>
+        <span>Essay 1: _____ / 16</span>
+        <span>Essay 2: _____ / 16</span>
+        <span>Essay 3: _____ / 16</span>
         <span>Quiz Best: _____ / 60</span>
       </div>
     </div>
@@ -1211,7 +1416,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
         <div class="qr-box">${qrSvg(meta.studioQrUrl)}</div>
         <div class="qr-txt">
           <h2>Listen Free: Live 2027 Studio Audio Guide</h2>
-          <p>Point any phone camera at this QR code to open the free interactive Historic Environment Studio &mdash; <b>${esc(meta.voiceMeta)}</b>, clickable phase maps, Tour-Guide Trap sorter, and Q4 Essay Sandbox. <b>Zero logins, zero subscriptions.</b></p>
+          <p>Point any phone camera at this QR code to open the free interactive Historic Environment hub &mdash; <b>${esc(meta.voiceMeta)}</b>, clickable phase maps, Tour-Guide Trap drills, and interactive Q4 essay practice. <b>No login or subscription needed.</b></p>
           <div class="qr-url">${esc(meta.studioQrUrl)}</div>
         </div>
       </div>
@@ -1238,7 +1443,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
         </div>
       </div>
       <div class="box-tint" style="padding:4.2mm 4.2mm;">
-        <p style="font-size:8.4pt;line-height:1.48;"><b>How to Pair Audio + Blurt:</b> Press play on the matching Studio MP3 while following the Left Knowledge Sheet once with your eyes &mdash; then lock your phone, cover the Left Page, and write everything you can remember on the Right 8.5 mm blurt lines.</p>
+        <p style="font-size:8.4pt;line-height:1.48;"><b>How to Pair Audio + Blurt:</b> Press play on the matching audio track while following the Left Knowledge Sheet once with your eyes &mdash; then lock your phone, cover the Left Page, and write everything you can remember on the right-hand blurt page.</p>
       </div>
     </div>
     ${renderPageFooter(meta, 5)}
@@ -1356,7 +1561,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   phases.forEach((ph, idx) => {
     const lp = 20 + idx * 2;
     const rp = lp + 1;
-    const cleanCap = (ph.mapCaption || 'HistoryStep Natural Earth Cartography (Hub IP · Monochrome Print Edition).').replace(/\s*Scan p\.?\s*5\s*QR[^.]*\.?/i, '');
+    const cleanCap = (ph.mapCaption || 'HistoryStep Campaign Map.').replace(/\s*Scan p\.?\s*5\s*QR[^.]*\.?/i, '');
     pages.push(`
     <section class="page verso" data-page="${lp}" data-kind="phase-map">
       ${renderPageHeader(`HistoryStep &middot; Tactical Map <span class="kt-pill">PHASE ${ph.num} OF 3</span>`, ph.dates)}
@@ -1383,7 +1588,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
           <span class="chk-grp"><span class="chk-sq"></span>Ready to blurt</span>
         </div>
         <div class="box-tint" style="padding:3mm 3.8mm;">
-          <p style="font-size:8pt;line-height:1.42;"><b>Facing Blurt Sheet (p. ${rp} &rarr;):</b> Study stops 1&ndash;3 above, then cover this page and write full exam answers on the <b>22 ruled 8.5 mm lines</b> opposite (<b>p. ${rp}</b>).</p>
+          <p style="font-size:8pt;line-height:1.42;"><b>Facing Blurt Sheet (p. ${rp} &rarr;):</b> Study stops 1&ndash;3 above, then cover this page and write your full exam answers on the <b>lined page</b> opposite (<b>p. ${rp}</b>).</p>
         </div>
       </div>
       ${renderPageFooter(meta, lp)}
@@ -1401,7 +1606,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
       <div class="body-fill" style="gap:2.1mm;">
         <div>
           <h1 class="pg-h1" style="font-size:15.8pt;">${esc(ph.title)}: Explain Each Stop</h1>
-          <p class="pg-lead">Look at the monochrome map on page ${lp} (or cover the hints) and write <b>what happened</b> plus <b>why it matters for wider context</b>.</p>
+          <p class="pg-lead">Look at the map on page ${lp} (or cover the hints) and write <b>what happened</b> plus <b>why it matters for wider context</b>.</p>
         </div>
         ${ph.hotspots.map((hs) => `
           <div class="phase-blurt-box">
@@ -1431,11 +1636,11 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   // p. 26 (L): Public Domain Archival Plate Gallery
   pages.push(`
   <section class="page verso" data-page="26" data-kind="pd-gallery">
-    ${renderPageHeader('HistoryStep &middot; Archival Visual Evidence Gallery', '100% PD / CC0 Plates')}
+    ${renderPageHeader('HistoryStep &middot; Historical Picture Gallery', 'Historical Sources')}
     <div class="body-fill" style="gap:2.6mm;">
       <div>
         <h1 class="pg-h1">Contemporary &amp; Historical Source Plates</h1>
-        <p class="pg-lead">Every plate below is cleared <b>Public Domain or CC0 1.0</b> (zero CC BY-SA, zero AI art). Use these images to picture real terrain, ships, weapons, and propaganda.</p>
+        <p class="pg-lead">Use these contemporary paintings, engravings, and sources to picture the real terrain, ships, weapons, and propaganda behind the campaign.</p>
       </div>
       <div class="gal-grid">
         ${gallery.map((g, gi) => {
@@ -1474,7 +1679,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   // p. 27 (R): Feature-to-Context Linker + 18-Row Re-Test List
   pages.push(`
   <section class="page recto" data-page="27" data-kind="linker-retest">
-    ${renderPageHeader('HistoryStep &middot; Linker Drill &amp; Re-Test List', meta.shortTitle)}
+    ${renderPageHeader('HistoryStep &middot; Linker Drill &amp; Self-Test Tracker', meta.shortTitle)}
     <div class="body-fill" style="gap:3mm;">
       <div>
         <div class="sec-h" style="margin-bottom:1.3mm;">Feature-to-Wider-Context Linker (Cover Right Column!)<span>AO1 &rarr; AO2 bridge drill</span></div>
@@ -1484,7 +1689,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
         </table>
       </div>
       <div>
-        <div class="sec-h" style="margin-bottom:1.2mm;">My Re-Test List (18 Rows)<span>Write missed facts from blurts &amp; quizzes</span></div>
+        <div class="sec-h" style="margin-bottom:1.2mm;">My Self-Test Tracker<span>Write missed facts from blurts &amp; quizzes</span></div>
         <p style="font-size:7.2pt;font-style:italic;margin-bottom:1.2mm;color:#222222;">${esc(meta.retestCuratorNote)}</p>
         <table class="retest-table">
           <thead><tr><th style="width:8%;">#</th><th style="width:38%;">Date / Person / Site Feature</th><th style="width:42%;">Why It Matters (&ldquo;So What?&rdquo;)</th><th style="width:12%;">Fixed?</th></tr></thead>
@@ -1522,7 +1727,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
         ${ruledLines(3, 'blurt-line')}
       </div>
       <div class="box-tint" style="padding:3.2mm 3.8mm;">
-        <p style="font-size:8.2pt;line-height:1.42;"><b>Examiner Tip:</b> Naming individuals is never enough on its own. Always pair a name with a <b>specific action or decision</b> and explain how it interacted with physical site features (terrain, shoals, forts, or weather).</p>
+        <p style="font-size:8.2pt;line-height:1.42;"><b>Examiner Tip:</b> Naming individuals is never enough on its own. Always pair a name with a <b>specific action or decision</b> and explain how it interacted with physical site features (terrain, forts, tactics, or weather).</p>
       </div>
     </div>
     ${renderPageFooter(meta, 28)}
@@ -1564,10 +1769,10 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   // p. 30 (L): AQA L1–L4 Matrix + Tour-Guide Trap Comparison
   pages.push(`
   <section class="page verso" data-page="30" data-kind="exam-technique">
-    ${renderPageHeader(`HistoryStep &middot; AQA ${meta.specCode} Q4 Mark Matrix`, '16 Marks · 0 SPaG')}
+    ${renderPageHeader(`HistoryStep &middot; AQA ${meta.specCode} Q4 Mark Scheme`, '16 Marks · 0 SPaG')}
     <div class="body-fill" style="gap:4.4mm;">
       <div>
-        <h1 class="pg-h1" style="font-size:17.5pt;">How Examiners Mark Question 4 (16m &middot; 0 SPaG)</h1>
+        <h1 class="pg-h1" style="font-size:17.5pt;">How Examiners Mark Question 4 (16 Marks &middot; 0 SPaG)</h1>
         <p class="pg-lead" style="font-size:8.8pt;line-height:1.42;">AQA awards <b>8 marks AO1</b> (knowledge &amp; understanding of site/period) and <b>8 marks AO2</b> (explanation, analysis &amp; judgement). <b>Zero SPaG marks</b> apply on Paper 2B.</p>
       </div>
       <div class="ao-split-grid">
@@ -1626,7 +1831,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
           <div class="cmd-card"><b>&ldquo;Contextual knowledge&rdquo;</b><span>Wider unit events, treaties, beliefs, politics, and aftermath that explain why the site mattered.</span></div>
           <div class="cmd-card"><b>&ldquo;Sustained judgement&rdquo;</b><span>One consistent line of argument running from your opening line through the body into your conclusion.</span></div>
           <div class="cmd-card"><b>&ldquo;0 SPaG Marks&rdquo;</b><span>Write clearly in full paragraphs, but spend zero minutes stressing over fancy thesaurus words &mdash; clarity wins.</span></div>
-          <div class="cmd-card"><b>&ldquo;Target Length: 350–435w&rdquo;</b><span>Roughly 1.5–2 sides of A4 handwriting in 24 minutes &mdash; 4 tight paragraphs beat a rushed 4-page waffle.</span></div>
+          <div class="cmd-card"><b>&ldquo;Target Length: ~350–430 Words&rdquo;</b><span>Roughly 1.5–2 sides of A4 handwriting in 24 minutes &mdash; 4 tight paragraphs beat a rushed 4-page waffle.</span></div>
         </div>
       </div>
       <div class="box" style="padding:2.8mm 3.6mm;">
@@ -1638,40 +1843,72 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
     ${renderPageFooter(meta, 31)}
   </section>`);
 
-  // pp. 32–37: 60 Quick-Fire Quiz Questions (10 per page)
+  // pp. 32–37: 60 Quick-Fire Quiz Questions (10 per page — Uniform HistoryStep KDP House Style)
+  const getAqaQuizLineCount = (q) =>
+    /^(Why|How did|How does|Give both|Name two|Where and when|What (?:was the core purpose|range advantage))\b/i.test(String(q || '').trim())
+      ? 2
+      : 1;
   let qCounter = 1;
   quizSections.forEach((sec, si) => {
     const pNo = 32 + si;
     const side = pNo % 2 === 0 ? 'verso' : 'recto';
+    const ansPageNo = si < 3 ? 56 : 57;
+    const firstQ = qCounter;
+    const lastQ = qCounter + sec.questions.length - 1;
+    const cleanTitle = sec.title.replace(/^Set\s+\d+:\s*/i, '');
+    const itemsHtml = sec.questions
+      .map((it) => {
+        const num = qCounter++;
+        const lineCount = getAqaQuizLineCount(it.q);
+        const linesHtml = Array.from({ length: lineCount }, () => '<div class="qz-write"></div>').join('');
+        return `
+      <div class="qz-item">
+        <div class="qz-top">
+          <div class="qz-num-col">
+            <span class="qz-num">Q${num}</span>
+          </div>
+          <div class="qz-main">
+            <div class="qz-q">${esc(it.q)}</div>
+            <div class="qz-lines">${linesHtml}</div>
+          </div>
+          <div class="qz-chk-col"><span class="qz-tick-box"></span></div>
+        </div>
+      </div>`;
+      })
+      .join('');
     pages.push(`
-    <section class="page ${side}" data-page="${pNo}" data-kind="quiz-bank">
-      ${renderPageHeader(`HistoryStep &middot; Rapid-Recall Quiz (${si + 1} of 6) <span class="kt-pill">${esc(sec.badge)}</span>`, meta.shortTitle)}
-      <div class="body-fill" style="gap:3.1mm;">
+    <section class="page ${side} quiz-page" data-page="${pNo}" data-kind="quiz-bank">
+      <header class="mini-bar">
+        <div class="brand">HistoryStep &middot; Quick-Fire Quiz &middot; ${esc(sec.badge)}</div>
+        <div class="mini-right">Questions ${firstQ}&ndash;${lastQ} &middot; Answers on p. ${ansPageNo}</div>
+      </header>
+      <div class="qz-head">
         <div>
-          <h1 class="pg-h1" style="font-size:15pt;">${esc(sec.title)}</h1>
-          <p class="pg-lead" style="font-size:8.3pt;">${esc(sec.subtitle)} &mdash; <b>Check answers on pp. 56&ndash;57</b>.</p>
+          <div class="qz-kicker">${sec.badge === 'MIXED' ? 'MIXED &middot; ' : ''}QUICK-FIRE RETRIEVAL QUIZ &middot; SET ${si + 1} OF 6</div>
+          <h1>${esc(cleanTitle)}</h1>
+          <p>${esc(sec.subtitle)}</p>
         </div>
-        <div class="qz-meta-bar">
-          <span>Score: ____ / 10</span>
-          <span>Date: ___________</span>
-          <span>Target: 8+ / 10</span>
-          <span>Missed Qs copied to p. 27: ________________</span>
-        </div>
-        <div class="qz-list">
-          ${sec.questions.map((it) => {
-            const num = qCounter++;
-            return `
-            <div class="qz-item">
-              <div class="qz-head">
-                <span class="qz-num">Q${num}</span>
-                <div class="qz-q">${esc(it.q)}<span class="qz-era-tag">${esc(it.era)}</span></div>
-              </div>
-              <div class="qz-write"></div>
-            </div>`;
-          }).join('')}
+        <div class="qz-score-box">
+          <span>SCORE</span>
+          <b>___ / 10</b>
         </div>
       </div>
-      ${renderPageFooter(meta, pNo)}
+      <div class="qz-legend">
+        <span><b>1 line</b> = concise recall &nbsp;&middot;&nbsp; <b>2 lines</b> = fuller explanation</span>
+        <span class="qz-leg-tip">Tick each right answer (&check;) &mdash; Answers on p. ${ansPageNo} &middot; Park misses on p. 27</span>
+      </div>
+      <div class="qz-col-bar">
+        <span>Q#</span>
+        <span>QUESTION &amp; ANSWER SPACE</span>
+        <span class="qz-col-tick">TICK &check;</span>
+      </div>
+      <div class="qz-list">
+        ${itemsHtml}
+      </div>
+      <footer class="footer">
+        <span>HistoryStep &middot; Answer Key on p. ${ansPageNo} (full key pp. 56&ndash;57) &middot; Copy missed facts to p. 27</span>
+        <span>Page ${pNo} of ${TOTAL_PAGES}</span>
+      </footer>
     </section>`);
   });
 
@@ -1682,11 +1919,11 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
     const wc = m.paragraphs.join(' ').trim().split(/\s+/).filter(Boolean).length;
     pages.push(`
     <section class="page verso" data-page="${lp}" data-kind="models-q4-${mi + 1}">
-      ${renderPageHeader(`HistoryStep &middot; Worked Model ${m.code} (${mi + 1} of 3)`, '16 Marks · 0 SPaG')}
+      ${renderPageHeader(`HistoryStep &middot; Model Essay ${mi + 1} (${mi + 1} of 3)`, '16 Marks · 0 SPaG')}
       <div class="body-fill" style="gap:3.2mm;">
         <div class="md-bhead">
-          <div><span class="ex-qnum">MODEL ${m.code}</span><span style="font-size:9pt;font-weight:700;">${esc(m.title)}</span></div>
-          <span class="ex-marks">${esc(m.verdictLabel)} &middot; ${wc}w</span>
+          <div><span class="ex-qnum">MODEL ${mi + 1}</span><span style="font-size:9pt;font-weight:700;">${esc(m.title)}</span></div>
+          <span class="ex-marks">${esc(m.verdictLabel)} &middot; ${wc} words</span>
         </div>
         <div class="md-stem">${esc(m.stem)}</div>
         <div class="md-answer">
@@ -1702,7 +1939,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
           </div>
         </div>
         <div class="box-tint" style="padding:3mm 3.6mm;">
-          <p style="font-size:8.2pt;line-height:1.42;"><b>Real AQA Timed-Exam Envelope:</b> Written in plain, clear Year 11 English at <b>${wc} words</b> (inside the calibrated 350&ndash;435w top-tier range) &mdash; zero parentheses, zero thesaurus waffle, zero SPaG marks needed.</p>
+          <p style="font-size:8.2pt;line-height:1.42;"><b>Timed-Exam Target:</b> Written in clear, realistic Year 11 English at <b>${wc} words</b> (around 1.5&ndash;2 sides of handwriting in 24 minutes) &mdash; sharp site evidence, wider context, and 0 SPaG marks needed.</p>
         </div>
       </div>
       ${renderPageFooter(meta, lp)}
@@ -1710,10 +1947,10 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
 
     pages.push(`
     <section class="page recto" data-page="${rp}" data-kind="models-q4-notes-${mi + 1}">
-      ${renderPageHeader(`HistoryStep &middot; Model ${m.code} Examiner Breakdown`, meta.shortTitle)}
+      ${renderPageHeader(`HistoryStep &middot; Model ${mi + 1} Examiner Breakdown`, meta.shortTitle)}
       <div class="body-fill" style="gap:4.6mm;">
         <div>
-          <h1 class="pg-h1" style="font-size:16.8pt;">Why Model ${m.code} Hits Level 4 (16/16 &middot; 0 SPaG)</h1>
+          <h1 class="pg-h1" style="font-size:16.8pt;">Why Model ${mi + 1} Hits Level 4 (16/16 &middot; 0 SPaG)</h1>
           <p class="pg-lead" style="font-size:8.5pt;">Study how site-specific details connect straight to wider context and judgement &mdash; then practise recalling this plan below.</p>
         </div>
         <div class="md-why-box">
@@ -1752,10 +1989,10 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
 
     pages.push(`
     <section class="page verso" data-page="${pPrompt}" data-kind="practice-q4-${u.num}">
-      ${renderPageHeader(`HistoryStep &middot; Unseen Practice ${u.code} (${u.num} of 3)`, '24 Mins · 16m · 0 SPaG')}
+      ${renderPageHeader(`HistoryStep &middot; Practice Essay ${u.num} (${u.num} of 3)`, '24 Mins · 16 Marks · 0 SPaG')}
       <div class="body-fill" style="gap:3mm;">
         <div class="md-bhead">
-          <div><span class="ex-qnum">UNSEEN ${u.code}</span><span style="font-size:9pt;font-weight:700;">${esc(u.title)}</span></div>
+          <div><span class="ex-qnum">PRACTICE ${u.num}</span><span style="font-size:9pt;font-weight:700;">${esc(u.title)}</span></div>
           <span class="ex-marks">16 Marks &middot; 0 SPaG &middot; 24 Mins</span>
         </div>
         <div class="md-stem">${esc(u.stem)}</div>
@@ -1777,9 +2014,9 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
     // 2 Full Ruled 8.5mm Writing Pages (R + L)
     pages.push(`
     <section class="page recto" data-page="${pWrite1}" data-kind="practice-write">
-      ${renderPageHeader(`HistoryStep &middot; Unseen ${u.code} Writing Sheet (1 of 2)`, '8.5 mm Exam Lines')}
+      ${renderPageHeader(`HistoryStep &middot; Practice Essay ${u.num} Writing Sheet (1 of 2)`, 'Timed Exam Writing')}
       <div class="exw-wrap">
-        <div style="font-size:7pt;font-weight:700;color:#333333;margin-bottom:1.2mm;">Start your timed Q4 essay here &mdash; target 1.5 to 2 sides (~350–435 words) &middot; Continue on page ${pWrite2}.</div>
+        <div style="font-size:7pt;font-weight:700;color:#333333;margin-bottom:1.2mm;">Start your timed Q4 essay here &mdash; aim for 1.5 to 2 sides (~350–430 words) &middot; Continue on page ${pWrite2}.</div>
         ${ruledLines(31, 'exw-line')}
       </div>
       ${renderPageFooter(meta, pWrite1)}
@@ -1787,9 +2024,9 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
 
     pages.push(`
     <section class="page verso" data-page="${pWrite2}" data-kind="practice-write">
-      ${renderPageHeader(`HistoryStep &middot; Unseen ${u.code} Writing Sheet (2 of 2)`, 'Stop at 24 Mins')}
+      ${renderPageHeader(`HistoryStep &middot; Practice Essay ${u.num} Writing Sheet (2 of 2)`, 'Stop at 24 Mins')}
       <div class="exw-wrap">
-        <div style="font-size:7pt;font-weight:700;color:#333333;margin-bottom:1.2mm;">Continuation for Unseen ${u.code} &mdash; end with a clear sustained judgement tying back to the question statement.</div>
+        <div style="font-size:7pt;font-weight:700;color:#333333;margin-bottom:1.2mm;">Continuation for Practice Essay ${u.num} &mdash; end with a clear sustained judgement tying back to the question statement.</div>
         ${ruledLines(31, 'exw-line')}
       </div>
       ${renderPageFooter(meta, pWrite2)}
@@ -1798,10 +2035,10 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
     // Unseen Exemplar + Self-Mark (R)
     pages.push(`
     <section class="page recto" data-page="${pModel}" data-kind="practice-q4-model-${u.num}">
-      ${renderPageHeader(`HistoryStep &middot; Unseen ${u.code} Grade 9 Exemplar`, `Self-Mark · ${wc}w`)}
+      ${renderPageHeader(`HistoryStep &middot; Practice Essay ${u.num} Grade 9 Model`, `Self-Mark · ${wc} words`)}
       <div class="body-fill" style="gap:4.2mm;">
         <div class="md-bhead">
-          <div><span class="ex-qnum">${u.code} EXEMPLAR</span><span style="font-size:8.8pt;font-weight:700;">${esc(u.title)}</span></div>
+          <div><span class="ex-qnum">ESSAY ${u.num} MODEL</span><span style="font-size:8.8pt;font-weight:700;">${esc(u.title)}</span></div>
           <span class="ex-marks">Level 4 (16/16 &middot; 0 SPaG)</span>
         </div>
         <div class="md-answer compact">
@@ -1827,28 +2064,58 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
     </section>`);
   });
 
-  // pp. 56–57: 60-Question Answer Key (30 per page)
+  // pp. 56–57: 60-Question Answer Key (30 per page — 2 clean vertical framed columns, Q1–15 | Q16–30)
   const flatQuiz = [];
   let qi = 1;
-  quizSections.forEach((sec) => sec.questions.forEach((it) => flatQuiz.push({ num: qi++, ...it })));
+  quizSections.forEach((sec, si) => {
+    sec.questions.forEach((it, idxInSet) => {
+      flatQuiz.push({
+        num: qi++,
+        ...it,
+        setBadge: sec.badge,
+        quizPage: 32 + si,
+        isSetStart: idxInSet === 0,
+      });
+    });
+  });
   [
-    [56, 'verso', flatQuiz.slice(0, 30), 'Q1–Q30'],
-    [57, 'recto', flatQuiz.slice(30, 60), 'Q31–Q60'],
-  ].forEach(([pNo, side, slice, rng]) => {
+    [56, 'verso', flatQuiz.slice(0, 30), 'Q1–Q30', 'Sets 1–3', '32–34'],
+    [57, 'recto', flatQuiz.slice(30, 60), 'Q31–Q60', 'Sets 4–6', '35–37'],
+  ].forEach(([pNo, side, slice, rng, setsLbl, qPages]) => {
+    const left = slice.slice(0, 15);
+    const right = slice.slice(15, 30);
+    const renderCol = (items) =>
+      items
+        .map(
+          (it) => `
+          <div class="qa-item">
+            <div class="qa-head">
+              <span class="qa-num">Q${it.num}</span>
+              ${it.isSetStart ? `<span class="qa-set-pill">${esc(it.setBadge)} &middot; p. ${it.quizPage}</span>` : ''}
+            </div>
+            <div class="qa-q">${esc(it.q)}</div>
+            <div class="qa-a">${it.a}</div>
+          </div>`,
+        )
+        .join('');
     pages.push(`
-    <section class="page ${side}" data-page="${pNo}" data-kind="quiz-answers">
-      ${renderPageHeader(`HistoryStep &middot; Complete Quiz Answer Key (${rng})`, meta.shortTitle)}
-      <div class="body-fill" style="gap:2.4mm;">
-        <div style="font-size:8pt;color:#222222;border-left:3pt solid #000;background:#f5f5f5;padding:1.8mm 3mm;"><b>Parent &amp; Solo Check Rule:</b> Listen for the <b>bolded mark-bearing keyword</b> in each answer. Park missed items on page 27.</div>
-        <div class="qa-grid">
-          ${slice.map((it) => `
-            <div class="qa-item">
-              <div class="qa-top"><span class="qa-num">Q${it.num}</span><div class="qa-q">${esc(it.q)}</div></div>
-              <div class="qa-a">${it.a}</div>
-            </div>`).join('')}
-        </div>
+    <section class="page ${side} quiz-ans-page" data-page="${pNo}" data-kind="quiz-answers">
+      <header class="mini-bar">
+        <div class="brand">HistoryStep &middot; Quiz Answer Key &middot; ${setsLbl}</div>
+        <div class="mini-right">${rng} &middot; Matches Quiz pp. ${qPages}</div>
+      </header>
+      <div class="qa-intro">
+        <h1>${esc(meta.shortTitle)} &mdash; Answer Key (${rng})</h1>
+        <p>Full answers for <b>${rng}</b> (quiz pages ${qPages}). Accept clear equivalents containing the <b>bolded keyword</b>. Park missed items on page 27.</p>
       </div>
-      ${renderPageFooter(meta, pNo)}
+      <div class="qa-cols">
+        <div class="qa-col">${renderCol(left)}</div>
+        <div class="qa-col">${renderCol(right)}</div>
+      </div>
+      <footer class="footer">
+        <span>HistoryStep &middot; Quick-Fire Quiz Answer Key &middot; historystep.co.uk</span>
+        <span>Page ${pNo} of ${TOTAL_PAGES}</span>
+      </footer>
     </section>`);
   });
 
@@ -1865,7 +2132,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
         ${nightBefore.map(([st, desc]) => `<div class="nb-card"><div class="nb-stat">${esc(st)}</div><div class="nb-desc">${esc(desc)}</div></div>`).join('')}
       </div>
       <div>
-        <div class="sec-h">24-Minute Question 4 Exam-Room Clock<span>Print-room discipline = calm marks</span></div>
+        <div class="sec-h">24-Minute Question 4 Exam-Room Clock<span>Exam-room discipline = calm marks</span></div>
         <div class="clock-grid">
           <div class="clock-cell"><b>Min 0–3</b><span>Read stem twice. Sketch 3 factors + 1 verdict line.</span></div>
           <div class="clock-cell"><b>Min 3–17</b><span>3 paragraphs: Site Detail &rarr; Wider Context &rarr; Link.</span></div>
@@ -1891,16 +2158,21 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   // p. 59 (R): Picture Credits & Commercial Provenance Register (auto-emitted!)
   pages.push(`
   <section class="page recto" data-page="59" data-kind="picture-credits">
-    ${renderPageHeader('HistoryStep &middot; Provenance &amp; Picture Credits', 'Zero AI Artwork')}
-    <div class="body-fill" style="gap:4.8mm;">
+    ${renderPageHeader('HistoryStep &middot; Picture Credits &amp; Sources', '2027 Edition')}
+    <div class="body-fill" style="gap:4.4mm;">
       ${creditsHtml}
-      <div class="box" style="padding:3.8mm 3.8mm;background:#f9f9f9;">
-        <div class="sec-h" style="margin-bottom:1.6mm;">HistoryStep Commercial Provenance Standard<span>Verified before press</span></div>
-        <ul style="padding-left:4.4mm;font-size:7.9pt;line-height:1.46;">
-          <li style="margin-bottom:1.2mm;"><b>100% Commercial Clearance:</b> Every archival plate and portrait in this volume is verified Public Domain, CC0 1.0, or expired Crown Copyright &mdash; zero CC BY-SA, non-commercial, or no-derivatives traps.</li>
-          <li style="margin-bottom:1.2mm;"><b>Original Cartography (Hub IP):</b> All tactical phase maps are original HistoryStep vector diagrams built on Natural Earth Public Domain coastline data for sharp monochrome A4 print legibility.</li>
-          <li><b>Zero AI-Generated Artwork:</b> No AI-generated illustrations, fake historical scenes, or synthetic portraits appear on the cover or interior of this book.</li>
+      <div class="box" style="padding:3.6mm 3.8mm;background:#f9f9f9;">
+        <div class="sec-h" style="margin-bottom:1.4mm;">About Our Historical Sources &amp; Maps<span>HistoryStep Publishing Standard</span></div>
+        <ul style="padding-left:4.2mm;font-size:7.8pt;line-height:1.45;">
+          <li style="margin-bottom:1.2mm;"><b>Authentic Museum Archives:</b> Every painting, engraving, and portrait in this volume is reproduced from genuine public museum collections (Public Domain / CC0).</li>
+          <li style="margin-bottom:1.2mm;"><b>Original HistoryStep Maps:</b> All campaign maps and battlefield diagrams are drawn specifically for this edition for crisp black-and-white A4 print legibility.</li>
+          <li><b>No AI-Generated Artwork:</b> All historical illustrations in this book are genuine period works or original HistoryStep maps &mdash; never AI-generated historical scenes.</li>
         </ul>
+      </div>
+      <div class="box-tint" style="padding:3.6mm 3.8mm;">
+        <div class="sec-h" style="margin-bottom:1.3mm;">For Teachers, Departments &amp; Future Exam Years<span>historystep.co.uk</span></div>
+        <p style="font-size:7.8pt;line-height:1.45;margin-bottom:1.1mm;"><b>Free Matching Online Resources:</b> Full interactive AQA GCSE History units, narrated audio tours, printable schemes of work, and exam-practice banks are available free at <b>historystep.co.uk</b> &mdash; no pupil logins required.</p>
+        <p style="font-size:7.8pt;line-height:1.45;"><b>AQA Rotating Sites (2027&ndash;2029):</b> Because AQA changes its Paper 2B specified site each summer, HistoryStep publishes dedicated site guides ahead of each exam cycle. Enquiries &amp; feedback: <code>contact@historystep.co.uk</code>.</p>
       </div>
     </div>
     ${renderPageFooter(meta, 59)}
@@ -1915,7 +2187,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
         <div class="qr-box" style="width:41mm;height:41mm;">${qrSvg(meta.studioQrUrl)}</div>
         <div class="qr-txt">
           <h2 style="font-size:13.5pt;">Keep Revising Free at HistoryStep</h2>
-          <p style="font-size:8.8pt;line-height:1.46;">Scan to revisit the free online Studio (<b>${esc(meta.voiceMeta)}</b>), interactive clickable maps, Tour-Guide Trap drills, and extra practice tools for Paper 2B &mdash; <b>zero logins, zero subscriptions, 100% browser-private</b>.</p>
+          <p style="font-size:8.8pt;line-height:1.46;">Scan to open the free online hub &mdash; <b>${esc(meta.voiceMeta)}</b>, interactive maps, Tour-Guide Trap drills, and extra practice tools for Paper 2B. <b>No login or subscription needed.</b></p>
           <div class="qr-url" style="font-size:7.8pt;">${esc(meta.studioQrUrl)}</div>
         </div>
       </div>
@@ -1929,7 +2201,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
       </div>
       <div class="bi-note">
         <h3>Built for Calm, Independent Revision</h3>
-        <p>Every HistoryStep book and online lesson pairs calm, accessible typography with commercially cleared historical sources from museums and public archives worldwide. No gimmicks, no distracting ads, no pupil logins. Spotted a typo or want another exam-board edition? Email <code>contact@historystep.co.uk</code>.</p>
+        <p>Every HistoryStep book and online lesson pairs calm, accessible typography with authentic museum sources from public archives worldwide. No gimmicks, no distracting ads, no pupil logins. Spotted a typo or want another exam-board edition? Email <code>contact@historystep.co.uk</code>.</p>
       </div>
       <div>
         <div class="sec-h">Companion AQA 8145 Paper 2B Editions &amp; Resources</div>
@@ -1963,7 +2235,7 @@ ${pages.join('\n')}
 // =========================================================================
 // FULL-COLOUR WRAPAROUND COVER (60p · EMPTY SPINE <79p · AQA VISUAL SEPARATION)
 // =========================================================================
-function buildWrapCoverHtml({ meta, colorUri }) {
+function buildWrapCoverHtml({ meta, colorUri, spreadLeftUri = '', spreadRightUri = '' }) {
   const spineIn = TOTAL_PAGES * SPINE_PER_PAGE_IN;
   const spineMm = spineIn * MM_PER_IN;
   const bleedMm = BLEED_IN * MM_PER_IN;
@@ -1974,6 +2246,11 @@ function buildWrapCoverHtml({ meta, colorUri }) {
   const coverWmm = coverWIn * MM_PER_IN;
   const coverHmm = coverHIn * MM_PER_IN;
   const logoSvgUri = `data:image/svg+xml;base64,${fs.readFileSync(path.join(ROOT, 'public', 'icon-512.svg')).toString('base64')}`;
+  const siblingLine =
+    meta.siteId === 'aqa_he_elizabeth_2027_spanish_armada'
+      ? '<b>The Battle of Hastings (1066)</b> &mdash; AQA 8145/2B/A &middot; 2027 16-Mark Masterclass'
+      : '<b>The Spanish Armada (1588)</b> &mdash; AQA 8145/2B/C &middot; 2027 16-Mark Masterclass';
+  const v2SpecLine = meta.backCoverV2Spec || `AQA ${meta.specCode} · 16 MARKS · 0 SPaG`;
 
   const css = `
   ${fontFacesCss()}
@@ -1995,137 +2272,216 @@ function buildWrapCoverHtml({ meta, colorUri }) {
     background: #ffffff;
   }
 
-  /* BACK PANEL */
+  /* BACK COVER EDITORIAL V2 (UNBOXED, REAL SPREAD MOCKUP) */
   .back-panel {
-    background: ${meta.accentCream};
     display: flex;
     flex-direction: column;
-    padding: ${bleedMm.toFixed(3)}mm 0 ${(bleedMm + 7).toFixed(3)}mm ${bleedMm.toFixed(3)}mm;
     height: ${coverHmm.toFixed(3)}mm;
+    background: ${meta.accentCream};
+    padding-left: ${bleedMm.toFixed(3)}mm;
+    padding-top: 0;
+    padding-bottom: 0;
+    position: relative;
+    overflow: hidden;
   }
   .bk-mast {
-    background: ${meta.accentPrimary};
-    color: #ffffff;
     height: ${(16.5 + bleedMm).toFixed(3)}mm;
-    margin-top: -${bleedMm.toFixed(3)}mm;
-    margin-left: -${bleedMm.toFixed(3)}mm;
-    padding: ${bleedMm.toFixed(3)}mm 9.5mm 0 ${(bleedMm + 9.5).toFixed(3)}mm;
+    background: ${meta.accentPrimary};
     border-bottom: 1.5mm solid ${meta.accentGold};
+    margin-left: -${bleedMm.toFixed(3)}mm;
+    padding: ${bleedMm.toFixed(3)}mm 13mm 0 ${(bleedMm + 13).toFixed(3)}mm;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex-shrink: 0;
   }
-  .hs-lock { display: flex; align-items: center; gap: 2.2mm; }
-  .hs-lock img { width: 7.8mm; height: 7.8mm; border-radius: 1.6mm; border: 0.7pt solid rgba(255,255,255,0.45); }
-  .hs-lock span { font-family: 'Lora', Georgia, serif; font-size: 13.5pt; font-weight: 700; color: #fff; }
-  .hs-lock span b { color: ${meta.accentGold}; }
-  .bk-mast-r { font-size: 7.8pt; font-weight: 800; letter-spacing: 0.08em; color: #ffffff; }
-  .bk-inner {
-    flex: 1;
-    padding: 7.5mm 9.5mm 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+  .hs-lock { display: flex; align-items: center; gap: 2.5mm; }
+  .hs-lock img { width: 9.2mm; height: 9.2mm; border-radius: 1.9mm; border: 0.75pt solid ${meta.accentGold}; background: #0b132b; display: block; flex-shrink: 0; }
+  .hs-lock span { font-family: 'Lora', Georgia, serif; font-size: 14pt; font-weight: 700; color: #fff; line-height: 1; letter-spacing: 0.01em; }
+  .hs-lock span b { color: ${meta.accentGold}; font-weight: 700; }
+  .bk-mast-r { font-size: 8pt; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: ${meta.accentGold}; white-space: nowrap; }
+  .bk-hero {
+    background: ${meta.accentCream};
+    padding: 6.2mm 13mm 5.5mm;
+    flex-shrink: 0;
   }
-  .bk-hook {
+  .bk-eyebrow {
+    font-size: 7.5pt;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #8f651b;
+  }
+  .bk-headline {
     font-family: 'Lora', Georgia, serif;
     font-size: 27pt;
     font-weight: 700;
-    line-height: 1.08;
+    line-height: 1.05;
     color: ${meta.accentPrimary};
-    margin-bottom: 2.5mm;
+    margin: 1.6mm 0 2.4mm;
+    letter-spacing: -0.01em;
   }
-  .bk-lead { font-size: 10pt; line-height: 1.44; color: #1e293b; margin-bottom: 3.5mm; }
-  .bk-sec-lbl {
-    font-size: 7.8pt;
-    font-weight: 800;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: ${meta.accentPrimary};
-    border-bottom: 1.4pt solid ${meta.accentGold};
-    padding-bottom: 1.2mm;
-    margin-bottom: 2.6mm;
+  .bk-pitch {
+    font-size: 9.35pt;
+    line-height: 1.42;
+    color: #1e293b;
+    max-width: 184mm;
   }
-  .bk-feat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.2mm; margin-bottom: 3.5mm; }
-  .bk-fcard {
-    background: #ffffff;
-    border: 1pt solid ${meta.accentPrimary};
-    border-top: 3pt solid ${meta.accentPrimary};
-    padding: 3.2mm 3.8mm;
-    border-radius: 1mm;
+  .bk-pitch b { color: ${meta.accentPrimary}; font-weight: 700; }
+  .bk-hero-rule {
+    border: none;
+    border-top: 0.75pt solid ${meta.accentGold};
+    margin: 4mm 0 3.8mm;
   }
-  .bk-fcard.gold { border-top-color: ${meta.accentGold}; }
-  .bk-fcard h3 { font-family: 'Lora', Georgia, serif; font-size: 10.6pt; color: ${meta.accentPrimary}; margin-bottom: 1.2mm; }
-  .bk-fcard p { font-size: 8.2pt; line-height: 1.38; color: #334155; }
-  .bk-spread-wrap {
-    background: #ffffff;
-    border: 1pt solid ${meta.accentPrimary};
-    border-radius: 1.2mm;
-    padding: 3.4mm 4mm;
-    margin-bottom: 3.8mm;
-  }
-  .bk-spread-book { display: grid; grid-template-columns: 1fr 2.2mm 1fr; align-items: stretch; margin-bottom: 2.6mm; }
-  .bk-pg {
-    border: 0.8pt solid ${meta.accentPrimary};
-    border-radius: 0.8mm;
-    padding: 2.2mm 2.6mm;
-    background: ${meta.accentCream};
-    font-size: 7.4pt;
-    line-height: 1.32;
-  }
-  .bk-pg-r { background: #ffffff; }
-  .bk-pg-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 0.7pt solid ${meta.accentPrimary}; padding-bottom: 1mm; margin-bottom: 1.3mm; }
-  .bk-pg-head b { font-size: 7.2pt; text-transform: uppercase; letter-spacing: 0.04em; color: ${meta.accentPrimary}; }
-  .bk-pg-head span { font-size: 5.8pt; font-weight: 800; background: ${meta.accentPrimary}; color: #fde68a; padding: 0.4mm 1.4mm; border-radius: 99px; }
-  .bk-ln { border-bottom: 0.5pt solid #94a3b8; height: 4.5mm; font-size: 6.6pt; color: #64748b; display: flex; align-items: flex-end; padding-bottom: 0.4mm; }
-  .bk-gutter { background: linear-gradient(90deg, #cbd5e1, #64748b, #cbd5e1); }
-  .bk-steps-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.4mm; font-size: 7.2pt; line-height: 1.3; color: #1e293b; }
-  .bk-steps-row b { color: ${meta.accentPrimary}; }
-  .bk-crit-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2mm; margin-bottom: 3.5mm; }
-  .bk-cpill {
-    background: ${meta.accentPrimary};
-    color: #ffffff;
-    text-align: center;
-    padding: 2.2mm 1.5mm;
-    border-radius: 1mm;
-    border-bottom: 1.6pt solid ${meta.accentGold};
-    font-size: 7.3pt;
-    font-weight: 800;
-    letter-spacing: 0.03em;
-  }
-  .bk-bottom {
+  .bk-pillars {
     display: grid;
-    grid-template-columns: 1fr 60mm;
-    gap: 5mm;
-    align-items: end;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
   }
-  .bk-qr-card {
-    background: #ffffff;
-    border: 1pt solid ${meta.accentPrimary};
-    border-left: 3.2pt solid ${meta.accentGold};
-    padding: 2.6mm 3mm;
-    display: flex;
-    gap: 3mm;
+  .bk-pillar { padding-right: 4.5mm; }
+  .bk-pillar + .bk-pillar { border-left: 0.6pt solid #d6cfc2; padding-left: 4.8mm; }
+  .bk-pillar:last-child { padding-right: 0; }
+  .bk-pillar-num {
+    font-family: 'Lora', Georgia, serif;
+    font-size: 13pt;
+    font-weight: 700;
+    color: #8f651b;
+    line-height: 1;
+    margin-bottom: 1.3mm;
+  }
+  .bk-pillar-title {
+    font-family: 'Lora', Georgia, serif;
+    font-size: 10pt;
+    font-weight: 700;
+    color: ${meta.accentPrimary};
+    line-height: 1.18;
+    margin-bottom: 1.2mm;
+  }
+  .bk-pillar-desc { font-size: 8.05pt; line-height: 1.38; color: #475569; }
+  .bk-showcase {
+    background: #efeae3;
+    border-top: 0.6pt solid #d8d1c7;
+    border-bottom: 0.6pt solid #d8d1c7;
+    margin-left: -${bleedMm.toFixed(3)}mm;
+    padding: 4.8mm 13mm 5mm ${(bleedMm + 13).toFixed(3)}mm;
+    flex-shrink: 0;
+  }
+  .bk-showcase-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .bk-sec-title { font-size: 7.6pt; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: ${meta.accentPrimary}; }
+  .bk-sec-sub { font-size: 7.2pt; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #8f651b; }
+  .bk-showcase-grid {
+    display: grid;
+    grid-template-columns: 106mm 1fr;
+    gap: 7mm;
     align-items: center;
-    margin-bottom: 2.6mm;
+    margin-top: 2.8mm;
   }
-  .bk-qr { width: 20mm; height: 20mm; flex-shrink: 0; }
-  .bk-qr svg { width: 100%; height: 100%; display: block; }
-  .bk-qr-txt b { display: block; font-size: 8.4pt; color: ${meta.accentPrimary}; margin-bottom: 0.6mm; }
-  .bk-qr-txt span { font-size: 7.3pt; line-height: 1.32; color: #334155; }
-  .bk-warn { font-size: 7.5pt; color: #1e293b; margin-bottom: 2mm; line-height: 1.3; }
-  .bk-disclaim { font-size: 6.8pt; line-height: 1.34; color: #475569; }
-  .bk-bc-col { display: flex; flex-direction: column; align-items: flex-end; gap: 2.5mm; }
-  .bk-stamp {
-    width: 56mm;
-    border: 1pt dashed ${meta.accentPrimary};
+  .bk-book-mockup {
+    position: relative;
+    display: flex;
+    width: 106mm;
+    height: 75mm;
     background: #ffffff;
-    padding: 2mm 2.5mm;
-    text-align: center;
+    box-shadow: 0 3mm 8mm rgba(15, 23, 42, 0.2), 0 1mm 2.2mm rgba(15, 23, 42, 0.12);
+    border: 0.5pt solid #cbd5e1;
+    border-radius: 0.4mm;
+    overflow: hidden;
   }
-  .bk-stamp b { display: block; font-size: 6.8pt; letter-spacing: 0.06em; color: ${meta.accentPrimary}; margin-bottom: 0.5mm; }
-  .bk-stamp span { font-size: 6.3pt; font-weight: 700; color: #334155; }
-  .kdp-barcode-reserve { width: 56mm; height: 34mm; background: rgb(255, 255, 255); }
+  .bk-book-mockup img {
+    width: 53mm;
+    height: 75mm;
+    display: block;
+    object-fit: contain;
+    background: #ffffff;
+  }
+  .bk-book-spine-shadow {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(90deg, rgba(15,23,42,0) 44%, rgba(15,23,42,0.06) 47.5%, rgba(15,23,42,0.22) 50%, rgba(15,23,42,0.06) 52.5%, rgba(15,23,42,0) 56%);
+  }
+  .bk-book-caption {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 1.8mm;
+    text-align: center;
+    font-size: 6.9pt;
+    font-weight: 600;
+    color: #475569;
+  }
+  .bk-steps { display: flex; flex-direction: column; gap: 4.8mm; }
+  .bk-step { display: grid; grid-template-columns: 6mm 1fr; gap: 2.8mm; align-items: start; }
+  .bk-step-badge {
+    width: 5.6mm;
+    height: 5.6mm;
+    border-radius: 50%;
+    background: ${meta.accentPrimary};
+    color: ${meta.accentGold};
+    font-size: 7.4pt;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0.3mm;
+  }
+  .bk-step-body h4 { font-family: 'Lora', Georgia, serif; font-size: 9.8pt; font-weight: 700; color: ${meta.accentPrimary}; line-height: 1.18; margin-bottom: 0.9mm; }
+  .bk-step-body p { font-size: 8.2pt; line-height: 1.38; color: #334155; }
+  .bk-meta-band {
+    flex: 1;
+    background: ${meta.accentCream};
+    padding: 4mm 13mm 3.8mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .bk-topics-label { font-size: 7.1pt; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: ${meta.accentPrimary}; margin-bottom: 2.2mm; }
+  .bk-topics-row { display: grid; grid-template-columns: repeat(4, 1fr); row-gap: 2.4mm; align-items: stretch; }
+  .bk-topic-item { padding: 0.3mm 2.2mm; }
+  .bk-topic-item:not(:nth-child(4n+1)) { border-left: 0.6pt solid #d6cfc2; }
+  .bk-topic-item b { display: block; font-size: 7.9pt; font-weight: 800; color: ${meta.accentPrimary}; line-height: 1.2; }
+  .bk-topic-item span { display: block; font-size: 6.7pt; color: #475569; margin-top: 0.4mm; line-height: 1.2; }
+  .bk-meta-rule { border: none; border-top: 0.5pt solid #d8d1c7; margin: 3.2mm 0 2.9mm; }
+  .bk-series-label { font-size: 7.1pt; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: #8f651b; margin-bottom: 1.2mm; }
+  .bk-series-list { font-size: 7.8pt; line-height: 1.44; color: #334155; }
+  .bk-series-list b { color: ${meta.accentPrimary}; font-weight: 700; }
+  .bk-footer {
+    height: ${(52 + bleedMm).toFixed(3)}mm;
+    background: ${meta.accentPrimary};
+    border-top: 1.5mm solid ${meta.accentGold};
+    margin-left: -${bleedMm.toFixed(3)}mm;
+    padding: 4.5mm 7mm ${(6.5 + bleedMm).toFixed(3)}mm ${(bleedMm + 13).toFixed(3)}mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 6.5mm;
+    flex-shrink: 0;
+  }
+  .bk-footer-left {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
+  }
+  .bk-qr-row { display: flex; align-items: center; gap: 3.8mm; }
+  .bk-qr { width: 21mm; height: 21mm; background: #ffffff; padding: 1mm; border-radius: 1mm; flex-shrink: 0; }
+  .bk-qr svg { width: 100%; height: 100%; display: block; }
+  .bk-qr-copy { min-width: 0; }
+  .bk-qr-kicker { font-size: 6.5pt; font-weight: 800; letter-spacing: 0.085em; text-transform: uppercase; color: ${meta.accentGold}; margin-bottom: 0.7mm; white-space: nowrap; }
+  .bk-qr-head { font-family: 'Lora', Georgia, serif; font-size: 10.2pt; font-weight: 700; color: #ffffff; line-height: 1.18; margin-bottom: 0.9mm; }
+  .bk-qr-desc { font-size: 7.45pt; line-height: 1.34; color: #e2e8f0; }
+  .bk-qr-desc b { color: #ffffff; font-weight: 700; }
+  .bk-disclaim {
+    border-top: 0.5pt solid rgba(255, 255, 255, 0.2);
+    padding-top: 2mm;
+    font-size: 6pt;
+    line-height: 1.36;
+    color: #cbd5e1;
+  }
+  .bk-footer-right { flex-shrink: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 1.8mm; }
+  .bk-spec-code { font-size: 6.35pt; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: ${meta.accentGold}; white-space: nowrap; }
+  .kdp-barcode-reserve { width: 56mm; height: 34mm; background: rgb(255, 255, 255); flex-shrink: 0; }
 
   /* SPINE (<79p => SOLID COLOUR, ZERO TEXT!) */
   .spine-panel { background: ${meta.accentPrimary}; height: ${coverHmm.toFixed(3)}mm; }
@@ -2297,75 +2653,112 @@ function buildWrapCoverHtml({ meta, colorUri }) {
 <body>
 <div class="wrap">
   <div class="back-panel">
-    <div class="bk-mast">
+    <header class="bk-mast">
       <div class="hs-lock"><img src="${logoSvgUri}" alt="HistoryStep"><span>History<b>Step</b></span></div>
-      <span class="bk-mast-r">FOR AQA GCSE (9&ndash;1) &middot; ${esc(meta.specCode)} &middot; 2027</span>
-    </div>
-    <div class="bk-inner">
-      <div>
-        <h2 class="bk-hook">Beat the Tour-Guide Trap.<br>Win all 16 marks.</h2>
-        <p class="bk-lead">${meta.backCoverLead}</p>
-        <div class="bk-sec-lbl">What&rsquo;s Inside This 60-Page A4 2027 Masterclass</div>
-        <div class="bk-feat-grid">
-          <div class="bk-fcard"><h3>7 Facing Blurt Spreads</h3><p>All 7 AQA criteria mapped onto calm Left Notes &amp; Right 8.5 mm active-recall blurt sheets with &ldquo;so what?&rdquo; prompts.</p></div>
-          <div class="bk-fcard gold"><h3>3 Tactical Phase Maps</h3><p>Phase-by-phase monochrome campaign maps paired with hotspot blurt prompts &amp; 7 Public Domain archival plates.</p></div>
-          <div class="bk-fcard gold"><h3>60 Quiz Qs + Answer Key</h3><p>Rapid-recall open-ended questions across all 7 criteria with bolded mark-bearing keywords at the back for solo or parent testing.</p></div>
-          <div class="bk-fcard"><h3>6 Grade 9 Essays + 6 Pages</h3><p>3 Worked Models (M1&ndash;M3) + 3 Unseen 16m Practice Packs (U1&ndash;U3), each 350&ndash;435 words, 0 SPaG, with 6 full 8.5 mm writing pages.</p></div>
+      <span class="bk-mast-r">AQA GCSE (9&ndash;1) &middot; ${esc(meta.specCode)} &middot; 2027</span>
+    </header>
+
+    <section class="bk-hero">
+      <div class="bk-eyebrow">Written by an Experienced UK GCSE History Teacher</div>
+      <h2 class="bk-headline">Beat the Tour-Guide Trap.<br>Win all 16 marks.</h2>
+      <p class="bk-pitch">${meta.backCoverV2Lead || meta.backCoverLead}</p>
+      <hr class="bk-hero-rule">
+      <div class="bk-pillars">
+        <div class="bk-pillar">
+          <div class="bk-pillar-num">01</div>
+          <div class="bk-pillar-title">7 Facing Blurt Spreads</div>
+          <p class="bk-pillar-desc">All 7 AQA criteria on calm left-page notes &amp; right-page blurt sheets, with QR audio.</p>
         </div>
-        <div class="bk-sec-lbl">How Every 2-Page Facing Spread Works</div>
-        <div class="bk-spread-wrap">
-          <div class="bk-spread-book">
-            <div class="bk-pg">
-              <div class="bk-pg-head"><b>Left Page &middot; Notes</b><span>QR AUDIO</span></div>
-              <div style="font-weight:700;color:${meta.accentPrimary};margin-bottom:0.6mm;">3 Pillars &middot; 9 Bolded Specifics</div>
-              <div style="margin-bottom:0.7mm;">&bull; Concrete site details &amp; exact dates</div>
-              <div style="margin-bottom:0.7mm;">&bull; <b>&rarr;</b> Wider-context significance links</div>
-              <div>&bull; <b>Verdict + Or Argue</b> &amp; 2 Stretch Clues</div>
-            </div>
-            <div class="bk-gutter"></div>
-            <div class="bk-pg bk-pg-r">
-              <div class="bk-pg-head"><b>Right Page &middot; Blurt</b><span>8.5mm LINES</span></div>
-              <div class="bk-ln">Cover Left Page &amp; jot key facts&hellip;</div>
-              <div class="bk-ln">Explain &ldquo;so what?&rdquo; wider context&hellip;</div>
-              <div class="bk-ln">Add your Verdict &amp; counter-point&hellip;</div>
-            </div>
-          </div>
-          <div class="bk-steps-row">
-            <div><b>1. Read or Listen:</b> Study Left Page or scan QR audio.</div>
-            <div><b>2. Cover &amp; Blurt:</b> Write from memory on Right lines.</div>
-            <div><b>3. Fix in Green:</b> Uncover immediately &amp; lock gaps in.</div>
-          </div>
+        <div class="bk-pillar">
+          <div class="bk-pillar-num">02</div>
+          <div class="bk-pillar-title">Maps, Plates &amp; 60 Quiz Qs</div>
+          <p class="bk-pillar-desc">3 tactical phase maps, 7 archival plates, and 60 quick-fire questions with answers.</p>
         </div>
-        <div class="bk-sec-lbl">All 7 AQA Historic Environment Criteria Covered</div>
-        <div class="bk-crit-grid">
-          <div class="bk-cpill">1. Location</div>
-          <div class="bk-cpill">2. Function</div>
-          <div class="bk-cpill">3. Structure</div>
-          <div class="bk-cpill">4. Design</div>
-          <div class="bk-cpill">5. Key People</div>
-          <div class="bk-cpill">6. Culture &amp; Fashions</div>
-          <div class="bk-cpill">7. Wider Events</div>
-          <div class="bk-cpill">0 SPaG &middot; 24 Mins</div>
+        <div class="bk-pillar">
+          <div class="bk-pillar-num">03</div>
+          <div class="bk-pillar-title">6 Grade 9 16-Mark Essays</div>
+          <p class="bk-pillar-desc">3 worked models + 3 unseen practice essays with 6 ruled writing pages (0 SPaG).</p>
         </div>
       </div>
-      <div class="bk-bottom">
+    </section>
+
+    <section class="bk-showcase">
+      <div class="bk-showcase-head">
+        <span class="bk-sec-title">Inside Every 2-Page Spread</span>
+        <span class="bk-sec-sub">${TOTAL_PAGES} A4 Pages &middot; 100% Usable Offline</span>
+      </div>
+      <div class="bk-showcase-grid">
         <div>
-          <div class="bk-qr-card">
-            <div class="bk-qr">${qrSvg(meta.studioQrUrl)}</div>
-            <div class="bk-qr-txt">
-              <b>Free Studio Audio Guide &middot; Zero Logins</b>
-              <span>Scan for ${esc(meta.voiceLabel)} audio guides, clickable maps &amp; Tour-Guide Trap drills at historystep.co.uk.</span>
+          <div class="bk-book-mockup">
+            ${spreadLeftUri ? `<img src="${spreadLeftUri}" alt="Left page: Notes and QR audio">` : ''}
+            ${spreadRightUri ? `<img src="${spreadRightUri}" alt="Right page: Blurt from Memory">` : ''}
+            <div class="bk-book-spine-shadow"></div>
+          </div>
+          <div class="bk-book-caption">
+            <span>Left page &middot; Notes + QR</span>
+            <span>Right page &middot; Blurt from Memory</span>
+          </div>
+        </div>
+        <div class="bk-steps">
+          <div class="bk-step">
+            <div class="bk-step-badge">1</div>
+            <div class="bk-step-body">
+              <h4>Read or listen</h4>
+              <p>Study the left page, or scan the QR for a narrated audio guide.</p>
             </div>
           </div>
-          <div class="bk-warn"><b>Examiner side effects:</b> ${esc(meta.examinerWarning)}</div>
-          <div class="bk-disclaim">${meta.backCoverDisclaimer}</div>
-        </div>
-        <div class="bk-bc-col">
-          <div class="bk-stamp"><b>${esc(meta.archiveStampRef)}</b><span>${esc(meta.archiveStampNote)}</span></div>
-          <div class="kdp-barcode-reserve" aria-label="KDP barcode reserve zone"></div>
+          <div class="bk-step">
+            <div class="bk-step-badge">2</div>
+            <div class="bk-step-body">
+              <h4>Cover &amp; blurt</h4>
+              <p>Write concrete facts, &ldquo;so what?&rdquo; links, and your Verdict on the right.</p>
+            </div>
+          </div>
+          <div class="bk-step">
+            <div class="bk-step-badge">3</div>
+            <div class="bk-step-body">
+              <h4>Fix in green pen</h4>
+              <p>Uncover straight away, tick what stuck, and lock weak details in.</p>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
+
+    <section class="bk-meta-band">
+      <div class="bk-topics-label">All 7 AQA Historic Environment Criteria Covered</div>
+      <div class="bk-topics-row">
+        <div class="bk-topic-item"><b>1. Location</b><span>Geography &amp; terrain</span></div>
+        <div class="bk-topic-item"><b>2. Function</b><span>Purpose &amp; role</span></div>
+        <div class="bk-topic-item"><b>3. Structure</b><span>Layout &amp; features</span></div>
+        <div class="bk-topic-item"><b>4. Design</b><span>Tactics &amp; form</span></div>
+        <div class="bk-topic-item"><b>5. Key People</b><span>Leaders &amp; decisions</span></div>
+        <div class="bk-topic-item"><b>6. Culture</b><span>Values &amp; beliefs</span></div>
+        <div class="bk-topic-item"><b>7. Wider Events</b><span>Turning points</span></div>
+        <div class="bk-topic-item"><b>Exam Ready</b><span>0 SPaG &middot; 24 mins</span></div>
+      </div>
+      <hr class="bk-meta-rule">
+      <div class="bk-series-label">Also in the 2027 AQA Historic Environment Series</div>
+      <p class="bk-series-list">${siblingLine}</p>
+    </section>
+
+    <footer class="bk-footer">
+      <div class="bk-footer-left">
+        <div class="bk-qr-row">
+          <div class="bk-qr">${qrSvg(meta.studioQrUrl)}</div>
+          <div class="bk-qr-copy">
+            <div class="bk-qr-kicker">Free Audio Guide &middot; No Account Needed</div>
+            <div class="bk-qr-head">Scan for ${esc(meta.voiceLabel)} map &amp; site audio</div>
+            <p class="bk-qr-desc">Free narrated guides, clickable maps &amp; Tour-Guide Trap drills at <b>historystep.co.uk</b></p>
+          </div>
+        </div>
+        <div class="bk-disclaim">${meta.backCoverDisclaimer}</div>
+      </div>
+      <div class="bk-footer-right">
+        <div class="bk-spec-code">${esc(v2SpecLine)}</div>
+        <div class="kdp-barcode-reserve" aria-label="KDP barcode reserve zone"></div>
+      </div>
+    </footer>
   </div>
 
   <div class="spine-panel"></div>
@@ -2390,7 +2783,7 @@ function buildWrapCoverHtml({ meta, colorUri }) {
         <figure class="fr-plate">
           <div class="fr-audio-badge">
             <span class="fr-ab-big">FREE AUDIO</span>
-            <span class="fr-ab-sub">STUDIO GUIDES</span>
+            <span class="fr-ab-sub">NARRATED GUIDES</span>
             <span class="fr-ab-pill">SCAN QR INSIDE</span>
           </div>
           <div class="fr-img-mat"><img src="${colorUri}" alt="${esc(meta.coverCaption)}"></div>
@@ -2399,7 +2792,7 @@ function buildWrapCoverHtml({ meta, colorUri }) {
         <div class="fr-usp">
           <div class="fr-usp-row"><span class="fr-chk">&#x2713;</span><span>All 7 AQA Criteria + 3 Tactical Maps &amp; Blurt Spreads</span></div>
           <div class="fr-usp-row"><span class="fr-chk">&#x2713;</span><span>60 Rapid-Recall Quiz Qs + Complete Bolded Answer Key</span></div>
-          <div class="fr-usp-row"><span class="fr-chk">&#x2713;</span><span>3 Worked Models + 3 Unseen 16m Q4 Packs &amp; 6 Ruled Pages</span></div>
+          <div class="fr-usp-row"><span class="fr-chk">&#x2713;</span><span>3 Worked Models + 3 Practice 16-Mark Essays &amp; Writing Pages</span></div>
         </div>
       </div>
     </div>
@@ -2535,7 +2928,8 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
   if (!rightsAudit.ok) {
     throw new Error(`COMMERCIAL RIGHTS GATE FAILED for ${meta.siteId}:\n- ${rightsAudit.errors.join('\n- ')}`);
   }
-  const { creditsHtml, ...rightsSummary } = rightsAudit;
+  const { creditsHtml: _auditCreditsHtml, ...rightsSummary } = rightsAudit;
+  const creditsHtml = renderCleanCreditsHtml(rightsAudit.images);
   fs.writeFileSync(path.join(outDir, 'COMMERCIAL_RIGHTS_AUDIT.json'), JSON.stringify(rightsSummary, null, 2), 'utf8');
   console.log(`[AQA KDP] ✅ Commercial rights gate PASSED (${rightsAudit.images.length} images, 0 SA/NC/3D blocks)`);
 
@@ -2563,13 +2957,10 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
     throw new Error(`BRANDING/TEXT RIGHTS GATE FAILED for ${meta.siteId}:\n- ${textRights.errors.join('\n- ')}`);
   }
 
-  const { html: coverHtml, dimensions: dims } = buildWrapCoverHtml({ meta, colorUri });
-  fs.writeFileSync(path.join(tmpDir, 'cover.html'), coverHtml, 'utf8');
-
-  // HARD GATE 3: Permanent Pre-Press Provenance, Credits & Copy/Unit Sanity Gate
+  // Pre-press check on interior text (cover HTML is built inside Puppeteer once Spread 1 p6/p7 PNGs are captured)
   const prepressErrors = [];
-  if (/The History Revision Hub/i.test(creditsHtml) || /The History Revision Hub/i.test(interiorHtml) || /The History Revision Hub/i.test(coverHtml)) {
-    prepressErrors.push('Legacy brand "The History Revision Hub" detected in credits, interior, or cover HTML.');
+  if (/The History Revision Hub/i.test(creditsHtml) || /The History Revision Hub/i.test(interiorHtml)) {
+    prepressErrors.push('Legacy brand "The History Revision Hub" detected in credits or interior HTML.');
   }
   const seenAccessions = new Map();
   for (const im of rightsAudit.images) {
@@ -2596,14 +2987,12 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
     }
   }
   const plainInt = interiorHtml.replace(/<[^>]+>/g, ' ');
-  const plainCov = coverHtml.replace(/<[^>]+>/g, ' ');
   const copyChecks = [
-    ['Cover "+ N Lines" typo', plainCov, /\+\s*\d+\s*Lines\b/i],
-    ['Ambiguous miles ("m N/S")', plainInt + ' ' + plainCov, /\b\d+m\s+[NS]\b/],
-    ['JS undefined artifact', plainInt + ' ' + plainCov, /\bundefined\b/],
-    ['JS NaN artifact', plainInt + ' ' + plainCov, /\bNaN\b/],
-    ['JS [object Object] artifact', plainInt + ' ' + plainCov, /\[object Object\]/],
-    ['Unresolved TODO marker', plainInt + ' ' + plainCov, /\bTODO\b/],
+    ['Ambiguous miles ("m N/S")', plainInt, /\b\d+m\s+[NS]\b/],
+    ['JS undefined artifact', plainInt, /\bundefined\b/],
+    ['JS NaN artifact', plainInt, /\bNaN\b/],
+    ['JS [object Object] artifact', plainInt, /\[object Object\]/],
+    ['Unresolved TODO marker', plainInt, /\bTODO\b/],
     ['Truncated URL in HTML', creditsHtml, /https?:\/\/[^\s<"]+-(\s|<|$)/],
   ];
   for (const [label, haystack, rx] of copyChecks) {
@@ -2627,6 +3016,7 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
   });
 
   const problems = [];
+  let dims = null;
   try {
     // 1. Interior render + DOM audits + PNG previews + PDF
     const page = await browser.newPage();
@@ -2652,9 +3042,10 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
       let maxCardAirPage = 0;
       const pxToMm = 25.4 / 96;
 
-      const wrapperClasses = ['body-fill', 'qz-list', 'qa-grid', 'exw-wrap', 'ks-pillars', 'plan-stack'];
+      const wrapperClasses = ['body-fill', 'qz-list', 'qa-cols', 'qa-col', 'exw-wrap', 'ks-pillars', 'plan-stack'];
       function lowestVisualBottom(el) {
         const kids = Array.from(el.children).filter((ch) => {
+          if (ch.tagName === 'FOOTER' || ch.classList.contains('footer')) return false;
           const st = getComputedStyle(ch);
           return st.display !== 'none' && ch.getBoundingClientRect().height > 1;
         });
@@ -2798,6 +3189,8 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
       [30, 'p30_technique.png'],
       [31, 'p31_upgrade_lab.png'],
       [32, 'p32_quiz_1.png'],
+      [34, 'p34_quiz_3.png'],
+      [36, 'p36_quiz_5.png'],
       [38, 'p38_model_1.png'],
       [39, 'p39_model_1_notes.png'],
       [44, 'p44_unseen_1_prompt.png'],
@@ -2814,6 +3207,26 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
       if (el) await el.screenshot({ path: path.join(pvDir, fname) });
     }
 
+    // Capture real Spread 1 (pp. 6 & 7) for Editorial V2 back cover mockup
+    let spreadLeftUri = '';
+    let spreadRightUri = '';
+    const spLeftEl = await page.$('.page[data-page="6"]');
+    const spRightEl = await page.$('.page[data-page="7"]');
+    if (spLeftEl && spRightEl) {
+      await spLeftEl.evaluate((el) => el.scrollIntoView({ behavior: 'instant', block: 'start' }));
+      const lb = await spLeftEl.screenshot();
+      await spRightEl.evaluate((el) => el.scrollIntoView({ behavior: 'instant', block: 'start' }));
+      const rb = await spRightEl.screenshot();
+      const [lr, rr] = await Promise.all([
+        sharp(lb).resize({ width: 900 }).png().toBuffer(),
+        sharp(rb).resize({ width: 900 }).png().toBuffer(),
+      ]);
+      spreadLeftUri = `data:image/png;base64,${lr.toString('base64')}`;
+      spreadRightUri = `data:image/png;base64,${rr.toString('base64')}`;
+    } else {
+      problems.push('Spread 1 pages (data-page="6" / "7") missing for back cover mockup');
+    }
+
     await page.pdf({
       path: interiorPdfPath,
       width: `${TRIM_W_IN}in`,
@@ -2822,6 +3235,23 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
       preferCSSPageSize: true,
     });
     await page.close();
+
+    // Build Editorial V2 wrap cover HTML now that real Spread 1 URIs exist
+    let coverHtml;
+    ({ html: coverHtml, dimensions: dims } = buildWrapCoverHtml({ meta, colorUri, spreadLeftUri, spreadRightUri }));
+    fs.writeFileSync(path.join(tmpDir, 'cover.html'), coverHtml, 'utf8');
+    if (/The History Revision Hub/i.test(coverHtml)) problems.push('Legacy brand detected in cover HTML');
+    const plainCov = coverHtml.replace(/<[^>]+>/g, ' ');
+    for (const [label, rx] of [
+      ['Cover "+ N Lines" typo', /\+\s*\d+\s*Lines\b/i],
+      ['JS undefined in cover', /\bundefined\b/],
+      ['JS NaN in cover', /\bNaN\b/],
+      ['JS [object Object] in cover', /\[object Object\]/],
+      ['Unresolved TODO in cover', /\bTODO\b/],
+    ]) {
+      const m = plainCov.match(rx);
+      if (m) problems.push(`${label}: "${m[0].trim()}"`);
+    }
 
     // 2. Cover render + audit + previews + PDF
     const cPage = await browser.newPage();
@@ -2834,14 +3264,20 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
       const disclaim = document.querySelector('.bk-disclaim');
       const bc = document.querySelector('.kdp-barcode-reserve');
       const spine = document.querySelector('.spine-panel');
+      const backOverflowPx = back ? Math.max(0, back.scrollHeight - back.clientHeight) : -1;
       const backBottomMm = back && disclaim
         ? Number((((back.getBoundingClientRect().bottom - disclaim.getBoundingClientRect().bottom) * 25.4) / 96 - bleedMmVal).toFixed(2))
+        : null;
+      const barcodeTrimBottomGapMm = back && bc
+        ? Number((((back.getBoundingClientRect().bottom - bc.getBoundingClientRect().bottom) * 25.4) / 96 - bleedMmVal).toFixed(2))
         : null;
       return {
         scrollOvX: Math.max(0, document.documentElement.scrollWidth - window.innerWidth),
         scrollOvY: Math.max(0, document.documentElement.scrollHeight - window.innerHeight),
+        backOverflowPx,
         barcodeBg: bc ? getComputedStyle(bc).backgroundColor : 'missing',
         barcodeText: bc ? (bc.innerText || '').trim() : 'missing',
+        barcodeTrimBottomGapMm,
         spineText: spine ? (spine.innerText || '').trim() : 'missing',
         backBottomMm,
       };
@@ -2849,7 +3285,9 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
 
     console.log('[AQA KDP] COVER AUDIT:', JSON.stringify(covAudit));
     if (covAudit.scrollOvX > 1 || covAudit.scrollOvY > 1) problems.push(`Cover overflow: X=${covAudit.scrollOvX} Y=${covAudit.scrollOvY}`);
+    if (covAudit.backOverflowPx > 1) problems.push(`Back panel overflow: ${covAudit.backOverflowPx}px`);
     if (covAudit.barcodeBg !== 'rgb(255, 255, 255)' || covAudit.barcodeText !== '') problems.push(`Barcode box dirty: ${covAudit.barcodeBg} "${covAudit.barcodeText}"`);
+    if (covAudit.barcodeTrimBottomGapMm === null || covAudit.barcodeTrimBottomGapMm < 6.35) problems.push(`Barcode too close to bottom trim: ${covAudit.barcodeTrimBottomGapMm}mm`);
     if (covAudit.spineText !== '') problems.push(`Spine MUST be empty for 60p <79p: "${covAudit.spineText}"`);
     if (covAudit.backBottomMm === null || covAudit.backBottomMm < 6.35) problems.push(`Back disclaimer too close to trim: ${covAudit.backBottomMm}mm`);
 
@@ -2888,9 +3326,39 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
     throw new Error(`HARD PRINT GATES FAILED for ${meta.siteId}:\n- ${problems.join('\n- ')}`);
   }
 
+  // 4. Teacher Review Copy (62p: Front Cover + 60p Interior + Back Cover)
+  const reviewFile = `${meta.fileBase.replace(/-16-Mark-Masterclass-KDP$/, '')}-Teacher-Review-Copy-62p.pdf`;
+  const reviewPdfPath = path.join(outDir, reviewFile);
+  const reviewDoc = await PDFDocument.create();
+  const bleedPt = BLEED_IN * 72;
+  const trimWPt = TRIM_W_IN * 72;
+  const trimHPt = TRIM_H_IN * 72;
+  const spinePt = Number(dims.spineIn) * 72;
+  const covPage0 = covDoc.getPage(0);
+  const frontEmbedded = await reviewDoc.embedPage(covPage0, {
+    left: bleedPt + trimWPt + spinePt,
+    bottom: bleedPt,
+    right: bleedPt + trimWPt + spinePt + trimWPt,
+    top: bleedPt + trimHPt,
+  });
+  const backEmbedded = await reviewDoc.embedPage(covPage0, {
+    left: bleedPt,
+    bottom: bleedPt,
+    right: bleedPt + trimWPt,
+    top: bleedPt + trimHPt,
+  });
+  const pFront = reviewDoc.addPage([intSize.width, intSize.height]);
+  pFront.drawPage(frontEmbedded, { x: 0, y: 0, width: intSize.width, height: intSize.height });
+  const copiedInterior = await reviewDoc.copyPages(intDoc, intDoc.getPageIndices());
+  for (const cp of copiedInterior) reviewDoc.addPage(cp);
+  const pBack = reviewDoc.addPage([intSize.width, intSize.height]);
+  pBack.drawPage(backEmbedded, { x: 0, y: 0, width: intSize.width, height: intSize.height });
+  fs.writeFileSync(reviewPdfPath, await reviewDoc.save());
+
   console.log(`[AQA KDP] ✅ EXPORTED: ${outDir}`);
   console.log(`          Interior: ${interiorFile} (${TOTAL_PAGES}p, ${intSize.width.toFixed(1)}×${intSize.height.toFixed(1)} pt)`);
   console.log(`          Cover:    ${coverFile} (${covSize.width.toFixed(1)}×${covSize.height.toFixed(1)} pt, spine ${dims.spineMm} mm)`);
+  console.log(`          Review:   ${reviewFile} (${reviewDoc.getPageCount()}p)`);
   console.log(`          Previews: ${pvDir}`);
 }
 

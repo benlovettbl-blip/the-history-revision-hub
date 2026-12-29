@@ -803,7 +803,7 @@ async function buildBookHtml() {
 
   // --- PAGE 3 (Recto): Contents & 3-KT Mastery Tracker ---
   const tocRows = [
-    ['Front Matter', 'How to Use, Series Pairing & Mastery Tracker', 'pp. 1–3'],
+    ['Getting Started', 'How to Use, Series Pairing & Mastery Tracker', 'pp. 1–3'],
     ['KT1 Opener', 'Timeline (1558–69) + 1558 Atlas/Plates → Closed-Book Blurt & Blank Map', 'pp. 4–7'],
     ['Sub-Topic 1.1', 'Elizabeth’s Accession (1558) — Mind Map + Open Blurt', 'pp. 8–11'],
     ['Sub-Topic 1.2', 'The Religious Settlement (1559) — Mind Map + Open Blurt', 'pp. 12–15'],
@@ -821,7 +821,7 @@ async function buildBookHtml() {
     ['Sub-Topic 3.4', 'Colonisation of Virginia (1584–88) — Mind Map + Open Blurt', 'pp. 60–63'],
     ['Synthesis', '30-Year Chronology River & Blurt · Armada & Drake Double Atlas & Blank Maps', 'pp. 64–71'],
     ['Synthesis', '12-Portrait Who’s Who Gallery · 3 Causation Webs & 1558 vs 1588 Grid', 'pp. 72–75'],
-    ['Back Matter', 'Glossary · Answer Key · Picture Credits · Exam Checklist · Colophon', 'pp. 76–80'],
+    ['Reference', 'Glossary · Answer Key · Picture Credits · Exam Checklist', 'pp. 76–80'],
   ];
   addPage(3, `
     <header class="hdr-bar">

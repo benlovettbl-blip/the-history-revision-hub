@@ -849,8 +849,8 @@ async function renderFrontMatter() {
       <div class="toc-meta-tag">Paper 2B &middot; 55 mins<br>32 marks &middot; 0 SPaG</div>
     </div>
     <div class="toc-front-bar">
-      <div><strong>Front Matter:</strong></div>
-      <div>Imprint &amp; Guide <span>p. 2</span></div>
+      <div><strong>Getting Started:</strong></div>
+      <div>About This Book <span>p. 2</span></div>
       <div>Contents <span>p. 3</span></div>
       <div>Timeline Highway <span>pp. 4&ndash;5</span></div>
       <div>Exam Blueprint <span>pp. 6&ndash;7</span></div>
@@ -861,7 +861,7 @@ async function renderFrontMatter() {
       <div class="toc-back-item"><span>pp. 66&ndash;69</span><strong>A&ndash;Z Historical Glossary</strong><p>All 70 key Elizabethan terms with pronunciations.</p></div>
       <div class="toc-back-item"><span>pp. 70&ndash;71</span><strong>Synoptic Exam Bank</strong><p>3-KT matrix + 12 unseen Paper 2B practice questions.</p></div>
       <div class="toc-back-item"><span>pp. 72&ndash;77</span><strong>Complete Answer Key</strong><p>Q1&ndash;Q5, Source Q1/Q2 &amp; Fast Recall (Ch 1&ndash;12).</p></div>
-      <div class="toc-back-item"><span>p. 78</span><strong>Map Answers &amp; Provenance</strong><p>9 Atlas answers + complete commercial rights register.</p></div>
+      <div class="toc-back-item"><span>p. 78</span><strong>Map Answers &amp; Picture Credits</strong><p>9 Atlas answers + full picture credits &amp; sources.</p></div>
       <div class="toc-back-item"><span>p. 79</span><strong>Digital Companion Hub</strong><p>Chapter audio QR, digital sources &amp; recall arcade.</p></div>
     </div>
     ${c3.ftr}

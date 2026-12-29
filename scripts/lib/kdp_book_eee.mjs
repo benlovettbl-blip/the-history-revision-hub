@@ -77,10 +77,10 @@ export const EEE_META = {
   bookStrap: 'THE 1-MIN KNOWLEDGE & BLURT REVISION BOOK',
   specCode: 'Option B4 (1HI0/B4)',
   spineCode: 'P2 · B4',
-  archiveStampRef: 'CATALOGUE REF: HS-B4-1558',
-  archiveStampNote: 'INSPECTED BY WALSINGHAM’S SPY NETWORK · STRICTLY 1558–1588.',
+  archiveStampRef: 'EDEXCEL GCSE HISTORY (1HI0/B4)',
+  archiveStampNote: 'PAPER 2 · 32 MARKS · 0 SPaG',
   ownerLostLine:
-    'If found, return immediately before Sir Francis Walsingham reads your margin notes.',
+    'If found, please return promptly to the owner above before their next mock.',
   retestCuratorNote:
     'Curator’s note: Even historians double-check Ridolfi (1571) vs Throckmorton (1583) vs Babington (1586). Keep your tricky ones here.',
   examinerWarning:
@@ -120,10 +120,16 @@ export const EEE_META = {
   practiceShortTitle: '2 Unseen Papers + 4-Map Atlas',
   practiceFullBlurb:
     '4-Page Engraved Atlas & Blurts (incl. 90° Virginia Hero Plate), Plots & Laws Matrices, 2024+ 3-Aspect Upgrade Labs, TWO full 32-mark Unseen Paper 2B Mocks + Writing Pages & Feedback QRs.',
+  backCoverV2Spec: 'EDEXCEL 1HI0/B4 · PAPER 2 (32 MARKS)',
+  backCoverV2Lead:
+    'Everything you need for <b>Edexcel Early Elizabethan England</b> (1558&ndash;88) in one 94-page A4 workbook &mdash; crisp topic notes, blurt sheets, 4 engraved maps, free audio, and two unseen mocks.',
+  backCoverPillar3Title: 'Maps, Quizzes &amp; 2 Mocks',
+  backCoverPillar3Desc:
+    '120 quick-fire quiz questions with answers, 4 engraved maps, Grade 9 models, and two 32-mark mocks.',
   backCoverLead:
     'Everything you need <b>for Edexcel Paper 2 (Option B4)</b> in one calm 94-page workbook &mdash; fully updated for 2024+/2026+ mark schemes, with 12 blurt spreads, 4 engraved maps, 120 quiz questions, TWO unseen mocks, and free audio.',
   backCoverDisclaimer:
-    'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 2 (Option B4, 2026 onwards); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. 100% genuine museum archives &mdash; cover: Queen Elizabeth I, the Armada Portrait (c. 1588), Woburn Abbey version, English School, Public Domain (PD-Old-100).',
+    'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 2 (Option B4, 2026+); not endorsed by or affiliated with Pearson Education Ltd. Cover: Queen Elizabeth I, the Armada Portrait (c. 1588), Public Domain.',
   backCoverKts: [
     { id: 'KT 1', sub: 'Queen &amp; Religion<br>1558–1569' },
     { id: 'KT 2', sub: 'Plots &amp; Armada<br>1569–1588' },
