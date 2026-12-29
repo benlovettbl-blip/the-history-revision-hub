@@ -71,6 +71,45 @@ const ROOM_META = [
   { id: 'room6', num: 6, title: 'Cartouche Cryptex' },
 ];
 
+const ROOM_AUDIO_GUIDES = {
+  room1: {
+    clip: 'kv62_room_1',
+    voice: 'British Historian • 1922',
+    script:
+      'Close your eyes for a second and feel the dry Egyptian heat. Above you tower the sun-baked limestone cliffs of the Valley of the Kings. Beneath your boots lie three thousand years of dumped rubble and old workmen’s huts. Slide the heavy stone slabs clear to uncover the very first step leading down into the dark.',
+  },
+  room2: {
+    clip: 'kv62_room_2',
+    voice: 'British Historian • 1922',
+    script:
+      'Sixteen cold steps descend away from the blinding sunlight. At the bottom stands a plastered doorway, faint dust still clinging to the cracks. Stamped across it is the jackal seal of Anubis — guarding the secret that this tomb survived tomb robbers. Turn the broken fragments until the golden border and guardian seal lock back together.',
+  },
+  room3: {
+    clip: 'kv62_room_3',
+    voice: 'British Historian • 1922',
+    script:
+      'The air inside is still and warm, smelling faintly of ancient wood and resin. Hot oil lamps would scorch the fragile paint and gold leaf. Just like photographer Harry Burton in 1922, angle the five brass mirrors to bounce cool desert sunlight past the stacked chariots and straight onto the sealed Burial Door.',
+  },
+  room4: {
+    clip: 'kv62_room_4',
+    voice: 'British Historian • 1923',
+    script:
+      'Step outside the dark tomb into the quiet workshop of Tomb 15. Dry desert air kept wood, beads, and dried flowers alive for 33 centuries — one careless bump could turn them to dust. Pack every treasure into the padded Cairo crate with zero gaps, and make sure the delicate floral collar rests safely on the star cushion.',
+  },
+  room5: {
+    clip: 'kv62_room_5',
+    voice: 'British Historian • 1923–24',
+    script:
+      'You are standing inside the cramped Burial Chamber, brushed close against four towering shrines plated in shimmering gold. There is barely room to squeeze sideways. Ancient carpenters carved secret compass marks so every panel fitted back in exact order. Turn the coupled rings until all three north marks point straight up.',
+  },
+  room6: {
+    clip: 'kv62_room_6',
+    voice: 'British Historian • 1925',
+    script:
+      'Silence falls across the tomb. Three nested coffins have opened to reveal the final mystery — a carved royal cartouche guarding the young pharaoh’s name. Compare the three known Egyptian names on the stone beside you, match the repeating glyphs, and dial the three drums to unlatch the 11 kg solid gold mask.',
+  },
+};
+
 const PROLOGUE = [
   {
     voClip: 'kv62_pro_1',
@@ -520,6 +559,58 @@ export function mountKs2TutankhamunLab(stageEl, options = {}) {
 
   let shellEl = null;
   let unmounted = false;
+  let activeGuideRoom = '';
+
+  function renderAudioGuideHTML(roomId) {
+    const g = ROOM_AUDIO_GUIDES[roomId];
+    if (!g) return '';
+    const playing = activeGuideRoom === roomId && !sfx.muted;
+    return `
+      <div class="kv62-audio-guide">
+        <div class="kv62-audio-guide-row">
+          <button type="button" class="kv62-audio-guide-btn ${playing ? 'is-playing' : ''}" data-kv62-room-audio="${roomId}">
+            <span>${playing ? '⏹ Stop Audio Guide' : '🎧 Listen to Room Guide'}</span>
+          </button>
+          <span class="kv62-audio-guide-label">${g.voice}</span>
+        </div>
+        <details class="kv62-audio-transcript">
+          <summary>Read audio script</summary>
+          <p>${g.script}</p>
+        </details>
+      </div>
+    `;
+  }
+
+  function updateGuideButtonsOnly() {
+    if (!shellEl) return;
+    shellEl.querySelectorAll('[data-kv62-room-audio]').forEach((btn) => {
+      const rid = btn.getAttribute('data-kv62-room-audio');
+      const playing = activeGuideRoom === rid && !sfx.muted;
+      btn.classList.toggle('is-playing', playing);
+      btn.textContent = playing ? '⏹ Stop Audio Guide' : '🎧 Listen to Room Guide';
+    });
+  }
+
+  function stopGuideAudio() {
+    activeGuideRoom = '';
+    cinemaVoice.stop();
+    updateGuideButtonsOnly();
+  }
+
+  function playGuideAudio(roomId) {
+    const g = ROOM_AUDIO_GUIDES[roomId];
+    if (!g || sfx.muted) return;
+    activeGuideRoom = roomId;
+    updateGuideButtonsOnly();
+    cinemaVoice.play(g.clip, {
+      onEnded: () => {
+        if (activeGuideRoom === roomId) {
+          activeGuideRoom = '';
+          updateGuideButtonsOnly();
+        }
+      },
+    });
+  }
 
   const hintCtrl = createThreeTierHintController({
     stages: HINT_CONFIG,
@@ -700,7 +791,7 @@ export function mountKs2TutankhamunLab(stageEl, options = {}) {
 
   function goToStep(nextStep) {
     if (unmounted) return;
-    cinemaVoice.stop();
+    stopGuideAudio();
     stopEscapeReadAloud();
     cooldown.reset();
     state.step = nextStep;
@@ -713,7 +804,8 @@ export function mountKs2TutankhamunLab(stageEl, options = {}) {
     saveState();
     renderMain();
     if (nextStep === 'prologue') cinemaVoice.play(`kv62_pro_${state.cinemaIdx + 1}`);
-    if (nextStep === 'epilogue') cinemaVoice.play(`kv62_end_${state.cinemaIdx + 1}`);
+    else if (nextStep === 'epilogue') cinemaVoice.play(`kv62_end_${state.cinemaIdx + 1}`);
+    else if (ROOM_AUDIO_GUIDES[nextStep] && !sfx.muted) playGuideAudio(nextStep);
   }
 
   function resetRoom() {
@@ -801,32 +893,34 @@ export function mountKs2TutankhamunLab(stageEl, options = {}) {
     renderMain();
   }
 
-  /* ── COVER ─────────────────────────────────────────────────────────────── */
+  /* ── FULL-BLEED VALLEY OF THE KINGS COVER ──────────────────────────────── */
   function renderCoverHTML() {
     return `
-      <div class="kv62-cover">
-        <figure class="kv62-cover-plate">
-          <img src="${ASSETS.carterShrine}" alt="Harry Burton's 1923 photograph of Howard Carter and Egyptian specialists opening Tutankhamun's gilded shrine inside Tomb KV62" class="archival-image" />
-          <figcaption>Harry Burton (1923) • Howard Carter and Egyptian specialists dismantling Tutankhamun’s gilded shrine inside Tomb KV62.</figcaption>
-        </figure>
-
-        <div class="kv62-cover-copy">
-          <span class="kv62-kicker">November 1922 • Valley of the Kings, Egypt</span>
-          <h1 class="kv62-cover-title">Candlelight in the Valley</h1>
-          <p class="kv62-cover-hook">
-            Six real tactile puzzles — zero multiple-choice quizzes. Slide rubble slabs, rebuild a broken seal, bounce sunlight with mirrors, pack a Cairo crate, align nested shrine rings, and decode Tutankhamun’s royal cartouche.
+      <section class="kv62-hero" aria-label="Candlelight in the Valley opening screen">
+        <img class="kv62-hero-bg" src="${ASSETS.valleyCliffs}" alt="Full-screen panoramic view of the sunlit limestone cliffs of the Valley of the Kings in Egypt" />
+        <div class="kv62-hero-scrim"></div>
+        <div class="kv62-cinema-top">
+          <span class="kv62-cinema-badge">HistoryStep Escape Room • 4 November 1922</span>
+          <span class="kv62-cinema-badge">British Studio Audio Guided</span>
+        </div>
+        <div class="kv62-hero-content">
+          <span class="kv62-kicker">Valley of the Kings, Luxor • Tomb KV62</span>
+          <h1 class="kv62-hero-title">Candlelight in the Valley</h1>
+          <p class="kv62-hero-hook">
+            Beneath three thousand years of desert rubble lies an untouched royal staircase. Put on your headphones and step inside six hands-on archaeological rooms — guided by voice from first step to solid gold mask.
           </p>
           <div class="kv62-cover-pills">
-            <span class="kv62-pill">6 Distinct Puzzles</span>
-            <span class="kv62-pill">Real 1922–25 Photos</span>
-            <span class="kv62-pill">12–15 Mins</span>
+            <span class="kv62-pill">6 Tactile Puzzles</span>
+            <span class="kv62-pill">Per-Room Audio Guides</span>
+            <span class="kv62-pill">100% Real 1922–25 Photos</span>
           </div>
-          <div class="kv62-cover-actions">
-            <button type="button" class="kv62-primary-btn" id="kv62-start-btn">Enter Room 1 →</button>
-            <button type="button" class="kv62-quiet-btn" id="kv62-prologue-btn">Watch 60s Voiced Opening</button>
+          <div class="kv62-hero-actions">
+            <button type="button" class="kv62-primary-btn" id="kv62-prologue-btn">Begin 1922 Expedition (Voiced) →</button>
+            <button type="button" class="kv62-quiet-btn" id="kv62-start-btn">Jump to Room 1 →</button>
           </div>
+          <span class="kv62-hero-caption">Valley of the Kings, Egypt • Authentic archival photography &amp; museum plates</span>
         </div>
-      </div>
+      </section>
     `;
   }
 
@@ -901,6 +995,7 @@ export function mountKs2TutankhamunLab(stageEl, options = {}) {
         <div class="kv62-mystery-card">
           <span class="kv62-kicker">Room 1 of 6 • Sliding-Block Puzzle</span>
           <h2 class="kv62-title">The Buried Staircase</h2>
+          ${renderAudioGuideHTML('room1')}
           <p class="kv62-story">
             For 3,000 years, dumped limestone and ancient workmen’s huts completely buried the staircase to the boy-${renderGlossaryTermHTML('pharaoh', 'An ancient Egyptian king or queen.')} Tutankhamun’s tomb. On 4 November 1922, water-boy Hussein Abdel Rassoul helped spot the very first step.
           </p>
@@ -970,6 +1065,7 @@ export function mountKs2TutankhamunLab(stageEl, options = {}) {
         <div class="kv62-mystery-card">
           <span class="kv62-kicker">Room 2 of 6 • Reconstruction Puzzle</span>
           <h2 class="kv62-title">The Broken Necropolis Seal</h2>
+          ${renderAudioGuideHTML('room2')}
           <p class="kv62-story">
             At the foot of the stairs stood a plastered doorway stamped with the jackal god Anubis — proof of an intact royal ${renderGlossaryTermHTML('necropolis', 'A sacred ancient burial city where kings and nobles were laid to rest.')} seal. Time and damp plaster cracked the record image into nine rotated fragments.
           </p>
@@ -1068,6 +1164,7 @@ export function mountKs2TutankhamunLab(stageEl, options = {}) {
         <div class="kv62-mystery-card">
           <span class="kv62-kicker">Room 3 of 6 • Light-Beam Geometry</span>
           <h2 class="kv62-title">First Light in the Antechamber</h2>
+          ${renderAudioGuideHTML('room3')}
           <p class="kv62-story">
             Hot oil lamps threatened to crack the tomb’s delicate gold and paint. Following real 1922 photography methods, you need to bounce cool desert sunlight from the valley stairs down through the dark ${renderGlossaryTermHTML('antechamber', 'The first outer hall inside an Egyptian tomb, before the Burial Chamber.')} to reveal the sealed door between the twin guardians.
           </p>
@@ -1185,6 +1282,7 @@ export function mountKs2TutankhamunLab(stageEl, options = {}) {
         <div class="kv62-mystery-card">
           <span class="kv62-kicker">Room 4 of 6 • Spatial Packing Puzzle</span>
           <h2 class="kv62-title">The Cairo Conservation Crate</h2>
+          ${renderAudioGuideHTML('room4')}
           <p class="kv62-story">
             Every delicate artefact had to travel safely to Cairo Museum without bumping or crushing its neighbours. Pick a find below, rotate it to fit, then tap a crate square to pack it (tap any packed piece to lift it back out).
           </p>
@@ -1257,6 +1355,7 @@ export function mountKs2TutankhamunLab(stageEl, options = {}) {
         <div class="kv62-mystery-card">
           <span class="kv62-kicker">Room 5 of 6 • Coupled Mechanical Lock</span>
           <h2 class="kv62-title">The Four Nested Shrines</h2>
+          ${renderAudioGuideHTML('room5')}
           <p class="kv62-story">
             Inside the Burial Chamber, four gilded shrines sat nested like giant wooden boxes — built so tightly Carter had to decode the ancient carpenters’ compass marks (<em>North, South, East, West</em>) to slide the joints apart safely.
           </p>
@@ -1363,6 +1462,7 @@ export function mountKs2TutankhamunLab(stageEl, options = {}) {
         <div class="kv62-mystery-card">
           <span class="kv62-kicker">Room 6 of 6 • Symbol Cipher &amp; Cryptex</span>
           <h2 class="kv62-title">The Royal Cartouche Cryptex</h2>
+          ${renderAudioGuideHTML('room6')}
           <p class="kv62-story">
             Inside the final gold coffin lay a carved oval ${renderGlossaryTermHTML('cartouche', 'A rope ring carved around a pharaoh’s sacred royal name.')} sealing the young king’s name: <strong>TUT — ANKH — AMUN</strong> (<em>“Living Image of Amun”</em>).
           </p>
@@ -1375,7 +1475,10 @@ export function mountKs2TutankhamunLab(stageEl, options = {}) {
             !state.r6Solved
               ? `<button type="button" class="kv62-primary-btn" id="kv62-r6-submit" ${cooling ? 'disabled' : ''}>Unlatch Inner Coffin</button>`
               : `<div class="kv62-reveal"><strong>Tomb KV62 Unlocked!</strong> You cracked all six puzzles and revealed Tutankhamun’s 11 kg solid gold mask!</div>
-                 <button type="button" class="kv62-primary-btn" data-kv62-go="debrief" data-kv62-continue="debrief">Open Field Report →</button>`
+                 <div class="kv62-action-row">
+                   <button type="button" class="kv62-primary-btn" data-kv62-go="epilogue">Step Into the Final Reveal →</button>
+                   <button type="button" class="kv62-quiet-btn" data-kv62-go="debrief" data-kv62-continue="debrief">Open Field Report →</button>
+                 </div>`
           }
           <div id="kv62-clue-slot">${renderClueInnerHTML()}</div>
         </div>
@@ -1481,32 +1584,41 @@ export function mountKs2TutankhamunLab(stageEl, options = {}) {
     const idx = Math.min(state.cinemaIdx, slides.length - 1);
     const s = slides[idx];
     const isLast = idx >= slides.length - 1;
-    return renderAtmosphericCinemaHTML({
-      topLeftLabel: kind === 'prologue' ? 'CANDLELIGHT IN THE VALLEY • OPENING' : 'CANDLELIGHT IN THE VALLEY • ENDING',
-      topRightLabel: `SCENE ${idx + 1} OF ${slides.length}`,
-      slideIndex: idx,
-      totalSlides: slides.length,
-      vignetteTone: kind === 'prologue' ? 'gold' : 'emerald',
-      imgSrc: s.img,
-      imgAlt: s.alt,
-      caption: s.caption,
-      credit: s.credit,
-      heading: s.heading,
-      narrationHTML: `<p style="margin:0;">${s.narration}</p>`,
-      actionsHTML: `
-        ${
-          !isLast
-            ? `<button type="button" class="kv62-primary-btn" id="kv62-cinema-next">Next Scene →</button>`
-            : kind === 'prologue'
-              ? `<button type="button" class="kv62-primary-btn" data-kv62-go="room1">Enter Room 1 →</button>`
-              : `<button type="button" class="kv62-primary-btn" data-kv62-go="debrief">Return to Field Report →</button>`
-        }
-        <button type="button" class="kv62-quiet-btn" id="kv62-cinema-replay">🔊 Replay Voice</button>
-        ${kind === 'prologue' ? `<button type="button" class="kv62-quiet-btn" data-kv62-go="room1">Skip →</button>` : ''}
-      `,
-      dotAttr: 'data-kv62-cinema-dot',
-      bottomRightLabel: 'British Studio Narration • Authentic 1922–23 Archive Plates',
-    });
+    const isMaskSlide = s.img === ASSETS.deathMask;
+    return `
+      <section class="kv62-cinema-full" aria-label="${kind === 'prologue' ? 'Opening cinematic' : 'Final reveal cinematic'}">
+        <img class="kv62-hero-bg ${isMaskSlide ? 'is-contain-glow' : ''}" src="${s.img}" alt="${s.alt}" />
+        <div class="kv62-hero-scrim"></div>
+        <div class="kv62-cinema-top">
+          <span class="kv62-cinema-badge">${kind === 'prologue' ? 'Opening Cinema' : 'Final Reveal'} • Scene ${idx + 1} of ${slides.length}</span>
+          <div class="kv62-cinema-dots">
+            ${slides
+              .map(
+                (_, i) =>
+                  `<button type="button" class="kv62-cinema-dot ${i === idx ? 'is-active' : ''}" data-kv62-cinema-dot="${i}" aria-label="Scene ${i + 1}"></button>`,
+              )
+              .join('')}
+          </div>
+        </div>
+        <div class="kv62-cinema-overlay">
+          <span class="kv62-kicker">${s.credit}</span>
+          <h1 class="kv62-hero-title">${s.heading}</h1>
+          <p class="kv62-hero-hook">${s.narration}</p>
+          <div class="kv62-hero-actions">
+            ${
+              !isLast
+                ? `<button type="button" class="kv62-primary-btn" id="kv62-cinema-next">Next Scene →</button>`
+                : kind === 'prologue'
+                  ? `<button type="button" class="kv62-primary-btn" data-kv62-go="room1">Enter Room 1 →</button>`
+                  : `<button type="button" class="kv62-primary-btn" data-kv62-go="debrief">Open Excavation Record →</button>`
+            }
+            <button type="button" class="kv62-quiet-btn" id="kv62-cinema-replay">🔊 Replay Narration</button>
+            ${kind === 'prologue' ? `<button type="button" class="kv62-quiet-btn" data-kv62-go="room1">Skip to Room 1 →</button>` : ''}
+          </div>
+          <span class="kv62-hero-caption">${s.caption}</span>
+        </div>
+      </section>
+    `;
   }
 
   function renderMain() {
@@ -1664,7 +1776,22 @@ export function mountKs2TutankhamunLab(stageEl, options = {}) {
     if (t.closest('#kv62-sound-btn')) {
       sfx.toggleMute();
       cinemaVoice.setMuted(sfx.muted);
+      if (sfx.muted) activeGuideRoom = '';
       renderMain();
+      return;
+    }
+    const audioGuideBtn = t.closest('[data-kv62-room-audio]');
+    if (audioGuideBtn) {
+      const rid = audioGuideBtn.getAttribute('data-kv62-room-audio');
+      if (activeGuideRoom === rid) {
+        stopGuideAudio();
+      } else {
+        if (sfx.muted) {
+          sfx.toggleMute();
+          cinemaVoice.setMuted(false);
+        }
+        playGuideAudio(rid);
+      }
       return;
     }
     if (t.closest('#kv62-restart-btn') || t.closest('#kv62-replay-btn')) {

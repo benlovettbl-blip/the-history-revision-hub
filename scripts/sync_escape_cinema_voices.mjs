@@ -324,6 +324,102 @@ const CLIPS = [
     style: 'quietly resolute, moving Northern Plains documentary narrator closing the story with dignity',
     text: "For homesteaders, the West meant farms and hard-won new lives. For Plains nations, it meant lost buffalo, shrinking reservations, and a fight to protect their languages and identity. Even after the Supreme Court ruled in nineteen eighty that the Black Hills were taken illegally, the Lakota refused money: Pahá Sápa was never for sale.",
   },
+
+  // === KS2 TUTANKHAMUN KV62 — PER-ROOM AUDIO GUIDES (6 MP3s) ===
+  {
+    id: 'kv62_room_1',
+    voiceKey: 'male_historian',
+    style: 'warm, evocative BBC Radio 4 British narrator evoking desert sun and discovery in November 1922',
+    text: "Close your eyes for a second and feel the dry Egyptian heat. Above you tower the sun-baked limestone cliffs of the Valley of the Kings. Beneath your boots lie three thousand years of dumped rubble and old workmen's huts. Slide the heavy stone slabs clear to uncover the very first step leading down into the dark.",
+  },
+  {
+    id: 'kv62_room_2',
+    voiceKey: 'female_historian',
+    style: 'hushed, suspenseful British museum narrator at the bottom of sixteen limestone steps',
+    text: "Sixteen cold steps descend away from the blinding sunlight. At the bottom stands a plastered doorway, faint dust still clinging to the cracks. Stamped across it is the jackal seal of Anubis—guarding the secret that this tomb survived tomb robbers. Turn the broken fragments until the golden border and guardian seal lock back together.",
+  },
+  {
+    id: 'kv62_room_3',
+    voiceKey: 'male_historian',
+    style: 'vivid, hushed British documentary narrator inside a breathless dark corridor in November 1922',
+    text: "The air inside is still and warm, smelling faintly of ancient wood and resin. Hot oil lamps would scorch the fragile paint and gold leaf. Just like photographer Harry Burton in nineteen twenty-two, angle the five brass mirrors to bounce cool desert sunlight past the stacked chariots and straight onto the sealed Burial Door.",
+  },
+  {
+    id: 'kv62_room_4',
+    voiceKey: 'female_historian',
+    style: 'calm, focused British archaeologist speaking inside Tomb 15 conservation workshop',
+    text: "Step outside the dark tomb into the quiet workshop of Tomb Fifteen. Dry desert air kept wood, beads, and dried flowers alive for thirty-three centuries—one careless bump could turn them to dust. Pack every treasure into the padded Cairo crate with zero gaps, and make sure the delicate floral collar rests safely on the star cushion.",
+  },
+  {
+    id: 'kv62_room_5',
+    voiceKey: 'male_historian',
+    style: 'awe-filled, measured British narrator standing beside towering gilded shrines',
+    text: "You are standing inside the cramped Burial Chamber, brushed close against four towering shrines plated in shimmering gold. There is barely room to squeeze sideways. Ancient carpenters carved secret compass marks so every panel fitted back in exact order. Turn the coupled rings until all three north marks point straight up.",
+  },
+  {
+    id: 'kv62_room_6',
+    voiceKey: 'female_historian',
+    style: 'reverent, breathless British Egyptology narrator gazing at the innermost gold coffin',
+    text: "Silence falls across the tomb. Three nested coffins have opened to reveal the final mystery—a carved royal cartouche guarding the young pharaoh's name. Compare the three known Egyptian names on the stone beside you, match the repeating glyphs, and dial the three drums to unlatch the eleven-kilogram solid gold mask.",
+  },
+
+  // === QUACKS & CURES — PER-ROOM AUDIO GUIDES (6 MP3s) ===
+  {
+    id: 'quacks_room_1',
+    voiceKey: 'male_historian',
+    style: 'atmospheric, moody BBC Radio 4 British narrator walking through foggy 1348 London',
+    text: "Listen to the wooden cartwheels rattling down a dark, narrow London lane in thirteen forty-eight. Church bells toll for the Black Death, and the air smells sharply of vinegar and burning rosemary. Before you sits an apothecary's ledger—but three impossible modern entries have been slipped inside. Strike out every forgery.",
+  },
+  {
+    id: 'quacks_room_2',
+    voiceKey: 'female_historian',
+    style: 'sharp, intriguing British historian inside a Renaissance candlelight anatomy room',
+    text: "Fast-forward two centuries to Padua in fifteen forty-three. Candles flicker over Andrea Vesalius's open sketchbook. For fourteen hundred years, doctors copied Galen's mistakes from dissecting animals instead of people. Look closely at the real Renaissance plates and reject the three textbook claims that human dissection proved wrong.",
+  },
+  {
+    id: 'quacks_room_3',
+    voiceKey: 'male_historian',
+    style: 'tense, detective-noir British documentary narrator walking through Soho in September 1854',
+    text: "September eighteen fifty-four. Over five hundred Soho residents lie dead in ten terrifying days. Almost every doctor blames foul miasma drifting through the fog. Doctor John Snow walks street by street with a pen and a map, marking every death as a black bar. Read the three eyewitness slips—and pull the handle of the guilty pump.",
+  },
+  {
+    id: 'quacks_room_4',
+    voiceKey: 'female_historian',
+    style: 'curious, intimate British archive narrator inviting the listener to close their eyes and listen',
+    text: "Between eighteen fifty-four and eighteen sixty-seven, three breakthroughs cracked centuries of medical stagnation wide open. Listen carefully to Voices A, B, and C—each speaks from a real ward or laboratory. Notice the clues in their words, tone, and smells, then match each pioneer to their discovery.",
+  },
+  {
+    id: 'quacks_room_5',
+    voiceKey: 'male_historian',
+    style: 'sober, respectful, dignified British documentary narrator honouring WWI medical teams',
+    text: "Nineteen seventeen, behind the mud and shell craters of the Western Front. Stretcher-bearers wade knee-deep carrying wounded soldiers down a carefully organised chain from front-line dugouts to surgical tents and base hospitals. Put the four medical stations in order, then match each wartime breakthrough to where it saved the most lives.",
+  },
+  {
+    id: 'quacks_room_6',
+    voiceKey: 'female_historian',
+    style: 'warm, triumphant British documentary narrator bridging 1928 discovery to the 1948 NHS',
+    text: "Twenty years change human survival forever. A forgotten Petri dish in nineteen twenty-eight, painstaking chemistry in Oxford, wartime factories crossing the Atlantic, and finally the bright doors of Park Hospital in July nineteen forty-eight. Study the three real exhibits and complete the archive statement to seal eight hundred years of history.",
+  },
+
+  // === QUACKS & CURES — ROOM 4 AUDIO WITNESS TESTIMONIES (3 MP3s) ===
+  {
+    id: 'quacks_voice_a',
+    voiceKey: 'ww1_british_woman',
+    style: 'calm, determined, brisk Victorian British lady nursing pioneer reporting from Scutari hospital in 1854',
+    text: "The stench across these barrack wards is unbearable. I have ordered the drains flushed, the windows thrown wide open, every bed sheet scrubbed clean in hot water, and fresh food cooked for the men. Our mortality charts show far fewer soldiers dying from fever than from battle wounds—and clean wards are already slashing the death rate in half.",
+  },
+  {
+    id: 'quacks_voice_b',
+    voiceKey: 'ww1_british_officer',
+    style: 'measured, authoritative Victorian Scottish-British surgeon describing antiseptic operating rooms in Glasgow, 1865',
+    text: "Gentlemen, before we make a single incision, soak every steel scalpel, every bandage, and both of your hands in sharp-smelling carbolic acid. Our new steam spray fills the operating room with a fine mist. Since we began killing the invisible germs around compound fractures, post-surgery deaths on my Glasgow ward have dropped from forty-six percent to fifteen.",
+  },
+  {
+    id: 'quacks_voice_c',
+    voiceKey: 'male_historian',
+    style: 'thoughtful, enthusiastic nineteenth-century European-calm laboratory scientist demonstrating swan-neck flasks',
+    text: "Everyone insisted that rotting broth created tiny creatures out of thin air. Yet look at my glass swan-neck flask! I boiled the liquid clean, and dust from the room trapped inside the curved glass neck. As long as the neck stays unbroken, the broth stays crystal clear for months. Invisible microbes travel in from outside—they do not appear by magic.",
+  },
 ];
 
 function sha256(s) {

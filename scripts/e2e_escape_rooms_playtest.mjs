@@ -64,7 +64,7 @@ const ROOM_META = {
   quacks: {
     url: '/escape-rooms/quacks-and-cures-medicine-through-time/',
     shell: '.qac-shell',
-    storageKey: 'hh_er_quacks_v4_state',
+    storageKey: 'hh_er_quacks_v5_state',
     expectedBridge: ['edexcel_medicine', 'aqa_health_people'],
     hasTimer: true,
     dualStage: false,
@@ -1119,110 +1119,133 @@ async function playQuacks(browser, bag, brokenAll) {
   await waitForShell(p, meta.shell);
 
   brokenAll.push(...(await captureBlindSnapshot(p, 'quacks', 'cover', meta.shell)));
+  await safeClick(p, '#qac-start-btn');
+  await wait(450);
 
-  // Exact isOrthodox indices (0/1/2) for the 15 cases
-  const methodIdx = [1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 1];
-  const factorIdx = [2, 0, 1, 1, 2, 0, 0, 1, 2, 2, 0, 1, 1, 2, 0];
-
-  await p.evaluate(() => {
-    const btn = [...document.querySelectorAll('.qac-shell button')].find((b) => /skip|medieval|shift 1/i.test(b.innerText));
-    if (btn) btn.click();
-  });
-  await wait(500);
+  // Room 1: 1348 Forgery Ledger (Verbal)
+  brokenAll.push(...(await captureBlindSnapshot(p, 'quacks', 'room1', meta.shell)));
   const a11y = await verifyA11yAndGlossary(p, meta.shell, meta.hasTimer);
+  for (const id of ['penicillin', 'microscope', 'nhs']) {
+    await safeClick(p, `[data-qac-r1-phrase="${id}"]`);
+    await wait(90);
+  }
+  await wait(250);
+  await safeClick(p, '[data-qac-continue="room2"]');
+  await wait(450);
 
-  let reloadOk = false;
-  for (let c = 0; c < 15; c++) {
-    // Capture blind snapshot on case 0 of each shift (0, 3, 6, 9, 12)
-    if (c % 3 === 0) {
-      brokenAll.push(...(await captureBlindSnapshot(p, 'quacks', `shift${c / 3 + 1}_case1`, meta.shell)));
-    }
-    // Inspect 2.4x loupe clue button
-    await p.evaluate(() => document.querySelector('.qac-shell [data-loupe-spot]')?.click());
-    await wait(120);
-    await safeClick(p, `[data-qac-method="${methodIdx[c]}"]`);
-    await safeClick(p, `[data-qac-factor="${factorIdx[c]}"]`);
-    await wait(100);
-    await safeClick(p, '#qac-submit-btn');
-    await wait(280);
-    if (c === 3) {
-      await p.reload({ waitUntil: 'load', timeout: 45000 });
-      await waitForShell(p, meta.shell);
-      reloadOk = await p.evaluate(() => /1\/5 LOCKS|Cases Filed:\s*4|Cases Filed:\s*3/.test(document.querySelector('.qac-shell')?.innerText || ''));
-    }
-    const nb = await p.$('#qac-next-btn');
-    if (nb) { await nb.click(); await wait(300); }
-    else {
-      // If shift completed / report opened
-      const rb = await p.$('#qac-open-report-btn');
-      if (rb) { await rb.click(); await wait(350); break; }
-    }
+  // Room 2: Vesalius vs Galen Audit (Visual Forensics)
+  brokenAll.push(...(await captureBlindSnapshot(p, 'quacks', 'room2', meta.shell)));
+  for (const id of ['jawbone', 'septum', 'liver']) {
+    await safeClick(p, `[data-qac-r2-claim="${id}"]`);
+    await wait(90);
   }
-  // Open report if still on epilogue/finale
-  for (let k = 0; k < 4; k++) {
-    const hasD = await p.evaluate(() => Boolean(document.querySelector('.hh-er-debrief-shell')));
-    if (hasD) break;
-    await p.evaluate(() => {
-      const btn = document.querySelector('#qac-open-report-btn') || [...document.querySelectorAll('.qac-shell button')].find((b) => /report|debrief|next scene|summary/i.test(b.innerText));
-      if (btn) btn.click();
-    });
-    await wait(350);
+  await wait(250);
+  await safeClick(p, '[data-qac-continue="room3"]');
+  await wait(450);
+
+  // Room 3: John Snow 1854 Map (Cartographic / Alibi)
+  brokenAll.push(...(await captureBlindSnapshot(p, 'quacks', 'room3', meta.shell)));
+  await safeClick(p, '[data-qac-r3-witness="widow"]');
+  await wait(120);
+  await safeClick(p, '[data-qac-r3-pump="broad"]');
+  await wait(120);
+  await safeClick(p, '[data-qac-r3-pull="broad"]');
+  await wait(250);
+
+  // Reload check mid-room (Room 3 solved)
+  await p.reload({ waitUntil: 'load', timeout: 45000 });
+  await waitForShell(p, meta.shell);
+  const reloadOk = await p.evaluate(() => /Room 3 of 6/.test(document.querySelector('.qac-shell')?.innerText || '') && Boolean(document.querySelector('[data-qac-continue="room4"]')));
+
+  await safeClick(p, '[data-qac-continue="room4"]');
+  await wait(450);
+
+  // Room 4: Victorian Ward Voices (Audio Witness Matching)
+  brokenAll.push(...(await captureBlindSnapshot(p, 'quacks', 'room4', meta.shell)));
+  for (const pair of ['a:nightingale', 'b:lister', 'c:pasteur']) {
+    await safeClick(p, `[data-qac-r4-assign="${pair}"]`);
+    await wait(90);
   }
+  await safeClick(p, '#qac-r4-check');
+  await wait(300);
+  await safeClick(p, '[data-qac-continue="room5"]');
+  await wait(450);
+
+  // Room 5: 1917 RAMC Chain + Breakthrough Pairing
+  brokenAll.push(...(await captureBlindSnapshot(p, 'quacks', 'room5', meta.shell)));
+  for (const st of ['rap', 'ads', 'ccs', 'base']) {
+    await safeClick(p, `[data-qac-r5-station="${st}"]`);
+    await wait(80);
+  }
+  for (const pr of ['splint:rap', 'blood:ccs', 'xray:base']) {
+    await safeClick(p, `[data-qac-r5-pair="${pr}"]`);
+    await wait(80);
+  }
+  await wait(280);
+  await safeClick(p, '[data-qac-continue="room6"]');
+  await wait(450);
+
+  // Room 6: Golden Idol Narrative Board + Cooldown on wrong submit
+  brokenAll.push(...(await captureBlindSnapshot(p, 'quacks', 'room6', meta.shell)));
+  for (const [idx, tok] of ['galen', 'laissez', 'funding', 'bevan'].entries()) {
+    await safeClick(p, `[data-qac-r6-slot="${idx}"]`);
+    await safeClick(p, `[data-qac-r6-token="${tok}"]`);
+    await wait(70);
+  }
+  await safeClick(p, '#qac-r6-submit');
+  await wait(250);
+  const cooldownTriggered = await p.evaluate(() => Boolean(document.querySelector('.hh-er-cooldown-box')));
+  await wait(5400);
+  await safeClick(p, '[data-qac-r6-slot="0"]');
+  await safeClick(p, '[data-qac-r6-token="fleming"]');
+  await safeClick(p, '[data-qac-r6-slot="1"]');
+  await safeClick(p, '[data-qac-r6-token="florey_chain"]');
+  await safeClick(p, '#qac-r6-submit');
+  await wait(350);
+  await safeClick(p, '[data-qac-continue="debrief"]');
+  await wait(450);
+
   const debrief = await verifyDebriefFlow(
     p,
     meta.shell,
     meta.expectedBridge,
-    'Medicine stayed largely unchanged from 1250 to 1800 because Galen’s ideas lacked germ theory. After Pasteur (1861), science and government funding transformed survival.',
+    'After 1850, Germ Theory proved what caused disease, while governments funded clean water, mass-produced penicillin, and the NHS.',
   );
   await p.screenshot({ path: path.join(BLIND_OUT, 'quacks', 'debrief.png') });
 
   // Reset check
-  const rst = await p.$('#qac-replay-btn, #qac-reset-btn');
-  let resetOk = false;
-  if (rst) {
-    await safeClickEl(rst);
-    await wait(400);
-    resetOk = await p.evaluate((k) => !sessionStorage.getItem(k), meta.storageKey);
-  }
+  await safeClick(p, '#qac-replay-btn');
+  await wait(350);
+  const resetOk = await p.evaluate((k) => !sessionStorage.getItem(k) && Boolean(document.querySelector('#qac-start-btn')), meta.storageKey);
+  await safeClick(p, '#qac-start-btn');
+  await wait(250);
   const exit = await verifyExitAudioCleanup(p);
   await p.close();
 
-  // Wrong answer / cooldown / guided bypass on Shift 1 Case 1
+  // Collapsed Clue Drawer -> Tier 3 Guided Solve Bypass on Room 6
   const cp = await browser.newPage();
   attachLoggers(cp, bag);
   await cp.setViewport({ width: 1280, height: 800 });
-  await cp.goto(`${BASE}${meta.url}`, { waitUntil: 'load', timeout: 45000 });
+  await cp.goto(`${BASE}${meta.url}?preview=1&room=6`, { waitUntil: 'load', timeout: 45000 });
   await waitForShell(cp, meta.shell);
-  await cp.evaluate((k) => sessionStorage.removeItem(k), meta.storageKey);
-  await cp.reload({ waitUntil: 'load', timeout: 45000 });
-  await waitForShell(cp, meta.shell);
-  await cp.evaluate(() => {
-    const btn = [...document.querySelectorAll('.qac-shell button')].find((b) => /skip|medieval|shift 1/i.test(b.innerText));
-    if (btn) btn.click();
-  });
-  await wait(400);
-  await cp.evaluate(() => document.querySelector('.qac-shell [data-loupe-spot]')?.click());
-  await safeClick(cp, '[data-qac-method="0"]');
-  await safeClick(cp, '[data-qac-factor="1"]');
-  await safeClick(cp, '#qac-submit-btn');
-  await wait(300);
-  const cooldownTriggered = await cp.evaluate(() => Boolean(document.querySelector('.hh-er-cooldown-box')));
+  await safeClick(cp, '[data-qac-toggle-clue]');
+  await wait(200);
   const guidedBypassWorked = await clickBypassOrHints(
     cp,
-    () => /Cases Filed:\s*1/.test(document.querySelector('.qac-shell')?.innerText || ''),
+    () => Boolean(document.querySelector('[data-qac-continue="debrief"]')),
     async () => {
-      await safeClick(cp, '[data-qac-method="0"]', true);
-      await safeClick(cp, '[data-qac-factor="1"]', true);
-      await safeClick(cp, '#qac-submit-btn', true);
+      for (const [idx, tok] of ['galen', 'laissez', 'funding', 'bevan'].entries()) {
+        await safeClick(cp, `[data-qac-r6-slot="${idx}"]`, true);
+        await safeClick(cp, `[data-qac-r6-token="${tok}"]`, true);
+      }
+      await safeClick(cp, '#qac-r6-submit', true);
+      await wait(5400);
     },
   );
   await cp.close();
 
   const mobile = await verifyFreshMobile(browser, meta.url, meta.shell, async (mp) => {
-    await mp.evaluate(() => {
-      const btn = [...document.querySelectorAll('.qac-shell button')].find((b) => /skip|medieval|shift 1/i.test(b.innerText));
-      if (btn) btn.click();
-    });
+    await safeClick(mp, '#qac-start-btn');
   });
 
   return { goldenPath: debrief.debriefRendered, reloadOk, resetOk, cooldownTriggered, guidedBypassWorked, a11y, debrief, exit, mobile };

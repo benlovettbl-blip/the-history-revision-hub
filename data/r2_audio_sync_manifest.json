@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-28T23:43:59.918Z",
+  "updatedAt": "2026-12-29T01:13:47.204Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -285735,6 +285735,111 @@
       "bytes": 315597,
       "mtimeMs": 1798486274492,
       "uploadedAt": "2026-12-28T19:35:18.500Z"
+    },
+    "audio/labs/escape_cinema/kv62_room_4.mp3": {
+      "sha256": "38f938171c38d95a4674f3252fff4cb159dd0883aedbf0055184a80a3a101cf0",
+      "md5": "1414c7294f3f8671178c4955c7c1cbca",
+      "bytes": 154893,
+      "mtimeMs": 1798506672935,
+      "uploadedAt": "2026-12-29T01:13:47.057Z"
+    },
+    "audio/labs/escape_cinema/kv62_room_2.mp3": {
+      "sha256": "fe14864e68c1fba5835e7bed27226187401e82d136fde4d5c8707185bc8e43d3",
+      "md5": "d083dc8f8b9efb9e9ad017e6083a7834",
+      "bytes": 190749,
+      "mtimeMs": 1798506662596,
+      "uploadedAt": "2026-12-29T01:13:47.067Z"
+    },
+    "audio/labs/escape_cinema/kv62_room_5.mp3": {
+      "sha256": "d4169ce71ab6ee43d902fadf80b623c2f88649722030ec48acec5e7b78c7af06",
+      "md5": "692c1db6b5c8f38aaab15aff8a11d75a",
+      "bytes": 168717,
+      "mtimeMs": 1798506684177,
+      "uploadedAt": "2026-12-29T01:13:47.082Z"
+    },
+    "audio/labs/escape_cinema/quacks_voice_a.mp3": {
+      "sha256": "e4c06606ee83c447ae99cdfd49f60f1b86bd61cb6a9dfa15cca6e2daa33a5734",
+      "md5": "9489a52cb133b402a0c5c66334051d05",
+      "bytes": 137757,
+      "mtimeMs": 1798506721096,
+      "uploadedAt": "2026-12-29T01:13:47.083Z"
+    },
+    "audio/labs/escape_cinema/kv62_room_6.mp3": {
+      "sha256": "f435b08d3eb930d4d66b0e9a733f5cc8319e21cfc2facf6080d6678fd7afd773",
+      "md5": "984b256130398343bab3c68a9d3442b8",
+      "bytes": 166269,
+      "mtimeMs": 1798506683880,
+      "uploadedAt": "2026-12-29T01:13:47.086Z"
+    },
+    "audio/labs/escape_cinema/quacks_room_3.mp3": {
+      "sha256": "f1e42a337c4cc3c7b6866286baa8e2fdcfb0997376cd48fb3cd2180fcb1607b3",
+      "md5": "bbb7f7143d799bcf3655b992f6636660",
+      "bytes": 156333,
+      "mtimeMs": 1798506702604,
+      "uploadedAt": "2026-12-29T01:13:47.090Z"
+    },
+    "audio/labs/escape_cinema/quacks_voice_c.mp3": {
+      "sha256": "a297a0ab9f94bd6d38649ae55848748f083264fdff216b03ee09a90701b300a5",
+      "md5": "f7a48ad43f3a041809bbd228a4e4d738",
+      "bytes": 159357,
+      "mtimeMs": 1798506732810,
+      "uploadedAt": "2026-12-29T01:13:47.107Z"
+    },
+    "audio/labs/escape_cinema/quacks_room_2.mp3": {
+      "sha256": "aaefb628ab7942791184321f16c415176fca12423f22a3ec8ff012bfea4cab3d",
+      "md5": "44aa14221fb8482f31b72345b81a30dc",
+      "bytes": 171885,
+      "mtimeMs": 1798506692316,
+      "uploadedAt": "2026-12-29T01:13:47.109Z"
+    },
+    "audio/labs/escape_cinema/kv62_room_3.mp3": {
+      "sha256": "96e61bc47759c6a87a88d8f1dee0e9d1bf0b84db465d3fb54b7f578a07deda68",
+      "md5": "40342b6f0fa60c93da22ba5bf151d59f",
+      "bytes": 152157,
+      "mtimeMs": 1798506673261,
+      "uploadedAt": "2026-12-29T01:13:47.109Z"
+    },
+    "audio/labs/escape_cinema/quacks_voice_b.mp3": {
+      "sha256": "a9221bbe3295eb1317c2e0df90847ab80dd43a1bd65aae33b8a20252343bf673",
+      "md5": "f04681bd7228b21324b4fa273cdb541e",
+      "bytes": 183981,
+      "mtimeMs": 1798506722331,
+      "uploadedAt": "2026-12-29T01:13:47.120Z"
+    },
+    "audio/labs/escape_cinema/quacks_room_6.mp3": {
+      "sha256": "c6b2f5c178ba94f1a3a012ece91bad6fbc9bb2ce9069e1ca42871f8d19560d89",
+      "md5": "b70b2b88f4b00b16a48c8446df08fd10",
+      "bytes": 160077,
+      "mtimeMs": 1798506713553,
+      "uploadedAt": "2026-12-29T01:13:47.123Z"
+    },
+    "audio/labs/escape_cinema/quacks_room_4.mp3": {
+      "sha256": "e8428e2f8f41e5f18290bcd1dd45815c112f1a4397abb155d42e29e6b71ffd8e",
+      "md5": "d892b0e6eb55c2de0a8d0f01371061c2",
+      "bytes": 163965,
+      "mtimeMs": 1798506702955,
+      "uploadedAt": "2026-12-29T01:13:47.138Z"
+    },
+    "audio/labs/escape_cinema/quacks_room_1.mp3": {
+      "sha256": "b5e19beb9bb51d3f74eb0292e9ba183b83cb5f60f31e2318ebeffc728c4df5d5",
+      "md5": "c72af43946350a9124d5298ce8c8d3a1",
+      "bytes": 172317,
+      "mtimeMs": 1798506691859,
+      "uploadedAt": "2026-12-29T01:13:47.144Z"
+    },
+    "audio/labs/escape_cinema/kv62_room_1.mp3": {
+      "sha256": "cd0ef8c21a78fb4bb395bdb163d9af2a15aa4a78fa100028bfcedd4a34720a79",
+      "md5": "a0cf837676e663ab549b1491b01798ea",
+      "bytes": 149709,
+      "mtimeMs": 1798506661218,
+      "uploadedAt": "2026-12-29T01:13:47.161Z"
+    },
+    "audio/labs/escape_cinema/quacks_room_5.mp3": {
+      "sha256": "3b67054d2f8eaf17d448e608af91433a5cbaa2adbc574f2e3554f4c423102d43",
+      "md5": "3aa6ae2a29ea11e53e3c42a1a31e3e40",
+      "bytes": 160365,
+      "mtimeMs": 1798506713346,
+      "uploadedAt": "2026-12-29T01:13:47.204Z"
     }
   }
 }
