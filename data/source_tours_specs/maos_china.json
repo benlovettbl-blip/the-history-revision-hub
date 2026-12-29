@@ -435,7 +435,7 @@
         {
           "id": "b1",
           "label": "1. Foreign & Chinese Suspects",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 28,
           "originY": 46,
           "text": "Look along the courtyard lineup: bearded European detainees stand beside Chinese defendants while an armed PLA sentry keeps watch at the rear left."
@@ -443,7 +443,7 @@
         {
           "id": "b2",
           "label": "2. Accused in the Sun",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 74,
           "originY": 46,
           "text": "Pan to the foreground prisoners waiting motionless in crisp summer shirts, accused in August 1951 of plotting a mortar attack against Tiananmen Square."
@@ -486,7 +486,7 @@
         {
           "id": "b2",
           "label": "2. Wall Poster Overhead",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 88,
           "originY": 22,
           "text": "Lift your gaze to the whitewashed factory wall top right, where a pasted campaign poster urges shop-floor vigilance straight above the yard."
@@ -601,7 +601,7 @@
         {
           "id": "b1",
           "label": "1. Notice Removing the Cap",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 22,
           "text": "Read the bold printed heading across the top: Notice of Removal of the Rightist Element Cap—a formal workplace clearance sheet."
@@ -1022,7 +1022,7 @@
         {
           "id": "b2",
           "label": "2. Giant Sow & Piglets",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 36,
           "originY": 68,
           "text": "Follow her outstretched hand down to a colossal sow suckling five plump piglets—making magical livestock targets look effortless to villagers walking past."
@@ -1263,7 +1263,7 @@
         {
           "id": "b1",
           "label": "1. Alone in the Current",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 58,
           "text": "Focus on the foreground swimmer gliding steadily across wide grey ripples of the Yangtze River at Wuhan in July 1966: seventy-two-year-old Mao Zedong."
@@ -1555,7 +1555,7 @@
         {
           "id": "b1",
           "label": "1. Avenue Split in Two",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 42,
           "originY": 66,
           "text": "Look straight down the centre of this tree-lined Beijing avenue: temporary bamboo fencing stretches into the distance, plastered thick with white and pink dazibao sheets."
@@ -1604,7 +1604,7 @@
         {
           "id": "b2",
           "label": "2. Yangtze 729 at Shanghai",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 84,
           "originY": 56,
           "text": "Pan right past life rings to the painted hull number Yangtze 729 and a second deck banner pledging to defend Chairman Mao to the death."
@@ -1846,7 +1846,7 @@
         {
           "id": "b1",
           "label": "1. Bright Cloth Keepsake",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 66,
           "originY": 50,
           "text": "Read across the right side of this woven yellow cloth slip: Certificate of Honour for Educated Youth Going to Heilongjiang, stamped by Hangzhou’s revolutionary office."
@@ -1894,7 +1894,7 @@
         {
           "id": "b2",
           "label": "2. Russian, Spanish & French",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 46,
           "originY": 22,
           "text": "Pan across the wooden tray to spot Russian, Spanish, and French translations side by side—part of over a billion copies distributed worldwide."
@@ -2136,7 +2136,7 @@
         {
           "id": "b1",
           "label": "1. Woman Guide With Pointer",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 14,
           "originY": 46,
           "text": "Look first at the young woman standing on the far left, guiding a long white pointer across a sculpted relief model of terraced northern hillsides."
@@ -2425,7 +2425,7 @@
         {
           "id": "b1",
           "label": "1. Polychrome Temple Guardian",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 42,
           "text": "Look between the scarlet wooden pillars at this towering painted guardian statue inside Luoyang’s White Horse Temple—holding a yellow banner in gilded armour."
@@ -2433,7 +2433,7 @@
         {
           "id": "b2",
           "label": "2. Painted Eaves & Companion",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 18,
           "originY": 30,
           "text": "Pan left across richly carved wooden ceiling brackets and a companion figure inside China’s oldest Buddhist sanctuary, founded nearly two thousand years ago."
@@ -2490,6 +2490,319 @@
           "text": "In 1950 Beijing showed careful restraint in border provinces like Xinjiang, Ningxia, and Tibet—yet by 1966 Red Guards padlocked mosques, burned Qurans, and drove worship indoors."
         }
       ]
+    },
+    {
+      "id": "mc_kt1_wb_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "mc_kt1_wb_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l01_s1_nanjing_road_pla_1949.jpg"
+      ],
+      "title": "PLA Troops Entering Nanjing Road, Shanghai (May 1949)",
+      "eyebrow": "PAPER 3 Q3(a) SOURCE TOUR • SHANGHAI PHOTOGRAPH (MAY 1949)",
+      "image": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
+      "credit": "People’s Liberation Army on Nanjing Road, Shanghai (May 1949, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Intact Department Store Front",
+          "scale": 2,
+          "originX": 82,
+          "originY": 24,
+          "text": "Look up at the signboard of The Sun Sun department store right beside the troops. Shutters and awnings remain untouched—quiet proof against rumours of Communist looting."
+        },
+        {
+          "id": "b2",
+          "label": "2. Disciplined Column on Tram Rails",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 68,
+          "text": "Down the tram tracks, young soldiers march in tight formation carrying rolled bedding across their shoulders, strictly following the Eight Points for Attention."
+        },
+        {
+          "id": "b3",
+          "label": "3. Weighing Its Limits",
+          "scale": 1.3,
+          "originX": 50,
+          "originY": 50,
+          "text": "Winning Shanghai’s confidence visibly mattered in May 1949. Yet one calm daytime parade hides earlier brutal sieges like Changchun and tells nothing about Nationalist military blunders. How far does good discipline alone explain Mao’s victory?"
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "What does this May 1949 Shanghai photograph prove about Communist discipline—and which harsher battles or Guomindang failures does it leave out?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "mc_kt1_wb_src_c_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "mc_kt1_wb_source_c"
+      ],
+      "title": "Examiner's Provenance Note: American Diary in Shanghai (December 1948)",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN EXTRACT",
+      "credit": "Published Eyewitness Diary of an American Resident, Shanghai (December 1948, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Notice the timing: December 1948, right inside Nationalist-held Shanghai before the city fell. Recording sacks of worthless Gold Yuan notes and police beating students captures why urban merchants lost faith in Chiang Kai-shek. Because a published American resident watched mainly city streets, though, it misses the rural land reform drawing millions of peasants toward the Communists."
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "Why does a December 1948 eyewitness diary powerfully explain urban collapse—yet miss the decisive countryside struggle?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "mc_kt2_wb_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "mc_kt2_wb_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l07_b2_soil_blast_furnaces_1958.jpg"
+      ],
+      "title": "Rural Backyard Clay Blast Furnaces (1958)",
+      "eyebrow": "PAPER 3 Q3(a) SOURCE TOUR • GREAT LEAP PHOTOGRAPH (1958)",
+      "image": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
+      "credit": "Rural Backyard Blast Furnaces, People’s Republic of China (1958, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Twin Chimneys & Timber Gangplank",
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 30,
+          "text": "Peasants balance baskets high on a rough plank bridge between twin brick-and-mud chimneys, tipping scrap iron directly down the glowing tops without industrial training."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rows Stretching to the Hills",
+          "scale": 1.85,
+          "originX": 58,
+          "originY": 72,
+          "text": "Look past the men crouching over dark rubble in the foreground: dozens more makeshift kilns march all the way back across the valley floor toward distant hills."
+        },
+        {
+          "id": "b3",
+          "label": "3. Weighing Its Limits",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 50,
+          "text": "That sheer visual scale proves how drastically Beijing diverted farm labour from autumn crops. Still, a still photograph cannot show the brittle, unusable pig iron cooling inside—or the looming famine caused by neglected harvests and false quotas. What extra facts must you bring in?"
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "What does this 1958 furnace photograph prove about wasted rural labour—and what fatal economic results does the picture fail to show?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "mc_kt2_wb_src_c_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "mc_kt2_wb_source_c"
+      ],
+      "title": "Examiner's Provenance Note: Peng Dehuai’s Lushan Letter (July 1959)",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN EXTRACT",
+      "credit": "Marshal Peng Dehuai, Private Letter to Mao Zedong, Lushan (July 1959, Historical Archive)",
+      "styleSuffix": "speaking in a quiet, measured, dignified British documentary voice, respectful and reflective with unhurried pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Respect the extraordinary risk inside this private letter. As Defence Minister writing confidentially to Chairman Mao at Lushan in July 1959, Marshal Peng Dehuai had little to gain from exaggeration—yet he still described exaggerated yields and hungry villagers eating wild grass. Careful, measured wording proves how hard it was to warn Mao directly, though Peng omits the worst scale of famine still unfolding through 1960."
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "Why does Peng Dehuai’s private July 1959 warning carry exceptional weight—and why did he still phrase criticism so cautiously?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "mc_kt3_wb_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "mc_kt3_wb_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l09_banner_mao_yangtze_swim_1966.jpg"
+      ],
+      "title": "Mao Zedong Swimming in the Yangtze River (July 1966)",
+      "eyebrow": "PAPER 3 Q3(a) SOURCE TOUR • XINHUA PRESS PHOTOGRAPH (JULY 1966)",
+      "image": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
+      "credit": "Xinhua News Agency, Wuhan Yangtze River Crossing (July 1966, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Unruffled Face in the Foreground",
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 56,
+          "text": "Centre on Mao’s calm head riding effortlessly through wide grey river water at age seventy-two—a deliberate political broadcast of vitality, nerve, and supreme health."
+        },
+        {
+          "id": "b2",
+          "label": "2. Surrounding Guard of Swimmers",
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 32,
+          "text": "Look behind him at four heads bobbing evenly across the current. Carefully positioned escorts kept the frame tranquil while reinforcing his bond with disciplined youth."
+        },
+        {
+          "id": "b3",
+          "label": "3. Weighing Its Limits",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 48,
+          "text": "Released nationwide by Xinhua in July 1966, this staged press shot exposes Mao’s message to wary rivals in Beijing. Yet smiling river calmness reveals nothing of the bitter power struggle with Liu Shaoqi or the ideological purges about to erupt. Why would state media stage this exact stunt?"
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "What political warning did Xinhua’s July 1966 Yangtze swim photograph send—and what hidden divisions inside Beijing does it obscure?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "mc_kt3_wb_src_c_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "mc_kt3_wb_source_c"
+      ],
+      "title": "Examiner's Provenance Note: Sixteen Points Directive (August 1966)",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN EXTRACT",
+      "credit": "CCP Central Committee Sixteen Points Directive (8 August 1966, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Test what an official party decree reveals versus what it hides. Steered through the Central Committee in August 1966, the Sixteen Points Directive states Mao’s open ideological target: rooting out capitalist roaders and old culture across schools and art. High political language, however, masks personal revenge against rivals and cannot predict the chaotic Red Guard violence that followed on Chinese streets."
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "How useful is the August 1966 party directive for Mao’s stated ideology—and what personal or violent realities sit behind its formal language?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "mc_kt4_wb_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "mc_kt4_wb_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l14_b3_wuhan_women_textile_1966.jpg"
+      ],
+      "title": "Women Textile Workers at Wuhan No. 2 Cotton Mill (1966)",
+      "eyebrow": "PAPER 3 Q3(a) SOURCE TOUR • CHINA PICTORIAL (1966)",
+      "image": "/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg",
+      "credit": "China Pictorial, Wuhan No. 2 Cotton Mill (1966, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Uniformed Mill Operatives",
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 68,
+          "text": "Two women in crisp white caps and aprons lean steadily over industrial spinning frames—echoing the party’s proud boast that women now stood beside men in paid modern work."
+        },
+        {
+          "id": "b2",
+          "label": "2. Endless Rows of White Bobbins",
+          "scale": 1.9,
+          "originX": 58,
+          "originY": 28,
+          "text": "Lift your eyes across the gleaming concrete hall: thousands of symmetrical cotton bobbins run back under overhead lights, arranged carefully to celebrate state efficiency."
+        },
+        {
+          "id": "b3",
+          "label": "3. Weighing Its Limits",
+          "scale": 1.28,
+          "originX": 50,
+          "originY": 50,
+          "text": "Published in China Pictorial in 1966, this curated urban showcase reflects genuine expansion in female factory employment. Yet spotless aisles say nothing about rural fieldwork, unequal wages, or women’s heavy unpaid chores at home. Whose daily reality is missing?"
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "What genuine opportunities does this 1966 Wuhan mill photograph highlight—and why can a state magazine shot never represent all Chinese women?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "mc_kt4_wb_src_c_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "mc_kt4_wb_source_c"
+      ],
+      "title": "Examiner's Provenance Note: Rural Henan Woman’s Oral Memory",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN EXTRACT",
+      "credit": "Recorded Rural Oral Testimony, Henan Province (post-1958, Adapted Historical Archive)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Value the balance inside this ordinary rural voice. Looking back from Henan province, the speaker praises the 1950 Marriage Law for ending foot-binding and granting divorce, yet honestly exposes the double burden of dawn manure-hauling plus late-night domestic chores. Later oral memory offers vital grassroots truth missing from magazines—still, one village woman’s recollections cannot capture urban educated women or party leaders."
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "Why does a later rural oral memory add crucial balance to official slogans—and what limits come with one local recollection?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
     }
   ]
 }

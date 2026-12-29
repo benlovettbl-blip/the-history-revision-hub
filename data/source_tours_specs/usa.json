@@ -2002,6 +2002,238 @@
           "text": "Now inspect the circular Federal Register stamp on the right dated 'Nov 8 1973', proving Congress overrode Nixon’s veto and barred future presidents from re-entering Vietnam."
         }
       ]
+    },
+    {
+      "id": "usa_kt1_wb_src_b_note",
+      "mode": "written_utility_note",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "usa_kt1_wb_source_b"
+      ],
+      "title": "Examiner's Provenance Note: WPC Bus Boycott Flyer (2 December 1955)",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN EXTRACT",
+      "credit": "Jo Ann Robinson & Women’s Political Council, Montgomery (2 December 1955, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Examine the sheer practical power of this overnight leaflet. Written by Jo Ann Robinson and distributed in thirty-five thousand copies across Montgomery on the second of December 1955, it proves grassroots women—not just famous male speakers—launched the boycott using hard economic leverage: three-quarters of bus fares. Because it is a rallying call, though, it cannot explain how the boycott survived an entire year."
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "Why does Jo Ann Robinson’s December 1955 leaflet prove grassroots organisation mattered—yet leave the year-long endurance of the boycott unexplained?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "usa_kt1_wb_src_c_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "usa_kt1_wb_source_c"
+      ],
+      "title": "Examiner's Provenance Note: Martin Luther King Jr., Holt Street (5 Dec 1955)",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN EXTRACT",
+      "credit": "Dr Martin Luther King Jr., Holt Street Baptist Church, Montgomery (5 December 1955, Historical Record)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Hear the double audience inside this Holt Street church speech on the fifth of December 1955. Addressing over five thousand Black citizens, Dr Martin Luther King Jr. blended American citizenship rights with Christian love and non-violence to unite hesitant riders and reassure watching white officials. Inspiring words reveal strategy and moral unity—yet speeches alone do not cover carpools or the Browder versus Gayle court ruling."
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "How does King’s December 1955 church speech illuminate non-violent strategy—and what legal or logistical factors does it leave out?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "usa_kt2_wb_src_b_note",
+      "mode": "written_utility_note",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "usa_kt2_wb_source_b"
+      ],
+      "title": "Examiner's Provenance Note: Kerner Commission Report (March 1968)",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN EXTRACT",
+      "credit": "National Advisory Commission on Civil Disorders (March 1968, US Government Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Weigh the weight of a presidential inquiry turning against the status quo. Appointed by President Johnson and reporting in March 1968, the Kerner Commission surprised Washington by blaming white institutions, housing bias, and routine police harassment for Watts, Newark, and Detroit. Official backing lends immense authority on long-term causes, though a cautious government summary softens the raw anger of individual riot participants."
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "Why does a 1968 presidential commission blaming white institutions carry unusual credibility—and what grassroots voices remain muted in formal findings?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "usa_kt2_wb_src_c_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "usa_kt2_wb_source_c"
+      ],
+      "title": "Examiner's Provenance Note: Stokely Carmichael, Chicago (July 1966)",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN EXTRACT",
+      "credit": "Stokely Carmichael, SNCC Rally, Chicago (July 1966, Historical Record)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Listen closely to who stood before Stokely Carmichael in July 1966: frustrated urban Black youths in Chicago, with television cameras rolling nationwide. Calling white police an occupying army captures the furious impatience with rats, joblessness, and slow southern-style laws. Remember his militant rally purpose, though—heated rhetoric exaggerates the rejection of non-violence among many older Black voters who still backed King."
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "What real northern grievances does Carmichael’s July 1966 rally speech reveal—and why might broadcast rhetoric overstate unity behind Black Power?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "usa_kt3_wb_src_b_note",
+      "mode": "written_utility_note",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "usa_kt3_wb_source_b"
+      ],
+      "title": "Examiner's Provenance Note: Lt. Philip Caputo Memoir (1977)",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN EXTRACT",
+      "credit": "Philip Caputo, A Rumor of War (1977, Historical Extract)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Check both credibility and timing on Philip Caputo’s combat memoir. Commanding US Marines on jungle patrols in 1965 and 1966, he honestly exposes how Zippo raids and invisible enemies ruined search-and-destroy missions. Yet published in 1977 after American defeat, bitter hindsight colours his disillusionment—and an infantry lieutenant naturally saw ground blunders far more clearly than bombing raids or the Ho Chi Minh Trail."
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "Why is a former Marine lieutenant’s memoir vivid on patrol failures—yet shaped by 1977 hindsight and a narrow platoon-level view?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "usa_kt3_wb_src_c_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "usa_kt3_wb_source_c"
+      ],
+      "title": "Examiner's Provenance Note: Vo Thi Mo Oral History (1982)",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN EXTRACT",
+      "credit": "Vo Thi Mo, Cu Chi Guerrilla Oral History Interview (1982, Historical Extract)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Compare vantage point carefully here. Vo Thi Mo fought inside the Cu Chi tunnels, giving invaluable eyewitness detail on two hundred kilometres of underground shelter, punji traps, and morale against drafted troops. Recorded in 1982 after victory, however, proud revolutionary memory glosses over severe Vietcong casualties and coercive village tactics—test her confidence against US casualty and bombing records."
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "What crucial guerrilla perspective does Vo Thi Mo’s 1982 interview supply—and how might post-victory pride soften harsher realities?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "usa_kt4_wb_src_b_note",
+      "mode": "written_utility_note",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "usa_kt4_wb_source_b"
+      ],
+      "title": "Examiner's Provenance Note: Walter Cronkite CBS Broadcast (27 Feb 1968)",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN EXTRACT",
+      "credit": "Walter Cronkite, CBS News Special Report (27 February 1968, Historical Record)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Weigh the national influence behind these calm words. Broadcasting on the twenty-seventh of February 1968 straight after visiting Vietnam, Walter Cronkite was trusted by millions of ordinary households—making his verdict of stalemate a devastating blow to President Johnson’s credibility. Still, this single commentary reflects media reaction immediately after Tet rather than earlier campus protests or rising casualty figures driving dissent."
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "Why did Walter Cronkite’s calm February 1968 broadcast shake public support so sharply—and what other causes of anti-war protest sit outside television?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "usa_kt4_wb_src_c_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "usa_kt4_wb_source_c"
+      ],
+      "title": "Examiner's Provenance Note: SDS Anti-Draft Flyer (October 1969)",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN EXTRACT",
+      "credit": "Students for a Democratic Society (SDS) Moratorium Flyer (October 1969, Historical Record)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Spot both the grievance and the activist bias inside this October 1969 campus pamphlet. Calling for draft-card burning ahead of the Moratorium reveals real anger over unfair college deferments, thirty-five thousand American deaths, and distrust of Washington. Yet Students for a Democratic Society spoke for radical youth—never forget the Silent Majority who still backed Nixon’s plan for honourable withdrawal."
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "What genuine draft-era grievances does this October 1969 flyer capture—and why would radicals distort how typical its anger was across America?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
     }
   ]
 }

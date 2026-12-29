@@ -8,7 +8,8 @@
  *   - 20p Saddle-Stitch Assessment Answer Booklet
  *   - Companion Teacher Mark Scheme & Grade 9 WAGOLLs
  *
- * Option A ($0.00 TTS): All 8 Insert QRs link directly to Exam Trainer models.
+ * Gold-Standard Paper 3 Q3(a) Audio Parity (8/8 bespoke Studio clips):
+ *   - 8 written_utility_note Examiner's Provenance Notes across KT1–KT4 (Sources B & C)
  */
 
 const { compilePaper3SectionBPack } = require('./components/render_paper3_section_b_pack.cjs');
@@ -43,12 +44,12 @@ const CONFIG = {
       sourceBLayout: 'text_only',
       sourceCLayout: 'text_only',
       qrB: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=usa&lesson=lesson_1_3&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=usa&lesson=lesson_1_3&tour=usa_kt1_wb_src_b_note`,
+        label: 'SOURCE B<br>AUDIO TOUR',
       },
       qrC: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=usa&lesson=lesson_1_3&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=usa&lesson=lesson_1_3&tour=usa_kt1_wb_src_c_note`,
+        label: 'SOURCE C<br>AUDIO TOUR',
       },
       reminderB: 'Jo Ann Robinson &amp; Women&rsquo;s Political Council boycott flyer (2 Dec 1955) — calls all Black riders off buses (75% of fares).',
       reminderC: 'Dr Martin Luther King Jr. Holt Street speech (5 Dec 1955) — frames protest around Christian love, non-violence &amp; citizenship.',
@@ -65,12 +66,12 @@ const CONFIG = {
       sourceBLayout: 'text_only',
       sourceCLayout: 'text_only',
       qrB: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=usa&lesson=lesson_2_4&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=usa&lesson=lesson_2_4&tour=usa_kt2_wb_src_b_note`,
+        label: 'SOURCE B<br>AUDIO TOUR',
       },
       qrC: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=usa&lesson=lesson_2_4&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=usa&lesson=lesson_2_4&tour=usa_kt2_wb_src_c_note`,
+        label: 'SOURCE C<br>AUDIO TOUR',
       },
       reminderB: 'Kerner Commission Report (Mar 1968) — warns of &ldquo;two societies, separate and unequal&rdquo;; blames ghetto poverty &amp; police bias.',
       reminderC: 'Stokely Carmichael Chicago speech (Jul 1966) — rejects non-violence, champions Black Power &amp; community self-defence.',
@@ -87,12 +88,12 @@ const CONFIG = {
       sourceBLayout: 'text_only',
       sourceCLayout: 'text_only',
       qrB: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=usa&lesson=lesson_3_3&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=usa&lesson=lesson_3_3&tour=usa_kt3_wb_src_b_note`,
+        label: 'SOURCE B<br>AUDIO TOUR',
       },
       qrC: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=usa&lesson=lesson_3_3&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=usa&lesson=lesson_3_3&tour=usa_kt3_wb_src_c_note`,
+        label: 'SOURCE C<br>AUDIO TOUR',
       },
       reminderB: 'US Marine Lt. Philip Caputo memoir (1977) — details search-and-destroy limits, hidden traps &amp; burning huts alienating peasants.',
       reminderC: 'Vietcong fighter Vo Thi Mo oral history (1982) — describes 200km Cu Chi tunnels, punji traps &amp; high morale against draftees.',
@@ -109,12 +110,12 @@ const CONFIG = {
       sourceBLayout: 'text_only',
       sourceCLayout: 'text_only',
       qrB: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=usa&lesson=lesson_4_1&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=usa&lesson=lesson_4_1&tour=usa_kt4_wb_src_b_note`,
+        label: 'SOURCE B<br>AUDIO TOUR',
       },
       qrC: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=usa&lesson=lesson_4_1&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=usa&lesson=lesson_4_1&tour=usa_kt4_wb_src_c_note`,
+        label: 'SOURCE C<br>AUDIO TOUR',
       },
       reminderB: 'CBS anchor Walter Cronkite broadcast (27 Feb 1968) — declares Vietnam &ldquo;mired in stalemate&rdquo; after the Tet Offensive.',
       reminderC: 'SDS anti-draft campus flyer (Oct 1969) — attacks student deferments, rising deaths &amp; calls for nationwide Moratorium.',

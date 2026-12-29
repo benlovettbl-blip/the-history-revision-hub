@@ -8,8 +8,8 @@
  *   - 20p Saddle-Stitch Assessment Answer Booklet
  *   - Companion Teacher Mark Scheme & Grade 9 WAGOLLs
  *
- * Option A ($0.00 TTS): Existing R2 Studio tours on KT1 Source B (mc_l01_src_a)
- * and KT3 Source B (mc_l09_banner); Exam Trainer links on the other 6 panels.
+ * Gold-Standard Paper 3 Q3(a) Audio Parity (8/8 bespoke Studio clips):
+ *   - 4 visual 3-beat source_tour clips (Source B) + 4 written_utility_note clips (Source C)
  */
 
 const { compilePaper3SectionBPack } = require('./components/render_paper3_section_b_pack.cjs');
@@ -49,12 +49,12 @@ const CONFIG = {
       sourceBLayout: 'photo_only',
       sourceCLayout: 'text_only',
       qrB: {
-        url: `${HUB_BASE}/?unit=maos_china&lesson=lesson_1&tour=mc_l01_src_a`,
+        url: `${HUB_BASE}/?unit=maos_china&lesson=lesson_4&tour=mc_kt1_wb_src_b`,
         label: 'SOURCE B<br>AUDIO TOUR',
       },
       qrC: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=maos_china&lesson=lesson_4&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=maos_china&lesson=lesson_4&tour=mc_kt1_wb_src_c_note`,
+        label: 'SOURCE C<br>AUDIO TOUR',
       },
       reminderB: 'Photograph of PLA soldiers marching peacefully along Nanjing Road, Shanghai (May 1949) — shows strict Eight Points military discipline.',
       reminderC: 'American eyewitness diary, Shanghai (Dec 1948) — describes hyperinflation, Gold Yuan collapse & secret police beating student protesters.',
@@ -71,12 +71,12 @@ const CONFIG = {
       sourceBLayout: 'photo_only',
       sourceCLayout: 'text_only',
       qrB: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=maos_china&lesson=lesson_8&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=maos_china&lesson=lesson_8&tour=mc_kt2_wb_src_b`,
+        label: 'SOURCE B<br>AUDIO TOUR',
       },
       qrC: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=maos_china&lesson=lesson_8&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=maos_china&lesson=lesson_8&tour=mc_kt2_wb_src_c_note`,
+        label: 'SOURCE C<br>AUDIO TOUR',
       },
       reminderB: 'Photograph of rural backyard clay blast furnaces (1958) — villagers smelt scrap pots while autumn harvests go neglected.',
       reminderC: 'Peng Dehuai confidential Lushan letter (Jul 1959) — warns Mao that cadres exaggerate harvests while peasants eat wild grass.',
@@ -93,12 +93,12 @@ const CONFIG = {
       sourceBLayout: 'photo_only',
       sourceCLayout: 'text_only',
       qrB: {
-        url: `${HUB_BASE}/?unit=maos_china&lesson=lesson_9&tour=mc_l09_banner`,
+        url: `${HUB_BASE}/?unit=maos_china&lesson=lesson_12&tour=mc_kt3_wb_src_b`,
         label: 'SOURCE B<br>AUDIO TOUR',
       },
       qrC: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=maos_china&lesson=lesson_12&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=maos_china&lesson=lesson_12&tour=mc_kt3_wb_src_c_note`,
+        label: 'SOURCE C<br>AUDIO TOUR',
       },
       reminderB: 'Xinhua photograph of Mao swimming in the Yangtze River surrounded by young swimmers (Jul 1966) — signals vigorous political comeback.',
       reminderC: 'CCP Central Committee Sixteen Points Directive (Aug 1966) — calls to overthrow capitalist roaders and transform education & culture.',
@@ -115,12 +115,12 @@ const CONFIG = {
       sourceBLayout: 'photo_only',
       sourceCLayout: 'text_only',
       qrB: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=maos_china&lesson=lesson_16&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=maos_china&lesson=lesson_16&tour=mc_kt4_wb_src_b`,
+        label: 'SOURCE B<br>AUDIO TOUR',
       },
       qrC: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=maos_china&lesson=lesson_16&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=maos_china&lesson=lesson_16&tour=mc_kt4_wb_src_c_note`,
+        label: 'SOURCE C<br>AUDIO TOUR',
       },
       reminderB: 'China Pictorial photograph of women running spinning machines at Wuhan No. 2 Cotton Mill (1966) — celebrates paid industrial work.',
       reminderC: 'Henan rural woman oral memory (post-1958) — praises Marriage Law divorce rights while describing the double burden & male-led politics.',

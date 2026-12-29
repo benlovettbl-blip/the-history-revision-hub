@@ -8,9 +8,8 @@
  *   - 20p Saddle-Stitch Assessment Answer Booklet
  *   - Companion Teacher Mark Scheme & Grade 9 WAGOLLs
  *
- * Option A ($0.00 TTS):
- *   - 3 existing R2 Audio Tours (KT2 B: rsu_l06_src_a, KT3 B: rsu_l10_src_b, KT4 B: rsu_l14_banner)
- *   - 5 Exam Trainer links (?view=exam-trainer&unit=russia_soviet_union&lesson=lesson_X_4&eq=3)
+ * Gold-Standard Paper 3 Q3(a) Audio Parity (8/8 bespoke Studio clips):
+ *   - 4 visual 3-beat source_tour clips (Source B) + 4 written_utility_note clips (Source C)
  */
 
 const { compilePaper3SectionBPack } = require('./components/render_paper3_section_b_pack.cjs');
@@ -50,12 +49,12 @@ const CONFIG = {
       sourceBLayout: 'photo_only',
       sourceCLayout: 'text_only',
       qrB: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=russia_soviet_union&lesson=lesson_1_4&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=russia_soviet_union&lesson=lesson_1_4&tour=rsu_kt1_wb_src_b`,
+        label: 'SOURCE B<br>AUDIO TOUR',
       },
       qrC: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=russia_soviet_union&lesson=lesson_1_4&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=russia_soviet_union&lesson=lesson_1_4&tour=rsu_kt1_wb_src_c_note`,
+        label: 'SOURCE C<br>AUDIO TOUR',
       },
       reminderB: 'Vulkan Factory Red Guards photograph, Petrograd (October 1917) — armed workers behind Maxim guns & banner.',
       reminderC: 'Lenin article in Rabochy Put (October 1917) — urgent call to overthrow Kerensky for peace, bread, and land.',
@@ -72,12 +71,12 @@ const CONFIG = {
       sourceBLayout: 'photo_only',
       sourceCLayout: 'text_only',
       qrB: {
-        url: `${HUB_BASE}/?unit=russia_soviet_union&lesson=lesson_2_2&tour=rsu_l06_src_a`,
+        url: `${HUB_BASE}/?unit=russia_soviet_union&lesson=lesson_2_4&tour=rsu_kt2_wb_src_b`,
         label: 'SOURCE B<br>AUDIO TOUR',
       },
       qrC: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=russia_soviet_union&lesson=lesson_2_4&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=russia_soviet_union&lesson=lesson_2_4&tour=rsu_kt2_wb_src_c_note`,
+        label: 'SOURCE C<br>AUDIO TOUR',
       },
       reminderB: 'Dmitry Moor Red Army poster “Have You Volunteered?” (June 1920) — soldier pointing beside smoking factories.',
       reminderC: 'General Anton Denikin memoir (1922) — admits White disunity, Allied drift, and angering peasants over land.',
@@ -94,12 +93,12 @@ const CONFIG = {
       sourceBLayout: 'image_and_translation',
       sourceCLayout: 'text_only',
       qrB: {
-        url: `${HUB_BASE}/?unit=russia_soviet_union&lesson=lesson_3_2&tour=rsu_l10_src_b`,
+        url: `${HUB_BASE}/?unit=russia_soviet_union&lesson=lesson_3_4&tour=rsu_kt3_wb_src_b`,
         label: 'SOURCE B<br>AUDIO TOUR',
       },
       qrC: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=russia_soviet_union&lesson=lesson_3_4&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=russia_soviet_union&lesson=lesson_3_4&tour=rsu_kt3_wb_src_c_note`,
+        label: 'SOURCE C<br>AUDIO TOUR',
       },
       reminderB: 'Secret Kharkiv NKVD Troika warrant (8 Nov 1937) — summary shooting sentence & property confiscation.',
       reminderC: 'British diplomat Fitzroy Maclean memoir (1951) — eyewitness account of 1938 Bukharin Moscow Show Trial.',
@@ -116,12 +115,12 @@ const CONFIG = {
       sourceBLayout: 'photo_only',
       sourceCLayout: 'text_only',
       qrB: {
-        url: `${HUB_BASE}/?unit=russia_soviet_union&lesson=lesson_4_2&tour=rsu_l14_banner`,
+        url: `${HUB_BASE}/?unit=russia_soviet_union&lesson=lesson_4_4&tour=rsu_kt4_wb_src_b`,
         label: 'SOURCE B<br>AUDIO TOUR',
       },
       qrC: {
-        url: `${HUB_BASE}/?view=exam-trainer&unit=russia_soviet_union&lesson=lesson_4_4&eq=3`,
-        label: 'EXAM<br>MODELS',
+        url: `${HUB_BASE}/?unit=russia_soviet_union&lesson=lesson_4_4&tour=rsu_kt4_wb_src_c_note`,
+        label: 'SOURCE C<br>AUDIO TOUR',
       },
       reminderB: 'Dnieproges Hydroelectric Dam construction photo (1932) — cranes, concrete buttresses & temporary railways.',
       reminderC: 'Confidential British Embassy dispatch, Moscow (21 June 1932) — chaos, falsified targets & worker exhaustion.',

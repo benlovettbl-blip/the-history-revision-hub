@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-29T11:59:25.810Z",
+  "updatedAt": "2026-12-29T17:55:21.030Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -3336,11 +3336,11 @@
       "uploadedAt": "2026-12-12T13:56:22.307Z"
     },
     "pdfs/edexcel_medicine_pupil_workbook_18th_19th.pdf": {
-      "sha256": "4761802f6e747adc3ab79f70a279c07c70eaa84d788b5b1778142e5159c92519",
-      "md5": "516a4dbf21ef456d032b7804302f4a48",
-      "bytes": 2024761,
-      "mtimeMs": 1797701563336,
-      "uploadedAt": "2026-12-19T17:38:36.067Z"
+      "sha256": "3d8a38637640bb46406a2ac04db337f0c5e1a815a4a354f6f22e8caf4d1a4ea2",
+      "md5": "35bebc266ecdb53b756ec8475c381710",
+      "bytes": 2024734,
+      "mtimeMs": 1798563611999,
+      "uploadedAt": "2026-12-29T17:01:39.538Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_13_workbook.pdf": {
       "sha256": "f9457060f3c4784f220b794560d11e7b5cd1c14f949f6c0d3ff5c21aaedbf694",
@@ -3371,25 +3371,25 @@
       "uploadedAt": "2026-12-17T00:33:53.664Z"
     },
     "pdfs/edexcel_medicine_pupil_workbook_modern.pdf": {
-      "sha256": "51ad136b3ad07ef1486e63e91d55a41f8bdaa22c68d842e025e55d95ea4cac04",
-      "md5": "2d644be522628487708eda522d1794e1",
-      "bytes": 1921186,
-      "mtimeMs": 1797701568262,
-      "uploadedAt": "2026-12-19T17:38:35.960Z"
+      "sha256": "bd880bdffc78f9503543105597141c4df7862b8f8068a67a9601a2bd70fc800c",
+      "md5": "3b588bbcb7d2537d64ca0d663ded595b",
+      "bytes": 1897843,
+      "mtimeMs": 1798563620664,
+      "uploadedAt": "2026-12-29T17:01:39.332Z"
     },
     "pdfs/edexcel_medicine_pupil_workbook_medieval.pdf": {
-      "sha256": "22a92781a072c4e46e78d54e1e71c97c10091e92f830221f9204b496097a0b18",
-      "md5": "18302600dc8c53bd9d5a6d48d6422d3c",
+      "sha256": "0ad62940058ffba4d6389bad819a77e414c889318687e185504de3cae5e44680",
+      "md5": "3b120eb12f888a1499b339aceb8dcdfc",
       "bytes": 1992612,
-      "mtimeMs": 1797701552782,
-      "uploadedAt": "2026-12-19T17:38:36.217Z"
+      "mtimeMs": 1798563596120,
+      "uploadedAt": "2026-12-29T17:01:39.268Z"
     },
     "pdfs/edexcel_medicine_pupil_workbook_renaissance.pdf": {
-      "sha256": "9f9d19c80f2213562fd97a5bc5b0a9dec974962a34aefae8f5c61f4a8f0ddee2",
-      "md5": "ec63e9475db7d65908b139b8207e4545",
+      "sha256": "f0b3d8cf08e9192182f67df0a9ed459a11b1f3e004e60baa1d09c00f8c1508f9",
+      "md5": "401aafa7a6120b262d32703893bb19fe",
       "bytes": 2082812,
-      "mtimeMs": 1797701558076,
-      "uploadedAt": "2026-12-19T17:38:36.119Z"
+      "mtimeMs": 1798563603952,
+      "uploadedAt": "2026-12-29T17:01:39.378Z"
     },
     "pdfs/edexcel_medicine_pupil_workbook_western_front_markscheme.pdf": {
       "sha256": "8701c400b9a0903eec6acd4f7469e7cf19d4110d694f113dccb30764b266714c",
@@ -3413,11 +3413,11 @@
       "uploadedAt": "2026-12-15T13:15:23.803Z"
     },
     "pdfs/edexcel_medicine_pupil_workbook_western_front.pdf": {
-      "sha256": "974bbfb64a238d8262c075ad5cb309730961c34685122c0872782039a6eed07b",
-      "md5": "cd741c46f1eb4c64dc494017236f821a",
-      "bytes": 7635482,
-      "mtimeMs": 1797701574725,
-      "uploadedAt": "2026-12-19T17:38:36.165Z"
+      "sha256": "4c1b6041241ed132f1cdddcafc8262c808c7e74166e1fff6b025aa7832e98de4",
+      "md5": "7db6e1883d11e92fd32d5345126ca1c3",
+      "bytes": 7635450,
+      "mtimeMs": 1798563630383,
+      "uploadedAt": "2026-12-29T17:01:40.310Z"
     },
     "pdfs/edexcel_medicine_scheme_of_work.pdf": {
       "sha256": "092418263d594d059f93ab23780f85aef379b326dcdca19ff4089ac874143416",
@@ -3441,74 +3441,74 @@
       "uploadedAt": "2026-12-15T13:15:23.977Z"
     },
     "pdfs/edexcel_medicine_textbook_18th_19th_PUBLISHER.pdf": {
-      "sha256": "2cac6037a331df30a0727d2f4dcb6466c47c0572cff1b1ae1638920f8999bf86",
-      "md5": "5dc18ac71cd6edbaf300123b55c8ca2d",
-      "bytes": 2994312,
-      "mtimeMs": 1797701603514,
-      "uploadedAt": "2026-12-19T17:38:36.897Z"
+      "sha256": "f1ace5125d79a701586bca492bb9437cfece67a8f89a70e27ff52db945dc533d",
+      "md5": "99b1c712b84f6795bfd7c968c300b7b6",
+      "bytes": 2989010,
+      "mtimeMs": 1798563694742,
+      "uploadedAt": "2026-12-29T17:01:39.565Z"
     },
     "pdfs/edexcel_medicine_textbook_18th_19th.pdf": {
-      "sha256": "9757767fc8f4d968da275fe6fcfd6f90049dd7139e881a0384c5dd69cb0636b9",
-      "md5": "a33a29978de679f0a8d740d1029d05bf",
-      "bytes": 879991,
-      "mtimeMs": 1798324437923,
-      "uploadedAt": "2026-12-26T22:48:05.180Z"
+      "sha256": "f1ace5125d79a701586bca492bb9437cfece67a8f89a70e27ff52db945dc533d",
+      "md5": "99b1c712b84f6795bfd7c968c300b7b6",
+      "bytes": 2989010,
+      "mtimeMs": 1798563694742,
+      "uploadedAt": "2026-12-29T17:01:39.658Z"
     },
     "pdfs/edexcel_medicine_textbook_medieval_PUBLISHER.pdf": {
-      "sha256": "bebff7f9373d999e98bb25ef97233ad163dcd8c30a8c2d69279216bb25761775",
-      "md5": "d7b3f406189d8650caf1743e6982dc16",
-      "bytes": 2884967,
-      "mtimeMs": 1797701584828,
-      "uploadedAt": "2026-12-19T17:38:36.318Z"
+      "sha256": "616eb5e4cc784adace9585fb5b89b2507974efe50bc60d2d8c3b932ad8fd5aa7",
+      "md5": "ab1b1267d7ef9c10da097c3914632b2e",
+      "bytes": 2932290,
+      "mtimeMs": 1798563667080,
+      "uploadedAt": "2026-12-29T17:01:39.671Z"
     },
     "pdfs/edexcel_medicine_textbook_medieval.pdf": {
-      "sha256": "35b9235212ae092d468f7bbe18c4a8bc38cb9dcfdaec711e0c7dc69323776710",
-      "md5": "e8df2f1236e767155f9b3e352812e74e",
-      "bytes": 764105,
-      "mtimeMs": 1798324428782,
-      "uploadedAt": "2026-12-26T22:48:05.106Z"
+      "sha256": "616eb5e4cc784adace9585fb5b89b2507974efe50bc60d2d8c3b932ad8fd5aa7",
+      "md5": "ab1b1267d7ef9c10da097c3914632b2e",
+      "bytes": 2932290,
+      "mtimeMs": 1798563667080,
+      "uploadedAt": "2026-12-29T17:01:39.835Z"
     },
     "pdfs/edexcel_medicine_textbook_modern_PUBLISHER.pdf": {
-      "sha256": "02f2869fa0a2dc9c2c64343a88bce733058e32c0c579d103417e70bce204205b",
-      "md5": "28c01ad2ac0191648b5344172d5694fe",
-      "bytes": 2764706,
-      "mtimeMs": 1797701612424,
-      "uploadedAt": "2026-12-19T17:38:36.374Z"
+      "sha256": "ef82003e0e3dc59cafe99ce82d912ef5e7b6108c591df8b3e605d247d5a52c1d",
+      "md5": "3c8be2088212f49c9f59962b3330319b",
+      "bytes": 2854055,
+      "mtimeMs": 1798563708769,
+      "uploadedAt": "2026-12-29T17:14:21.912Z"
     },
     "pdfs/edexcel_medicine_textbook_modern.pdf": {
-      "sha256": "9671a35b46015d74a1224ae93e07b2ef786d5650e4f38f33eaaba0464080afe5",
-      "md5": "f6289405a32d57c4b2c6b87b1726e099",
-      "bytes": 699251,
-      "mtimeMs": 1798324441454,
-      "uploadedAt": "2026-12-26T22:48:05.136Z"
+      "sha256": "ef82003e0e3dc59cafe99ce82d912ef5e7b6108c591df8b3e605d247d5a52c1d",
+      "md5": "3c8be2088212f49c9f59962b3330319b",
+      "bytes": 2854055,
+      "mtimeMs": 1798563708769,
+      "uploadedAt": "2026-12-29T17:14:21.883Z"
     },
     "pdfs/edexcel_medicine_textbook_renaissance_PUBLISHER.pdf": {
-      "sha256": "5edae6b1ba2d25f5ca62444116f5d1d2a157f9edaef5a275e223bee47052f20e",
-      "md5": "25d0b720db4616f4b03534f1975467fc",
-      "bytes": 2935643,
-      "mtimeMs": 1797701594084,
-      "uploadedAt": "2026-12-19T17:38:36.444Z"
+      "sha256": "a8d7d86268b4921d87deb7375547ebbaca9585c7e09dff7c82531de79e025038",
+      "md5": "fe5d0b621bdb64cf3c09ef77de0bd101",
+      "bytes": 2920182,
+      "mtimeMs": 1798563681044,
+      "uploadedAt": "2026-12-29T17:01:40.131Z"
     },
     "pdfs/edexcel_medicine_textbook_western_front_PUBLISHER.pdf": {
-      "sha256": "274fee8a6ba1387d60e44ce79e06f8a286745d89b97a0dbad78a1ac91deffd43",
-      "md5": "59de87a39175b017bacf28d95f0c8a46",
-      "bytes": 2907657,
-      "mtimeMs": 1797701621788,
-      "uploadedAt": "2026-12-19T17:38:36.606Z"
+      "sha256": "881d18898d39efb24531c837ccfd59762bb5eaeaf11f8334443970deffbabfdc",
+      "md5": "4e8285c2753dca8fbe5e4b217e667b66",
+      "bytes": 2905922,
+      "mtimeMs": 1798563725959,
+      "uploadedAt": "2026-12-29T17:14:21.975Z"
     },
     "pdfs/edexcel_medicine_textbook_renaissance.pdf": {
-      "sha256": "dfa5a4d5b99a6cd4f29a3493c6d28f6f6dfb595447f7ccb1314d0f9d0904c3d9",
-      "md5": "ee0bdb58e83301a4055c6d9f0d56da25",
-      "bytes": 879276,
-      "mtimeMs": 1798324434023,
-      "uploadedAt": "2026-12-26T22:48:05.121Z"
+      "sha256": "a8d7d86268b4921d87deb7375547ebbaca9585c7e09dff7c82531de79e025038",
+      "md5": "fe5d0b621bdb64cf3c09ef77de0bd101",
+      "bytes": 2920182,
+      "mtimeMs": 1798563681044,
+      "uploadedAt": "2026-12-29T17:01:40.244Z"
     },
     "pdfs/edexcel_medicine_textbook_western_front.pdf": {
-      "sha256": "f26decba41944663d0e2ea669665937aaa2e530c074c4d827526e2bc5f92ba8f",
-      "md5": "0a0513c55f04a4e58d6eb4b640d0eee4",
-      "bytes": 1450677,
-      "mtimeMs": 1798324447262,
-      "uploadedAt": "2026-12-26T22:48:05.164Z"
+      "sha256": "881d18898d39efb24531c837ccfd59762bb5eaeaf11f8334443970deffbabfdc",
+      "md5": "4e8285c2753dca8fbe5e4b217e667b66",
+      "bytes": 2905922,
+      "mtimeMs": 1798563725959,
+      "uploadedAt": "2026-12-29T17:14:21.887Z"
     },
     "pdfs/edexcel_medicine_western_front_retrieval_answer_key.pdf": {
       "sha256": "5b7d4804baa3f96dfee30512f0f1e0dbb50083cd8bc93ad5b6b8aa61c5e81b98",
@@ -3525,102 +3525,102 @@
       "uploadedAt": "2026-12-15T13:15:24.181Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_03_workbook.pdf": {
-      "sha256": "d27298def6d6fb4668c156509bcb7ba5702ef8459f91c8e032af298409bd1cb2",
-      "md5": "bc2c4a45eba9500e82eb105c79f30e09",
-      "bytes": 523038,
-      "mtimeMs": 1797701624765,
-      "uploadedAt": "2026-12-19T17:38:36.580Z"
+      "sha256": "f2aba397ba45d88368ad1f99378bbe8d60091c2ecc0727e87fa7b9b2d4edc29e",
+      "md5": "315862da3d972d1cd4968ef0dab27a06",
+      "bytes": 523040,
+      "mtimeMs": 1798563729705,
+      "uploadedAt": "2026-12-29T17:14:21.713Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_01_workbook.pdf": {
-      "sha256": "a6ec7688d6e69fb3ee7534d69b2a12aff5a56a77239a12ea15157eafadec4eb9",
-      "md5": "13f34884cb9980fb40f8e09f87b9bf3e",
+      "sha256": "fbe7b441ff351a0fda0c6b71345355d44ca4d609349e1b28d74ae7cb2b7c90ba",
+      "md5": "b7c04b4d9f1c5a8396789e2d6cbdcc26",
       "bytes": 556175,
-      "mtimeMs": 1797701623833,
-      "uploadedAt": "2026-12-19T17:38:36.696Z"
+      "mtimeMs": 1798563729150,
+      "uploadedAt": "2026-12-29T17:14:21.644Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_02_workbook.pdf": {
-      "sha256": "62194a916fabed0361f9bef4843639ee324d7e20c76fc16b4d4b09bf423f375d",
-      "md5": "060f81110f1101f93c0ef631ce362f38",
+      "sha256": "0e3d9d1e8bf46e7b4dff60fe03e222c2b67a5026a51d1ee3e167f3fa5cd52956",
+      "md5": "3e9b241cd249551938bddd631c11dd2f",
       "bytes": 521997,
-      "mtimeMs": 1797701624350,
-      "uploadedAt": "2026-12-19T17:38:36.637Z"
+      "mtimeMs": 1798563729454,
+      "uploadedAt": "2026-12-29T17:14:21.684Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_04_workbook.pdf": {
-      "sha256": "a04c194082bc4201399a6678a8a750d692bf2e7da2e00bd598a0c9918f21b795",
-      "md5": "b7811bde67a1012635c42c3f283659cf",
+      "sha256": "cf83ca9767977abce17d1cc587964215d293c2a46678b8e046b0e932ace16eb5",
+      "md5": "7ee380c53270bffcf3045ebdb8a7230f",
       "bytes": 522645,
-      "mtimeMs": 1797701625196,
-      "uploadedAt": "2026-12-19T17:38:36.618Z"
+      "mtimeMs": 1798563729949,
+      "uploadedAt": "2026-12-29T17:14:21.708Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_05_workbook.pdf": {
-      "sha256": "33ebf67e851aea65ab6a3e6e1f04477d02b8f4fcf4fa6d44cf9f2e14555c5c22",
-      "md5": "da3535781961846c04120d4c6c87cff1",
-      "bytes": 522421,
-      "mtimeMs": 1797701625649,
-      "uploadedAt": "2026-12-19T17:38:36.708Z"
+      "sha256": "903040149773abf4651719ecf9ad2cf4bb3eaa3e4597d48d0cd849fc9224c08e",
+      "md5": "5a35e4e393f98d6539c8d5d7a3c06de5",
+      "bytes": 522423,
+      "mtimeMs": 1798563730178,
+      "uploadedAt": "2026-12-29T17:14:21.896Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_06_workbook.pdf": {
-      "sha256": "0596e4eaaaa7d9c8d0d173193320bb6a011858ce8ee59a731496fb11b1aea2a7",
-      "md5": "1f2b13c2fe67d47ad3389b9b6b6c8601",
-      "bytes": 535268,
-      "mtimeMs": 1797701626651,
-      "uploadedAt": "2026-12-19T17:38:36.729Z"
+      "sha256": "2ca64f9689310d4d09f2978cf7169f0b9d84af939a42cff036e57748025ecee5",
+      "md5": "e27e16e66bc6bc294df51add433b5152",
+      "bytes": 535267,
+      "mtimeMs": 1798563731128,
+      "uploadedAt": "2026-12-29T17:14:21.859Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_09_workbook.pdf": {
-      "sha256": "b48c5a3045308ef033a1383d35df84bbb51b4ee47ac0752ab66964edfb0ea575",
-      "md5": "7412a9d6fd581e4880065a78265986da",
-      "bytes": 535169,
-      "mtimeMs": 1797701628131,
-      "uploadedAt": "2026-12-19T17:38:36.909Z"
+      "sha256": "097d5dfdc606e229e43e0cdf6f4863a949b36c5cdd6db90df168af8e5a3ed0cb",
+      "md5": "a552ff6b12ef8d7e87e2c5e9f81af6c6",
+      "bytes": 535170,
+      "mtimeMs": 1798563732281,
+      "uploadedAt": "2026-12-29T17:14:22.047Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_07_workbook.pdf": {
-      "sha256": "82511b27a94b9834fbaaae4a399d11ac0504b8555a82c294e22f52fb79fec0e0",
-      "md5": "c00869e8fdc7f54c9f618b4959b4923c",
+      "sha256": "8f3022bf220dbe69dc42c3794c01e177c2dee89e9e1e0e3facaae1044f7c481d",
+      "md5": "b1b64614523c416ba9e3a6a69cff32fb",
       "bytes": 535322,
-      "mtimeMs": 1797701627215,
-      "uploadedAt": "2026-12-19T17:38:36.924Z"
+      "mtimeMs": 1798563731420,
+      "uploadedAt": "2026-12-29T17:14:21.879Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_10_workbook.pdf": {
-      "sha256": "6cd960ea7683fcba17866de4cd3ced1008105034639892046bb6bc4f39a2fd06",
-      "md5": "007d1809677c8c2fe1e712ac4bdb0b37",
+      "sha256": "faaeb5ac0b143c21c08517398e58654a4224201497efedc99562ddc1b4edcce1",
+      "md5": "9cc3e2dbfb8a5e3d3219896918119c64",
       "bytes": 535903,
-      "mtimeMs": 1797701628531,
-      "uploadedAt": "2026-12-19T17:38:36.845Z"
+      "mtimeMs": 1798563732692,
+      "uploadedAt": "2026-12-29T17:14:22.074Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_08_workbook.pdf": {
-      "sha256": "f1f910a93b3e43a6e8e62cf493a6b4d561c3549068fe6bdf65c278936586a982",
-      "md5": "aa44e41ac3d184f19d81c6ef16d69f94",
-      "bytes": 524947,
-      "mtimeMs": 1797701627680,
-      "uploadedAt": "2026-12-19T17:38:36.824Z"
+      "sha256": "97f823cf980ad56299c316de4fc50fe21ab2000558bc42d410d5666f3fc68946",
+      "md5": "c9dcb7fd118b5a0daea9894b8bf36ce9",
+      "bytes": 524948,
+      "mtimeMs": 1798563731824,
+      "uploadedAt": "2026-12-29T17:14:21.931Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_11_workbook.pdf": {
-      "sha256": "e437306cdfa189bf50577a6f1d3fd22f0c7c4d999b678da7d1aac2af6df74006",
-      "md5": "3e6c885f7fabad3cec01c8339f98035d",
-      "bytes": 514269,
-      "mtimeMs": 1797701629427,
-      "uploadedAt": "2026-12-19T17:38:36.882Z"
+      "sha256": "c3fbb075e9c1234e3ef2f73fddf984f5345a478896ff5b552c7ec13826a268c9",
+      "md5": "b72c3567eee8a592f371bf64acc51e04",
+      "bytes": 514273,
+      "mtimeMs": 1798563733454,
+      "uploadedAt": "2026-12-29T17:14:22.352Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_12_workbook.pdf": {
-      "sha256": "92a3f766d766cac5c6c0b2c9530f2bbbc75591803e988d1f43d6f1896a677242",
-      "md5": "4e78eb5ea1c5fc8fd3c2497da6ed7d26",
-      "bytes": 514200,
-      "mtimeMs": 1797701629810,
-      "uploadedAt": "2026-12-19T17:38:36.948Z"
+      "sha256": "53079443a6d6ba10f6f43130e30364d1a3d07ccc482bdf7b4c6df0206f157b05",
+      "md5": "7eb08bbe6671bec3634de1ff04be32b0",
+      "bytes": 514201,
+      "mtimeMs": 1798563733746,
+      "uploadedAt": "2026-12-29T17:14:22.162Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_13_workbook.pdf": {
-      "sha256": "3313b756274641117b3d37b2c8e02a5e95e7f297e4b251c4dd4d9e6cf8b11603",
-      "md5": "e3a1246755f3e03652c983dfa598e829",
+      "sha256": "f88fde9d64792d54fe7fa09db524024c629246d3bebfeaf61f9df20363a956b5",
+      "md5": "e278c849bb414f490f213de6893d86e6",
       "bytes": 514304,
-      "mtimeMs": 1797701630192,
-      "uploadedAt": "2026-12-19T17:38:36.919Z"
+      "mtimeMs": 1798563734003,
+      "uploadedAt": "2026-12-29T17:14:22.171Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_15_workbook.pdf": {
-      "sha256": "bd2388a216d05ff885df03c7d9b609ce7cb56e9a9d6e4f1f92700bea464894a7",
-      "md5": "3f8e4ec0a550a2a97775d799dafd4f11",
+      "sha256": "80ceab3f634b060858eb6c9645e0e575b27c4277da28826890664593aa361358",
+      "md5": "1cb9c22b92a2fd0f9009041103267842",
       "bytes": 512002,
-      "mtimeMs": 1797701630964,
-      "uploadedAt": "2026-12-19T17:38:37.089Z"
+      "mtimeMs": 1798563734614,
+      "uploadedAt": "2026-12-29T17:14:22.128Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_Guided_Quick_Story_Pack.pdf": {
       "sha256": "9bb35e0db940e3143cb292818bb8217d523362e02c05854b6e27314d17b5d592",
@@ -3630,88 +3630,88 @@
       "uploadedAt": "2026-12-09T23:54:52.329Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_16_workbook.pdf": {
-      "sha256": "0a3f1c87fc876c8d81a2ce400c0cfd0649c7bb959ddef9cf38cfd6d331d60439",
-      "md5": "6e40cc47b3e29ef04ec03309af4eef32",
-      "bytes": 539978,
-      "mtimeMs": 1797701631829,
-      "uploadedAt": "2026-12-19T17:38:37.117Z"
+      "sha256": "92696a59717ec2615a1d6acfe346bb5df5a3c2f011bf5f2e255a7fd08f76511f",
+      "md5": "4b0bf3facf7ffc1be18aa2eb0516c6de",
+      "bytes": 525569,
+      "mtimeMs": 1798563735350,
+      "uploadedAt": "2026-12-29T17:14:22.180Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_14_workbook.pdf": {
-      "sha256": "c5a9af107c4356940962937f54f4a82c69851fd37781ad92770ca342f62fb031",
-      "md5": "cc91a9aeea2cf1c69184b58488bb0aec",
-      "bytes": 513862,
-      "mtimeMs": 1797701630561,
-      "uploadedAt": "2026-12-19T17:38:37.205Z"
+      "sha256": "819abfabcd7cf3956732b08a690e2b96d93633a126f55a4edf0535cf70f46b64",
+      "md5": "895de07ad068e70eb5a3b4395cf6fc52",
+      "bytes": 513863,
+      "mtimeMs": 1798563734268,
+      "uploadedAt": "2026-12-29T17:14:22.105Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_17_workbook.pdf": {
-      "sha256": "0c2a0c123ed933c09a73523b243abad684cf356bcc09e41d75ee3cda4f6b4bb3",
-      "md5": "05d10bde7979169fa7325d4521c0e732",
-      "bytes": 540737,
-      "mtimeMs": 1797701632279,
-      "uploadedAt": "2026-12-19T17:38:37.185Z"
+      "sha256": "e92cdc4ac83b4ba8815d2fa8cb1a44b9a1fce0d91ee88ccd1b0e674cf0c21cb1",
+      "md5": "6121ed9999dbc631554a26ad53698278",
+      "bytes": 526325,
+      "mtimeMs": 1798563735675,
+      "uploadedAt": "2026-12-29T17:14:22.214Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_18_workbook.pdf": {
-      "sha256": "7784d307fbe965cd03ce2a8c6f0393ddc2c2193dc9f07ee172a75d5b3cbfec91",
-      "md5": "fea64393a1fc0464dc9714e26024bb28",
-      "bytes": 540417,
-      "mtimeMs": 1797701632748,
-      "uploadedAt": "2026-12-19T17:38:37.168Z"
+      "sha256": "c167b8f614854014620119bdc3b40417797fafb48b1ed91e1b2e1efc4fa2ea37",
+      "md5": "777e65cf06d2243e902ab72b2f45db52",
+      "bytes": 526032,
+      "mtimeMs": 1798563735928,
+      "uploadedAt": "2026-12-29T17:14:22.250Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_20_workbook.pdf": {
-      "sha256": "ed84c8c9c5eada754269e7ce892723d6ab432e566b529c34bd13df7c08ea89a8",
-      "md5": "7808fb30daaf2dcd16f66debf62836fc",
-      "bytes": 541332,
-      "mtimeMs": 1797701633663,
-      "uploadedAt": "2026-12-19T17:38:37.142Z"
+      "sha256": "a6884001644a214de9f0ddc8e2d18811a370d128a9d764f2793258ac8937ba88",
+      "md5": "ae82e4dd2f8aef96d1e8c0c7cfc4b8d3",
+      "bytes": 526943,
+      "mtimeMs": 1798563736481,
+      "uploadedAt": "2026-12-29T17:14:22.319Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_19_workbook.pdf": {
-      "sha256": "9b480e81aa09c1b7ea8b378b342cce5757f55595962942a65cad69be9d10ed7d",
-      "md5": "8d6f8d48d3140c36072ec7f9de0c9167",
-      "bytes": 539684,
-      "mtimeMs": 1797701633212,
-      "uploadedAt": "2026-12-19T17:38:37.223Z"
+      "sha256": "07523f474d93d89171cd830476ac526d92d136bdf7855a5d394290d9c0c48a51",
+      "md5": "8d8d1b1f6ec0f3f374ce59627797df48",
+      "bytes": 525287,
+      "mtimeMs": 1798563736205,
+      "uploadedAt": "2026-12-29T17:14:22.280Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_21_workbook.pdf": {
-      "sha256": "589a0882aaf0f1eb0719f3f23cb3243d66c26179f48c4278668e45f47b518af8",
-      "md5": "caf842693ff7b11548a8618db8965092",
-      "bytes": 2094448,
-      "mtimeMs": 1797701634712,
-      "uploadedAt": "2026-12-19T17:38:37.275Z"
+      "sha256": "0251cc8144c734b76f03dcbd982c0df5f0879d3a06d1b6bae6895a2dd56bbd9c",
+      "md5": "e3a4c0c77b4e227c404e1c280ec934fe",
+      "bytes": 2094519,
+      "mtimeMs": 1798563737442,
+      "uploadedAt": "2026-12-29T17:14:22.512Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_22_workbook.pdf": {
-      "sha256": "29a0b85b81933a2fcbe66efe4143a14465a2f0cb6bc749e5b83f01048b5205a6",
-      "md5": "5b2538b5c1c53da67cf13b239cc823ad",
-      "bytes": 1703740,
-      "mtimeMs": 1797701635212,
-      "uploadedAt": "2026-12-19T17:38:37.503Z"
+      "sha256": "6be9a7659d379eea17035f7e0959b32677756d4be59882294b837befd4e1075e",
+      "md5": "4003d3faaf9e8904ed2b4dd02e3deb18",
+      "bytes": 1703611,
+      "mtimeMs": 1798563737982,
+      "uploadedAt": "2026-12-29T17:14:22.455Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_23_workbook.pdf": {
-      "sha256": "9c3ce008baad83cd45f17d897e22893326c4829cb9f95f6cbb411f90972d288f",
-      "md5": "104e87761dff5d699729d6d38bd225ea",
-      "bytes": 1707493,
-      "mtimeMs": 1797701635694,
-      "uploadedAt": "2026-12-19T17:38:37.472Z"
+      "sha256": "265202793744db9f6920b9572744c86bff2345afc9618b47e6284291ce1513b2",
+      "md5": "afe0a1edfe9f27d290675118172afa95",
+      "bytes": 1707477,
+      "mtimeMs": 1798563738310,
+      "uploadedAt": "2026-12-29T17:14:22.507Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_24_workbook.pdf": {
-      "sha256": "e4b4639517bd403de3b99ddd4de539fa06283793af713e3458c9bd5542ef9d76",
-      "md5": "9087bc7083070662d13c39dc09346e0d",
-      "bytes": 1568101,
-      "mtimeMs": 1797701636229,
-      "uploadedAt": "2026-12-19T17:38:37.374Z"
+      "sha256": "90659a60e31e8e5da9bb35e8ed61e34fc094c543dca46f66c212206cd4cbe823",
+      "md5": "a92c838efc6fd27c328cc9a6386be7f7",
+      "bytes": 1568099,
+      "mtimeMs": 1798563738749,
+      "uploadedAt": "2026-12-29T17:14:22.475Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_26_workbook.pdf": {
-      "sha256": "1d0522aeec09ff81184973a24f0a84698dc0ffc794f93828f24c9bff8089f8ea",
-      "md5": "6abf669a6c208edaf4e7136737ff49e7",
-      "bytes": 1107817,
-      "mtimeMs": 1797701637394,
-      "uploadedAt": "2026-12-19T17:38:37.416Z"
+      "sha256": "d5c7ebb5e86e051bd2439ac632fc251a6613b138668b30e816db594228c5e0ed",
+      "md5": "902f8f75772bcd71a684cc5bddfa4b62",
+      "bytes": 1107858,
+      "mtimeMs": 1798563739704,
+      "uploadedAt": "2026-12-29T17:14:22.586Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_lesson_25_workbook.pdf": {
-      "sha256": "0354cb8427d0e530124d0904718b90b375d3922a96f2acda5a15bb55f0827fff",
-      "md5": "ed95e4daf01b63f46cbcf5d12fa599a3",
-      "bytes": 1268430,
-      "mtimeMs": 1797701636794,
-      "uploadedAt": "2026-12-19T17:38:37.606Z"
+      "sha256": "9d8075870f017d8c98371adc1850da51744a770cba36b422aba72de9b9a62600",
+      "md5": "516b508a197811e5ebde6ba2796a862b",
+      "bytes": 1268410,
+      "mtimeMs": 1798563739210,
+      "uploadedAt": "2026-12-29T17:14:22.544Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_mastery_pack_FULL.pdf": {
       "sha256": "33a30d4f5c9b6ad403aa1e74d6a5d6699860dc473d833cf2e7e1b4eb7a576a14",
@@ -11596,18 +11596,18 @@
       "uploadedAt": "2026-12-09T23:55:59.694Z"
     },
     "pdfs/weimar_nazi_germany_pupil_workbook_KT2.pdf": {
-      "sha256": "03d8c34bb176d17df89dd74cad32347245e7cf47586dc457401177b363167c78",
-      "md5": "73a74b13fce5a067f479dcc735631694",
+      "sha256": "33eb73ffececcc054be0563ba2adb958828258405145095b6be12dfac4308a13",
+      "md5": "afd47773d41732842f33feda2f228f07",
       "bytes": 3121745,
-      "mtimeMs": 1798502673799,
-      "uploadedAt": "2026-12-29T00:26:18.478Z"
+      "mtimeMs": 1798564070018,
+      "uploadedAt": "2026-12-29T17:14:23.050Z"
     },
     "pdfs/weimar_nazi_germany_pupil_workbook_KT3.pdf": {
-      "sha256": "17a69a73c49eed40d801113fd2bc230b423219ebe7a0ff71350678a939680c55",
-      "md5": "a60aa7a398481f50d643d177d6756ef7",
+      "sha256": "bf861a9983bb11ac87207af9f0d083958ed100614f5b78a9cd7544224f90c75e",
+      "md5": "63045140433d89bdd819d52d0db589d8",
       "bytes": 3131510,
-      "mtimeMs": 1798502678376,
-      "uploadedAt": "2026-12-29T00:26:18.522Z"
+      "mtimeMs": 1798564075415,
+      "uploadedAt": "2026-12-29T17:14:23.119Z"
     },
     "pdfs/weimar_nazi_germany_mastery_pack_KT3.pdf": {
       "sha256": "5e8c88269d3ef36c13f27365c5ac99a6d8fb17f42e671b38381109fbe0dbabb1",
@@ -11617,18 +11617,18 @@
       "uploadedAt": "2026-12-09T23:55:59.753Z"
     },
     "pdfs/weimar_nazi_germany_pupil_workbook_KT1.pdf": {
-      "sha256": "1173854a9964170345a729e4419485cac026ec67de35a6b22a42b31666756727",
-      "md5": "d51d08d117d3180daa18cc15429a4fb8",
+      "sha256": "62a326962d1b768fe68856401dc4e0365270c4b557d19f3375b1803d1e795b1c",
+      "md5": "afa544c04b209bd7f6fff599cdb3fbd1",
       "bytes": 3202975,
-      "mtimeMs": 1798502669234,
-      "uploadedAt": "2026-12-29T00:26:18.485Z"
+      "mtimeMs": 1798564064809,
+      "uploadedAt": "2026-12-29T17:14:23.101Z"
     },
     "pdfs/weimar_nazi_germany_pupil_workbook_KT4.pdf": {
-      "sha256": "e77087453ab0b04c3870c59ebb457cd5f00b996a8bf13fbb9c4a84b7bd3853ac",
-      "md5": "665e47240c4183b9c4beb7148cd63e58",
+      "sha256": "61bc157d61a36baf897b3aa122f71cf0161c16715b59ea2dcac560024ba53d53",
+      "md5": "055eba1db60a6cc99f0035d8bdfc2b60",
       "bytes": 3051117,
-      "mtimeMs": 1798502682458,
-      "uploadedAt": "2026-12-29T00:26:18.556Z"
+      "mtimeMs": 1798564081398,
+      "uploadedAt": "2026-12-29T17:14:23.137Z"
     },
     "pdfs/weimar_nazi_germany_retrieval_answer_key.pdf": {
       "sha256": "521e1af5529f5e89882c0ef035f133306bdbd514ef449fbe232c20d21725f75b",
@@ -11638,11 +11638,11 @@
       "uploadedAt": "2026-12-12T13:56:29.567Z"
     },
     "pdfs/weimar_nazi_germany_pupil_workbook_master.pdf": {
-      "sha256": "fc06a60fc7b511debebedd04c284d9f66ab5e872cbb73a094e732d6a2e66c9d3",
-      "md5": "cd9d2a93938c60f6978ce30015871c82",
+      "sha256": "3bad39214cf5bdbd2d7e0dac930fae3840f6dc56b91da508a5b82230591e0661",
+      "md5": "1408d1c25b0cef687513a8f926d453cf",
       "bytes": 10985239,
-      "mtimeMs": 1798502688953,
-      "uploadedAt": "2026-12-29T00:26:19.575Z"
+      "mtimeMs": 1798564092194,
+      "uploadedAt": "2026-12-29T17:14:24.254Z"
     },
     "pdfs/weimar_nazi_germany_scheme_of_work.pdf": {
       "sha256": "1dbcd1eb4c193b909c1ef73c917d33763277935de3680e638634cbb4fba1d16f",
@@ -11652,11 +11652,11 @@
       "uploadedAt": "2026-12-11T12:10:23.646Z"
     },
     "pdfs/weimar_nazi_germany_textbook_KT1_PUBLISHER.pdf": {
-      "sha256": "88a6cfefa3c63e06f371aac2332a70e708ef7b541be3a4a1d1b8814191a2736d",
-      "md5": "cfeec566f70bb31f676b58a55a702a81",
-      "bytes": 2170912,
-      "mtimeMs": 1798224466137,
-      "uploadedAt": "2026-12-25T20:03:52.591Z"
+      "sha256": "0238c9a9f88b8c127922c693bfc484674467d3c30e31cf7b83ac7effa13ae71c",
+      "md5": "25dc839f17a50cd0ce891625b93b87a7",
+      "bytes": 2148476,
+      "mtimeMs": 1798564107678,
+      "uploadedAt": "2026-12-29T17:14:23.409Z"
     },
     "pdfs/weimar_nazi_germany_retrieval_companion.pdf": {
       "sha256": "1dea9a069be50c3d10fa5aa5af794516fa8b7f386178ecb36199f9c5b3f8d58b",
@@ -11666,60 +11666,60 @@
       "uploadedAt": "2026-12-12T13:56:29.661Z"
     },
     "pdfs/weimar_nazi_germany_textbook_KT3_PUBLISHER.pdf": {
-      "sha256": "3202f3a320260c12de9838b0d447777b980d75026624e637b8393a99419b499e",
-      "md5": "eb7dab1f1dfa1571efeb163fef552c79",
-      "bytes": 2486791,
-      "mtimeMs": 1798224472400,
-      "uploadedAt": "2026-12-25T20:03:52.871Z"
+      "sha256": "b8dc2508e4c46ec0ac59b0e3f065cfc30d31c15cc0f7d8947fb0fc91ce54df0b",
+      "md5": "937badbc446a2584a7d4878e323db9a1",
+      "bytes": 2464668,
+      "mtimeMs": 1798564129063,
+      "uploadedAt": "2026-12-29T17:14:23.640Z"
     },
     "pdfs/weimar_nazi_germany_textbook_KT2.pdf": {
-      "sha256": "7e5261f2350db40d8e9c9dfe88e61e0b55616a5b3ab6cf383acf34b7ed31d563",
-      "md5": "ffe7266b8e8fe5ab469d1f4fc521715e",
-      "bytes": 2486181,
-      "mtimeMs": 1798224467756,
-      "uploadedAt": "2026-12-25T20:03:52.718Z"
+      "sha256": "07ce8374b7b4fa6ef9026794cddd3f2e76cfd18ed9f107505bf2fde5349f46d4",
+      "md5": "2f33c19d30ba87d0a219e5788ebdc650",
+      "bytes": 2463899,
+      "mtimeMs": 1798564118455,
+      "uploadedAt": "2026-12-29T17:14:23.619Z"
     },
     "pdfs/weimar_nazi_germany_textbook_KT3.pdf": {
-      "sha256": "9db6fd59028e4a2bf4a90d066098679c34c58823dc6fc7a0692952a316ce84af",
-      "md5": "fd4fa40afa954c67632495ff37a03e11",
-      "bytes": 2486791,
-      "mtimeMs": 1798224470797,
-      "uploadedAt": "2026-12-25T20:03:52.886Z"
+      "sha256": "b8dc2508e4c46ec0ac59b0e3f065cfc30d31c15cc0f7d8947fb0fc91ce54df0b",
+      "md5": "937badbc446a2584a7d4878e323db9a1",
+      "bytes": 2464668,
+      "mtimeMs": 1798564129063,
+      "uploadedAt": "2026-12-29T17:14:23.646Z"
     },
     "pdfs/weimar_nazi_germany_textbook_KT2_PUBLISHER.pdf": {
-      "sha256": "b1b9a3bf328e956b3bbd4ba4c2f1472142594e9f6bae020c7e4d6d203fe67a17",
-      "md5": "d17dba2f37b8262e6560626d452fc21c",
-      "bytes": 2486181,
-      "mtimeMs": 1798224469221,
-      "uploadedAt": "2026-12-25T20:03:52.728Z"
+      "sha256": "07ce8374b7b4fa6ef9026794cddd3f2e76cfd18ed9f107505bf2fde5349f46d4",
+      "md5": "2f33c19d30ba87d0a219e5788ebdc650",
+      "bytes": 2463899,
+      "mtimeMs": 1798564118455,
+      "uploadedAt": "2026-12-29T17:14:23.514Z"
     },
     "pdfs/weimar_nazi_germany_pupil_workbook.pdf": {
-      "sha256": "fc06a60fc7b511debebedd04c284d9f66ab5e872cbb73a094e732d6a2e66c9d3",
-      "md5": "cd9d2a93938c60f6978ce30015871c82",
+      "sha256": "3bad39214cf5bdbd2d7e0dac930fae3840f6dc56b91da508a5b82230591e0661",
+      "md5": "1408d1c25b0cef687513a8f926d453cf",
       "bytes": 10985239,
-      "mtimeMs": 1798502688964,
-      "uploadedAt": "2026-12-29T00:26:19.447Z"
+      "mtimeMs": 1798564092204,
+      "uploadedAt": "2026-12-29T17:14:24.195Z"
     },
     "pdfs/weimar_nazi_germany_textbook_KT4_PUBLISHER.pdf": {
-      "sha256": "d28aab34063fafdca904857702429e3d4366277cbe68df822d522fa51eb4c408",
-      "md5": "0044c0f3d1980864d1c4c41418ed3082",
-      "bytes": 2439431,
-      "mtimeMs": 1798224475438,
-      "uploadedAt": "2026-12-25T20:03:52.915Z"
+      "sha256": "0426eb0eb921c7c8b978caa12f125b970fe6d4107ddfc75e90afb7b2966f0e25",
+      "md5": "0ef91d2abe692acdd50ae39c583c72bc",
+      "bytes": 2418890,
+      "mtimeMs": 1798564141114,
+      "uploadedAt": "2026-12-29T17:14:23.700Z"
     },
     "pdfs/weimar_nazi_germany_textbook_KT1.pdf": {
-      "sha256": "39ba8931a8b1970232b846cdd40c79946eee9564fab5b2078aaddf4936fc0c10",
-      "md5": "5acd6f765ac315c9202815700c8d950b",
-      "bytes": 2170912,
-      "mtimeMs": 1798224464609,
-      "uploadedAt": "2026-12-25T20:03:52.614Z"
+      "sha256": "0238c9a9f88b8c127922c693bfc484674467d3c30e31cf7b83ac7effa13ae71c",
+      "md5": "25dc839f17a50cd0ce891625b93b87a7",
+      "bytes": 2148476,
+      "mtimeMs": 1798564107678,
+      "uploadedAt": "2026-12-29T17:14:23.246Z"
     },
     "pdfs/weimar_nazi_germany_textbook_KT4.pdf": {
-      "sha256": "81ccdb1005e1c8e05060bebdcd3cbfecf0ab146d160c10fc6bb274ff11217b9a",
-      "md5": "d3f24db6000367067122844e091b2a94",
-      "bytes": 2439431,
-      "mtimeMs": 1798224473844,
-      "uploadedAt": "2026-12-25T20:03:52.939Z"
+      "sha256": "0426eb0eb921c7c8b978caa12f125b970fe6d4107ddfc75e90afb7b2966f0e25",
+      "md5": "0ef91d2abe692acdd50ae39c583c72bc",
+      "bytes": 2418890,
+      "mtimeMs": 1798564141114,
+      "uploadedAt": "2026-12-29T17:14:23.862Z"
     },
     "pdfs/weimar_nazi_germany_workbook_markscheme_KT2.pdf": {
       "sha256": "6818abb5d7b5a1aaa88681d06854db5979774b143db458b96b490020fe69a0f8",
@@ -11771,53 +11771,53 @@
       "uploadedAt": "2026-12-29T00:26:18.774Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_01_workbook.pdf": {
-      "sha256": "ddb4672d0cb65af2ed378decc9b9be5945bf2985acd474bfc9723c9716d569bf",
-      "md5": "89091d8360150ca1fba69456340e93f6",
-      "bytes": 1148650,
-      "mtimeMs": 1798503942302,
-      "uploadedAt": "2026-12-29T00:26:18.800Z"
+      "sha256": "6d5a2c50c70e8844986969442a534b495292b0268822e2945f7ca746ffb9b6d8",
+      "md5": "4482c5051de32e07fca02df2041d6202",
+      "bytes": 1148652,
+      "mtimeMs": 1798564144056,
+      "uploadedAt": "2026-12-29T17:14:23.738Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_02_workbook.pdf": {
-      "sha256": "764b367183af01978f5df2729e589e089b748dec090b6e4e342a8d0be77e70f1",
-      "md5": "6a6b708b30e1fac81f693e6d3ab6217c",
-      "bytes": 503100,
-      "mtimeMs": 1798503942696,
-      "uploadedAt": "2026-12-29T00:26:18.738Z"
+      "sha256": "2dff9336911d185a81f95e67dda44670f20a54eb9896c3d9fa1333aff939187a",
+      "md5": "402f2fbea23f652be0234d93681b3146",
+      "bytes": 503102,
+      "mtimeMs": 1798564144336,
+      "uploadedAt": "2026-12-29T17:14:23.841Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_04_workbook.pdf": {
-      "sha256": "058c75ec16949118a147e752c779c94d01ca4092ed93e22cd827166e2b1e0714",
-      "md5": "82dfed5bbb86d305d808a828780fa07f",
-      "bytes": 508057,
-      "mtimeMs": 1798503943439,
-      "uploadedAt": "2026-12-29T00:26:18.803Z"
+      "sha256": "db02b640777e6fa915eeb1ede5cc0b961a25eff4d9e46e8ef85ea12dee3fea5c",
+      "md5": "633ba1702eed4018d6951d01b8ce4fd5",
+      "bytes": 508059,
+      "mtimeMs": 1798564144809,
+      "uploadedAt": "2026-12-29T17:14:23.898Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_07_workbook.pdf": {
-      "sha256": "bf720359afdf4948f85b195eae6a1a7c203137d31a896df911ceb7c38d2c7de2",
-      "md5": "495b0cb77da21a622251bfabe224c7bf",
-      "bytes": 945033,
-      "mtimeMs": 1798503945001,
-      "uploadedAt": "2026-12-29T00:26:18.993Z"
+      "sha256": "59dfb71db45bd42f8403cb4b34059388a6ce4cb8c1e9dfc86d841b2dd0f4fb67",
+      "md5": "befbd492b9e66b0bf1a71dfddc0726b9",
+      "bytes": 945034,
+      "mtimeMs": 1798564145913,
+      "uploadedAt": "2026-12-29T17:14:24.135Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_06_workbook.pdf": {
-      "sha256": "bae8bc27b2570b0adfbecc129bf4e8f8aa3df4e0033dec38b5d751bd1b43be04",
-      "md5": "eea3b496d36dfe5a74adaa069ad02926",
-      "bytes": 498944,
-      "mtimeMs": 1798503944597,
-      "uploadedAt": "2026-12-29T00:26:18.877Z"
+      "sha256": "3599b2da01b246f5d6f121be0269a88cad10f303ea969cebf848f93dc523dbc2",
+      "md5": "06916cd407d1d4157576eb28e7378641",
+      "bytes": 498947,
+      "mtimeMs": 1798564145624,
+      "uploadedAt": "2026-12-29T17:14:23.935Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_05_workbook.pdf": {
-      "sha256": "6139314bd2e2c07d978fd2c83e3b8113d34c9ab26d687f329cc608c632f7f76c",
-      "md5": "832da83dc504799cf0a3104df7a7102d",
+      "sha256": "d878e612271dc3db976485c60343cb294a54c436a3758878109ac2f2c087ed21",
+      "md5": "1e2e123f7084c6258a24859fd5b9cb84",
       "bytes": 1030298,
-      "mtimeMs": 1798503944111,
-      "uploadedAt": "2026-12-29T00:26:18.865Z"
+      "mtimeMs": 1798564145364,
+      "uploadedAt": "2026-12-29T17:14:23.920Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_03_workbook.pdf": {
-      "sha256": "a0cdfc5edf8404e20ba180169b6b44321dcba65abe5b2d4614f874de12218bc6",
-      "md5": "91406e568ef497ef1a8bc660a87c51d8",
-      "bytes": 987003,
-      "mtimeMs": 1798503943058,
-      "uploadedAt": "2026-12-29T00:26:18.814Z"
+      "sha256": "63b3011588bbb1c2c393d7838db17b624a774182e6e6f37023aeb0bfe0d47b14",
+      "md5": "8186dba87f628b64d076d1c415c7067f",
+      "bytes": 987004,
+      "mtimeMs": 1798564144554,
+      "uploadedAt": "2026-12-29T17:14:23.887Z"
     },
     "pdfs/weimar_nazi_germany/Weimar_Nazi_Germany_Guided_Quick_Story_Pack.pdf": {
       "sha256": "eb05eac4b58f71af85de7cdf7cb57a0a604d15e06de0e5e64482656a7ed12af0",
@@ -11827,67 +11827,67 @@
       "uploadedAt": "2026-12-09T23:56:00.915Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_10_workbook.pdf": {
-      "sha256": "1e049c2e138a7b1765b7e018b1865523572456010ad6996423d801ec5f32f8a8",
-      "md5": "78764f669f87b911aa0a61595513865d",
+      "sha256": "7bb910891f91cb7d69070ad6c037ebd5e9787892cac2102634edf9b19cb014ce",
+      "md5": "cb95fe7cf21dff769a80af8a3de83b14",
       "bytes": 496512,
-      "mtimeMs": 1798503946542,
-      "uploadedAt": "2026-12-29T00:26:18.973Z"
+      "mtimeMs": 1798564147342,
+      "uploadedAt": "2026-12-29T17:14:24.174Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_09_workbook.pdf": {
-      "sha256": "be272330cbdc5491b64f0caf89c2ccc24246288711464321af1bed9bc6de8836",
-      "md5": "4249bd9565ee11b301cfcb74650e1611",
-      "bytes": 1036646,
-      "mtimeMs": 1798503946202,
-      "uploadedAt": "2026-12-29T00:26:19.024Z"
+      "sha256": "1c1f5c875214276eb8be24e939dfefc8e49c7358c68623f363f19c9759a24682",
+      "md5": "e72e7436ea0352eba4c4f021781cf320",
+      "bytes": 1036648,
+      "mtimeMs": 1798564147055,
+      "uploadedAt": "2026-12-29T17:14:24.216Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_11_workbook.pdf": {
-      "sha256": "71236c007d72f62517a566982449ea939270d3db0a2d386b0adaf19a9fcb7e45",
-      "md5": "f0b84438b0f6323ed79773dc7fed42de",
+      "sha256": "090336614f6bd4dcaa59804a9caa0f8f2388a2617e195a0bae59fda0550b8af8",
+      "md5": "1c2e1b2f2a357338554f8fd2f7130d66",
       "bytes": 1016681,
-      "mtimeMs": 1798503946820,
-      "uploadedAt": "2026-12-29T00:26:19.247Z"
+      "mtimeMs": 1798564147664,
+      "uploadedAt": "2026-12-29T17:14:24.159Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_12_workbook.pdf": {
-      "sha256": "1478ba075b2f36d4a56b9c4c65fdbbbf6b6c9bd8422e992056d173d90316688c",
-      "md5": "a89150dfc948d45022948f676f2cb703",
+      "sha256": "aab5afe81f5c2edc2fda3fce11031d0024def5836282c94f4c5491c44fa885be",
+      "md5": "ea55c18d01df0a6b3484b57c83c0cb89",
       "bytes": 525599,
-      "mtimeMs": 1798503947085,
-      "uploadedAt": "2026-12-29T00:26:19.029Z"
+      "mtimeMs": 1798564148117,
+      "uploadedAt": "2026-12-29T17:14:24.109Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_13_workbook.pdf": {
-      "sha256": "06c192836354cb867d5a3fa225bd165f2b389271adeac399c5885b44415dd96c",
-      "md5": "959ed21f04d6ed841662d7cb63dea064",
+      "sha256": "8140339abd0e91eca354bede496cb8e8f2ec3eccc8890b7b9685310306a2aad7",
+      "md5": "1b8bc66dab94307aa9d8eb04d11f05c4",
       "bytes": 891849,
-      "mtimeMs": 1798503947618,
-      "uploadedAt": "2026-12-29T00:26:19.138Z"
+      "mtimeMs": 1798564148782,
+      "uploadedAt": "2026-12-29T17:14:24.336Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_15_workbook.pdf": {
-      "sha256": "7d8ff419a5715b3955af85665cb718d571944197dcb0903c789b8344cb57945d",
-      "md5": "20c0e3be43c78acd4057cca779cb4c27",
-      "bytes": 1041050,
-      "mtimeMs": 1798503948270,
-      "uploadedAt": "2026-12-29T00:26:19.202Z"
+      "sha256": "3d82ef644ec906115362b8a954c7ccf40f3ab89d9f0d530585932c9fb17c64e4",
+      "md5": "5e28440d3b8843f51450e2407cf588c4",
+      "bytes": 1041052,
+      "mtimeMs": 1798564149580,
+      "uploadedAt": "2026-12-29T17:14:24.347Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_08_workbook.pdf": {
-      "sha256": "2b729c4cfd5c39827972007ec48861210f1e35fad816ff0b672cb9dff35bc49c",
-      "md5": "eece312ebd54344f6a0ed64f91ceab81",
+      "sha256": "1e488dcb5172c97fd0a9a26c81033fcce9049eae0ab2927973e7a4283d678a50",
+      "md5": "6fc8af894f3a76510b397b38bc829b4e",
       "bytes": 577642,
-      "mtimeMs": 1798503945563,
-      "uploadedAt": "2026-12-29T00:26:18.989Z"
+      "mtimeMs": 1798564146386,
+      "uploadedAt": "2026-12-29T17:14:24.057Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_16_workbook.pdf": {
-      "sha256": "31dc6d76daaf0df16571b677692fd570a3a580cc2153aa0f5038f5bb4152343b",
-      "md5": "0113d56c114e2a59639202200801d899",
-      "bytes": 543835,
-      "mtimeMs": 1798503948702,
-      "uploadedAt": "2026-12-29T00:26:19.192Z"
+      "sha256": "eb23b74dcf52d39377419eb90ebcdee2cf1ccb2432342ac55de2d6afb95f44bf",
+      "md5": "d7cc6bb09388957ba1c3d1d272cf7203",
+      "bytes": 543837,
+      "mtimeMs": 1798564149941,
+      "uploadedAt": "2026-12-29T17:14:24.319Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_14_workbook.pdf": {
-      "sha256": "774bd66d38d78e3c98432b3081a34d5dc4585e224ca62874abd60022f12ed0d2",
-      "md5": "0a386da5da6554de6791d3a807e6523e",
-      "bytes": 494646,
-      "mtimeMs": 1798503947890,
-      "uploadedAt": "2026-12-29T00:26:19.131Z"
+      "sha256": "5da58a581019dfb1c277c95cdf0b1df2235f7eeeec6107a5521130bb90d1e141",
+      "md5": "706914516b15e8880a336ab36d71932f",
+      "bytes": 494647,
+      "mtimeMs": 1798564149189,
+      "uploadedAt": "2026-12-29T17:14:24.282Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_source_bibliography.pdf": {
       "sha256": "88e6344019a91f4c737dde79e6f32c2cd7b334e3659871f736205626ab008aa7",
@@ -11904,18 +11904,18 @@
       "uploadedAt": "2026-12-29T02:21:58.131Z"
     },
     "pdfs/year_10_sow.pdf": {
-      "sha256": "f33fdbf6c5768519815726e453c1682f1b222098f1597ce3156386efb8595e92",
-      "md5": "acd19cfd9f6cf658cdf8113401b2330a",
+      "sha256": "acc2aef81fdf835e799488f994cda19b7ac0a8a5b2cbaa2e320002530b96c964",
+      "md5": "095676d9a3c87e8718d8512e24165ff7",
       "bytes": 1469422,
-      "mtimeMs": 1798510377808,
-      "uploadedAt": "2026-12-29T02:21:58.244Z"
+      "mtimeMs": 1798564184752,
+      "uploadedAt": "2026-12-29T17:14:24.460Z"
     },
     "pdfs/year_11_sow.pdf": {
-      "sha256": "2c2c20a4509c833f7bb94b056a3c3ed0181434d7e81241667db05ccafc67db9e",
-      "md5": "d6211177f302dfa18e848540f55fc29e",
+      "sha256": "45786c150317d12d48701fd040a1085c3db94ad18e8a0d9605d6ab1a6f4cd88a",
+      "md5": "f493ca898c665293b5e30582c344ab34",
       "bytes": 1682300,
-      "mtimeMs": 1798510381334,
-      "uploadedAt": "2026-12-29T02:21:58.580Z"
+      "mtimeMs": 1798563782595,
+      "uploadedAt": "2026-12-29T17:14:24.496Z"
     },
     "pdfs/year_7_sow.pdf": {
       "sha256": "a9b7cb68dff360892c8010b35a7b6d194980b8b36e4dfaf69b066062e85a9bcd",
@@ -18386,18 +18386,18 @@
       "uploadedAt": "2026-12-27T19:27:21.332Z"
     },
     "pdfs/eee_visual_mindmap_atlas.pdf": {
-      "sha256": "e4fc67f5a51ba118bd35aa547c7d58fb2435f4822133cd97ec95b955fa2136e4",
-      "md5": "106014c2565643345c03d892cc943ef8",
-      "bytes": 12186427,
-      "mtimeMs": 1798411729378,
-      "uploadedAt": "2026-12-27T22:49:41.508Z"
+      "sha256": "eff64427d9c36ae8277459f9a4f5648437708fc6b044415d02c2d8f85487f75d",
+      "md5": "df3498c890f5edd9625f3d50031f3806",
+      "bytes": 12454043,
+      "mtimeMs": 1798545469917,
+      "uploadedAt": "2026-12-29T17:01:42.968Z"
     },
     "pdfs/eee_student_textbook.pdf": {
-      "sha256": "e131cc8be25ac8c6c63d734be9efd6982bde61bedb02739f68e25b0fa84c7854",
-      "md5": "c3388f316328874c92556fbe97ad1e10",
-      "bytes": 20674280,
-      "mtimeMs": 1798411684193,
-      "uploadedAt": "2026-12-28T01:13:26.574Z"
+      "sha256": "63ec7f0c4257501be4fc11edcbc89f03b5e0813cf5bbbc114f7ce7d9bcec11c5",
+      "md5": "2fb13834652d2783c0051b88ae3f4b29",
+      "bytes": 20871815,
+      "mtimeMs": 1798545497064,
+      "uploadedAt": "2026-12-29T17:01:43.621Z"
     },
     "pdfs/early_modern_empires_retrieval_answer_key.pdf": {
       "sha256": "433272678f2d4b7d2a879442b21e24451f25781377787e840ac8f02cefdc853a",
@@ -18512,11 +18512,11 @@
       "uploadedAt": "2026-12-28T16:59:55.952Z"
     },
     "pdfs/history_praise_postcards_series1_guide.pdf": {
-      "sha256": "a3ecc453bdb3246547c37018ec845ea5a85bbdf4cfac0671d3d4ed0dc00089ad",
-      "md5": "9350ef77fa6e9d35a6c4757b2ef4e126",
-      "bytes": 1188978,
-      "mtimeMs": 1798480867705,
-      "uploadedAt": "2026-12-28T18:04:21.147Z"
+      "sha256": "4da425c92b4218e01621916187819ed93818d6c3dad1946b839c7ffd51ca7ee1",
+      "md5": "97fa65afd6e3097249c801d6166bd1f2",
+      "bytes": 1189365,
+      "mtimeMs": 1798566688784,
+      "uploadedAt": "2026-12-29T17:55:19.000Z"
     },
     "pdfs/russia_china_revolutions_retrieval_companion.pdf": {
       "sha256": "851778deb25bd44d66bb566003a2e59ed22c55f54d7cd1ec6f291c94bac55bcf",
@@ -18596,11 +18596,11 @@
       "uploadedAt": "2026-12-28T16:59:56.360Z"
     },
     "pdfs/history_praise_postcards_series1.pdf": {
-      "sha256": "966d987a7b19f49a4e38272a8a66228b0ab08c914e258d5d132b54df3ffb4911",
-      "md5": "90dbad0a98c7d197b543a6cfab137487",
-      "bytes": 4498481,
-      "mtimeMs": 1798480864798,
-      "uploadedAt": "2026-12-28T18:04:21.561Z"
+      "sha256": "443607866582b36dc570d2cd53bfb6c7c211c871c6c78aecf73e9a79fbaba0c6",
+      "md5": "356838e1df7c7eeb2f5e81d930436842",
+      "bytes": 4512910,
+      "mtimeMs": 1798566683494,
+      "uploadedAt": "2026-12-29T17:55:19.451Z"
     },
     "pdfs/russia_china_revolutions_pupil_workbook.pdf": {
       "sha256": "e85d20ed40c0de8c46090bafd1b92257ecac78be1f20a401f91c571f84120a5b",
@@ -18617,256 +18617,256 @@
       "uploadedAt": "2026-12-28T16:59:56.604Z"
     },
     "pdfs/postcards/anglo_saxon_norman_praise_postcards.pdf": {
-      "sha256": "8321890f5b4f644eb7644dea2d6bd275ffc0d7079b52119e50f1b7e0be79a54a",
-      "md5": "f4db7936c989bf89d9ea13c90c62e14e",
-      "bytes": 2081071,
-      "mtimeMs": 1798479248775,
-      "uploadedAt": "2026-12-28T17:42:00.903Z"
+      "sha256": "4883cfa139825278687d7905d8ad1bdd4db1e6ed11bdbb0666cbe8975d42d381",
+      "md5": "e7ca19f07bc80faed357d56ee73caa28",
+      "bytes": 2074963,
+      "mtimeMs": 1798566738774,
+      "uploadedAt": "2026-12-29T17:55:19.269Z"
     },
     "pdfs/postcards/industrialisation_and_empire_praise_postcards.pdf": {
-      "sha256": "6a1fe6973092b09ad18a6d07e7861871eb8739b9825b584f09f9dc38099bed7e",
-      "md5": "e1a945eef2d0d459659101e4cd3fedf7",
-      "bytes": 2135114,
-      "mtimeMs": 1798479259032,
-      "uploadedAt": "2026-12-28T17:42:01.669Z"
+      "sha256": "8b1fc1e7dace36fcdb23326f5aa2b70f8a9b58e7e56d366d6ea0c0862f94b5d1",
+      "md5": "efe0be98e6986459507ae21f58332d0d",
+      "bytes": 2137653,
+      "mtimeMs": 1798566749652,
+      "uploadedAt": "2026-12-29T17:55:20.210Z"
     },
     "pdfs/postcards/gcse_cold_war_praise_postcards.pdf": {
-      "sha256": "4da92881e7a4fbeb4a8256a49a31c519caaf1fe385fcd43d2824e434cc786db3",
-      "md5": "d697ec915b3fc365724a8cf2ec5f2a9b",
-      "bytes": 1873936,
-      "mtimeMs": 1798479238246,
-      "uploadedAt": "2026-12-28T17:42:01.320Z"
+      "sha256": "7b10a607319fda7c2a0dd5c36f60befa573ba48bbcafe4403ce2a200636ad9db",
+      "md5": "a54eeade611218cd53ba850fc0dc0fa8",
+      "bytes": 1871928,
+      "mtimeMs": 1798566725502,
+      "uploadedAt": "2026-12-29T17:55:19.728Z"
     },
     "pdfs/postcards/eee_praise_postcards.pdf": {
-      "sha256": "eca27fa484476fedcaa82fc8c393f9403439c4a935c3c1717d84d86e7f4b86ca",
-      "md5": "dbb11f713d3a52a31d1f139ed96eb67b",
-      "bytes": 3423681,
-      "mtimeMs": 1798479233298,
-      "uploadedAt": "2026-12-28T17:42:01.490Z"
+      "sha256": "27cfeb4ae78fafe139d7545a203108fe7dd8871d098d8be6d106dbb78b015b9c",
+      "md5": "0e446152fd1d60271812c3532c2ab4ca",
+      "bytes": 3421783,
+      "mtimeMs": 1798566720722,
+      "uploadedAt": "2026-12-29T17:55:19.866Z"
     },
     "pdfs/postcards/ks2_ancient_egypt_praise_postcards.pdf": {
-      "sha256": "dd0142a871c598a4bb710ba0bf4bc46e8c1823b537c27dc51d0afd10eb2c81b8",
-      "md5": "70b4040bf839655f642609ea7f61d89a",
-      "bytes": 2745601,
-      "mtimeMs": 1798479269718,
-      "uploadedAt": "2026-12-28T17:42:01.598Z"
+      "sha256": "9d3adaee76b42e844d7460c21ca00d2f0de3a33bccbf3310739d100cc324f4e0",
+      "md5": "877c074d9cc9df2e350f6bcbc6668fbf",
+      "bytes": 2744017,
+      "mtimeMs": 1798566760570,
+      "uploadedAt": "2026-12-29T17:55:20.088Z"
     },
     "pdfs/postcards/edexcel_medicine_praise_postcards.pdf": {
-      "sha256": "9a8777feda4807346385e1bf19e060ccb241e6b2598363d39da17d0b1f9b9b82",
-      "md5": "30ffe3f83162cfb04561bac857b24b54",
-      "bytes": 2749858,
-      "mtimeMs": 1798479227123,
-      "uploadedAt": "2026-12-28T17:42:01.266Z"
+      "sha256": "9c3a0f879b5119bc8950541580ab43f8f9210ade4348caf0da7e29e5c0c20a67",
+      "md5": "6f336db37a57f739356b98b2e793d3a3",
+      "bytes": 2746224,
+      "mtimeMs": 1798566715542,
+      "uploadedAt": "2026-12-29T17:55:19.700Z"
     },
     "pdfs/postcards/ks2_romans_praise_postcards.pdf": {
-      "sha256": "206bbbca389c5e4ccd76fdaf7f19f0642675960646d215be733638cb73f7fc1d",
-      "md5": "f025fb23417e7ceeee45d42461b18782",
-      "bytes": 2623696,
-      "mtimeMs": 1798479275037,
-      "uploadedAt": "2026-12-28T17:42:01.825Z"
+      "sha256": "519d4ee6db60b8256e376a8b8326a42618608e577359ed0671f698b0821e5d89",
+      "md5": "b98bb684f5503d8e5e57a3b38a1a6283",
+      "bytes": 2620594,
+      "mtimeMs": 1798566765662,
+      "uploadedAt": "2026-12-29T17:55:20.412Z"
     },
     "pdfs/postcards/medieval_england_praise_postcards.pdf": {
-      "sha256": "01672f2104511d24d5a335002503b05cdcd275228fd667c0f2e269f526029534",
-      "md5": "9ddda451ed58bc17e12511eedcc7e61d",
-      "bytes": 2547748,
-      "mtimeMs": 1798479253894,
-      "uploadedAt": "2026-12-28T17:42:01.955Z"
+      "sha256": "91c17d4fcad31141d3fc1cf39f08c46a873953ba8c27d55a1cacb5de2f236c20",
+      "md5": "3dd4a2704fa99605100ff084f22ca92d",
+      "bytes": 2542702,
+      "mtimeMs": 1798566744551,
+      "uploadedAt": "2026-12-29T17:55:20.684Z"
     },
     "pdfs/postcards/weimar_nazi_germany_praise_postcards.pdf": {
-      "sha256": "aa04aa9f95f0ee4652ba2957ab9ebb446aef3ea174535eef681f995e459473a3",
-      "md5": "6307658e88b9c6f147eedcb3f06f9b36",
-      "bytes": 2322220,
-      "mtimeMs": 1798479243577,
-      "uploadedAt": "2026-12-28T17:42:02.234Z"
+      "sha256": "5132c0b4fd76ffcb413f72a58c4a7318090a1c9e9374712cee2d2a7a3240f5c9",
+      "md5": "67b1f6021c812e37f3d1eea0e9264913",
+      "bytes": 2321241,
+      "mtimeMs": 1798566730974,
+      "uploadedAt": "2026-12-29T17:55:20.928Z"
     },
     "pdfs/postcards/monarchy_religion_power_praise_postcards.pdf": {
-      "sha256": "c819f2d611c3d8ac6f02f3887b3ad727b75d922aceca163332460d08cb718964",
-      "md5": "ca3783d1f513628e39231fbe8bc14575",
-      "bytes": 2779140,
-      "mtimeMs": 1798479264198,
-      "uploadedAt": "2026-12-28T17:42:02.053Z"
+      "sha256": "4360ce0e3035682fc21aa890890bf966f92068ece91409b7249f74c58c656912",
+      "md5": "ede3d394cc0cb627fba874f570dcc538",
+      "bytes": 2780165,
+      "mtimeMs": 1798566755371,
+      "uploadedAt": "2026-12-29T17:55:20.969Z"
     },
     "pdfs/postcards/age_of_revolutions_praise_postcards.pdf": {
-      "sha256": "435ad8413611ff9839bf6becb520e4fbc433b64d807d06feef6dd38dd60bc338",
-      "md5": "32e4db462cac853d58aff011aeb11bd5",
-      "bytes": 2842155,
-      "mtimeMs": 1798479451027,
-      "uploadedAt": "2026-12-28T17:42:00.681Z"
+      "sha256": "3229421d162c635b72f96ed490089d911876f1fc404037d86a6136943ca13f01",
+      "md5": "988d3abccbc0e06650abd1bd148aed95",
+      "bytes": 2837411,
+      "mtimeMs": 1798566812275,
+      "uploadedAt": "2026-12-29T17:55:19.617Z"
     },
     "pdfs/postcards/aqa_norman_england_praise_postcards.pdf": {
-      "sha256": "48111dd8e4d6945d58be9869c7b1200f550a58eb8d447570605923ea7cf91197",
-      "md5": "6f212c195aea076af21250ff17786596",
-      "bytes": 2262092,
-      "mtimeMs": 1798479291145,
-      "uploadedAt": "2026-12-28T17:42:01.005Z"
+      "sha256": "d70be73a20bcae4cad166f60f5c8e0ee980c726e81e6f19f9672bc25d8a1d1b1",
+      "md5": "79eca696ee3052097f40aaa89cbbb3b5",
+      "bytes": 2257036,
+      "mtimeMs": 1798566783390,
+      "uploadedAt": "2026-12-29T17:55:19.059Z"
     },
     "pdfs/postcards/aqa_elizabethan_england_praise_postcards.pdf": {
-      "sha256": "20764a5c93ea81062a1d701936731af507816ccf137fe45c595a9fc0777003c0",
-      "md5": "7b7a693ba2953e101e765d2d1a8784a4",
-      "bytes": 3203907,
-      "mtimeMs": 1798479426645,
-      "uploadedAt": "2026-12-28T17:42:01.096Z"
+      "sha256": "7a27d3db0f29254ecb7d72ea425d66d03d6be7513b9e98194748ec3f4cb8142f",
+      "md5": "4855113961bfc630bf8b9fe21551fb02",
+      "bytes": 3199815,
+      "mtimeMs": 1798566777732,
+      "uploadedAt": "2026-12-29T17:55:19.506Z"
     },
     "pdfs/postcards/american_west_praise_postcards.pdf": {
-      "sha256": "f0395a237dfe2dfadebe99e85161ab0e68c02c9c071ee15f02417ae40996c55f",
-      "md5": "ecc95981de4023df2833d692ffbfdb6f",
-      "bytes": 2556725,
-      "mtimeMs": 1798479434523,
-      "uploadedAt": "2026-12-28T17:42:01.129Z"
+      "sha256": "553d7b6eb0c218d47d57729a5961c3623080e82b25f7fefbf86ed6f256d77ef0",
+      "md5": "6995c50e8afb4419234c1fab11de8bed",
+      "bytes": 2553893,
+      "mtimeMs": 1798566795888,
+      "uploadedAt": "2026-12-29T17:55:19.183Z"
     },
     "pdfs/postcards/crime_punishment_praise_postcards.pdf": {
-      "sha256": "8eb3c20c8122fef08369fbbc20e11d3eba38657097c83a30c474d652d0dd25b2",
-      "md5": "496d9be7b64a42c306a06f28d6554775",
-      "bytes": 2554611,
-      "mtimeMs": 1798479280344,
-      "uploadedAt": "2026-12-28T17:42:01.216Z"
+      "sha256": "2af9fdaca66218c20a88220ea7d4243bf92a919183257f6676684976476bbf58",
+      "md5": "f975a11372f17e43ea17701127fdd4ff",
+      "bytes": 2550478,
+      "mtimeMs": 1798566771158,
+      "uploadedAt": "2026-12-29T17:55:19.582Z"
     },
     "pdfs/postcards/great_war_part2_praise_postcards.pdf": {
-      "sha256": "510cef79d54d7f28e9dd50dc81b94420b157d0ebd2594043b9f63644de5b2ada",
-      "md5": "929622cdab1a69c4050fdf5d51c41ea4",
-      "bytes": 2363517,
-      "mtimeMs": 1798479312970,
-      "uploadedAt": "2026-12-28T17:42:01.424Z"
+      "sha256": "74c73e8ba29360b6af692b2ad888690b47098716cc49564bd584c1ceb39b2fbb",
+      "md5": "0b3bc87a273cd0938afcf82083e4e97b",
+      "bytes": 2361219,
+      "mtimeMs": 1798566806766,
+      "uploadedAt": "2026-12-29T17:55:19.890Z"
     },
     "pdfs/postcards/henry_viii_ministers_praise_postcards.pdf": {
-      "sha256": "7b2a6c686c85dcdcf6387210a365c8f60545263b474e9344c2c62f869b69c177",
-      "md5": "54e2eea2a96c4d3564c30ca4826a7008",
-      "bytes": 2487342,
-      "mtimeMs": 1798479296306,
-      "uploadedAt": "2026-12-28T17:42:01.500Z"
+      "sha256": "8db8155ede99707d85928e1cf7ce957fe1dca58e10199afa1999b086d0c93a19",
+      "md5": "fb38a77df1f5b58515f392d517c523b1",
+      "bytes": 2485426,
+      "mtimeMs": 1798566789675,
+      "uploadedAt": "2026-12-29T17:55:19.998Z"
     },
     "pdfs/postcards/ks2_anglo_saxons_vikings_praise_postcards.pdf": {
-      "sha256": "c62d821b240af29acaed35f3cac982d1cb0bec9be867814ec5e6d35983a14eaf",
-      "md5": "a41f40301f68e77a86af9dcf533f0ba9",
-      "bytes": 2925577,
-      "mtimeMs": 1798479459699,
-      "uploadedAt": "2026-12-28T17:42:01.809Z"
+      "sha256": "f7a9b9b49b16c130965f49d9a3fe5255ce560b2ce040466e6b35e08ed5a048fe",
+      "md5": "3aa941bd77754804fe27aa9aed8ae048",
+      "bytes": 2925492,
+      "mtimeMs": 1798566817942,
+      "uploadedAt": "2026-12-29T17:55:20.386Z"
     },
     "pdfs/postcards/ks2_ancient_greece_praise_postcards.pdf": {
-      "sha256": "243baab6ec15c2157f05d4004b95a598373ce54d1d3dbf6ec1d56a0cefa2e99c",
-      "md5": "1670e6d5530217e77d07320d3df82f97",
-      "bytes": 2908980,
-      "mtimeMs": 1798479329916,
-      "uploadedAt": "2026-12-28T17:42:01.856Z"
+      "sha256": "fa8ea7ce2d2ad28bb911db8d7301c6082c5b605412b011341f809f4128696a80",
+      "md5": "b5ca349aa65dbb2a5df35d5dfae8decb",
+      "bytes": 2908824,
+      "mtimeMs": 1798566823876,
+      "uploadedAt": "2026-12-29T17:55:20.184Z"
     },
     "pdfs/postcards/ks2_victorian_britain_praise_postcards.pdf": {
-      "sha256": "58d5cd92d841336a485a4d03eea772b944c6bb5374b4d80d0b7fa27f86732a08",
-      "md5": "18d54db42a37ec8727e4324583e110d7",
-      "bytes": 2316867,
-      "mtimeMs": 1798479468110,
-      "uploadedAt": "2026-12-28T17:42:01.861Z"
+      "sha256": "260f227142e8924c47d9aa78dc6c62f204bc1b76e5ad4bda27e569fed3445c21",
+      "md5": "7ebabb71e857d3c99d9d0d7870b18444",
+      "bytes": 2317812,
+      "mtimeMs": 1798566829773,
+      "uploadedAt": "2026-12-29T17:55:20.439Z"
     },
     "pdfs/postcards/ks2_ww2_praise_postcards.pdf": {
-      "sha256": "7e9ba7f0e112ea08ee6fc9e4b35de6aab38a3552ca8693335e64c1e73c0654b9",
-      "md5": "1823764cd817e131d431bf8759904f33",
-      "bytes": 2114153,
-      "mtimeMs": 1798479340375,
-      "uploadedAt": "2026-12-28T17:42:01.871Z"
+      "sha256": "c55751d1ecd2d268e8265eada78146de29261ba460c6ddb79ba006bfb00759ca",
+      "md5": "1f76cffd3acfb82670d07989513e04f0",
+      "bytes": 2114991,
+      "mtimeMs": 1798566835827,
+      "uploadedAt": "2026-12-29T17:55:20.499Z"
     },
     "pdfs/postcards/usa_praise_postcards.pdf": {
-      "sha256": "51978f0e2902fa28365d9f08cea2643e0e7577c3c3d6c913c1f54209e5e857f5",
-      "md5": "d3989a4f6f5128459d776b93fb795786",
-      "bytes": 1831043,
-      "mtimeMs": 1798479442374,
-      "uploadedAt": "2026-12-28T17:42:01.971Z"
+      "sha256": "a43d15f65a5ee9c3b17a6c9801cf7efd4882645a3dc2d0709e0dc4e72858a6d0",
+      "md5": "03233dda161ff0c4e938d54144a4e534",
+      "bytes": 1829636,
+      "mtimeMs": 1798566800886,
+      "uploadedAt": "2026-12-29T17:55:20.856Z"
     },
     "pdfs/postcards/ks2_kingdom_of_benin_praise_postcards.pdf": {
-      "sha256": "3f3b3d71dd0be4aa2a9177b39fae6f40492a8d320e1af85581ff64bd72590da1",
-      "md5": "888f125f586f3f4ec8241d253cdf4b91",
-      "bytes": 2214176,
-      "mtimeMs": 1798480939693,
-      "uploadedAt": "2026-12-28T18:04:22.434Z"
+      "sha256": "4f9759227cf05b4b787ac5b5b81922f6f789b371490bbab8ff4d390e3b722942",
+      "md5": "ad38230cc4dc682c68eeab02a7521b3c",
+      "bytes": 2212287,
+      "mtimeMs": 1798566897323,
+      "uploadedAt": "2026-12-29T17:55:20.321Z"
     },
     "pdfs/postcards/ocr_alexander_praise_postcards.pdf": {
-      "sha256": "611abcd289006fbb48ba92b159c55f9b6727e92ee9906099752e368814442574",
-      "md5": "b1d5d9c694b9e8891ed13bdabe636154",
-      "bytes": 2213344,
-      "mtimeMs": 1798480898406,
-      "uploadedAt": "2026-12-28T18:04:22.447Z"
+      "sha256": "53229b3042117c0d25abe37c7771f91da4116e8dd181d30cdbc3cc8f74fc8e9f",
+      "md5": "acae33a1d02b7cd1fc4f98fe90ef3a8a",
+      "bytes": 2209734,
+      "mtimeMs": 1798566868680,
+      "uploadedAt": "2026-12-29T17:55:20.836Z"
     },
     "pdfs/postcards/aqa_migration_empires_praise_postcards.pdf": {
-      "sha256": "10564253f0e1fa3fe2353cbf77c95d3940631467d3ac2eb2c38d38b1cd71f635",
-      "md5": "5a6c3192cfd7dff590c195e7e246e633",
-      "bytes": 2302087,
-      "mtimeMs": 1798481026334,
-      "uploadedAt": "2026-12-28T18:04:22.462Z"
+      "sha256": "f9423618ab9e862976900d05bb08939b32f2dd1fa0f040e96cb15069d20b94f9",
+      "md5": "e4ae3e9c35b24ff2b1d5651bb98a6ce0",
+      "bytes": 2297100,
+      "mtimeMs": 1798566861162,
+      "uploadedAt": "2026-12-29T17:55:19.207Z"
     },
     "pdfs/postcards/aqa_power_people_praise_postcards.pdf": {
-      "sha256": "a48063865ead2bc84c4870fa10cc3eff94d9c4a83d59436e6ed414e89b129113",
-      "md5": "8c4fc1707e1dc5a3f838e1dba486b4a6",
-      "bytes": 3028100,
-      "mtimeMs": 1798481019172,
-      "uploadedAt": "2026-12-28T18:04:22.469Z"
+      "sha256": "d522874bccb950a54edb3b0f7f588473692fd11e2fb0a3763303450a96d02f4d",
+      "md5": "29eb203dba88a1f202f576d79f541710",
+      "bytes": 3023785,
+      "mtimeMs": 1798566852711,
+      "uploadedAt": "2026-12-29T17:55:19.547Z"
     },
     "pdfs/postcards/richard_and_john_praise_postcards.pdf": {
-      "sha256": "cfea987454dbf8eab58edd316b4d23b2fbbca6fd269d82927d5dd228f06d297e",
-      "md5": "efd0d0fc4ee3ab4b0876b304da090a87",
-      "bytes": 2939894,
-      "mtimeMs": 1798481011402,
-      "uploadedAt": "2026-12-28T18:04:22.479Z"
+      "sha256": "751fd6c7707496279f50a20a6ee5bc67eaa6fc46bf6468ff6483932ed28d16c8",
+      "md5": "55ab25e1607bab62df062234060eeea2",
+      "bytes": 2933260,
+      "mtimeMs": 1798566844576,
+      "uploadedAt": "2026-12-29T17:55:20.905Z"
     },
     "pdfs/postcards/ks2_early_islamic_baghdad_praise_postcards.pdf": {
-      "sha256": "2661b4c38dcd3780c723b09501cc70e2374a46c6405be7bec5e380f83e44f739",
-      "md5": "42a3f7b3ecc77a5ce0d68a4fc8999564",
-      "bytes": 3088180,
-      "mtimeMs": 1798481040256,
-      "uploadedAt": "2026-12-28T18:04:22.497Z"
+      "sha256": "9e9079b970ddead2ea03e1c56f067a892d0b3df71c9590b3ea66ee591fc0d196",
+      "md5": "4531577f840359015d75d579fde6d8dc",
+      "bytes": 3085380,
+      "mtimeMs": 1798566891537,
+      "uploadedAt": "2026-12-29T17:55:20.346Z"
     },
     "pdfs/postcards/medieval_world_connected_praise_postcards.pdf": {
-      "sha256": "3ccec9ce244ba166744e914f27a90280ee37511afb48f059ced7cddca8d00bfa",
-      "md5": "b8541bc011ea9535cd153847bbe27252",
-      "bytes": 2328764,
-      "mtimeMs": 1798481032993,
-      "uploadedAt": "2026-12-28T18:04:22.543Z"
+      "sha256": "c31cae72de86f50ad09ff4450a39359316c6fb62eb8cd298e5c6f797d19546a6",
+      "md5": "4e952fd8379eb2a9413cb40a9577e825",
+      "bytes": 2322691,
+      "mtimeMs": 1798566875402,
+      "uploadedAt": "2026-12-29T17:55:20.722Z"
     },
     "pdfs/postcards/water_and_sanitation_praise_postcards.pdf": {
-      "sha256": "afc4a33fd2f9273f74beccde6c08c5563fb1afbbf95f24582fec0b9133950fde",
-      "md5": "4204f3a1e3283f279a48fc7f82ce9cfa",
-      "bytes": 3611022,
-      "mtimeMs": 1798480925942,
-      "uploadedAt": "2026-12-28T18:04:22.624Z"
+      "sha256": "f1f60f944f54f71c70d726f87847d0fc438f1d2c8b5bc59ece3c574a66df0559",
+      "md5": "3f20159207939cfc42b37b4561668413",
+      "bytes": 3612266,
+      "mtimeMs": 1798566884771,
+      "uploadedAt": "2026-12-29T17:55:21.029Z"
     },
     "pdfs/weimar_nazi_germany_section_b_markscheme.pdf": {
-      "sha256": "fb003f42e4d6a18cdc7200cffc14ed8b18f0ff83e83e639568336de40e7b4aa3",
-      "md5": "aba42461a5f3bb70a4e2c0a5f7c21265",
-      "bytes": 338121,
-      "mtimeMs": 1798545428602,
-      "uploadedAt": "2026-12-29T11:58:21.013Z"
+      "sha256": "a0104e6244996ba30875f3ecc7ff6e5c30e6a670b7c07a7b3542673e67fe4b1f",
+      "md5": "2f8e0c964767f5456a6a6e9945dd778e",
+      "bytes": 338196,
+      "mtimeMs": 1798563608613,
+      "uploadedAt": "2026-12-29T17:01:42.207Z"
     },
     "pdfs/weimar_nazi_germany_section_b_assessment_booklet.pdf": {
-      "sha256": "540b0b34fa7db002b82bf72e2f70471e037a618403a11137b6eff9a4a85ac0ad",
-      "md5": "79ed4dfc4796619b56d4efdac9cbdc89",
-      "bytes": 1119863,
-      "mtimeMs": 1798545427122,
-      "uploadedAt": "2026-12-29T11:58:21.118Z"
+      "sha256": "63b282bb9d3b840ded4dcd5770da3e56659c6939185defeadf8f0ca7d7cf8d8f",
+      "md5": "cabee6f6678fededf00a030fc3a834fe",
+      "bytes": 1127856,
+      "mtimeMs": 1798563607063,
+      "uploadedAt": "2026-12-29T17:01:42.002Z"
     },
     "pdfs/weimar_nazi_germany_section_b_sources_insert.pdf": {
-      "sha256": "81c35b0b83921d2b80cf6e8eaba982d472c2458bfee6acfc526faf0906d70187",
-      "md5": "4af4801f53002400aabc4465de522780",
+      "sha256": "a7150f7f6ab6baa7938e1aef6133cdb324bba82d480e08a1d28653794b869e0d",
+      "md5": "da946176e63f899660712e8580c287c1",
       "bytes": 2196046,
-      "mtimeMs": 1798545423188,
-      "uploadedAt": "2026-12-29T11:58:21.163Z"
+      "mtimeMs": 1798563602804,
+      "uploadedAt": "2026-12-29T17:01:42.344Z"
     },
     "pdfs/russia_soviet_union_section_b_markscheme.pdf": {
-      "sha256": "9e05725d1e6772463958a3866a8cd6a6d26957ddd006e535dd0933520d30d7c0",
-      "md5": "03b4e3e3f1672d76b14ad5276012fae5",
-      "bytes": 329440,
-      "mtimeMs": 1798545438818,
-      "uploadedAt": "2026-12-29T11:58:21.800Z"
+      "sha256": "aab20e7baf9d3ed068a17315eb435da93c1df7b4424a6c9f26f79caf4998897a",
+      "md5": "b3538e5e2475c7cea100a56a24632a25",
+      "bytes": 329232,
+      "mtimeMs": 1798564436080,
+      "uploadedAt": "2026-12-29T17:14:22.757Z"
     },
     "pdfs/russia_soviet_union_section_b_assessment_booklet.pdf": {
-      "sha256": "ff6aaa0723dcf831a07a2126ba662f7b15f56910379f9d0c9641d1d7e30ecac9",
-      "md5": "48d15f613e89b174db7a5be7c1870222",
-      "bytes": 1179442,
-      "mtimeMs": 1798545437364,
-      "uploadedAt": "2026-12-29T11:58:21.917Z"
+      "sha256": "4279aa144b6876bfd2b8ef32405b503f24065fd442d3c39ca4c6b1fa68c24b5d",
+      "md5": "e7f5569299fa5a62c66a000c11799255",
+      "bytes": 1190362,
+      "mtimeMs": 1798564434394,
+      "uploadedAt": "2026-12-29T17:14:22.704Z"
     },
     "pdfs/russia_soviet_union_section_b_sources_insert.pdf": {
-      "sha256": "7fb48bc1d78da0c6df4f8054e82e66b1e0afea4c9b713eeaa92e33cbd4f89899",
-      "md5": "e40bfdd1dceba3515d2a3426babc27a7",
-      "bytes": 1917792,
-      "mtimeMs": 1798545433863,
-      "uploadedAt": "2026-12-29T11:58:21.953Z"
+      "sha256": "21954e98214c1913186ed76a9a94eff9aec53b2cf917c2211d8a4fb091521ac1",
+      "md5": "dae5fcc6f829451c4afe7c47248a8afe",
+      "bytes": 1917160,
+      "mtimeMs": 1798564428116,
+      "uploadedAt": "2026-12-29T17:14:22.845Z"
     },
     "pdfs/russia_soviet_union_pupil_workbook_master.pdf": {
       "sha256": "e0f51e280fbe8c038d233a750d040b45b7ce1280868b3837150e89474d69c460",
@@ -18876,18 +18876,18 @@
       "uploadedAt": "2026-12-29T01:32:54.031Z"
     },
     "pdfs/eee_assessment_pack_markscheme.pdf": {
-      "sha256": "9a1eb17f82b93bddc5d04b54b96af1748d62f015480cd93925340541dca9dc2d",
-      "md5": "041fcfeaa5096a58f26e0d2ac50addbd",
-      "bytes": 220655,
-      "mtimeMs": 1798543902568,
-      "uploadedAt": "2026-12-29T11:31:47.672Z"
+      "sha256": "74a713003b638cc10d5ef153587d9e3ae146dcfd5ea42bc39064485616381983",
+      "md5": "b74d4a7969ab2873c24e181cfd6e3d7e",
+      "bytes": 222691,
+      "mtimeMs": 1798563596571,
+      "uploadedAt": "2026-12-29T17:01:41.107Z"
     },
     "pdfs/eee_assessment_pack.pdf": {
-      "sha256": "13d4ad559bc00380e6f138e0bb34ef46b963b287989735e9b86385b3a70a33ee",
-      "md5": "adc7f79d8773165a6b59f068ccbac262",
-      "bytes": 1303549,
-      "mtimeMs": 1798543900278,
-      "uploadedAt": "2026-12-29T11:31:47.695Z"
+      "sha256": "741c9a76fc9734e2e0e26c48b2570b79ee4a6a0ef907e0b9b8969f95317f2f24",
+      "md5": "db91ab36dfe433c1254c1ec28942c8c3",
+      "bytes": 1306652,
+      "mtimeMs": 1798563593534,
+      "uploadedAt": "2026-12-29T17:01:41.352Z"
     },
     "pdfs/eee_pupil_workbook_MASTER.pdf": {
       "sha256": "174a5f31ef46f1e5c12334349c5b5d652ba22e33d90571e212fdf25f72974604",
@@ -18897,25 +18897,25 @@
       "uploadedAt": "2026-12-29T02:21:58.851Z"
     },
     "pdfs/usa_section_b_markscheme.pdf": {
-      "sha256": "eea2cf7ef27196f2b20c4dcb06f9a8af5fedb4901e29a5a68b95930d4709b148",
-      "md5": "0e5c5ec65ea4c2f3fa8a71b66452d9dd",
-      "bytes": 330267,
-      "mtimeMs": 1798545448556,
-      "uploadedAt": "2026-12-29T11:58:23.544Z"
+      "sha256": "a36314da85331f1d45e0dabb2a5a18e28c28c5370f62b8954bae8e9c4671767d",
+      "md5": "787156087e97c3b011cb899be167f1c3",
+      "bytes": 330208,
+      "mtimeMs": 1798563646710,
+      "uploadedAt": "2026-12-29T17:01:41.926Z"
     },
     "pdfs/usa_section_b_assessment_booklet.pdf": {
-      "sha256": "f91f8df819e2dce81e54f8df650ae35c259dbeec98ae22df94894b46e38dbbea",
-      "md5": "7721ff58ed88cb3e42c4ca3f8ece77b6",
-      "bytes": 1116833,
-      "mtimeMs": 1798545447115,
-      "uploadedAt": "2026-12-29T11:58:23.581Z"
+      "sha256": "fad9aa4b90da48be501efb941a86de8653ce9cdbfdd40668650b7ff5b522106e",
+      "md5": "66ef8c0cdd0afa3169aa499ff694cea2",
+      "bytes": 1127736,
+      "mtimeMs": 1798563645154,
+      "uploadedAt": "2026-12-29T17:01:41.950Z"
     },
     "pdfs/usa_section_b_sources_insert.pdf": {
-      "sha256": "27ae6e04c1862a468c0cb9460b71697aa6648bd380ed635d98228b5cf5808f26",
-      "md5": "c596758069343c8098c84a7ae1389542",
-      "bytes": 601589,
-      "mtimeMs": 1798545443326,
-      "uploadedAt": "2026-12-29T11:58:23.574Z"
+      "sha256": "e23b2357daf563a70d3e61ba74164a3439be083b0fa742de0b07d4a87aca1c76",
+      "md5": "8259ea78e614d3f19be771b8f7da549f",
+      "bytes": 606493,
+      "mtimeMs": 1798563640836,
+      "uploadedAt": "2026-12-29T17:01:41.990Z"
     },
     "pdfs/usa_pupil_workbook_MASTER.pdf": {
       "sha256": "8f0ff37bcab9edb250e2c6c55c7d57ef40702b0426c4d57b324c01e82d02a0c5",
@@ -18932,25 +18932,25 @@
       "uploadedAt": "2026-12-29T02:18:24.212Z"
     },
     "pdfs/maos_china_section_b_markscheme.pdf": {
-      "sha256": "187e81072af6cc8a9688cb1f7c8dd11987eb9c57ceb587a0addde1893c68f88c",
-      "md5": "8682125f7ecff4a5e506a1e5da5252eb",
-      "bytes": 321284,
-      "mtimeMs": 1798545554758,
-      "uploadedAt": "2026-12-29T11:59:25.498Z"
+      "sha256": "067b8b90ad9d39dac0f885d4afd6ab39e3c859ea19532c33b60f06e1520a5070",
+      "md5": "e751f8caf4066e1106aa466564437ca5",
+      "bytes": 321093,
+      "mtimeMs": 1798564446876,
+      "uploadedAt": "2026-12-29T17:14:22.528Z"
     },
     "pdfs/maos_china_section_b_assessment_booklet.pdf": {
-      "sha256": "47b5a03ff835425f6bf2b2987c595b5a3eb492a8195778a4e2a6fa2286f8344a",
-      "md5": "de36a0e4fdfaf8f188f0d5ba142d9112",
-      "bytes": 1127891,
-      "mtimeMs": 1798545553353,
-      "uploadedAt": "2026-12-29T11:59:25.596Z"
+      "sha256": "713eb51ea5e1b8f6e3ea75aff1f0958efc4135e0b3bf2fe2b3ca5709b2453ed5",
+      "md5": "da4d288ceb0b4da7a172f8f7d424e225",
+      "bytes": 1138802,
+      "mtimeMs": 1798564445416,
+      "uploadedAt": "2026-12-29T17:14:22.568Z"
     },
     "pdfs/maos_china_section_b_sources_insert.pdf": {
-      "sha256": "3e5a98dc95497e8ba9989834087f4f695c9d9c85e4f69832de94eff84ba5260a",
-      "md5": "69dcd584437c8a08fb33a60d18da63ef",
-      "bytes": 2545720,
-      "mtimeMs": 1798545550173,
-      "uploadedAt": "2026-12-29T11:59:25.810Z"
+      "sha256": "a6b1ac185b24dc1c215ab09731d2078429ba11f10a966dd3dffe029a095b35cc",
+      "md5": "dc1b2f1b310e6b96fb58251a5c843cba",
+      "bytes": 2549167,
+      "mtimeMs": 1798564441930,
+      "uploadedAt": "2026-12-29T17:14:22.869Z"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-29T17:47:11.962Z",
+  "updatedAt": "2026-12-29T17:51:34.809Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -287142,6 +287142,83 @@
       "bytes": 7437,
       "mtimeMs": 1798566369925,
       "uploadedAt": "2026-12-29T17:47:11.962Z"
+    },
+    "audio/source_tours/masterpiece_bletchley_colossus_1944_v7.mp3": {
+      "sha256": "6f693ab2f8a7eb4fda84dbe85f52b94391392fd416923885601432e30f5e9c5c",
+      "md5": "4fe5cd6dfda50982495b4598878ec51e",
+      "bytes": 908397,
+      "mtimeMs": 1798566607350,
+      "uploadedAt": "2026-12-29T17:51:34.654Z"
+    },
+    "audio/source_tours/masterpiece_berlin_wall_crane_1989_v7.mp3": {
+      "sha256": "ded6ceda7dd50c1b356a17f6d2ad7450c340bed489d5fc9d460c31f92150032d",
+      "md5": "36807edf798626c7e2d88569801f3132",
+      "bytes": 1002093,
+      "mtimeMs": 1798566627184,
+      "uploadedAt": "2026-12-29T17:51:34.670Z"
+    },
+    "audio/source_tours/masterpiece_ribe_viking_longhouse_v7.mp3": {
+      "sha256": "27ea71c094d403fd7fa86cd12472909910004d4552537f87b09ab74f7aa1dac3",
+      "md5": "08de9885a5d59ae83382ca804d849d68",
+      "bytes": 887085,
+      "mtimeMs": 1798566569211,
+      "uploadedAt": "2026-12-29T17:51:34.693Z"
+    },
+    "audio/source_tours/masterpiece_march_on_washington_1963_v7.mp3": {
+      "sha256": "34fa383fc97ae256784f537c27396a619cf6862f7c9446cc30372f7c8eeb9177",
+      "md5": "c52f7b82de058010215165f2b65501c4",
+      "bytes": 1039533,
+      "mtimeMs": 1798566618053,
+      "uploadedAt": "2026-12-29T17:51:34.724Z"
+    },
+    "audio/source_tours/masterpiece_isfahan_shah_mosque_1840_v7.mp3": {
+      "sha256": "8b23b443301f26d3f91c85e539927d719c2154e526ab2686d0b08f997b9cb62b",
+      "md5": "5c81f449bdeae7e9fe8a28dd3c50fa69",
+      "bytes": 944493,
+      "mtimeMs": 1798566565599,
+      "uploadedAt": "2026-12-29T17:51:34.727Z"
+    },
+    "audio/source_tours/masterpiece_nightingale_scutari_1856_v7.mp3": {
+      "sha256": "a522a6606b156d8f7e585f2e3fc26b418bbd6c77a8a5020e6feafe2aa4670795",
+      "md5": "e82ae6672a0c5c8333c816920d1a19a5",
+      "bytes": 943149,
+      "mtimeMs": 1798566595598,
+      "uploadedAt": "2026-12-29T17:51:34.772Z"
+    },
+    "audio/source_tours/masterpiece_benin_brass_plaque_v7.mp3": {
+      "sha256": "a2e584680b36d5b506aeaa79c51ba1d3ff18759953a83ff416e5456f1160529d",
+      "md5": "513b76dd0dd61d8a843272d7cf31e357",
+      "bytes": 938733,
+      "mtimeMs": 1798566574552,
+      "uploadedAt": "2026-12-29T17:51:34.773Z"
+    },
+    "audio/source_tours/masterpiece_kitty_hawk_flight_1903_v7.mp3": {
+      "sha256": "4c836c72c4eff39524d9a04ef75d42e9ec0548c53d0744c98eaf35ebad20fe05",
+      "md5": "e5c0cb7621a78a63f295373216b2dd08",
+      "bytes": 879021,
+      "mtimeMs": 1798566600912,
+      "uploadedAt": "2026-12-29T17:51:34.788Z"
+    },
+    "audio/source_tours/masterpiece_philae_temple_isis_v7.mp3": {
+      "sha256": "78d6edb3930447c71b9cdd2146a0b3fa6d1b2d4d71851f8752fa652a174350a5",
+      "md5": "d2016b22ac36efcee83f06f0db5d1a5b",
+      "bytes": 882861,
+      "mtimeMs": 1798566560699,
+      "uploadedAt": "2026-12-29T17:51:34.789Z"
+    },
+    "audio/source_tours/masterpiece_iron_bridge_coalbrookdale_v7.mp3": {
+      "sha256": "a88576f5725f5cc721737469193061d27634d2b6e0497b20ccb6854a5583c164",
+      "md5": "b60c386e78dcd79a6966450ecf78f76a",
+      "bytes": 921453,
+      "mtimeMs": 1798566585848,
+      "uploadedAt": "2026-12-29T17:51:34.808Z"
+    },
+    "audio/source_tours/masterpiece_cape_sounion_poseidon_v7.mp3": {
+      "sha256": "98ae41c93ffa271b71f5760cccc1917b273799f75cc81e6aa0b35a335695a083",
+      "md5": "40a3650bb3d9aecbcbf8584148e8e4ba",
+      "bytes": 841197,
+      "mtimeMs": 1798566562792,
+      "uploadedAt": "2026-12-29T17:51:34.809Z"
     }
   }
 }

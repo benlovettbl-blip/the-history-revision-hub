@@ -140,7 +140,7 @@ function renderMiniMockSpread(ktId, startPage, totalPages = 16) {
   const booklet = EEE_BOOKLETS[ktId];
   const mm = booklet.miniMock;
   const endPage = startPage + 1;
-  const rightLabel = `${ktId} Closed-Book Mini-Mock (16m) &bull; Companion Assessment Pack`;
+  const rightLabel = `${ktId} Mini-Mock (16m) &bull; Exam Practice &amp; Assessment Pack`;
 
   return `
   <!-- PAGE ${startPage}: ${ktId} CLOSED-BOOK MINI-MOCK — Q1(a), Q1(b) & Q2 START -->
@@ -250,7 +250,7 @@ function renderBonus16mSpread(ktId, startPage, totalPages = 16) {
   const booklet = EEE_BOOKLETS[ktId];
   const bpB = booklet.consolidation.blueprintB;
   const endPage = startPage + 1;
-  const rightLabel = `${ktId} Bonus 16-Mark Essay (0 SPaG) &bull; Companion Assessment Pack`;
+  const rightLabel = `${ktId} Bonus 16-Mark Essay (0 SPaG) &bull; Exam Practice &amp; Assessment Pack`;
 
   return `
   <!-- PAGE ${startPage}: ${ktId} BONUS 16-MARK EVALUATIVE ESSAY (START) -->
@@ -362,7 +362,7 @@ function renderFeatureBankPage(drills, pageNum, partLabel, startIdx, totalPages 
         ${drillsHtml}
       </div>
 
-      ${renderFooter(pageNum, 'Closed-Book Q1 Feature Retrieval Bank (24m) &bull; Companion Assessment Pack', totalPages)}
+      ${renderFooter(pageNum, 'Q1 Feature Retrieval Bank (24m) &bull; Exam Practice &amp; Assessment Pack', totalPages)}
     </div>
   </div>`;
 }
@@ -378,7 +378,7 @@ function buildAssessmentPackHtml() {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Early Elizabethan England (1558–88) — Companion Closed-Book Assessment Pack</title>
+  <title>Early Elizabethan England (1558–88) — Exam Practice &amp; Assessment Pack</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
@@ -479,7 +479,7 @@ function buildAssessmentPackHtml() {
       <!-- 3. Airy Title Block (No Dark Box) -->
       <div style="text-align: center; padding: 3px 0 2px; flex-shrink: 0;">
         <div style="font-family: 'Inter', sans-serif; font-size: 7.9pt; font-weight: 900; letter-spacing: 0.9px; text-transform: uppercase; color: #991b1b; margin-bottom: 2px;">
-          Companion Closed-Book Assessment Pack &bull; 120 Marks &bull; 16 Pages
+          Companion Exam Practice &amp; Assessment Pack &bull; 120 Marks &bull; 16 Pages
         </div>
         <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 20pt; font-weight: 900; line-height: 1.08; color: #0f172a; margin: 0;">
           Early Elizabethan England, 1558&ndash;88
@@ -500,12 +500,12 @@ function buildAssessmentPackHtml() {
           </div>
         </div>
         <div style="display: flex; flex-direction: column; justify-content: center; gap: 5px;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #0f284e;">Closed-Book Assessment Booklet</div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #0f284e;">Exam Practice &amp; Assessment Booklet</div>
           <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 13.0pt; font-weight: 900; color: #0f172a; line-height: 1.15;">
             Separate From Lesson Workbooks
           </div>
           <p style="font-family: 'Lora', Georgia, serif; font-size: 9.7pt; line-height: 1.38; color: #0f172a; margin: 0;">
-            Keep this booklet separate from your three 12-page Skills-First Pupil Workbooks for timed, closed-book assessments whenever your teacher chooses.
+            Use this booklet alongside your three 12-page Skills-First Pupil Workbooks for independent homework, exam practice, or timed closed-book assessments.
           </p>
           <p style="font-family: 'Lora', Georgia, serif; font-size: 9.7pt; line-height: 1.38; color: #0f172a; margin: 0;">
             Zero question overlap with lesson practice &mdash; 100% factual recall, zero sources, and zero SPaG marks.
@@ -547,7 +547,7 @@ function buildAssessmentPackHtml() {
       <!-- 6. Closed-Book Assessment Schedule & Score Tracker -->
       <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
         <div style="background: #0f172a; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.7pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; padding: 3.5px 9px; display: flex; justify-content: space-between;">
-          <span>Closed-Book Assessment Schedule &amp; Score Tracker</span>
+          <span>Exam Practice &amp; Assessment Schedule &amp; Score Tracker</span>
           <span>Total Available: 120 Marks</span>
         </div>
         <table style="width: 100%; border-collapse: collapse; border: 1.3px solid #0f172a; border-top: none; font-size: 8.4pt; flex: 1;">
@@ -585,7 +585,7 @@ function buildAssessmentPackHtml() {
         </table>
       </div>
 
-      ${renderFooter(1, 'Early Elizabethan England (1558–88) &bull; Companion Assessment Pack', totalPages)}
+      ${renderFooter(1, 'Early Elizabethan England (1558–88) &bull; Exam Practice &amp; Assessment Pack', totalPages)}
     </div>
   </div>
 
@@ -687,7 +687,7 @@ function buildAssessmentPackHtml() {
         </div>
       </div>
 
-      ${renderFooter(16, 'Early Elizabethan England (1558–88) &bull; Companion Assessment Pack', totalPages)}
+      ${renderFooter(16, 'Early Elizabethan England (1558–88) &bull; Exam Practice &amp; Assessment Pack', totalPages)}
     </div>
   </div>
 
@@ -728,7 +728,7 @@ function buildAssessmentPackMarkSchemeHtml() {
     return `
       <div class="q-card${ktIdx > 0 ? ' break-page' : ''}" style="border-color: #0f766e;">
         <div class="page-pill-row">
-          <span class="page-pill" style="background: #0f766e;">Assessment Pack Pages ${mmStart}–${mmStart + 1}</span>
+          <span class="page-pill" style="background: #0f766e;">Exam Practice &amp; Assessment Pack Pages ${mmStart}–${mmStart + 1}</span>
           <span class="spec-pill">${ktId} Closed-Book Mini-Mock &bull; 16 Marks &bull; 25 Minutes</span>
         </div>
         <div class="q-title">${cleanEsc(mm.title)}</div>
@@ -776,7 +776,7 @@ function buildAssessmentPackMarkSchemeHtml() {
 
       <div class="q-card break-page" style="border-color: #b91c1c;">
         <div class="page-pill-row">
-          <span class="page-pill" style="background: #b91c1c;">Assessment Pack Pages ${essayStart}–${essayStart + 1}</span>
+          <span class="page-pill" style="background: #b91c1c;">Exam Practice &amp; Assessment Pack Pages ${essayStart}–${essayStart + 1}</span>
           <span class="spec-pill">${ktId} Bonus 16-Mark Evaluative Essay &bull; 0 SPaG &bull; 25 Minutes</span>
         </div>
         <div class="q-title">Question 3 &bull; How Far Do You Agree? [16 Marks]</div>
@@ -813,7 +813,7 @@ function buildAssessmentPackMarkSchemeHtml() {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Early Elizabethan England (1558–88) — Assessment Pack Mark Scheme &amp; Grade 9 WAGOLLs</title>
+  <title>Early Elizabethan England (1558–88) — Exam Practice &amp; Assessment Pack Mark Scheme &amp; Grade 9 WAGOLLs</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
@@ -823,8 +823,8 @@ function buildAssessmentPackMarkSchemeHtml() {
   <div class="ms-header">
     <div>
       <div style="font-size: 0.72rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: #facc15;">HistoryStep &bull; Teacher Mark Scheme &amp; Grade 9 WAGOLLs</div>
-      <h1>Early Elizabethan England, 1558–88 &mdash; Assessment Pack Mark Scheme</h1>
-      <div class="meta">Edexcel GCSE (9–1) History Paper 2, Option B4 (1HI0/B4) &bull; Page-Matched to 16-Page Closed-Book Assessment Pack (120 Marks)</div>
+      <h1>Early Elizabethan England, 1558–88 &mdash; Exam Practice &amp; Assessment Pack Mark Scheme</h1>
+      <div class="meta">Edexcel GCSE (9–1) History Paper 2, Option B4 (1HI0/B4) &bull; Page-Matched to 16-Page Exam Practice &amp; Assessment Pack (120 Marks)</div>
     </div>
     <div style="text-align: right; font-size: 0.76rem; color: #e2e8f0;">
       <div><strong>3 &times; 16m Mini-Mocks</strong> (48m)</div>
@@ -835,7 +835,7 @@ function buildAssessmentPackMarkSchemeHtml() {
   ${sections}
   <div class="q-card break-page" style="border-color: #4f46e5;">
     <div class="page-pill-row">
-      <span class="page-pill" style="background: #4f46e5;">Assessment Pack Pages 14–15</span>
+      <span class="page-pill" style="background: #4f46e5;">Exam Practice &amp; Assessment Pack Pages 14–15</span>
       <span class="spec-pill">Closed-Book Q1 Feature Retrieval Bank &bull; 12 &times; 2m = 24 Marks</span>
     </div>
     <div class="q-title">Pages 14–15 &bull; Q1 Feature Retrieval Bank (Model Answers)</div>

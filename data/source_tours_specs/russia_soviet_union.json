@@ -2547,6 +2547,320 @@
           "text": "Pull back across the packed courtyard. Hoping to break Islamic traditions and draw Central Asian women into Soviet cotton mills and schools, the abrupt state campaign sparked fierce local resistance and tragic honour killings."
         }
       ]
+    },
+    {
+      "id": "rsu_kt1_wb_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "rsu_kt1_wb_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l03_b3_red_guards_factory.jpg"
+      ],
+      "title": "Armed Red Guards at the Vulkan Factory, Petrograd (October 1917)",
+      "eyebrow": "PAPER 3 Q3(a) SOURCE TOUR • PETROGRAD PHOTOGRAPH (OCT 1917)",
+      "image": "/images/russia_soviet_union/l03_b3_red_guards_factory.jpg",
+      "credit": "Vulkan Engineering Works Red Guard Group Photograph, Petrograd (October 1917, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hand-Painted Factory Banner",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 18,
+          "text": "Check that canvas banner slung behind the men: it identifies them as the Red Guard of the Vulkan engineering factory in Petrograd."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pistols, Rifles & Maxim Gun",
+          "scale": 2,
+          "originX": 30,
+          "originY": 82,
+          "text": "Drop down to the front row. Ordinary workers in caps and dark coats hold revolvers, rifles, and a wheeled Maxim machine gun with ammunition belts."
+        },
+        {
+          "id": "b3",
+          "label": "3. Weighing Its Limits",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 50,
+          "text": "This staged group portrait confirms disciplined Bolshevik firepower inside Petrograd factories. Yet it cannot reveal how badly Kerensky had lost the city garrison. Which wider events made this takeover succeed?"
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "What does this October 1917 Petrograd factory photograph prove about Bolshevik strength—and what weaknesses of the Provisional Government does it miss?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "rsu_kt1_wb_src_c_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "rsu_kt1_wb_source_c"
+      ],
+      "title": "Examiner's Provenance Note: Lenin in Rabochy Put (October 1917)",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN EXTRACT",
+      "credit": "Vladimir Lenin, Rabochy Put, Petrograd (October 1917, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pause on who wrote this piece and where it ran: Lenin, urging immediate revolt inside his own party paper, Rabochy Put, in October 1917. That propaganda purpose limits how fairly it describes Kerensky, yet its slogans—peace, bread, and land—expose exactly why impatient crowds backed a coup. Does urgent leadership explain victory, or did Trotsky’s planning matter more?"
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "Why does Lenin’s October 1917 newspaper call help explain Bolshevik appeal—yet require testing against his urgent political purpose?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "rsu_kt2_wb_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "rsu_kt2_wb_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l06_src_a_bolshevik_poster_vrangel.jpg"
+      ],
+      "title": "“Have You Volunteered?” Recruitment Poster by Dmitry Moor (June 1920)",
+      "eyebrow": "PAPER 3 Q3(a) SOURCE TOUR • RED ARMY POSTER (JUNE 1920)",
+      "image": "/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
+      "credit": "Dmitry Moor, Political Department of the Revolutionary Military Council, Moscow (June 1920, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pointing Straight at the Viewer",
+          "scale": 2.05,
+          "originX": 35,
+          "originY": 34,
+          "text": "A staring Red Army soldier thrusts his finger straight off the paper, wearing the pointed Budenovka cap crowned with a bright red star."
+        },
+        {
+          "id": "b2",
+          "label": "2. Smoking Factories & Call to Arms",
+          "scale": 1.85,
+          "originX": 64,
+          "originY": 58,
+          "text": "Behind his bayonet, scarlet factory chimneys pour black smoke while bold lettering asks in Russian whether you have volunteered—turning survival into personal duty."
+        },
+        {
+          "id": "b3",
+          "label": "3. Weighing Its Limits",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 50,
+          "text": "Designed in Moscow to rally recruits during June 1920, this poster exposes the regime’s propaganda skill. Still, a vivid recruitment call cannot prove citizens actually volunteered rather than facing harsh conscription. How reliable is state art on Civil War victory?"
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "What does Dmitry Moor’s 1920 poster show about Bolshevik propaganda—and what coercive reality of Red Army recruitment does it leave out?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "rsu_kt2_wb_src_c_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "rsu_kt2_wb_source_c"
+      ],
+      "title": "Examiner's Provenance Note: General Denikin on White Failure (1922)",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN EXTRACT",
+      "credit": "General Anton Denikin, The Russian Turmoil (1922, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Weigh the honesty of a defeated commander: Anton Denikin published these memoirs in 1922, two years after losing the Southern front. Admitting that monarchists clashed with liberals and officers alienated peasants by returning land rings remarkably credible. Even so, blaming rival generals and weak Allied aid helped protect his own reputation—what Red strengths does his lament downplay?"
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "Why are Denikin’s 1922 admissions about White disunity unusually valuable—and what might a defeated commander be trying to excuse?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "rsu_kt3_wb_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "rsu_kt3_wb_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l10_b2_moscow_show_trials_1936.jpg"
+      ],
+      "title": "Secret NKVD Troika Execution Protocol, Kharkiv (8 November 1937)",
+      "eyebrow": "PAPER 3 Q3(a) ARCHIVAL RECORD • NKVD PROTOCOL (NOV 1937)",
+      "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
+      "credit": "Special NKVD Troika Protocol No. 2.23, Kharkiv Oblast (8 November 1937, Archive Record, Public Domain)",
+      "styleSuffix": "speaking in a quiet, measured, dignified British documentary voice, respectful and reflective with unhurried pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Typed File Number & Charges",
+          "scale": 1.9,
+          "originX": 32,
+          "originY": 34,
+          "text": "This faded sheet is dated the eighth of November 1937. Typed under the left column, Case thirty-four lists a sixty-three-year-old Ukrainian prisoner charged with counter-revolutionary crimes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Spaced Capitals of the Verdict",
+          "scale": 2.05,
+          "originX": 69,
+          "originY": 52,
+          "text": "Opposite the charge, one stark Russian word stands spaced out across the margin: execute by shooting, followed by confiscation of property and the secretary’s scrawled signature."
+        },
+        {
+          "id": "b3",
+          "label": "3. Weighing Its Limits",
+          "scale": 1.32,
+          "originX": 50,
+          "originY": 48,
+          "text": "Because this internal troika extract was never meant for public eyes, it provides chilling proof of mass, extra-legal terror. Yet one Ukrainian case file alone cannot establish Stalin’s wider motives behind purging the party and army. What other evidence completes that picture?"
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "Why does an internal November 1937 NKVD execution extract carry high evidential weight—yet still leave the wider causes of the Terror unexplained?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "rsu_kt3_wb_src_c_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "rsu_kt3_wb_source_c"
+      ],
+      "title": "Examiner's Provenance Note: Fitzroy Maclean on the 1938 Show Trial (1951)",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN EXTRACT",
+      "credit": "Fitzroy Maclean, Eastern Approaches (1951, Public Domain)",
+      "styleSuffix": "speaking in a quiet, measured, dignified British documentary voice, respectful and reflective with unhurried pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Note both vantage point and hindsight here. British diplomat Fitzroy Maclean sat inside Moscow’s House of Unions in March 1938, witnessing Bukharin recite bizarre confessions under Stalin’s gaze. That eyewitness access vividly captures courtroom theatre and elite fear. Yet writing in 1951 during the Cold War, an outsider could neither see prison interrogations nor prove every motive driving the Great Terror."
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "How does Maclean’s seat in the 1938 courtroom strengthen his account—and how might his 1951 Cold War perspective limit it?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "rsu_kt4_wb_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "rsu_kt4_wb_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l14_b2_dnieproges_hydro_dam.jpg"
+      ],
+      "title": "Dnieproges Hydroelectric Dam Construction (1932)",
+      "eyebrow": "PAPER 3 Q3(a) SOURCE TOUR • SOVIET CONSTRUCTION PHOTO (1932)",
+      "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
+      "credit": "Official Soviet State Construction Photograph, Dnieper River (1932, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Timber Towers & River Cranes",
+          "scale": 2,
+          "originX": 42,
+          "originY": 22,
+          "text": "Towering cranes and dark timber scaffolds crown the concrete wall spanning the Dnieper—real physical engineering designed to power southern Soviet industry."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sweeping Rail Trestle & Tiny Figures",
+          "scale": 1.95,
+          "originX": 36,
+          "originY": 78,
+          "text": "Follow that curving twin rail line along the churning river below. Human figures in the corner look tiny beside raw concrete buttresses poured under punishing First Five-Year Plan deadlines."
+        },
+        {
+          "id": "b3",
+          "label": "3. Weighing Its Limits",
+          "scale": 1.28,
+          "originX": 50,
+          "originY": 50,
+          "text": "Official state photography confirms genuine industrial scale and electrical ambition. However, this triumphant wide shot deliberately omits exhaustion, injuries, foreign engineers, and forced labour across other projects. What human cost lies outside the camera frame?"
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "What real achievements of the First Five-Year Plan does this 1932 dam photograph confirm—and what human costs remain invisible outside the frame?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
+    },
+    {
+      "id": "rsu_kt4_wb_src_c_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "rsu_kt4_wb_source_c"
+      ],
+      "title": "Examiner's Provenance Note: British Embassy Dispatch, Moscow (June 1932)",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN EXTRACT",
+      "credit": "Confidential British Embassy Dispatch to Foreign Office, Moscow (21 June 1932, Crown Copyright / Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Look closely at the audience for this June 1932 dispatch: confidential Foreign Office staff in London, not newspaper readers. Without needing to win a propaganda battle, British diplomats bluntly documented jammed railways, falsified figures, and starved workers. Still, sceptical foreign observers watching from Moscow could miss real heavy-industry gains beyond the urban chaos—how do you balance both records?"
+        }
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "Why does a confidential June 1932 embassy dispatch carry strong reliability—yet still risk understating real Soviet industrial output?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
     }
   ]
 }

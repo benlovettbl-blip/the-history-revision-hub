@@ -62,12 +62,19 @@ async function run() {
   }
   console.log('✅ [2/7] 4/4 Section B Capstones aligned & accurate Yangtze swim framing verified.');
 
-  // [3/7] All 8 referenced Mao's China R2 Studio Audio Tours exist in source_tours + R2 manifest
+  // [3/7] All 14 referenced Mao's China R2 Studio Audio Tours (6 Workbooks + 8 bespoke Section B Q3(a) Insert tours)
   const tourBundle = JSON.parse(fs.readFileSync(path.join(ROOT, 'public', 'data', 'source_tours', 'maos_china.json'), 'utf8'));
   const r2Audio = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'r2_audio_sync_manifest.json'), 'utf8')).files || {};
+  const sectionBTours = [
+    'mc_kt1_wb_src_b', 'mc_kt1_wb_src_c_note',
+    'mc_kt2_wb_src_b', 'mc_kt2_wb_src_c_note',
+    'mc_kt3_wb_src_b', 'mc_kt3_wb_src_c_note',
+    'mc_kt4_wb_src_b', 'mc_kt4_wb_src_c_note',
+  ];
   const requiredTours = [
-    'mc_l01_src_a', 'mc_l03_src_d', 'mc_l07_src_c', 'mc_l09_banner',
+    'mc_l03_src_d', 'mc_l07_src_c',
     'mc_l09_src_a', 'mc_l11_src_a', 'mc_l13_src_a', 'mc_l15_src_a',
+    ...sectionBTours,
   ];
   for (const tid of requiredTours) {
     const t = tourBundle.tours[tid];
@@ -75,7 +82,7 @@ async function run() {
     const audioRel = String(t.audio_url || t.audio || '').replace(/^\//, '');
     assert(fs.existsSync(path.join(ROOT, 'public', audioRel)) || Boolean(r2Audio[audioRel] || r2Audio['/' + audioRel]), `Missing MP3 for ${tid}`);
   }
-  console.log(`✅ [3/7] All ${requiredTours.length}/8 Mao's China R2 Studio Audio Tours verified.`);
+  console.log(`✅ [3/7] All ${requiredTours.length}/${requiredTours.length} Mao's China R2 Studio Audio Tours verified.`);
 
   // [4/7] All 5 Workbook PDFs + 5 Mark Schemes + 16×2p Lesson Worksheets
   for (const [fname, expP, maxMiB] of [
@@ -189,12 +196,8 @@ async function run() {
     assert(parsed.numpages >= minP && parsed.numpages <= maxP, `${fname} expected ${minP}–${maxP}p, got ${parsed.numpages}p`);
   }
   const insertHtml = fs.readFileSync(path.join(ROOT, 'public', 'units', 'maos_china', 'section_b_sources_insert.html'), 'utf8');
-  for (const needle of [
-    'tour=mc_l01_src_a', 'lesson=lesson_4&amp;eq=3',
-    'lesson=lesson_8&amp;eq=3', 'tour=mc_l09_banner',
-    'lesson=lesson_12&amp;eq=3', 'lesson=lesson_16&amp;eq=3',
-  ]) {
-    assert(insertHtml.includes(needle), `Mao's China Loose Insert missing Option A QR link: ${needle}`);
+  for (const tid of sectionBTours) {
+    assert(insertHtml.includes(`tour=${tid}`), `Mao's China Loose Insert missing bespoke Section B Q3(a) audio tour QR: tour=${tid}`);
   }
   for (const fname of ['section_b_sources_insert.html', 'section_b_assessment_booklet.html', 'section_b_markscheme.html']) {
     const body = fs
@@ -205,7 +208,7 @@ async function run() {
       assert(!rx.test(body), `Mao's China Assessment Pack ${fname} contains banned string "${name}"`);
     }
   }
-  console.log('✅ [6/7] Companion Section B Assessment Pack (8p Insert + 20p Booklet + MS) & 8 live Option A QRs verified.');
+  console.log('✅ [6/7] Companion Section B Exam Practice & Assessment Pack (8p Insert + 20p Booklet + MS) & 8/8 bespoke Q3(a) QRs verified.');
 
   // [7/7] Manifest, Catalog & Page Map Sync
   const manifestSrc = fs.readFileSync(path.join(ROOT, 'src', 'verified_pdf_manifest.js'), 'utf8');

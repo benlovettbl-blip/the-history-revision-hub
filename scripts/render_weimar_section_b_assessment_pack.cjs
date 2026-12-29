@@ -602,7 +602,7 @@ function renderAssessmentFrontCover(coverImgDataUri) {
       <!-- 3. Airy Title Block (No Dark Box) -->
       <div style="text-align: center; padding: 3px 0 2px; flex-shrink: 0;">
         <div style="font-family: 'Inter', sans-serif; font-size: 7.9pt; font-weight: 900; letter-spacing: 0.9px; text-transform: uppercase; color: #991b1b; margin-bottom: 2px;">
-          Companion Closed-Book Section B Assessment Pack &bull; 144 Marks &bull; 20 Pages
+          Companion Exam Practice &amp; Assessment Pack &bull; Paper 3 Section B &bull; 144 Marks &bull; 20 Pages
         </div>
         <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 19.2pt; font-weight: 900; line-height: 1.08; color: #0f172a; margin: 0;">
           Weimar &amp; Nazi Germany, 1918&ndash;1939
@@ -623,12 +623,12 @@ function renderAssessmentFrontCover(coverImgDataUri) {
           </div>
         </div>
         <div style="display: flex; flex-direction: column; justify-content: center; gap: 5px;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #0f284e;">Closed-Book Section B Booklet</div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #0f284e;">Exam Practice &amp; Assessment Booklet</div>
           <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 13.0pt; font-weight: 900; color: #0f172a; line-height: 1.15;">
             Separate From Lesson Workbooks
           </div>
           <p style="font-family: 'Lora', Georgia, serif; font-size: 9.5pt; line-height: 1.38; color: #0f172a; margin: 0;">
-            Keep this booklet separate from your four 12-page Skills-First Pupil Workbooks for timed, closed-book Section B assessments whenever your teacher chooses.
+            Use this booklet alongside your four 12-page Skills-First Pupil Workbooks for independent homework, exam practice, or timed closed-book Section B assessments.
           </p>
           <p style="font-family: 'Lora', Georgia, serif; font-size: 9.5pt; line-height: 1.38; color: #0f172a; margin: 0;">
             <strong>Zero overlap</strong> with lesson practice. Lay the matching 2-page <strong>Loose Insert</strong> flat beside this booklet for zero page flipping.
@@ -677,7 +677,7 @@ function renderAssessmentFrontCover(coverImgDataUri) {
       <!-- 6. Assessment Schedule & Loose Insert Map -->
       <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
         <div style="background: #0f172a; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.7pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; padding: 3.5px 9px; display: flex; justify-content: space-between;">
-          <span>Section B Assessment Schedule &amp; Loose Insert Map</span>
+          <span>Section B Practice &amp; Assessment Schedule &amp; Loose Insert Map</span>
           <span>Total Available: 144 Marks</span>
         </div>
         <table style="width: 100%; border-collapse: collapse; border: 1.3px solid #0f172a; border-top: none; font-size: 8.3pt; flex: 1;">
@@ -709,7 +709,7 @@ function renderAssessmentFrontCover(coverImgDataUri) {
       <div style="border-top: 1.2px solid #cbd5e1; padding-top: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-shrink: 0;">
         <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; line-height: 1.32; color: #334155;">
           <strong style="color: #0f172a;">HistoryStep Independent Curriculum Press</strong> &bull; <code>historystep.co.uk</code><br>
-          All 8 Source B &amp; C Audio Tours live on the Digital Hub (scan QR badges on the Loose Insert). Saddle-stitch A3 booklet: 5 sheets, 20 pages.
+          All 8 Source B &amp; C Q3(a) Audio Tours live on the Digital Hub (scan QR badges on the Loose Insert). Saddle-stitch A3 booklet: 5 sheets, 20 pages.
         </div>
         <div style="display: flex; align-items: center; gap: 6px; flex-shrink: 0;">
           <div style="width: 13.5mm; height: 13.5mm; border: 1.1px solid #0f172a; padding: 1px; background: #ffffff;">${hubQr}</div>
@@ -717,7 +717,7 @@ function renderAssessmentFrontCover(coverImgDataUri) {
         </div>
       </div>
 
-      ${renderFooter(1, 'Weimar & Nazi Germany (1918–1939) • Companion Section B Assessment Pack', 20)}
+      ${renderFooter(1, 'Weimar & Nazi Germany (1918–1939) • Exam Practice & Assessment Pack', 20)}
     </div>
   </div>`;
 }
@@ -747,7 +747,7 @@ function renderAssessmentBackCover() {
               Pearson Edexcel 1HI0/31 &bull; Outside Back Cover
             </div>
             <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 19pt; font-weight: 900; margin: 2px 0 0; color: #0f172a;">
-              Section B Assessment Progress Record
+              Section B Exam Practice &amp; Assessment Record
             </h2>
           </div>
           <div style="font-family: 'Inter', sans-serif; font-size: 8.4pt; font-weight: 800; color: #0f172a; white-space: nowrap;">
@@ -837,7 +837,7 @@ function renderAssessmentBackCover() {
         <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; color: #334155; text-align: center; line-height: 1.32; margin-bottom: 4px;">
           Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited.
         </div>
-        ${renderFooter(20, 'Weimar & Nazi Germany • Paper 3 Section B Assessment Booklet Complete • HistoryStep', 20)}
+        ${renderFooter(20, 'Weimar & Nazi Germany • Paper 3 Section B Exam Practice & Assessment Pack Complete • HistoryStep', 20)}
       </div>
     </div>
   </div>`;
@@ -984,7 +984,7 @@ function buildAssessmentBookletHtml(coverImgDataUri) {
     pagesHtml.push(`
   <div class="page ${cls} interior-monochrome" id="page-${extraP}">
     <div class="page-body-full">
-      ${renderHeaderBar('SECTION B ASSESSMENT PACK &bull; CONTINUATION &amp; REDRAFTING', 'KT / Q: ___________')}
+      ${renderHeaderBar('EXAM PRACTICE &amp; ASSESSMENT PACK &bull; CONTINUATION &amp; REDRAFTING', 'KT / Q: ___________')}
       <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
       ${renderFooter(extraP, 'Label Key Topic and Question Number clearly (e.g. KT2 Q3d) • Additional Exam Continuation Lines • HistoryStep', totalPages)}
     </div>
@@ -998,7 +998,7 @@ function buildAssessmentBookletHtml(coverImgDataUri) {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Weimar &amp; Nazi Germany — Paper 3 Section B Assessment Answer Booklet (20p, 1HI0/31)</title>
+  <title>Weimar &amp; Nazi Germany — Paper 3 Section B Exam Practice &amp; Assessment Pack (20p, 1HI0/31)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&display=swap" rel="stylesheet">
@@ -1178,7 +1178,7 @@ function buildMarkSchemeHtml() {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Paper 3 Section B Assessment Pack — Teacher Mark Scheme &amp; Grade 9 WAGOLLs (KT1&ndash;KT4)</title>
+  <title>Paper 3 Section B Exam Practice &amp; Assessment Pack — Teacher Mark Scheme &amp; Grade 9 WAGOLLs (KT1&ndash;KT4)</title>
   <style>
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
@@ -1206,7 +1206,7 @@ function buildMarkSchemeHtml() {
   </div>
   <div class="banner">
     <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fcd34d; font-weight: 800;">
-      HistoryStep &bull; Companion Tier 3 Paper 3 Section B Assessment Pack &bull; Teacher Mark Scheme
+      HistoryStep &bull; Companion Paper 3 Section B Exam Practice &amp; Assessment Pack &bull; Teacher Mark Scheme
     </div>
     <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
       Weimar &amp; Nazi Germany (1918&ndash;1939): Key Topics 1&ndash;4 Section B Suites

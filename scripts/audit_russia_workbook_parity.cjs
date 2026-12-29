@@ -74,15 +74,21 @@ async function run() {
   }
   console.log('✅ [2/7] 4/4 Section B Capstone Q3(a) Sources B & C match RUSSIA_SECTION_B 1-to-1.');
 
-  // [3/7] All 11 R2 Audio Tours (8 Workbooks + 3 Loose Insert) exist in source_tours + R2 manifest
+  // [3/7] All 16 R2 Audio Tours (8 Workbooks + 8 bespoke Section B Q3(a) Insert tours) exist in source_tours + R2 manifest
   const tourBundle = JSON.parse(fs.readFileSync(path.join(ROOT, 'public', 'data', 'source_tours', 'russia_soviet_union.json'), 'utf8'));
   const r2Audio = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'r2_audio_sync_manifest.json'), 'utf8')).files || {};
+  const sectionBTours = [
+    'rsu_kt1_wb_src_b', 'rsu_kt1_wb_src_c_note',
+    'rsu_kt2_wb_src_b', 'rsu_kt2_wb_src_c_note',
+    'rsu_kt3_wb_src_b', 'rsu_kt3_wb_src_c_note',
+    'rsu_kt4_wb_src_b', 'rsu_kt4_wb_src_c_note',
+  ];
   const requiredTours = [
     'rsu_l01_src_c', 'rsu_l03_src_d',
     'rsu_l05_src_b', 'rsu_l07_banner',
     'rsu_l09_src_a', 'rsu_l11_src_a',
     'rsu_l13_src_b', 'rsu_l15_src_c',
-    'rsu_l06_src_a', 'rsu_l10_src_b', 'rsu_l14_banner',
+    ...sectionBTours,
   ];
   for (const tid of requiredTours) {
     const t = tourBundle.tours[tid];
@@ -222,12 +228,8 @@ async function run() {
     assert(parsed.numpages >= minP && parsed.numpages <= maxP, `${fname} expected ${minP}–${maxP}p, got ${parsed.numpages}p`);
   }
   const insertHtml = fs.readFileSync(path.join(ROOT, 'public', 'units', 'russia_soviet_union', 'section_b_sources_insert.html'), 'utf8');
-  for (const needle of [
-    'tour=rsu_l06_src_a', 'tour=rsu_l10_src_b', 'tour=rsu_l14_banner',
-    'lesson=lesson_1_4&amp;eq=3', 'lesson=lesson_2_4&amp;eq=3',
-    'lesson=lesson_3_4&amp;eq=3', 'lesson=lesson_4_4&amp;eq=3',
-  ]) {
-    assert(insertHtml.includes(needle), `Loose Insert missing expected Option A QR link: ${needle}`);
+  for (const tid of sectionBTours) {
+    assert(insertHtml.includes(`tour=${tid}`), `Loose Insert missing bespoke Section B Q3(a) audio tour QR: tour=${tid}`);
   }
   for (const fname of ['section_b_sources_insert.html', 'section_b_assessment_booklet.html', 'section_b_markscheme.html']) {
     const body = fs
@@ -238,7 +240,7 @@ async function run() {
       assert(!rx.test(body), `Assessment Pack ${fname} contains banned string "${name}"`);
     }
   }
-  console.log('✅ [6/7] Companion Section B Assessment Pack (8p Insert + 20p Booklet + MS) & 8 live Option A QRs verified.');
+  console.log('✅ [6/7] Companion Section B Exam Practice & Assessment Pack (8p Insert + 20p Booklet + MS) & 8/8 bespoke Q3(a) QRs verified.');
 
   // [7/7] Manifest, Catalog & Page Map Sync
   const manifestSrc = fs.readFileSync(path.join(ROOT, 'src', 'verified_pdf_manifest.js'), 'utf8');
