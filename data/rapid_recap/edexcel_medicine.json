@@ -28,9 +28,9 @@
             "Saints, relics & tombs"
           ],
           "color": "#38BDF8",
-          "spoken": "First, priests taught that original sin caused God to send illness, casting out lepers to Lazar houses while pilgrims prayed at saints' tombs.",
+          "spoken": "First, priests blamed illness on God's wrath and original sin, banishing leprosy sufferers to Lazar houses while pilgrims prayed beside saints' relics and tombs.",
           "judgementLine": "Made prayer come before earthly medicine",
-          "judgementSpoken": "Linking sickness with sin convinced ordinary people that mercy from God mattered more than remedies.",
+          "judgementSpoken": "On point one, tying sickness to sin made prayer for God's mercy outweigh earthly remedies.",
           "boost": [
             "Purgatory & patient pain",
             "Grey cloaks & clappers",
@@ -63,9 +63,9 @@
             "1345 planet alignment"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, translated Arabic texts promoted astrology, so doctors consulted Zodiac Man charts before bloodletting and blamed the 1345 planet alignment for plague.",
+          "spoken": "Second, translated Arabic star books promoted astrology, so doctors checked Zodiac Man charts before bloodletting and blamed the 1345 planet alignment for plague.",
           "judgementLine": "Tied body care to lucky star signs",
-          "judgementSpoken": "Checking the planets looked learned, yet astrology kept healers focused on skies instead of bodies.",
+          "judgementSpoken": "On point two, astrology looked scholarly, yet kept healers studying skies instead of human bodies.",
           "boost": [
             "Star signs & surgery",
             "Mars, Saturn & Jupiter",
@@ -98,9 +98,9 @@
             "Roger Bacon jailed"
           ],
           "color": "#FB7185",
-          "spoken": "Third, monks hand-copied Latin books inside scriptoria, backing Galen as God's design and jailing critics like Roger Bacon around 1277.",
+          "spoken": "Third, monks hand-copied Latin books in scriptoria, while the Church backed Galen as God's design and jailed critics like Roger Bacon around 1277.",
           "judgementLine": "Blocked new testing across universities",
-          "judgementSpoken": "Turning Galen's writings into sacred truth frightened university scholars away from testing medicine themselves.",
+          "judgementSpoken": "Most decisively, point three, making Galen sacred truth frightened university scholars away from testing medicine.",
           "boost": [
             "Opus Majus (c1267)",
             "Heresy court threat",
@@ -130,7 +130,7 @@
         "winningNodeIndex": 2,
         "headline": "Church Censorship Locked Ideas",
         "sub": "Faith shaped fear — censorship blocked alternatives",
-        "introSpoken": "Verdict: Church censorship locked medieval ideas in place — here's why.",
+        "introSpoken": "Verdict: Church censorship locked medieval ideas in place. Let's weigh all three.",
         "counter": "Parish teachings on original sin and divine punishment ensured ordinary Christians feared God's anger even without reading Latin books."
       }
     },
@@ -152,9 +152,9 @@
             "Animal dissection errors"
           ],
           "color": "#38BDF8",
-          "spoken": "First, medieval universities taught Galen's Theory of the Four Humours and Opposites, repeating over three hundred errors copied from animal dissections.",
+          "spoken": "First, medieval universities taught Galen's Theory of the Four Humours, four body fluids balanced by Opposites, repeating over three hundred animal dissection errors.",
           "judgementLine": "Seemed to fit fevers and vomit",
-          "judgementSpoken": "Everyday nosebleeds, mucus, and winter coughs made balanced body fluids look convincing at every sickbed.",
+          "judgementSpoken": "Most decisively, point one, everyday nosebleeds and winter mucus made balanced body fluids look convincing.",
           "boost": [
             "Blood, phlegm, two biles",
             "Cucumber & hot pepper",
@@ -187,9 +187,9 @@
             "Tar barrels burned"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, miasma theory blamed outbreaks on bad air from swamps, cesspits, and rotting waste, pushing town councils to burn tar barrels.",
+          "spoken": "Second, miasma theory claimed bad air from swamps, open drains, cesspits, and rotting waste poisoned the heart, pushing councils to burn tar barrels.",
           "judgementLine": "Explained why whole towns fell ill",
-          "judgementSpoken": "Foul smells in crowded lanes seemed to prove poisoned air carried sickness across entire towns.",
+          "judgementSpoken": "On point two, miasma's foul lane smells seemed to prove poisoned air sickened entire towns.",
           "boost": [
             "Rotting butcher scraps",
             "1371 Assize of Nuisance",
@@ -222,9 +222,9 @@
             "Steep fees & status"
           ],
           "color": "#FB7185",
-          "spoken": "Third, university doctors relied on glass matula flasks and twenty-colour urine charts, charging steep fees without touching patients or testing bodies.",
+          "spoken": "Third, university doctors used glass matula flasks and twenty-colour urine charts, protecting their high status and steep fees without touching patients or testing bodies.",
           "judgementLine": "Status protected doctors from challenge",
-          "judgementSpoken": "High fees and scholarly prestige gave learned physicians little reason to question old Latin charts.",
+          "judgementSpoken": "On point three, steep fees and scholarly prestige gave physicians little reason to challenge Latin texts.",
           "boost": [
             "Tasting patient urine",
             "No human dissections",
@@ -254,7 +254,7 @@
         "winningNodeIndex": 0,
         "headline": "Humours Seemed Proven Every Day",
         "sub": "Visible fluids and Galen's errors held medieval trust",
-        "introSpoken": "Verdict: Galen's Four Humours seemed visibly proven at every sickbed — here's why.",
+        "introSpoken": "Verdict: Galen's Four Humours seemed proven every day. Let's weigh all three.",
         "counter": "Miasma theory lasted equally long because foul street cesspits and rotting waste made bad air feel unmistakably deadly until 1854."
       }
     },
@@ -276,9 +276,9 @@
             "Regimen Sanitatis rules"
           ],
           "color": "#38BDF8",
-          "spoken": "First, religious actions led care through fasting, masses, and 1348 flagellants, while nobles followed Regimen Sanitatis habits to keep humours steady.",
+          "spoken": "First, religious actions led care through prayer, masses, fasting, and 1348 flagellants, while nobles followed Regimen Sanitatis rules to keep humours steady.",
           "judgementLine": "Offered comfort, zero physical cure",
-          "judgementSpoken": "Spiritual rituals eased fear of God's wrath, yet prayers and whipping could never halt infection.",
+          "judgementSpoken": "On point one, spiritual rituals eased fear of God's wrath, yet never halted real infection.",
           "boost": [
             "Six Salerno habits",
             "Barefoot market marches",
@@ -311,9 +311,9 @@
             "Clysters flushed bowels"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, bloodletting with fleams, leeches, or wet cupping and purging with bitter emetics and clysters aimed to balance corrupt humours.",
+          "spoken": "Second, doctors tried balancing humours through bloodletting with fleams, leeches, or wet cupping, and purging with emetics to force vomiting and clysters flushing bowels.",
           "judgementLine": "Weakened bodies already fighting illness",
-          "judgementSpoken": "Draining blood and forcing violent vomiting actively harmed weak patients instead of helping them recover.",
+          "judgementSpoken": "Most decisively, point two, draining blood and violent purging actively weakened patients already fighting illness.",
           "boost": [
             "Routine spring bleeding",
             "Oiled pig-bladder pipe",
@@ -346,9 +346,9 @@
             "Purifying the air"
           ],
           "color": "#FB7185",
-          "spoken": "Third, families brewed gentle herbal remedies and rich nobles bought theriac, while purifying the air relied on sweet pomanders and tar.",
+          "spoken": "Third, families brewed garden herbal remedies and nobles bought seventy-item Great Theriac, while purifying the air relied on sweet pomanders and burning tar.",
           "judgementLine": "Eased mild pain, missed real germs",
-          "judgementSpoken": "Willow bark and opium dulled mild pain, keeping herbal remedies trusted even without killing germs.",
+          "judgementSpoken": "On point three, willow bark and opium eased mild pain, yet herbal remedies never killed germs.",
           "boost": [
             "Dioscorides plant guide",
             "Opium & willow bark",
@@ -378,7 +378,7 @@
         "winningNodeIndex": 1,
         "headline": "Humoral Purges Actively Harmed",
         "sub": "Wrong theory turned care into dangerous depletion",
-        "introSpoken": "Verdict: bleeding and purging caused the greatest direct harm — here's why.",
+        "introSpoken": "Verdict: humoral purges actively harmed sick patients. Let's weigh all three.",
         "counter": "Herbal remedies using willow bark and opium genuinely eased mild pain, yet ignorance of germs kept purifying the air powerless."
       }
     },
@@ -400,9 +400,9 @@
             "Over 1,100 hospitals"
           ],
           "color": "#38BDF8",
-          "spoken": "First, guild apothecaries, craft barber surgeons, and over eleven hundred monastic hospitals by 1500 widened practical care beyond wealthy noble courts.",
+          "spoken": "First, guild apothecary shops, barber surgeons with razors, and over eleven hundred monastic hospitals by 1500 widened practical care beyond wealthy noble courts.",
           "judgementLine": "Wider town access, zero new science",
-          "judgementSpoken": "Guild shops and expanding hospitals reached more people, though none introduced better medical understanding.",
+          "judgementSpoken": "On point one, guild shops and new hospitals reached more townspeople without improving medical science.",
           "boost": [
             "Cheap spices & balms",
             "Teeth, boils & saws",
@@ -435,9 +435,9 @@
             "No bloody handwork"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, fewer than one hundred university physicians served England by 1300, yet each physician studied Galen ten years without cutting bodies.",
+          "spoken": "Second, under one hundred university physicians served England by 1300, each physician completing ten years of Latin training on Galen without bloody handwork.",
           "judgementLine": "Locked top care behind steep wealth",
-          "judgementSpoken": "Sky-high fees and ancient Latin curricula kept elite physicians strictly unchanged across two centuries.",
+          "judgementSpoken": "On point two, steep fees and Latin training kept elite university physicians unchanged for centuries.",
           "boost": [
             "Oxford, Cambridge, Bologna",
             "Kings & bishops only",
@@ -470,9 +470,9 @@
             "Village wise women"
           ],
           "color": "#FB7185",
-          "spoken": "Third, monastic hospitals offered warmth and prayers rather than cures, while wise women gave care within the community and at home.",
+          "spoken": "Third, monastic hospitals offered prayers and care not cure, barring plague victims, while village wise women gave care within the community and at home.",
           "judgementLine": "Nursing and faith outpaced treatment",
-          "judgementSpoken": "Soul-focused care and free household nursing stayed the backbone of medieval medicine throughout the era.",
+          "judgementSpoken": "Most decisively, point three, soul-focused hospital rest and free home nursing stayed medieval medicine's backbone.",
           "boost": [
             "Beds facing altar Mass",
             "Handwritten leechbooks",
@@ -502,7 +502,7 @@
         "winningNodeIndex": 2,
         "headline": "Continuity Dominated Daily Care",
         "sub": "More hospitals opened — care stayed faith-led",
-        "introSpoken": "Verdict: continuity dominated daily medieval care — here's why.",
+        "introSpoken": "Verdict: continuity dominated daily medieval care. Let's weigh all three.",
         "counter": "Growth to over 1,100 monastic hospitals plus guild apothecaries and barber surgeons genuinely broadened town access for ordinary families."
       }
     },
@@ -524,9 +524,9 @@
             "Pneumonic lung spread"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Gascon ships brought the Black Death to Melcombe Regis in 1348, spreading bubonic flea bites and deadly airborne pneumonic plague.",
+          "spoken": "First, Gascon ships brought the Black Death to Melcombe Regis in 1348, spreading bubonic flea bites and deadly airborne pneumonic plague through the lungs.",
           "judgementLine": "Moved faster than medieval warning",
-          "judgementSpoken": "Unseen bacteria hit crowded docks and spread through coughing before towns realised what struck.",
+          "judgementSpoken": "Most decisively, point one, unseen bacteria hit docks and spread by coughing before towns reacted.",
           "boost": [
             "Yersinia pestis bacteria",
             "Bristol & London autumn",
@@ -559,9 +559,9 @@
             "Flagellant processions"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, blaming God and miasma brought live hens, cut buboes, bloodletting, crushed jewels, and flagellants, weakening dying bodies without stopping bacteria.",
+          "spoken": "Second, blaming God and miasma led to live hens, dried toads on buboes, bloodletting, crushed jewels, and flagellant processions, weakening bodies without stopping bacteria.",
           "judgementLine": "Every cure attacked the wrong cause",
-          "judgementSpoken": "Cutting swollen buboes with dirty knives even caused fatal blood poisoning inside already dying victims.",
+          "judgementSpoken": "On point two, failed treatments attacked wrong causes, and dirty knives even caused blood poisoning.",
           "boost": [
             "Dirty knives & sepsis",
             "Theriac in vinegar",
@@ -594,9 +594,9 @@
             "East Smithfield pits"
           ],
           "color": "#FB7185",
-          "spoken": "Third, to prevent its spread, towns tried household quarantine and Edward the Third banned street dung, yet plague filled mass pits.",
+          "spoken": "Third, to prevent its spread, towns tried quarantine house lockdowns and Edward the Third banned street dung, yet plague filled East Smithfield mass pits.",
           "judgementLine": "Shutting families inside trapped rats",
-          "judgementSpoken": "Locking healthy relatives inside straw-floored homes with infected rats sealed whole households together instead.",
+          "judgementSpoken": "On point three, house lockdowns trapped healthy families inside straw-floored homes alongside infected rats.",
           "boost": [
             "Gloucester lockdowns",
             "Thames butcher waste",
@@ -626,7 +626,7 @@
         "winningNodeIndex": 0,
         "headline": "Unseen Spread Beat Blind Medicine",
         "sub": "Rats and coughing outpaced blind medieval prevention",
-        "introSpoken": "Verdict: rapid unseen spread overwhelmed blind medieval responses — here's why.",
+        "introSpoken": "Verdict: unseen spread beat blind medieval responses. Let's weigh all three.",
         "counter": "Similar miasma fires and house lockdowns returned in the 1665 Great Plague; only Snow's 1854 Cholera study finally challenged bad-air thinking."
       }
     },
@@ -648,9 +648,9 @@
             "Greek scrolls (1453)"
           ],
           "color": "#38BDF8",
-          "spoken": "First, the printing press and Renaissance Humanism spread identical medical pages across Europe and exposed copying mistakes in medieval Latin translations.",
+          "spoken": "First, Gutenberg's printing press around 1440, Caxton's 1476 shop, and 1453 Greek scrolls let Renaissance Humanists spread identical medical pages and expose Latin copying mistakes.",
           "judgementLine": "Broke Church grip on medical books",
-          "judgementSpoken": "Cheap print ended slow monk copying and gave scholars identical texts to question Galen.",
+          "judgementSpoken": "On point one, cheap printing ended monk copying and gave scholars identical texts to question Galen.",
           "boost": [
             "Broke Church book control",
             "Clear woodcut drawings",
@@ -683,9 +683,9 @@
             "1665 science journal"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, London's Royal Society adopted a scientific approach, demanding repeatable live tests and peer-checked journals to speed the transmission of ideas.",
+          "spoken": "Second, under its 1662 Royal Charter, the Royal Society's scientific approach, Nullius in Verba motto, and 1665 science journal sped the transmission of ideas.",
           "judgementLine": "Turned doubt into repeatable science",
-          "judgementSpoken": "Royal backing and printed journals let researchers verify claims openly within weeks.",
+          "judgementSpoken": "Most decisively, point two, royal backing and peer-checked journals let scientists verify repeatable tests openly.",
           "boost": [
             "Wren, Boyle & Wilkins",
             "Nullius in Verba motto",
@@ -718,9 +718,9 @@
             "Humours still ruled care"
           ],
           "color": "#FB7185",
-          "spoken": "Third, early microscopes revealed cells and tiny specks, yet blurred lenses left strong continuity as miasma and humours still ruled bedside care.",
+          "spoken": "Third, Hooke's Micrographia showed cells and Leeuwenhoek saw tiny animalcules, yet blurred lenses left strong continuity as miasma and humours still ruled bedside care.",
           "judgementLine": "New ideas raced ahead of cures",
-          "judgementSpoken": "Lenses revealed hidden specks, yet nobody linked them to illness, so cures barely moved.",
+          "judgementSpoken": "On point three, early microscopes revealed hidden specks, yet nobody linked them to human illness.",
           "boost": [
             "Cork units named cells",
             "Blurred colour-ring lenses",
@@ -750,7 +750,7 @@
         "winningNodeIndex": 1,
         "headline": "Royal Society Built Scientific Proof",
         "sub": "Ideas changed fast — everyday cures lagged behind",
-        "introSpoken": "Verdict: the Royal Society built lasting scientific proof — here's why.",
+        "introSpoken": "Verdict: the Royal Society built lasting scientific proof. Let's weigh all three.",
         "counter": "Gutenberg's c1440 printing press and Caxton's 1476 shop first broke Church control over texts, making Royal Society debate possible."
       }
     },
@@ -772,9 +772,9 @@
             "Measles vs scarlet fever"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Thomas Sydenham pioneered a scientific approach in London, keeping daily bedside notes and publishing his 1676 handbook separating measles from scarlet fever.",
+          "spoken": "First, Thomas Sydenham pioneered a scientific approach in London, keeping daily bedside notes and publishing his 1676 disease handbook separating measles from scarlet fever.",
           "judgementLine": "Grouped illnesses by real signs",
-          "judgementSpoken": "Sydenham proved diseases had fixed signs rather than one-off humoral mixes inside patients.",
+          "judgementSpoken": "Most decisively, point one, Sydenham proved diseases had fixed signs rather than unique humoral mixes.",
           "boost": [
             "No star charts or Galen",
             "Grouped illness families",
@@ -809,7 +809,7 @@
           "color": "#F59E0B",
           "spoken": "Second, Sydenham trusted sickroom results, prescribing cinchona bark for ague, mixing laudanum for pain, and using cool therapy to help smallpox patients.",
           "judgementLine": "Real results beat sweating rules",
-          "judgementSpoken": "Fresh air and cinchona bark worked directly in sickrooms despite breaking Galen's rules.",
+          "judgementSpoken": "On point two, fresh air and cinchona bark worked in sickrooms despite breaking Galen's rules.",
           "boost": [
             "Quinine bark from Peru",
             "Laudanum for pain",
@@ -842,9 +842,9 @@
             "Kept purging some ills"
           ],
           "color": "#FB7185",
-          "spoken": "Third, continuity remained stubborn because London's physicians blocked Sydenham's fellowship, universities kept Galen, and he still blamed bad air without microbe proof.",
+          "spoken": "Third, continuity remained as London's physicians blocked Sydenham's top fellowship, universities kept Galen, and without microbe proof he still blamed bad air and kept purging.",
           "judgementLine": "Old theory kept bleeding alive",
-          "judgementSpoken": "Without germ proof or university backing, bleeding and purging lingered for another century.",
+          "judgementSpoken": "On point three, without germ proof or university backing, bleeding and purging lasted another century.",
           "boost": [
             "Oxbridge taught Galen",
             "Still believed bad air",
@@ -874,7 +874,7 @@
         "winningNodeIndex": 0,
         "headline": "Bedside Notes Transformed Diagnosis",
         "sub": "Better diagnosis lasted — purging showed continuity",
-        "introSpoken": "Verdict: bedside notes transformed diagnosis — here's why.",
+        "introSpoken": "Verdict: bedside notes transformed diagnosis. Let's weigh all three.",
         "counter": "Cinchona bark and cool therapy saved smallpox and ague patients immediately, yet Royal College resistance kept purging alive for a century."
       }
     },
@@ -898,7 +898,7 @@
           "color": "#38BDF8",
           "spoken": "First, at Padua in 1537, Vesalius cut human corpses himself and exposed around three hundred Galen errors, including the solid jawbone and heart septum.",
           "judgementLine": "Exposed Galen's animal dissection",
-          "judgementSpoken": "Direct human cutting proved Galen had studied apes, dogs, and pigs instead of people.",
+          "judgementSpoken": "On point one, direct human dissection proved Galen studied apes, dogs, and pigs, not people.",
           "boost": [
             "Venetian court corpses",
             "Sternum has three parts",
@@ -931,9 +931,9 @@
             "Udall English text 1553"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, printing his 1543 Fabrica let Thomas Geminus and Nicholas Udall bring Vesalius's accurate plates straight into England's barber-surgeon training.",
+          "spoken": "Second, printing his 1543 Fabrica in Basel let Thomas Geminus copy plates in 1545 and Nicholas Udall publish 1553 English text for England's barber-surgeon training.",
           "judgementLine": "Print spread true anatomy widely",
-          "judgementSpoken": "Affordable engravings and English text carried new anatomy straight to London surgeons.",
+          "judgementSpoken": "Most decisively, point two, affordable plates and English text brought Vesalius's anatomy to London surgeons.",
           "boost": [
             "Over 200 Titian woodcuts",
             "Geminus copperplates 1545",
@@ -966,9 +966,9 @@
             "No overnight fever cure"
           ],
           "color": "#FB7185",
-          "spoken": "Third, fierce Galenist backlash drove Vesalius from Padua in 1544, and better anatomy still offered zero overnight cures for deadly fevers.",
+          "spoken": "Third, Galenist critic Sylvius mocked Vesalius until he quit Padua in 1544, and accurate anatomy still offered zero overnight cures for deadly fevers.",
           "judgementLine": "Anatomy changed faster than cures",
-          "judgementSpoken": "Rival professors attacked Vesalius fiercely, and accurate bones could not cure infections.",
+          "judgementSpoken": "On point three, fierce backlash slowed acceptance, and mapping bones alone could not cure infections.",
           "boost": [
             "Claimed bodies had shrunk",
             "Burned unpublished notes",
@@ -998,7 +998,7 @@
         "winningNodeIndex": 1,
         "headline": "Print Spread True Anatomy to England",
         "sub": "Dissection found errors — print reshaped training",
-        "introSpoken": "Verdict: print spread Vesalius's anatomy straight into England — here's why.",
+        "introSpoken": "Verdict: print spread Vesalius's true anatomy straight to England. Let's weigh all three.",
         "counter": "Vesalius's hands-on Padua dissections first proved around 300 Galen errors—including the solid septum—without which print had nothing new to share."
       }
     },
@@ -1020,9 +1020,9 @@
             "One-way vein valves"
           ],
           "color": "#38BDF8",
-          "spoken": "First, William Harvey dissected slow-beating frogs, traced one-way vein valves, and used maths on heart output to prove the circulation of the blood.",
+          "spoken": "First, William Harvey dissected live frogs, traced one-way vein valves, and calculated over five hundred pints hourly to prove the circulation of the blood.",
           "judgementLine": "Maths shattered Galen's liver theory",
-          "judgementSpoken": "Measuring heart output proved food could never create that huge flood of new blood.",
+          "judgementSpoken": "Most decisively, point one, measuring heart output proved food could never make endless fresh blood.",
           "boost": [
             "Heart a muscular pump",
             "500 pints an hour proof",
@@ -1055,9 +1055,9 @@
             "Malpighi found links"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, his 1628 book set out the arm tourniquet test, and in 1661 Marcello Malpighi used stronger lenses to spot tiny linking capillaries.",
+          "spoken": "Second, Harvey's 1628 book De Motu Cordis detailed the arm tourniquet test, before Marcello Malpighi used stronger lenses in 1661 to spot tiny linking capillaries.",
           "judgementLine": "Missing capillary link finally closed",
-          "judgementSpoken": "Malpighi's microscope proved arteries met veins directly, completing Harvey's unbroken blood loop.",
+          "judgementSpoken": "On point two, Malpighi's microscope proved arteries met veins directly, completing Harvey's unbroken blood loop.",
           "boost": [
             "Printed in Frankfurt 1628",
             "Swollen vein finger test",
@@ -1090,9 +1090,9 @@
             "Kept bleeding patients"
           ],
           "color": "#FB7185",
-          "spoken": "Third, critics mocked Harvey as a quack, schools stalled nearly fifty years, and doctors kept bleeding patients without germ or blood-group knowledge.",
+          "spoken": "Third, critics mocked Harvey as a circulator quack, universities took nearly fifty years to teach circulation, and doctors kept bleeding patients without germ or blood-group knowledge.",
           "judgementLine": "Breakthrough left cures unchanged",
-          "judgementSpoken": "Fear of defying Galen hurt Harvey's income and delayed real sickbed change for decades.",
+          "judgementSpoken": "On point three, defying Galen hurt Harvey's income and delayed practical sickbed change for decades.",
           "boost": [
             "Lost rich London patients",
             "50 years to enter degrees",
@@ -1122,7 +1122,7 @@
         "winningNodeIndex": 0,
         "headline": "Maths & Valves Shattered Galen",
         "sub": "Science proved circulation — treatments stayed old",
-        "introSpoken": "Verdict: Harvey's maths and valve tests shattered Galen — here's why.",
+        "introSpoken": "Verdict: Harvey's maths and valve tests shattered Galen. Let's weigh all three.",
         "counter": "Malpighi's 1661 microscope finally revealed capillaries linking arteries to veins, yet Paris and London schools still delayed teaching circulation for nearly fifty years."
       }
     },
@@ -1144,9 +1144,9 @@
             "Beaked masks & pigeons"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Londoners still blamed God's anger, comets, and miasma, while care in the community and hospitals offered herbal masks and live pigeons, showing stark continuity.",
+          "spoken": "First, Londoners still blamed God's anger, comets, and miasma, while hospitals and care in the community had no cure beyond beaked herbal masks and live pigeons.",
           "judgementLine": "Explanations matched 1348 closely",
-          "judgementSpoken": "Despite Harvey and Vesalius, nobody knew fleas spread plague bacteria, so cures stayed powerless.",
+          "judgementSpoken": "Most decisively, point one, despite Harvey and Vesalius, nobody knew fleas carried plague, leaving cures powerless.",
           "boost": [
             "St Giles slums hit first",
             "Comets & bad air blamed",
@@ -1179,9 +1179,9 @@
             "Wooden pest houses built"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, strict civic Plague Orders marked clear change, using forty-day lockdowns, red crosses, armed watchmen, and pest houses to prevent its spread.",
+          "spoken": "Second, civic Plague Orders brought real change, using forty-day house lockdowns, red crosses, armed watchmen, and wooden pest houses to prevent its spread.",
           "judgementLine": "Far stricter town rules than 1348",
-          "judgementSpoken": "London's Lord Mayor enforced city-wide quarantine rules far more tightly than medieval councils.",
+          "judgementSpoken": "On point two, London's Lord Mayor enforced far stricter city-wide quarantine rules than medieval councils.",
           "boost": [
             "40-day house lockdowns",
             "Female Searchers logged dead",
@@ -1214,9 +1214,9 @@
             "100,000+ London deaths"
           ],
           "color": "#FB7185",
-          "spoken": "Third, miasma panic killed two hundred thousand dogs and cats and lit smoky street fires, leaving over one hundred thousand dead until winter frost struck.",
+          "spoken": "Third, miasma panic killed two hundred thousand dogs and cats, using coal and tobacco smoke, yet over one hundred thousand Londoners died before winter frost.",
           "judgementLine": "Frost stopped plague, not medicine",
-          "judgementSpoken": "Culling pets let plague rats multiply, and freezing December weather finally ended the deaths.",
+          "judgementSpoken": "On point three, culling pets let plague rats multiply until freezing December frost halted deaths.",
           "boost": [
             "200,000 dogs & cats killed",
             "Coal, pitch & tobacco smoke",
@@ -1246,7 +1246,7 @@
         "winningNodeIndex": 0,
         "headline": "Continuity Dominated Plague Care",
         "sub": "Tighter lockdowns — yet cures echoed 1348",
-        "introSpoken": "Verdict: continuity still dominated 1665 plague care — here's why.",
+        "introSpoken": "Verdict: continuity still dominated 1665 plague care. Let's weigh all three.",
         "counter": "Strict Plague Orders marked clear civic change from the 1348 Black Death toward the state tracking later seen in 1854 cholera, even though miasma wrecked prevention."
       }
     },
@@ -1268,9 +1268,9 @@
             "Chemists not doctors"
           ],
           "color": "#38BDF8",
-          "spoken": "First, most British doctors backed spontaneous generation and miasma, dismissing Louis Pasteur as a French chemist studying sour wine rather than human illness.",
+          "spoken": "First, British doctors backed spontaneous generation and miasma's bad air, dismissing Louis Pasteur as a French chemist studying sour wine rather than human illness.",
           "judgementLine": "Stubborn orthodoxy blocked new ideas early",
-          "judgementSpoken": "Senior physicians protected old bad-air beliefs for over a decade rather than admit error.",
+          "judgementSpoken": "On point one, senior physicians defended bad-air beliefs for over a decade rather than admit error.",
           "boost": [
             "Charlton Bastian (1875)",
             "Limewash street flushing",
@@ -1303,9 +1303,9 @@
             "Pasteurisation (heating)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, in 1861 Pasteur heated sour beetroot drink and used curved swan-neck flasks to prove airborne germs caused decay.",
+          "spoken": "Second, in 1861 Pasteur studied sour Lille beetroot drink, using heating called pasteurisation and curved swan-neck flasks to prove airborne germs caused decay.",
           "judgementLine": "Proved rot germs — not human disease",
-          "judgementSpoken": "Pasteur's Germ Theory shattered decay myths yet still lacked proof inside human bodies.",
+          "judgementSpoken": "On point two, Pasteur's Germ Theory shattered decay myths yet still lacked human disease proof.",
           "boost": [
             "Sorbonne lecture (1864)",
             "Tyndall's light beams",
@@ -1338,9 +1338,9 @@
             "TB (1882) & cholera"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Robert Koch stained specific microbes on solid agar jelly, isolating anthrax in 1876, tuberculosis in 1882, and cholera in 1883.",
+          "spoken": "Third, Robert Koch stained specific microbes on solid agar jelly with violet dye, isolating anthrax in mice during 1876, tuberculosis in 1882, and cholera in 1883.",
           "judgementLine": "Visual proof silenced British doubters",
-          "judgementSpoken": "Microscope photos of deadly human microbes finally forced British doctors to accept Germ Theory.",
+          "judgementSpoken": "Most decisively, point three, microscope photos of human microbes forced British doctors to accept Germ Theory.",
           "boost": [
             "Methyl violet stain",
             "Berlin TB address (1882)",
@@ -1370,7 +1370,7 @@
         "winningNodeIndex": 2,
         "headline": "Koch's Microbe Proof Ended Doubt",
         "sub": "Pasteur sparked Germ Theory — Koch proved human killers",
-        "introSpoken": "Verdict: Koch's microbe proof finally silenced doubters — here's why.",
+        "introSpoken": "Verdict: Koch's microbe proof finally ended doubt. Let's weigh all three.",
         "counter": "Pasteur's 1861 swan-neck flasks and Tyndall's 1876 dust beams broke spontaneous generation first, laying the foundation for Koch's microbes."
       }
     },
@@ -1392,9 +1392,9 @@
             "2–3% died of variolation"
           ],
           "color": "#38BDF8",
-          "spoken": "First, smallpox killed around forty thousand Britons yearly, while live inoculation from 1721 cost too much and killed two to three percent.",
+          "spoken": "First, smallpox killed forty thousand Britons yearly, while Lady Montagu's 1721 live inoculation cost too much and variolation still killed two to three percent.",
           "judgementLine": "Desperate need — yet sparked fresh outbreaks",
-          "judgementSpoken": "Live inoculation risked spreading deadly smallpox, showing Britain urgently needed a far safer defence.",
+          "judgementSpoken": "On point one, risky live inoculation could spread smallpox, proving Britain urgently needed safer protection.",
           "boost": [
             "Scarring & blindness",
             "Private fee shut-in care",
@@ -1427,9 +1427,9 @@
             "23 tests & 'vacca' name"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, in May 1796 Edward Jenner used cowpox from Sarah Nelmes to protect James Phipps, naming vaccination after the Latin word vacca.",
+          "spoken": "Second, in May 1796 Edward Jenner used Sarah Nelmes's cowpox to protect James Phipps, ran twenty-three more tests, and named vaccination from Latin vacca.",
           "judgementLine": "Worked in practice — lacked germ proof",
-          "judgementSpoken": "Jenner's vaccination worked repeatedly, yet could not explain why without Germ Theory.",
+          "judgementSpoken": "On point two, Jenner's vaccination worked repeatedly, yet he could not explain why without Germ Theory.",
           "boost": [
             "Six-week smallpox test",
             "£30,000 grants (1802–07)",
@@ -1462,9 +1462,9 @@
             "1840 & 1853 Acts passed"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the Royal Society refused Jenner's paper and Gillray mocked cowpox, until Parliament passed free 1840 and compulsory 1853 vaccination Acts.",
+          "spoken": "Third, the Royal Society refused Jenner's paper and Gillray's 1802 cartoon mocked cowpox, until Parliament passed free 1840 and compulsory 1853 vaccination Acts.",
           "judgementLine": "Law beat fear — anger flared on streets",
-          "judgementSpoken": "Compulsory Acts helped prevent smallpox deaths, yet working-class parents resisted forced state jabs.",
+          "judgementSpoken": "Most decisively, point three, fear and ignorance fuelled opposition until compulsory Acts cut smallpox deaths.",
           "boost": [
             "Dirty needles & errors",
             "Anti-Vaccination League",
@@ -1494,7 +1494,7 @@
         "winningNodeIndex": 2,
         "headline": "Fear & Ignorance Stalled Jenner",
         "sub": "Jenner proved protection — opposition delayed trust",
-        "introSpoken": "Verdict: fear and missing germ science stalled Jenner — here's why.",
+        "introSpoken": "Verdict: fear and missing germ science stalled Jenner. Let's weigh all three.",
         "counter": "Parliament's £30,000 grants and the 1840 and 1853 Vaccination Acts overcame backlash long before Germ Theory explained how cowpox worked."
       }
     },
@@ -1516,9 +1516,9 @@
             "Betsy Prig stereotype"
           ],
           "color": "#38BDF8",
-          "spoken": "First, early hospitals crammed fever patients onto dirty beds while untrained nurses and unwashed surgeons made wards deadlier than staying home.",
+          "spoken": "First, early hospitals packed fever patients onto dirty shared beds, while untrained nurses mocked as Betsy Prig and surgeons in blood-stiff coats made wards deadly.",
           "judgementLine": "Hospitals spread fever — public feared entry",
-          "judgementSpoken": "Lack of hygiene and training turned early hospitals into deadly fever traps.",
+          "judgementSpoken": "On point one, absent hygiene and training turned early hospitals into deadly fever traps.",
           "boost": [
             "Poorhouse ward cleaners",
             "Dickens's drunken nurse",
@@ -1551,9 +1551,9 @@
             "1858 coxcomb charts"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Nightingale led thirty-eight nurses at Scutari, cutting deaths from 42 percent to 2, then used coxcomb charts to convince leaders.",
+          "spoken": "Second, Nightingale led thirty-eight nurses at Scutari, cutting deaths from 42 percent to 2 percent, then used 1858 coxcomb charts to convince leaders.",
           "judgementLine": "Proof won funding — hygiene beat bad smells",
-          "judgementSpoken": "Clear number tables forced Queen Victoria and ministers to fund cleaner British wards.",
+          "judgementSpoken": "On point two, Scutari proof and data charts forced Queen Victoria and ministers to fund reform.",
           "boost": [
             "Sidney Herbert sent her",
             "Notes on Nursing (1859)",
@@ -1586,9 +1586,9 @@
             "£44,000 Nightingale Fund"
           ],
           "color": "#FB7185",
-          "spoken": "Third, her pavilion plan separated fever wards, while the 1860 Nightingale School trained matrons who transformed nursing and hospitals in Britain.",
+          "spoken": "Third, her pavilion plan separated fever wards, while the forty-four thousand pound Nightingale Fund backed her 1860 St Thomas' School, transforming nursing and hospitals in Britain.",
           "judgementLine": "Lasting shift — yet miasma views lingered",
-          "judgementSpoken": "Clean buildings and trained matrons reshaped hospital treatment and care, even though miasma ideas lasted decades.",
+          "judgementSpoken": "Most decisively, point three, pavilion wards and trained matrons reshaped treatment and care despite lingering miasma.",
           "boost": [
             "Notes on Hospitals 1859",
             "Tiled walls & carbolic",
@@ -1618,7 +1618,7 @@
         "winningNodeIndex": 2,
         "headline": "Training & Design Built Lasting Change",
         "sub": "Scutari proved hygiene — St Thomas' made it permanent",
-        "introSpoken": "Verdict: training and hospital design built lasting change — here's why.",
+        "introSpoken": "Verdict: training and hospital design built lasting change. Let's weigh all three.",
         "counter": "Nightingale's reforms still grew from miasma beliefs about bad smells, so full hospital safety also needed Pasteur's Germ Theory and clean surgery."
       }
     },
@@ -1640,9 +1640,9 @@
             "Chloroform in Nov 1847"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Robert Liston introduced ether in December 1846 and James Simpson discovered chloroform in 1847, ending agony and fatal surgical shock.",
+          "spoken": "First, replacing thirty-second amputations, Robert Liston used ether in December 1846 and James Simpson discovered chloroform in November 1847, ending agony and surgical shock.",
           "judgementLine": "Solved pain — sparked heart & religious fears",
-          "judgementSpoken": "Anaesthetics ended agonising speed, yet overdoses and religious objections slowed acceptance until 1853.",
+          "judgementSpoken": "On point one, anaesthetics ended agonising speed, yet overdoses and religious doubts delayed trust until 1853.",
           "boost": [
             "Ether burned & exploded",
             "Hannah Greener (1848)",
@@ -1675,9 +1675,9 @@
             "Up to half died (1847+)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, pain-free surgery triggered a Black Period as longer operations with dirty tools and unwashed coats killed up to half of patients.",
+          "spoken": "Second, pain-free surgery triggered a Black Period after 1847 as longer operations with unwashed tools and coats fuelled hospital gangrene, killing up to half.",
           "judgementLine": "Beat pain — yet infection grew far worse",
-          "judgementSpoken": "Without Germ Theory, anaesthetics actually worsened deaths from hospital gangrene and blood poisoning.",
+          "judgementSpoken": "On point two, without Germ Theory, anaesthetics worsened deaths from hospital gangrene and blood poisoning.",
           "boost": [
             "Deeper inside the body",
             "Stiff blood-caked coats",
@@ -1710,9 +1710,9 @@
             "140°C steam & gloves"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Joseph Lister's 1865 carbolic spray cut deaths from 46 to 15 percent, leading to aseptic steam sterilisers and gloves by 1890.",
+          "spoken": "Third, Joseph Lister's 1865 carbolic dressings and spray cut deaths from 46 to 15 percent, inspiring aseptic 140-degree steam sterilisers and rubber gloves by 1890.",
           "judgementLine": "Paired with pain relief, transformed surgery",
-          "judgementSpoken": "Antiseptics and later aseptic theatres finally stopped germs entering wounds, making surgery safe.",
+          "judgementSpoken": "Most decisively, point three, antiseptics and aseptic theatres stopped wound germs, finally making surgery safe.",
           "boost": [
             "Jamie Greenlees (1865)",
             "Spray stung & cracked",
@@ -1742,7 +1742,7 @@
         "winningNodeIndex": 2,
         "headline": "Antiseptics Unlocked Safe Surgery",
         "sub": "Anaesthetics stopped pain — clean theatres saved lives",
-        "introSpoken": "Verdict: antiseptics and aseptic care unlocked safe surgery — here's why.",
+        "introSpoken": "Verdict: antiseptics and aseptic care unlocked safe surgery. Let's weigh all three.",
         "counter": "Anaesthetics came first in 1846–47, letting surgeons slow down and attempt internal work once Lister solved infection in 1865."
       }
     },
@@ -1764,9 +1764,9 @@
             "Water firms: 8x deaths"
           ],
           "color": "#38BDF8",
-          "spoken": "First, John Snow mapped the 1854 Soho cholera outbreak, removed the Broad Street pump handle, and proved dirty water caused over eight times more deaths.",
+          "spoken": "First, John Snow spot-mapped 1854 Soho cholera, removed the Broad Street pump handle, and compared water firms, proving dirty water caused eight times more deaths.",
           "judgementLine": "Proved water link — ignored for decades",
-          "judgementSpoken": "Snow proved water spread cholera, yet stubborn doctors still clung to bad-air ideas.",
+          "judgementSpoken": "On point one, Snow proved water spread cholera, yet stubborn doctors still clung to bad air.",
           "boost": [
             "8 Sep 1854 handle off",
             "Southwark vs Lambeth",
@@ -1801,7 +1801,7 @@
           "color": "#F59E0B",
           "spoken": "Second, the optional 1848 Act failed until the 1858 Great Stink choked Parliament and pushed MPs to fund 82 miles of London sewers.",
           "judgementLine": "Miasma fear forced London action first",
-          "judgementSpoken": "Ironically, fear of smelly air—not Snow's proof—made MPs fund London's sewers in eighteen days.",
+          "judgementSpoken": "On point two, miasma fear, not Snow's proof, made MPs fund sewers in eighteen days.",
           "boost": [
             "Chadwick report (1842)",
             "Chloride of lime curtains",
@@ -1836,7 +1836,7 @@
           "color": "#FB7185",
           "spoken": "Third, the 1867 Reform Act gave working-class men the vote, helping drive Disraeli's compulsory 1875 Public Health Act to make clean water law.",
           "judgementLine": "Votes made clean towns compulsory",
-          "judgementSpoken": "New working-class voters gave politicians a real reason to turn clean water into law across Britain.",
+          "judgementSpoken": "Most decisively, point three, working-class voters forced politicians to make clean water compulsory nationwide.",
           "boost": [
             "Medical officers hired",
             "Food inspectors required",
@@ -1866,7 +1866,7 @@
         "winningNodeIndex": 2,
         "headline": "New Votes Forced Compulsory Law",
         "sub": "Snow found proof — politics forced councils to act",
-        "introSpoken": "Verdict: working-class votes forced compulsory law — here's why.",
+        "introSpoken": "Verdict: new working-class votes forced compulsory law. Let's weigh all three.",
         "counter": "Snow's 1854 Broad Street proof and Pasteur's Germ Theory made clean-water laws scientifically unanswerable, turning crisis into reform."
       }
     },
@@ -1888,9 +1888,9 @@
             "Double helix (1953)"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Franklin's 1952 Photograph 51 gave Watson and Crick the X-ray measurements to build the 1953 double helix model of DNA.",
+          "spoken": "First, building on Mendel's 1866 pea ratios, Franklin's 1952 Photograph 51 gave Watson and Crick X-ray measurements for the 1953 double helix model of DNA.",
           "judgementLine": "Revealed life's code beyond germ theory",
-          "judgementSpoken": "Cracking DNA proved faulty genes—not just germs—could trigger inherited illnesses inside families.",
+          "judgementSpoken": "On point one, cracking DNA proved faulty genes, not just germs, caused inherited illnesses.",
           "boost": [
             "Proteins wrongly blamed",
             "Wilkins shared Photo 51",
@@ -1923,9 +1923,9 @@
             "4,000+ faulty genes"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, six nations used fast computers in the Human Genome Project to map three billion base pairs by April 2003.",
+          "spoken": "Second, six nations shared data in the Human Genome Project, mapping three billion base pairs and over four thousand faulty genes with fast computers by April 2003.",
           "judgementLine": "Turned DNA structure into searchable data",
-          "judgementSpoken": "Mapping the genome pinpointed over four thousand genetic faults behind inherited diseases worldwide.",
+          "judgementSpoken": "Most decisively, point two, mapping the genome pinpointed over four thousand genetic faults behind inherited disease.",
           "boost": [
             "Wellcome Trust UK lead",
             "Posted free nightly",
@@ -1958,9 +1958,9 @@
             "Hard to fix living cells"
           ],
           "color": "#FB7185",
-          "spoken": "Third, cheap BRCA1/2 swabs help spot cancer risks early, yet fixing broken genes inside billions of living cells remains far harder.",
+          "spoken": "Third, cheap BRCA1/2 swabs spot cancer risks for early preventive surgery, yet fixing broken genes inside billions of living cells remains far harder.",
           "judgementLine": "Fast screening outpaced safe gene cures",
-          "judgementSpoken": "Doctors can read genetic risk fast, yet safely curing faulty genes inside living bodies lags behind.",
+          "judgementSpoken": "On point three, gene swabs read risk quickly, yet curing faulty living cells still lags behind.",
           "boost": [
             "Cystic fibrosis & BRCA",
             "Spit swabs spot risk",
@@ -1990,7 +1990,7 @@
         "winningNodeIndex": 1,
         "headline": "Genome Mapping Turned Code Into Proof",
         "sub": "Double helix broke ground — computing mapped genetic faults",
-        "introSpoken": "Verdict: the Human Genome Project turned DNA's structure into usable genetic proof — here's why.",
+        "introSpoken": "Verdict: genome mapping turned DNA's code into usable genetic proof. Let's weigh all three.",
         "counter": "Franklin, Watson, and Crick's 1953 double helix was the essential first leap that made every later genome scan and gene test possible."
       }
     },
@@ -2012,9 +2012,9 @@
             "Flexible endoscopes"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Röntgen's 1895 X-rays, 1950s blood tests, and flexible endoscopes let doctors spot wounds, diabetes, and cancer without blind surgery.",
+          "spoken": "First, Röntgen's 1895 X-rays, routine 1950s blood tests, and flexible camera endoscopes let hospital doctors spot wounds, diabetes, and cancer without blind surgery.",
           "judgementLine": "Replaced guesswork with lab evidence",
-          "judgementSpoken": "Blood tests and light-tube cameras ended much risky exploratory cutting inside hospital wards.",
+          "judgementSpoken": "On point one, blood tests and endoscopes replaced much risky exploratory cutting inside hospital wards.",
           "boost": [
             "Glasgow X-ray room (1896)",
             "1950s blood & biopsies",
@@ -2047,9 +2047,9 @@
             "24/7 bedside monitors"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Hounsfield's 1971 CT scans, 1980s MRI machines, and bedside heart and oxygen monitors revealed soft organs round the clock.",
+          "spoken": "Second, Hounsfield's 1971 EMI CT scanner, 1980s MRI scans, and bedside heart and oxygen monitors tracked soft organs and vital signs round the clock.",
           "judgementLine": "3D scans exposed hidden soft tissue",
-          "judgementSpoken": "Unlike flat X-rays, CT and MRI scans showed brains, spines, and hidden tumours safely.",
+          "judgementSpoken": "Most decisively, point two, CT and MRI scans exposed brains, spines, and hidden tumours safely.",
           "boost": [
             "Hounsfield 3D X-rays",
             "Magnets & radio waves",
@@ -2082,9 +2082,9 @@
             "2007 smoking ban"
           ],
           "color": "#FB7185",
-          "spoken": "Third, vaccines and antibiotics pushed lifespans past seventy-five, shifting deaths to lifestyle factors that drove NHS lifestyle campaigns.",
+          "spoken": "Third, vaccines and antibiotics pushed lifespans past seventy-five, shifting deaths to heart disease and stroke and driving NHS lifestyle campaigns like the 2007 smoking ban.",
           "judgementLine": "New habits kept chronic sickness rising",
-          "judgementSpoken": "Even with 3D scans, smoking, poor diet, and longer lives kept NHS wards crowded.",
+          "judgementSpoken": "On point three, lifestyle risks like smoking and poor diet still kept NHS wards crowded.",
           "boost": [
             "Lifespans past age 75",
             "1976 DHSS lifestyle report",
@@ -2114,7 +2114,7 @@
         "winningNodeIndex": 1,
         "headline": "Scans Transformed Modern Diagnosis",
         "sub": "High-tech scanners saw inside — lifestyle risks stayed stubborn",
-        "introSpoken": "Verdict: scans and monitors transformed diagnosis, yet lifestyle illnesses kept pressure on the NHS — here's why.",
+        "introSpoken": "Verdict: scans and monitors transformed modern diagnosis. Let's weigh all three.",
         "counter": "State lifestyle campaigns like the 2007 smoking ban and 1983 seatbelt law stopped far more deaths than late hospital scanning ever could."
       }
     },
@@ -2136,9 +2136,9 @@
             "Sulphonamide pills"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Ehrlich and Hata's Salvarsan 606 and Domagk's Prontosil launched synthetic magic bullets that killed germs inside blood safely.",
+          "spoken": "First, Ehrlich and Hata's 1909 Salvarsan 606, Domagk's 1932 Prontosil dye, and sulphonamide pills launched synthetic magic bullets killing germs inside human blood safely.",
           "judgementLine": "First cures targeting single microbes",
-          "judgementSpoken": "Chemical magic bullets ended helpless care for syphilis, childbed fever, and deadly blood poisoning.",
+          "judgementSpoken": "On point one, chemical magic bullets finally cured syphilis, childbed fever, and deadly blood poisoning.",
           "boost": [
             "Ehrlich & Sahachiro Hata",
             "Domagk saved daughter",
@@ -2171,9 +2171,9 @@
             "NHS free (5 Jul 1948)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, wartime care and the 1942 Beveridge Report paved the way for Bevan's free NHS and mass vaccinations in July 1948.",
+          "spoken": "Second, after the 1911 Act left family gaps, the 1942 Beveridge Report led to Bevan's free NHS and mass vaccinations on 5 July 1948.",
           "judgementLine": "Dismantled fee barriers overnight",
-          "judgementSpoken": "Launching the NHS opened doctors, hospitals, and antibiotics to women, children, and pensioners free.",
+          "judgementSpoken": "Most decisively, point two, the free NHS opened hospitals, doctors, and antibiotics to every citizen.",
           "boost": [
             "1911 Insurance gaps",
             "Wartime EMS & Beveridge",
@@ -2206,9 +2206,9 @@
             "Ageing population costs"
           ],
           "color": "#FB7185",
-          "spoken": "Third, NHS hospitals added hip replacements, kidney dialysis, transplants, and keyhole surgery, yet ageing populations strained tight public budgets.",
+          "spoken": "Third, NHS hospitals added Charnley's 1962 hip replacements, kidney dialysis, transplants, and keyhole surgery, yet ageing population costs strained tight public budgets.",
           "judgementLine": "Better survival created rising demand",
-          "judgementSpoken": "High-tech care saved more lives into old age, yet pricey drugs kept costs rising.",
+          "judgementSpoken": "On point three, high-tech surgery saved older lives, yet pricey medicines kept NHS costs rising.",
           "boost": [
             "John Charnley (1962)",
             "Organ transplant surgery",
@@ -2238,7 +2238,7 @@
         "winningNodeIndex": 1,
         "headline": "The NHS Made Modern Care Universal",
         "sub": "Drugs cured microbes — the NHS put them in reach",
-        "introSpoken": "Verdict: creating the free NHS turned scientific breakthroughs into everyday care — here's why.",
+        "introSpoken": "Verdict: the NHS made modern care universal across Britain. Let's weigh all three.",
         "counter": "Synthetic magic bullets like Salvarsan 606 and sulphonamides were the real scientific break, freeing hospitals from centuries of herbal guesswork."
       }
     },
@@ -2260,9 +2260,9 @@
             "Could not purify juice"
           ],
           "color": "#38BDF8",
-          "spoken": "First, in September 1928 Alexander Fleming spotted mould killing germs at St Mary's Hospital, yet he could not purify penicillin.",
+          "spoken": "First, in September 1928 Alexander Fleming saw mould killing germs on a St Mary's plate, named it penicillin, yet could not purify the juice.",
           "judgementLine": "Spotted mould — lacked chemistry skills",
-          "judgementSpoken": "Chance spotted penicillin, yet weak crude mould juice stalled Fleming for almost a decade.",
+          "judgementSpoken": "On point one, chance spotted penicillin, yet crude mould juice stalled Fleming for a decade.",
           "boost": [
             "WWI carbolic acid flaw",
             "June 1929 published note",
@@ -2295,9 +2295,9 @@
             "Albert Alexander (1941)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Florey, Chain, and Heatley purified penicillin in Oxford milk churns, curing four mice in 1940 before testing Albert Alexander.",
+          "spoken": "Second, from 1938 Oxford's Florey, Chain, and Heatley purified penicillin in milk churns, curing all four treated mice in 1940 before testing Albert Alexander in 1941.",
           "judgementLine": "Chemistry proved penicillin cured humans",
-          "judgementSpoken": "Oxford teamwork turned a forgotten dish into pure powder, yet wartime shortages halted human recovery.",
+          "judgementSpoken": "On point two, Oxford teamwork purified penicillin powder, yet wartime shortages halted human recovery.",
           "boost": [
             "Milk churns & bedpans",
             "May 1940 8-mouse trial",
@@ -2330,9 +2330,9 @@
             "Resistant germ warning"
           ],
           "color": "#FB7185",
-          "spoken": "Third, US government money built deep fermentation tanks, delivering 2.3 million D-Day antibiotic doses by June 1944, free on the NHS later.",
+          "spoken": "Third, US government funding built giant fermentation plants delivering 2.3 million D-Day antibiotic doses by June 1944, though Fleming warned in 1945 about resistant germs.",
           "judgementLine": "Cash and war scaled discovery worldwide",
-          "judgementSpoken": "Wartime US factories solved mass production, though Fleming warned in 1945 about tougher resistant germs.",
+          "judgementSpoken": "Most decisively, point three, US wartime factories solved mass production, though Fleming warned of resistant germs.",
           "boost": [
             "Illinois melon 200x rise",
             "Deep tanks & D-Day (1944)",
@@ -2362,7 +2362,7 @@
         "winningNodeIndex": 2,
         "headline": "US Wartime Funding Scaled Penicillin",
         "sub": "Fleming found it, Oxford purified it — war built it",
-        "introSpoken": "Verdict: wartime US government money turned Oxford's breakthrough into mass medicine — here's why.",
+        "introSpoken": "Verdict: US wartime funding scaled penicillin into mass medicine. Let's weigh all three.",
         "counter": "Without Florey, Chain, and Heatley's Oxford chemistry and mouse trials in 1940, US factories would have had no proven antibiotic to brew."
       }
     },
@@ -2384,9 +2384,9 @@
             "Bronchoscopy camera"
           ],
           "color": "#38BDF8",
-          "spoken": "First, because lungs hold few pain nerves, doctors now pair CT and PET-CT scans with bronchoscopy cameras to spot early tumours.",
+          "spoken": "First, because spongy lungs hold few pain nerves, doctors pair 3D CT and PET-CT scans with bronchoscopy cameras to spot silent tumours early.",
           "judgementLine": "Earlier scans beat late Stage 3–4 checks",
-          "judgementSpoken": "Sharp 3D scans catch silent lung lumps far sooner than old flat chest X-rays.",
+          "judgementSpoken": "On point one, sharp 3D scans catch silent lung lumps far earlier than chest X-rays.",
           "boost": [
             "Late cough & Stage 3/4",
             "Glowing sugar PET tracer",
@@ -2419,9 +2419,9 @@
             "Gene & immune drips"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, keyhole surgery, robotic CyberKnife beams, targeted genetic pills, and immunotherapy drips treat lung cancer with less damage.",
+          "spoken": "Second, keyhole lung surgery, robotic CyberKnife radiation beams, targeted genetic pills, and immunotherapy drips now treat lung cancer while sparing healthy tissue.",
           "judgementLine": "Targeted care spared healthy lung tissue",
-          "judgementSpoken": "Precision surgery and tumour DNA pills replaced harsh rib-spreading operations and blunt side effects.",
+          "judgementSpoken": "On point two, precision surgery and DNA pills replaced harsh operations and blunt side effects.",
           "boost": [
             "Keyhole rib surgery",
             "CyberKnife tracks breath",
@@ -2454,9 +2454,9 @@
             "Car smoking ban"
           ],
           "color": "#FB7185",
-          "spoken": "Third, firm government action brought England's 2007 smoking ban, 2016 plain packs, car bans with children, and smoke-free generation plans.",
+          "spoken": "Third, firm government action brought England's 2007 smoking ban, the 2016 plain packs law, car smoking bans with children, and smoke-free generation plans.",
           "judgementLine": "Prevention saved more than late cures",
-          "judgementSpoken": "Stopping young people lighting up prevents lung cancer before costly scans or surgery are needed.",
+          "judgementSpoken": "Most decisively, point three, stopping young people smoking prevents lung cancer before hospital care starts.",
           "boost": [
             "2007 enclosed smoking ban",
             "Grim pack health warnings",
@@ -2486,7 +2486,7 @@
         "winningNodeIndex": 2,
         "headline": "Government Laws Prevent More Deaths",
         "sub": "Scans and drugs improved survival — laws stop smoking",
-        "introSpoken": "Verdict: government action against smoking remains Britain's strongest shield — here's why.",
+        "introSpoken": "Verdict: government smoking laws prevent more lung cancer deaths. Let's weigh all three.",
         "counter": "CT scans, CyberKnife, and targeted genetic drugs still transform survival for patients whose lung cancer develops decades after earlier smoking."
       }
     },
@@ -2508,9 +2508,9 @@
             "Flooded shell craters"
           ],
           "color": "#38BDF8",
-          "spoken": "First, in Flanders, the Ypres salient exposed British trenches to shellfire from three sides, while smashed drains turned clay soil into deadly liquid mud.",
+          "spoken": "First, in Flanders, the Ypres salient exposed British trenches to three-sided shellfire, while smashed drains turned clay soil into liquid mud filling flooded shell craters.",
           "judgementLine": "Mud drowned men and trapped rescue teams",
-          "judgementSpoken": "Liquid mud turned every stretcher carry into a gruelling fight for survival.",
+          "judgementSpoken": "Most challenging, point one, Flanders liquid mud turned every stretcher carry into a fight for survival.",
           "boost": [
             "Passchendaele Ridge fire",
             "Waist-deep mire carries",
@@ -2543,9 +2543,9 @@
             "Broken roads & rails"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, three parallel trench lines linked by narrow zig-zag communication ditches collided with shattered roads and railways, breaking vital transport and communications infrastructure.",
+          "spoken": "Second, frontline, support, and reserve trenches linked by tight zig-zag ditches met broken roads and railways, wrecking vital transport and communications infrastructure.",
           "judgementLine": "Tight bends doubled evacuation delays",
-          "judgementSpoken": "Zig-zag ditches and shelled roads stretched short stretcher carries to six hours.",
+          "judgementSpoken": "On point two, tight zig-zag trenches and shelled roads stretched short carries to six hours.",
           "boost": [
             "Three parallel trench lines",
             "6-foot stretcher bends",
@@ -2578,9 +2578,9 @@
             "Cambrai: 400+ tanks"
           ],
           "color": "#FB7185",
-          "spoken": "Third, dry chalk hills at Arras housed a bombproof seven-hundred-bed underground hospital, while mass casualties at the Somme and Cambrai reshaped frontline medicine.",
+          "spoken": "Third, Arras chalk housed a seven-hundred-bed underground hospital, while 57,470 day-one Somme casualties and over four hundred tanks at Cambrai reshaped frontline medicine.",
           "judgementLine": "Chalk sheltered care; battles swamped it",
-          "judgementSpoken": "Arras proved chalk protected surgeons, yet huge offensives swamped every medical plan.",
+          "judgementSpoken": "On point three, Arras chalk sheltered surgeons, yet massive Somme and Cambrai offensives swamped hospitals.",
           "boost": [
             "Thompson's Cave (800 yd)",
             "Electric lights & water",
@@ -2610,7 +2610,7 @@
         "winningNodeIndex": 0,
         "headline": "Mud & Three-Sided Fire Trapped Rescue",
         "sub": "Arras offered shelter — Flanders mud stalled everything",
-        "introSpoken": "Verdict: Flanders mud and three-sided shellfire posed the biggest challenge.",
+        "introSpoken": "Verdict: Flanders mud and three-sided fire trapped rescue most severely. Let's weigh all three.",
         "counter": "Shattered roads and mass surges like 57,470 Somme casualties on 1 July 1916 overwhelmed systems even where firmer chalk existed."
       }
     },
@@ -2632,9 +2632,9 @@
             "Buddy system checks"
           ],
           "color": "#38BDF8",
-          "spoken": "First, icy waterlogged ditches caused trench foot in over twenty thousand men during winter 1914 to 1915 until whale oil and buddy checks slashed rates.",
+          "spoken": "First, waterlogged trenches gave over twenty thousand men trench foot in winter 1914 to 1915 until whale oil, dry socks, and buddy checks slashed cases.",
           "judgementLine": "Strict daily drills cut trench foot fast",
-          "judgementSpoken": "Whale oil and twice-daily foot checks stopped mass winter amputations by 1917.",
+          "judgementSpoken": "On point one, whale oil and twice-daily foot checks largely curbed winter amputations by 1917.",
           "boost": [
             "Boots & puttees cut flow",
             "10 gal oil per battalion",
@@ -2667,9 +2667,9 @@
             "Chlorination & lime pits"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, body lice spread trench fever to fifteen percent of frontline troops while flies caused dysentery, driving steam delousing, latrine pits, and water chlorination.",
+          "spoken": "Second, body lice gave fifteen percent of troops trench fever, bringing 1918 steam delousing, while fly-borne dysentery drove water chlorination and lime latrine pits.",
           "judgementLine": "Hidden vermin drained whole battalions",
-          "judgementSpoken": "Lice and flies spread sickness relentlessly through crowded dugouts and dirty rations.",
+          "judgementSpoken": "Most challenging, point two, lice and flies spread fever relentlessly through crowded dugouts and rations.",
           "boost": [
             "8-week shin pain fevers",
             "1918 lice proof & steam",
@@ -2702,9 +2702,9 @@
             "Craiglockhart care"
           ],
           "color": "#FB7185",
-          "spoken": "Third, nonstop shelling triggered over eighty thousand shell-shock breakdowns, labelled NYDN—Not Yet Diagnosed, Nervous—at first before care slowly shifted toward forward rest centres and Craiglockhart.",
+          "spoken": "Third, nonstop shelling triggered over eighty thousand shell-shock cases, marked NYDN, Not Yet Diagnosed Nervous, before care slowly shifted to rest centres and Craiglockhart.",
           "judgementLine": "Invisible wounds challenged army trust",
-          "judgementSpoken": "Commanders struggled to accept psychological trauma that left no visible wound behind.",
+          "judgementSpoken": "On point three, shell shock left no visible wound, so commanders struggled to accept it.",
           "boost": [
             "Shaking & lost speech",
             "Early cowardice blame",
@@ -2734,7 +2734,7 @@
         "winningNodeIndex": 1,
         "headline": "Lice & Filth Bled Frontline Strength",
         "sub": "Whale oil tamed trench foot — vermin stayed relentless",
-        "introSpoken": "Verdict: lice and filthy sanitation posed the hardest trench-illness challenge.",
+        "introSpoken": "Verdict: lice and trench filth bled frontline strength most relentlessly. Let's weigh all three.",
         "counter": "Shell shock struck over eighty thousand men with invisible trauma, while winter trench foot crippled twenty thousand in 1914 to 1915."
       }
     },
@@ -2756,9 +2756,9 @@
             "Brodie cut deaths 80%"
           ],
           "color": "#38BDF8",
-          "spoken": "First, artillery caused fifty-eight percent of British wounds with jagged shrapnel, while swapping soft cloth caps for steel Brodie helmets cut fatal head injuries eighty percent.",
+          "spoken": "First, artillery caused fifty-eight percent of wounds with jagged shrapnel, until swapping 1914 cloth caps for steel Brodie helmets cut fatal head injuries eighty percent.",
           "judgementLine": "Steel helmets solved falling shrapnel",
-          "judgementSpoken": "Simple pressed steel deflected falling splinters and slashed fatal skull wounds dramatically.",
+          "judgementSpoken": "On point one, pressed-steel Brodie helmets deflected falling splinters and slashed fatal head injuries.",
           "boost": [
             "Rifles & MG: 39% wounds",
             "1914 soft cloth caps",
@@ -2791,9 +2791,9 @@
             "Tetanus & amputations"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, shrapnel dragged muddy wool packed with manure bacteria deep into torn muscle, sparking deadly tetanus and gas gangrene within forty-eight hours.",
+          "spoken": "Second, shrapnel dragged manured Flanders clay and wool into torn muscle, sparking tetanus and gas gangrene within forty-eight hours that forced urgent amputations.",
           "judgementLine": "Soil bacteria defeated surface washes",
-          "judgementSpoken": "Manured farm earth turned even small shrapnel cuts into lethal flesh-rotting infections.",
+          "judgementSpoken": "Most challenging, point two, manured Flanders earth turned small shrapnel cuts into lethal infections.",
           "boost": [
             "Manure-rich trench soil",
             "Bubbles rotted flesh",
@@ -2826,9 +2826,9 @@
             "PH hood & Box Respirator"
           ],
           "color": "#FB7185",
-          "spoken": "Third, chlorine, phosgene, and mustard gas burned lungs, eyes, and skin, pushing improvised urine pads into PH hoods and charcoal-filtered Small Box Respirators.",
+          "spoken": "Third, chlorine, phosgene, and mustard gas attacks burned lungs, eyes, and skin, pushing urine pads into PH hoods and charcoal-filtered Small Box Respirators.",
           "judgementLine": "Terror weapon — under 3% of deaths",
-          "judgementSpoken": "Poison gas terrified troops, yet better masks kept British gas deaths below three percent.",
+          "judgementSpoken": "On point three, gas attacks terrified troops, yet respirators kept deaths below three percent.",
           "boost": [
             "Second Ypres Apr 1915",
             "Phosgene & mustard gas",
@@ -2858,7 +2858,7 @@
         "winningNodeIndex": 1,
         "headline": "Manured Soil & Gangrene Killed Relentlessly",
         "sub": "Helmets and masks cut losses — soil germs fought back",
-        "introSpoken": "Verdict: wound infection from manured soil was the deadliest battlefield threat.",
+        "introSpoken": "Verdict: wound infection from manured soil and gangrene killed most relentlessly. Let's weigh all three.",
         "counter": "Chlorine, phosgene, and mustard gas spread immense fear, blinding eyes and searing lungs even though masks capped gas deaths under three percent."
       }
     },
@@ -2880,9 +2880,9 @@
             "No internal surgery"
           ],
           "color": "#38BDF8",
-          "spoken": "First, sixteen unarmed stretcher bearers per battalion braved shellfire across No Man's Land to bring wounded soldiers two hundred yards back to the Regimental Aid Post.",
+          "spoken": "First, sixteen stretcher bearers per battalion braved shellfire to carry wounded men two hundred yards to the Regimental Aid Post, where no internal surgery was possible.",
           "judgementLine": "First 200 yards were the deadliest",
-          "judgementSpoken": "Unarmed bearers hauled casualties through mud and gunfire before any doctor saw them.",
+          "judgementSpoken": "Most challenging, point one, unarmed bearers hauled casualties through mud and gunfire without doctors.",
           "boost": [
             "4-man mud carry squads",
             "1 battalion doctor",
@@ -2917,7 +2917,7 @@
           "color": "#F59E0B",
           "spoken": "Second, RAMC Field Ambulances staffed Advanced Dressing Stations half a mile back, giving hot tea and anti-tetanus serum as horse and motor ambulances moved casualties.",
           "judgementLine": "Matched transport to mud and roads",
-          "judgementSpoken": "Horse wagons crossed mud where trucks sank, while motors sped along paved roads.",
+          "judgementSpoken": "On point two, horse wagons crossed deep mud while motor ambulances sped down paved roads.",
           "boost": [
             "ADS & hot sweet tea",
             "6-horse mud wagons",
@@ -2950,9 +2950,9 @@
             "Coast base hospitals"
           ],
           "color": "#FB7185",
-          "spoken": "Third, near railways, Casualty Clearing Stations ran three-way triage with RAMC surgeons, QAIMNS nurses, and FANY drivers before trains, barges, and ships reached base hospitals.",
+          "spoken": "Third, near railways, Casualty Clearing Stations ran three-way triage with RAMC surgeons, QAIMNS nurses, and FANY drivers before trains, barges, and ships reached coastal base hospitals.",
           "judgementLine": "Brought surgery closer to the front",
-          "judgementSpoken": "Moving operations into railway hubs cut delays before deadly wound infections spread.",
+          "judgementSpoken": "On point three, moving surgery into railway clearing stations cut delays before lethal sepsis spread.",
           "boost": [
             "7–12 miles from front",
             "RAMC, QAIMNS & FANY staff",
@@ -2982,7 +2982,7 @@
         "winningNodeIndex": 0,
         "headline": "Frontline Retrieval Was the Hardest Link",
         "sub": "Motor trucks sped roads — mud hit bearers first",
-        "introSpoken": "Verdict: retrieving casualties across the first two hundred yards was the biggest challenge.",
+        "introSpoken": "Verdict: frontline retrieval across the first two hundred yards was the hardest link. Let's weigh all three.",
         "counter": "Casualty surges still jammed Casualty Clearing Stations seven to twelve miles back, forcing strict three-way triage to decide who received surgery first."
       }
     },
@@ -3004,9 +3004,9 @@
             "Carrel-Dakin bleach"
           ],
           "color": "#38BDF8",
-          "spoken": "First, peacetime aseptic surgery failed in Flanders mud, so surgeons turned to wound debridement and the Carrel-Dakin bleach wash fed continuously through thin rubber tubes.",
+          "spoken": "First, peacetime aseptic surgery failed in Flanders mud, so surgeons used wound debridement, leaving cuts open forty-eight hours and flushing with Carrel-Dakin bleach tubes.",
           "judgementLine": "Fought soil germs without burning flesh",
-          "judgementSpoken": "Leaving wounds open and flushing them gently saved limbs from rotting sepsis.",
+          "judgementSpoken": "Most challenging, point one, soil sepsis defied antiseptics until open debridement and gentle flushing arrived.",
           "boost": [
             "Early 1900s aseptic shift",
             "Debridement & 48h open",
@@ -3041,7 +3041,7 @@
           "color": "#F59E0B",
           "spoken": "Second, eighty percent of men with shattered thigh bones died in 1914 until Robert Jones rolled out the Thomas splint, lifting survival to eighty-two percent.",
           "judgementLine": "Fastest survival jump of the war",
-          "judgementSpoken": "One rigid metal frame turned a lethal fracture into a survivable injury overnight.",
+          "judgementSpoken": "On point two, the rigid Thomas splint turned lethal thigh fractures into survivable injuries.",
           "boost": [
             "Bones sliced thigh artery",
             "Hugh Owen Thomas design",
@@ -3074,9 +3074,9 @@
             "Missed cloth & soil"
           ],
           "color": "#FB7185",
-          "spoken": "Third, building on 1895 X-rays, mobile trucks took two angled scans locating buried metal, though fragile glass tubes overheated and beams missed cloth or soil.",
+          "spoken": "Third, building on 1895 X-rays, truck-mounted mobile X-ray units took two angled scans finding buried metal, though tubes overheated and missed cloth or soil.",
           "judgementLine": "Found steel — invisible to cloth & mud",
-          "judgementSpoken": "Mobile X-rays stopped blind probing, yet surgeons still hunted hidden dirt by hand.",
+          "judgementSpoken": "On point three, mobile X-rays ended blind probing, yet surgeons still hunted hidden soil by hand.",
           "boost": [
             "Röntgen's 1895 discovery",
             "Two angled X-ray plates",
@@ -3106,7 +3106,7 @@
         "winningNodeIndex": 0,
         "headline": "Defeating Invisible Sepsis Stayed Hardest",
         "sub": "Thomas splints cut shock — soil bacteria resisted everything",
-        "introSpoken": "Verdict: defeating deep wound sepsis remained the toughest surgical challenge.",
+        "introSpoken": "Verdict: defeating invisible wound sepsis stayed the hardest surgical challenge. Let's weigh all three.",
         "counter": "The Thomas splint jumped femur survival from twenty to eighty-two percent in a single year — proving simple mechanics sometimes beat high-tech tools."
       }
     },
@@ -3128,9 +3128,9 @@
             "Glucose: 4 wks chilled"
           ],
           "color": "#38BDF8",
-          "spoken": "First, early direct blood transfusions clotted fast, so sodium citrate in 1915 and chilled glucose storage in 1916 let doctors keep fresh blood for four weeks.",
+          "spoken": "First, early direct blood transfusions clotted inside tubes, so 1915 sodium citrate and 1916 chilled glucose storage kept fresh blood usable for four weeks.",
           "judgementLine": "Beat clotting to stockpile donor blood",
-          "judgementSpoken": "Stopping clots and chilling red cells finally let medics prepare blood before battles.",
+          "judgementSpoken": "Most crucially, point one, stopping clots and chilling cells let medics stockpile blood before battles.",
           "boost": [
             "1914 clotting problem",
             "Hustin & Weil (1915)",
@@ -3163,9 +3163,9 @@
             "11 of 20 dying lived"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Captain Oswald Robertson created a blood bank for the Battle of Cambrai, chilling twenty-two bottles on ice so eleven of twenty dying casualties survived.",
+          "spoken": "Second, in 1917 Captain Oswald Robertson created a blood bank for the Battle of Cambrai, chilling twenty-two bottles on ice so eleven of twenty dying casualties survived.",
           "judgementLine": "Proved stored blood saved hopeless cases",
-          "judgementSpoken": "Cambrai turned laboratory refrigeration into the world's first working battlefield blood bank.",
+          "judgementSpoken": "On point two, Cambrai turned laboratory refrigeration into the first working battlefield blood bank.",
           "boost": [
             "Universal Type O donors",
             "Sawdust-lined iceboxes",
@@ -3198,9 +3198,9 @@
             "Gillies: tubed grafts"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Harvey Cushing cut brain-surgery deaths from fifty-four to twenty-nine percent using magnets, while Harold Gillies led eleven thousand plastic reconstructions using living tubed grafts.",
+          "spoken": "Third, Harvey Cushing cut brain-surgery deaths from fifty-four to twenty-nine percent with magnets and silver clips, while Harold Gillies led eleven thousand plastic surgeries using tubed grafts.",
           "judgementLine": "Saved brains and rebuilt torn faces",
-          "judgementSpoken": "Patient specialist techniques rescued head wounds once written off as fatal.",
+          "judgementSpoken": "On point three, patient specialist techniques rescued shattered skulls and faces once considered fatal.",
           "boost": [
             "Local injections, no gas",
             "Magnets & silver clips",
@@ -3230,7 +3230,7 @@
         "winningNodeIndex": 0,
         "headline": "Keeping Donor Blood Unclotted Came First",
         "sub": "No storage meant no Cambrai blood bank at all",
-        "introSpoken": "Verdict: solving clotting and blood storage was the toughest breakthrough to unlock.",
+        "introSpoken": "Verdict: keeping donor blood unclotted in storage came first. Let's weigh all three.",
         "counter": "Harvey Cushing's drop in brain-surgery deaths from 54% to 29% and Harold Gillies' 11,000 Sidcup operations proved specialist skill saved shattered faces and skulls too."
       }
     },
@@ -3254,7 +3254,7 @@
           "color": "#38BDF8",
           "spoken": "First, national source types include army records like RAMC War Diaries, national newspapers, government reports, and medical articles in The Lancet and the BMJ.",
           "judgementLine": "Wide scale — watch censorship & purpose",
-          "judgementSpoken": "National records give broad official trends, yet censorship shaped newspapers and reports.",
+          "judgementSpoken": "On point one, national records show broad trends, yet censorship shaped newspapers and reports.",
           "boost": [
             "War Office committees",
             "Press & official reports",
@@ -3289,7 +3289,7 @@
           "color": "#F59E0B",
           "spoken": "Second, local source types include personal accounts in diaries and letters, photographs, hospital records like Admission and Discharge Registers and Casualty Clearing Station records, and army statistics.",
           "judgementLine": "Rich detail — may miss wider picture",
-          "judgementSpoken": "Personal records expose real human conditions, though one unit cannot represent every sector.",
+          "judgementSpoken": "On point two, local personal records expose real hardship, though one unit cannot represent every sector.",
           "boost": [
             "Diaries & official photos",
             "Admission/Discharge logs",
@@ -3322,9 +3322,9 @@
             "Pick archival sources"
           ],
           "color": "#FB7185",
-          "spoken": "Third, strong enquiries evaluate source strengths and limitations, formulate targeted follow-up questions, and select relevant archival sources for follow-up investigations.",
+          "spoken": "Third, strong historical enquiries evaluate source strengths and limitations, formulate targeted follow-up questions, and select relevant archival sources for specific follow-up investigations.",
           "judgementLine": "Match exact question to right archive",
-          "judgementSpoken": "Vague enquiries fail unless every follow-up question matches a specific archival record.",
+          "judgementSpoken": "Most crucially, point three, vague enquiries fail unless every follow-up question matches one exact archive.",
           "boost": [
             "Content + provenance test",
             "Quote exact source detail",
@@ -3354,7 +3354,7 @@
         "winningNodeIndex": 2,
         "headline": "Matching Exact Questions to Best Archives",
         "sub": "Good sources exist — picking the right one is key",
-        "introSpoken": "Verdict: evaluating limits and selecting the right archival source poses the biggest challenge.",
+        "introSpoken": "Verdict: matching exact questions to the best archives is the key source skill. Let's weigh all three.",
         "counter": "Even flawless enquiry questions stall when historians rely on censored national newspapers or one dramatic personal diary without cross-checking local army statistics and hospital registers."
       },
       "hasQuickStory": false

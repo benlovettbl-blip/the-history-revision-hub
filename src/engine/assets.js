@@ -28,6 +28,13 @@ const SOURCE_AUDIO_CACHE_VERSIONS = {
   igcse_edexcel_ww1: 'sord2',
 };
 
+const RAPID_RECAP_AUDIO_VERSIONS = {
+  weimar_nazi_germany: 'bfv2',
+  edexcel_medicine: 'bfv2',
+  eee: 'bfv2',
+  gcse_cold_war: 'bfv2',
+};
+
 export function resolveAudioUrl(path) {
   if (!path || typeof path !== 'string') return '';
   const trimmed = path.trim();
@@ -56,6 +63,14 @@ export function resolveAudioUrl(path) {
   const srcCacheMatch = normalized.match(/^\/audio\/sources\/([^/]+)\//);
   if (srcCacheMatch && !/[?&]v=/.test(normalized)) {
     const ver = SOURCE_AUDIO_CACHE_VERSIONS[srcCacheMatch[1]];
+    if (ver) {
+      normalized = `${normalized}${normalized.includes('?') ? '&' : '?'}v=${ver}`;
+    }
+  }
+
+  const rapidRecapMatch = normalized.match(/^\/audio\/rapid_recap\/([^/]+)\//);
+  if (rapidRecapMatch && !/[?&]v=/.test(normalized)) {
+    const ver = RAPID_RECAP_AUDIO_VERSIONS[rapidRecapMatch[1]];
     if (ver) {
       normalized = `${normalized}${normalized.includes('?') ? '&' : '?'}v=${ver}`;
     }

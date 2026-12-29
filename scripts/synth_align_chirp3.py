@@ -344,10 +344,20 @@ def synth_gcp_linear16(token: str, project_id: str, text: str, voice_name: str, 
             "Content-Type": "application/json; charset=utf-8",
         },
     )
-    with urllib.request.urlopen(req) as resp:
-        payload = json.loads(resp.read().decode("utf-8"))
-    with open(out_24k_wav, "wb") as f:
-        f.write(base64.b64decode(payload["audioContent"]))
+    import time
+    last_err = None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                payload = json.loads(resp.read().decode("utf-8"))
+            with open(out_24k_wav, "wb") as f:
+                f.write(base64.b64decode(payload["audioContent"]))
+            return
+        except Exception as err:
+            last_err = err
+            if attempt < 2:
+                time.sleep(1.5 * (attempt + 1))
+    raise last_err
 
 
 def main() -> None:

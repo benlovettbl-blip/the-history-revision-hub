@@ -155,7 +155,25 @@ function writeSessionTheme(theme) {
 }
 
 const ALLOWED_SPEEDS = [0.8, 0.9, 1.0, 1.15, 1.25];
-const AUTO_NEXT_DELAY_MS = 1600;
+const AUTO_NEXT_DELAY_MS = 2400;
+const RECALL_COACH_PAUSE_MS = 4000;
+
+function readSessionRecallCoach() {
+  try {
+    const saved = window.sessionStorage?.getItem('hrm_recall_coach');
+    return saved === 'off' ? false : true;
+  } catch {
+    return true;
+  }
+}
+
+function writeSessionRecallCoach(enabled) {
+  try {
+    window.sessionStorage?.setItem('hrm_recall_coach', enabled ? 'on' : 'off');
+  } catch {
+    // ignore storage blocks
+  }
+}
 
 function readSessionSpeed() {
   try {
@@ -191,6 +209,9 @@ let activeState = {
   filteredIndices: [],
   autoNext: true,
   blurtMode: 'off', // 'off' | 'cued' | 'blank'
+  recallCoach: true,
+  recallPauseMsg: '',
+  recallPausedBeats: new Set(),
   captionsOn: true,
   theme: 'light',
   speed: 1.0,
@@ -202,11 +223,23 @@ let activeState = {
 let modalEl = null;
 let audioEl = null;
 let autoNextTimer = null;
+let recallCoachTimer = null;
 
 function clearAutoNextTimer() {
   if (autoNextTimer !== null) {
     clearTimeout(autoNextTimer);
     autoNextTimer = null;
+  }
+}
+
+function clearRecallCoachTimer() {
+  if (recallCoachTimer !== null) {
+    clearTimeout(recallCoachTimer);
+    recallCoachTimer = null;
+  }
+  if (activeState.recallPauseMsg) {
+    activeState.recallPauseMsg = '';
+    renderCaption();
   }
 }
 
@@ -1054,6 +1087,18 @@ function injectStylesOnce() {
       border-top-color: rgba(4, 120, 87, 0.35);
       color: var(--hrm-win-ink);
     }
+    .hrm-counter.counter-active {
+      background: var(--hrm-p2-bg);
+      border-top-style: solid;
+      border-top-color: var(--hrm-p2-border);
+      border-radius: 0 0 8px 8px;
+      margin: 6px -6px -4px;
+      padding: 6px 8px 5px;
+      color: var(--hrm-p2-ink);
+    }
+    .hrm-counter.counter-active strong {
+      color: var(--hrm-p2-border);
+    }
     .hrm-counter strong {
       font-size: 0.66rem;
       font-weight: 800;
@@ -1426,6 +1471,35 @@ function injectStylesOnce() {
       white-space: nowrap;
     }
     .hrm-btn:hover { background: var(--hrm-btn-hover); }
+    .hrm-btn:focus-visible,
+    .hrm-hbtn:focus-visible,
+    .hrm-kt-pill:focus-visible,
+    .hrm-phase-pill:focus-visible,
+    .hrm-cover:focus-visible {
+      outline: 2px solid var(--hrm-p1-border);
+      outline-offset: 2px;
+    }
+    .hrm-btn.hrm-recall-coach.is-on {
+      background: var(--hrm-p1-bg);
+      border-color: var(--hrm-p1-border);
+      color: var(--hrm-p1-ink);
+    }
+    .hrm-caption.recall-paused,
+    .hrm-side-caption.recall-paused .hrm-side-cap-txt {
+      color: var(--hrm-p1-ink);
+      font-weight: 700;
+    }
+    .hrm-sr-status {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+      border: 0;
+    }
     .hrm-btn:disabled { opacity: 0.42; cursor: default; }
     .hrm-btn.play {
       background: var(--hrm-play-bg);
@@ -1766,6 +1840,7 @@ function ensureModal() {
 
   activeState.theme = readSessionTheme();
   activeState.speed = readSessionSpeed();
+  activeState.recallCoach = readSessionRecallCoach();
 
   modalEl = document.createElement('div');
   modalEl.id = 'hh-rapid-map-modal';
@@ -1852,9 +1927,10 @@ function ensureModal() {
             <button type="button" class="hrm-btn play" id="hrm-play"><i class="fa-solid fa-play"></i> Play</button>
             <button type="button" class="hrm-btn" id="hrm-next" title="Next recap"><i class="fa-solid fa-chevron-right"></i></button>
             <button type="button" class="hrm-btn" id="hrm-replay" title="Replay from start"><i class="fa-solid fa-rotate-left"></i></button>
-            <button type="button" class="hrm-btn" id="hrm-blurt"><i class="fa-solid fa-brain"></i> <span><span class="hrm-mob-hide">Hide &amp; </span>Blurt</span></button>
-            <button type="button" class="hrm-btn hrm-blurt-level" id="hrm-blurt-level" style="display:none" title="Toggle between Cued (headings visible) and Full Blank"><i class="fa-solid fa-eye-slash"></i> Full Blank</button>
-            <button type="button" class="hrm-btn cap-on" id="hrm-captions-btn" aria-pressed="true" title="Show or hide spoken captions"><i class="fa-solid fa-closed-captioning"></i> <span class="hrm-cap-lbl">Captions</span></button>
+            <button type="button" class="hrm-btn" id="hrm-blurt" aria-pressed="false"><i class="fa-solid fa-brain" aria-hidden="true"></i> <span><span class="hrm-mob-hide">Hide &amp; </span>Blurt</span></button>
+            <button type="button" class="hrm-btn hrm-blurt-level" id="hrm-blurt-level" aria-pressed="false" style="display:none" title="Toggle between Cued (headings visible) and Full Blank"><i class="fa-solid fa-eye-slash" aria-hidden="true"></i> Full Blank</button>
+            <button type="button" class="hrm-btn hrm-recall-coach" id="hrm-recall-coach" aria-pressed="true" style="display:none" title="Auto-pause for 4 seconds after the Question and before the Verdict to recall from memory"><i class="fa-solid fa-stopwatch" aria-hidden="true"></i> <span><span class="hrm-mob-hide">Pause &amp; </span>Recall</span></button>
+            <button type="button" class="hrm-btn cap-on" id="hrm-captions-btn" aria-pressed="true" title="Show or hide spoken captions"><i class="fa-solid fa-closed-captioning" aria-hidden="true"></i> <span class="hrm-cap-lbl">Captions</span></button>
           </div>
           <div class="hrm-grp" id="hrm-speeds">
             <button type="button" class="hrm-btn spd" data-spd="0.8">0.8×</button>
@@ -1866,6 +1942,7 @@ function ensureModal() {
           </div>
         </div>
         <div class="hrm-foot" id="hrm-foot"></div>
+        <div class="hrm-sr-status" id="hrm-sr-status" role="status" aria-live="polite"></div>
       </div>
     </footer>
     <div class="hrm-deeper-modal" id="hrm-deeper-modal" role="dialog" aria-modal="true" aria-labelledby="hrm-pop-title">
@@ -1915,20 +1992,37 @@ function ensureModal() {
     }
   });
   modalEl.querySelector('#hrm-root-main').addEventListener('click', () => {
+    clearRecallCoachTimer();
+    activeState.recallPausedBeats.clear();
     audioEl.currentTime = 0;
     syncVisuals(0);
     audioEl.play().catch(() => {});
   });
   modalEl.querySelector('#hrm-phase-1').addEventListener('click', () => {
+    clearRecallCoachTimer();
+    activeState.recallPausedBeats.clear();
     audioEl.currentTime = 0;
     syncVisuals(0);
     audioEl.play().catch(() => {});
   });
   modalEl.querySelector('#hrm-phase-2').addEventListener('click', () => {
+    clearRecallCoachTimer();
     const lesson = getCurrentLesson();
     if (lesson?.beats?.[4]) {
       audioEl.currentTime = lesson.beats[4].start;
       syncVisuals(lesson.beats[4].start);
+      audioEl.play().catch(() => {});
+    }
+  });
+  modalEl.querySelector('#hrm-counter').addEventListener('click', (e) => {
+    const vCard = modalEl.querySelector('#hrm-verdict');
+    if (activeState.blurtMode !== 'off' && !vCard.classList.contains('peek')) return;
+    const lesson = getCurrentLesson();
+    if (lesson?.beats?.[8]) {
+      e.stopPropagation();
+      clearRecallCoachTimer();
+      audioEl.currentTime = lesson.beats[8].start;
+      syncVisuals(lesson.beats[8].start);
       audioEl.play().catch(() => {});
     }
   });
@@ -1939,6 +2033,7 @@ function ensureModal() {
       modalEl.classList.add('verdict-revealed');
       return;
     }
+    clearRecallCoachTimer();
     const lesson = getCurrentLesson();
     if (lesson?.beats?.[4]) {
       audioEl.currentTime = lesson.beats[4].start;
@@ -1953,9 +2048,11 @@ function ensureModal() {
     }
   });
   modalEl.querySelector('#hrm-play').addEventListener('click', () => {
+    clearRecallCoachTimer();
     if (audioEl.paused) {
       const lesson = getCurrentLesson();
       if (audioEl.currentTime >= (lesson?.totalAudioDuration || 999) - 0.2) {
+        activeState.recallPausedBeats.clear();
         audioEl.currentTime = 0;
         syncVisuals(0);
       }
@@ -1965,6 +2062,8 @@ function ensureModal() {
     }
   });
   modalEl.querySelector('#hrm-replay').addEventListener('click', () => {
+    clearRecallCoachTimer();
+    activeState.recallPausedBeats.clear();
     audioEl.currentTime = 0;
     syncVisuals(0);
     audioEl.play().catch(() => {});
@@ -1981,6 +2080,8 @@ function ensureModal() {
   });
   modalEl.querySelector('#hrm-blurt').addEventListener('click', () => {
     clearAutoNextTimer();
+    clearRecallCoachTimer();
+    activeState.recallPausedBeats.clear();
     if (activeState.blurtMode === 'off') {
       if (audioEl) audioEl.pause();
       activeState.blurtMode = 'cued';
@@ -1994,16 +2095,25 @@ function ensureModal() {
     activeState.blurtMode = activeState.blurtMode === 'cued' ? 'blank' : 'cued';
     applyBlurtState(true);
   });
+  modalEl.querySelector('#hrm-recall-coach').addEventListener('click', () => {
+    activeState.recallCoach = !activeState.recallCoach;
+    writeSessionRecallCoach(activeState.recallCoach);
+    if (!activeState.recallCoach) clearRecallCoachTimer();
+    applyBlurtState(true);
+  });
   modalEl.querySelector('#hrm-captions-btn').addEventListener('click', () => {
     activeState.captionsOn = !activeState.captionsOn;
     updateCaptionsUi();
   });
   modalEl.querySelector('#hrm-track').addEventListener('click', (e) => {
+    clearRecallCoachTimer();
     const lesson = getCurrentLesson();
     if (!lesson) return;
     const rect = e.currentTarget.getBoundingClientRect();
     const frac = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
     const t = frac * (lesson.totalAudioDuration || audioEl.duration || 1);
+    if (lesson.beats?.[0] && t < lesson.beats[0].start + lesson.beats[0].voiceEnd) activeState.recallPausedBeats.delete(0);
+    if (lesson.beats?.[3] && t < lesson.beats[3].start + lesson.beats[3].voiceEnd) activeState.recallPausedBeats.delete(3);
     audioEl.currentTime = t;
     syncVisuals(t);
   });
@@ -2019,12 +2129,17 @@ function ensureModal() {
 
   audioEl.addEventListener('play', () => {
     clearAutoNextTimer();
+    clearRecallCoachTimer();
     modalEl.querySelector('#hrm-play').innerHTML = '<i class="fa-solid fa-pause"></i> Pause';
   });
   audioEl.addEventListener('pause', () => {
     modalEl.querySelector('#hrm-play').innerHTML = '<i class="fa-solid fa-play"></i> Play';
   });
-  audioEl.addEventListener('timeupdate', () => syncVisuals(audioEl.currentTime));
+  audioEl.addEventListener('timeupdate', () => {
+    const t = audioEl.currentTime;
+    syncVisuals(t);
+    maybeTriggerRecallCoach(t);
+  });
   audioEl.addEventListener('ended', () => {
     clearAutoNextTimer();
     const lesson = getCurrentLesson();
@@ -2069,6 +2184,7 @@ function openDeeperPopover(factorNum, detailObj) {
   const pop = modalEl.querySelector('#hrm-deeper-modal');
   if (!pop) return;
   clearAutoNextTimer();
+  clearRecallCoachTimer();
   activeState.resumeAfterPopover = Boolean(audioEl && !audioEl.paused);
   if (audioEl) audioEl.pause();
   modalEl.querySelector('#hrm-pop-eyebrow').innerHTML =
@@ -2194,17 +2310,25 @@ function applyBlurtState(preserveReveals = false) {
   const btn = modalEl.querySelector('#hrm-blurt');
   if (btn) {
     btn.classList.toggle('blurt-on', isOn);
+    btn.setAttribute('aria-pressed', String(isOn));
     btn.innerHTML = isOn
-      ? '<i class="fa-solid fa-eye"></i> <span>Reveal<span class="hrm-mob-hide"> All</span></span>'
-      : '<i class="fa-solid fa-brain"></i> <span><span class="hrm-mob-hide">Hide &amp; </span>Blurt</span>';
+      ? '<i class="fa-solid fa-eye" aria-hidden="true"></i> <span>Reveal<span class="hrm-mob-hide"> All</span></span>'
+      : '<i class="fa-solid fa-brain" aria-hidden="true"></i> <span><span class="hrm-mob-hide">Hide &amp; </span>Blurt</span>';
   }
   const lvlBtn = modalEl.querySelector('#hrm-blurt-level');
   if (lvlBtn) {
     lvlBtn.style.display = isOn ? 'inline-flex' : 'none';
     lvlBtn.classList.toggle('is-blank', isBlank);
+    lvlBtn.setAttribute('aria-pressed', String(isBlank));
     lvlBtn.innerHTML = isBlank
-      ? '<i class="fa-solid fa-heading"></i> <span><span class="hrm-mob-hide">Show </span>Headings</span>'
-      : '<i class="fa-solid fa-eye-slash"></i> <span><span class="hrm-mob-hide">Full </span>Blank</span>';
+      ? '<i class="fa-solid fa-heading" aria-hidden="true"></i> <span><span class="hrm-mob-hide">Show </span>Headings</span>'
+      : '<i class="fa-solid fa-eye-slash" aria-hidden="true"></i> <span><span class="hrm-mob-hide">Full </span>Blank</span>';
+  }
+  const coachBtn = modalEl.querySelector('#hrm-recall-coach');
+  if (coachBtn) {
+    coachBtn.style.display = isOn ? 'inline-flex' : 'none';
+    coachBtn.classList.toggle('is-on', activeState.recallCoach);
+    coachBtn.setAttribute('aria-pressed', String(activeState.recallCoach));
   }
   modalEl.querySelectorAll('.hrm-node, #hrm-verdict, #hrm-deeper-mobile').forEach((el) => {
     el.classList.toggle('hrm-blurt', isOn);
@@ -2215,22 +2339,73 @@ function applyBlurtState(preserveReveals = false) {
   renderCaption();
 }
 
+function maybeTriggerRecallCoach(t) {
+  if (!audioEl || audioEl.paused || activeState.blurtMode === 'off' || !activeState.recallCoach || recallCoachTimer !== null) return;
+  const lesson = getCurrentLesson();
+  const beats = lesson?.beats;
+  if (!Array.isArray(beats) || beats.length < 5) return;
+
+  // Checkpoint 0: immediately after Beat 0 (Question) before Beat 1 (Pillar 1)
+  const b0 = beats[0];
+  const b1 = beats[1];
+  const cp0 = b0.start + b0.voiceEnd + 0.04;
+  if (!activeState.recallPausedBeats.has(0) && t >= cp0 && t < b1.start + 0.25) {
+    activeState.recallPausedBeats.add(0);
+    pauseForRecall('Recall pause — think of the 3 pillars & facts (resuming in 4s, or tap Play)', b1.start);
+    return;
+  }
+
+  // Checkpoint 3: immediately after Beat 3 (Pillar 3) before Beat 4 (Verdict)
+  const b3 = beats[3];
+  const b4 = beats[4];
+  const cp3 = b3.start + b3.voiceEnd + 0.06;
+  if (!activeState.recallPausedBeats.has(3) && t >= cp3 && t < b4.start + 0.25) {
+    activeState.recallPausedBeats.add(3);
+    pauseForRecall('Recall pause — which factor wins, and why? (resuming in 4s, or tap Play)', b4.start);
+  }
+}
+
+function pauseForRecall(promptText, resumeAtSec) {
+  if (!audioEl) return;
+  audioEl.pause();
+  activeState.recallPauseMsg = promptText;
+  renderCaption();
+  const srEl = modalEl?.querySelector('#hrm-sr-status');
+  if (srEl) srEl.textContent = promptText;
+  recallCoachTimer = window.setTimeout(() => {
+    recallCoachTimer = null;
+    activeState.recallPauseMsg = '';
+    renderCaption();
+    if (!modalEl?.classList.contains('open') || activeState.blurtMode === 'off') return;
+    if (typeof resumeAtSec === 'number' && Number.isFinite(resumeAtSec)) {
+      audioEl.currentTime = resumeAtSec;
+      syncVisuals(resumeAtSec);
+    }
+    audioEl.play().catch(() => {});
+  }, RECALL_COACH_PAUSE_MS);
+}
+
 function renderCaption() {
   const bar = modalEl?.querySelector('#hrm-caption');
   const sideBar = modalEl?.querySelector('#hrm-side-caption');
   const sideTxt = modalEl?.querySelector('#hrm-side-cap-txt');
   const isBlurt = activeState.blurtMode !== 'off';
-  const blurtMsg = 'Blurt active — recall from memory, or press Play for Listen & Fill, then tap each side to green-pen check.';
+  const isRecallPaused = Boolean(activeState.recallPauseMsg);
+  const blurtMsg = activeState.recallCoach
+    ? 'Blurt active — press Play for Pause & Recall (auto-pauses after Question & before Verdict), then tap to green-pen check.'
+    : 'Blurt active — recall from memory, or press Play for Listen & Fill, then tap each side to green-pen check.';
   const hiddenMsg = 'Captions hidden — click Captions below to show.';
   const normalMsg = activeState.lastSpoken || 'Press Play to start the 1-minute recap.';
-  const msg = !activeState.captionsOn ? hiddenMsg : isBlurt ? blurtMsg : normalMsg;
-  const isBlurtStyle = activeState.captionsOn && isBlurt;
+  const msg = isRecallPaused ? activeState.recallPauseMsg : !activeState.captionsOn ? hiddenMsg : isBlurt ? blurtMsg : normalMsg;
+  const isBlurtStyle = !isRecallPaused && activeState.captionsOn && isBlurt;
   if (bar) {
     bar.classList.toggle('blurt-hidden', isBlurtStyle);
+    bar.classList.toggle('recall-paused', isRecallPaused);
     bar.textContent = msg;
   }
   if (sideBar && sideTxt) {
     sideBar.classList.toggle('blurt-hidden', isBlurtStyle);
+    sideBar.classList.toggle('recall-paused', isRecallPaused);
     sideTxt.textContent = msg;
   }
 }
@@ -2256,7 +2431,7 @@ function syncVisuals(t) {
     const isP1 = activeIdx === idx + 1;
     const isP2 = activeIdx === 5 + idx;
     const isStamped = activeIdx >= 5 + idx;
-    const isWin = idx === winIdx && (isP2 || activeIdx === 7);
+    const isWin = idx === winIdx && (isP2 || activeIdx >= 7);
 
     el.classList.toggle('revealed', activeIdx >= idx + 1);
     el.classList.toggle('p1-active', isP1);
@@ -2286,6 +2461,8 @@ function syncVisuals(t) {
 
   const vCard = modalEl.querySelector('#hrm-verdict');
   vCard?.classList.toggle('active', activeIdx >= 4);
+  const counterEl = modalEl.querySelector('#hrm-counter');
+  counterEl?.classList.toggle('counter-active', activeIdx === 8);
   if (beats[activeIdx]?.spoken) activeState.lastSpoken = beats[activeIdx].spoken;
   renderCaption();
 
@@ -2311,6 +2488,8 @@ function syncVisuals(t) {
 
 function renderLesson(idx, autoplay = false) {
   clearAutoNextTimer();
+  clearRecallCoachTimer();
+  activeState.recallPausedBeats.clear();
   const unitData = activeState.unitData;
   if (!unitData?.lessons?.length) return;
   activeState.lessonIdx = Math.max(0, Math.min(unitData.lessons.length - 1, idx));
@@ -2589,6 +2768,8 @@ export async function openRapidMapModal(unitId, lessonId = null, options = {}) {
 
 export function closeRapidMapModal() {
   clearAutoNextTimer();
+  clearRecallCoachTimer();
+  activeState.recallPausedBeats.clear();
   if (audioEl) {
     audioEl.pause();
     audioEl.currentTime = 0;

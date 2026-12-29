@@ -10,11 +10,15 @@
  *   3. YouTube Short MP4:   exports/youtube/<unitId>/RAPID_MAP_<lessonId>/SHORT_RAPID_MAP_<unitId>_<lessonId>.mp4
  *   4. QA Preview PNGs:     exports/youtube/<unitId>/RAPID_MAP_<lessonId>/_previews/{frame_verdict,contact_sheet}.png
  *
- * Locked Production Standards:
- *   - 2-Voice Studio British Audio: GCP Chirp 3: HD Orus (1.06x Pass 1) + Kore (1.04x Pass 2)
- *   - Zero Background Music (pure voice + tactile micro-clicks + chip pops + verdict chime)
+ * Locked Production Standards (Book-First v2 Studio Standard):
+ *   - 2-Voice Studio British Audio: GCP Chirp 3: HD Orus (1.00x Pass 1) + Kore (1.00x Pass 2)
+ *   - Zero Background Music, zero harsh sine ticks/clicks, zero mid-sentence chip pops
+ *   - Single warm low-passed transition chord blooming in the 0.80s pause before Pass 2 Verdict
+ *   - Natural study-friendly pauses (0.08s Bluetooth lead-in, 0.50s post-question, 0.42s between
+ *     pillars, 0.80s pre-verdict, 0.38s between weighings, 0.50s pre-counter, 0.75s clean tail)
+ *   - Beat 8 (`b8_counter`) automatically voices the printed `Or argue:` counter-argument when present
  *   - Acoustic -42 dB RMS onset/offset trimming (+0.14s safety tail -> ZERO clipped syllables)
- *   - Gentle beat pacing normalizer (clamps individual beats cleanly into 145–175 WPM where needed)
+ *   - Gentle beat pacing normalizer (nudges extreme beats gently into 128–162 WPM where needed)
  *   - Single-load local `faster-whisper` (base.en) word alignment per lesson
  *
  * Usage:
@@ -44,14 +48,19 @@ const SAFE_W = SAFE_R - SAFE_L; // 828px
 const SAFE_CX = Math.round((SAFE_L + SAFE_R) / 2); // 474px
 
 const EDGE_VOICE = 'en-GB-RyanNeural';
-const EDGE_RATE = '+8%';
+const EDGE_RATE = '+0%';
 const CHIRP3_FACTS_VOICE = 'en-GB-Chirp3-HD-Orus';
-const CHIRP3_FACTS_RATE = 1.06;
+const CHIRP3_FACTS_RATE = 1.00;
 const CHIRP3_VERDICT_VOICE = 'en-GB-Chirp3-HD-Kore';
-const CHIRP3_VERDICT_RATE = 1.04;
+const CHIRP3_VERDICT_RATE = 1.00;
 
-const BETWEEN_BEAT_PAD_SEC = 0.14;
-const PRE_VERDICT_PAD_SEC = 0.24;
+const LEAD_IN_PAD_SEC = 0.08;
+const POST_HOOK_PAD_SEC = 0.50;
+const BETWEEN_PILLAR_PAD_SEC = 0.42;
+const PRE_VERDICT_PAD_SEC = 0.80;
+const BETWEEN_JUDGE_PAD_SEC = 0.38;
+const PRE_COUNTER_PAD_SEC = 0.50;
+const FINAL_AUDIO_TAIL_SEC = 0.75;
 const FINAL_HOLD_SEC = 1.80;
 const XFADE_SEC = 0.14;
 
@@ -245,6 +254,12 @@ function applyTtsPronunciations(text = '') {
     .replace(/\bmit[’']a\b/gi, 'mee-tah')
     .replace(/\bTumbes\b/g, 'Toom-bez')
     .replace(/\bcochineal\b/gi, 'cotch-in-eel')
+    // Book-First v2 confirmed non-000 comma-number overrides (Chirp 3 reads "4,600" as "four six hundred")
+    .replace(/\b4,600\b/g, 'four thousand six hundred')
+    .replace(/\b7,400\b/g, 'seven thousand four hundred')
+    .replace(/\b4,700%/g, 'four thousand seven hundred percent')
+    .replace(/\b4,700\b/g, 'four thousand seven hundred')
+    .replace(/\b1,100\b/g, 'eleven hundred')
     // Speak "c1850" as "circa 1850" instead of spelling "C"
     .replace(/\bc(\d{4})\b/g, 'circa $1');
 }
@@ -258,7 +273,14 @@ function synthChirp3Batch(rawBeats, cacheDir, tmpDir) {
       try {
         const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
         const cachedTts = meta.ttsText !== undefined ? meta.ttsText : meta.text;
-        if (meta.engine === 'gcp_chirp3_ctc' && meta.text === rb.spoken && cachedTts === ttsText && meta.voice === rb.voice && typeof meta.rate === 'number') {
+        if (
+          meta.engine === 'gcp_chirp3_ctc' &&
+          meta.text === rb.spoken &&
+          cachedTts === ttsText &&
+          meta.voice === rb.voice &&
+          typeof meta.rate === 'number' &&
+          Math.abs(meta.rate - rb.rate) < 0.015
+        ) {
           effectiveRate = meta.rate;
         }
       } catch { /* ignore */ }
@@ -291,7 +313,7 @@ function synthChirp3Batch(rawBeats, cacheDir, tmpDir) {
     fs.writeFileSync(manifestPath, JSON.stringify({ projectId: GCP_PROJECT, items: uncached }, null, 2), 'utf8');
     execFileSync(VENV_PYTHON, [CHIRP3_ALIGNER_SCRIPT, manifestPath], { stdio: 'inherit' });
   } else {
-    console.log('   ⚡ All 8 Chirp 3: HD beats served straight from cache ($0.00).');
+    console.log(`   ⚡ All ${items.length} Chirp 3: HD beats served straight from cache ($0.00).`);
   }
 
   // Auto-align any beat whose Parakeet CTC returned empty or hasn't been aligned by faster-whisper yet
@@ -381,30 +403,32 @@ function detectAcousticSpeechBounds(wavPath) {
   return JSON.parse(out);
 }
 
-function trimBeatAudio(rawWav, words, outWav, padEndSec = BETWEEN_BEAT_PAD_SEC, targetRate = 1.0, cachedRate = 1.0, spokenText = '') {
+function trimBeatAudio(rawWav, words, outWav, padEndSec = BETWEEN_PILLAR_PAD_SEC, targetRate = 1.0, cachedRate = 1.0, spokenText = '', leadPadSec = 0) {
   const { rawDur, onset, offset } = detectAcousticSpeechBounds(rawWav);
   const firstStart = Math.max(0, onset - 0.03);
   const lastEnd = Math.min(rawDur, offset + 0.14);
   const rawClipDur = Math.max(0.4, lastEnd - firstStart);
 
-  // Start with compensating tempo if reusing older slower cache
-  let tempo = cachedRate > 0 && cachedRate < targetRate - 0.02 ? Math.min(1.10, targetRate / cachedRate) : 1.0;
+  // Start with compensating tempo only if reusing a slightly slower cache
+  let tempo = cachedRate > 0 && cachedRate < targetRate - 0.02 ? Math.min(1.07, targetRate / cachedRate) : 1.0;
 
-  // Even Beat Pacing Guard: gently nudge extreme beats toward 140–178 WPM (never > +-8%)
+  // Even Beat Pacing Guard (Book-First v2): keep short hooks/lines at pure 1.00x; gently nudge long beats (128–162 WPM, max +-7%)
   const wc = String(spokenText || '').trim().split(/\s+/).filter(Boolean).length;
-  if (wc >= 6) {
+  if (wc >= 11) {
     const estWpm = (wc / (rawClipDur / tempo)) * 60;
-    if (estWpm > 180) {
-      tempo = Math.max(0.92, tempo * (174 / estWpm));
-    } else if (estWpm < 130) {
-      tempo = Math.min(1.10, tempo * (138 / estWpm));
+    if (estWpm > 168) {
+      tempo = Math.max(0.93, tempo * (162 / estWpm));
+    } else if (estWpm < 122) {
+      tempo = Math.min(1.07, tempo * (128 / estWpm));
     }
   }
   const scaledDur = rawClipDur / tempo;
+  const leadMs = Math.max(0, Math.round(leadPadSec * 1000));
+  const leadSec = leadMs / 1000;
 
   const trimmedWords = words.map((w) => {
-    const st = Math.max(0, Math.min(Math.max(0, scaledDur - 0.04), (w.start - firstStart) / tempo));
-    const en = Math.min(scaledDur, Math.max(st + 0.04, (w.end - firstStart) / tempo));
+    const st = leadSec + Math.max(0, Math.min(Math.max(0, scaledDur - 0.04), (w.start - firstStart) / tempo));
+    const en = leadSec + Math.min(scaledDur, Math.max(st - leadSec + 0.04, (w.end - firstStart) / tempo));
     return { text: w.text, start: st, end: en };
   });
 
@@ -418,10 +442,13 @@ function trimBeatAudio(rawWav, words, outWav, padEndSec = BETWEEN_BEAT_PAD_SEC, 
   if (Math.abs(tempo - 1.0) > 0.008) {
     filters.push(`atempo=${tempo.toFixed(4)}`);
   }
+  if (leadMs > 0) {
+    filters.push(`adelay=${leadMs}|${leadMs}`);
+  }
   filters.push(`apad=pad_dur=${padEndSec.toFixed(3)}`);
 
   runFfmpeg(['-i', rawWav, '-af', filters.join(','), '-ar', '48000', '-ac', '2', '-c:a', 'pcm_s16le', outWav]);
-  return { dur: getDuration(outWav), voiceEnd: scaledDur, words: trimmedWords, tempo };
+  return { dur: getDuration(outWav), voiceEnd: leadSec + scaledDur, words: trimmedWords, tempo };
 }
 
 // ---------------------------------------------------------------------------
@@ -728,14 +755,14 @@ function buildMindMapStageSvg(lesson, stageIdx, activeChipsShown = 3) {
       const isPass1Active = stageIdx === idx + 1;
       const isPass2Active = stageIdx === 5 + idx;
       const isStamped = stageIdx >= 5 + idx;
-      const isWinFinal = stageIdx === 7 && idx === winIdx;
+      const isWinFinal = stageIdx >= 7 && idx === winIdx;
       const isWinLit = isPass2Active && idx === winIdx;
       const isEmerald = isWinFinal || isWinLit;
 
       let op = '0.84';
       if (isPass1Active || isPass2Active || isWinFinal) op = '1';
       else if (stageIdx >= 5 && stageIdx < 7) op = isStamped ? '0.78' : '0.52';
-      else if (stageIdx === 7) op = '0.76';
+      else if (stageIdx >= 7) op = '0.76';
       else if (stageIdx === 4) op = '0.88';
 
       const strokeColor = isEmerald ? '#34D399' : isPass2Active ? '#FBBF24' : n.color;
@@ -853,22 +880,19 @@ function buildMindMapStageSvg(lesson, stageIdx, activeChipsShown = 3) {
 }
 
 function buildSfxBank(tmpDir) {
+  // Book-First v2: single warm, soft low-passed harmonic transition chord for Pass 1 -> Pass 2 only.
+  // Zero harsh raw sine ticks/clicks and zero mid-sentence chip pops.
   const sfx = {
-    tick: path.join(tmpDir, 'sfx_tick.wav'),
-    click: path.join(tmpDir, 'sfx_click.wav'),
-    pop: path.join(tmpDir, 'sfx_pop.wav'),
-    chime: path.join(tmpDir, 'sfx_chime.wav'),
+    verdictWarm: path.join(tmpDir, 'sfx_verdict_warm.wav'),
   };
-  runFfmpeg(['-f', 'lavfi', '-i', 'sine=f=1200:d=0.045', '-af', 'volume=0.14,afade=t=out:st=0.008:d=0.037,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo', sfx.tick]);
-  runFfmpeg(['-f', 'lavfi', '-i', 'sine=f=880:d=0.055', '-af', 'volume=0.15,afade=t=out:st=0.01:d=0.045,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo', sfx.click]);
-  runFfmpeg(['-f', 'lavfi', '-i', 'sine=f=660:d=0.032', '-af', 'volume=0.07,afade=t=out:st=0.006:d=0.026,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo', sfx.pop]);
   runFfmpeg([
     '-f', 'lavfi', '-i', 'anullsrc=channel_layout=stereo:sample_rate=48000',
     '-filter_complex',
-    'sine=f=587.33:d=0.28,volume=0.15,afade=t=in:ss=0:d=0.01,afade=t=out:st=0.05:d=0.23[c1];' +
-      'sine=f=880.00:d=0.38,volume=0.14,adelay=85|85,afade=t=in:ss=0:d=0.01,afade=t=out:st=0.06:d=0.32[c2];' +
-      '[0:a][c1][c2]amix=inputs=3:duration=first:normalize=0,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo',
-    '-t', '0.48', sfx.chime,
+    'sine=f=293.66:d=0.46,volume=0.055,afade=t=in:ss=0:d=0.018,afade=t=out:st=0.10:d=0.36[c1];' +
+      'sine=f=440.00:d=0.48,volume=0.045,adelay=45|45,afade=t=in:ss=0:d=0.018,afade=t=out:st=0.10:d=0.38[c2];' +
+      'sine=f=587.33:d=0.42,volume=0.025,adelay=90|90,afade=t=in:ss=0:d=0.018,afade=t=out:st=0.08:d=0.34[c3];' +
+      '[0:a][c1][c2][c3]amix=inputs=4:duration=first:normalize=0,lowpass=f=1600,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo',
+    '-t', '0.54', sfx.verdictWarm,
   ]);
   return sfx;
 }
@@ -916,16 +940,34 @@ async function compileLesson(unitData, lesson, ttsEngine, skipVideo = false) {
   console.log(`\n━━━ [${lesson.kt}] ${lesson.id}: "${lesson.hookQuestion}" ━━━`);
 
   // Also check `ttsSpoken` per beat if supplied in dataset JSON
+  const cleanCounterRaw = String(lesson.judgement?.counter || '')
+    .replace(/^\s*or\s+argue[,:]?\s+/i, '')
+    .trim();
+  const counterSpokenText = String(lesson.judgement?.counterSpoken || '').trim() || (cleanCounterRaw ? `Or argue: ${cleanCounterRaw}` : '');
+  const hasCounterBeat = Boolean(counterSpokenText);
+
   const rawBeats = [
-    { id: 'b0_hook', spoken: lesson.hookSpoken, ttsSpoken: lesson.hookTtsSpoken, sfx: 'tick', voice: CHIRP3_FACTS_VOICE, rate: CHIRP3_FACTS_RATE, pad: BETWEEN_BEAT_PAD_SEC },
-    { id: 'b1_node1', spoken: lesson.nodes[0].spoken, ttsSpoken: lesson.nodes[0].ttsSpoken, sfx: 'click', voice: CHIRP3_FACTS_VOICE, rate: CHIRP3_FACTS_RATE, pad: BETWEEN_BEAT_PAD_SEC },
-    { id: 'b2_node2', spoken: lesson.nodes[1].spoken, ttsSpoken: lesson.nodes[1].ttsSpoken, sfx: 'click', voice: CHIRP3_FACTS_VOICE, rate: CHIRP3_FACTS_RATE, pad: BETWEEN_BEAT_PAD_SEC },
-    { id: 'b3_node3', spoken: lesson.nodes[2].spoken, ttsSpoken: lesson.nodes[2].ttsSpoken, sfx: 'click', voice: CHIRP3_FACTS_VOICE, rate: CHIRP3_FACTS_RATE, pad: PRE_VERDICT_PAD_SEC },
-    { id: 'b4_verdict_intro', spoken: lesson.judgement.introSpoken, ttsSpoken: lesson.judgement.introTtsSpoken, sfx: 'chime', voice: CHIRP3_VERDICT_VOICE, rate: CHIRP3_VERDICT_RATE, pad: BETWEEN_BEAT_PAD_SEC },
-    { id: 'b5_judge1', spoken: lesson.nodes[0].judgementSpoken, ttsSpoken: lesson.nodes[0].judgementTtsSpoken, sfx: 'click', voice: CHIRP3_VERDICT_VOICE, rate: CHIRP3_VERDICT_RATE, pad: BETWEEN_BEAT_PAD_SEC },
-    { id: 'b6_judge2', spoken: lesson.nodes[1].judgementSpoken, ttsSpoken: lesson.nodes[1].judgementTtsSpoken, sfx: 'click', voice: CHIRP3_VERDICT_VOICE, rate: CHIRP3_VERDICT_RATE, pad: BETWEEN_BEAT_PAD_SEC },
-    { id: 'b7_judge3', spoken: lesson.nodes[2].judgementSpoken, ttsSpoken: lesson.nodes[2].judgementTtsSpoken, sfx: 'chime', voice: CHIRP3_VERDICT_VOICE, rate: CHIRP3_VERDICT_RATE, pad: 0.14 },
+    { id: 'b0_hook', spoken: lesson.hookSpoken, ttsSpoken: lesson.hookTtsSpoken, sfx: 'none', voice: CHIRP3_FACTS_VOICE, rate: CHIRP3_FACTS_RATE, leadPad: LEAD_IN_PAD_SEC, pad: POST_HOOK_PAD_SEC },
+    { id: 'b1_node1', spoken: lesson.nodes[0].spoken, ttsSpoken: lesson.nodes[0].ttsSpoken, sfx: 'none', voice: CHIRP3_FACTS_VOICE, rate: CHIRP3_FACTS_RATE, leadPad: 0, pad: BETWEEN_PILLAR_PAD_SEC },
+    { id: 'b2_node2', spoken: lesson.nodes[1].spoken, ttsSpoken: lesson.nodes[1].ttsSpoken, sfx: 'none', voice: CHIRP3_FACTS_VOICE, rate: CHIRP3_FACTS_RATE, leadPad: 0, pad: BETWEEN_PILLAR_PAD_SEC },
+    { id: 'b3_node3', spoken: lesson.nodes[2].spoken, ttsSpoken: lesson.nodes[2].ttsSpoken, sfx: 'none', voice: CHIRP3_FACTS_VOICE, rate: CHIRP3_FACTS_RATE, leadPad: 0, pad: PRE_VERDICT_PAD_SEC },
+    { id: 'b4_verdict_intro', spoken: lesson.judgement.introSpoken, ttsSpoken: lesson.judgement.introTtsSpoken, sfx: 'verdictWarm', voice: CHIRP3_VERDICT_VOICE, rate: CHIRP3_VERDICT_RATE, leadPad: 0, pad: BETWEEN_JUDGE_PAD_SEC },
+    { id: 'b5_judge1', spoken: lesson.nodes[0].judgementSpoken, ttsSpoken: lesson.nodes[0].judgementTtsSpoken, sfx: 'none', voice: CHIRP3_VERDICT_VOICE, rate: CHIRP3_VERDICT_RATE, leadPad: 0, pad: BETWEEN_JUDGE_PAD_SEC },
+    { id: 'b6_judge2', spoken: lesson.nodes[1].judgementSpoken, ttsSpoken: lesson.nodes[1].judgementTtsSpoken, sfx: 'none', voice: CHIRP3_VERDICT_VOICE, rate: CHIRP3_VERDICT_RATE, leadPad: 0, pad: BETWEEN_JUDGE_PAD_SEC },
+    { id: 'b7_judge3', spoken: lesson.nodes[2].judgementSpoken, ttsSpoken: lesson.nodes[2].judgementTtsSpoken, sfx: 'none', voice: CHIRP3_VERDICT_VOICE, rate: CHIRP3_VERDICT_RATE, leadPad: 0, pad: hasCounterBeat ? PRE_COUNTER_PAD_SEC : FINAL_AUDIO_TAIL_SEC },
   ];
+  if (hasCounterBeat) {
+    rawBeats.push({
+      id: 'b8_counter',
+      spoken: counterSpokenText,
+      ttsSpoken: lesson.judgement?.counterTtsSpoken,
+      sfx: 'none',
+      voice: CHIRP3_VERDICT_VOICE,
+      rate: CHIRP3_VERDICT_RATE,
+      leadPad: 0,
+      pad: FINAL_AUDIO_TAIL_SEC,
+    });
+  }
 
   if (ttsEngine === 'gcp_chirp3') {
     synthChirp3Batch(rawBeats, CACHE_DIR, TMP_DIR);
@@ -953,9 +995,9 @@ async function compileLesson(unitData, lesson, ttsEngine, skipVideo = false) {
     }
 
     const trimmedWav = path.join(TMP_DIR, `${rb.id}.trim.wav`);
-    const seg = trimBeatAudio(rawWav, words, trimmedWav, rb.pad, rb.rate, cachedRate, rb.spoken);
+    const seg = trimBeatAudio(rawWav, words, trimmedWav, rb.pad, rb.rate, cachedRate, rb.spoken, rb.leadPad || 0);
     const wc = rb.spoken.split(/\s+/).filter(Boolean).length;
-    console.log(`   ${rb.id.padEnd(16)} | ${seg.dur.toFixed(2)}s (voice ${seg.voiceEnd.toFixed(2)}s @ ${seg.tempo.toFixed(2)}x) | ${((wc / seg.voiceEnd) * 60).toFixed(0)} WPM`);
+    console.log(`   ${rb.id.padEnd(16)} | ${seg.dur.toFixed(2)}s (voice ${seg.voiceEnd.toFixed(2)}s @ ${seg.tempo.toFixed(2)}x) | ${((wc / Math.max(0.2, seg.voiceEnd - (rb.leadPad || 0))) * 60).toFixed(0)} WPM`);
     timeline.push({
       stageIdx: i,
       id: rb.id,
@@ -976,7 +1018,7 @@ async function compileLesson(unitData, lesson, ttsEngine, skipVideo = false) {
   const avgWpm = (totalWords / totalVoiceDur) * 60;
   console.log(`   ⏱️  Voice: ${totalVoiceDur.toFixed(2)}s | Video: ${totalVideoDur.toFixed(2)}s | ${totalWords}w (${avgWpm.toFixed(1)} WPM incl. pauses)`);
 
-  // Build SINGLE zero-music audio master
+  // Build SINGLE zero-music studio audio master (warm chord blooms inside the 0.80s pre-Verdict pause)
   const voxConcat = path.join(TMP_DIR, 'vox_concat.txt');
   fs.writeFileSync(voxConcat, timeline.map((b) => `file '${b.wav.replace(/\\/g, '/')}'`).join('\n'), 'utf8');
   const voiceRawWav = path.join(TMP_DIR, 'voice_raw.wav');
@@ -985,10 +1027,10 @@ async function compileLesson(unitData, lesson, ttsEngine, skipVideo = false) {
   const sfxBank = buildSfxBank(TMP_DIR);
   const sfxEvents = [];
   timeline.forEach((b) => {
-    if (sfxBank[b.sfx]) sfxEvents.push({ file: sfxBank[b.sfx], ms: Math.max(0, Math.round(b.start * 1000)) });
-    if (b.stageIdx >= 1 && b.stageIdx <= 3) {
-      sfxEvents.push({ file: sfxBank.pop, ms: Math.round((b.start + b.voiceEnd * 0.34) * 1000) });
-      sfxEvents.push({ file: sfxBank.pop, ms: Math.round((b.start + b.voiceEnd * 0.67) * 1000) });
+    if (b.sfx === 'verdictWarm' && sfxBank.verdictWarm) {
+      // Place warm transition chord inside the 0.80s breathing room before Kore enters on "Verdict:"
+      const chordStartSec = Math.max(0, b.start - 0.52);
+      sfxEvents.push({ file: sfxBank.verdictWarm, ms: Math.round(chordStartSec * 1000) });
     }
   });
 

@@ -10,18 +10,19 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 23,
-  "totalDurationSec": 906.3,
+  "totalDurationSec": 1484.6,
   "lessons": [
     {
       "id": "lesson_1_1",
+      "lessonId": "lesson_1_1",
       "kt": "KT 1.1a",
       "title": "The Origins of the Republic, 1918–1919",
       "lens": "causation",
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Was Weimar Weak From Birth?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_1_1.mp3",
-      "totalAudioDuration": 35.67,
-      "avgWpm": 148,
+      "totalAudioDuration": 62.65,
+      "avgWpm": 133.1,
       "nodes": [
         {
           "tag": "NOVEMBER 1918",
@@ -134,61 +135,67 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 2.523,
-          "voiceEnd": 2.402,
+          "dur": 2.82,
+          "voiceEnd": 2.32,
           "spoken": "Why was the Weimar Republic weak from birth?"
         },
         {
           "stageIdx": 1,
-          "start": 2.523,
-          "dur": 5.98,
-          "voiceEnd": 5.84,
-          "spoken": "First, defeat and the November 1918 Armistice branded Weimar's leaders as traitors before they began."
+          "start": 2.82,
+          "dur": 10.61,
+          "voiceEnd": 10.19,
+          "spoken": "First, Kaiser Wilhelm II abdicated before the 11 November 1918 Armistice, and nationalists spread the stab-in-the-back myth branding Weimar's leaders November Criminals."
         },
         {
           "stageIdx": 2,
-          "start": 8.503,
-          "dur": 5.978,
-          "voiceEnd": 5.832,
-          "spoken": "Second, proportional representation split the Reichstag into rival groups, creating weak coalition governments."
+          "start": 13.43,
+          "dur": 9.38,
+          "voiceEnd": 8.96,
+          "spoken": "Second, proportional representation let many small parties enter the Reichstag, forcing rival groups into weak coalitions that made it hard to pass laws."
         },
         {
           "stageIdx": 3,
-          "start": 14.481,
-          "dur": 5.406,
-          "voiceEnd": 5.166,
-          "spoken": "Third, Article 48 let the President bypass democracy and rule by emergency decree."
+          "start": 22.81,
+          "dur": 10.33,
+          "voiceEnd": 9.53,
+          "spoken": "Third, Article 48 let the Reich President bypass the Reichstag and rule by emergency decree, leaving Weimar's new constitution open to future abuse."
         },
         {
           "stageIdx": 4,
-          "start": 19.888,
-          "dur": 3.727,
-          "voiceEnd": 3.579,
-          "spoken": "Verdict: defeat poisoned legitimacy first — here's why."
+          "start": 33.14,
+          "dur": 4.66,
+          "voiceEnd": 4.28,
+          "spoken": "Verdict: defeat poisoned legitimacy first. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 23.615,
-          "dur": 3.926,
-          "voiceEnd": 3.793,
-          "spoken": "Defeat tainted Weimar's leaders as traitors from the very first day."
+          "start": 37.8,
+          "dur": 5.7,
+          "voiceEnd": 5.32,
+          "spoken": "Most decisively, point one, defeat tainted Weimar's leaders as traitors from day one."
         },
         {
           "stageIdx": 6,
-          "start": 27.541,
-          "dur": 4.321,
-          "voiceEnd": 4.181,
-          "spoken": "Weak coalitions slowed government, yet moderate parties still held seats."
+          "start": 43.5,
+          "dur": 5.94,
+          "voiceEnd": 5.56,
+          "spoken": "On point two, proportional representation slowed government, yet moderate parties still held seats."
         },
         {
           "stageIdx": 7,
-          "start": 31.862,
-          "dur": 3.805,
-          "voiceEnd": 3.665,
-          "spoken": "Article 48 only became fatal when leaders later abused it."
+          "start": 49.44,
+          "dur": 6.33,
+          "voiceEnd": 5.83,
+          "spoken": "On point three, Article 48 left a dangerous loophole, yet only proved fatal once abused."
+        },
+        {
+          "stageIdx": 8,
+          "start": 55.77,
+          "dur": 6.88,
+          "voiceEnd": 6.13,
+          "spoken": "Or argue: Proportional Representation broke coalitions first, leaving Article 48 as the backup."
         }
-      ],
-      "lessonId": "lesson_1_1"
+      ]
     },
     {
       "id": "lesson_1_1b",
@@ -199,8 +206,8 @@
       "lensLabel": "2 STRENGTHS + 1 LIMIT",
       "hookQuestion": "Were Weimar's New Rules All Bad?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_1_1b.mp3",
-      "totalAudioDuration": 39.52,
-      "avgWpm": 154.9,
+      "totalAudioDuration": 65.4,
+      "avgWpm": 143.1,
       "nodes": [
         {
           "tag": "NOV 1918 REVOLT",
@@ -313,58 +320,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.054,
-          "voiceEnd": 2.924,
+          "dur": 3.43,
+          "voiceEnd": 2.93,
           "spoken": "Were the Weimar Republic's new rules really all bad?"
         },
         {
           "stageIdx": 1,
-          "start": 3.054,
-          "dur": 7.92,
-          "voiceEnd": 7.78,
-          "spoken": "First, political unrest and the Kiel Mutiny forced the Kaiser's abdication, before Ebert secured army backing via the Ebert-Groener Pact."
+          "start": 3.43,
+          "dur": 10.2,
+          "voiceEnd": 9.78,
+          "spoken": "First, political unrest and the November 1918 Kiel Mutiny forced the Kaiser's abdication, leaving Ebert leading the new republic with army backing through the Ebert-Groener Pact."
         },
         {
           "stageIdx": 2,
-          "start": 10.974,
-          "dur": 6.2,
-          "voiceEnd": 6.06,
-          "spoken": "Second, Germany's new constitution gave votes to all men and women aged twenty, plus strong basic rights."
+          "start": 13.63,
+          "dur": 11.02,
+          "voiceEnd": 10.6,
+          "spoken": "Second, Germany's new Weimar Constitution gave all men and women aged twenty and over the vote, let women become MPs, and protected free speech and basic rights."
         },
         {
           "stageIdx": 3,
-          "start": 17.174,
-          "dur": 6.123,
-          "voiceEnd": 5.883,
-          "spoken": "Third, checks stopped one person ruling alone, yet constant coalition collapses slowed urgent law-making."
+          "start": 24.65,
+          "dur": 9.93,
+          "voiceEnd": 9.13,
+          "spoken": "Third, checks split power between an elected President and a Reichstag that passed laws, yet twenty fragile coalitions constantly collapsed and slowed urgent law-making."
         },
         {
           "stageIdx": 4,
-          "start": 23.297,
-          "dur": 4.691,
-          "voiceEnd": 4.551,
-          "spoken": "Verdict: Weimar's rules failed only under crisis — here's why."
+          "start": 34.58,
+          "dur": 6.3,
+          "voiceEnd": 5.92,
+          "spoken": "Verdict: Weimar had strong rights, yet proved fragile under crisis. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 27.989,
-          "dur": 3.919,
-          "voiceEnd": 3.793,
-          "spoken": "The army pact stopped revolution yet tied Weimar to old elites."
+          "start": 40.88,
+          "dur": 5.557,
+          "voiceEnd": 5.185,
+          "spoken": "On point one, the army pact stopped revolution, yet tied Weimar to old elites."
         },
         {
           "stageIdx": 6,
-          "start": 31.908,
-          "dur": 3.533,
-          "voiceEnd": 3.393,
-          "spoken": "On paper, Weimar guaranteed wider freedom than Britain offered then."
+          "start": 46.437,
+          "dur": 5.555,
+          "voiceEnd": 5.185,
+          "spoken": "On point two, democratic rights guaranteed wider freedom on paper than Britain offered then."
         },
         {
           "stageIdx": 7,
-          "start": 35.441,
-          "dur": 4.077,
-          "voiceEnd": 3.937,
-          "spoken": "Balanced rules worked in calm years, not during sudden national shocks."
+          "start": 51.992,
+          "dur": 7.14,
+          "voiceEnd": 6.64,
+          "spoken": "Most decisively, point three, balanced rules worked in calm years, yet buckled under sudden shocks."
+        },
+        {
+          "stageIdx": 8,
+          "start": 59.132,
+          "dur": 6.27,
+          "voiceEnd": 5.52,
+          "spoken": "Or argue: The Ebert–Groener Pact doomed Weimar by letting anti-democratic elites keep power."
         }
       ]
     },
@@ -377,8 +391,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Weimar Nearly Collapse (1919–23)?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_1_2.mp3",
-      "totalAudioDuration": 39.84,
-      "avgWpm": 144.6,
+      "totalAudioDuration": 68.66,
+      "avgWpm": 126.7,
       "nodes": [
         {
           "tag": "JUNE 1919",
@@ -491,58 +505,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.072,
-          "voiceEnd": 2.932,
+          "dur": 3.75,
+          "voiceEnd": 3.25,
           "spoken": "Why did Weimar nearly collapse by 1923?"
         },
         {
           "stageIdx": 1,
-          "start": 3.072,
-          "dur": 8.174,
-          "voiceEnd": 8.034,
-          "spoken": "First, the Treaty of Versailles sparked deep unpopularity, forcing Germany to accept blame, lost land, and six point six billion pounds."
+          "start": 3.75,
+          "dur": 10.85,
+          "voiceEnd": 10.43,
+          "spoken": "First, the Treaty of Versailles sparked unpopularity, imposing the war guilt clause, six point six billion pounds in reparations, and costing Germany thirteen per cent of its land."
         },
         {
           "stageIdx": 2,
-          "start": 11.247,
-          "dur": 7.263,
-          "voiceEnd": 7.123,
-          "spoken": "Second, the stab-in-the-back theory fuelled extremists, driving the Spartacist rising, Kapp Putsch, and over three hundred murders."
+          "start": 14.6,
+          "dur": 11.11,
+          "voiceEnd": 10.69,
+          "spoken": "Second, the stab-in-the-back theory fuelled extremists, driving the 1919 Spartacist rising, the 1920 Kapp Putsch, and over three hundred and fifty political murders."
         },
         {
           "stageIdx": 3,
-          "start": 18.51,
-          "dur": 5.5,
-          "voiceEnd": 5.26,
-          "spoken": "Third, sixty thousand troops occupied the Ruhr, and printing money wiped out middle-class savings."
+          "start": 25.71,
+          "dur": 10.7,
+          "voiceEnd": 9.9,
+          "spoken": "Third, sixty thousand French and Belgian troops occupied the Ruhr in 1923, while printing money left marks worthless and wiped out middle-class savings."
         },
         {
           "stageIdx": 4,
-          "start": 24.01,
-          "dur": 4.347,
-          "voiceEnd": 4.201,
-          "spoken": "Verdict: 1923 hyperinflation broke trust — here's why."
+          "start": 36.41,
+          "dur": 5.8,
+          "voiceEnd": 5.42,
+          "spoken": "Verdict: 1923 hyperinflation broke trust. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 28.357,
-          "dur": 4.059,
-          "voiceEnd": 3.913,
-          "spoken": "Versailles fuelled deep resentment, but Weimar still survived 1919."
+          "start": 42.21,
+          "dur": 6.66,
+          "voiceEnd": 6.28,
+          "spoken": "On point one, Versailles fuelled bitter resentment, yet the Weimar Republic still survived 1919."
         },
         {
           "stageIdx": 6,
-          "start": 32.416,
-          "dur": 3.645,
-          "voiceEnd": 3.505,
-          "spoken": "Both armed coups failed once workers and soldiers refused support."
+          "start": 48.87,
+          "dur": 5.15,
+          "voiceEnd": 4.77,
+          "spoken": "On point two, both armed coups failed once workers and soldiers refused support."
         },
         {
           "stageIdx": 7,
-          "start": 36.061,
-          "dur": 3.775,
-          "voiceEnd": 3.635,
-          "spoken": "Hyperinflation hit every household and shattered middle-class faith in Weimar."
+          "start": 54.02,
+          "dur": 6.86,
+          "voiceEnd": 6.36,
+          "spoken": "Most decisively, point three, hyperinflation hit every household and shattered middle-class faith in Weimar."
+        },
+        {
+          "stageIdx": 8,
+          "start": 60.88,
+          "dur": 7.782,
+          "voiceEnd": 7.028,
+          "spoken": "Or argue: The 1919 Diktat poisoned attitudes first, so 1923 only lit existing resentment."
         }
       ]
     },
@@ -555,8 +576,8 @@
       "lensLabel": "3 PRESSURES + VERDICT",
       "hookQuestion": "Why Did Versailles & 1923 Fuel Rage?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_1_2b.mp3",
-      "totalAudioDuration": 42.73,
-      "avgWpm": 150.2,
+      "totalAudioDuration": 65.57,
+      "avgWpm": 137.3,
       "nodes": [
         {
           "tag": "VERSAILLES TERMS",
@@ -669,58 +690,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.37,
-          "voiceEnd": 4.23,
+          "dur": 4.66,
+          "voiceEnd": 4.16,
           "spoken": "Why did Versailles and the 1923 crisis fuel such lasting rage?"
         },
         {
           "stageIdx": 1,
-          "start": 4.37,
-          "dur": 6.524,
-          "voiceEnd": 6.391,
-          "spoken": "First, Versailles capped the army at one hundred thousand, banned tanks and planes, and cleared troops from the Rhineland."
+          "start": 4.66,
+          "dur": 9.33,
+          "voiceEnd": 8.91,
+          "spoken": "First, the Treaty of Versailles capped Germany's army at one hundred thousand men, banned an air force, tanks, and submarines, and demilitarised the Rhineland."
         },
         {
           "stageIdx": 2,
-          "start": 10.894,
-          "dur": 7.034,
-          "voiceEnd": 6.894,
-          "spoken": "Second, Ebert relied on violent ex-soldier Freikorps bands to crush left-wing revolts while right-wing killers got light terms."
+          "start": 13.99,
+          "dur": 10.64,
+          "voiceEnd": 10.22,
+          "spoken": "Second, Ebert relied on two hundred and fifty thousand ex-soldier Freikorps to crush the Spartacists, while soft right-wing courts gave nationalist killers light terms."
         },
         {
           "stageIdx": 3,
-          "start": 17.928,
-          "dur": 7.839,
-          "voiceEnd": 7.599,
-          "spoken": "Third, unpaid coal sparked the Ruhr invasion; paying striking workers wrecked the mark, wiping savers while clearing big debts."
+          "start": 24.63,
+          "dur": 10.8,
+          "voiceEnd": 10,
+          "spoken": "Third, missed coal and timber payments sparked the Ruhr invasion, and paying striking workers wrecked the mark so debtors won while ordinary savers lost everything."
         },
         {
           "stageIdx": 4,
-          "start": 25.768,
-          "dur": 4.798,
-          "voiceEnd": 4.655,
-          "spoken": "Verdict: the 1923 fallout caused deepest rage — here's why."
+          "start": 35.43,
+          "dur": 6.069,
+          "voiceEnd": 5.682,
+          "spoken": "Verdict: the 1923 crisis hit every ordinary saver. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 30.565,
-          "dur": 4.077,
-          "voiceEnd": 3.937,
-          "spoken": "Disarming a proud army outraged veterans and stoked nationalist anger."
+          "start": 41.499,
+          "dur": 6.54,
+          "voiceEnd": 6.16,
+          "spoken": "On point one, disarming Germany's proud army outraged veterans and stoked lasting nationalist anger."
         },
         {
           "stageIdx": 6,
-          "start": 34.643,
-          "dur": 3.669,
-          "voiceEnd": 3.529,
-          "spoken": "Using Freikorps weakened democratic trust on both political sides."
+          "start": 48.039,
+          "dur": 5.38,
+          "voiceEnd": 5,
+          "spoken": "On point two, relying on Freikorps weakened democratic trust across both political sides."
         },
         {
           "stageIdx": 7,
-          "start": 38.312,
-          "dur": 4.417,
-          "voiceEnd": 4.277,
-          "spoken": "Seeing savers ruined while borrowers gained broke faith in Weimar permanently."
+          "start": 53.419,
+          "dur": 6,
+          "voiceEnd": 5.5,
+          "spoken": "Most decisively, point three, seeing savers ruined while borrowers gained broke faith in Weimar."
+        },
+        {
+          "stageIdx": 8,
+          "start": 59.419,
+          "dur": 6.15,
+          "voiceEnd": 5.4,
+          "spoken": "Or argue: Versailles military cuts lasted longest by fuelling veteran hatred all decade."
         }
       ]
     },
@@ -732,8 +760,8 @@
       "lensLabel": "2 GAINS + 1 LIMIT",
       "hookQuestion": "Did Stresemann Truly Rescue Weimar?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_1_3.mp3",
-      "totalAudioDuration": 38.16,
-      "avgWpm": 146.2,
+      "totalAudioDuration": 66.12,
+      "avgWpm": 135.2,
       "nodes": [
         {
           "tag": "1923–1924",
@@ -846,58 +874,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.243,
-          "voiceEnd": 4.1,
+          "dur": 5.44,
+          "voiceEnd": 4.94,
           "spoken": "Did Stresemann truly rescue Weimar between 1924 and 1929?"
         },
         {
           "stageIdx": 1,
-          "start": 4.243,
-          "dur": 7.85,
-          "voiceEnd": 7.71,
-          "spoken": "First, the Rentenmark ended hyperinflation while the 1924 Dawes Plan brought American loans and investment to rebuild industry."
+          "start": 5.44,
+          "dur": 10.1,
+          "voiceEnd": 9.68,
+          "spoken": "First, the Rentenmark created a new stable currency ending hyperinflation, while the 1924 Dawes Plan brought American bank loans and investment that restarted German industry."
         },
         {
           "stageIdx": 2,
-          "start": 12.093,
-          "dur": 6.25,
-          "voiceEnd": 6.11,
-          "spoken": "Second, through Locarno, the League of Nations, and the Young Plan, Germany won international acceptance abroad."
+          "start": 15.54,
+          "dur": 11.33,
+          "voiceEnd": 10.91,
+          "spoken": "Second, the 1925 Locarno Pact and 1926 League of Nations entry won international acceptance abroad, while the Young Plan cut reparations to two billion pounds."
         },
         {
           "stageIdx": 3,
-          "start": 18.343,
-          "dur": 5.06,
-          "voiceEnd": 4.828,
-          "spoken": "Third, recovery depended on short-term American loans that could vanish overnight in a slump."
+          "start": 26.87,
+          "dur": 10.052,
+          "voiceEnd": 9.259,
+          "spoken": "Third, Germany's fragile boom relied on short-term American loans that banks could recall at short notice, leaving recovery exposed to the risk of a crash."
         },
         {
           "stageIdx": 4,
-          "start": 23.404,
-          "dur": 3.643,
-          "voiceEnd": 3.5,
-          "spoken": "Verdict: stability was mostly borrowed — here's why."
+          "start": 36.922,
+          "dur": 5.42,
+          "voiceEnd": 5.04,
+          "spoken": "Verdict: real diplomacy abroad, yet borrowed stability at home. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 27.046,
-          "dur": 3.374,
-          "voiceEnd": 3.245,
-          "spoken": "New money and loans quickly pulled Weimar out of crisis."
+          "start": 42.342,
+          "dur": 5.263,
+          "voiceEnd": 4.903,
+          "spoken": "On point one, new currency and loans quickly pulled Weimar out of economic crisis."
         },
         {
           "stageIdx": 6,
-          "start": 30.421,
-          "dur": 4.077,
-          "voiceEnd": 3.937,
-          "spoken": "Diplomacy delivered real, lasting gains in Germany's global standing."
+          "start": 47.605,
+          "dur": 6.06,
+          "voiceEnd": 5.68,
+          "spoken": "On point two, Stresemann's diplomacy delivered real, lasting gains in Germany's global standing."
         },
         {
           "stageIdx": 7,
-          "start": 34.498,
-          "dur": 3.659,
-          "voiceEnd": 3.519,
-          "spoken": "Short-term foreign cash left the entire boom dangerously fragile."
+          "start": 53.665,
+          "dur": 5.86,
+          "voiceEnd": 5.36,
+          "spoken": "Most decisively, point three, short-term foreign loans left the entire boom dangerously fragile."
+        },
+        {
+          "stageIdx": 8,
+          "start": 59.525,
+          "dur": 6.59,
+          "voiceEnd": 5.84,
+          "spoken": "Or argue: Locarno, League entry, and Kellogg-Briand won real lasting respect abroad."
         }
       ]
     },
@@ -909,8 +944,8 @@
       "lensLabel": "2 SHIFTS + 1 LIMIT",
       "hookQuestion": "Was Weimar's 'Golden Age' Real?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_1_4.mp3",
-      "totalAudioDuration": 38.4,
-      "avgWpm": 146.9,
+      "totalAudioDuration": 63.21,
+      "avgWpm": 135.7,
       "nodes": [
         {
           "tag": "LIVING STANDARDS",
@@ -1023,58 +1058,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.28,
-          "voiceEnd": 3.14,
+          "dur": 3.88,
+          "voiceEnd": 3.38,
           "spoken": "Was Weimar's 1920s golden age actually real?"
         },
         {
           "stageIdx": 1,
-          "start": 3.28,
-          "dur": 6.19,
-          "voiceEnd": 6.05,
-          "spoken": "First, hourly wages rose twenty-five percent, and the 1927 law built unemployment insurance for workers."
+          "start": 3.88,
+          "dur": 9.82,
+          "voiceEnd": 9.4,
+          "spoken": "First, hourly wages rose twenty-five per cent, shifts moved towards an eight-hour day, and the 1927 welfare law built unemployment insurance for workers."
         },
         {
           "stageIdx": 2,
-          "start": 9.47,
-          "dur": 7.27,
-          "voiceEnd": 7.13,
-          "spoken": "Second, women won greater leisure and voting freedom while Bauhaus architecture and cultural changes in art and film stunned Europe."
+          "start": 13.7,
+          "dur": 9.37,
+          "voiceEnd": 8.95,
+          "spoken": "Second, women could vote and enjoy greater leisure, while Bauhaus architecture, bold art, and hit silent films led cultural changes that stunned Europe."
         },
         {
           "stageIdx": 3,
-          "start": 16.74,
-          "dur": 6.51,
-          "voiceEnd": 6.27,
-          "spoken": "Third, struggling farmers felt left behind, and conservatives condemned bold city culture as moral decay."
+          "start": 23.07,
+          "dur": 9.69,
+          "voiceEnd": 8.89,
+          "spoken": "Third, rural poverty left struggling farmers behind, and conservatives defending traditional values aimed fierce anger at bold city culture as moral decay."
         },
         {
           "stageIdx": 4,
-          "start": 23.25,
-          "dur": 4.273,
-          "voiceEnd": 4.133,
-          "spoken": "Verdict: change was real, yet divisive — here's why."
+          "start": 32.76,
+          "dur": 6.16,
+          "voiceEnd": 5.78,
+          "spoken": "Verdict: Weimar brought real city change, yet deeper division. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 27.523,
-          "dur": 3.941,
-          "voiceEnd": 3.801,
-          "spoken": "Industrial workers enjoyed genuinely higher pay and stronger welfare."
+          "start": 38.92,
+          "dur": 5.85,
+          "voiceEnd": 5.47,
+          "spoken": "On point one, city factory workers enjoyed genuinely higher pay and stronger welfare."
         },
         {
           "stageIdx": 6,
-          "start": 31.465,
-          "dur": 3.601,
-          "voiceEnd": 3.461,
-          "spoken": "City life transformed rapidly in art, film, and women's freedom."
+          "start": 44.77,
+          "dur": 5.82,
+          "voiceEnd": 5.44,
+          "spoken": "On point two, city life transformed rapidly through art, cinema, and women's new freedom."
         },
         {
           "stageIdx": 7,
-          "start": 35.066,
-          "dur": 3.329,
-          "voiceEnd": 3.189,
-          "spoken": "Traditional Germans hated city change and pushed back hard."
+          "start": 50.59,
+          "dur": 6.54,
+          "voiceEnd": 6.04,
+          "spoken": "Most decisively, point three, traditional Germans resented city change and turned bitterly against Weimar."
+        },
+        {
+          "stageIdx": 8,
+          "start": 57.13,
+          "dur": 6.08,
+          "voiceEnd": 5.33,
+          "spoken": "Or argue: Weimar welfare and votes for women were genuine advances despite rural anger."
         }
       ]
     },
@@ -1086,8 +1128,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "How Did Hitler Reshape the Early Nazis?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_2_1.mp3",
-      "totalAudioDuration": 37.35,
-      "avgWpm": 152.6,
+      "totalAudioDuration": 62.21,
+      "avgWpm": 141.8,
       "nodes": [
         {
           "tag": "FEBRUARY 1920",
@@ -1200,58 +1242,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 2.849,
-          "voiceEnd": 2.717,
+          "dur": 3.29,
+          "voiceEnd": 2.79,
           "spoken": "How did Hitler reshape the early Nazi Party?"
         },
         {
           "stageIdx": 1,
-          "start": 2.849,
-          "dur": 5.829,
-          "voiceEnd": 5.689,
-          "spoken": "First, the twenty-five point programme and bold swastika banner gave the small party an unmistakable identity."
+          "start": 3.29,
+          "dur": 10.41,
+          "voiceEnd": 9.99,
+          "spoken": "First, reshaping the German Workers' Party, the 1920 Twenty-Five Point Programme attacked Versailles, added an anti-Jewish point, and gained a party newspaper and swastika."
         },
         {
           "stageIdx": 2,
-          "start": 8.678,
-          "dur": 6.3,
-          "voiceEnd": 6.16,
-          "spoken": "Second, Hitler threatened to quit in July 1921, forcing Drexler out to win sole party control."
+          "start": 13.7,
+          "dur": 9.38,
+          "voiceEnd": 8.96,
+          "spoken": "Second, in July 1921 Hitler threatened to quit, forcing Anton Drexler out to win full sole control as membership grew to three thousand members."
         },
         {
           "stageIdx": 3,
-          "start": 14.978,
-          "dur": 5.3,
-          "voiceEnd": 5.06,
-          "spoken": "Third, Röhm's SA stormtroopers guarded beer halls and smashed rival meetings across Munich."
+          "start": 23.08,
+          "dur": 9.38,
+          "voiceEnd": 8.58,
+          "spoken": "Third, Ernst Röhm led the brown-shirted SA stormtroopers, who protected Nazi rallies in Munich beer halls and beat up rivals at opposing meetings."
         },
         {
           "stageIdx": 4,
-          "start": 20.278,
-          "dur": 4.144,
-          "voiceEnd": 4,
-          "spoken": "Verdict: the 1921 takeover mattered most — here's why."
+          "start": 32.46,
+          "dur": 5.99,
+          "voiceEnd": 5.61,
+          "spoken": "Verdict: the 1921 takeover built the party machine. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 24.422,
-          "dur": 4.611,
-          "voiceEnd": 4.471,
-          "spoken": "The programme gave clear slogans, yet ideas alone lacked organisation."
+          "start": 38.45,
+          "dur": 5.79,
+          "voiceEnd": 5.41,
+          "spoken": "On point one, the programme gave clear slogans, yet ideas alone lacked organisation."
         },
         {
           "stageIdx": 6,
-          "start": 29.033,
-          "dur": 4.304,
-          "voiceEnd": 4.178,
-          "spoken": "Winning total leadership let Hitler turn a tiny club into a real movement."
+          "start": 44.24,
+          "dur": 6.3,
+          "voiceEnd": 5.92,
+          "spoken": "Most decisively, point two, winning total leadership turned a tiny club into a real movement."
         },
         {
           "stageIdx": 7,
-          "start": 33.337,
-          "dur": 4.01,
-          "voiceEnd": 3.87,
-          "spoken": "The SA brought street muscle, answering directly to Hitler's direction."
+          "start": 50.54,
+          "dur": 5.498,
+          "voiceEnd": 5.011,
+          "spoken": "On point three, SA street muscle mattered only because it answered directly to Hitler."
+        },
+        {
+          "stageIdx": 8,
+          "start": 56.038,
+          "dur": 6.17,
+          "voiceEnd": 5.42,
+          "spoken": "Or argue: The 25-Point Programme mattered most by giving voters one clear protest list."
         }
       ]
     },
@@ -1264,8 +1313,8 @@
       "lensLabel": "3 IMPACTS + VERDICT",
       "hookQuestion": "How Did a Failed Coup Help Hitler?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_2_2.mp3",
-      "totalAudioDuration": 40.81,
-      "avgWpm": 155.8,
+      "totalAudioDuration": 63.64,
+      "avgWpm": 145.2,
       "nodes": [
         {
           "tag": "FEBRUARY 1924",
@@ -1378,58 +1427,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.35,
-          "voiceEnd": 3.21,
+          "dur": 3.93,
+          "voiceEnd": 3.43,
           "spoken": "How did the failed 1923 Munich Putsch help Hitler?"
         },
         {
           "stageIdx": 1,
-          "start": 3.35,
-          "dur": 6.53,
-          "voiceEnd": 6.39,
-          "spoken": "First, sympathetic judges let Hitler turn his treason trial into a national stage, then jailed him for nine months."
+          "start": 3.93,
+          "dur": 9.14,
+          "voiceEnd": 8.72,
+          "spoken": "First, soft, sympathetic judges let Hitler turn his 1924 treason trial into national headline news, then gave him just nine months in prison."
         },
         {
           "stageIdx": 2,
-          "start": 9.88,
-          "dur": 7.94,
-          "voiceEnd": 7.8,
-          "spoken": "Second, Mein Kampf laid out Nazi goals, while Party reorganisation and the 1926 Bamberg Conference crushed internal rivals."
+          "start": 13.07,
+          "dur": 10.25,
+          "voiceEnd": 9.83,
+          "spoken": "Second, Hitler wrote Mein Kampf to fix Nazi goals, before Party reorganisation and the 1926 Bamberg Conference crushed internal rivals and put him back on top."
         },
         {
           "stageIdx": 3,
-          "start": 17.82,
-          "dur": 6.53,
-          "voiceEnd": 6.29,
-          "spoken": "Third, Hitler built national party branches to win votes legally, even though 1928 brought just twelve seats."
+          "start": 23.32,
+          "dur": 9.55,
+          "voiceEnd": 8.75,
+          "spoken": "Third, Hitler built local party branches across Germany and aimed at winning elections legally, even though 1928 brought just twelve Reichstag seats."
         },
         {
           "stageIdx": 4,
-          "start": 24.35,
-          "dur": 3.819,
-          "voiceEnd": 3.679,
-          "spoken": "Verdict: the legal strategy mattered most — here's why."
+          "start": 32.87,
+          "dur": 5.74,
+          "voiceEnd": 5.36,
+          "spoken": "Verdict: Hitler failed by force, yet grew smarter in strategy. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 28.169,
-          "dur": 3.967,
-          "voiceEnd": 3.827,
-          "spoken": "The trial spread Hitler's name nationwide, though fame didn't win votes."
+          "start": 38.61,
+          "dur": 5.94,
+          "voiceEnd": 5.56,
+          "spoken": "On point one, the trial spread Hitler's name nationwide, though fame alone won few votes."
         },
         {
           "stageIdx": 6,
-          "start": 32.137,
-          "dur": 4.145,
-          "voiceEnd": 4.005,
-          "spoken": "Mein Kampf and Bamberg united the party behind one clear message."
+          "start": 44.55,
+          "dur": 5.438,
+          "voiceEnd": 5.075,
+          "spoken": "On point two, Mein Kampf and Bamberg united the party behind one clear message."
         },
         {
           "stageIdx": 7,
-          "start": 36.282,
-          "dur": 4.53,
-          "voiceEnd": 4.39,
-          "spoken": "Switching to legal elections built the network ready to explode in 1929."
+          "start": 49.988,
+          "dur": 6.6,
+          "voiceEnd": 6.1,
+          "spoken": "Most decisively, point three, switching to legal elections built the network ready for 1929."
+        },
+        {
+          "stageIdx": 8,
+          "start": 56.588,
+          "dur": 7.05,
+          "voiceEnd": 6.3,
+          "spoken": "Or argue: The 1924 treason trial mattered most for turning a local rebel into a national name."
         }
       ]
     },
@@ -1442,8 +1498,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Nazis Fail in 1924–28?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_2_2b.mp3",
-      "totalAudioDuration": 43.21,
-      "avgWpm": 147.2,
+      "totalAudioDuration": 66.71,
+      "avgWpm": 139.4,
       "nodes": [
         {
           "tag": "NOV 1923 PUTSCH",
@@ -1556,58 +1612,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.25,
-          "voiceEnd": 5.11,
+          "dur": 6.16,
+          "voiceEnd": 5.66,
           "spoken": "Why did the Munich Putsch fail and Nazi support stay tiny in 1924 to 1928?"
         },
         {
           "stageIdx": 1,
-          "start": 5.25,
-          "dur": 8.07,
-          "voiceEnd": 7.93,
-          "spoken": "First, Hitler copied Mussolini amid Ruhr anger, but Bavarian leaders Kahr and Lossow backed out, ending the march in gunfire."
+          "start": 6.16,
+          "dur": 9.11,
+          "voiceEnd": 8.69,
+          "spoken": "First, Hitler copied Mussolini amid Ruhr anger, yet Bavarian leaders Kahr and Lossow quit the plot, leaving police gunfire to kill sixteen Nazis."
         },
         {
           "stageIdx": 2,
-          "start": 13.32,
-          "dur": 7.069,
-          "voiceEnd": 6.918,
-          "spoken": "Second, Stresemann stabilised money, American loans brought jobs, and Locarno and Kellogg-Briand restored pride abroad."
+          "start": 15.27,
+          "dur": 10.26,
+          "voiceEnd": 9.84,
+          "spoken": "Second, Stresemann stabilised money as American loans raised wages and jobs, while Locarno and the Kellogg-Briand Pact restored pride so moderate parties won."
         },
         {
           "stageIdx": 3,
-          "start": 20.389,
-          "dur": 7.53,
-          "voiceEnd": 7.29,
-          "spoken": "Third, Hitler was banned from public speeches until 1927, leaving the Nazis with just twelve seats in 1928."
+          "start": 25.53,
+          "dur": 11.18,
+          "voiceEnd": 10.38,
+          "spoken": "Third, Hitler remained banned from public speeches until 1927, leaving the Nazis with just two point six per cent and only twelve Reichstag seats in 1928."
         },
         {
           "stageIdx": 4,
-          "start": 27.919,
-          "dur": 4.26,
-          "voiceEnd": 4.12,
-          "spoken": "Verdict: economic recovery kept Nazis tiny — here's why."
+          "start": 36.71,
+          "dur": 4.7,
+          "voiceEnd": 4.32,
+          "spoken": "Verdict: economic recovery starved extremist votes. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 32.179,
-          "dur": 3.523,
-          "voiceEnd": 3.383,
-          "spoken": "Sixteen deaths proved force could not beat the loyal state."
+          "start": 41.41,
+          "dur": 5.556,
+          "voiceEnd": 5.185,
+          "spoken": "On point one, sixteen deaths proved armed force could not defeat a loyal state."
         },
         {
           "stageIdx": 6,
-          "start": 35.702,
-          "dur": 4.064,
-          "voiceEnd": 3.913,
-          "spoken": "Prosperity kept voters backing moderate democratic parties over revolutionaries."
+          "start": 46.966,
+          "dur": 6.488,
+          "voiceEnd": 6.094,
+          "spoken": "Most decisively, point two, returning prosperity kept voters backing moderate democrats over revolutionaries."
         },
         {
           "stageIdx": 7,
-          "start": 39.766,
-          "dur": 3.447,
-          "voiceEnd": 3.319,
-          "spoken": "With workers comfortable, the Nazis remained a small protest group."
+          "start": 53.454,
+          "dur": 6.58,
+          "voiceEnd": 6.08,
+          "spoken": "On point three, speaking bans slowed growth, yet comfortable workers kept Nazis a tiny fringe."
+        },
+        {
+          "stageIdx": 8,
+          "start": 60.034,
+          "dur": 6.672,
+          "voiceEnd": 5.926,
+          "spoken": "Or argue: Losing army and Bavarian backing in 1923 proved the Nazis were not yet ready."
         }
       ]
     },
@@ -1620,8 +1683,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Nazi Votes Explode (1929–32)?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_2_3.mp3",
-      "totalAudioDuration": 38.76,
-      "avgWpm": 148.6,
+      "totalAudioDuration": 65.82,
+      "avgWpm": 135.8,
       "nodes": [
         {
           "tag": "OCTOBER 1929",
@@ -1734,58 +1797,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.058,
-          "voiceEnd": 3.913,
+          "dur": 5.14,
+          "voiceEnd": 4.64,
           "spoken": "Why did Nazi votes explode between 1929 and 1932?"
         },
         {
           "stageIdx": 1,
-          "start": 4.058,
-          "dur": 5.8,
-          "voiceEnd": 5.66,
-          "spoken": "First, the Wall Street Crash left six million unemployed while Chancellor Brüning slashed wages and benefits."
+          "start": 5.14,
+          "dur": 10.34,
+          "voiceEnd": 9.92,
+          "spoken": "First, after the 1929 Wall Street Crash pulled American loans, six million Germans became unemployed while Chancellor Brüning enforced harsh wage and benefit cuts."
         },
         {
           "stageIdx": 2,
-          "start": 9.858,
-          "dur": 6.43,
-          "voiceEnd": 6.29,
-          "spoken": "Second, rising Communist votes terrified business owners and farmers, pushing them toward uniformed SA order."
+          "start": 15.48,
+          "dur": 11.51,
+          "voiceEnd": 11.09,
+          "spoken": "Second, rising Communist Party, or KPD, votes scared middle-class families, farmers, and business owners, making uniformed SA stormtroopers look strong against street chaos."
         },
         {
           "stageIdx": 3,
-          "start": 16.288,
-          "dur": 5.9,
-          "voiceEnd": 5.66,
-          "spoken": "Third, Goebbels aimed tailored promises at every class, lifting Nazis to two hundred and thirty seats."
+          "start": 26.99,
+          "dur": 10.551,
+          "voiceEnd": 9.763,
+          "spoken": "Third, Goebbels promised Work and Bread in tailored campaigns, lifting the Nazis to one hundred and seven seats in 1930 and two hundred and thirty in July 1932."
         },
         {
           "stageIdx": 4,
-          "start": 22.188,
-          "dur": 3.737,
-          "voiceEnd": 3.597,
-          "spoken": "Verdict: the Depression drove the surge — here's why."
+          "start": 37.541,
+          "dur": 4.62,
+          "voiceEnd": 4.24,
+          "spoken": "Verdict: the Depression opened the floodgates. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 25.925,
-          "dur": 3.805,
-          "voiceEnd": 3.665,
-          "spoken": "Mass unemployment drove millions away from Weimar's moderate parties."
+          "start": 42.161,
+          "dur": 6.08,
+          "voiceEnd": 5.7,
+          "spoken": "Most decisively, point one, mass unemployment drove millions away from Weimar's moderate parties."
         },
         {
           "stageIdx": 6,
-          "start": 29.731,
-          "dur": 4.11,
-          "voiceEnd": 3.97,
-          "spoken": "Communist fear pushed nervous voters toward the Nazis, after crisis hit."
+          "start": 48.241,
+          "dur": 5.374,
+          "voiceEnd": 5.011,
+          "spoken": "On point two, fear of Communism pushed nervous voters rightwards only after crisis hit."
         },
         {
           "stageIdx": 7,
-          "start": 33.841,
-          "dur": 4.92,
-          "voiceEnd": 4.78,
-          "spoken": "Propaganda had flopped in 1928; it only worked once Depression hit."
+          "start": 53.615,
+          "dur": 6.28,
+          "voiceEnd": 5.78,
+          "spoken": "On point three, propaganda had flopped in 1928, working only once the Depression hit."
+        },
+        {
+          "stageIdx": 8,
+          "start": 59.895,
+          "dur": 5.925,
+          "voiceEnd": 5.185,
+          "spoken": "Or argue: Fear of Communism pushed rich elites and farmers straight into Nazi arms."
         }
       ]
     },
@@ -1798,8 +1868,8 @@
       "lensLabel": "3 DRIVERS + VERDICT",
       "hookQuestion": "Who Voted Nazi — and Why (1930–32)?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_2_3b.mp3",
-      "totalAudioDuration": 43.95,
-      "avgWpm": 144.7,
+      "totalAudioDuration": 61.68,
+      "avgWpm": 139.1,
       "nodes": [
         {
           "tag": "PERSONAL APPEAL",
@@ -1912,58 +1982,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.09,
-          "voiceEnd": 3.95,
+          "dur": 4.8,
+          "voiceEnd": 4.3,
           "spoken": "Which groups voted Nazi and why did support surge in 1932?"
         },
         {
           "stageIdx": 1,
-          "start": 4.09,
-          "dur": 7.35,
-          "voiceEnd": 7.21,
-          "spoken": "First, Hitler flew to twenty cities in six days, projecting energy and decisive strength against weak coalition politicians."
+          "start": 4.8,
+          "dur": 8.55,
+          "voiceEnd": 8.13,
+          "spoken": "First, in his Hitler over Germany air campaign, Hitler flew to twenty cities, projecting a strong leader image against weak coalition politicians."
         },
         {
           "stageIdx": 2,
-          "start": 11.44,
-          "dur": 7.235,
-          "voiceEnd": 7.095,
-          "spoken": "Second, Nazis won farmers hit by falling prices, anxious middle-class savers, and rich bosses terrified of Communist unions."
+          "start": 13.35,
+          "dur": 9.22,
+          "voiceEnd": 8.8,
+          "spoken": "Second, the Nazis won debt-hit farmers and shopkeepers, anxious middle-class savers, and backing from big business donors terrified of Communist strikes and unions."
         },
         {
           "stageIdx": 3,
-          "start": 18.675,
-          "dur": 7.85,
-          "voiceEnd": 7.61,
-          "spoken": "Third, in the 1932 presidential vote, Hindenburg won nineteen million, yet thirteen million proved Hitler was now the main rival."
+          "start": 22.57,
+          "dur": 10.05,
+          "voiceEnd": 9.25,
+          "spoken": "Third, in the 1932 presidential election, Hindenburg won nineteen million votes, yet thirteen million proved Hitler had become the main national rival."
         },
         {
           "stageIdx": 4,
-          "start": 26.525,
-          "dur": 4.271,
-          "voiceEnd": 4.127,
-          "spoken": "Verdict: cross-class backing built the breakthrough — here's why."
+          "start": 32.62,
+          "dur": 4.78,
+          "voiceEnd": 4.4,
+          "spoken": "Verdict: cross-class votes made the Nazis big. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 30.796,
-          "dur": 4.173,
-          "voiceEnd": 4.033,
-          "spoken": "His speeches spoke directly to anger, offering simple, bold rescue."
+          "start": 37.4,
+          "dur": 6.24,
+          "voiceEnd": 5.86,
+          "spoken": "On point one, Hitler's energetic rallies spoke directly to anger, promising simple, bold rescue."
         },
         {
           "stageIdx": 6,
-          "start": 34.97,
-          "dur": 4.621,
-          "voiceEnd": 4.481,
-          "spoken": "Uniting farmers, shopkeepers, and bosses turned protest into mass votes."
+          "start": 43.64,
+          "dur": 6.46,
+          "voiceEnd": 6.08,
+          "spoken": "Most decisively, point two, uniting farmers, shopkeepers, and bosses turned protest into mass votes."
         },
         {
           "stageIdx": 7,
-          "start": 39.591,
-          "dur": 4.361,
-          "voiceEnd": 4.221,
-          "spoken": "Thirteen million votes gave Hitler undeniable weight inside Berlin politics."
+          "start": 50.1,
+          "dur": 5.99,
+          "voiceEnd": 5.49,
+          "spoken": "On point three, thirteen million votes gave Hitler undeniable weight inside Berlin politics."
+        },
+        {
+          "stageIdx": 8,
+          "start": 56.09,
+          "dur": 5.59,
+          "voiceEnd": 4.84,
+          "spoken": "Or argue: Hitler’s personal campaign energy stood out sharpest when coalitions kept failing."
         }
       ]
     },
@@ -1975,8 +2052,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Hitler Become Chancellor in 1933?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_2_4.mp3",
-      "totalAudioDuration": 33.49,
-      "avgWpm": 155.9,
+      "totalAudioDuration": 65.67,
+      "avgWpm": 129.7,
       "nodes": [
         {
           "tag": "VOTER LEVERAGE",
@@ -2089,58 +2166,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.28,
-          "voiceEnd": 3.14,
+          "dur": 4.18,
+          "voiceEnd": 3.68,
           "spoken": "Why did Hitler become Chancellor in January 1933?"
         },
         {
           "stageIdx": 1,
-          "start": 3.28,
-          "dur": 5.99,
-          "voiceEnd": 5.85,
-          "spoken": "First, even after losing thirty-four seats in November 1932, the Nazis were still the largest party."
+          "start": 4.18,
+          "dur": 11.41,
+          "voiceEnd": 10.99,
+          "spoken": "First, even after losing two million votes in November 1932, falling from 230 to 196 Reichstag seats, the Nazis were still the largest party."
         },
         {
           "stageIdx": 2,
-          "start": 9.27,
-          "dur": 4.913,
-          "voiceEnd": 4.789,
-          "spoken": "Second, General von Schleicher had no majority in parliament and could not pass laws."
+          "start": 15.59,
+          "dur": 11.214,
+          "voiceEnd": 10.781,
+          "spoken": "Second, named Chancellor in December 1932, General von Schleicher held no Reichstag majority, failed to pass laws, and ruled through Article 48 decrees."
         },
         {
           "stageIdx": 3,
-          "start": 14.183,
-          "dur": 5.875,
-          "voiceEnd": 5.635,
-          "spoken": "Third, von Papen convinced Hindenburg that conservatives could control Hitler with only three Nazi ministers."
+          "start": 26.804,
+          "dur": 10.39,
+          "voiceEnd": 9.59,
+          "spoken": "Third, Franz von Papen became Vice-Chancellor and convinced Hindenburg that conservatives could control Hitler with only three Nazi ministers on 30 January 1933."
         },
         {
           "stageIdx": 4,
-          "start": 20.059,
-          "dur": 3.638,
-          "voiceEnd": 3.5,
-          "spoken": "Verdict: Papen's deal proved decisive — here's why."
+          "start": 37.194,
+          "dur": 4.73,
+          "voiceEnd": 4.35,
+          "spoken": "Verdict: von Papen's deal proved decisive. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 23.697,
-          "dur": 3.205,
-          "voiceEnd": 3.075,
-          "spoken": "Votes gave Hitler leverage, but couldn't win power alone."
+          "start": 41.924,
+          "dur": 5.556,
+          "voiceEnd": 5.185,
+          "spoken": "On point one, Nazi votes gave Hitler leverage, yet could not win power alone."
         },
         {
           "stageIdx": 6,
-          "start": 26.902,
-          "dur": 3.057,
-          "voiceEnd": 2.917,
-          "spoken": "Deadlock blocked rivals, yet Hindenburg still refused him."
+          "start": 47.48,
+          "dur": 5.82,
+          "voiceEnd": 5.44,
+          "spoken": "On point two, parliamentary deadlock blocked Schleicher, yet President Hindenburg still refused Hitler."
         },
         {
           "stageIdx": 7,
-          "start": 29.959,
-          "dur": 3.533,
-          "voiceEnd": 3.393,
-          "spoken": "Only Papen's deal persuaded Hindenburg to finally appoint Hitler."
+          "start": 53.3,
+          "dur": 6.22,
+          "voiceEnd": 5.72,
+          "spoken": "Most decisively, point three, only von Papen's deal persuaded Hindenburg to appoint Hitler Chancellor."
+        },
+        {
+          "stageIdx": 8,
+          "start": 59.52,
+          "dur": 6.15,
+          "voiceEnd": 5.4,
+          "spoken": "Or argue: Mass Nazi votes made any stable government impossible without Hitler inside."
         }
       ]
     },
@@ -2153,8 +2237,8 @@
       "lensLabel": "3 STEPS + VERDICT",
       "hookQuestion": "How Did Hitler Become Dictator (1933–34)?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_3_1.mp3",
-      "totalAudioDuration": 37.32,
-      "avgWpm": 159.1,
+      "totalAudioDuration": 65.89,
+      "avgWpm": 140.2,
       "nodes": [
         {
           "tag": "FEBRUARY 1933",
@@ -2267,58 +2351,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.68,
-          "voiceEnd": 3.54,
+          "dur": 3.99,
+          "voiceEnd": 3.49,
           "spoken": "How did Hitler turn Chancellor into dictator by 1934?"
         },
         {
           "stageIdx": 1,
-          "start": 3.68,
-          "dur": 5.71,
-          "voiceEnd": 5.57,
-          "spoken": "First, the Reichstag Fire gave Hitler Hindenburg's emergency decree to end free speech and jail opponents."
+          "start": 3.99,
+          "dur": 11.04,
+          "voiceEnd": 10.62,
+          "spoken": "First, after the 27 February 1933 Reichstag Fire, Hindenburg's emergency decree ended free speech and saw four thousand Communist opponents arrested without trial."
         },
         {
           "stageIdx": 2,
-          "start": 9.39,
-          "dur": 6.2,
-          "voiceEnd": 6.06,
-          "spoken": "Second, the Enabling Act let Hitler pass laws without parliament, destroying Weimar democracy legally."
+          "start": 15.03,
+          "dur": 10.93,
+          "voiceEnd": 10.51,
+          "spoken": "Second, the March 1933 Enabling Act gave Hitler four years to pass laws without MPs or parliament, banning rival parties and destroying Weimar democracy legally."
         },
         {
           "stageIdx": 3,
-          "start": 15.59,
-          "dur": 6.298,
-          "voiceEnd": 6.071,
-          "spoken": "Third, the Night of the Long Knives crushed Röhm's SA before the army swore a personal oath of allegiance."
+          "start": 25.96,
+          "dur": 10.42,
+          "voiceEnd": 9.62,
+          "spoken": "Third, the June 1934 Night of the Long Knives killed Röhm and crushed SA stormtroopers, then Hindenburg died and the army swore an oath of allegiance."
         },
         {
           "stageIdx": 4,
-          "start": 21.888,
-          "dur": 4.271,
-          "voiceEnd": 4.131,
-          "spoken": "Verdict: the Enabling Act was the hinge — here's why."
+          "start": 36.38,
+          "dur": 5.02,
+          "voiceEnd": 4.64,
+          "spoken": "Verdict: the Enabling Act was the legal hinge. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 26.159,
-          "dur": 3.717,
-          "voiceEnd": 3.577,
-          "spoken": "The Fire gave emergency cover, yet relied on Hindenburg's signature."
+          "start": 41.4,
+          "dur": 6.13,
+          "voiceEnd": 5.75,
+          "spoken": "On point one, the Reichstag Fire gave emergency cover, yet relied on Hindenburg's signature."
         },
         {
           "stageIdx": 6,
-          "start": 29.876,
-          "dur": 3.924,
-          "voiceEnd": 3.793,
-          "spoken": "The Enabling Act killed democracy by letting Hitler make laws alone."
+          "start": 47.53,
+          "dur": 6.54,
+          "voiceEnd": 6.16,
+          "spoken": "Most decisively, point two, the Enabling Act killed democracy by letting Hitler make laws alone."
         },
         {
           "stageIdx": 7,
-          "start": 33.801,
-          "dur": 3.523,
-          "voiceEnd": 3.393,
-          "spoken": "The purge removed remaining rivals and locked in army loyalty."
+          "start": 54.07,
+          "dur": 5.213,
+          "voiceEnd": 4.72,
+          "spoken": "On point three, the purge removed remaining rivals and locked in total army loyalty."
+        },
+        {
+          "stageIdx": 8,
+          "start": 59.283,
+          "dur": 6.61,
+          "voiceEnd": 5.86,
+          "spoken": "Or argue: The Reichstag Fire Decree mattered most by crushing free speech and arresting rivals first."
         }
       ]
     },
@@ -2331,8 +2422,8 @@
       "lensLabel": "3 REASONS + VERDICT",
       "hookQuestion": "Why Did Hitler Purge the SA in 1934?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_3_1b.mp3",
-      "totalAudioDuration": 42.24,
-      "avgWpm": 159.1,
+      "totalAudioDuration": 64.68,
+      "avgWpm": 142.9,
       "nodes": [
         {
           "tag": "MAY–JULY 1933",
@@ -2445,58 +2536,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.613,
-          "voiceEnd": 4.483,
+          "dur": 5.344,
+          "voiceEnd": 4.854,
           "spoken": "Why did Hitler ban rivals and purge his own SA in June 1934?"
         },
         {
           "stageIdx": 1,
-          "start": 4.613,
-          "dur": 7.23,
-          "voiceEnd": 7.09,
-          "spoken": "First, by July 1933 Hitler completed the banning of trade unions, all other parties, and independent state parliaments."
+          "start": 5.344,
+          "dur": 10.22,
+          "voiceEnd": 9.8,
+          "spoken": "First, Hitler shut trade unions in May 1933, passed a July 1933 one-party law banning all other parties, and stripped local state parliaments of power."
         },
         {
           "stageIdx": 2,
-          "start": 11.843,
-          "dur": 7.68,
-          "voiceEnd": 7.54,
-          "spoken": "Second, Röhm led three million rowdy SA men, pushing for a socialist second revolution that terrified generals and business bosses."
+          "start": 15.564,
+          "dur": 10.38,
+          "voiceEnd": 9.96,
+          "spoken": "Second, Ernst Röhm's three million SA stormtroopers dwarfed the hundred-thousand-man army, while his talk of a socialist second revolution scared generals and business bosses."
         },
         {
           "stageIdx": 3,
-          "start": 19.523,
-          "dur": 7.126,
-          "voiceEnd": 6.897,
-          "spoken": "Third, killing Röhm and dozens of rivals on 30 June 1934 pleased the army and lifted the SS into power."
+          "start": 25.944,
+          "dur": 10.62,
+          "voiceEnd": 9.82,
+          "spoken": "Third, during the Night of the Long Knives on 30 June 1934, Himmler's SS squads killed Röhm and over eighty-five rivals, winning army backing for Hitler."
         },
         {
           "stageIdx": 4,
-          "start": 26.649,
-          "dur": 4.15,
-          "voiceEnd": 4.01,
-          "spoken": "Verdict: winning army loyalty mattered most — here's why."
+          "start": 36.564,
+          "dur": 5.34,
+          "voiceEnd": 4.96,
+          "spoken": "Verdict: army loyalty beat SA street power. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 30.799,
-          "dur": 3.923,
-          "voiceEnd": 3.793,
-          "spoken": "Only the army and Röhm’s SA could still block total control."
+          "start": 41.904,
+          "dur": 5.43,
+          "voiceEnd": 5.05,
+          "spoken": "On point one, crushing legal rivals left only the army and Röhm's SA standing."
         },
         {
           "stageIdx": 6,
-          "start": 34.722,
-          "dur": 3.941,
-          "voiceEnd": 3.801,
-          "spoken": "Keeping Röhm alive risked turning the army and Hindenburg against Hitler."
+          "start": 47.334,
+          "dur": 5.016,
+          "voiceEnd": 4.645,
+          "spoken": "On point two, keeping Röhm alive risked turning the army and Hindenburg against Hitler."
         },
         {
           "stageIdx": 7,
-          "start": 38.663,
-          "dur": 3.582,
-          "voiceEnd": 3.448,
-          "spoken": "Backing the professional army cleared Hitler’s final path to Führer."
+          "start": 52.35,
+          "dur": 6.18,
+          "voiceEnd": 5.68,
+          "spoken": "Most decisively, point three, backing the professional army cleared Hitler's final path to Führer."
+        },
+        {
+          "stageIdx": 8,
+          "start": 58.53,
+          "dur": 6.15,
+          "voiceEnd": 5.4,
+          "spoken": "Or argue: Röhm’s socialist demands forced Hitler’s hand before generals even stepped in."
         }
       ]
     },
@@ -2508,8 +2606,8 @@
       "lensLabel": "3 PILLARS + VERDICT",
       "hookQuestion": "How Did the Police State Enforce Fear?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_3_2.mp3",
-      "totalAudioDuration": 39.12,
-      "avgWpm": 151.8,
+      "totalAudioDuration": 63.58,
+      "avgWpm": 136.8,
       "nodes": [
         {
           "tag": "TERROR APPARATUS",
@@ -2622,58 +2720,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 2.958,
-          "voiceEnd": 2.826,
+          "dur": 3.6,
+          "voiceEnd": 3.1,
           "spoken": "How did the Nazi police state enforce total fear?"
         },
         {
           "stageIdx": 1,
-          "start": 2.958,
-          "dur": 7.17,
-          "voiceEnd": 7.03,
-          "spoken": "First, Himmler's SS ran concentration camps while thirty thousand Gestapo agents policed nearly seventy million Germans."
+          "start": 3.6,
+          "dur": 10.5,
+          "voiceEnd": 10.08,
+          "spoken": "First, Heinrich Himmler ran the black-shirted SS and brutal concentration camps, while roughly thirty thousand secret Gestapo agents policed nearly seventy million Germans."
         },
         {
           "stageIdx": 2,
-          "start": 10.128,
-          "dur": 6.62,
-          "voiceEnd": 6.48,
-          "spoken": "Second, Nazi control of the legal system made judges swear loyalty to Hitler and created the harsh People's Court."
+          "start": 14.1,
+          "dur": 9.62,
+          "voiceEnd": 9.2,
+          "spoken": "Second, Nazi control of the legal system installed loyal Nazi judges in the People's Court, ending fair trials and handing critics harsh death penalties."
         },
         {
           "stageIdx": 3,
-          "start": 16.748,
-          "dur": 6.25,
-          "voiceEnd": 6.01,
-          "spoken": "Third, Hitler signed the 1933 Concordat and pushed Protestants into a pro-Nazi Reich Church."
+          "start": 23.72,
+          "dur": 10.85,
+          "voiceEnd": 10.05,
+          "spoken": "Third, Hitler signed the 1933 Catholic Concordat pact, split Protestants through a pro-Nazi Reich Church, and used Gestapo raids to silence defiant bishops."
         },
         {
           "stageIdx": 4,
-          "start": 22.998,
-          "dur": 4.686,
-          "voiceEnd": 4.536,
-          "spoken": "Verdict: SS terror and informers drove fear — here's why."
+          "start": 34.57,
+          "dur": 5.51,
+          "voiceEnd": 5.13,
+          "spoken": "Verdict: terror and informers anchored Nazi control. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 27.685,
-          "dur": 3.928,
-          "voiceEnd": 3.793,
-          "spoken": "Camps and ordinary informers made a tiny police force feel everywhere."
+          "start": 40.08,
+          "dur": 7.02,
+          "voiceEnd": 6.64,
+          "spoken": "Most decisively, point one, camps and ordinary informers made a tiny police force feel everywhere."
         },
         {
           "stageIdx": 6,
-          "start": 31.612,
-          "dur": 3.574,
-          "voiceEnd": 3.448,
-          "spoken": "Rigged courts ensured critics had zero chance of fair defence."
+          "start": 47.1,
+          "dur": 5.356,
+          "voiceEnd": 4.989,
+          "spoken": "On point two, rigged courts ensured critics had zero chance of a fair defence."
         },
         {
           "stageIdx": 7,
-          "start": 35.187,
-          "dur": 3.931,
-          "voiceEnd": 3.791,
-          "spoken": "Churches bent under pressure, though brave priests still spoke out."
+          "start": 52.456,
+          "dur": 5.16,
+          "voiceEnd": 4.66,
+          "spoken": "On point three, churches bent under pressure, though brave clergy still spoke out."
+        },
+        {
+          "stageIdx": 8,
+          "start": 57.616,
+          "dur": 5.96,
+          "voiceEnd": 5.21,
+          "spoken": "Or argue: Nazi judges sealed control by guaranteeing no critic ever walked free."
         }
       ]
     },
@@ -2685,8 +2790,8 @@
       "lensLabel": "3 TOOLS + VERDICT",
       "hookQuestion": "How Did Goebbels Shape Nazi Minds?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_3_3.mp3",
-      "totalAudioDuration": 40.21,
-      "avgWpm": 138.8,
+      "totalAudioDuration": 63.8,
+      "avgWpm": 132.6,
       "nodes": [
         {
           "tag": "CENSORSHIP",
@@ -2799,58 +2904,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 2.39,
-          "voiceEnd": 2.25,
+          "dur": 2.94,
+          "voiceEnd": 2.44,
           "spoken": "How did Goebbels control German attitudes?"
         },
         {
           "stageIdx": 1,
-          "start": 2.39,
-          "dur": 7.08,
-          "voiceEnd": 6.94,
-          "spoken": "First, Goebbels's Ministry of Propaganda controlled culture, censoring press, film, music, and literature to silence rivals."
+          "start": 2.94,
+          "dur": 10.18,
+          "voiceEnd": 9.76,
+          "spoken": "First, Goebbels's Ministry of Propaganda burned banned books in 1933, controlled the news, and checked films, music, and literature to censor rival culture."
         },
         {
           "stageIdx": 2,
-          "start": 9.47,
-          "dur": 5.37,
-          "voiceEnd": 5.23,
-          "spoken": "Second, cheap People's Radios brought Hitler into homes while vast Nuremberg rallies built awe."
+          "start": 13.12,
+          "dur": 9.87,
+          "voiceEnd": 9.45,
+          "spoken": "Second, cheap People's Radios carried Hitler's voice into millions of homes, while street speakers blasted constant slogans and vast Nuremberg rallies built awe."
         },
         {
           "stageIdx": 3,
-          "start": 14.84,
-          "dur": 8.726,
-          "voiceEnd": 8.486,
-          "spoken": "Third, Nazis reshaped art and monumental architecture while turning sport at the 1936 Berlin Olympics into a global showcase."
+          "start": 22.99,
+          "dur": 10.24,
+          "voiceEnd": 9.44,
+          "spoken": "Third, Nazis reshaped art and monumental architecture, while hiding anti-Jewish signs to turn sport at the 1936 Berlin Olympics into a global showcase."
         },
         {
           "stageIdx": 4,
-          "start": 23.566,
-          "dur": 4.127,
-          "voiceEnd": 3.994,
-          "spoken": "Verdict: radio and rallies hit hardest — here's why."
+          "start": 33.23,
+          "dur": 5.03,
+          "voiceEnd": 4.65,
+          "spoken": "Verdict: radio and rallies reached every home. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 27.693,
-          "dur": 4.077,
-          "voiceEnd": 3.937,
-          "spoken": "Censorship blocked opposition, but couldn't build real enthusiasm alone."
+          "start": 38.26,
+          "dur": 5.74,
+          "voiceEnd": 5.36,
+          "spoken": "On point one, censorship blocked rival ideas, yet could not build real enthusiasm alone."
         },
         {
           "stageIdx": 6,
-          "start": 31.77,
-          "dur": 4.043,
-          "voiceEnd": 3.903,
-          "spoken": "Radios and rallies reached millions directly, echoing pride and hope."
+          "start": 44,
+          "dur": 6.78,
+          "voiceEnd": 6.4,
+          "spoken": "Most decisively, point two, radios and rallies reached millions directly, echoing pride and hope."
         },
         {
           "stageIdx": 7,
-          "start": 35.813,
-          "dur": 4.395,
-          "voiceEnd": 4.255,
-          "spoken": "The Olympics boosted pride briefly, hiding harsh reality behind slogans."
+          "start": 50.78,
+          "dur": 6.38,
+          "voiceEnd": 5.88,
+          "spoken": "On point three, the Olympics polished Germany's image briefly, hiding brutality behind grand spectacle."
+        },
+        {
+          "stageIdx": 8,
+          "start": 57.16,
+          "dur": 6.64,
+          "voiceEnd": 5.89,
+          "spoken": "Or argue: Censorship worked deepest by ensuring younger Germans never heard alternative views."
         }
       ]
     },
@@ -2862,8 +2974,8 @@
       "lensLabel": "2 POCKETS + 1 LIMIT",
       "hookQuestion": "Why Was Nazi Opposition So Limited?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_3_4.mp3",
-      "totalAudioDuration": 35.93,
-      "avgWpm": 157,
+      "totalAudioDuration": 61.02,
+      "avgWpm": 141.6,
       "nodes": [
         {
           "tag": "CHURCH & YOUTH",
@@ -2976,58 +3088,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 2.95,
-          "voiceEnd": 2.81,
+          "dur": 3.55,
+          "voiceEnd": 3.05,
           "spoken": "Why was opposition inside Nazi Germany so limited?"
         },
         {
           "stageIdx": 1,
-          "start": 2.95,
-          "dur": 6.33,
-          "voiceEnd": 6.19,
-          "spoken": "First, pastors like Niemöller resisted church control, while opposition from the young grew through Pirates and Swing Youth."
+          "start": 3.55,
+          "dur": 9.08,
+          "voiceEnd": 8.66,
+          "spoken": "First, Pastor Martin Niemöller resisted Nazi church control, while opposition from the young grew through rebellious Edelweiss Pirates and jazz-loving Swing Youth."
         },
         {
           "stageIdx": 2,
-          "start": 9.28,
-          "dur": 5.6,
-          "voiceEnd": 5.46,
-          "spoken": "Second, banned socialist and communist groups printed secret leaflets and slowed work in factories."
+          "start": 12.63,
+          "dur": 9.54,
+          "voiceEnd": 9.12,
+          "spoken": "Second, banned socialist and communist groups worked in hiding under Gestapo spying, smuggling secret leaflets and slowing work inside mines and factories."
         },
         {
           "stageIdx": 3,
-          "start": 14.88,
-          "dur": 5.36,
-          "voiceEnd": 5.12,
-          "spoken": "Third, fear of camps mixed with genuine support for new jobs and restored national pride."
+          "start": 22.17,
+          "dur": 9.33,
+          "voiceEnd": 8.53,
+          "spoken": "Third, fear of concentration camps mixed with genuine support for new jobs and national pride, while divided critics could never unite against Hitler."
         },
         {
           "stageIdx": 4,
-          "start": 20.24,
-          "dur": 4.237,
-          "voiceEnd": 4.097,
-          "spoken": "Verdict: fear plus conformity blocked revolt — here's why."
+          "start": 31.5,
+          "dur": 4.86,
+          "voiceEnd": 4.48,
+          "spoken": "Verdict: terror and early pride kept order. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 24.477,
-          "dur": 3.444,
-          "voiceEnd": 3.319,
-          "spoken": "Pastors and teens showed courage, but stayed small and separate."
+          "start": 36.36,
+          "dur": 5.82,
+          "voiceEnd": 5.44,
+          "spoken": "On point one, defiant pastors and teens showed real courage, yet stayed small and separate."
         },
         {
           "stageIdx": 6,
-          "start": 27.921,
-          "dur": 4.34,
-          "voiceEnd": 4.2,
-          "spoken": "Underground workers couldn't unite once unions and parties were crushed."
+          "start": 42.18,
+          "dur": 5.841,
+          "voiceEnd": 5.484,
+          "spoken": "On point two, underground workers could not unite once trade unions and parties were crushed."
         },
         {
           "stageIdx": 7,
-          "start": 32.261,
-          "dur": 3.669,
-          "voiceEnd": 3.529,
-          "spoken": "Combining camp terror with new jobs stopped opposition ever uniting."
+          "start": 48.021,
+          "dur": 6.04,
+          "voiceEnd": 5.54,
+          "spoken": "Most decisively, point three, combining camp terror with new jobs kept most Germans quiet."
+        },
+        {
+          "stageIdx": 8,
+          "start": 54.061,
+          "dur": 6.96,
+          "voiceEnd": 6.21,
+          "spoken": "Or argue: Genuine popularity for ending unemployment kept far more quiet than fear alone."
         }
       ]
     },
@@ -3040,8 +3159,8 @@
       "lensLabel": "2 POLICIES + 1 SHIFT",
       "hookQuestion": "Did Nazi Policies for Women Succeed?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_4_1.mp3",
-      "totalAudioDuration": 34.49,
-      "avgWpm": 163.5,
+      "totalAudioDuration": 62.07,
+      "avgWpm": 146,
       "nodes": [
         {
           "tag": "DOMESTIC IDEAL",
@@ -3154,58 +3273,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 2.746,
-          "voiceEnd": 2.606,
+          "dur": 3.54,
+          "voiceEnd": 3.04,
           "spoken": "Did Nazi policies towards women actually succeed?"
         },
         {
           "stageIdx": 1,
-          "start": 2.746,
-          "dur": 5.993,
-          "voiceEnd": 5.862,
-          "spoken": "First, marriage loans and the Mother's Cross rewarded Aryan couples for leaving work and raising large families."
+          "start": 3.54,
+          "dur": 9.665,
+          "voiceEnd": 9.259,
+          "spoken": "First, under Kinder, Küche, Kirche, marriage loans paid Aryan brides to leave work for home, while Mother's Cross medals rewarded four, six, or eight children."
         },
         {
           "stageIdx": 2,
-          "start": 8.739,
-          "dur": 6.1,
-          "voiceEnd": 5.96,
-          "spoken": "Second, racial policy promoted selected births while forcing surgery on women deemed unfit to have children."
+          "start": 13.205,
+          "dur": 9.78,
+          "voiceEnd": 9.36,
+          "spoken": "Second, with a strict pure Aryan focus, the 1933 Hereditary Health Law ordered forced sterilisation on women deemed genetically unfit to have children."
         },
         {
           "stageIdx": 3,
-          "start": 14.839,
-          "dur": 5.43,
-          "voiceEnd": 5.19,
-          "spoken": "Third, rapid rearmament under the Four-Year Plan forced Nazis to pull women back into factories."
+          "start": 22.985,
+          "dur": 9.74,
+          "voiceEnd": 8.94,
+          "spoken": "Third, rearmament under the 1936 Four-Year Plan caused a severe worker shortage, ending the work ban on marriage loans and pulling women back into factories."
         },
         {
           "stageIdx": 4,
-          "start": 20.269,
-          "dur": 4.13,
-          "voiceEnd": 3.99,
-          "spoken": "Verdict: war needs forced a U-turn — here's why."
+          "start": 32.725,
+          "dur": 4.46,
+          "voiceEnd": 4.08,
+          "spoken": "Verdict: war needs broke the home ideal. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 24.399,
-          "dur": 2.931,
-          "voiceEnd": 2.801,
-          "spoken": "Cash loans and medals did push birth rates up briefly."
+          "start": 37.185,
+          "dur": 5.312,
+          "voiceEnd": 4.946,
+          "spoken": "On point one, cash marriage loans and medals did push birth rates up briefly."
         },
         {
           "stageIdx": 6,
-          "start": 27.33,
-          "dur": 3.576,
-          "voiceEnd": 3.448,
-          "spoken": "Nazi motherhood only rewarded women who fit strict racial rules."
+          "start": 42.497,
+          "dur": 5.554,
+          "voiceEnd": 5.185,
+          "spoken": "On point two, Nazi motherhood policies only rewarded women who met strict racial rules."
         },
         {
           "stageIdx": 7,
-          "start": 30.906,
-          "dur": 3.58,
-          "voiceEnd": 3.448,
-          "spoken": "Labour shortages forced Nazis to reverse their own domestic ideal."
+          "start": 48.051,
+          "dur": 5.86,
+          "voiceEnd": 5.36,
+          "spoken": "Most decisively, point three, war labour shortages forced the Nazis to reverse their home ideal."
+        },
+        {
+          "stageIdx": 8,
+          "start": 53.911,
+          "dur": 8.16,
+          "voiceEnd": 7.41,
+          "spoken": "Or argue: Nazi ideology worked early on, as marriage loans did lift births from 1933 to 1936."
         }
       ]
     },
@@ -3218,8 +3344,8 @@
       "lensLabel": "3 CONTROLS + VERDICT",
       "hookQuestion": "How Did Nazis Police Women's Lives?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_4_1b.mp3",
-      "totalAudioDuration": 42.91,
-      "avgWpm": 149.6,
+      "totalAudioDuration": 64.05,
+      "avgWpm": 139.6,
       "nodes": [
         {
           "tag": "WORKPLACE BANS",
@@ -3332,58 +3458,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.737,
-          "voiceEnd": 3.609,
+          "dur": 4.639,
+          "voiceEnd": 4.154,
           "spoken": "How did the Nazis control women's work, appearance, and family life?"
         },
         {
           "stageIdx": 1,
-          "start": 3.737,
-          "dur": 8.46,
-          "voiceEnd": 8.32,
-          "spoken": "First, starting in 1933, Nazis sacked female doctors, lawyers, and teachers, and capped women at ten percent of university places."
+          "start": 4.639,
+          "dur": 9.672,
+          "voiceEnd": 9.259,
+          "spoken": "First, from 1933 Nazis cut female doctors, judges, and lawyers, pushed teachers out of schools, and capped women at ten per cent of university places."
         },
         {
           "stageIdx": 2,
-          "start": 12.197,
-          "dur": 8.364,
-          "voiceEnd": 8.217,
-          "spoken": "Second, propaganda condemned makeup, trousers, dyed hair, and slimming, praising traditional braided hair, flat shoes, and full skirts."
+          "start": 14.311,
+          "dur": 9.7,
+          "voiceEnd": 9.28,
+          "spoken": "Second, Nazi propaganda condemned makeup, trousers, smoking, and slimming diets, praising traditional flat shoes, full skirts, and braided hair for German women."
         },
         {
           "stageIdx": 3,
-          "start": 20.561,
-          "dur": 6.17,
-          "voiceEnd": 5.93,
-          "spoken": "Third, the German Women's League taught childcare while Lebensborn homes encouraged selected births with SS fathers."
+          "start": 24.011,
+          "dur": 10.55,
+          "voiceEnd": 9.75,
+          "spoken": "Third, the Mothers' Service and German Women's League pushed marriage, births, and childcare, while 1935 Lebensborn homes paired vetted women with black-shirted SS men."
         },
         {
           "stageIdx": 4,
-          "start": 26.731,
-          "dur": 4.079,
-          "voiceEnd": 3.939,
-          "spoken": "Verdict: pushing women from careers hit hardest — here's why."
+          "start": 34.561,
+          "dur": 4.97,
+          "voiceEnd": 4.59,
+          "spoken": "Verdict: job cuts hit women's independence hardest. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 30.81,
-          "dur": 3.917,
-          "voiceEnd": 3.777,
-          "spoken": "Middle-class women lost the professional freedom won in the 1920s."
+          "start": 39.531,
+          "dur": 6.49,
+          "voiceEnd": 6.11,
+          "spoken": "Most decisively, point one, middle-class women lost the professional independence won in the 1920s."
         },
         {
           "stageIdx": 6,
-          "start": 34.727,
-          "dur": 4.26,
-          "voiceEnd": 4.12,
-          "spoken": "Even clothing and hairstyles aimed to separate Germany from 1920s freedom."
+          "start": 46.021,
+          "dur": 5.96,
+          "voiceEnd": 5.58,
+          "spoken": "On point two, strict dress codes aimed to erase modern 1920s freedom from daily life."
         },
         {
           "stageIdx": 7,
-          "start": 38.987,
-          "dur": 3.928,
-          "voiceEnd": 3.793,
-          "spoken": "State leagues treated women primarily as mothers for the future army."
+          "start": 51.981,
+          "dur": 5.68,
+          "voiceEnd": 5.185,
+          "spoken": "On point three, state leagues treated women mainly as mothers for Germany's future army."
+        },
+        {
+          "stageIdx": 8,
+          "start": 57.662,
+          "dur": 6.39,
+          "voiceEnd": 5.64,
+          "spoken": "Or argue: Lebensborn went furthest by turning childbirth itself into strict racial policy."
         }
       ]
     },
@@ -3395,8 +3528,8 @@
       "lensLabel": "3 METHODS + VERDICT",
       "hookQuestion": "How Did Nazis Indoctrinate Youth?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_4_2.mp3",
-      "totalAudioDuration": 36.68,
-      "avgWpm": 152.1,
+      "totalAudioDuration": 60.69,
+      "avgWpm": 140.4,
       "nodes": [
         {
           "tag": "YOUTH GROUPS",
@@ -3509,58 +3642,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 2.544,
-          "voiceEnd": 2.414,
+          "dur": 3,
+          "voiceEnd": 2.5,
           "spoken": "How did the Nazis indoctrinate German youth?"
         },
         {
           "stageIdx": 1,
-          "start": 2.544,
-          "dur": 5.88,
-          "voiceEnd": 5.74,
-          "spoken": "First, Hitler Youth trained boys for war while the League of German Maidens prepared girls for motherhood."
+          "start": 3,
+          "dur": 8.796,
+          "voiceEnd": 8.387,
+          "spoken": "First, under a compulsory 1936 law, the Hitler Youth gave boys war drill while the League of German Maidens trained girls for motherhood."
         },
         {
           "stageIdx": 2,
-          "start": 8.424,
-          "dur": 6.488,
-          "voiceEnd": 6.348,
-          "spoken": "Second, Nazis controlled education by sacking critics and rewriting the school curriculum around race, obedience, and sport."
+          "start": 11.796,
+          "dur": 9.45,
+          "voiceEnd": 9.03,
+          "spoken": "Second, Nazis controlled education by sacking critical teachers, imposing a Nazi curriculum focused on race and obedience, and doubling PE sport hours."
         },
         {
           "stageIdx": 3,
-          "start": 14.912,
-          "dur": 5.44,
-          "voiceEnd": 5.2,
-          "spoken": "Third, elite boarding schools trained the most loyal teenagers to become future Nazi leaders."
+          "start": 21.246,
+          "dur": 9.06,
+          "voiceEnd": 8.26,
+          "spoken": "Third, elite Nazi boarding schools enforced strict fitness tests and daily ideology to groom handpicked teenagers as future party bosses and leaders."
         },
         {
           "stageIdx": 4,
-          "start": 20.352,
-          "dur": 3.71,
-          "voiceEnd": 3.57,
-          "spoken": "Verdict: youth groups gripped deepest — here's why."
+          "start": 30.306,
+          "dur": 5.29,
+          "voiceEnd": 4.91,
+          "spoken": "Verdict: compulsory youth groups held the deepest grip. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 24.062,
-          "dur": 4.325,
-          "voiceEnd": 4.185,
-          "spoken": "Compulsory youth groups gripped free time deepest, despite growing boredom."
+          "start": 35.596,
+          "dur": 6.66,
+          "voiceEnd": 6.28,
+          "spoken": "Most decisively, point one, compulsory youth groups gripped free time deepest, despite growing boredom."
         },
         {
           "stageIdx": 6,
-          "start": 28.387,
-          "dur": 4.145,
-          "voiceEnd": 4.005,
-          "spoken": "Schools reinforced Nazi ideas daily, though youth clubs felt bigger."
+          "start": 42.256,
+          "dur": 6.3,
+          "voiceEnd": 5.92,
+          "spoken": "On point two, Nazi classrooms reinforced beliefs daily, though evening youth clubs gripped harder."
         },
         {
           "stageIdx": 7,
-          "start": 32.533,
-          "dur": 4.145,
-          "voiceEnd": 4.005,
-          "spoken": "Boarding academies trained future bosses, not most ordinary German teens."
+          "start": 48.556,
+          "dur": 6.18,
+          "voiceEnd": 5.68,
+          "spoken": "On point three, elite boarding schools trained future bosses, not most ordinary German teenagers."
+        },
+        {
+          "stageIdx": 8,
+          "start": 54.736,
+          "dur": 5.95,
+          "voiceEnd": 5.2,
+          "spoken": "Or argue: Nazi classrooms ran deeper because children couldn’t skip school like evening clubs."
         }
       ]
     },
@@ -3572,8 +3712,8 @@
       "lensLabel": "1 GAIN + 2 LIMITS",
       "hookQuestion": "Did Workers' Lives Truly Improve?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_4_3.mp3",
-      "totalAudioDuration": 39.77,
-      "avgWpm": 150.9,
+      "totalAudioDuration": 64.9,
+      "avgWpm": 133.1,
       "nodes": [
         {
           "tag": "JOB DROP",
@@ -3686,58 +3826,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.237,
-          "voiceEnd": 3.103,
+          "dur": 4.07,
+          "voiceEnd": 3.57,
           "spoken": "Did German workers' lives truly improve under the Nazis?"
         },
         {
           "stageIdx": 1,
-          "start": 3.237,
-          "dur": 7.4,
-          "voiceEnd": 7.26,
-          "spoken": "First, public works, Autobahns, and 1935 conscription cut official unemployment from six million below three hundred thousand."
+          "start": 4.07,
+          "dur": 10.37,
+          "voiceEnd": 9.95,
+          "spoken": "First, building Autobahns, the Reich Labour Service, and 1935 military conscription cut official unemployment from six million to below three hundred thousand."
         },
         {
           "stageIdx": 2,
-          "start": 10.637,
-          "dur": 6.402,
-          "voiceEnd": 6.262,
-          "spoken": "Second, invisible unemployment hid Jews and women forced from work, while the Labour Front crushed independent unions."
+          "start": 14.44,
+          "dur": 10.37,
+          "voiceEnd": 9.95,
+          "spoken": "Second, invisible unemployment hid sacked Jews and women, while banning trade unions in 1933 let the German Labour Front, or DAF, freeze workers' pay."
         },
         {
           "stageIdx": 3,
-          "start": 17.04,
-          "dur": 6.64,
-          "voiceEnd": 6.4,
-          "spoken": "Third, Strength Through Joy and Beauty of Labour offered perks, yet working hours rose and everyday goods grew scarce."
+          "start": 24.81,
+          "dur": 9.219,
+          "voiceEnd": 8.43,
+          "spoken": "Third, Strength Through Joy and Beauty of Labour offered workplace perks, yet working hours rose while scarce butter and meat brought higher food prices."
         },
         {
           "stageIdx": 4,
-          "start": 23.68,
-          "dur": 3.814,
-          "voiceEnd": 3.673,
-          "spoken": "Verdict: daily standards barely rose — here's why."
+          "start": 34.029,
+          "dur": 5.82,
+          "voiceEnd": 5.44,
+          "spoken": "Verdict: jobs returned, yet workers' freedom did not. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 27.494,
-          "dur": 4.257,
-          "voiceEnd": 4.117,
-          "spoken": "Returning to work gave huge relief compared with 1932 desperation."
+          "start": 39.849,
+          "dur": 5.87,
+          "voiceEnd": 5.49,
+          "spoken": "On point one, returning to work brought real relief compared with 1932 desperation."
         },
         {
           "stageIdx": 6,
-          "start": 31.751,
-          "dur": 3.571,
-          "voiceEnd": 3.448,
-          "spoken": "Numbers looked brighter only by hiding victims and banning unions."
+          "start": 45.719,
+          "dur": 5.551,
+          "voiceEnd": 5.185,
+          "spoken": "On point two, job totals looked brighter only by hiding victims and banning unions."
         },
         {
           "stageIdx": 7,
-          "start": 35.322,
-          "dur": 4.451,
-          "voiceEnd": 4.311,
-          "spoken": "Rearmament raised hours and food prices, stalling everyday living standards."
+          "start": 51.27,
+          "dur": 7.17,
+          "voiceEnd": 6.67,
+          "spoken": "Most decisively, point three, rearmament raised hours and food prices, stalling everyday living standards."
+        },
+        {
+          "stageIdx": 8,
+          "start": 58.44,
+          "dur": 6.464,
+          "voiceEnd": 5.71,
+          "spoken": "Or argue: Ending 1932 mass unemployment transformed everyday hope despite lower wages."
         }
       ]
     },
@@ -3750,8 +3897,8 @@
       "lensLabel": "3 STEPS + VERDICT",
       "hookQuestion": "How Did Persecution Escalate (1933–39)?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_4_4.mp3",
-      "totalAudioDuration": 42.07,
-      "avgWpm": 139.8,
+      "totalAudioDuration": 66.64,
+      "avgWpm": 132.4,
       "nodes": [
         {
           "tag": "1933 EXCLUSION",
@@ -3864,58 +4011,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.32,
-          "voiceEnd": 4.173,
+          "dur": 5.67,
+          "voiceEnd": 5.17,
           "spoken": "How did Nazi persecution escalate between 1933 and 1939?"
         },
         {
           "stageIdx": 1,
-          "start": 4.32,
-          "dur": 7.65,
-          "voiceEnd": 7.51,
-          "spoken": "First, 1933 brought the boycott of Jewish shops and businesses, sacked Jewish workers, and forced sterilisation of disabled citizens."
+          "start": 5.67,
+          "dur": 9.95,
+          "voiceEnd": 9.53,
+          "spoken": "First, 1933 brought the boycott of Jewish shops and businesses, fired Jewish citizens from state jobs, and targeted disabled Germans with forced sterilisation."
         },
         {
           "stageIdx": 2,
-          "start": 11.97,
-          "dur": 6.951,
-          "voiceEnd": 6.811,
-          "spoken": "Second, the 1935 Nuremberg Laws stripped German Jews of citizenship and wrote racial separation into law."
+          "start": 15.62,
+          "dur": 9.71,
+          "voiceEnd": 9.29,
+          "spoken": "Second, the 1935 Nuremberg Laws stripped German Jews of citizenship and voting rights, banning marriage with Aryans and writing racial separation into law."
         },
         {
           "stageIdx": 3,
-          "start": 18.921,
-          "dur": 6.68,
-          "voiceEnd": 6.44,
-          "spoken": "Third, Kristallnacht burned over a thousand synagogues, jailed thirty thousand Jewish men, and forced mass flight."
+          "start": 25.33,
+          "dur": 10.08,
+          "voiceEnd": 9.28,
+          "spoken": "Third, Kristallnacht in November 1938 burned over a thousand synagogues, saw thirty thousand Jewish men arrested, and hit Jews with a one billion mark fine."
         },
         {
           "stageIdx": 4,
-          "start": 25.601,
-          "dur": 3.915,
-          "voiceEnd": 3.775,
-          "spoken": "Verdict: Kristallnacht was the grim turn — here's why."
+          "start": 35.41,
+          "dur": 5.06,
+          "voiceEnd": 4.68,
+          "spoken": "Verdict: Kristallnacht turned law into open violence. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 29.516,
-          "dur": 4.21,
-          "voiceEnd": 4.07,
-          "spoken": "Early laws isolated minorities from work and everyday German society."
+          "start": 40.47,
+          "dur": 5.66,
+          "voiceEnd": 5.28,
+          "spoken": "On point one, early laws isolated minorities from work and everyday German society."
         },
         {
           "stageIdx": 6,
-          "start": 33.726,
-          "dur": 4.058,
-          "voiceEnd": 3.913,
-          "spoken": "Nuremberg stripped rights permanently, turning Jews into legal outsiders."
+          "start": 46.13,
+          "dur": 5.74,
+          "voiceEnd": 5.36,
+          "spoken": "On point two, the Nuremberg Laws stripped rights permanently, turning Jews into legal outsiders."
         },
         {
           "stageIdx": 7,
-          "start": 37.784,
-          "dur": 4.281,
-          "voiceEnd": 4.141,
-          "spoken": "Kristallnacht crossed from legal exclusion into open, nationwide state violence."
+          "start": 51.87,
+          "dur": 7.22,
+          "voiceEnd": 6.72,
+          "spoken": "Most decisively, point three, Kristallnacht crossed from legal exclusion into open, nationwide state violence."
+        },
+        {
+          "stageIdx": 8,
+          "start": 59.09,
+          "dur": 7.55,
+          "voiceEnd": 6.8,
+          "spoken": "Or argue: The 1935 Nuremberg Laws were decisive because they made persecution permanent state law."
         }
       ]
     },
@@ -3928,8 +4082,8 @@
       "lensLabel": "3 GROUPS + VERDICT",
       "hookQuestion": "How Were Non-Jewish Minorities Targeted?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_4_4b.mp3",
-      "totalAudioDuration": 43.7,
-      "avgWpm": 146.9,
+      "totalAudioDuration": 69.98,
+      "avgWpm": 132,
       "nodes": [
         {
           "tag": "SLAVS & ROMA",
@@ -4042,58 +4196,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.855,
-          "voiceEnd": 3.715,
+          "dur": 4.63,
+          "voiceEnd": 4.13,
           "spoken": "How did Nazi treatment of minority groups target non-Jewish citizens?"
         },
         {
           "stageIdx": 1,
-          "start": 3.855,
-          "dur": 7.57,
-          "voiceEnd": 7.43,
-          "spoken": "First, Nazi racial teaching branded Slavs inferior, while Roma and Sinti lost voting rights and faced harsh police roundups."
+          "start": 4.63,
+          "dur": 9.71,
+          "voiceEnd": 9.29,
+          "spoken": "First, Nazi racial beliefs called Slavs inferior, while around twenty-six thousand Roma and Sinti were detained and restricted further by a 1938 Roma decree."
         },
         {
           "stageIdx": 2,
-          "start": 11.425,
-          "dur": 7.48,
-          "voiceEnd": 7.34,
-          "spoken": "Second, a harsh 1935 law targeted homosexuals, convicting around fifty thousand men and sending thousands to brutal camps."
+          "start": 14.34,
+          "dur": 10.56,
+          "voiceEnd": 10.14,
+          "spoken": "Second, a harsh 1935 law targeted homosexuals, jailing around fifty thousand convicted men and sending thousands to brutal Nazi prison and concentration camps."
         },
         {
           "stageIdx": 3,
-          "start": 18.905,
-          "dur": 7.423,
-          "voiceEnd": 7.183,
-          "spoken": "Third, the 1933 Health Law forced sterilisation on people with disabilities, before 1939 T4 killings began."
+          "start": 24.9,
+          "dur": 11.75,
+          "voiceEnd": 10.95,
+          "spoken": "Third, the 1933 Hereditary Health Law ordered forced sterilisation for over three hundred and fifty thousand people with disabilities, before 1939 T4 killings began."
         },
         {
           "stageIdx": 4,
-          "start": 26.329,
-          "dur": 5.089,
-          "voiceEnd": 4.949,
-          "spoken": "Verdict: the 1939 T4 killings crossed the darkest line — here's why."
+          "start": 36.65,
+          "dur": 6.89,
+          "voiceEnd": 6.51,
+          "spoken": "Verdict: the 1939 T4 killings marked the first mass murder. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 31.418,
-          "dur": 4.281,
-          "voiceEnd": 4.141,
-          "spoken": "Roma families faced strict bans years before wartime mass deportations."
+          "start": 43.54,
+          "dur": 6.18,
+          "voiceEnd": 5.8,
+          "spoken": "On point one, Roma and Sinti faced strict racial bans years before wartime deportations."
         },
         {
           "stageIdx": 6,
-          "start": 35.699,
-          "dur": 3.922,
-          "voiceEnd": 3.793,
-          "spoken": "Men accused of blocking birth-rate goals faced prison, torture, and camps."
+          "start": 49.72,
+          "dur": 5.9,
+          "voiceEnd": 5.52,
+          "spoken": "On point two, gay men accused of harming birth rates faced prison, torture, and camps."
         },
         {
           "stageIdx": 7,
-          "start": 39.621,
-          "dur": 4.077,
-          "voiceEnd": 3.937,
-          "spoken": "Disabled citizens were the first group systematically killed by Nazi doctors."
+          "start": 55.62,
+          "dur": 6.82,
+          "voiceEnd": 6.32,
+          "spoken": "Most decisively, point three, disabled citizens became the first group systematically killed by Nazi doctors."
+        },
+        {
+          "stageIdx": 8,
+          "start": 62.44,
+          "dur": 7.54,
+          "voiceEnd": 6.79,
+          "spoken": "Or argue: Roma and Sinti faced the widest legal exclusion alongside Jewish citizens from 1935."
         }
       ]
     }

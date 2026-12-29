@@ -28,9 +28,9 @@
             "Stab-in-the-back myth"
           ],
           "color": "#38BDF8",
-          "spoken": "First, defeat and the November 1918 Armistice branded Weimar's leaders as traitors before they began.",
+          "spoken": "First, Kaiser Wilhelm II abdicated before the 11 November 1918 Armistice, and nationalists spread the stab-in-the-back myth branding Weimar's leaders November Criminals.",
           "judgementLine": "Poisoned public trust from day one",
-          "judgementSpoken": "Defeat tainted Weimar's leaders as traitors from the very first day.",
+          "judgementSpoken": "Most decisively, point one, defeat tainted Weimar's leaders as traitors from day one.",
           "boost": [
             "Ebert–Groener Pact (1918)",
             "Dolchstoss (stab-in-back)",
@@ -63,9 +63,9 @@
             "Hard to pass laws"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, proportional representation split the Reichstag into rival groups, creating weak coalition governments.",
+          "spoken": "Second, proportional representation let many small parties enter the Reichstag, forcing rival groups into weak coalitions that made it hard to pass laws.",
           "judgementLine": "Slowed rule — didn't cause crisis alone",
-          "judgementSpoken": "Weak coalitions slowed government, yet moderate parties still held seats.",
+          "judgementSpoken": "On point two, proportional representation slowed government, yet moderate parties still held seats.",
           "boost": [
             "Min. 60,000 votes = 1 seat",
             "28 parties stood (1920s)",
@@ -98,9 +98,9 @@
             "Open to abuse"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Article 48 let the President bypass democracy and rule by emergency decree.",
+          "spoken": "Third, Article 48 let the Reich President bypass the Reichstag and rule by emergency decree, leaving Weimar's new constitution open to future abuse.",
           "judgementLine": "Dangerous loophole used later in crises",
-          "judgementSpoken": "Article 48 only became fatal when leaders later abused it.",
+          "judgementSpoken": "On point three, Article 48 left a dangerous loophole, yet only proved fatal once abused.",
           "boost": [
             "Used 136 times by Ebert",
             "1920–23 emergency decrees",
@@ -130,7 +130,7 @@
         "winningNodeIndex": 0,
         "headline": "Defeat Poisoned Legitimacy First",
         "sub": "Flawed rules weakened Weimar — defeat tainted it",
-        "introSpoken": "Verdict: defeat poisoned legitimacy first — here's why.",
+        "introSpoken": "Verdict: defeat poisoned legitimacy first. Let's weigh all three.",
         "counter": "Proportional Representation broke coalitions first, leaving Article 48 as the backup."
       },
       "lessonId": "lesson_1_1"
@@ -154,9 +154,9 @@
             "Army backed new state"
           ],
           "color": "#38BDF8",
-          "spoken": "First, political unrest and the Kiel Mutiny forced the Kaiser's abdication, before Ebert secured army backing via the Ebert-Groener Pact.",
+          "spoken": "First, political unrest and the November 1918 Kiel Mutiny forced the Kaiser's abdication, leaving Ebert leading the new republic with army backing through the Ebert-Groener Pact.",
           "judgementLine": "Stopped chaos — owed survival to army",
-          "judgementSpoken": "The army pact stopped revolution yet tied Weimar to old elites.",
+          "judgementSpoken": "On point one, the army pact stopped revolution, yet tied Weimar to old elites.",
           "boost": [
             "3 Nov 1918 Kiel Mutiny",
             "Workers’ councils spread",
@@ -189,9 +189,9 @@
             "Free speech protected"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Germany's new constitution gave votes to all men and women aged twenty, plus strong basic rights.",
+          "spoken": "Second, Germany's new Weimar Constitution gave all men and women aged twenty and over the vote, let women become MPs, and protected free speech and basic rights.",
           "judgementLine": "One of the freest democracies in Europe",
-          "judgementSpoken": "On paper, Weimar guaranteed wider freedom than Britain offered then.",
+          "judgementSpoken": "On point two, democratic rights guaranteed wider freedom on paper than Britain offered then.",
           "boost": [
             "Secret ballots every 4 yrs",
             "Equality before the law",
@@ -224,9 +224,9 @@
             "20 fragile coalitions"
           ],
           "color": "#FB7185",
-          "spoken": "Third, checks stopped one person ruling alone, yet constant coalition collapses slowed urgent law-making.",
+          "spoken": "Third, checks split power between an elected President and a Reichstag that passed laws, yet twenty fragile coalitions constantly collapsed and slowed urgent law-making.",
           "judgementLine": "Fair on paper — weak under real crisis",
-          "judgementSpoken": "Balanced rules worked in calm years, not during sudden national shocks.",
+          "judgementSpoken": "Most decisively, point three, balanced rules worked in calm years, yet buckled under sudden shocks.",
           "boost": [
             "Chancellor needed majority",
             "Reichsrat checked laws",
@@ -256,7 +256,7 @@
         "winningNodeIndex": 2,
         "headline": "Strong Rights, Fragile Under Crisis",
         "sub": "Fair democracy that struggled when pressure hit",
-        "introSpoken": "Verdict: Weimar's rules failed only under crisis — here's why.",
+        "introSpoken": "Verdict: Weimar had strong rights, yet proved fragile under crisis. Let's weigh all three.",
         "counter": "The Ebert–Groener Pact doomed Weimar by letting anti-democratic elites keep power."
       }
     },
@@ -278,9 +278,9 @@
             "Lost 13% of land"
           ],
           "color": "#38BDF8",
-          "spoken": "First, the Treaty of Versailles sparked deep unpopularity, forcing Germany to accept blame, lost land, and six point six billion pounds.",
+          "spoken": "First, the Treaty of Versailles sparked unpopularity, imposing the war guilt clause, six point six billion pounds in reparations, and costing Germany thirteen per cent of its land.",
           "judgementLine": "Sparked anger — didn't topple Weimar alone",
-          "judgementSpoken": "Versailles fuelled deep resentment, but Weimar still survived 1919.",
+          "judgementSpoken": "On point one, Versailles fuelled bitter resentment, yet the Weimar Republic still survived 1919.",
           "boost": [
             "Article 231 War Guilt",
             "6.5M citizens lost",
@@ -313,9 +313,9 @@
             "350+ murders"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, the stab-in-the-back theory fuelled extremists, driving the Spartacist rising, Kapp Putsch, and over three hundred murders.",
+          "spoken": "Second, the stab-in-the-back theory fuelled extremists, driving the 1919 Spartacist rising, the 1920 Kapp Putsch, and over three hundred and fifty political murders.",
           "judgementLine": "Shook confidence — both coups were crushed",
-          "judgementSpoken": "Both armed coups failed once workers and soldiers refused support.",
+          "judgementSpoken": "On point two, both armed coups failed once workers and soldiers refused support.",
           "boost": [
             "376 murders (1919–22)",
             "Walther Rathenau killed",
@@ -348,9 +348,9 @@
             "Savings wiped out"
           ],
           "color": "#FB7185",
-          "spoken": "Third, sixty thousand troops occupied the Ruhr, and printing money wiped out middle-class savings.",
+          "spoken": "Third, sixty thousand French and Belgian troops occupied the Ruhr in 1923, while printing money left marks worthless and wiped out middle-class savings.",
           "judgementLine": "Wiped savings — broke middle-class trust",
-          "judgementSpoken": "Hyperinflation hit every household and shattered middle-class faith in Weimar.",
+          "judgementSpoken": "Most decisively, point three, hyperinflation hit every household and shattered middle-class faith in Weimar.",
           "boost": [
             "1 loaf = 201bn marks (Nov)",
             "Wages paid twice a day",
@@ -380,7 +380,7 @@
         "winningNodeIndex": 2,
         "headline": "1923 Hyperinflation Broke Trust",
         "sub": "Versailles lit anger — economic ruin hit homes",
-        "introSpoken": "Verdict: 1923 hyperinflation broke trust — here's why.",
+        "introSpoken": "Verdict: 1923 hyperinflation broke trust. Let's weigh all three.",
         "counter": "The 1919 Diktat poisoned attitudes first, so 1923 only lit existing resentment."
       },
       "lessonId": "lesson_1_2"
@@ -404,9 +404,9 @@
             "Demilitarised Rhineland"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Versailles capped the army at one hundred thousand, banned tanks and planes, and cleared troops from the Rhineland.",
+          "spoken": "First, the Treaty of Versailles capped Germany's army at one hundred thousand men, banned an air force, tanks, and submarines, and demilitarised the Rhineland.",
           "judgementLine": "Humiliated pride & shrank armed strength",
-          "judgementSpoken": "Disarming a proud army outraged veterans and stoked nationalist anger.",
+          "judgementSpoken": "On point one, disarming Germany's proud army outraged veterans and stoked lasting nationalist anger.",
           "boost": [
             "6 battleships max allowed",
             "13% European land lost",
@@ -439,9 +439,9 @@
             "Soft right-wing courts"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Ebert relied on violent ex-soldier Freikorps bands to crush left-wing revolts while right-wing killers got light terms.",
+          "spoken": "Second, Ebert relied on two hundred and fifty thousand ex-soldier Freikorps to crush the Spartacists, while soft right-wing courts gave nationalist killers light terms.",
           "judgementLine": "Showed Weimar feared the Left more",
-          "judgementSpoken": "Using Freikorps weakened democratic trust on both political sides.",
+          "judgementSpoken": "On point two, relying on Freikorps weakened democratic trust across both political sides.",
           "boost": [
             "Rosa Luxemburg murdered",
             "Kapp Putsch refused fire",
@@ -474,9 +474,9 @@
             "Debtors won; savers lost"
           ],
           "color": "#FB7185",
-          "spoken": "Third, unpaid coal sparked the Ruhr invasion; paying striking workers wrecked the mark, wiping savers while clearing big debts.",
+          "spoken": "Third, missed coal and timber payments sparked the Ruhr invasion, and paying striking workers wrecked the mark so debtors won while ordinary savers lost everything.",
           "judgementLine": "Crushed middle class, rewarded debtors",
-          "judgementSpoken": "Seeing savers ruined while borrowers gained broke faith in Weimar permanently.",
+          "judgementSpoken": "Most decisively, point three, seeing savers ruined while borrowers gained broke faith in Weimar.",
           "boost": [
             "Passive resistance strike",
             "Fixed pensions collapsed",
@@ -506,7 +506,7 @@
         "winningNodeIndex": 2,
         "headline": "1923 Hit Every Ordinary Saver",
         "sub": "Military cuts stung pride — ruined cash hurt all",
-        "introSpoken": "Verdict: the 1923 fallout caused deepest rage — here's why.",
+        "introSpoken": "Verdict: the 1923 crisis hit every ordinary saver. Let's weigh all three.",
         "counter": "Versailles military cuts lasted longest by fuelling veteran hatred all decade."
       }
     },
@@ -528,9 +528,9 @@
             "Industry restarted"
           ],
           "color": "#38BDF8",
-          "spoken": "First, the Rentenmark ended hyperinflation while the 1924 Dawes Plan brought American loans and investment to rebuild industry.",
+          "spoken": "First, the Rentenmark created a new stable currency ending hyperinflation, while the 1924 Dawes Plan brought American bank loans and investment that restarted German industry.",
           "judgementLine": "Stopped panic — restarted German factories",
-          "judgementSpoken": "New money and loans quickly pulled Weimar out of crisis.",
+          "judgementSpoken": "On point one, new currency and loans quickly pulled Weimar out of economic crisis.",
           "boost": [
             "Nov 1923 Rentenmark launch",
             "800m marks US loans",
@@ -563,9 +563,9 @@
             "Bill cut to £2bn"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, through Locarno, the League of Nations, and the Young Plan, Germany won international acceptance abroad.",
+          "spoken": "Second, the 1925 Locarno Pact and 1926 League of Nations entry won international acceptance abroad, while the Young Plan cut reparations to two billion pounds.",
           "judgementLine": "Genuine respect won back abroad",
-          "judgementSpoken": "Diplomacy delivered real, lasting gains in Germany's global standing.",
+          "judgementSpoken": "On point two, Stresemann's diplomacy delivered real, lasting gains in Germany's global standing.",
           "boost": [
             "1928 Kellogg-Briand Pact",
             "62 nations renounced war",
@@ -598,9 +598,9 @@
             "Fragile boom"
           ],
           "color": "#FB7185",
-          "spoken": "Third, recovery depended on short-term American loans that could vanish overnight in a slump.",
+          "spoken": "Third, Germany's fragile boom relied on short-term American loans that banks could recall at short notice, leaving recovery exposed to the risk of a crash.",
           "judgementLine": "Borrowed time — exposed Germany to 1929",
-          "judgementSpoken": "Short-term foreign cash left the entire boom dangerously fragile.",
+          "judgementSpoken": "Most decisively, point three, short-term foreign loans left the entire boom dangerously fragile.",
           "boost": [
             "90-day US bank call-ins",
             "Rising imports gap",
@@ -630,7 +630,7 @@
         "winningNodeIndex": 2,
         "headline": "Real Diplomacy, Borrowed Stability",
         "sub": "Foreign trust held — economy rested on US cash",
-        "introSpoken": "Verdict: stability was mostly borrowed — here's why.",
+        "introSpoken": "Verdict: real diplomacy abroad, yet borrowed stability at home. Let's weigh all three.",
         "counter": "Locarno, League entry, and Kellogg-Briand won real lasting respect abroad."
       }
     },
@@ -652,9 +652,9 @@
             "8-hour day"
           ],
           "color": "#38BDF8",
-          "spoken": "First, hourly wages rose twenty-five percent, and the 1927 law built unemployment insurance for workers.",
+          "spoken": "First, hourly wages rose twenty-five per cent, shifts moved towards an eight-hour day, and the 1927 welfare law built unemployment insurance for workers.",
           "judgementLine": "Real gains for city factory workers",
-          "judgementSpoken": "Industrial workers enjoyed genuinely higher pay and stronger welfare.",
+          "judgementSpoken": "On point one, city factory workers enjoyed genuinely higher pay and stronger welfare.",
           "boost": [
             "1927 Unemployment Act",
             "2M new homes built",
@@ -687,9 +687,9 @@
             "Hit silent films"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, women won greater leisure and voting freedom while Bauhaus architecture and cultural changes in art and film stunned Europe.",
+          "spoken": "Second, women could vote and enjoy greater leisure, while Bauhaus architecture, bold art, and hit silent films led cultural changes that stunned Europe.",
           "judgementLine": "Bold freedom thrived in big cities",
-          "judgementSpoken": "City life transformed rapidly in art, film, and women's freedom.",
+          "judgementSpoken": "On point two, city life transformed rapidly through art, cinema, and women's new freedom.",
           "boost": [
             "32 female MPs (1926)",
             "Marlene Dietrich stardom",
@@ -722,9 +722,9 @@
             "Anger at cities"
           ],
           "color": "#FB7185",
-          "spoken": "Third, struggling farmers felt left behind, and conservatives condemned bold city culture as moral decay.",
+          "spoken": "Third, rural poverty left struggling farmers behind, and conservatives defending traditional values aimed fierce anger at bold city culture as moral decay.",
           "judgementLine": "Deepened rural anger against Weimar",
-          "judgementSpoken": "Traditional Germans hated city change and pushed back hard.",
+          "judgementSpoken": "Most decisively, point three, traditional Germans resented city change and turned bitterly against Weimar.",
           "boost": [
             "Farmers stayed in debt",
             "Old guard hated cabaret",
@@ -754,7 +754,7 @@
         "winningNodeIndex": 2,
         "headline": "Real City Change, Deeper Division",
         "sub": "Cities thrived while rural resentment grew",
-        "introSpoken": "Verdict: change was real, yet divisive — here's why.",
+        "introSpoken": "Verdict: Weimar brought real city change, yet deeper division. Let's weigh all three.",
         "counter": "Weimar welfare and votes for women were genuine advances despite rural anger."
       }
     },
@@ -776,9 +776,9 @@
             "Party newspaper"
           ],
           "color": "#38BDF8",
-          "spoken": "First, the twenty-five point programme and bold swastika banner gave the small party an unmistakable identity.",
+          "spoken": "First, reshaping the German Workers' Party, the 1920 Twenty-Five Point Programme attacked Versailles, added an anti-Jewish point, and gained a party newspaper and swastika.",
           "judgementLine": "Set bold slogans — couldn't grow alone",
-          "judgementSpoken": "The programme gave clear slogans, yet ideas alone lacked organisation.",
+          "judgementSpoken": "On point one, the programme gave clear slogans, yet ideas alone lacked organisation.",
           "boost": [
             "Völkischer Beobachter paper",
             "Abolish Versailles point",
@@ -811,9 +811,9 @@
             "Grew to 3,000 members"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Hitler threatened to quit in July 1921, forcing Drexler out to win sole party control.",
+          "spoken": "Second, in July 1921 Hitler threatened to quit, forcing Anton Drexler out to win full sole control as membership grew to three thousand members.",
           "judgementLine": "Locked total control & drove party growth",
-          "judgementSpoken": "Winning total leadership let Hitler turn a tiny club into a real movement.",
+          "judgementSpoken": "Most decisively, point two, winning total leadership turned a tiny club into a real movement.",
           "boost": [
             "Führerprinzip established",
             "Ousted Anton Drexler",
@@ -846,9 +846,9 @@
             "Beat up rivals"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Röhm's SA stormtroopers guarded beer halls and smashed rival meetings across Munich.",
+          "spoken": "Third, Ernst Röhm led the brown-shirted SA stormtroopers, who protected Nazi rallies in Munich beer halls and beat up rivals at opposing meetings.",
           "judgementLine": "Protected rallies — relied on Hitler's lead",
-          "judgementSpoken": "The SA brought street muscle, answering directly to Hitler's direction.",
+          "judgementSpoken": "On point three, SA street muscle mattered only because it answered directly to Hitler.",
           "boost": [
             "Ex-Freikorps street men",
             "Marched in brown shirts",
@@ -878,7 +878,7 @@
         "winningNodeIndex": 1,
         "headline": "1921 Takeover Built the Machine",
         "sub": "Programme gave slogans — control drove growth",
-        "introSpoken": "Verdict: the 1921 takeover mattered most — here's why.",
+        "introSpoken": "Verdict: the 1921 takeover built the party machine. Let's weigh all three.",
         "counter": "The 25-Point Programme mattered most by giving voters one clear protest list."
       }
     },
@@ -900,9 +900,9 @@
             "9 months in prison"
           ],
           "color": "#38BDF8",
-          "spoken": "First, sympathetic judges let Hitler turn his treason trial into a national stage, then jailed him for nine months.",
+          "spoken": "First, soft, sympathetic judges let Hitler turn his 1924 treason trial into national headline news, then gave him just nine months in prison.",
           "judgementLine": "Turned a local rebel into national news",
-          "judgementSpoken": "The trial spread Hitler's name nationwide, though fame didn't win votes.",
+          "judgementSpoken": "On point one, the trial spread Hitler's name nationwide, though fame alone won few votes.",
           "boost": [
             "24-day press trial stage",
             "Landsberg luxury cell",
@@ -935,9 +935,9 @@
             "Hitler back on top"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Mein Kampf laid out Nazi goals, while Party reorganisation and the 1926 Bamberg Conference crushed internal rivals.",
+          "spoken": "Second, Hitler wrote Mein Kampf to fix Nazi goals, before Party reorganisation and the 1926 Bamberg Conference crushed internal rivals and put him back on top.",
           "judgementLine": "Fixed goals & silenced party rivals",
-          "judgementSpoken": "Mein Kampf and Bamberg united the party behind one clear message.",
+          "judgementSpoken": "On point two, Mein Kampf and Bamberg united the party behind one clear message.",
           "boost": [
             "1924–25 Mein Kampf book",
             "Feb 1926 Bamberg meeting",
@@ -970,9 +970,9 @@
             "12 seats in 1928"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Hitler built national party branches to win votes legally, even though 1928 brought just twelve seats.",
+          "spoken": "Third, Hitler built local party branches across Germany and aimed at winning elections legally, even though 1928 brought just twelve Reichstag seats.",
           "judgementLine": "Built election machine ready for 1929",
-          "judgementSpoken": "Switching to legal elections built the network ready to explode in 1929.",
+          "judgementSpoken": "Most decisively, point three, switching to legal elections built the network ready for 1929.",
           "boost": [
             "35 Gau (regional) chiefs",
             "Hitler Youth (1926)",
@@ -1002,7 +1002,7 @@
         "winningNodeIndex": 2,
         "headline": "Failed by Force, Smarter in Strategy",
         "sub": "Built the party network waiting for crisis",
-        "introSpoken": "Verdict: the legal strategy mattered most — here's why.",
+        "introSpoken": "Verdict: Hitler failed by force, yet grew smarter in strategy. Let's weigh all three.",
         "counter": "The 1924 treason trial mattered most for turning a local rebel into a national name."
       },
       "lessonId": "lesson_2_2"
@@ -1026,9 +1026,9 @@
             "16 Nazis killed"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Hitler copied Mussolini amid Ruhr anger, but Bavarian leaders Kahr and Lossow backed out, ending the march in gunfire.",
+          "spoken": "First, Hitler copied Mussolini amid Ruhr anger, yet Bavarian leaders Kahr and Lossow quit the plot, leaving police gunfire to kill sixteen Nazis.",
           "judgementLine": "Showed Nazis lacked army & police backing",
-          "judgementSpoken": "Sixteen deaths proved force could not beat the loyal state.",
+          "judgementSpoken": "On point one, sixteen deaths proved armed force could not defeat a loyal state.",
           "boost": [
             "8–9 Nov 1923 beer hall",
             "Ludendorff marched too",
@@ -1061,9 +1061,9 @@
             "Moderate parties won"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Stresemann stabilised money, American loans brought jobs, and Locarno and Kellogg-Briand restored pride abroad.",
+          "spoken": "Second, Stresemann stabilised money as American loans raised wages and jobs, while Locarno and the Kellogg-Briand Pact restored pride so moderate parties won.",
           "judgementLine": "Calm recovery starved extreme parties",
-          "judgementSpoken": "Prosperity kept voters backing moderate democratic parties over revolutionaries.",
+          "judgementSpoken": "Most decisively, point two, returning prosperity kept voters backing moderate democrats over revolutionaries.",
           "boost": [
             "Dawes Plan (1924) boom",
             "1928 Kellogg-Briand Pact",
@@ -1096,9 +1096,9 @@
             "Only 12 Reichstag seats"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Hitler was banned from public speeches until 1927, leaving the Nazis with just twelve seats in 1928.",
+          "spoken": "Third, Hitler remained banned from public speeches until 1927, leaving the Nazis with just two point six per cent and only twelve Reichstag seats in 1928.",
           "judgementLine": "Fringe party waiting for a real slump",
-          "judgementSpoken": "With workers comfortable, the Nazis remained a small protest group.",
+          "judgementSpoken": "On point three, speaking bans slowed growth, yet comfortable workers kept Nazis a tiny fringe.",
           "boost": [
             "Party split north vs south",
             "Strasser backed socialism",
@@ -1128,7 +1128,7 @@
         "winningNodeIndex": 1,
         "headline": "Recovery Starved Extremist Votes",
         "sub": "Putsch failed fast — calm times kept Nazis small",
-        "introSpoken": "Verdict: economic recovery kept Nazis tiny — here's why.",
+        "introSpoken": "Verdict: economic recovery starved extremist votes. Let's weigh all three.",
         "counter": "Losing army and Bavarian backing in 1923 proved the Nazis were not yet ready."
       }
     },
@@ -1150,9 +1150,9 @@
             "Benefit cuts"
           ],
           "color": "#38BDF8",
-          "spoken": "First, the Wall Street Crash left six million unemployed while Chancellor Brüning slashed wages and benefits.",
+          "spoken": "First, after the 1929 Wall Street Crash pulled American loans, six million Germans became unemployed while Chancellor Brüning enforced harsh wage and benefit cuts.",
           "judgementLine": "Created desperation Nazis had lacked",
-          "judgementSpoken": "Mass unemployment drove millions away from Weimar's moderate parties.",
+          "judgementSpoken": "Most decisively, point one, mass unemployment drove millions away from Weimar's moderate parties.",
           "boost": [
             "Oct 1929 Wall Street Crash",
             "Danatbank shut (1931)",
@@ -1185,9 +1185,9 @@
             "SA looked strong"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, rising Communist votes terrified business owners and farmers, pushing them toward uniformed SA order.",
+          "spoken": "Second, rising Communist Party, or KPD, votes scared middle-class families, farmers, and business owners, making uniformed SA stormtroopers look strong against street chaos.",
           "judgementLine": "Scared elites & middle classes rightward",
-          "judgementSpoken": "Communist fear pushed nervous voters toward the Nazis, after crisis hit.",
+          "judgementSpoken": "On point two, fear of Communism pushed nervous voters rightwards only after crisis hit.",
           "boost": [
             "KPD hit 100 seats (Nov 32)",
             "400,000 SA in street clashes",
@@ -1220,9 +1220,9 @@
             "230 seats (July 1932)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Goebbels aimed tailored promises at every class, lifting Nazis to two hundred and thirty seats.",
+          "spoken": "Third, Goebbels promised Work and Bread in tailored campaigns, lifting the Nazis to one hundred and seven seats in 1930 and two hundred and thirty in July 1932.",
           "judgementLine": "Amplified despair — couldn't create it",
-          "judgementSpoken": "Propaganda had flopped in 1928; it only worked once Depression hit.",
+          "judgementSpoken": "On point three, propaganda had flopped in 1928, working only once the Depression hit.",
           "boost": [
             "37.3% vote (July 1932)",
             "Posters aimed at each group",
@@ -1252,7 +1252,7 @@
         "winningNodeIndex": 0,
         "headline": "Depression Opened the Floodgates",
         "sub": "Propaganda amplified crisis — it didn't make it",
-        "introSpoken": "Verdict: the Depression drove the surge — here's why.",
+        "introSpoken": "Verdict: the Depression opened the floodgates. Let's weigh all three.",
         "counter": "Fear of Communism pushed rich elites and farmers straight into Nazi arms."
       },
       "lessonId": "lesson_2_3"
@@ -1276,9 +1276,9 @@
             "Strong leader image"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Hitler flew to twenty cities in six days, projecting energy and decisive strength against weak coalition politicians.",
+          "spoken": "First, in his Hitler over Germany air campaign, Hitler flew to twenty cities, projecting a strong leader image against weak coalition politicians.",
           "judgementLine": "Made Hitler look modern & unstoppable",
-          "judgementSpoken": "His speeches spoke directly to anger, offering simple, bold rescue.",
+          "judgementSpoken": "On point one, Hitler's energetic rallies spoke directly to anger, promising simple, bold rescue.",
           "boost": [
             "April 1932 air campaign",
             "5 speeches in one day",
@@ -1311,9 +1311,9 @@
             "Big business donors"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Nazis won farmers hit by falling prices, anxious middle-class savers, and rich bosses terrified of Communist unions.",
+          "spoken": "Second, the Nazis won debt-hit farmers and shopkeepers, anxious middle-class savers, and backing from big business donors terrified of Communist strikes and unions.",
           "judgementLine": "Built a catch-all coalition of anger",
-          "judgementSpoken": "Uniting farmers, shopkeepers, and bosses turned protest into mass votes.",
+          "judgementSpoken": "Most decisively, point two, uniting farmers, shopkeepers, and bosses turned protest into mass votes.",
           "boost": [
             "Strong rural farm support",
             "Fear of losing savings",
@@ -1346,9 +1346,9 @@
             "Main national rival"
           ],
           "color": "#FB7185",
-          "spoken": "Third, in the 1932 presidential vote, Hindenburg won nineteen million, yet thirteen million proved Hitler was now the main rival.",
+          "spoken": "Third, in the 1932 presidential election, Hindenburg won nineteen million votes, yet thirteen million proved Hitler had become the main national rival.",
           "judgementLine": "Put Hitler one step from real power",
-          "judgementSpoken": "Thirteen million votes gave Hitler undeniable weight inside Berlin politics.",
+          "judgementSpoken": "On point three, thirteen million votes gave Hitler undeniable weight inside Berlin politics.",
           "boost": [
             "Mar & Apr 1932 rounds",
             "Beat Communist Thälmann",
@@ -1378,7 +1378,7 @@
         "winningNodeIndex": 1,
         "headline": "Cross-Class Votes Made Nazis Big",
         "sub": "Hitler’s image drew eyes — broad anger won seats",
-        "introSpoken": "Verdict: cross-class backing built the breakthrough — here's why.",
+        "introSpoken": "Verdict: cross-class votes made the Nazis big. Let's weigh all three.",
         "counter": "Hitler’s personal campaign energy stood out sharpest when coalitions kept failing."
       }
     },
@@ -1400,9 +1400,9 @@
             "Still largest party"
           ],
           "color": "#38BDF8",
-          "spoken": "First, even after losing thirty-four seats in November 1932, the Nazis were still the largest party.",
+          "spoken": "First, even after losing two million votes in November 1932, falling from 230 to 196 Reichstag seats, the Nazis were still the largest party.",
           "judgementLine": "Gave leverage — couldn't win power alone",
-          "judgementSpoken": "Votes gave Hitler leverage, but couldn't win power alone.",
+          "judgementSpoken": "On point one, Nazi votes gave Hitler leverage, yet could not win power alone.",
           "boost": [
             "33.1% vote (Nov 1932)",
             "Party ran out of money",
@@ -1435,9 +1435,9 @@
             "Ruled by Article 48"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, General von Schleicher had no majority in parliament and could not pass laws.",
+          "spoken": "Second, named Chancellor in December 1932, General von Schleicher held no Reichstag majority, failed to pass laws, and ruled through Article 48 decrees.",
           "judgementLine": "Blocked rivals — Hindenburg still refused",
-          "judgementSpoken": "Deadlock blocked rivals, yet Hindenburg still refused him.",
+          "judgementSpoken": "On point two, parliamentary deadlock blocked Schleicher, yet President Hindenburg still refused Hitler.",
           "boost": [
             "Dec 1932–Jan 1933 rule",
             "Tried splitting Nazis",
@@ -1470,9 +1470,9 @@
             "30 Jan 1933"
           ],
           "color": "#FB7185",
-          "spoken": "Third, von Papen convinced Hindenburg that conservatives could control Hitler with only three Nazi ministers.",
+          "spoken": "Third, Franz von Papen became Vice-Chancellor and convinced Hindenburg that conservatives could control Hitler with only three Nazi ministers on 30 January 1933.",
           "judgementLine": "Only Papen persuaded Hindenburg to appoint him",
-          "judgementSpoken": "Only Papen's deal persuaded Hindenburg to finally appoint Hitler.",
+          "judgementSpoken": "Most decisively, point three, only von Papen's deal persuaded Hindenburg to appoint Hitler Chancellor.",
           "boost": [
             "Hindenburg inner circle",
             "Oskar & Meissner lobbied",
@@ -1502,7 +1502,7 @@
         "winningNodeIndex": 2,
         "headline": "Papen's Deal Proved Decisive",
         "sub": "Votes gave leverage — Papen's deal unlocked power",
-        "introSpoken": "Verdict: Papen's deal proved decisive — here's why.",
+        "introSpoken": "Verdict: von Papen's deal proved decisive. Let's weigh all three.",
         "counter": "Mass Nazi votes made any stable government impossible without Hitler inside."
       }
     },
@@ -1524,9 +1524,9 @@
             "Free speech ended"
           ],
           "color": "#38BDF8",
-          "spoken": "First, the Reichstag Fire gave Hitler Hindenburg's emergency decree to end free speech and jail opponents.",
+          "spoken": "First, after the 27 February 1933 Reichstag Fire, Hindenburg's emergency decree ended free speech and saw four thousand Communist opponents arrested without trial.",
           "judgementLine": "Gave pretext — still needed Hindenburg",
-          "judgementSpoken": "The Fire gave emergency cover, yet relied on Hindenburg's signature.",
+          "judgementSpoken": "On point one, the Reichstag Fire gave emergency cover, yet relied on Hindenburg's signature.",
           "boost": [
             "Marinus van der Lubbe",
             "Article 48 decree signed",
@@ -1559,9 +1559,9 @@
             "Rivals banned"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, the Enabling Act let Hitler pass laws without parliament, destroying Weimar democracy legally.",
+          "spoken": "Second, the March 1933 Enabling Act gave Hitler four years to pass laws without MPs or parliament, banning rival parties and destroying Weimar democracy legally.",
           "judgementLine": "Ended parliament — Hitler ruled alone",
-          "judgementSpoken": "The Enabling Act killed democracy by letting Hitler make laws alone.",
+          "judgementSpoken": "Most decisively, point two, the Enabling Act killed democracy by letting Hitler make laws alone.",
           "boost": [
             "Kroll Opera House vote",
             "SA surrounded building",
@@ -1594,9 +1594,9 @@
             "Oath of allegiance"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the Night of the Long Knives crushed Röhm's SA before the army swore a personal oath of allegiance.",
+          "spoken": "Third, the June 1934 Night of the Long Knives killed Röhm and crushed SA stormtroopers, then Hindenburg died and the army swore an oath of allegiance.",
           "judgementLine": "Sealed total loyalty of army & party",
-          "judgementSpoken": "The purge removed remaining rivals and locked in army loyalty.",
+          "judgementSpoken": "On point three, the purge removed remaining rivals and locked in total army loyalty.",
           "boost": [
             "2 Aug 1934 Hindenburg died",
             "Combined Chancellorship",
@@ -1626,7 +1626,7 @@
         "winningNodeIndex": 1,
         "headline": "Enabling Act Was the Legal Hinge",
         "sub": "Fire gave pretext — Act killed parliament",
-        "introSpoken": "Verdict: the Enabling Act was the hinge — here's why.",
+        "introSpoken": "Verdict: the Enabling Act was the legal hinge. Let's weigh all three.",
         "counter": "The Reichstag Fire Decree mattered most by crushing free speech and arresting rivals first."
       },
       "lessonId": "lesson_3_1"
@@ -1650,9 +1650,9 @@
             "Local states stripped"
           ],
           "color": "#38BDF8",
-          "spoken": "First, by July 1933 Hitler completed the banning of trade unions, all other parties, and independent state parliaments.",
+          "spoken": "First, Hitler shut trade unions in May 1933, passed a July 1933 one-party law banning all other parties, and stripped local state parliaments of power.",
           "judgementLine": "Removed legal rivals outside the party",
-          "judgementSpoken": "Only the army and Röhm’s SA could still block total control.",
+          "judgementSpoken": "On point one, crushing legal rivals left only the army and Röhm's SA standing.",
           "boost": [
             "2 May 1933 union raid",
             "14 July 1933 party ban",
@@ -1685,9 +1685,9 @@
             "Scared army & bosses"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Röhm led three million rowdy SA men, pushing for a socialist second revolution that terrified generals and business bosses.",
+          "spoken": "Second, Ernst Röhm's three million SA stormtroopers dwarfed the hundred-thousand-man army, while his talk of a socialist second revolution scared generals and business bosses.",
           "judgementLine": "Made SA a liability, not an asset",
-          "judgementSpoken": "Keeping Röhm alive risked turning the army and Hindenburg against Hitler.",
+          "judgementSpoken": "On point two, keeping Röhm alive risked turning the army and Hindenburg against Hitler.",
           "boost": [
             "Röhm wanted army merger",
             "Business hated SA chaos",
@@ -1720,9 +1720,9 @@
             "Army backed Hitler"
           ],
           "color": "#FB7185",
-          "spoken": "Third, killing Röhm and dozens of rivals on 30 June 1934 pleased the army and lifted the SS into power.",
+          "spoken": "Third, during the Night of the Long Knives on 30 June 1934, Himmler's SS squads killed Röhm and over eighty-five rivals, winning army backing for Hitler.",
           "judgementLine": "Traded SA muscle for army loyalty",
-          "judgementSpoken": "Backing the professional army cleared Hitler’s final path to Führer.",
+          "judgementSpoken": "Most decisively, point three, backing the professional army cleared Hitler's final path to Führer.",
           "boost": [
             "Von Schleicher killed too",
             "400+ total later est.",
@@ -1752,7 +1752,7 @@
         "winningNodeIndex": 2,
         "headline": "Army Loyalty Beat SA Street Power",
         "sub": "Hitler dumped Röhm to secure generals & elites",
-        "introSpoken": "Verdict: winning army loyalty mattered most — here's why.",
+        "introSpoken": "Verdict: army loyalty beat SA street power. Let's weigh all three.",
         "counter": "Röhm’s socialist demands forced Hitler’s hand before generals even stepped in."
       }
     },
@@ -1774,9 +1774,9 @@
             "Concentration camps"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Himmler's SS ran concentration camps while thirty thousand Gestapo agents policed nearly seventy million Germans.",
+          "spoken": "First, Heinrich Himmler ran the black-shirted SS and brutal concentration camps, while roughly thirty thousand secret Gestapo agents policed nearly seventy million Germans.",
           "judgementLine": "Camps + informers made fear feel total",
-          "judgementSpoken": "Camps and ordinary informers made a tiny police force feel everywhere.",
+          "judgementSpoken": "Most decisively, point one, camps and ordinary informers made a tiny police force feel everywhere.",
           "boost": [
             "Heydrich ran SD spying",
             "1936 Himmler Chief Police",
@@ -1809,9 +1809,9 @@
             "Death penalties"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Nazi control of the legal system made judges swear loyalty to Hitler and created the harsh People's Court.",
+          "spoken": "Second, Nazi control of the legal system installed loyal Nazi judges in the People's Court, ending fair trials and handing critics harsh death penalties.",
           "judgementLine": "Backed arrests with guaranteed verdicts",
-          "judgementSpoken": "Rigged courts ensured critics had zero chance of fair defence.",
+          "judgementSpoken": "On point two, rigged courts ensured critics had zero chance of a fair defence.",
           "boost": [
             "1934 People’s Court set up",
             "No juries allowed",
@@ -1844,9 +1844,9 @@
             "Bishops silenced"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Hitler signed the 1933 Concordat and pushed Protestants into a pro-Nazi Reich Church.",
+          "spoken": "Third, Hitler signed the 1933 Catholic Concordat pact, split Protestants through a pro-Nazi Reich Church, and used Gestapo raids to silence defiant bishops.",
           "judgementLine": "Curbed churches — some clergy resisted",
-          "judgementSpoken": "Churches bent under pressure, though brave priests still spoke out.",
+          "judgementSpoken": "On point three, churches bent under pressure, though brave clergy still spoke out.",
           "boost": [
             "July 1933 Vatican pact",
             "Pastor Müller led Reich",
@@ -1876,7 +1876,7 @@
         "winningNodeIndex": 0,
         "headline": "Terror & Informers Anchored Control",
         "sub": "Ordinary tips made tiny Gestapo seem everywhere",
-        "introSpoken": "Verdict: SS terror and informers drove fear — here's why.",
+        "introSpoken": "Verdict: terror and informers anchored Nazi control. Let's weigh all three.",
         "counter": "Nazi judges sealed control by guaranteeing no critic ever walked free."
       }
     },
@@ -1898,9 +1898,9 @@
             "Films checked"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Goebbels's Ministry of Propaganda controlled culture, censoring press, film, music, and literature to silence rivals.",
+          "spoken": "First, Goebbels's Ministry of Propaganda burned banned books in 1933, controlled the news, and checked films, music, and literature to censor rival culture.",
           "judgementLine": "Blocked rival ideas — didn't win hearts",
-          "judgementSpoken": "Censorship blocked opposition, but couldn't build real enthusiasm alone.",
+          "judgementSpoken": "On point one, censorship blocked rival ideas, yet could not build real enthusiasm alone.",
           "boost": [
             "May 1933 Berlin burnings",
             "Rival papers shut down",
@@ -1933,9 +1933,9 @@
             "Constant slogans"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, cheap People's Radios brought Hitler into homes while vast Nuremberg rallies built awe.",
+          "spoken": "Second, cheap People's Radios carried Hitler's voice into millions of homes, while street speakers blasted constant slogans and vast Nuremberg rallies built awe.",
           "judgementLine": "Repeated Nazi message into every home",
-          "judgementSpoken": "Radios and rallies reached millions directly, echoing pride and hope.",
+          "judgementSpoken": "Most decisively, point two, radios and rallies reached millions directly, echoing pride and hope.",
           "boost": [
             "70% homes had radios (39)",
             "VE-301 cost 35 marks",
@@ -1968,9 +1968,9 @@
             "Art & architecture"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Nazis reshaped art and monumental architecture while turning sport at the 1936 Berlin Olympics into a global showcase.",
+          "spoken": "Third, Nazis reshaped art and monumental architecture, while hiding anti-Jewish signs to turn sport at the 1936 Berlin Olympics into a global showcase.",
           "judgementLine": "Polished Nazi image abroad for a month",
-          "judgementSpoken": "The Olympics boosted pride briefly, hiding harsh reality behind slogans.",
+          "judgementSpoken": "On point three, the Olympics polished Germany's image briefly, hiding brutality behind grand spectacle.",
           "boost": [
             "Jesse Owens won 4 golds",
             "1937 Degenerate Art show",
@@ -2000,7 +2000,7 @@
         "winningNodeIndex": 1,
         "headline": "Radio & Rallies Reached Every Home",
         "sub": "Worked best when backing pride & existing fears",
-        "introSpoken": "Verdict: radio and rallies hit hardest — here's why.",
+        "introSpoken": "Verdict: radio and rallies reached every home. Let's weigh all three.",
         "counter": "Censorship worked deepest by ensuring younger Germans never heard alternative views."
       }
     },
@@ -2022,9 +2022,9 @@
             "Swing Youth"
           ],
           "color": "#38BDF8",
-          "spoken": "First, pastors like Niemöller resisted church control, while opposition from the young grew through Pirates and Swing Youth.",
+          "spoken": "First, Pastor Martin Niemöller resisted Nazi church control, while opposition from the young grew through rebellious Edelweiss Pirates and jazz-loving Swing Youth.",
           "judgementLine": "Brave defiance — too small to spread",
-          "judgementSpoken": "Pastors and teens showed courage, but stayed small and separate.",
+          "judgementSpoken": "On point one, defiant pastors and teens showed real courage, yet stayed small and separate.",
           "boost": [
             "Confessing Church (1934)",
             "Bishop Galen spoke out",
@@ -2057,9 +2057,9 @@
             "Worked in hiding"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, banned socialist and communist groups printed secret leaflets and slowed work in factories.",
+          "spoken": "Second, banned socialist and communist groups worked in hiding under Gestapo spying, smuggling secret leaflets and slowing work inside mines and factories.",
           "judgementLine": "Kept critique alive — lacked mass power",
-          "judgementSpoken": "Underground workers couldn't unite once unions and parties were crushed.",
+          "judgementSpoken": "On point two, underground workers could not unite once trade unions and parties were crushed.",
           "boost": [
             "SPD & KPD exiled leaflets",
             "Slowdowns at munitions",
@@ -2092,9 +2092,9 @@
             "Divided critics"
           ],
           "color": "#FB7185",
-          "spoken": "Third, fear of camps mixed with genuine support for new jobs and restored national pride.",
+          "spoken": "Third, fear of concentration camps mixed with genuine support for new jobs and national pride, while divided critics could never unite against Hitler.",
           "judgementLine": "Terror + jobs kept most Germans quiet",
-          "judgementSpoken": "Combining camp terror with new jobs stopped opposition ever uniting.",
+          "judgementSpoken": "Most decisively, point three, combining camp terror with new jobs kept most Germans quiet.",
           "boost": [
             "~800 Niemöller-style foes",
             "Hitler popular pre-war",
@@ -2124,7 +2124,7 @@
         "winningNodeIndex": 2,
         "headline": "Terror & Early Pride Kept Order",
         "sub": "Small brave stands couldn't unite against regime",
-        "introSpoken": "Verdict: fear plus conformity blocked revolt — here's why.",
+        "introSpoken": "Verdict: terror and early pride kept order. Let's weigh all three.",
         "counter": "Genuine popularity for ending unemployment kept far more quiet than fear alone."
       }
     },
@@ -2146,9 +2146,9 @@
             "Kinder, Küche, Kirche"
           ],
           "color": "#38BDF8",
-          "spoken": "First, marriage loans and the Mother's Cross rewarded Aryan couples for leaving work and raising large families.",
+          "spoken": "First, under Kinder, Küche, Kirche, marriage loans paid Aryan brides to leave work for home, while Mother's Cross medals rewarded four, six, or eight children.",
           "judgementLine": "Lifted births briefly in the mid-1930s",
-          "judgementSpoken": "Cash loans and medals did push birth rates up briefly.",
+          "judgementSpoken": "On point one, cash marriage loans and medals did push birth rates up briefly.",
           "boost": [
             "1,000-mark marriage loan",
             "250 marks cut per child",
@@ -2181,9 +2181,9 @@
             "Pure Aryan focus"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, racial policy promoted selected births while forcing surgery on women deemed unfit to have children.",
+          "spoken": "Second, with a strict pure Aryan focus, the 1933 Hereditary Health Law ordered forced sterilisation on women deemed genetically unfit to have children.",
           "judgementLine": "Applied ruthlessly along racial lines",
-          "judgementSpoken": "Nazi motherhood only rewarded women who fit strict racial rules.",
+          "judgementSpoken": "On point two, Nazi motherhood policies only rewarded women who met strict racial rules.",
           "boost": [
             "1933 Hereditary Health Law",
             "~400k sterilised (total)",
@@ -2216,9 +2216,9 @@
             "Back in factories"
           ],
           "color": "#FB7185",
-          "spoken": "Third, rapid rearmament under the Four-Year Plan forced Nazis to pull women back into factories.",
+          "spoken": "Third, rearmament under the 1936 Four-Year Plan caused a severe worker shortage, ending the work ban on marriage loans and pulling women back into factories.",
           "judgementLine": "War preparation broke the home ideal",
-          "judgementSpoken": "Labour shortages forced Nazis to reverse their own domestic ideal.",
+          "judgementSpoken": "Most decisively, point three, war labour shortages forced the Nazis to reverse their home ideal.",
           "boost": [
             "1936 Four-Year Plan shift",
             "1937 Duty Year for girls",
@@ -2248,7 +2248,7 @@
         "winningNodeIndex": 2,
         "headline": "War Needs Broke the Home Ideal",
         "sub": "Births edged up briefly — policy reversed fast",
-        "introSpoken": "Verdict: war needs forced a U-turn — here's why.",
+        "introSpoken": "Verdict: war needs broke the home ideal. Let's weigh all three.",
         "counter": "Nazi ideology worked early on, as marriage loans did lift births from 1933 to 1936."
       },
       "lessonId": "lesson_4_1"
@@ -2272,9 +2272,9 @@
             "10% university cap"
           ],
           "color": "#38BDF8",
-          "spoken": "First, starting in 1933, Nazis sacked female doctors, lawyers, and teachers, and capped women at ten percent of university places.",
+          "spoken": "First, from 1933 Nazis cut female doctors, judges, and lawyers, pushed teachers out of schools, and capped women at ten per cent of university places.",
           "judgementLine": "Reversed Weimar gains in skilled jobs",
-          "judgementSpoken": "Middle-class women lost the professional freedom won in the 1920s.",
+          "judgementSpoken": "Most decisively, point one, middle-class women lost the professional independence won in the 1920s.",
           "boost": [
             "1933 Civil Service cuts",
             "Brides pushed from jobs",
@@ -2307,9 +2307,9 @@
             "No smoking or diets"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, propaganda condemned makeup, trousers, dyed hair, and slimming, praising traditional braided hair, flat shoes, and full skirts.",
+          "spoken": "Second, Nazi propaganda condemned makeup, trousers, smoking, and slimming diets, praising traditional flat shoes, full skirts, and braided hair for German women.",
           "judgementLine": "Policed identity well beyond the home",
-          "judgementSpoken": "Even clothing and hairstyles aimed to separate Germany from 1920s freedom.",
+          "judgementSpoken": "On point two, strict dress codes aimed to erase modern 1920s freedom from daily life.",
           "boost": [
             "Rejected ‘New Woman’ look",
             "Smoking shamed publicly",
@@ -2342,9 +2342,9 @@
             "Marriage & birth push"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the German Women's League taught childcare while Lebensborn homes encouraged selected births with SS fathers.",
+          "spoken": "Third, the Mothers' Service and German Women's League pushed marriage, births, and childcare, while 1935 Lebensborn homes paired vetted women with black-shirted SS men.",
           "judgementLine": "Turned motherhood into a racial duty",
-          "judgementSpoken": "State leagues treated women primarily as mothers for the future army.",
+          "judgementSpoken": "On point three, state leagues treated women mainly as mothers for Germany's future army.",
           "boost": [
             "NSF & DFW ran training",
             "Millions in home classes",
@@ -2374,7 +2374,7 @@
         "winningNodeIndex": 0,
         "headline": "Job Cuts Hit Independence Hardest",
         "sub": "Dress codes & leagues reinforced lost careers",
-        "introSpoken": "Verdict: pushing women from careers hit hardest — here's why.",
+        "introSpoken": "Verdict: job cuts hit women's independence hardest. Let's weigh all three.",
         "counter": "Lebensborn went furthest by turning childbirth itself into strict racial policy."
       }
     },
@@ -2396,9 +2396,9 @@
             "Compulsory 1936"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Hitler Youth trained boys for war while the League of German Maidens prepared girls for motherhood.",
+          "spoken": "First, under a compulsory 1936 law, the Hitler Youth gave boys war drill while the League of German Maidens trained girls for motherhood.",
           "judgementLine": "Shaped free time — boredom grew by 1939",
-          "judgementSpoken": "Compulsory youth groups gripped free time deepest, despite growing boredom.",
+          "judgementSpoken": "Most decisively, point one, compulsory youth groups gripped free time deepest, despite growing boredom.",
           "boost": [
             "Baldur von Schirach led",
             "5.4m members (1936 law)",
@@ -2431,9 +2431,9 @@
             "Double PE hours"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Nazis controlled education by sacking critics and rewriting the school curriculum around race, obedience, and sport.",
+          "spoken": "Second, Nazis controlled education by sacking critical teachers, imposing a Nazi curriculum focused on race and obedience, and doubling PE sport hours.",
           "judgementLine": "Controlled daily minds inside class",
-          "judgementSpoken": "Schools reinforced Nazi ideas daily, though youth clubs felt bigger.",
+          "judgementSpoken": "On point two, Nazi classrooms reinforced beliefs daily, though evening youth clubs gripped harder.",
           "boost": [
             "97% joined Teachers League",
             "Eugenics taught in Biology",
@@ -2466,9 +2466,9 @@
             "Future party bosses"
           ],
           "color": "#FB7185",
-          "spoken": "Third, elite boarding schools trained the most loyal teenagers to become future Nazi leaders.",
+          "spoken": "Third, elite Nazi boarding schools enforced strict fitness tests and daily ideology to groom handpicked teenagers as future party bosses and leaders.",
           "judgementLine": "Touched only a tiny loyal elite",
-          "judgementSpoken": "Boarding academies trained future bosses, not most ordinary German teens.",
+          "judgementSpoken": "On point three, elite boarding schools trained future bosses, not most ordinary German teenagers.",
           "boost": [
             "Napolas & Adolf Hitler Sch",
             "Strict racial entry",
@@ -2498,7 +2498,7 @@
         "winningNodeIndex": 0,
         "headline": "Compulsory Youth Held Deepest Grip",
         "sub": "Controlled free time — though boredom grew",
-        "introSpoken": "Verdict: youth groups gripped deepest — here's why.",
+        "introSpoken": "Verdict: compulsory youth groups held the deepest grip. Let's weigh all three.",
         "counter": "Nazi classrooms ran deeper because children couldn’t skip school like evening clubs."
       }
     },
@@ -2520,9 +2520,9 @@
             "1935 conscription"
           ],
           "color": "#38BDF8",
-          "spoken": "First, public works, Autobahns, and 1935 conscription cut official unemployment from six million below three hundred thousand.",
+          "spoken": "First, building Autobahns, the Reich Labour Service, and 1935 military conscription cut official unemployment from six million to below three hundred thousand.",
           "judgementLine": "Real relief from 1932 mass poverty",
-          "judgementSpoken": "Returning to work gave huge relief compared with 1932 desperation.",
+          "judgementSpoken": "On point one, returning to work brought real relief compared with 1932 desperation.",
           "boost": [
             "Schacht’s 1934 New Plan",
             "1936 Four-Year Plan",
@@ -2555,9 +2555,9 @@
             "Pay frozen by DAF"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, invisible unemployment hid Jews and women forced from work, while the Labour Front crushed independent unions.",
+          "spoken": "Second, invisible unemployment hid sacked Jews and women, while banning trade unions in 1933 let the German Labour Front, or DAF, freeze workers' pay.",
           "judgementLine": "Workers lost bargaining power & rights",
-          "judgementSpoken": "Numbers looked brighter only by hiding victims and banning unions.",
+          "judgementSpoken": "On point two, job totals looked brighter only by hiding victims and banning unions.",
           "boost": [
             "1933 DAF replaced unions",
             "No strikes or pay talks",
@@ -2590,9 +2590,9 @@
             "Higher food prices"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Strength Through Joy and Beauty of Labour offered perks, yet working hours rose and everyday goods grew scarce.",
+          "spoken": "Third, Strength Through Joy and Beauty of Labour offered workplace perks, yet working hours rose while scarce butter and meat brought higher food prices.",
           "judgementLine": "Guns over butter squeezed family budgets",
-          "judgementSpoken": "Rearmament raised hours and food prices, stalling everyday living standards.",
+          "judgementSpoken": "Most decisively, point three, rearmament raised hours and food prices, stalling everyday living standards.",
           "boost": [
             "Beauty of Labour (SdA)",
             "KdF holidays & car stamps",
@@ -2622,7 +2622,7 @@
         "winningNodeIndex": 2,
         "headline": "Jobs Returned, Freedom Did Not",
         "sub": "Ended 1932 ruin under 'guns over butter'",
-        "introSpoken": "Verdict: daily standards barely rose — here's why.",
+        "introSpoken": "Verdict: jobs returned, yet workers' freedom did not. Let's weigh all three.",
         "counter": "Ending 1932 mass unemployment transformed everyday hope despite lower wages."
       }
     },
@@ -2644,9 +2644,9 @@
             "Disabled targeted"
           ],
           "color": "#38BDF8",
-          "spoken": "First, 1933 brought the boycott of Jewish shops and businesses, sacked Jewish workers, and forced sterilisation of disabled citizens.",
+          "spoken": "First, 1933 brought the boycott of Jewish shops and businesses, fired Jewish citizens from state jobs, and targeted disabled Germans with forced sterilisation.",
           "judgementLine": "Excluded targets from jobs & public life",
-          "judgementSpoken": "Early laws isolated minorities from work and everyday German society.",
+          "judgementSpoken": "On point one, early laws isolated minorities from work and everyday German society.",
           "boost": [
             "1 April 1933 SA boycott",
             "Civil Service ban (Apr 33)",
@@ -2679,9 +2679,9 @@
             "Marriage banned"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, the 1935 Nuremberg Laws stripped German Jews of citizenship and wrote racial separation into law.",
+          "spoken": "Second, the 1935 Nuremberg Laws stripped German Jews of citizenship and voting rights, banning marriage with Aryans and writing racial separation into law.",
           "judgementLine": "Turned prejudice into permanent race law",
-          "judgementSpoken": "Nuremberg stripped rights permanently, turning Jews into legal outsiders.",
+          "judgementSpoken": "On point two, the Nuremberg Laws stripped rights permanently, turning Jews into legal outsiders.",
           "boost": [
             "15 Sept 1935 twin laws",
             "No Reich citizenship",
@@ -2714,9 +2714,9 @@
             "1bn mark fine"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Kristallnacht burned over a thousand synagogues, jailed thirty thousand Jewish men, and forced mass flight.",
+          "spoken": "Third, Kristallnacht in November 1938 burned over a thousand synagogues, saw thirty thousand Jewish men arrested, and hit Jews with a one billion mark fine.",
           "judgementLine": "Grim turn from laws to open state terror",
-          "judgementSpoken": "Kristallnacht crossed from legal exclusion into open, nationwide state violence.",
+          "judgementSpoken": "Most decisively, point three, Kristallnacht crossed from legal exclusion into open, nationwide state violence.",
           "boost": [
             "9–10 Nov 1938 pogrom",
             "91 killed; 7,500 shops hit",
@@ -2746,7 +2746,7 @@
         "winningNodeIndex": 2,
         "headline": "Kristallnacht Turned Law to Violence",
         "sub": "Deliberate escalation across 1933 → 1935 → 1938",
-        "introSpoken": "Verdict: Kristallnacht was the grim turn — here's why.",
+        "introSpoken": "Verdict: Kristallnacht turned law into open violence. Let's weigh all three.",
         "counter": "The 1935 Nuremberg Laws were decisive because they made persecution permanent state law."
       },
       "lessonId": "lesson_4_4"
@@ -2770,9 +2770,9 @@
             "1938 Roma decree"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Nazi racial teaching branded Slavs inferior, while Roma and Sinti lost voting rights and faced harsh police roundups.",
+          "spoken": "First, Nazi racial beliefs called Slavs inferior, while around twenty-six thousand Roma and Sinti were detained and restricted further by a 1938 Roma decree.",
           "judgementLine": "Stripped rights on fake racial theory",
-          "judgementSpoken": "Roma families faced strict bans years before wartime mass deportations.",
+          "judgementSpoken": "On point one, Roma and Sinti faced strict racial bans years before wartime deportations.",
           "boost": [
             "1935 Nuremberg extended",
             "Separate Gypsy camps set",
@@ -2805,9 +2805,9 @@
             "Sent to prison camps"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, a harsh 1935 law targeted homosexuals, convicting around fifty thousand men and sending thousands to brutal camps.",
+          "spoken": "Second, a harsh 1935 law targeted homosexuals, jailing around fifty thousand convicted men and sending thousands to brutal Nazi prison and concentration camps.",
           "judgementLine": "Crushed lives seen as ‘unproductive’",
-          "judgementSpoken": "Men accused of blocking birth-rate goals faced prison, torture, and camps.",
+          "judgementSpoken": "On point two, gay men accused of harming birth rates faced prison, torture, and camps.",
           "boost": [
             "Paragraph 175 (1935)",
             "100k arrested (1933–45)",
@@ -2840,9 +2840,9 @@
             "1939 T4 killings"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the 1933 Health Law forced sterilisation on people with disabilities, before 1939 T4 killings began.",
+          "spoken": "Third, the 1933 Hereditary Health Law ordered forced sterilisation for over three hundred and fifty thousand people with disabilities, before 1939 T4 killings began.",
           "judgementLine": "State murder began before wartime camps",
-          "judgementSpoken": "Disabled citizens were the first group systematically killed by Nazi doctors.",
+          "judgementSpoken": "Most decisively, point three, disabled citizens became the first group systematically killed by Nazi doctors.",
           "boost": [
             "Hereditary Health Courts",
             "Called ‘life unworthy’",
@@ -2872,7 +2872,7 @@
         "winningNodeIndex": 2,
         "headline": "1939 T4 Marked First Mass Murder",
         "sub": "Racial hatred spread far beyond Jewish victims",
-        "introSpoken": "Verdict: the 1939 T4 killings crossed the darkest line — here's why.",
+        "introSpoken": "Verdict: the 1939 T4 killings marked the first mass murder. Let's weigh all three.",
         "counter": "Roma and Sinti faced the widest legal exclusion alongside Jewish citizens from 1935."
       }
     }
