@@ -1334,7 +1334,8 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
       ctx.onFullscreenChange(nextFs);
     }
     if (nextFs) {
-      if (shellEl && shellEl.requestFullscreen && !document.fullscreenElement) {
+      const isMobileViewport = typeof window !== 'undefined' && window.innerWidth <= 932;
+      if (!isMobileViewport && shellEl && shellEl.requestFullscreen && !document.fullscreenElement) {
         shellEl.requestFullscreen().catch(() => {});
       }
     } else if (document.fullscreenElement && document.exitFullscreen) {

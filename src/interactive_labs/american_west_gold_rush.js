@@ -1057,7 +1057,8 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
     state.isFullscreen = !state.isFullscreen;
     if (typeof ctx.onFullscreenChange === 'function') ctx.onFullscreenChange(state.isFullscreen);
     if (state.isFullscreen) {
-      if (shellEl?.requestFullscreen && !document.fullscreenElement) shellEl.requestFullscreen().catch(() => {});
+      const isMobileViewport = typeof window !== 'undefined' && window.innerWidth <= 932;
+      if (!isMobileViewport && shellEl?.requestFullscreen && !document.fullscreenElement) shellEl.requestFullscreen().catch(() => {});
     } else if (document.fullscreenElement && document.exitFullscreen) {
       document.exitFullscreen().catch(() => {});
     }

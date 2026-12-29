@@ -184,7 +184,8 @@ export async function openInteractiveClassroomLab(labId, preferFullscreen = true
   window.addEventListener('keydown', onKeyDown);
   // Intentional safety guard: never close the game on stray backdrop mis-clicks around the 1180px frame!
 
-  if (preferFullscreen && modal.requestFullscreen && !document.fullscreenElement) {
+  const isMobileViewport = typeof window !== 'undefined' && window.innerWidth <= 932;
+  if (preferFullscreen && !isMobileViewport && modal.requestFullscreen && !document.fullscreenElement) {
     modal.requestFullscreen().catch(() => {});
   }
 

@@ -1408,7 +1408,8 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     shellEl?.classList.toggle('dst-is-fullscreen', state.isFullscreen);
     ctx.onFullscreenChange?.(state.isFullscreen);
     if (state.isFullscreen) {
-      if (shellEl?.requestFullscreen) {
+      const isMobileViewport = typeof window !== 'undefined' && window.innerWidth <= 932;
+      if (!isMobileViewport && shellEl?.requestFullscreen) {
         shellEl
           .requestFullscreen()
           .then(() => {

@@ -2504,7 +2504,8 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
     if (embeddedInArcade) return;
     isFullscreen = typeof forceVal === 'boolean' ? forceVal : !isFullscreen;
     if (typeof document !== 'undefined') {
-      if (isFullscreen && document.documentElement.requestFullscreen && !document.fullscreenElement) {
+      const isMobileViewport = typeof window !== 'undefined' && window.innerWidth <= 932;
+      if (isFullscreen && !isMobileViewport && document.documentElement.requestFullscreen && !document.fullscreenElement) {
         document.documentElement.requestFullscreen().catch(() => {});
       } else if (!isFullscreen && document.fullscreenElement && document.exitFullscreen) {
         document.exitFullscreen().catch(() => {});
