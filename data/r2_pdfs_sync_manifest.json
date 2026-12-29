@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-29T01:50:28.277Z",
+  "updatedAt": "2026-12-29T02:28:05.838Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -3763,11 +3763,11 @@
       "uploadedAt": "2026-12-29T01:50:27.524Z"
     },
     "pdfs/eee_pupil_workbook_KT1.pdf": {
-      "sha256": "4bc29bd8b21562acff231124cf6d92b9efac2ecb8fe1c0d483031d85118cbad6",
-      "md5": "8fe09d284281047c36c538d5a7295395",
-      "bytes": 2118916,
-      "mtimeMs": 1798508919010,
-      "uploadedAt": "2026-12-29T01:50:27.686Z"
+      "sha256": "3939c86284417a42129d6fc24e5eb3a77ea057d4979661f9f8af87c0cf7843ae",
+      "md5": "074ec10b52b4a61c81501ae078ab3d88",
+      "bytes": 2034466,
+      "mtimeMs": 1798510757743,
+      "uploadedAt": "2026-12-29T02:21:58.304Z"
     },
     "pdfs/eee_pupil_workbook_KT3_markscheme.pdf": {
       "sha256": "4dab26720862103bf84482317a82ad21a41cb0f7da0cadedf56e52e89b21ebec",
@@ -3784,11 +3784,11 @@
       "uploadedAt": "2026-12-29T01:50:27.519Z"
     },
     "pdfs/eee_pupil_workbook_KT3.pdf": {
-      "sha256": "77b46aeb16f22d5c22b5195381ec9c74803b0412dfa66f5e2da977c413c3de58",
-      "md5": "dd69c22cc39383f96b5c29efbb631a6d",
-      "bytes": 1970825,
-      "mtimeMs": 1798508932485,
-      "uploadedAt": "2026-12-29T01:50:27.680Z"
+      "sha256": "e82cf5afed19de2bc6bc2211862e65e3335ab3ccaf7d42f1485a2c585e206a57",
+      "md5": "8e7c4f2e96acac237b8f0d98422e4b0a",
+      "bytes": 1895201,
+      "mtimeMs": 1798510777227,
+      "uploadedAt": "2026-12-29T02:21:58.317Z"
     },
     "pdfs/eee_retrieval_answer_key.pdf": {
       "sha256": "59b0347a6a43cac50b3b55add589ce2193252a8d86c7c839e89e3cb7c3d88e71",
@@ -3798,11 +3798,11 @@
       "uploadedAt": "2026-12-12T13:56:23.748Z"
     },
     "pdfs/eee_pupil_workbook_KT2.pdf": {
-      "sha256": "cb1b7449fc7e368b3acbdeb69fd3c8393e97cc894f24b1f30b984ad95a940e87",
-      "md5": "bb08ce9c5b83f6659c7fc4533c3a690d",
-      "bytes": 2047797,
-      "mtimeMs": 1798508925652,
-      "uploadedAt": "2026-12-29T01:50:27.663Z"
+      "sha256": "de7cfce03c666b627b11b47a1e3c5ee150969c789150cb4983a52091f7a57497",
+      "md5": "03e8138b98be78efaca44a6112442328",
+      "bytes": 1971045,
+      "mtimeMs": 1798510767423,
+      "uploadedAt": "2026-12-29T02:21:58.316Z"
     },
     "pdfs/eee_scheme_of_work.pdf": {
       "sha256": "019ec996d32266ca49a5b49b888689b494778af070307235806b8ab516aa55ef",
@@ -6570,39 +6570,39 @@
       "uploadedAt": "2026-12-09T23:55:21.503Z"
     },
     "pdfs/maos_china_pupil_workbook_KT2.pdf": {
-      "sha256": "951c4a798387f576f85810d7f01d707aab4af8c01e3ad84de74c689783211cba",
-      "md5": "fe2c58215950da243f1e77270928dce7",
-      "bytes": 4134865,
-      "mtimeMs": 1798067394257,
-      "uploadedAt": "2026-12-23T23:23:43.407Z"
+      "sha256": "7e66dc3461c4a6efbad8a19e7d659fca2d6e5298dfc669cefa20327fd93283f6",
+      "md5": "c485224241b0a83e41fa314b4d9ee331",
+      "bytes": 3169200,
+      "mtimeMs": 1798511115487,
+      "uploadedAt": "2026-12-29T02:28:04.654Z"
     },
     "pdfs/maos_china_pupil_workbook_KT1.pdf": {
-      "sha256": "1f5abe7a293ec0b7e509ee57a15d659820da5eb5ccefbb713a09d33ac64643ca",
-      "md5": "fe23f2177bfb18e274792d4d6a44b354",
-      "bytes": 3564174,
-      "mtimeMs": 1798067391967,
-      "uploadedAt": "2026-12-23T23:23:43.274Z"
+      "sha256": "439637c890fcd9100082bef03141cc408c5ce896682e0e9bdb9c396fd59502dc",
+      "md5": "abdfcf3af7d890e83d55acaeec598bf4",
+      "bytes": 3218211,
+      "mtimeMs": 1798511109631,
+      "uploadedAt": "2026-12-29T02:28:04.882Z"
     },
     "pdfs/maos_china_pupil_workbook_KT3.pdf": {
-      "sha256": "45afdde47d877639ff44f06d3cfc10a273d3832c5c73f789d644991f1a04f9c2",
-      "md5": "36e5313d724c5b7c79d5c99e1244e143",
-      "bytes": 4062927,
-      "mtimeMs": 1798067396507,
-      "uploadedAt": "2026-12-23T23:23:43.439Z"
+      "sha256": "5d81af23ccf85aba19a00a704475e77261622a448dedb5aaeed0511ea754a11b",
+      "md5": "ca621ee1375da7fdc1936c46e962ba41",
+      "bytes": 3077121,
+      "mtimeMs": 1798511120787,
+      "uploadedAt": "2026-12-29T02:28:04.834Z"
     },
     "pdfs/maos_china_pupil_workbook_KT4.pdf": {
-      "sha256": "b46f93ef50365a35abd32adaff87193b1c1cfe2fd0c10a25c98af28dcec0b75f",
-      "md5": "10fbe80d8febb2e315df1eb8348e9dd1",
-      "bytes": 4304718,
-      "mtimeMs": 1798067398744,
-      "uploadedAt": "2026-12-23T23:23:43.461Z"
+      "sha256": "c2f5d5b5c9f1ab1b1b78c13f282af5f2f8311349fb700435cca65363a15bae84",
+      "md5": "a3a9b7e8ee9c3ee07e23549039e3f539",
+      "bytes": 3112191,
+      "mtimeMs": 1798511125786,
+      "uploadedAt": "2026-12-29T02:28:04.769Z"
     },
     "pdfs/maos_china_pupil_workbook_MASTER.pdf": {
-      "sha256": "a97a6902ae260c8045f144d52920d680a998b804a41fd8fd282a84ccfc4d25cd",
-      "md5": "49d85decd0d1d07bb8ee028ecc1d93dd",
-      "bytes": 14386587,
-      "mtimeMs": 1798066743094,
-      "uploadedAt": "2026-12-23T23:23:44.827Z"
+      "sha256": "07593aa645e5c29fbbc37c7097b5866bd9d50a6152964662f60b40d437f9aecc",
+      "md5": "ad18f2b4c3914e5b4479c5ec38ccdff0",
+      "bytes": 10947410,
+      "mtimeMs": 1798511135726,
+      "uploadedAt": "2026-12-29T02:28:05.458Z"
     },
     "pdfs/maos_china_retrieval_companion.pdf": {
       "sha256": "fe79b2b384560198cb548ee9ef803016f3d846f8172f1ad53e5991065e39d5e9",
@@ -6626,11 +6626,11 @@
       "uploadedAt": "2026-12-12T13:56:27.086Z"
     },
     "pdfs/maos_china_pupil_workbook.pdf": {
-      "sha256": "64b6911c74a7442249a5a6a89a3e0721409819a4da36a9125592091afc5225f0",
-      "md5": "ace80b8998cba07f700e54a26b4c9864",
-      "bytes": 10844401,
-      "mtimeMs": 1798067389562,
-      "uploadedAt": "2026-12-23T23:23:44.392Z"
+      "sha256": "07593aa645e5c29fbbc37c7097b5866bd9d50a6152964662f60b40d437f9aecc",
+      "md5": "ad18f2b4c3914e5b4479c5ec38ccdff0",
+      "bytes": 10947410,
+      "mtimeMs": 1798511135733,
+      "uploadedAt": "2026-12-29T02:28:05.838Z"
     },
     "pdfs/maos_china_textbook_28p_MASTER.pdf": {
       "sha256": "a7cad7843c1a4d63ed3104ca17cfc8ac54b2161d1e9cfce302af158a602b2859",
@@ -6668,18 +6668,18 @@
       "uploadedAt": "2026-12-26T22:48:06.483Z"
     },
     "pdfs/maos_china_workbook_markscheme_KT1.pdf": {
-      "sha256": "826b8ea4a96defea265a1d46cb4cae90b97e1de6b57df77eef2b2108a454a7a6",
-      "md5": "6f3f4c7a696b7fa2e2ec4f525f8d4b03",
-      "bytes": 1232098,
-      "mtimeMs": 1798067034972,
-      "uploadedAt": "2026-12-23T23:23:44.416Z"
+      "sha256": "2d8d472d5c917b11366861d998e8878b6cf8a11f98fccdc9447370844b3b1b18",
+      "md5": "784a96a08819912aedc55784521a586d",
+      "bytes": 362627,
+      "mtimeMs": 1798511139762,
+      "uploadedAt": "2026-12-29T02:28:04.780Z"
     },
     "pdfs/maos_china_workbook_markscheme_KT3.pdf": {
-      "sha256": "8fa611dde6da9ac38c851c866c35f4cfd016daa308f301522ab8cd8715ebb2cc",
-      "md5": "195a8a6c4596145847f423b8f01b33d6",
-      "bytes": 1229908,
-      "mtimeMs": 1798067037924,
-      "uploadedAt": "2026-12-23T23:23:44.636Z"
+      "sha256": "9a6d0d58711e03574a6b6ad9b877312dce51cbc2945485717364fa89f1382641",
+      "md5": "ac28b56f8665dcd9e0177e441f5d5c01",
+      "bytes": 372135,
+      "mtimeMs": 1798511142190,
+      "uploadedAt": "2026-12-29T02:28:04.912Z"
     },
     "pdfs/maos_china_textbook_KT4.pdf": {
       "sha256": "f577704b445a5dc33777f7358830db873548f5d96c62a37bd21fd344ddb49f76",
@@ -6689,25 +6689,25 @@
       "uploadedAt": "2026-12-26T22:48:06.500Z"
     },
     "pdfs/maos_china_workbook_markscheme_KT4.pdf": {
-      "sha256": "458ff97999acd607819fba2c20679aac00a05f0dc097b822a33a4a8d0837bdc2",
-      "md5": "1bb988a6ff6aef335142ffd35b3432b9",
-      "bytes": 1219405,
-      "mtimeMs": 1798067039374,
-      "uploadedAt": "2026-12-23T23:23:44.629Z"
+      "sha256": "f6d7a6dcacd944517625ae0b6378b183273b05c1127d16a86c2297a9fd500842",
+      "md5": "e8d3077f134cac80de94b6b18b61bd0d",
+      "bytes": 363636,
+      "mtimeMs": 1798511143407,
+      "uploadedAt": "2026-12-29T02:28:05.002Z"
     },
     "pdfs/maos_china_workbook_markscheme_KT2.pdf": {
-      "sha256": "44d942f9a4605cc13d30177366ffd17a06dcfaf404ea1782e7515dba228c5166",
-      "md5": "c14119688c518685ad02d4a5d67b4f5b",
-      "bytes": 1236825,
-      "mtimeMs": 1798067036452,
-      "uploadedAt": "2026-12-23T23:23:44.526Z"
+      "sha256": "866b5d0a482a86153230416fdab81c6a42ced92757bd6a7707078769c47fa228",
+      "md5": "52b7d09f49d2c74bd2870566a3bd31aa",
+      "bytes": 360182,
+      "mtimeMs": 1798511140976,
+      "uploadedAt": "2026-12-29T02:28:04.827Z"
     },
     "pdfs/maos_china_workbook_markscheme_MASTER.pdf": {
-      "sha256": "8099680a3557540af0c164e1095b7679645702838fd66914fd032e600c9d5af1",
-      "md5": "3a4707592a23eec4d23070044c81c435",
-      "bytes": 3738816,
-      "mtimeMs": 1798067044704,
-      "uploadedAt": "2026-12-23T23:23:44.909Z"
+      "sha256": "0dc64dab64c041bd7b0f91916e7437627aa0ff8b95e34fef319ecd7e7844aa80",
+      "md5": "9c19aaa7e0c65c14a524cc4cad55dde0",
+      "bytes": 944417,
+      "mtimeMs": 1798511144202,
+      "uploadedAt": "2026-12-29T02:28:05.058Z"
     },
     "pdfs/maos_china/maos_china_kt2_mastery_pack.pdf": {
       "sha256": "3ec0559a7057fd5fe2e7dbb9d743596f8b9a1fe05531f137a4439a10b060a4ee",
@@ -6724,18 +6724,18 @@
       "uploadedAt": "2026-12-09T23:55:23.466Z"
     },
     "pdfs/maos_china/maos_china_lesson_01_workbook.pdf": {
-      "sha256": "5c95610c1bbd3a4eb20b78f5fb76ca773d2bababea702f0f83ae7718001132f5",
-      "md5": "fa97a0e9b7180b0c0071df2a60fcb41f",
-      "bytes": 835538,
-      "mtimeMs": 1798067415738,
-      "uploadedAt": "2026-12-23T23:23:44.612Z"
+      "sha256": "ea4500a10b2d1bc2b6ca7fd20226b8901aa85da17c0c3f1febc464eb3b64b293",
+      "md5": "5a5bc65f5bf48cb355c10cd069ffe6ef",
+      "bytes": 896385,
+      "mtimeMs": 1798511221701,
+      "uploadedAt": "2026-12-29T02:28:05.052Z"
     },
     "pdfs/maos_china/maos_china_lesson_02_workbook.pdf": {
-      "sha256": "184764f94ee2525479c49f0d38f5cdcbf8706af8c173e0bf4f2f4f42d8894576",
-      "md5": "59589f91f17448bf93864096ac9e164f",
-      "bytes": 887046,
-      "mtimeMs": 1798067416416,
-      "uploadedAt": "2026-12-23T23:23:44.704Z"
+      "sha256": "3e78a928e2b18bc2c666baab42005de32fc48ba102143c944c085fe0515f39f7",
+      "md5": "1df6888bda0c5ede1ccd04203596c967",
+      "bytes": 489906,
+      "mtimeMs": 1798511222297,
+      "uploadedAt": "2026-12-29T02:28:05.079Z"
     },
     "pdfs/maos_china/maos_china_kt1_mastery_pack.pdf": {
       "sha256": "e941b569f11e63fe4a65fb3a97ad74350a0df6c9ff9c4e47810e8636084e15ad",
@@ -6745,11 +6745,11 @@
       "uploadedAt": "2026-12-09T23:55:23.578Z"
     },
     "pdfs/maos_china/maos_china_lesson_03_workbook.pdf": {
-      "sha256": "1a5b0c50e53e0b4e8c75c36efdd2507170f613e7914f5a086dc1e72dff6c5f49",
-      "md5": "b09d4deb8b478e182d7879573066dbfc",
-      "bytes": 1030026,
-      "mtimeMs": 1798067417137,
-      "uploadedAt": "2026-12-23T23:23:44.712Z"
+      "sha256": "b4d4fe179ac7bfff1f33fa7394d45fc648171a9704399d01f887b9c54c1903a2",
+      "md5": "7d87cbf20889f00b6fbc21b100510a60",
+      "bytes": 1045043,
+      "mtimeMs": 1798511222759,
+      "uploadedAt": "2026-12-29T02:28:05.085Z"
     },
     "pdfs/maos_china/maos_china_Guided_Quick_Story_Pack.pdf": {
       "sha256": "2f9ed9ac0af1d4b06b1f4d94566e698ed781d9c38a88bb447b85946fc839a8a7",
@@ -6759,11 +6759,11 @@
       "uploadedAt": "2026-12-09T23:55:23.653Z"
     },
     "pdfs/maos_china/maos_china_lesson_04_workbook.pdf": {
-      "sha256": "d5be5ad2476f6becc93201682d5882b59b8ab21172abacd4fad9ce1dd60eb66d",
-      "md5": "bf9e3f88386b1bafd1facf53f08ed2ce",
-      "bytes": 643510,
-      "mtimeMs": 1798067417858,
-      "uploadedAt": "2026-12-23T23:23:44.683Z"
+      "sha256": "f25e8d860d23e5bb1bd1a51fae2dea690be7f40af83ac0b84d8ceed0e197d126",
+      "md5": "b2451922b18adfb0d9a7ea5fa10c38e9",
+      "bytes": 518044,
+      "mtimeMs": 1798511223336,
+      "uploadedAt": "2026-12-29T02:28:05.066Z"
     },
     "pdfs/maos_china/maos_china_kt3_mastery_pack.pdf": {
       "sha256": "9cf075ab82883b89317fd301be7ffeedb84e8558515ba1f8ee4d71eb3e73dc5b",
@@ -6773,88 +6773,88 @@
       "uploadedAt": "2026-12-09T23:55:23.718Z"
     },
     "pdfs/maos_china/maos_china_lesson_05_workbook.pdf": {
-      "sha256": "590dcf6d6bdb06864e87d0f546722446875dc41206691b72f9ffc9cffa506220",
-      "md5": "e15b502bf03c76888d6ff02a406eda14",
-      "bytes": 992710,
-      "mtimeMs": 1798067419159,
-      "uploadedAt": "2026-12-23T23:23:44.849Z"
+      "sha256": "262024a6b1d0decf3bdb992378c4c9b5e4b64a459b03759c7ac57c323f92a8ae",
+      "md5": "bb987fd72a9fb2a1f6da46991b3e919f",
+      "bytes": 981031,
+      "mtimeMs": 1798511224540,
+      "uploadedAt": "2026-12-29T02:28:05.404Z"
     },
     "pdfs/maos_china/maos_china_lesson_07_workbook.pdf": {
-      "sha256": "70e757a0ae325676f47865c9718f528150ec83c1907e6637fa6ec23b43f22e7e",
-      "md5": "88b9b6063a0753781ab6c472fe88888d",
-      "bytes": 824239,
-      "mtimeMs": 1798067420629,
-      "uploadedAt": "2026-12-23T23:23:44.842Z"
+      "sha256": "7cfe5dcd2503082d6f07af19728acbf8c113051d52400ab30b8f5c9ffee8abb2",
+      "md5": "1dedffda1758e37d656d463b5d871eda",
+      "bytes": 853398,
+      "mtimeMs": 1798511225733,
+      "uploadedAt": "2026-12-29T02:28:05.312Z"
     },
     "pdfs/maos_china/maos_china_lesson_06_workbook.pdf": {
-      "sha256": "1c9f4e9c37415dda9dd0737d0f6df39239594869c46fa6da571a2f52d5e70748",
-      "md5": "2f63284b804d03964ffbd08ee381be64",
-      "bytes": 959017,
-      "mtimeMs": 1798067419912,
-      "uploadedAt": "2026-12-23T23:23:44.991Z"
+      "sha256": "f120406323db1c4a7ab88645db476ec884490a3040c2249a4576cada86742bc1",
+      "md5": "d26ea5f23f845b5b7c3cb2614aa41215",
+      "bytes": 520314,
+      "mtimeMs": 1798511225081,
+      "uploadedAt": "2026-12-29T02:28:05.201Z"
     },
     "pdfs/maos_china/maos_china_lesson_09_workbook.pdf": {
-      "sha256": "d510b02dabdfd88de5b5fa69c0c1b760c9c630e04563be929d579660caa1fa1c",
-      "md5": "a49b9b61d86ab2769dd8245fc68c48b4",
-      "bytes": 927045,
-      "mtimeMs": 1798067422591,
-      "uploadedAt": "2026-12-23T23:23:44.925Z"
+      "sha256": "e548e3eba8c6599b244dde705ccb05690bc7edb4234a653dad2e60bc8701e668",
+      "md5": "a7ee1f2dcffe61218923df2cd18db0bb",
+      "bytes": 804192,
+      "mtimeMs": 1798511227485,
+      "uploadedAt": "2026-12-29T02:28:05.288Z"
     },
     "pdfs/maos_china/maos_china_lesson_10_workbook.pdf": {
-      "sha256": "8c3f4c025a2bb9c2cfaf967393f3fb716e926f3da1ff5400d496e0ece3b84389",
-      "md5": "c0b4854f6110f63c146e5c233de39871",
-      "bytes": 1037708,
-      "mtimeMs": 1798067423309,
-      "uploadedAt": "2026-12-23T23:23:44.944Z"
+      "sha256": "b5ec6ff92ac81f5041fd013e34ec7a37109d19c12c32d4e49e74ce8952ebb933",
+      "md5": "01b00227f5022fb8a90df03c5e2c1846",
+      "bytes": 514709,
+      "mtimeMs": 1798511228054,
+      "uploadedAt": "2026-12-29T02:28:05.277Z"
     },
     "pdfs/maos_china/maos_china_lesson_11_workbook.pdf": {
-      "sha256": "6024a339f1050289d718d3bb5574a6bbc314849364c29814cd8a1b5e82744976",
-      "md5": "125b45f3ad5edac3fa7e1ed85d88b01f",
-      "bytes": 879576,
-      "mtimeMs": 1798067424008,
-      "uploadedAt": "2026-12-23T23:23:45.026Z"
+      "sha256": "fe2cfad13885b200cb5c6fbd232d663ad681831d74b76ae5b5093029241cb7b9",
+      "md5": "fb73bd1d6603b9807ea939a5c4b5d4fd",
+      "bytes": 954372,
+      "mtimeMs": 1798511228614,
+      "uploadedAt": "2026-12-29T02:28:05.425Z"
     },
     "pdfs/maos_china/maos_china_lesson_08_workbook.pdf": {
-      "sha256": "e2d0e8d57d75e274314571acccd96a1aefd103bd9bee5f6c52018b3c5550ac93",
-      "md5": "57242e4c202eaae248b568c2fd84c0dc",
-      "bytes": 1062345,
-      "mtimeMs": 1798067421324,
-      "uploadedAt": "2026-12-23T23:23:45.100Z"
+      "sha256": "56d42ba9600e380176769453ecdc523b9cff76029336bb4129befc2a3b4dbd64",
+      "md5": "e3ac0a9706845ab6148840dfeff23648",
+      "bytes": 564903,
+      "mtimeMs": 1798511226398,
+      "uploadedAt": "2026-12-29T02:28:05.293Z"
     },
     "pdfs/maos_china/maos_china_lesson_13_workbook.pdf": {
-      "sha256": "b5cbc2ec09b0630ddd675d8236f9f0088ef16405ee1fc17ab11520b1c401bd31",
-      "md5": "042d710fd1331ecc5bc89b0cf595d2b1",
-      "bytes": 797811,
-      "mtimeMs": 1798067425979,
-      "uploadedAt": "2026-12-23T23:23:45.051Z"
+      "sha256": "fd06c300e23bf844b64b14f862005ebc2a1dd9768d324af45eafac60dd8a0e7c",
+      "md5": "06ee311d7a8092c6ae59ca6c4919a685",
+      "bytes": 747432,
+      "mtimeMs": 1798511230459,
+      "uploadedAt": "2026-12-29T02:28:05.474Z"
     },
     "pdfs/maos_china/maos_china_lesson_14_workbook.pdf": {
-      "sha256": "382940ef724728069c287a4aaacebbcf868c03add92580804095a964e154b76c",
-      "md5": "df5df16b2c44b4e6167edba589eec2e6",
-      "bytes": 886603,
-      "mtimeMs": 1798067426672,
-      "uploadedAt": "2026-12-23T23:23:45.123Z"
+      "sha256": "ac739d837756ff36487e251e21ac98329962d9ff0673b8a388d5fc9b82671647",
+      "md5": "c3498ab69d4e7eba77514142365dc5f9",
+      "bytes": 497641,
+      "mtimeMs": 1798511231226,
+      "uploadedAt": "2026-12-29T02:28:05.438Z"
     },
     "pdfs/maos_china/maos_china_lesson_15_workbook.pdf": {
-      "sha256": "542d9f8c996f29901289162522ba8b38fb7d0ff885aafbd23d5a7aad8c45bda6",
-      "md5": "d8510f1f83e7e92f29c313c4bc9f9773",
-      "bytes": 1026490,
-      "mtimeMs": 1798067427359,
-      "uploadedAt": "2026-12-23T23:23:45.289Z"
+      "sha256": "435aec050ea3df003d94040764fb98ecba4e2ec87644d181444cf553f62fb936",
+      "md5": "14cab4a62a45c58c1a528cb876d39282",
+      "bytes": 1091358,
+      "mtimeMs": 1798511231781,
+      "uploadedAt": "2026-12-29T02:28:05.545Z"
     },
     "pdfs/maos_china/maos_china_lesson_12_workbook.pdf": {
-      "sha256": "2dbddd74b429b43ed3909f7f1bebb98248331426371cc7d339c71366dd88e278",
-      "md5": "7257d8a569407aa743a000cef3d2352d",
-      "bytes": 1044062,
-      "mtimeMs": 1798067424671,
-      "uploadedAt": "2026-12-23T23:23:45.078Z"
+      "sha256": "82bb3d795b736d2d3ee99c5e4f975175b8d9b03c5f059c8cf6f869dbe006a428",
+      "md5": "249abe51ca2d2a923822089d3672ce04",
+      "bytes": 566129,
+      "mtimeMs": 1798511229304,
+      "uploadedAt": "2026-12-29T02:28:05.436Z"
     },
     "pdfs/maos_china/maos_china_lesson_16_workbook.pdf": {
-      "sha256": "e3dc9f7377c2ac8611d4f4c1df395a184412d9e88cbf9f8163a114dd52d61efd",
-      "md5": "772ec053214b3f5f835239e1d7c8907c",
-      "bytes": 1096941,
-      "mtimeMs": 1798067427922,
-      "uploadedAt": "2026-12-23T23:23:45.298Z"
+      "sha256": "f993e974a019152df44a7aec9c69fe644a33a327590da8b6547cac9a484d9a95",
+      "md5": "4699029cf04607dd3c00f748f7dccef0",
+      "bytes": 552286,
+      "mtimeMs": 1798511232353,
+      "uploadedAt": "2026-12-29T02:28:05.572Z"
     },
     "pdfs/maos_china/maos_china_mastery_pack_FULL.pdf": {
       "sha256": "f7e424f42d8177dab24543e6a58675e2d047f73f52d95807f1bcec81bf6d37ba",
@@ -10777,53 +10777,53 @@
       "uploadedAt": "2026-12-09T23:55:54.225Z"
     },
     "pdfs/usa_pupil_workbook_KT1_markscheme.pdf": {
-      "sha256": "63e3443991ad3eef5a598cb947eb88450a95c4ff56e295f5e503cf52cb3db0ce",
-      "md5": "8f5b72e4d1416d141bf12de4232a4e7f",
-      "bytes": 1223637,
-      "mtimeMs": 1798066975532,
-      "uploadedAt": "2026-12-23T23:23:48.469Z"
+      "sha256": "cca1ac9f46eb378dd34ba81bae4f5faf53a5078917d832a5839940d0276b92c3",
+      "md5": "129477452da60041c76b97e708a6e5f8",
+      "bytes": 342571,
+      "mtimeMs": 1798510389085,
+      "uploadedAt": "2026-12-29T02:15:14.755Z"
     },
     "pdfs/usa_pupil_workbook_KT2.pdf": {
-      "sha256": "6dd057dd8e62f93fe527c247515a3129018c6b8fc3fc23834d3652292bac7325",
-      "md5": "7bdde8568642442102de5fa217c22a18",
-      "bytes": 2749003,
-      "mtimeMs": 1798118411684,
-      "uploadedAt": "2026-12-24T14:03:23.482Z"
+      "sha256": "e6ec4577fe98225a655c223881a046f311df1a21685ffc3409b75e751875d3fd",
+      "md5": "6a99d47ee611b4b3e034526dcdfff33b",
+      "bytes": 3537587,
+      "mtimeMs": 1798510648425,
+      "uploadedAt": "2026-12-29T02:18:23.226Z"
     },
     "pdfs/usa_pupil_workbook_KT4_markscheme.pdf": {
-      "sha256": "7159050e5377b9684a90eb0d0905de7939d44e4fc87525a2c10355b6082505c3",
-      "md5": "0c6076be86b03b8309fc4e13fa46a75b",
-      "bytes": 1201998,
-      "mtimeMs": 1798066980157,
-      "uploadedAt": "2026-12-23T23:23:48.748Z"
+      "sha256": "ca0d6ccac66715c2eea6d2075c55275e7d9577c987a5945c36c95ce330aceb41",
+      "md5": "f3c77a3bb93cd8cb4cf0545d7c2c71cf",
+      "bytes": 348690,
+      "mtimeMs": 1798510394816,
+      "uploadedAt": "2026-12-29T02:15:14.897Z"
     },
     "pdfs/usa_pupil_workbook_KT1.pdf": {
-      "sha256": "7851995917bf4f7d41e680cf140530eceac9ba01651993be2e743fc8ae270656",
-      "md5": "af48e3b288e12b349b2426ab0af9aff2",
-      "bytes": 2866255,
-      "mtimeMs": 1798118407479,
-      "uploadedAt": "2026-12-24T14:03:23.441Z"
+      "sha256": "c96ba49ee6948bc2c867b707138c5dc51e27cdc9c35e5e62b042bd679e3629ad",
+      "md5": "b442ce03edfdafc8693001172bdce3d8",
+      "bytes": 2940648,
+      "mtimeMs": 1798510638870,
+      "uploadedAt": "2026-12-29T02:18:23.130Z"
     },
     "pdfs/usa_pupil_workbook_KT2_markscheme.pdf": {
-      "sha256": "14395253dfd0bb627fbdba607fbc42c8b3890307a08bf6dc3460e796c411384a",
-      "md5": "accf5409673a734a85aef8f8669ebc85",
-      "bytes": 1215811,
-      "mtimeMs": 1798066977142,
-      "uploadedAt": "2026-12-23T23:23:48.536Z"
+      "sha256": "2f21c310a361170d7fc569a4fd77ccde186de272c394282583636670f3c0ee9c",
+      "md5": "6cdf539d732e6c9a32822b55aa0ccf52",
+      "bytes": 340812,
+      "mtimeMs": 1798510391337,
+      "uploadedAt": "2026-12-29T02:15:14.836Z"
     },
     "pdfs/usa_pupil_workbook_KT3_markscheme.pdf": {
-      "sha256": "d7235570331afd11534d6098f8d151a257be1810891e0645221b704bf5671680",
-      "md5": "8a6debd82dc5e28d9b03c259e078e132",
-      "bytes": 1215910,
-      "mtimeMs": 1798066978653,
-      "uploadedAt": "2026-12-23T23:23:48.584Z"
+      "sha256": "cc556ad671d52466aaa4819e56b3181a802de0c3484127e17c9e414e553e38d8",
+      "md5": "d0ab7531eed97de33685e26d1ec4e815",
+      "bytes": 348005,
+      "mtimeMs": 1798510393194,
+      "uploadedAt": "2026-12-29T02:15:14.762Z"
     },
     "pdfs/usa_pupil_workbook_KT3.pdf": {
-      "sha256": "680e23a6861665d6b3796f35a839a32e419e664b9964066db5bf222b7e42e67a",
-      "md5": "3a1219976e3e9288d974228224e7cd05",
-      "bytes": 2626576,
-      "mtimeMs": 1798118415864,
-      "uploadedAt": "2026-12-24T14:03:23.506Z"
+      "sha256": "dad2d144c9fac84fece961ad5c99b8a2599052efbccbbbde6c1c73922a00677a",
+      "md5": "b6e1ed6abb8d91fa5ee251113f773d01",
+      "bytes": 3451918,
+      "mtimeMs": 1798510659089,
+      "uploadedAt": "2026-12-29T02:18:23.370Z"
     },
     "pdfs/usa_retrieval_answer_key.pdf": {
       "sha256": "9af44730a297fe01ea214dbcfcfb79528984fd8b61102cbffa32bd0149782f64",
@@ -10840,32 +10840,32 @@
       "uploadedAt": "2026-12-12T13:56:29.293Z"
     },
     "pdfs/usa_pupil_workbook_master_markscheme.pdf": {
-      "sha256": "8ae6f759014a07652b4d648483cd7891e27b2d0d86df1155f5b0f69f4df3739a",
-      "md5": "d5e9a795c75bc655c81a72bc3335aa37",
-      "bytes": 3711263,
-      "mtimeMs": 1798066985540,
-      "uploadedAt": "2026-12-23T23:23:49.066Z"
+      "sha256": "b4aa5d95c5877068e060029dcec2214bcb48b708de22ed77a378953b9577065d",
+      "md5": "b7ac1be837340cc5e71e80754ae4bb1e",
+      "bytes": 914391,
+      "mtimeMs": 1798510396118,
+      "uploadedAt": "2026-12-29T02:15:15.278Z"
     },
     "pdfs/usa_pupil_workbook_KT4.pdf": {
-      "sha256": "ce20526a78e25d2684db298572ef4c07798113e74c32e31440cd02be8332ed1e",
-      "md5": "b49885bf376b09b2ea4631f618d0d9a1",
-      "bytes": 2899731,
-      "mtimeMs": 1798118420251,
-      "uploadedAt": "2026-12-24T14:03:23.495Z"
+      "sha256": "1cd55b7b1f3da876baee863e8445a20d00e102b4bb7faec886c8346919120f15",
+      "md5": "f49cf84c848c486541a6cd9586f1f80a",
+      "bytes": 3258560,
+      "mtimeMs": 1798510666865,
+      "uploadedAt": "2026-12-29T02:18:23.339Z"
     },
     "pdfs/usa_textbook_KT1.pdf": {
-      "sha256": "0be973b33989de5ccf897e472b9f2e2831753123b2e4859d5cfe324ceab14f9b",
-      "md5": "a3a6e8a902cf20089faa7305eccd805c",
-      "bytes": 2381040,
-      "mtimeMs": 1798118434568,
-      "uploadedAt": "2026-12-24T14:03:23.617Z"
+      "sha256": "abecc2a1fb9e06ccfc89daa521a3208d9cfab4271d55b4ae2eb5e5adf56cf45b",
+      "md5": "8d447d042728191676dad2a491d8d87a",
+      "bytes": 2374841,
+      "mtimeMs": 1798510250541,
+      "uploadedAt": "2026-12-29T02:15:15.793Z"
     },
     "pdfs/usa_textbook_KT2.pdf": {
-      "sha256": "207640f63a445ef85403fd4f3ef07def70c2647fa4ab0bbbb51ad071efb00e6e",
-      "md5": "dc90b5854d9f020126174511ee754f07",
-      "bytes": 2588305,
-      "mtimeMs": 1798118446696,
-      "uploadedAt": "2026-12-24T14:03:23.851Z"
+      "sha256": "9e40a7f2a5d4dcd6e5d75ae2201c0a7a43f1bf25fd8ed325eb5cee34b6ba3dec",
+      "md5": "69d328942b482006ce9335e705c3a2f4",
+      "bytes": 2582315,
+      "mtimeMs": 1798510267041,
+      "uploadedAt": "2026-12-29T02:15:15.841Z"
     },
     "pdfs/usa_scheme_of_work.pdf": {
       "sha256": "fe505cf63c178fe7a60c4f3aee6b4ea50d9128c5a2d0183749dbadd6cf977dec",
@@ -10882,81 +10882,81 @@
       "uploadedAt": "2026-12-23T23:23:49.685Z"
     },
     "pdfs/usa_textbook_KT3.pdf": {
-      "sha256": "f450831b243de853cbb2f447714803683e282ced00d6b2e88ad369a23bb5f425",
-      "md5": "11c8cb1fb613f7170e3ebda81b824571",
-      "bytes": 2389283,
-      "mtimeMs": 1798118456815,
-      "uploadedAt": "2026-12-24T14:03:23.933Z"
+      "sha256": "9c4ef4a64d1a6ac278f0e133147973de91cd5b6b74bfffe5b77e8e02f9f7a1c1",
+      "md5": "364b0c96477d314c4ee8ab7e8a0527a5",
+      "bytes": 2383106,
+      "mtimeMs": 1798510286563,
+      "uploadedAt": "2026-12-29T02:15:15.878Z"
     },
     "pdfs/usa_textbook_KT4.pdf": {
-      "sha256": "849dc6728f85b84d8ef452c86b1c7517224d17cfa67653ead7cf8df27e86939a",
-      "md5": "a4b1d9aaf43b9c446e47d4d424bf8af2",
-      "bytes": 2393684,
-      "mtimeMs": 1798118467663,
-      "uploadedAt": "2026-12-24T14:03:23.960Z"
+      "sha256": "22602b68c4821081c1677fabf3b1492fdfbb7fe85a87f2bc6637deea46bfe000",
+      "md5": "9640ec09a8a7117a8333964b83a728fe",
+      "bytes": 2387530,
+      "mtimeMs": 1798510302258,
+      "uploadedAt": "2026-12-29T02:15:16.174Z"
     },
     "pdfs/usa/usa_lesson_01_workbook.pdf": {
-      "sha256": "a70f7ab47a866c312cf367c4be77bf030675e1c62dfc36c684f46d392029a101",
-      "md5": "57d33ca7cdf7e9b7562169728c285508",
-      "bytes": 662039,
-      "mtimeMs": 1798118470152,
-      "uploadedAt": "2026-12-24T14:03:23.856Z"
+      "sha256": "e44373203d1bea0ad31d5c0868763716fcfbed5cbcfe2d4faf72bdf6d422b10e",
+      "md5": "a09312094d927a6650613f7fc5b7d553",
+      "bytes": 829083,
+      "mtimeMs": 1798510683944,
+      "uploadedAt": "2026-12-29T02:18:22.909Z"
     },
     "pdfs/usa/usa_lesson_03_workbook.pdf": {
-      "sha256": "3cd2f9d19a74089482db3e3eea2e3a3e120cfc5a4891ab3d500de1ba8e4f05f7",
-      "md5": "422f326ca23dba0956710799b69c65c9",
-      "bytes": 622147,
-      "mtimeMs": 1798118471378,
-      "uploadedAt": "2026-12-24T14:03:24.649Z"
+      "sha256": "83de74361ae428e11e51e43aaa9a5aad52fe175854c907a9571c232e6cd3901e",
+      "md5": "8490ac6ed31c934685bfbd5c9f1edacd",
+      "bytes": 775449,
+      "mtimeMs": 1798510685206,
+      "uploadedAt": "2026-12-29T02:18:23.289Z"
     },
     "pdfs/usa/usa_lesson_07_workbook.pdf": {
-      "sha256": "271e6d6a361d72b12b35e03824e92dd28cd219c783393c4ee6ce5d5339aafce3",
-      "md5": "c77fe6c4a2dffdbbd14fc730522d0c80",
-      "bytes": 628913,
-      "mtimeMs": 1798118474552,
-      "uploadedAt": "2026-12-24T14:03:24.092Z"
+      "sha256": "e7baf40d0b3639597d24b0321fafdc0b09ec49006cdef47cdc89b40d9fa17253",
+      "md5": "286c95ae44dac5c1b2b92db784d34cb4",
+      "bytes": 1105173,
+      "mtimeMs": 1798510688106,
+      "uploadedAt": "2026-12-29T02:18:23.442Z"
     },
     "pdfs/usa/usa_lesson_05_workbook.pdf": {
-      "sha256": "6c38b15b51af9c0d48a968801574dd3348f8818cab7f431183eeddb73f497660",
-      "md5": "23af5bb52ba9b1c447c7c69c12cddcd6",
-      "bytes": 628680,
-      "mtimeMs": 1798118473288,
-      "uploadedAt": "2026-12-24T14:03:24.193Z"
+      "sha256": "c67d454d470587cf0d99fd88971ba33ca1c12a8e22cd9ad769f6fe1c85f1e23c",
+      "md5": "e0deb333b7d5634e9b32ac980f05074f",
+      "bytes": 1054910,
+      "mtimeMs": 1798510686949,
+      "uploadedAt": "2026-12-29T02:18:23.346Z"
     },
     "pdfs/usa/usa_lesson_06_workbook.pdf": {
-      "sha256": "19bee2ed0146f0a7c84106e0b2ec35b79fd2e9c014a405ef6a825d30ea564dc8",
-      "md5": "848f1652cadf5c65a42174eb4902740d",
-      "bytes": 628854,
-      "mtimeMs": 1798118473968,
-      "uploadedAt": "2026-12-24T14:03:24.113Z"
+      "sha256": "6dfc6bbd9a7d007fa565f991f496c2846088be385126b5852e85266061debab3",
+      "md5": "f0a30a49a9fd0da78a17324a8e64d2d9",
+      "bytes": 530004,
+      "mtimeMs": 1798510687527,
+      "uploadedAt": "2026-12-29T02:18:23.327Z"
     },
     "pdfs/usa/usa_lesson_08_workbook.pdf": {
-      "sha256": "fdf081fc0658857f52a00f5fe8d7457fd73ec4dc1c3b9f70f9ea3d7b6d630f9f",
-      "md5": "0907bcdcdfac8b7ab98115a45dd6be3a",
-      "bytes": 629263,
-      "mtimeMs": 1798118475245,
-      "uploadedAt": "2026-12-24T14:03:24.200Z"
+      "sha256": "2f71fbbde886f77200bead516b0ec09708dfd83c1a62da58fd0866e5f0b1379e",
+      "md5": "44d93cf340cdf45d29c32de4e5f5c0bd",
+      "bytes": 598362,
+      "mtimeMs": 1798510688743,
+      "uploadedAt": "2026-12-29T02:18:23.451Z"
     },
     "pdfs/usa/usa_lesson_02_workbook.pdf": {
-      "sha256": "390787fe077fa26d63e158fcdbe3619d5029832f469a5ed01e6f153d3c9b829d",
-      "md5": "53b47f0da37633b284e263aa57d8d2a7",
-      "bytes": 622553,
-      "mtimeMs": 1798118470703,
-      "uploadedAt": "2026-12-24T14:03:24.204Z"
+      "sha256": "e5dc60cd92c0fe52a2b56187ca1f044e74459b5d31a355cc809b84d519dd0429",
+      "md5": "cbee24962e4a74ee77a3a222930ffabb",
+      "bytes": 538607,
+      "mtimeMs": 1798510684583,
+      "uploadedAt": "2026-12-29T02:18:22.918Z"
     },
     "pdfs/usa/usa_lesson_09_workbook.pdf": {
-      "sha256": "2b01670832c3b7f038a076346e10e95c4d18c0260b943caf88529298564f497a",
-      "md5": "72bb88f9deb5887bb6b747fcdd89b6bf",
-      "bytes": 620777,
-      "mtimeMs": 1798118476314,
-      "uploadedAt": "2026-12-24T14:03:24.180Z"
+      "sha256": "f727721004e1c5522c184a64f753dd419fc2bab85173d841f320e60ea3e43b0e",
+      "md5": "6da271a6c8795f1e9e6b1379c7be4e79",
+      "bytes": 1101989,
+      "mtimeMs": 1798510689886,
+      "uploadedAt": "2026-12-29T02:18:23.692Z"
     },
     "pdfs/usa/usa_lesson_11_workbook.pdf": {
-      "sha256": "f974e0b8b089d2dd6ef69945607dbf5c71ded181b6044d847a315140b7ac5cdb",
-      "md5": "5ae4156a4edda12840ed5195523a669b",
-      "bytes": 620231,
-      "mtimeMs": 1798118477643,
-      "uploadedAt": "2026-12-24T14:03:24.277Z"
+      "sha256": "d1513aac6df3cf604fc17b842389d5acdc35bd8c08566453422240122bab522a",
+      "md5": "26b69615b685ac6f505786c90767bfa1",
+      "bytes": 1028122,
+      "mtimeMs": 1798510691141,
+      "uploadedAt": "2026-12-29T02:18:23.580Z"
     },
     "pdfs/usa/usa_Guided_Quick_Story_Pack.pdf": {
       "sha256": "1204a494eb9bfeb4edaddc37ee5fd5b1d45abe81b506aa18b970d13a7e53c471",
@@ -10966,53 +10966,53 @@
       "uploadedAt": "2026-12-09T23:55:55.286Z"
     },
     "pdfs/usa/usa_lesson_13_workbook.pdf": {
-      "sha256": "9acfd66947b4c64dd9079849750db2123d857890323a40d3d3464fc7f9cf33ab",
-      "md5": "59b190fc473aa36251cbd7fd5c6f0c94",
-      "bytes": 617302,
-      "mtimeMs": 1798118479579,
-      "uploadedAt": "2026-12-24T14:03:24.357Z"
+      "sha256": "739bbd1c0eaa6379c91db0a36d17db7921d7bfb8e16a9fc5ac4ed7a91c2d7e99",
+      "md5": "cb31d9e40dae01c1cecb84c88a3e674e",
+      "bytes": 935388,
+      "mtimeMs": 1798510693145,
+      "uploadedAt": "2026-12-29T02:18:23.668Z"
     },
     "pdfs/usa/usa_lesson_04_workbook.pdf": {
-      "sha256": "19705f6bca5390195e3c2d5180213bace93e67d70e087c4405c97378c321b0bc",
-      "md5": "6b28ad96459c9ad2779059ca7ed57927",
-      "bytes": 621844,
-      "mtimeMs": 1798118472019,
-      "uploadedAt": "2026-12-24T14:03:24.037Z"
+      "sha256": "fa453adc4223be1fd3129babb6f32172515736cd4f42c89f3db336b37a3b68c3",
+      "md5": "837dd0f7b75aeea6c1f28864ee491f95",
+      "bytes": 554767,
+      "mtimeMs": 1798510685770,
+      "uploadedAt": "2026-12-29T02:18:23.172Z"
     },
     "pdfs/usa/usa_lesson_14_workbook.pdf": {
-      "sha256": "1a0583093b20190c1bfd9bcb84c5dc261f6eeff4609f29e44cfe13f9919e4c0a",
-      "md5": "66a099ecc5a1c472a0c1d176c04d2f03",
-      "bytes": 617642,
-      "mtimeMs": 1798118480213,
-      "uploadedAt": "2026-12-24T14:03:24.400Z"
+      "sha256": "34cd05d143902f42ab82d4998bb661618a3c1c25cff200687a9062093dbada08",
+      "md5": "ac05327a708509636f4fb823389103d4",
+      "bytes": 532455,
+      "mtimeMs": 1798510693714,
+      "uploadedAt": "2026-12-29T02:18:23.753Z"
     },
     "pdfs/usa/usa_lesson_15_workbook.pdf": {
-      "sha256": "a46d54cc0b8eafc0c7a7be47decb09c75b754db54139272c1c782476ab0cbb93",
-      "md5": "eebabf5ce8e324a7e38d19ea6d85d8d1",
-      "bytes": 617193,
-      "mtimeMs": 1798118480904,
-      "uploadedAt": "2026-12-24T14:03:24.567Z"
+      "sha256": "ffd9d5f50f298e5857b1cf2ad2ab80223d436affe7966905a447dd9626c3d069",
+      "md5": "dc2803b10dd82f89594d2bf6fff03681",
+      "bytes": 908007,
+      "mtimeMs": 1798510694316,
+      "uploadedAt": "2026-12-29T02:18:23.753Z"
     },
     "pdfs/usa/usa_lesson_16_workbook.pdf": {
-      "sha256": "af26da87c32e9d4e65cd380ed8e79ff42388cdc9e63939b500160963195f7910",
-      "md5": "6d3c9111d27d8f31c292bff5a095304d",
-      "bytes": 617561,
-      "mtimeMs": 1798118481554,
-      "uploadedAt": "2026-12-24T14:03:24.456Z"
+      "sha256": "3fdf398ab591d0a591620bb9c937c88729ee08116708a0d6622c0775c4449da3",
+      "md5": "0c3b0c6f0d478f0a1b22c33b0b063fbe",
+      "bytes": 583794,
+      "mtimeMs": 1798510694729,
+      "uploadedAt": "2026-12-29T02:18:23.728Z"
     },
     "pdfs/usa/usa_lesson_10_workbook.pdf": {
-      "sha256": "c5048d78f5ab766c9d1dde06fd49c82a196834dec687cd9f4d8b9a0ab07285b7",
-      "md5": "247cf43f488cdd8b48ba4dcb68242aab",
-      "bytes": 620758,
-      "mtimeMs": 1798118476989,
-      "uploadedAt": "2026-12-24T14:03:24.370Z"
+      "sha256": "57d10cc627cc154fb58c6377c64dab4ef07bbc0d65db02b2d1838e16f55f1bcf",
+      "md5": "cd08de5ceb8b1736fcdc74b935df4ae1",
+      "bytes": 529545,
+      "mtimeMs": 1798510690520,
+      "uploadedAt": "2026-12-29T02:18:23.519Z"
     },
     "pdfs/usa/usa_lesson_12_workbook.pdf": {
-      "sha256": "2417900b40cc5b8cfd620f129ac0022a73fb9ca06b9a22ae0e30ae164de03309",
-      "md5": "408609a3923152bd35ae03817e259f0e",
-      "bytes": 620566,
-      "mtimeMs": 1798118478315,
-      "uploadedAt": "2026-12-24T14:03:24.387Z"
+      "sha256": "d99ca4f8fdec8a8a8632a09fefc1d184130cd0cfe5ea8df96df6acc8f882c4a5",
+      "md5": "56b64fdf8442e4fde89dc3cbe9680425",
+      "bytes": 591764,
+      "mtimeMs": 1798510691787,
+      "uploadedAt": "2026-12-29T02:18:23.530Z"
     },
     "pdfs/usa/usa_mastery_KT1.pdf": {
       "sha256": "8be9067937e255e7b6fe610f00cc5290aaa18402ae26f976b01082025f52e6bb",
@@ -11043,11 +11043,11 @@
       "uploadedAt": "2026-12-09T23:55:55.796Z"
     },
     "pdfs/usa/usa_pupil_workbook_KT1.pdf": {
-      "sha256": "7851995917bf4f7d41e680cf140530eceac9ba01651993be2e743fc8ae270656",
-      "md5": "af48e3b288e12b349b2426ab0af9aff2",
-      "bytes": 2866255,
-      "mtimeMs": 1798118407479,
-      "uploadedAt": "2026-12-24T14:03:24.923Z"
+      "sha256": "c96ba49ee6948bc2c867b707138c5dc51e27cdc9c35e5e62b042bd679e3629ad",
+      "md5": "b442ce03edfdafc8693001172bdce3d8",
+      "bytes": 2940648,
+      "mtimeMs": 1798510638870,
+      "uploadedAt": "2026-12-29T02:18:24.024Z"
     },
     "pdfs/usa/usa_mastery_pack_FULL.pdf": {
       "sha256": "e836e7b7abda2d8a09cdd9adddd662773d58c5ea9ecf7a405e7864f73555041a",
@@ -11057,11 +11057,11 @@
       "uploadedAt": "2026-12-09T23:55:55.854Z"
     },
     "pdfs/usa/usa_pupil_workbook_KT3.pdf": {
-      "sha256": "680e23a6861665d6b3796f35a839a32e419e664b9964066db5bf222b7e42e67a",
-      "md5": "3a1219976e3e9288d974228224e7cd05",
-      "bytes": 2626576,
-      "mtimeMs": 1798118415864,
-      "uploadedAt": "2026-12-24T14:03:24.787Z"
+      "sha256": "dad2d144c9fac84fece961ad5c99b8a2599052efbccbbbde6c1c73922a00677a",
+      "md5": "b6e1ed6abb8d91fa5ee251113f773d01",
+      "bytes": 3451918,
+      "mtimeMs": 1798510659089,
+      "uploadedAt": "2026-12-29T02:18:24.347Z"
     },
     "pdfs/usa/usa_source_bibliography.pdf": {
       "sha256": "f5f7b9d9595aa8be5d3526c8adce46ade8f8b971c06963c07db62b53d6d1794f",
@@ -11071,18 +11071,18 @@
       "uploadedAt": "2026-12-28T03:09:11.812Z"
     },
     "pdfs/usa/usa_pupil_workbook_KT4.pdf": {
-      "sha256": "ce20526a78e25d2684db298572ef4c07798113e74c32e31440cd02be8332ed1e",
-      "md5": "b49885bf376b09b2ea4631f618d0d9a1",
-      "bytes": 2899731,
-      "mtimeMs": 1798118420251,
-      "uploadedAt": "2026-12-24T14:03:24.915Z"
+      "sha256": "1cd55b7b1f3da876baee863e8445a20d00e102b4bb7faec886c8346919120f15",
+      "md5": "f49cf84c848c486541a6cd9586f1f80a",
+      "bytes": 3258560,
+      "mtimeMs": 1798510666865,
+      "uploadedAt": "2026-12-29T02:18:24.270Z"
     },
     "pdfs/usa/usa_pupil_workbook_KT2.pdf": {
-      "sha256": "6dd057dd8e62f93fe527c247515a3129018c6b8fc3fc23834d3652292bac7325",
-      "md5": "7bdde8568642442102de5fa217c22a18",
-      "bytes": 2749003,
-      "mtimeMs": 1798118411684,
-      "uploadedAt": "2026-12-24T14:03:24.773Z"
+      "sha256": "e6ec4577fe98225a655c223881a046f311df1a21685ffc3409b75e751875d3fd",
+      "md5": "6a99d47ee611b4b3e034526dcdfff33b",
+      "bytes": 3537587,
+      "mtimeMs": 1798510648425,
+      "uploadedAt": "2026-12-29T02:18:24.233Z"
     },
     "pdfs/warfare_british_society_london_ww2_retrieval_answer_key.pdf": {
       "sha256": "8221b86136e7724516339af05e955d308dfa0e1370215028688257cc49d2cb3c",
@@ -11897,39 +11897,39 @@
       "uploadedAt": "2026-12-28T03:09:11.849Z"
     },
     "pdfs/whole_school_curriculum_overview.pdf": {
-      "sha256": "3e237b03b32d04de5e31db8c952d796aea1801a56263e7291f8538e945014064",
-      "md5": "98c096af3a9456304bb596169117f226",
+      "sha256": "c7b0b1c8fccedf44cd9940f2d049efc1e167d1e9ada29f819b064a11825cd09a",
+      "md5": "2430f91fe1c02edc9f59383542e22f31",
       "bytes": 339448,
-      "mtimeMs": 1798499951416,
-      "uploadedAt": "2026-12-28T23:25:29.694Z"
+      "mtimeMs": 1798510362135,
+      "uploadedAt": "2026-12-29T02:21:58.131Z"
     },
     "pdfs/year_10_sow.pdf": {
-      "sha256": "2e768168e0376f29c4934879e060a7049627fd1e6cba1d25f2722dc7eeb756af",
-      "md5": "3da5dcf0e604959912a69d04af1804c3",
+      "sha256": "f33fdbf6c5768519815726e453c1682f1b222098f1597ce3156386efb8595e92",
+      "md5": "acd19cfd9f6cf658cdf8113401b2330a",
       "bytes": 1469422,
-      "mtimeMs": 1798502842361,
-      "uploadedAt": "2026-12-29T01:20:58.115Z"
+      "mtimeMs": 1798510377808,
+      "uploadedAt": "2026-12-29T02:21:58.244Z"
     },
     "pdfs/year_11_sow.pdf": {
-      "sha256": "3c76813e9aa97d7b5578963f7d5fac5bde80a5069050b8d25f88339c5610605b",
-      "md5": "e624c838c10326461775131a58c793da",
+      "sha256": "2c2c20a4509c833f7bb94b056a3c3ed0181434d7e81241667db05ccafc67db9e",
+      "md5": "d6211177f302dfa18e848540f55fc29e",
       "bytes": 1682300,
-      "mtimeMs": 1798499969192,
-      "uploadedAt": "2026-12-28T23:25:29.928Z"
+      "mtimeMs": 1798510381334,
+      "uploadedAt": "2026-12-29T02:21:58.580Z"
     },
     "pdfs/year_7_sow.pdf": {
-      "sha256": "a48ef18e336c6dbd80cf485571dd0906b97e3eb3dde498cd61245db9997e294e",
-      "md5": "910f44fd831fdde30f2e92121e2640fb",
+      "sha256": "a9b7cb68dff360892c8010b35a7b6d194980b8b36e4dfaf69b066062e85a9bcd",
+      "md5": "c0be1efede3be83c1b752f8972cc7686",
       "bytes": 1120007,
-      "mtimeMs": 1798499953798,
-      "uploadedAt": "2026-12-28T23:25:29.877Z"
+      "mtimeMs": 1798510367427,
+      "uploadedAt": "2026-12-29T02:21:58.357Z"
     },
     "pdfs/year_8_sow.pdf": {
-      "sha256": "609bac5d885eb1af6ca606cd4ebf6db8a049e80129689729986142bfd79568f5",
-      "md5": "03df14ad626248b3a147e2186a739a77",
+      "sha256": "f3e2200f821d7e2bb21eb33d20c9d8b774869f1a3082f0b61087cf5d6de5dc3f",
+      "md5": "00dd0fa78b24228dc4272f9380dc1343",
       "bytes": 1318565,
-      "mtimeMs": 1798499957621,
-      "uploadedAt": "2026-12-28T23:25:29.972Z"
+      "mtimeMs": 1798510371571,
+      "uploadedAt": "2026-12-29T02:21:58.510Z"
     },
     "pdfs/year11_usa_overdue_booster.pdf": {
       "sha256": "ce69e5c59be33e680023d738c2e710d9477908fb33f59f626a6ddeed7b5ba5ee",
@@ -11946,11 +11946,11 @@
       "uploadedAt": "2026-12-09T23:56:01.411Z"
     },
     "pdfs/year_9_sow.pdf": {
-      "sha256": "996ffb6bfc0efd930ef161ee07c2930bc6b0aad35458a5b91b5ed96ffc553d60",
-      "md5": "04618ad0d412554cf736ac14d2b28b49",
+      "sha256": "4cfe3dbc191847ced48294dc8cf1422635d565e0c3c026ce501552920d83b798",
+      "md5": "79015c5abfbe01515d4a00f97fee8e67",
       "bytes": 1505766,
-      "mtimeMs": 1798499961704,
-      "uploadedAt": "2026-12-28T23:25:30.030Z"
+      "mtimeMs": 1798510375398,
+      "uploadedAt": "2026-12-29T02:21:58.550Z"
     },
     "pdfs/mocks/maos_china/maos_china_mock_kt3.pdf": {
       "sha256": "9cf075ab82883b89317fd301be7ffeedb84e8558515ba1f8ee4d71eb3e73dc5b",
@@ -14522,32 +14522,32 @@
       "uploadedAt": "2026-12-25T09:56:58.603Z"
     },
     "pdfs/usa_textbook_KT1_PUBLISHER.pdf": {
-      "sha256": "0be973b33989de5ccf897e472b9f2e2831753123b2e4859d5cfe324ceab14f9b",
-      "md5": "a3a6e8a902cf20089faa7305eccd805c",
-      "bytes": 2381040,
-      "mtimeMs": 1798118434568,
-      "uploadedAt": "2026-12-24T14:03:23.468Z"
+      "sha256": "abecc2a1fb9e06ccfc89daa521a3208d9cfab4271d55b4ae2eb5e5adf56cf45b",
+      "md5": "8d447d042728191676dad2a491d8d87a",
+      "bytes": 2374841,
+      "mtimeMs": 1798510250541,
+      "uploadedAt": "2026-12-29T02:15:15.640Z"
     },
     "pdfs/usa_textbook_KT2_PUBLISHER.pdf": {
-      "sha256": "207640f63a445ef85403fd4f3ef07def70c2647fa4ab0bbbb51ad071efb00e6e",
-      "md5": "dc90b5854d9f020126174511ee754f07",
-      "bytes": 2588305,
-      "mtimeMs": 1798118446696,
-      "uploadedAt": "2026-12-24T14:03:23.879Z"
+      "sha256": "9e40a7f2a5d4dcd6e5d75ae2201c0a7a43f1bf25fd8ed325eb5cee34b6ba3dec",
+      "md5": "69d328942b482006ce9335e705c3a2f4",
+      "bytes": 2582315,
+      "mtimeMs": 1798510267041,
+      "uploadedAt": "2026-12-29T02:15:15.766Z"
     },
     "pdfs/usa_textbook_KT4_PUBLISHER.pdf": {
-      "sha256": "849dc6728f85b84d8ef452c86b1c7517224d17cfa67653ead7cf8df27e86939a",
-      "md5": "a4b1d9aaf43b9c446e47d4d424bf8af2",
-      "bytes": 2393684,
-      "mtimeMs": 1798118467663,
-      "uploadedAt": "2026-12-24T14:03:23.924Z"
+      "sha256": "22602b68c4821081c1677fabf3b1492fdfbb7fe85a87f2bc6637deea46bfe000",
+      "md5": "9640ec09a8a7117a8333964b83a728fe",
+      "bytes": 2387530,
+      "mtimeMs": 1798510302258,
+      "uploadedAt": "2026-12-29T02:15:16.032Z"
     },
     "pdfs/usa_textbook_KT3_PUBLISHER.pdf": {
-      "sha256": "f450831b243de853cbb2f447714803683e282ced00d6b2e88ad369a23bb5f425",
-      "md5": "11c8cb1fb613f7170e3ebda81b824571",
-      "bytes": 2389283,
-      "mtimeMs": 1798118456815,
-      "uploadedAt": "2026-12-24T14:03:23.832Z"
+      "sha256": "9c4ef4a64d1a6ac278f0e133147973de91cd5b6b74bfffe5b77e8e02f9f7a1c1",
+      "md5": "364b0c96477d314c4ee8ab7e8a0527a5",
+      "bytes": 2383106,
+      "mtimeMs": 1798510286563,
+      "uploadedAt": "2026-12-29T02:15:15.784Z"
     },
     "pdfs/usa_textbook_UNIFIED.pdf": {
       "sha256": "b2302b9e80b2d12da17ae3d9c540e6ae238e210c60632b83ed298bd858480bfb",
@@ -18876,25 +18876,81 @@
       "uploadedAt": "2026-12-29T01:32:54.031Z"
     },
     "pdfs/eee_assessment_pack_markscheme.pdf": {
-      "sha256": "a4b769a042fe1a5ada0f3cd0499c4e88535e500b1a856a01211d7d183932d153",
-      "md5": "0dee1079339f209e04f7c804e0ec6e38",
+      "sha256": "27f9afc2927eb60fa706e1dcc6ad2f5fc1f123a2ab75bf73d7c1ed23e2b32d6c",
+      "md5": "57f158dfc0326890670941b0cee4e784",
       "bytes": 218736,
-      "mtimeMs": 1798508945975,
-      "uploadedAt": "2026-12-29T01:50:27.492Z"
+      "mtimeMs": 1798510795139,
+      "uploadedAt": "2026-12-29T02:21:58.120Z"
     },
     "pdfs/eee_assessment_pack.pdf": {
-      "sha256": "5d4a6a28c7bd096ebbf41b420530cb8acbbc57e20ca346e66b977e8c5db05a88",
-      "md5": "638539a59d2094db8a7caaf37363604e",
-      "bytes": 1296666,
-      "mtimeMs": 1798508943620,
-      "uploadedAt": "2026-12-29T01:50:27.554Z"
+      "sha256": "037e722a3cf302df7d4dfd4f02794dba8ab95860635aa721feda6bc070df6071",
+      "md5": "1c4ea56b97271e8496c1ecb4689e6932",
+      "bytes": 1297439,
+      "mtimeMs": 1798510791923,
+      "uploadedAt": "2026-12-29T02:21:58.340Z"
     },
     "pdfs/eee_pupil_workbook_MASTER.pdf": {
-      "sha256": "cf896a26bd45fe3a2da5a3f4c6a3b5fdff0e27838ae0249594f82d0b7424391c",
-      "md5": "066787287299d74fcb90b46be3d7772a",
-      "bytes": 5036921,
-      "mtimeMs": 1798508936596,
-      "uploadedAt": "2026-12-29T01:50:28.276Z"
+      "sha256": "174a5f31ef46f1e5c12334349c5b5d652ba22e33d90571e212fdf25f72974604",
+      "md5": "748c38e52d65e658c6c3acd770c63641",
+      "bytes": 4835915,
+      "mtimeMs": 1798510784496,
+      "uploadedAt": "2026-12-29T02:21:58.851Z"
+    },
+    "pdfs/usa_section_b_markscheme.pdf": {
+      "sha256": "6d24007c38a967f5c01ceef288ea7863863e56cec35554b75269a33a2292d6f2",
+      "md5": "88905e9d0741fda0473230257ee8db1b",
+      "bytes": 330267,
+      "mtimeMs": 1798510411752,
+      "uploadedAt": "2026-12-29T02:15:15.247Z"
+    },
+    "pdfs/usa_section_b_assessment_booklet.pdf": {
+      "sha256": "87e4735f1f92235f1adbf35a1fdc473a307af933ba5ce2095f111c3a6d69fb0d",
+      "md5": "b360cc349302305ad5f1cf4e01a016e9",
+      "bytes": 1094971,
+      "mtimeMs": 1798510409482,
+      "uploadedAt": "2026-12-29T02:15:15.292Z"
+    },
+    "pdfs/usa_section_b_sources_insert.pdf": {
+      "sha256": "0893d41277f478f7da8333a9680cee666ad1728216d1de8b1d1f7f5f3c1a8006",
+      "md5": "c619d4149b750768557804a75cda5804",
+      "bytes": 601589,
+      "mtimeMs": 1798510403636,
+      "uploadedAt": "2026-12-29T02:15:15.421Z"
+    },
+    "pdfs/usa_pupil_workbook_MASTER.pdf": {
+      "sha256": "8f0ff37bcab9edb250e2c6c55c7d57ef40702b0426c4d57b324c01e82d02a0c5",
+      "md5": "eb6b59be2246eca4a4e99451dad44f65",
+      "bytes": 11563238,
+      "mtimeMs": 1798510678216,
+      "uploadedAt": "2026-12-29T02:18:24.239Z"
+    },
+    "pdfs/usa_pupil_workbook.pdf": {
+      "sha256": "8f0ff37bcab9edb250e2c6c55c7d57ef40702b0426c4d57b324c01e82d02a0c5",
+      "md5": "eb6b59be2246eca4a4e99451dad44f65",
+      "bytes": 11563238,
+      "mtimeMs": 1798510678227,
+      "uploadedAt": "2026-12-29T02:18:24.212Z"
+    },
+    "pdfs/maos_china_section_b_markscheme.pdf": {
+      "sha256": "c5fdf1e333f6ad2dbdbc4d4a26ef986b365a94a00672c36814011e78471ccac8",
+      "md5": "926be6113f8005a2f84c43f9968777ed",
+      "bytes": 321284,
+      "mtimeMs": 1798511155287,
+      "uploadedAt": "2026-12-29T02:28:04.445Z"
+    },
+    "pdfs/maos_china_section_b_assessment_booklet.pdf": {
+      "sha256": "69183641eec8cc89533c4fd36d427223f48d90fce9d7091d99bcbdd9bfa07588",
+      "md5": "454a02d12720459b1b249aeb43c39aac",
+      "bytes": 1097814,
+      "mtimeMs": 1798511153694,
+      "uploadedAt": "2026-12-29T02:28:04.608Z"
+    },
+    "pdfs/maos_china_section_b_sources_insert.pdf": {
+      "sha256": "7ed76c399418849497d4eac394992e3fa28e0c43305b2e2643b3d874b0501f52",
+      "md5": "554912fec4aa935107b0c3599c6a9785",
+      "bytes": 2545720,
+      "mtimeMs": 1798511149466,
+      "uploadedAt": "2026-12-29T02:28:04.848Z"
     }
   }
 }
