@@ -42,6 +42,10 @@ const {
   RUSSIA_FOOTERS,
   RUSSIA_KEY_TOPICS_METADATA,
 } = require('./components/russia_workbook_metadata.cjs');
+const {
+  renderPaper3V3SkillLabRecto,
+  getAutoFillWritingLinesScript,
+} = require('./components/render_paper3_v3_skill_labs.cjs');
 const { RUSSIA_ENQUIRY_CONFIGS } = require('./components/russia_enquiry_configs.cjs');
 const RUSSIA_SECTION_B = require('./components/russia_section_b_data.cjs');
 
@@ -274,19 +278,297 @@ function sanitizeArchiveText(s) {
     .trim();
 }
 
+const RUSSIA_V3_FOOTERS = {
+  KT1: [
+    'Russia & the Soviet Union • Key Topic 1 • GCSE v3 Skills-First Workbook • HistoryStep',
+    '“Chronology check: Feb 1917 abdication before April Theses, June Offensive, Kornilov Revolt & Oct 1917.”',
+    '“Dual Control (Mar–Oct 1917): Order Number 1 gave the Petrograd Soviet real control over garrison weapons.”',
+    '“Mogilev HQ (Aug 1915): Nicholas II tied the monarchy personally to every frontline military defeat.”',
+    '“Paper 3 Q1 (4m): Deduce in your own words from Source A and pair each inference with one exact visual detail.”',
+    '“February 1917: Freezing bread queues, Putilov strikes & Volynsky garrison mutiny ended 304 years of Romanovs.”',
+    '“Paper 3 Q2 (12m): Write 3 linked causal paragraphs tied directly to the question focus—no ranking needed.”',
+    '“Kornilov Revolt (Aug 1917): Kerensky handed 40,000 rifles to Red Guards—the weapons Lenin kept for October.”',
+    '“AO3 Source Utility: Weigh Content, one specific Provenance point (NOP), and Contextual Knowledge—never guess bias.”',
+    '“October 1917: Trotsky’s MRC seized bridges, railways & telegraphs while the Aurora fired a blank signal.”',
+    '“Paper 3 Q3(b) (4m): Name the main clash of view and back both interpretations with brief exact quotes.”',
+    'Key Topic 1 Mastery Complete • GCSE v3 12-Page Skills Workbook • Digital Quizzing & Exam Trainer Hub',
+  ],
+  KT2: [
+    'Russia & the Soviet Union • Key Topic 2 • GCSE v3 Skills-First Workbook • HistoryStep',
+    '“Early Rule (1917–18): Sovnarkom decrees, Cheka terror, Constituent Assembly closure & Brest-Litovsk.”',
+    '“Survival & Retreat (1918–24): Civil War victory, War Communism famine, Kronstadt Mutiny & the NEP.”',
+    '“Brest-Litovsk (Mar 1918): Lenin surrendered a third of farmland & industry to buy urgent peace.”',
+    '“Paper 3 Q1 (4m): Deduce in your own words from Source A and pair each inference with one exact visual detail.”',
+    '“Civil War (1918–21): Central railways & Trotsky’s 5m Red Army defeated divided, anti-peasant White fronts.”',
+    '“Paper 3 Q2 (12m): Write 3 linked causal paragraphs tied directly to the question focus—no ranking needed.”',
+    '“Kronstadt (Mar 1921): Former loyal sailors demanded secret ballots, shocking Lenin into economic retreat.”',
+    '“AO3 Source Utility: Weigh Content, one specific Provenance point (NOP), and Contextual Knowledge—never guess bias.”',
+    '“NEP & Social Change (1921–24): Tax in kind revived food, Nepmen sparked anger & Likbez boosted literacy.”',
+    '“Paper 3 Q3(c) (4m): Link each historian’s view to contrasting evidence (Source B vs Source C) with brief quotes.”',
+    'Key Topic 2 Mastery Complete • GCSE v3 12-Page Skills Workbook • Digital Quizzing & Exam Trainer Hub',
+  ],
+  KT3: [
+    'Russia & the Soviet Union • Key Topic 3 • GCSE v3 Skills-First Workbook • HistoryStep',
+    '“Power Struggle (1924–29): Suppressed Testament, patronage & Socialism in One Country outmanoeuvred rivals.”',
+    '“Dictatorship (1934–41): Kirov murder, Show Trials, NKVD troikas, Gulag camps, Short Course & Stalin Cult.”',
+    '“General Secretary (1922+): Packing local Party committees gave Stalin decisive Congress votes over Trotsky.”',
+    '“Paper 3 Q1 (4m): Deduce in your own words from Source A and pair each inference with one exact visual detail.”',
+    '“Great Terror (1936–38): Yezhov’s NKVD executed quotas & purged 90% of generals including Tukhachevsky.”',
+    '“Paper 3 Q2 (12m): Write 3 linked causal paragraphs tied directly to the question focus—no ranking needed.”',
+    '“1936 Constitution: Article 125 promised free speech while Article 126 locked Communist Party monopoly.”',
+    '“AO3 Source Utility: Weigh Content, one specific Provenance point (NOP), and Contextual Knowledge—never guess bias.”',
+    '“Youth & Memory: Pioneers & Komsomol built pride alongside Short Course rewriting & ink-erased photos.”',
+    '“Paper 3 Q3(d) Micro-Lab: State clear criteria, weigh both interpretations with proof, and sustain a balanced judgement.”',
+    'Key Topic 3 Mastery Complete • GCSE v3 12-Page Skills Workbook • Digital Quizzing & Exam Trainer Hub',
+  ],
+  KT4: [
+    'Russia & the Soviet Union • Key Topic 4 • GCSE v3 Skills-First Workbook • HistoryStep',
+    '“Agrarian Drive (1928–33): Forced collectivisation, dekulakisation, livestock losses & 1932–33 Ukraine famine.”',
+    '“Economy & Society (1928–41): Five-Year Plans, kommunalki crowding, 1936 Family Code & Korean deportations.”',
+    '“Collectivisation: Grain exports kept moving under guard while kulaks were exiled & villages starved.”',
+    '“Paper 3 Q1 (4m): Deduce in your own words from Source A and pair each inference with one exact visual detail.”',
+    '“Five-Year Plans: Heavy steel & dams surged at Magnitogorsk & Dnieproges alongside waste & Belomor deaths.”',
+    '“Paper 3 Q2 (12m): Write 3 linked causal paragraphs tied directly to the question focus—no ranking needed.”',
+    '“Towns vs Villages: 20m migrants crowded kommunalki; internal passports tied peasants to kolkhozy.”',
+    '“AO3 Source Utility: Weigh Content, one specific Provenance point (NOP), and Contextual Knowledge—never guess bias.”',
+    '“Women & Minorities: 43% industrial workforce clashed with 1936 abortion ban, double burden & 172k Korean exiles.”',
+    '“Paper 3 Q3(d) Micro-Lab: State clear criteria, weigh both interpretations with proof, and sustain a balanced judgement.”',
+    'Key Topic 4 Mastery Complete • GCSE v3 12-Page Skills Workbook • Digital Quizzing & Exam Trainer Hub',
+  ],
+};
+
+const WORKBOOK_V3_VISUALS = {
+  KT1: [
+    '/images/russia_soviet_union/l01_src_b_rasputin_cartoon.jpg',
+    '/images/russia_soviet_union/l03_src_b_jun_demonstration.jpg',
+  ],
+  KT2: [
+    '/images/russia_soviet_union/l05_src_b_chernov_sr_poster.jpg',
+    '/images/russia_soviet_union/l07_b3_kronstadt_ice_attack.jpg',
+  ],
+  KT3: [
+    '/images/russia_soviet_union/l09_src_a_stalin_lenin_gorki.jpg',
+    '/images/russia_soviet_union/l11_src_a_bezbozhnik_poster.jpg',
+  ],
+  KT4: [
+    '/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg',
+    '/images/russia_soviet_union/l14_src_a_stalingrad_tractor_1930.jpg',
+  ],
+};
+
+const RUSSIA_V3_LAB_CONFIGS = {
+  // --- Q1 SOURCE INFERENCE LABS (PAGE 5) ---
+  lesson_1_1: {
+    template: 'q1_source_lab',
+    qIdx: 0,
+    imgRel: '/images/russia_soviet_union/l01_src_b_rasputin_cartoon.jpg',
+    imgAlt: '1916 Russian anti-monarchist caricature showing Rasputin towering behind Nicholas II and Alexandra',
+    imgCaption: 'Source A: &lsquo;The Russian Ruling House&rsquo; Caricature (c. 1916)',
+    imgMaxH: '50mm',
+    colW: '48mm',
+    tourId: 'rsu_l01_src_c',
+    notes: [
+      ['1', 'Size &amp; Power', 'Why is Rasputin drawn so much larger than the royal couple?'],
+      ['2', 'Nicholas II&rsquo;s Pose', 'Notice his eyes and posture. What does this suggest?'],
+      ['3', 'Alexandra&rsquo;s Gaze', 'How is the Tsarina positioned beside Rasputin&rsquo;s giant hand?'],
+      ['4', 'Exact Visual Detail', 'Note two concrete details you can cite directly (no outside facts).'],
+    ],
+  },
+  lesson_2_1: {
+    template: 'q1_source_lab',
+    qIdx: 0,
+    imgRel: '/images/russia_soviet_union/l05_src_b_chernov_sr_poster.jpg',
+    imgAlt: 'Demonstrators gathered in snowy Petrograd holding pro-Constituent Assembly banners in January 1918',
+    imgCaption: 'Source A: Pro-Constituent Assembly March, Petrograd (Jan 1918)',
+    imgMaxH: '48mm',
+    colW: '68mm',
+    tourId: 'rsu_l05_src_b',
+    notes: [
+      ['1', 'Crowd &amp; Weather', 'What does gathering in thick snow suggest about commitment?'],
+      ['2', 'Mix of Supporters', 'Look at soldiers in greatcoats beside civilians in fur caps.'],
+      ['3', 'Banners &amp; Order', 'How is the demonstration organised outside the hall?'],
+      ['4', 'Exact Visual Detail', 'Note two concrete details you can cite directly (no outside facts).'],
+    ],
+  },
+  lesson_3_1: {
+    template: 'q1_source_lab',
+    qIdx: 0,
+    imgRel: '/images/russia_soviet_union/l09_src_a_stalin_lenin_gorki.jpg',
+    imgAlt: 'Photograph of Vladimir Lenin and Joseph Stalin seated together outdoors at Gorki, September 1922',
+    imgCaption: 'Source A: Lenin &amp; Stalin at Gorki (September 1922)',
+    imgMaxH: '50mm',
+    colW: '56mm',
+    tourId: 'rsu_l09_src_a',
+    notes: [
+      ['1', 'Closeness on Bench', 'What does sitting outdoors side by side suggest about access?'],
+      ['2', 'Clothing &amp; Posture', 'Compare Stalin&rsquo;s crisp white tunic with Lenin&rsquo;s dark coat.'],
+      ['3', 'Facial Expressions', 'Contrast Lenin&rsquo;s frail look with Stalin&rsquo;s steady stare.'],
+      ['4', 'Exact Visual Detail', 'Note two concrete details you can cite directly (no outside facts).'],
+    ],
+  },
+  lesson_4_1: {
+    template: 'q1_source_lab',
+    qIdx: 0,
+    imgRel: '/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg',
+    imgAlt: 'Ukrainian Soviet propaganda poster depicting a giant peasant woman blocking priests and kulaks from a collective farm',
+    imgCaption: 'Source A: Ukrainian Anti-Kulak Kolkhoz Poster (1930s)',
+    imgMaxH: '51mm',
+    colW: '46mm',
+    tourId: 'rsu_l13_src_b',
+    notes: [
+      ['1', 'Central Heroine', 'What does the huge woman&rsquo;s size and rake communicate?'],
+      ['2', 'Background Tractors', 'What future image do the marching tractors represent?'],
+      ['3', 'Priests &amp; Kulaks', 'How are the small figures at the bottom corner portrayed?'],
+      ['4', 'Exact Visual Detail', 'Note two concrete details you can cite directly (no outside facts).'],
+    ],
+  },
+
+  // --- Q2 EXPLAIN WHY (12m) LABS (PAGE 7) ---
+  lesson_1_2: { template: 'q2_explain_why', notesPage: 6, eqIdx: 2 },
+  lesson_2_2: { template: 'q2_explain_why', notesPage: 6, eqIdx: 2 },
+  lesson_3_2: { template: 'q2_explain_why', notesPage: 6, eqIdx: 2 },
+  lesson_4_2: { template: 'q2_explain_why', notesPage: 6, eqIdx: 2 },
+
+  // --- Q3(a) SINGLE-SOURCE UTILITY LABS (PAGE 9, 0% OVERLAP WITH ASSESSMENT PACK) ---
+  lesson_1_3: {
+    template: 'q3a_utility_lab',
+    badgeRight: 'Dual Control, Feb&ndash;Oct 1917',
+    scopeCue: 'Audio Tour under Source B covers this photo only',
+    imgRel: '/images/russia_soviet_union/l03_src_b_jun_demonstration.jpg',
+    imgAlt: 'Bolshevik demonstration in Petrograd carrying banners against capitalist ministers on 18 June 1917',
+    imgCaption: 'Source B: Petrograd Demonstration (18 June 1917)',
+    imgMaxH: '47mm',
+    colW: '68mm',
+    tourId: 'rsu_l03_src_d',
+    srcBNotes: [
+      ['1', 'Content &bull; What It Shows', 'What slogans demand &lsquo;All power&rsquo; &amp; oppose &lsquo;capitalist ministers&rsquo;?'],
+      ['2', 'Provenance &bull; Nature &amp; Date', 'Why does taking this photo on 18 June 1917 matter?'],
+      ['3', 'Context &bull; Check p. 8 Notes', 'Link to June Offensive, land delays &amp; growing Soviet anger.'],
+      ['4', 'Limits &bull; What It Hides', 'What cannot one Petrograd avenue prove about all Russia?'],
+    ],
+    srcCId: 'russia_lesson_1_3_source_b',
+    srcCTitle: 'Step 2 &bull; Source C: Soviet Order Number 1 (1 March 1917)',
+    srcCMaxChars: 440,
+    srcCTableHeaders: ['Content &bull; Key Clause', 'Provenance &bull; Soviet Decree (NOP)', 'Context &bull; Dual Control'],
+    step3Topic: 'the weaknesses of the Provisional Government (Feb&ndash;Oct 1917)',
+  },
+  lesson_2_3: {
+    template: 'q3a_utility_lab',
+    badgeRight: 'War Communism &amp; Kronstadt, 1918&ndash;21',
+    scopeCue: 'Audio Tour under Source B covers this photo only',
+    imgRel: '/images/russia_soviet_union/l07_b3_kronstadt_ice_attack.jpg',
+    imgAlt: 'Red Army troops in camouflage crossing the frozen Gulf of Finland to assault Kronstadt, March 1921',
+    imgCaption: 'Source B: Red Army Ice Assault on Kronstadt (Mar 1921)',
+    imgMaxH: '46mm',
+    colW: '68mm',
+    tourId: 'rsu_l07_banner',
+    srcBNotes: [
+      ['1', 'Content &bull; What It Shows', 'What do the white cloaks, flags &amp; advance across ice show?'],
+      ['2', 'Provenance &bull; Nature &amp; Origin', 'Why is a March 1921 archival photo useful on Red force?'],
+      ['3', 'Context &bull; Check p. 8 Notes', 'Link to 50,000 troops, Tambov rising &amp; Tenth Congress.'],
+      ['4', 'Limits &bull; What It Hides', 'What motives &amp; casualties are invisible in a distant shot?'],
+    ],
+    srcCId: 'russia_lesson_2_3_source_d',
+    srcCTitle: 'Step 2 &bull; Source C: Demands of the Kronstadt Sailors&rsquo; Committee (1 March 1921)',
+    srcCMaxChars: 380,
+    srcCTableHeaders: ['Content &bull; Key Demand', 'Provenance &bull; Anchor Sq. (NOP)', 'Context &bull; War Communism'],
+    step3Topic: 'opposition to Bolshevik rule under War Communism (1918&ndash;21)',
+  },
+  lesson_3_3: {
+    template: 'q3a_utility_lab',
+    badgeRight: 'Propaganda &amp; Constitution, 1928&ndash;41',
+    scopeCue: 'Audio Tour under Source B covers this poster only',
+    imgRel: '/images/russia_soviet_union/l11_src_a_bezbozhnik_poster.jpg',
+    imgAlt: 'Dmitry Moor anti-religious poster The Triumph of Christianity showing a capitalist pulling puppet strings on a giant cross',
+    imgCaption: 'Source B: Dmitry Moor, &lsquo;Triumph of Christianity&rsquo; Poster',
+    imgMaxH: '46mm',
+    colW: '68mm',
+    tourId: 'rsu_l11_src_a',
+    srcBNotes: [
+      ['1', 'Content &bull; What It Shows', 'Why is the cross attached by strings to a rich capitalist?'],
+      ['2', 'Provenance &bull; Nature &amp; Purpose', 'Why is a Militant Godless poster useful despite clear bias?'],
+      ['3', 'Context &bull; Check p. 8 Notes', 'Link to church closures &amp; 1931 cathedral demolition.'],
+      ['4', 'Limits &bull; What It Hides', 'What cannot propaganda prove about real rural belief?'],
+    ],
+    srcCId: 'russia_lesson_3_3_source_d',
+    srcCTitle: 'Step 2 &bull; Source C: Articles 125 &amp; 126 of the 1936 Constitution',
+    srcCMaxChars: 380,
+    srcCTableHeaders: ['Content &bull; Key Right', 'Provenance &bull; Official Law (NOP)', 'Context &bull; Dictatorship &amp; Terror'],
+    step3Topic: 'how Stalin used propaganda, religion &amp; the 1936 Constitution',
+  },
+  lesson_4_3: {
+    template: 'q3a_utility_lab',
+    badgeRight: 'Towns &amp; Countryside, 1928&ndash;41',
+    scopeCue: 'Audio Tour under Source B covers this photo only',
+    imgRel: '/images/russia_soviet_union/l14_src_a_stalingrad_tractor_1930.jpg',
+    imgAlt: 'Children and adults in winter coats standing in snow outside a Northern Krai exile Children&rsquo;s Barrack, 1930',
+    imgCaption: 'Source B: Kulak Children, &lsquo;Children&rsquo;s Barrack&rsquo; (1930)',
+    imgMaxH: '48mm',
+    colW: '64mm',
+    tourId: 'rsu_l15_src_c',
+    srcBNotes: [
+      ['1', 'Content &bull; What It Shows', 'What do the log barrack, deep snow &amp; sign reveal about exile?'],
+      ['2', 'Provenance &bull; Nature &amp; Origin', 'Why is a 1930 Northern Krai photo reliable on family exile?'],
+      ['3', 'Context &bull; Check p. 8 Notes', 'Link to dekulakisation &amp; 2m+ deported to remote camps.'],
+      ['4', 'Limits &bull; What It Hides', 'What disease, ration &amp; survival facts are missing here?'],
+    ],
+    srcCId: 'russia_lesson_4_3_source_d',
+    srcCTitle: 'Step 2 &bull; Source C: Moscow Kommunalka Resident Account (Mid-1930s)',
+    srcCMaxChars: 380,
+    srcCTableHeaders: ['Content &bull; Key Detail', 'Provenance &bull; Memory (NOP)', 'Context &bull; Urban Crowding'],
+    step3Topic: 'living &amp; working conditions in Soviet towns &amp; countryside (1930s)',
+  },
+
+  // --- INTERPRETATIONS LABS (PAGE 11 — CLASSROOM eq=7, 0% OVERLAP WITH SECTION B) ---
+  lesson_1_4: {
+    template: 'interp_lab',
+    mode: 'q3b',
+    qIdx: 6,
+    eqIdx: 7,
+    notesPage: 10,
+    enquiryHeading: 'Enquiry Focus: Differing Views on the February Revolution &amp; the Tsar&rsquo;s Abdication (1917)',
+    q3bRow2Prompt: 'Which causes or events back this view &mdash; and what is missed?',
+  },
+  lesson_2_4: {
+    template: 'interp_lab',
+    mode: 'q3c',
+    qIdx: 6,
+    eqIdx: 7,
+    notesPage: 10,
+    enquiryHeading: 'Enquiry Focus: Differing Views on the Impact of the New Economic Policy (1921&ndash;24)',
+    srcBShortLabel: 'Source B &bull; Lenin Speech (15 Mar 1921)',
+    srcBShortText: '&ldquo;Only an agreement with the peasantry can save the socialist revolution in Russia&hellip; We must concede freedom of local trade to the small farmer.&rdquo;',
+    srcCShortLabel: 'Source C &bull; Moscow Worker (1923)',
+    srcCShortText: '&ldquo;While my sister queues for bread, silk-hatted Nepmen dine on pastries in Arbat caf&eacute;s. Did we bleed against Kolchak so new shopkeepers could grow fat?&rdquo;',
+  },
+  lesson_3_4: {
+    template: 'interp_lab',
+    mode: 'q3d_micro',
+    qIdx: 6,
+    eqIdx: 7,
+    notesPage: 10,
+    supportInterpNum: 2,
+    enquiryHeading: 'Enquiry Focus: Differing Views on Control of Soviet Youth, Culture &amp; Memory (1930s)',
+    criteriaHint: 'What kept silence intact when hardship grew (pride vs censorship &amp; fear)?',
+  },
+  lesson_4_4: {
+    template: 'interp_lab',
+    mode: 'q3d_micro',
+    qIdx: 6,
+    eqIdx: 7,
+    notesPage: 10,
+    supportInterpNum: 2,
+    enquiryHeading: 'Enquiry Focus: Differing Views on Stalin&rsquo;s Policies Towards Soviet Women (1928&ndash;41)',
+    criteriaHint: 'Paid workforce numbers (43%) vs 1936 Family Code &amp; double burden.',
+  },
+};
+
 function collectRequiredImages(ktList) {
   const set = new Set();
   for (const ktId of ktList) {
     if (COVER_DETAILS[ktId]) set.add(COVER_DETAILS[ktId].imgRel);
     if (ATLAS_BY_KT[ktId]) set.add(ATLAS_BY_KT[ktId].svgPath);
-    const sb = RUSSIA_SECTION_B[ktId];
-    if (sb && sb.sourceB && sb.sourceB.image) set.add(sb.sourceB.image);
-    if (sb && sb.sourceC && sb.sourceC.image) set.add(sb.sourceC.image);
-    for (const cfg of RUSSIA_ENQUIRY_CONFIGS[ktId] || []) {
-      if (cfg.fourMark && cfg.fourMark.sourceImage) {
-        set.add(cfg.fourMark.sourceImage);
-      }
-    }
+    for (const rel of WORKBOOK_V3_VISUALS[ktId] || []) set.add(rel);
   }
   return Array.from(set);
 }
@@ -416,7 +698,7 @@ function renderRussiaFrontCover(ktId, ktMeta, footerText, imgMap) {
 
       <div style="text-align: center; margin: 0; flex-shrink: 0;">
         <div style="color: #b91c1c; font-family: 'Inter', sans-serif; font-size: 8.1pt; font-weight: 900; text-transform: uppercase; letter-spacing: 1.0px; margin-bottom: 1px;">
-          Key Topic ${ktNum} &bull; ${esc(ktMeta.dateRange)} &bull; 20-Page Pupil Workbook
+          Key Topic ${ktNum} &bull; ${esc(ktMeta.dateRange)} &bull; 12-Page Skills Pupil Workbook
         </div>
         <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: ${titlePt}; line-height: 1.08; color: #0f284e; margin: 0 0 2px 0; font-weight: 900;">
           ${esc(fullTitle)}
@@ -483,10 +765,10 @@ function renderRussiaFrontCover(ktId, ktMeta, footerText, imgMap) {
           <div style="background: #ffffff; border: 1.1px solid #cbd5e1; border-top: 2.6px solid #0f766e; border-radius: 3px; padding: 4px 5.5px;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
               <span style="background: #0f172a; color: #5eead4; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; padding: 0.5px 4px; border-radius: 2px;">Q2 &bull; 12m</span>
-              <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #0f766e;">15m</span>
+              <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #0f766e;">18m</span>
             </div>
             <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.8pt; font-weight: 900; color: #0f284e; margin-bottom: 1.5px;">Explain Why</div>
-            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.18; color: #1e293b;">3 causal PEEL paragraphs + own facts + mini-judgement.</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.18; color: #1e293b;">3 linked causal paragraphs + own knowledge tied to the question.</div>
           </div>
           <div style="background: #ffffff; border: 1.1px solid #cbd5e1; border-top: 2.6px solid #2563eb; border-radius: 3px; padding: 4px 5.5px;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
@@ -499,7 +781,7 @@ function renderRussiaFrontCover(ktId, ktMeta, footerText, imgMap) {
           <div style="background: #ffffff; border: 1.1px solid #cbd5e1; border-top: 2.6px solid #b91c1c; border-radius: 3px; padding: 4px 5.5px;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
               <span style="background: #0f172a; color: #fca5a5; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; padding: 0.5px 4px; border-radius: 2px;">3(b–d) &bull; 28m</span>
-              <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #b91c1c;">55m</span>
+              <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #b91c1c;">52m</span>
             </div>
             <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.8pt; font-weight: 900; color: #0f284e; margin-bottom: 1.5px;">Interpretations</div>
             <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.18; color: #1e293b;">Difference (4m), reason why (4m) &amp; verdict essay (16m+4 SPaG).</div>
@@ -524,7 +806,7 @@ function renderRussiaFrontCover(ktId, ktMeta, footerText, imgMap) {
         </table>
       </div>
 
-      ${renderClassicFooter(1, footerText, 20)}
+      ${renderClassicFooter(1, footerText, 12)}
     </div>
   </div>`;
 }
@@ -696,7 +978,7 @@ function renderTimelineSpread(ktId, ktNum, footers, imgMap) {
         <span>${isFirst ? spineCfg.part1Continue : `Key Topic ${ktNum} Specification Spine Complete &rarr;`}</span>
       </div>
 
-      ${renderClassicFooter(pageNum, footers[pageNum - 1], 20)}
+      ${renderClassicFooter(pageNum, footers[pageNum - 1], 12)}
     </div>
   </div>`;
   };
@@ -714,37 +996,39 @@ function renderEnquirySpinePage(cfg, lessonData, ktNum, pageNum, footerText) {
   const isWorkedPage4 = ktNum === 1 && pageNum === 4;
   const rawStages = lessonData.workbook_stages || cfg.stages || [];
   const startPage = pageNum;
-  const endPage = pageNum + 2;
+  const endPage = pageNum + 1;
+  const totalPages = 12;
   const globalSpread = Math.min(12, Math.max(1, Math.ceil((cfg.globalNum || 1) * 0.75)));
   const textbookPages = `pp. ${4 + (globalSpread - 1) * 2}–${5 + (globalSpread - 1) * 2}`;
   const subTitle = (lessonData.title || cfg.title || '')
     .replace(/^(?:KT|Key Topic)\s*\d+(?:\.\d+)?\s*:?\s*/i, '')
     .trim();
 
+  const marginMm = 26;
   const roadmapRowsHtml = rawStages
     .map((st, sIdx) => {
       const stepNum = st.step || sIdx + 1;
       const stageDate = st.date || st.dates || '';
       const qText = (st.questionHeading || st.question || st.heading || '').replace(/^\[[\d\.]+\]\s*/, '').trim();
       return `
-            <div style="display: flex; align-items: baseline; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.8pt; line-height: 1.24; border-bottom: ${sIdx < rawStages.length - 1 ? '0.65px dotted #71717a' : 'none'}; padding-bottom: ${sIdx < rawStages.length - 1 ? '1.8px' : '0'};">
-              <span style="font-weight: 900; font-size: 7.4pt; min-width: 18px; color: #000000;">Q${stepNum}.</span>
-              <span style="font-weight: 800; font-size: 7.1pt; min-width: 72px; color: #000000; white-space: nowrap;">${esc(stageDate)}</span>
+            <div style="display: flex; align-items: baseline; gap: 7px; font-family: 'Inter', sans-serif; font-size: 9.0pt; line-height: 1.26; border-bottom: ${sIdx < rawStages.length - 1 ? '0.65px dotted #71717a' : 'none'}; padding-bottom: ${sIdx < rawStages.length - 1 ? '2.5px' : '0'};">
+              <span style="font-weight: 900; font-size: 8.7pt; min-width: 22px; color: #000000;">Q${stepNum}.</span>
+              <span style="font-weight: 800; font-size: 8.2pt; min-width: 82px; color: #000000; white-space: nowrap;">${esc(stageDate)}</span>
               <span style="font-weight: 700; color: #000000; flex: 1;">${esc(qText)}</span>
             </div>`;
     })
     .join('\n');
 
   const workedAttr = isWorkedPage4
-    ? `data-worked-cue="Q1 &bull; 1914–16" data-worked-note="[MODELLED Q1 NOTE] Outdated railways + 5m+ casualties &amp; rifle shortages ruined army morale by 1916"`
+    ? `data-worked-cue="Q1 &bull; 1914–16" data-worked-margin="${marginMm}" data-worked-note="[MODELLED Q1 NOTE] Outdated railways + 5m+ casualties &amp; rifle shortages ruined army morale by 1916"`
     : '';
 
   const vocabTerms = getShuffledVocab10(cfg);
   const vocabItemsHtml = vocabTerms
     .map(
       (term) => `
-        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
-          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+        <div style="display: flex; align-items: center; gap: 5px; font-family: 'Inter', sans-serif; font-size: 8.6pt; font-weight: 700; color: #000000; line-height: 1.24;">
+          <span style="display: inline-block; width: 11px; height: 11px; border: 1.25px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
           <span>${esc(term)}</span>
         </div>`,
     )
@@ -753,20 +1037,20 @@ function renderEnquirySpinePage(cfg, lessonData, ktNum, pageNum, footerText) {
   return `
   <div class="page page-container ${parity} interior-monochrome" id="page-${pageNum}">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0;">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 4px; flex-shrink: 0;">
         <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.45px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
+          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2.5px; flex-wrap: wrap;">
+            <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; letter-spacing: 0.45px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 6.5px; border-radius: 2px;">
               KT ${ktNum}.${cfg.lessonNum} &bull; Start Here
             </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-              For Edexcel GCSE (1HI0/30) &bull; Paper 3 &bull; pp. ${startPage}&ndash;${endPage} &bull; Textbook ${textbookPages}
+            <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">
+              Edexcel GCSE (1HI0/30) &bull; Paper 3 &bull; pp. ${startPage}&ndash;${endPage} &bull; Textbook ${textbookPages}
             </span>
           </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 12.2pt; color: #000000; margin: 0 0 2px 0; font-weight: 900; line-height: 1.16;">
+          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 13.2pt; color: #000000; margin: 0 0 2.5px 0; font-weight: 900; line-height: 1.15;">
             ${esc(lessonData.enquiry || lessonData.enquiry_question || cfg.enquiryQuestion)}
           </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 600; color: #000000; line-height: 1.16;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 8.6pt; font-weight: 600; color: #000000; line-height: 1.18;">
             ${esc(subTitle)}
           </div>
         </div>
@@ -776,37 +1060,37 @@ function renderEnquirySpinePage(cfg, lessonData, ktNum, pageNum, footerText) {
             lessonId,
             hubUrl: lessonUrl,
             label: 'Audio &bull; Quiz',
-            sizeMm: 13.0,
+            sizeMm: 14.0,
           })}
         </div>
       </div>
 
-      <div style="border: 1.4px solid #000000; border-radius: 3px; margin-bottom: 3.5px; background: #ffffff; overflow: hidden; flex-shrink: 0;">
-        <div style="background: #000000; color: #ffffff; padding: 2.5px 7px; display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px;">
+      <div style="border: 1.4px solid #000000; border-radius: 3px; margin-bottom: 4px; background: #ffffff; overflow: hidden; flex-shrink: 0;">
+        <div style="background: #000000; color: #ffffff; padding: 3px 8px; display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px;">
           <span>Narrative Questions 1&ndash;5</span>
           <span style="color: #ffffff;">Jot Q1&ndash;Q5 &amp; Dates in Margin &bull; Write Notes Below</span>
         </div>
-        <div style="padding: 3.5px 7px; display: flex; flex-direction: column; gap: 2px;">
+        <div style="padding: 4.5px 8px; display: flex; flex-direction: column; gap: 2.5px;">
           ${roadmapRowsHtml}
         </div>
       </div>
 
       <div style="flex: 1; min-height: 0; background: #ffffff; display: flex; flex-direction: column; overflow: hidden; margin-bottom: 4px; position: relative;">
-        <div style="position: absolute; top: 0; bottom: 0; left: 16mm; width: 1.2px; background: #000000; pointer-events: none; z-index: 2;"></div>
+        <div style="position: absolute; top: 0; bottom: 0; left: ${marginMm}mm; width: 1.25px; background: #000000; pointer-events: none; z-index: 2;"></div>
         <div data-auto-lines data-line-height="8.5" ${workedAttr} style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
       </div>
 
       <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
+        <div style="background: #000000; color: #ffffff; padding: 2.5px 8px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
           <span>Key Specification Terms &bull; Tick Each Term Used in Your Notes</span>
           <span>${vocabTerms.length} Core Terms</span>
         </div>
-        <div style="padding: 4px 7px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px 8px;">
+        <div style="padding: 5px 8px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px 10px;">
           ${vocabItemsHtml}
         </div>
       </div>
 
-      ${renderClassicFooter(pageNum, footerText, 20)}
+      ${renderClassicFooter(pageNum, footerText, totalPages)}
     </div>
   </div>`;
 }
@@ -1192,12 +1476,12 @@ function renderRussiaBackCover(ktId, ktMeta, cfgs, footerText) {
       ...cfg,
       code: `KT${ktNum}.${cfg.lessonNum}`,
       enquiryQuestion: (LESSON_MAP[cfg.id] && LESSON_MAP[cfg.id].enquiry) || cfg.enquiryQuestion || '',
-      startPage: 4 + idx * 3,
-      endPage: 6 + idx * 3,
+      startPage: 4 + idx * 2,
+      endPage: 5 + idx * 2,
     })),
     anchorDates: (c && c.anchorDates) || [],
-    totalPages: 20,
-    footerHtml: renderClassicFooter(20, footerText, 20),
+    totalPages: 12,
+    footerHtml: renderClassicFooter(12, footerText, 12),
   });
 }
 
@@ -1205,7 +1489,8 @@ function buildRussiaKeyTopicWorkbook(ktId, imgMap = {}) {
   const ktMeta = RUSSIA_KEY_TOPICS_METADATA[ktId];
   if (!ktMeta) throw new Error(`Unknown Key Topic ID: ${ktId}`);
 
-  const footers = RUSSIA_FOOTERS[ktId];
+  const totalPages = 12;
+  const footers = RUSSIA_V3_FOOTERS[ktId];
   const ktNum = ktMeta.keyTopicNum;
   const enquiryConfigs = RUSSIA_ENQUIRY_CONFIGS[ktId] || [];
 
@@ -1213,7 +1498,7 @@ function buildRussiaKeyTopicWorkbook(ktId, imgMap = {}) {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Key Topic ${ktNum}: ${esc(ktMeta.title)} — Pupil Workbook (1HI0/30)</title>
+  <title>Key Topic ${ktNum}: ${esc(ktMeta.title)} — Pupil Workbook (12-Page Skills Edition, 1HI0/30)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&display=swap" rel="stylesheet">
@@ -1227,50 +1512,32 @@ function buildRussiaKeyTopicWorkbook(ktId, imgMap = {}) {
   html += renderTimelineSpread(ktId, ktNum, footers, imgMap);
 
   enquiryConfigs.forEach((cfg, idx) => {
-    const spinePageNum = 4 + idx * 3;
-    const qPart1PageNum = spinePageNum + 1;
-    const qPart2PageNum = spinePageNum + 2;
+    const spinePageNum = 4 + idx * 2;
+    const labPageNum = spinePageNum + 1;
     const lessonData = LESSON_MAP[cfg.id];
     if (!lessonData) throw new Error(`Missing lesson data for ${cfg.id}`);
 
     html += renderEnquirySpinePage(cfg, lessonData, ktNum, spinePageNum, footers[spinePageNum - 1]);
-    html += renderModulePage2(cfg, ktNum, idx, spinePageNum, qPart1PageNum, footers[qPart1PageNum - 1]);
-    html += renderModulePage3(cfg, ktNum, qPart2PageNum, footers[qPart2PageNum - 1], imgMap);
+    html += renderPaper3V3SkillLabRecto({
+      unitId: 'russia_soviet_union',
+      hubBase: HUB_BASE,
+      cfg,
+      lessonData,
+      ktNum,
+      pageNum: labPageNum,
+      footerText: footers[labPageNum - 1],
+      imgMap,
+      lab: RUSSIA_V3_LAB_CONFIGS[cfg.id],
+      totalPages,
+      renderFooter: renderClassicFooter,
+    });
   });
 
-  html += renderSectionBPages(ktId, footers, imgMap);
-  html += renderRussiaBackCover(ktId, ktMeta, enquiryConfigs, footers[19]);
+  html += renderRussiaBackCover(ktId, ktMeta, enquiryConfigs, footers[totalPages - 1]);
 
   html += `
   <script>
-    function autoFillWritingLines() {
-      document.querySelectorAll('[data-auto-lines]').forEach(function (el) {
-        el.innerHTML = '';
-        var availablePx = el.clientHeight;
-        var lineHMm = parseFloat(el.dataset.lineHeight || '8.5');
-        var lineHPx = lineHMm * (96 / 25.4);
-        var count = Math.max(1, Math.floor(availablePx / lineHPx));
-        var workedCue = el.dataset.workedCue || '';
-        var workedNote = el.dataset.workedNote || '';
-        var rows = [];
-        for (var i = 0; i < count; i++) {
-          if (i === 0 && workedNote) {
-            rows.push(
-              '<div class="task-line wb-ruled-line" style="height: ' + lineHMm + 'mm; flex: none; display: flex; align-items: flex-end; padding-bottom: 2px; font-family: Inter, sans-serif; font-style: italic; color: #334155;">' +
-                '<span style="width: 16mm; flex-shrink: 0; padding: 0 2.5px 0 0; font-size: 5.9pt; font-weight: 800; color: #000000; white-space: nowrap; overflow: hidden;">' +
-                workedCue +
-                '</span>' +
-                '<span style="flex: 1; padding: 0 6px; font-size: 6.75pt; font-weight: 600; white-space: nowrap; overflow: hidden;">' +
-                workedNote +
-                '</span></div>'
-            );
-          } else {
-            rows.push('<div class="task-line wb-ruled-line" style="height: ' + lineHMm + 'mm; flex: none;"></div>');
-          }
-        }
-        el.innerHTML = rows.join('');
-      });
-    }
+    ${getAutoFillWritingLinesScript()}
     ${getCoverAutoFitScript()}
     ${getGcseBackCoverCustomizerScript()}
     function runWorkbookLayoutPass() {
@@ -1354,14 +1621,14 @@ async function compileAll() {
       fs.copyFileSync(pdfPath, unitPdfMirror);
 
       const parsed = await pdfParse(fs.readFileSync(pdfPath));
-      if (parsed.numpages !== 20) {
-        throw new Error(`Skia page count mismatch for ${kt}: expected 20, got ${parsed.numpages}`);
+      if (parsed.numpages !== 12) {
+        throw new Error(`Skia page count mismatch for ${kt}: expected 12, got ${parsed.numpages}`);
       }
       const mb = fs.statSync(pdfPath).size / (1024 * 1024);
       if (mb >= 24) {
         throw new Error(`${kt} PDF exceeded 24 MiB threshold (${mb.toFixed(2)} MiB)`);
       }
-      console.log(`✅ Compiled ${kt}: exact ${parsed.numpages}/20 pages (${mb.toFixed(2)} MiB)`);
+      console.log(`✅ Compiled ${kt}: exact ${parsed.numpages}/12 pages (${mb.toFixed(2)} MiB)`);
       compiledPdfs.push(pdfPath);
     }
 
@@ -1370,7 +1637,7 @@ async function compileAll() {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Russia and the Soviet Union, 1917–41 — Complete 80-Page Pupil Workbook (1HI0/30)</title>
+  <title>Russia and the Soviet Union, 1917–41 — Complete 48-Page Pupil Workbook (KT1–KT4 • 1HI0/30)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&display=swap" rel="stylesheet">
@@ -1380,34 +1647,7 @@ async function compileAll() {
 <body>
 ${combinedBodyChunks.join('\n')}
   <script>
-    function autoFillWritingLines() {
-      document.querySelectorAll('[data-auto-lines]').forEach(function (el) {
-        el.innerHTML = '';
-        var availablePx = el.clientHeight;
-        var lineHMm = parseFloat(el.dataset.lineHeight || '8.5');
-        var lineHPx = lineHMm * (96 / 25.4);
-        var count = Math.max(1, Math.floor(availablePx / lineHPx));
-        var workedCue = el.dataset.workedCue || '';
-        var workedNote = el.dataset.workedNote || '';
-        var rows = [];
-        for (var i = 0; i < count; i++) {
-          if (i === 0 && workedNote) {
-            rows.push(
-              '<div class="task-line wb-ruled-line" style="height: ' + lineHMm + 'mm; flex: none; display: flex; align-items: flex-end; padding-bottom: 2px; font-family: Inter, sans-serif; font-style: italic; color: #334155;">' +
-                '<span style="width: 16mm; flex-shrink: 0; padding: 0 2.5px 0 0; font-size: 5.9pt; font-weight: 800; color: #000000; white-space: nowrap; overflow: hidden;">' +
-                workedCue +
-                '</span>' +
-                '<span style="flex: 1; padding: 0 6px; font-size: 6.75pt; font-weight: 600; white-space: nowrap; overflow: hidden;">' +
-                workedNote +
-                '</span></div>'
-            );
-          } else {
-            rows.push('<div class="task-line wb-ruled-line" style="height: ' + lineHMm + 'mm; flex: none;"></div>');
-          }
-        }
-        el.innerHTML = rows.join('');
-      });
-    }
+    ${getAutoFillWritingLinesScript()}
     ${getCoverAutoFitScript()}
     ${getGcseBackCoverCustomizerScript()}
     function runWorkbookLayoutPass() {
@@ -1434,22 +1674,24 @@ ${combinedBodyChunks.join('\n')}
       }
       const masterPdfBytes = await mergedDoc.save({ useObjectStreams: true });
       const masterPdfPath = path.join(ROOT, 'public', 'pdfs', 'russia_soviet_union_pupil_workbook_MASTER.pdf');
-      const tmpMaster = masterPdfPath + '.tmp';
-      fs.writeFileSync(tmpMaster, masterPdfBytes);
-      try { fs.unlinkSync(masterPdfPath); } catch {}
-      fs.renameSync(tmpMaster, masterPdfPath);
+      const masterLowerPath = path.join(ROOT, 'public', 'pdfs', 'russia_soviet_union_pupil_workbook_master.pdf');
       const canonicalPdf = path.join(ROOT, 'public', 'pdfs', 'russia_soviet_union_pupil_workbook.pdf');
-      const tmpCanon = canonicalPdf + '.tmp';
-      fs.copyFileSync(masterPdfPath, tmpCanon);
-      try { fs.unlinkSync(canonicalPdf); } catch {}
-      fs.renameSync(tmpCanon, canonicalPdf);
+      for (const dest of [masterPdfPath, masterLowerPath, canonicalPdf]) {
+        const tmp = dest + '.tmp';
+        fs.writeFileSync(tmp, masterPdfBytes);
+        try { fs.unlinkSync(dest); } catch {}
+        fs.renameSync(tmp, dest);
+      }
 
       const masterParsed = await pdfParse(fs.readFileSync(masterPdfPath));
-      if (masterParsed.numpages !== 80) {
-        throw new Error(`MASTER PDF page count mismatch: expected 80, got ${masterParsed.numpages}`);
+      if (masterParsed.numpages !== 48) {
+        throw new Error(`MASTER PDF page count mismatch: expected 48, got ${masterParsed.numpages}`);
       }
       const masterMb = fs.statSync(masterPdfPath).size / (1024 * 1024);
-      console.log(`✅ Compiled MASTER Workbook: ${masterParsed.numpages}/80 pages (${masterMb.toFixed(2)} MiB)`);
+      if (masterMb >= 18) {
+        throw new Error(`MASTER PDF exceeded 18 MiB threshold (${masterMb.toFixed(2)} MiB)`);
+      }
+      console.log(`✅ Compiled MASTER Workbook: ${masterParsed.numpages}/48 pages (${masterMb.toFixed(2)} MiB)`);
     }
   } finally {
     await browser.close();

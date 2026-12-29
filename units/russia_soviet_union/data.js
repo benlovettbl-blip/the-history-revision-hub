@@ -1342,6 +1342,50 @@ window.unitData = {
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
+            "source_letter": "A",
+            "source_image": "/images/russia_soviet_union/l01_src_b_rasputin_cartoon.jpg",
+            "source_title": "Source A: “The Russian Ruling House” — Satirical Caricature of Rasputin, Nicholas II & Alexandra (1916)",
+            "question": "Give two things you can infer from Source A about attitudes towards Tsar Nicholas II and his royal court in 1916. [4 marks]",
+            "model": "<p>First, I can infer that critics believed Rasputin held sinister power over Russia’s rulers, shown by him towering darkly behind the royal couple while holding them in his huge hands.</p><p>Second, I can infer that Tsar Nicholas II was mocked as weak and blind to crisis, shown by his tiny figure seated like a doll with tightly shut eyes while Alexandra looks up at Rasputin.</p>",
+            "scaffolding": {
+              "acronym": "Source Inference: Two Supported Deductions (5 mins)",
+              "button_label": "Sentence Starters",
+              "sentence_starters": [
+                "One thing I can infer from Source A is that…",
+                "Details in Source A that show this are…",
+                "A second thing I can infer from Source A is…"
+              ]
+            },
+            "spag_marks": 0,
+            "examiner_tip": "Paper 3 Q1 (4m): Make two valid inferences directly supported by exact visual details from Source A (1m + 1m each). Zero own knowledge.",
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom (Unsupported Inference)",
+                "text": "<p>Source A shows a huge bearded Rasputin standing behind small versions of Tsar Nicholas II and Tsarina Alexandra with a Russian title beside his head.</p>"
+              },
+              "tier_2m": {
+                "title": "2/4 Single Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (One Supported Inference)",
+                "text": "<p>I can infer that Rasputin was seen as controlling the royal family, shown by his giant figure holding tiny versions of the Tsar and Tsarina. Also, Nicholas II has his eyes closed inside Rasputin’s grip.</p>"
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, I can infer that critics believed Rasputin held sinister power over Russia’s rulers, shown by him towering darkly behind the royal couple while holding them in his huge hands.</p><p>Second, I can infer that Tsar Nicholas II was mocked as weak and blind to crisis, shown by his tiny figure seated like a doll with tightly shut eyes while Alexandra looks up at Rasputin.</p>"
+              }
+            },
+            "inWorkbook": true,
+            "workbook_source": "v3_classroom_lab"
+          },
+          {
+            "tariff": "4 marks",
+            "type": "4-mark",
+            "marks": 4,
             "source_letter": "E",
             "question": "Give two things you can infer from Source E (the soldier’s letter of January 1917) about the impact of the First World War on Russia. [4 marks]",
             "model": "<p>First, I can infer that Russian front-line morale and equipment had collapsed into despair, shown by the soldier’s bitter complaint of “two rifles for every five men” and his question “who are we dying for now?”.</p><p>Second, I can infer that the war had broken rural farming and trade at home, supported by his wife having “no horse left to plough” while “grain sits unbought because money buys nothing.”</p>",
@@ -4304,6 +4348,70 @@ window.unitData = {
               }
             },
             "inWorkbook": true
+          },
+          {
+            "tariff": "8 marks",
+            "marks": 8,
+            "qCode": "3(a)",
+            "type": "utility_8m",
+            "inWorkbook": true,
+            "workbook_source": "v3_classroom_lab",
+            "workbook_badge": "Classroom Utility Lab (p. 9)",
+            "question": "Study Sources B and C. How useful are Sources B and C for an enquiry into the weaknesses of the Provisional Government between February and October 1917? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "sources": [
+              {
+                "id": "russia_lesson_1_3_source_d",
+                "letter": "B",
+                "type": "photograph",
+                "image": "/images/russia_soviet_union/l03_src_b_jun_demonstration.jpg",
+                "title": "Bolshevik Demonstration in Petrograd (18 June 1917)",
+                "citation": "Contemporary Russian press photograph, Petrograd, 18 June 1917.",
+                "content": "Marchers along a Petrograd avenue carry banners reading “Peace to the whole world — All power to the people — All land to the people” and “Down with the capitalist ministers” on the day Kerensky’s summer offensive opened.",
+                "provenance": "Contemporary Russian press photograph taken in Petrograd on 18 June 1917."
+              },
+              {
+                "id": "russia_lesson_1_3_source_b",
+                "letter": "C",
+                "type": "primary_text",
+                "title": "Soviet Order Number 1 (1 March 1917)",
+                "citation": "Petrograd Soviet of Workers’ and Soldiers’ Deputies, 1 March 1917.",
+                "content": "“3. In all political actions, each military unit is subordinate to the Soviet of Workers’ and Soldiers’ Deputies and its committees. 4. Orders of the Military Commission of the State Duma shall be carried out only in such cases as do not conflict with orders and decrees of the Soviet. 5. All arms—rifles, machine guns, armoured cars—must remain under the control of company and battalion committees.”",
+                "provenance": "Decree drafted and published by the Petrograd Soviet of Workers’ and Soldiers’ Deputies, 1 March 1917."
+              }
+            ],
+            "provenance_clue": "Contrast the public purpose of a 18 June 1917 street photograph (showing urban opposition slogans on the day the June Offensive launched) against the official legal authority of Soviet Order Number 1 (stripping cabinet control over guns and garrisons from day one).",
+            "model": "<p>Source B is very useful for showing open urban anger against the Provisional Government by summer 1917. Its banners directly demand “All power to the people”, “All land to the people”, and “Down with the capitalist ministers”, capturing how war weariness and delayed land reform eroded street support among Petrograd workers. As a contemporary press photograph from 18 June 1917, its origin records authentic Bolshevik slogans on the very day Kerensky’s offensive began, though one city avenue cannot prove national attitudes outside the capital or measure silent moderate backing. Contextual knowledge confirms that the failed June Offensive soon triggered heavy desertions, the July Days unrest, and growing Bolshevik majorities inside key Soviets.</p><p>Source C is equally valuable because it exposes the structural flaw crippling the Provisional Government from its first week. Clauses 3 to 5 declare that military units obey the Soviet first and keep all “rifles, machine guns, armoured cars” under elected soldier committees. Because its nature is an official decree issued by the Petrograd Soviet on 1 March 1917, it is reliable legal proof of Dual Control rules—not merely hostile opinion—even though it cannot reveal how later crises like the Kornilov Revolt accelerated ministerial collapse. From my own knowledge, Order Number 1 left Kerensky unable to enforce unpopular war decisions reliably, ensuring the cabinet lacked loyal garrison troops when Red Guards moved in October 1917.</p>",
+            "scaffolding": {
+              "acronym": "Evaluate Content + 1 NOP Point + Context (Separate Paragraphs)",
+              "button_label": "Sentence Starters",
+              "sentence_starters": [
+                "Source B is useful for studying the weaknesses of the Provisional Government between February and October 1917 because it shows…",
+                "Given its origin and purpose as…, Source B is reliable/limited because…",
+                "Source C is useful because it reveals… From my own knowledge…"
+              ]
+            },
+            "examiner_tip": "Paper 3 Q3(a) (8m): Evaluate Source B and Source C separately: Content + 1 specific Provenance point (Nature, Origin, or Purpose) + Contextual Knowledge. Never compare sources or add a conclusion.",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Surface Content Description)",
+                "text": "<p>Source B is useful because people marched with angry banners in Petrograd saying down with capitalist ministers and demanding peace and land. It shows workers were unhappy with the government in 1917. Source C is useful because it is Order Number 1 which says soldiers must obey Soviet committees instead of the Duma government.</p>"
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Analysis",
+                "score": "5 / 8 Marks",
+                "level": "Level 2 (Developed Content & Context Analysis)",
+                "text": "<p>Source B is useful because it shows marchers holding banners demanding peace, land, and “Down with the capitalist ministers” in Petrograd on 18 June 1917. From my own knowledge, Kerensky lost popularity by continuing the First World War and delaying land redistribution, although a single street photograph only captures one crowd inside the capital rather than Russia as a whole.</p><p>Source C is also useful because Order Number 1 gave the Petrograd Soviet direct control over soldiers and weapons, stating government orders counted only if they did not conflict with the Soviet. As an official decree published on 1 March 1917, it reliably proves why the Provisional Government struggled to command the Petrograd garrison throughout Dual Control before the October Revolution.</p>"
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Source B is very useful for showing open urban anger against the Provisional Government by summer 1917. Its banners directly demand “All power to the people”, “All land to the people”, and “Down with the capitalist ministers”, capturing how war weariness and delayed land reform eroded street support among Petrograd workers. As a contemporary press photograph from 18 June 1917, its origin records authentic Bolshevik slogans on the very day Kerensky’s offensive began, though one city avenue cannot prove national attitudes outside the capital or measure silent moderate backing. Contextual knowledge confirms that the failed June Offensive soon triggered heavy desertions, the July Days unrest, and growing Bolshevik majorities inside key Soviets.</p><p>Source C is equally valuable because it exposes the structural flaw crippling the Provisional Government from its first week. Clauses 3 to 5 declare that military units obey the Soviet first and keep all “rifles, machine guns, armoured cars” under elected soldier committees. Because its nature is an official decree issued by the Petrograd Soviet on 1 March 1917, it is reliable legal proof of Dual Control rules—not merely hostile opinion—even though it cannot reveal how later crises like the Kornilov Revolt accelerated ministerial collapse. From my own knowledge, Order Number 1 left Kerensky unable to enforce unpopular war decisions reliably, ensuring the cabinet lacked loyal garrison troops when Red Guards moved in October 1917.</p>"
+              }
+            }
           }
         ],
         "section_b_link": {
@@ -6129,6 +6237,62 @@ window.unitData = {
               }
             },
             "examiner_tip": "Paper 3 Q3(d) (16 + 4 SPaG): Weigh both Interpretation 1 and Interpretation 2 on the reasons for the success of the Bolshevik seizure of power in October 19… using detailed own knowledge, comment on how each historian conveys their view, and finish with a sustained verdict."
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "3(b)",
+            "type": "interp_diff_4m",
+            "inWorkbook": true,
+            "workbook_source": "v3_classroom_lab",
+            "workbook_badge": "Classroom Interpretations Lab (p. 11)",
+            "question": "Study Interpretations 1 and 2. They give different views about the reasons for the February Revolution and the Tsar’s abdication in 1917. What is the main difference between these views? [4 marks]",
+            "interpretations": [
+              {
+                "interpNum": "1",
+                "title": "Interpretation 1: From a modern history of Russia’s First World War crisis.",
+                "author": "From a modern history of Russia’s First World War crisis.",
+                "content": "“Tsarism collapsed in February 1917 because the First World War broke the empire’s economy and army long before street marches began. Taking personal command at Mogilev tied Nicholas II directly to defeats, while inflation, rail jams, and Rasputin scandals stripped away middle-class and elite loyalty across Russia.”"
+              },
+              {
+                "interpNum": "2",
+                "title": "Interpretation 2: From a modern social study of Petrograd in February 1917.",
+                "author": "From a modern social study of Petrograd in February 1917.",
+                "content": "“The end of the Romanov dynasty was decided suddenly on Petrograd’s freezing streets, not on the distant front. When International Women’s Day bread protests joined Putilov factory strikes, the crisis only became a revolution once the Petrograd garrison mutinied and refused to fire on ordinary crowds.”"
+              }
+            ],
+            "model": "<p>The main difference is over whether Tsarism fell because of long-term First World War breakdown or sudden street revolt in Petrograd. Interpretation 1 argues the war destroyed loyalty early, noting “inflation, rail jams, and Rasputin scandals” alongside Nicholas II taking command at Mogilev. By contrast, Interpretation 2 claims the outcome was decided “suddenly on Petrograd’s freezing streets” when bread marches, Putilov strikes, and the mutiny of the Petrograd garrison forced abdication.</p>",
+            "scaffolding": {
+              "acronym": "Main Difference + Quote Interp 1 + Quote Interp 2 (5 mins)",
+              "button_label": "Sentence Starters",
+              "sentence_starters": [
+                "The main difference between the two interpretations is that…",
+                "Interpretation 1 argues… when it states “…”",
+                "By contrast, Interpretation 2 contends… describing “…”"
+              ]
+            },
+            "examiner_tip": "Paper 3 Q3(b) (4m): Name ONE main difference in overall argument and back both interpretations with brief exact quotes. Zero provenance or own knowledge.",
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Surface Detail",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom",
+                "text": "<p>Interpretation 1 talks about the First World War and Rasputin while Interpretation 2 talks about Women’s Day marches in Petrograd.</p>"
+              },
+              "tier_2m": {
+                "title": "2/4 Basic Contrast",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top",
+                "text": "<p>Interpretation 1 says the First World War weakened the Tsar through defeats, inflation, and Rasputin before 1917. Interpretation 2 says street protests and the Petrograd garrison mutiny caused the February Revolution suddenly in the capital.</p>"
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>The main difference is over whether Tsarism fell because of long-term First World War breakdown or sudden street revolt in Petrograd. Interpretation 1 argues the war destroyed loyalty early, noting “inflation, rail jams, and Rasputin scandals” alongside Nicholas II taking command at Mogilev. By contrast, Interpretation 2 claims the outcome was decided “suddenly on Petrograd’s freezing streets” when bread marches, Putilov strikes, and the mutiny of the Petrograd garrison forced abdication.</p>"
+              }
+            }
           }
         ],
         "section_b_link": {
@@ -7508,6 +7672,50 @@ window.unitData = {
         "tariff": "Section A (4 marks & 12 marks) + Section B Interpretations Suite",
         "section_b_key": "KT2",
         "questions": [
+          {
+            "tariff": "4 marks",
+            "type": "4-mark",
+            "marks": 4,
+            "source_letter": "A",
+            "source_image": "/images/russia_soviet_union/l05_src_b_chernov_sr_poster.jpg",
+            "source_title": "Source A: Pro-Constituent Assembly Demonstration in Petrograd (January 1918)",
+            "question": "Give two things you can infer from Source A about support for the Constituent Assembly in January 1918. [4 marks]",
+            "model": "<p>First, I can infer that backing for the Constituent Assembly remained public and organised despite winter cold, shown by a packed crowd lined up across the snowy street behind large banners.</p><p>Second, I can infer that supporters came from mixed sections of Petrograd society rather than one group, shown by uniformed soldiers standing right beside civilians in fur caps and heavy dark coats.</p>",
+            "scaffolding": {
+              "acronym": "Source Inference: Two Supported Deductions (5 mins)",
+              "button_label": "Sentence Starters",
+              "sentence_starters": [
+                "One thing I can infer from Source A is that…",
+                "Details in Source A that show this are…",
+                "A second thing I can infer from Source A is…"
+              ]
+            },
+            "spag_marks": 0,
+            "examiner_tip": "Paper 3 Q1 (4m): Make two valid inferences directly supported by exact visual details from Source A (1m + 1m each). Zero own knowledge.",
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom (Unsupported Inference)",
+                "text": "<p>Source A shows people standing outside a large building on a snowy street in Petrograd holding up three banners.</p>"
+              },
+              "tier_2m": {
+                "title": "2/4 Single Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (One Supported Inference)",
+                "text": "<p>I can infer that many Russians still backed the Constituent Assembly in January 1918, shown by the long row of demonstrators standing under large banners in the snow. Soldiers are also visible in the crowd.</p>"
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, I can infer that backing for the Constituent Assembly remained public and organised despite winter cold, shown by a packed crowd lined up across the snowy street behind large banners.</p><p>Second, I can infer that supporters came from mixed sections of Petrograd society rather than one group, shown by uniformed soldiers standing right beside civilians in fur caps and heavy dark coats.</p>"
+              }
+            },
+            "inWorkbook": true,
+            "workbook_source": "v3_classroom_lab"
+          },
           {
             "tariff": "4 marks",
             "type": "4-mark",
@@ -10596,6 +10804,70 @@ window.unitData = {
               }
             },
             "inWorkbook": true
+          },
+          {
+            "tariff": "8 marks",
+            "marks": 8,
+            "qCode": "3(a)",
+            "type": "utility_8m",
+            "inWorkbook": true,
+            "workbook_source": "v3_classroom_lab",
+            "workbook_badge": "Classroom Utility Lab (p. 9)",
+            "question": "Study Sources B and C. How useful are Sources B and C for an enquiry into opposition to Bolshevik rule under War Communism (1918–21)? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "sources": [
+              {
+                "id": "rsu_l07_kronstadt_ice_attack",
+                "letter": "B",
+                "type": "photograph",
+                "image": "/images/russia_soviet_union/l07_b3_kronstadt_ice_attack.jpg",
+                "title": "Red Army Assault on Kronstadt Across the Frozen Gulf of Finland (March 1921)",
+                "citation": "Contemporary Russian archival photograph, March 1921.",
+                "content": "Red Army soldiers in pale camouflage cloaks advance under red banners across the open ice towards the Kronstadt naval fortress to crush the sailors’ mutiny.",
+                "provenance": "Contemporary Russian archival photograph taken during the suppression of the Kronstadt mutiny, March 1921."
+              },
+              {
+                "id": "russia_lesson_2_3_source_d",
+                "letter": "C",
+                "type": "primary_text",
+                "title": "Demands of the Kronstadt Sailors’ Committee (1 March 1921)",
+                "citation": "Adopted by 16,000 sailors and dockyard workers on Anchor Square, Kronstadt, 1 March 1921.",
+                "content": "“Because the present Soviets do not express the will of the workers and peasants, immediately hold new elections by secret ballot. Grant freedom of speech and press to workers, peasants and Left socialist parties. Give peasants full freedom over their own land.”",
+                "provenance": "Public resolution adopted by 16,000 sailors and workers at Kronstadt naval base, 1 March 1921."
+              }
+            ],
+            "provenance_clue": "Weigh the visual evidence of state military force in the March 1921 ice-assault photograph against the insider socialist grievances of the Kronstadt sailors’ formal Anchor Square resolution.",
+            "model": "<p>Source B is very useful for showing how seriously Lenin viewed internal opposition by early 1921. It depicts Red Army soldiers advancing across open ice under red banners to storm the Kronstadt naval fortress, revealing that Bolshevik leaders responded to former revolutionary allies with full-scale military assault. Its origin as a March 1921 archival photograph reliably confirms the freezing conditions and coordinated regiments sent across the Gulf of Finland, although a distant outdoor shot cannot explain why the sailors rebelled or record the heavy Red casualties. Context confirms Trotsky deployed 50,000 troops, losing roughly 10,000 men to crush the uprising before the ice thawed in mid-March 1921.</p><p>Source C is equally useful because it states the rebels’ exact political and economic grievances: they demanded “new elections by secret ballot”, press freedom for Left socialists, and peasant “freedom over their own land”. Because its purpose was a public resolution passed by 16,000 sailors and dockyard workers on Anchor Square on 1 March 1921, it naturally frames their protest as defending genuine workers’ democracy—omitting Bolshevik fears that White enemies might exploit any mutiny. From my own knowledge, Kronstadt shocked Lenin alongside the Tambov peasant rising, collapsing factory output, and Petrograd bread strikes, directly pushing the Tenth Party Congress to replace War Communism requisitioning with the New Economic Policy.</p>",
+            "scaffolding": {
+              "acronym": "Evaluate Content + 1 NOP Point + Context (Separate Paragraphs)",
+              "button_label": "Sentence Starters",
+              "sentence_starters": [
+                "Source B is useful for studying opposition to Bolshevik rule under War Communism (1918–21) because it shows…",
+                "Given its origin and purpose as…, Source B is reliable/limited because…",
+                "Source C is useful because it reveals… From my own knowledge…"
+              ]
+            },
+            "examiner_tip": "Paper 3 Q3(a) (8m): Evaluate Source B and Source C separately: Content + 1 specific Provenance point (Nature, Origin, or Purpose) + Contextual Knowledge. Never compare sources or add a conclusion.",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Surface Content Description)",
+                "text": "<p>Source B is useful because it shows Red Army soldiers running across the ice towards Kronstadt carrying flags during the attack in March 1921. Source C is useful because the sailors asked for new elections by secret ballot, free speech, and more freedom for peasants to control their own land.</p>"
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Analysis",
+                "score": "5 / 8 Marks",
+                "level": "Level 2 (Developed Content & Context Analysis)",
+                "text": "<p>Source B is useful because it shows Red Army soldiers attacking the Kronstadt naval base across open ice under red flags in March 1921. From my own knowledge, the Bolsheviks relied on heavy military force to crush sailors who had previously supported October 1917, although one distant photograph does not explain the sailors’ grievances or show the cost of the assault.</p><p>Source C is also useful because it explains that the rebels wanted secret-ballot elections, free speech for Left socialists, and freedom for peasants over their own land. Passed by 16,000 sailors on Anchor Square on 1 March 1921, this resolution accurately shows how deeply War Communism grain seizures and one-party rule had angered former Bolshevik allies.</p>"
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Source B is very useful for showing how seriously Lenin viewed internal opposition by early 1921. It depicts Red Army soldiers advancing across open ice under red banners to storm the Kronstadt naval fortress, revealing that Bolshevik leaders responded to former revolutionary allies with full-scale military assault. Its origin as a March 1921 archival photograph reliably confirms the freezing conditions and coordinated regiments sent across the Gulf of Finland, although a distant outdoor shot cannot explain why the sailors rebelled or record the heavy Red casualties. Context confirms Trotsky deployed 50,000 troops, losing roughly 10,000 men to crush the uprising before the ice thawed in mid-March 1921.</p><p>Source C is equally useful because it states the rebels’ exact political and economic grievances: they demanded “new elections by secret ballot”, press freedom for Left socialists, and peasant “freedom over their own land”. Because its purpose was a public resolution passed by 16,000 sailors and dockyard workers on Anchor Square on 1 March 1921, it naturally frames their protest as defending genuine workers’ democracy—omitting Bolshevik fears that White enemies might exploit any mutiny. From my own knowledge, Kronstadt shocked Lenin alongside the Tambov peasant rising, collapsing factory output, and Petrograd bread strikes, directly pushing the Tenth Party Congress to replace War Communism requisitioning with the New Economic Policy.</p>"
+              }
+            }
           }
         ],
         "section_b_link": {
@@ -12489,6 +12761,78 @@ window.unitData = {
               }
             },
             "examiner_tip": "Paper 3 Q3(d) (16 + 4 SPaG): Weigh both Interpretation 1 and Interpretation 2 on the reasons for the Bolshevik victory in the Russian Civil War, 1918–21? Ex… using detailed own knowledge, comment on how each historian conveys their view, and finish with a sustained verdict."
+          },
+          {
+            "tariff": "4 marks",
+            "marks": 4,
+            "qCode": "3(c)",
+            "type": "interp_why_4m",
+            "inWorkbook": true,
+            "workbook_source": "v3_classroom_lab",
+            "workbook_badge": "Classroom Interpretations Lab (p. 11)",
+            "question": "Suggest one reason why Interpretations 1 and 2 give different views about the impact of the New Economic Policy (1921–24). You may use Sources B and C to help explain your answer. [4 marks]",
+            "interpretations": [
+              {
+                "interpNum": "1",
+                "title": "Interpretation 1: From an economic study of Soviet recovery in the 1920s.",
+                "author": "From an economic study of Soviet recovery in the 1920s.",
+                "content": "“The New Economic Policy was a bold and realistic rescue that saved Soviet power from total collapse. Replacing grain requisitioning with a tax in kind persuaded peasants to sow crops again, revived local markets, ended urban famine, and let electricity and small workshops recover quickly by 1924.”"
+              },
+              {
+                "interpNum": "2",
+                "title": "Interpretation 2: From a social history of workers and Party anger under the NEP.",
+                "author": "From a social history of workers and Party anger under the NEP.",
+                "content": "“To many rank-and-file Bolsheviks and urban workers, the NEP felt like a bitter betrayal of October 1917. Private traders known as Nepmen grew rich while factory wages lagged, bread queues lingered, and the Scissors Crisis widened distrust between prosperous peasants and struggling towns.”"
+              }
+            ],
+            "sources": [
+              {
+                "id": "russia_lesson_2_4_source_a",
+                "letter": "B",
+                "type": "primary_text",
+                "title": "Vladimir Lenin Defending the NEP (15 March 1921)",
+                "content": "“Only an agreement with the peasantry can save the socialist revolution in Russia until revolution occurs in other countries. We must concede freedom of local trade to the small farmer; state capitalism under our supervision is not fatal.”",
+                "provenance": "Speech delivered by Vladimir Lenin at the Tenth Party Congress, 15 March 1921."
+              },
+              {
+                "id": "russia_lesson_2_4_source_b",
+                "letter": "C",
+                "type": "primary_text",
+                "title": "Moscow Worker’s Reaction to Nepmen Prosperity (1923)",
+                "content": "“While my comrades lie in graves from the Civil War and my sister queues for bread, silk-hatted Nepmen dine on pastries in Arbat cafés. Did we bleed against Kolchak so new shopkeepers could grow fat?”",
+                "provenance": "Complaint printed in factory wall-newspapers and letters to Rabochaya Gazeta, 1923."
+              }
+            ],
+            "model": "<p>One reason Interpretations 1 and 2 give different views is that the historians weighted contrasting types of evidence. Interpretation 1 reflects high-level economic recovery and survival arguments, matching Lenin’s 1921 speech in Source B claiming “only an agreement with the peasantry can save the socialist revolution” through local trade. Interpretation 2 focuses instead on everyday class anger inside Soviet towns, echoing the 1923 Moscow worker in Source C resenting “silk-hatted Nepmen” eating pastries while his sister queued for bread.</p>",
+            "scaffolding": {
+              "acronym": "Different Weight Given to Sources B & C + Specific Evidence Link • 5m",
+              "button_label": "Sentence Starters",
+              "sentence_starters": [
+                "One reason the interpretations differ is that the historians weighted contrasting primary evidence. Interpretation 1 reflects Lenin’s strategic case for saving the revolution (seen in Source B), whereas Interpretation 2 highlights urban worker resentment against wealthy Nepmen (shown in Source C)."
+              ]
+            },
+            "examiner_tip": "Paper 3 Q3(c) (4m): Link each historian to contrasting evidence (Source B vs Source C) with brief quotes rather than guessing author bias.",
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 General Reason",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom",
+                "text": "<p>They differ because historians have different opinions about whether the NEP helped Russia or upset workers.</p>"
+              },
+              "tier_2m": {
+                "title": "2/4 One Source Linked",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top",
+                "text": "<p>The interpretations differ because they used different sources. Interpretation 1 agrees with Source B, where Lenin said allowing peasant trade would save the revolution. Interpretation 2 uses views like Source C, where workers resented rich Nepmen.</p>"
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One reason Interpretations 1 and 2 give different views is that the historians weighted contrasting types of evidence. Interpretation 1 reflects high-level economic recovery and survival arguments, matching Lenin’s 1921 speech in Source B claiming “only an agreement with the peasantry can save the socialist revolution” through local trade. Interpretation 2 focuses instead on everyday class anger inside Soviet towns, echoing the 1923 Moscow worker in Source C resenting “silk-hatted Nepmen” eating pastries while his sister queued for bread.</p>"
+              }
+            }
           }
         ],
         "section_b_link": {
@@ -13904,6 +14248,50 @@ window.unitData = {
         "tariff": "Section A (4 marks & 12 marks) + Section B Interpretations Suite",
         "section_b_key": "KT3",
         "questions": [
+          {
+            "tariff": "4 marks",
+            "type": "4-mark",
+            "marks": 4,
+            "source_letter": "A",
+            "source_image": "/images/russia_soviet_union/l09_src_a_stalin_lenin_gorki.jpg",
+            "source_title": "Source A: Vladimir Lenin and Joseph Stalin at Gorki (September 1922)",
+            "question": "Give two things you can infer from Source A about Stalin’s relationship with Lenin in 1922. [4 marks]",
+            "model": "<p>First, I can infer that Stalin enjoyed close personal access to Lenin during his illness, shown by the two men seated comfortably side by side outdoors on the terrace bench at Gorki.</p><p>Second, I can infer that Stalin wished to project calm equality and authority beside Lenin, shown by him sitting upright in a crisp white tunic while Lenin leans back looking tired and frail.</p>",
+            "scaffolding": {
+              "acronym": "Source Inference: Two Supported Deductions (5 mins)",
+              "button_label": "Sentence Starters",
+              "sentence_starters": [
+                "One thing I can infer from Source A is that…",
+                "Details in Source A that show this are…",
+                "A second thing I can infer from Source A is…"
+              ]
+            },
+            "spag_marks": 0,
+            "examiner_tip": "Paper 3 Q1 (4m): Make two valid inferences directly supported by exact visual details from Source A (1m + 1m each). Zero own knowledge.",
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom (Unsupported Inference)",
+                "text": "<p>Source A shows Lenin in a dark coat and Stalin in a white jacket sitting together in front of trees.</p>"
+              },
+              "tier_2m": {
+                "title": "2/4 Single Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (One Supported Inference)",
+                "text": "<p>I can infer that Stalin had close access to Lenin, shown by them sitting directly next to each other outside at Gorki. Stalin wears a neat white jacket and stares steadily at the camera.</p>"
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, I can infer that Stalin enjoyed close personal access to Lenin during his illness, shown by the two men seated comfortably side by side outdoors on the terrace bench at Gorki.</p><p>Second, I can infer that Stalin wished to project calm equality and authority beside Lenin, shown by him sitting upright in a crisp white tunic while Lenin leans back looking tired and frail.</p>"
+              }
+            },
+            "inWorkbook": true,
+            "workbook_source": "v3_classroom_lab"
+          },
           {
             "tariff": "4 marks",
             "type": "4-mark",
@@ -16932,6 +17320,70 @@ window.unitData = {
               }
             },
             "inWorkbook": true
+          },
+          {
+            "tariff": "8 marks",
+            "marks": 8,
+            "qCode": "3(a)",
+            "type": "utility_8m",
+            "inWorkbook": true,
+            "workbook_source": "v3_classroom_lab",
+            "workbook_badge": "Classroom Utility Lab (p. 9)",
+            "question": "Study Sources B and C. How useful are Sources B and C for an enquiry into how Stalin used propaganda, religion and the 1936 Constitution to strengthen his dictatorship? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "sources": [
+              {
+                "id": "russia_lesson_3_3_source_c",
+                "letter": "B",
+                "type": "poster",
+                "image": "/images/russia_soviet_union/l11_src_a_bezbozhnik_poster.jpg",
+                "title": "“The Triumph of Christianity” Anti-Religious Poster by Dmitry Moor (c. 1922–30)",
+                "citation": "League of the Militant Godless, Moscow.",
+                "content": "Anti-religious propaganda poster showing a top-hatted capitalist pulling puppet strings connected to a giant yellow cross dragging chained workers upward toward Christ.",
+                "provenance": "Published by Moscow’s League of the Militant Godless to undermine Christian belief among workers and peasants."
+              },
+              {
+                "id": "russia_lesson_3_3_source_d",
+                "letter": "C",
+                "type": "primary_text",
+                "title": "Articles 125 & 126 of the Constitution of the USSR (1936)",
+                "citation": "Adopted by the Eighth Extraordinary Congress of Soviets, 5 December 1936.",
+                "content": "“Article 125: Citizens of the USSR are guaranteed by law freedom of speech, freedom of the press and freedom of assembly… Article 126: Citizens unite in the Communist Party, which is the vanguard of the working people and the leading core of all organisations, both public and state.”",
+                "provenance": "Official legal text of the 1936 Soviet Constitution, 5 December 1936."
+              }
+            ],
+            "provenance_clue": "Analyse how Moor’s anti-religious propaganda poster reveals the regime’s campaign against rival loyalties, while comparing the formal wording of Article 125’s freedoms with Article 126’s one-party monopoly inside the 1936 Constitution.",
+            "model": "<p>Source B is very useful for showing how Soviet propaganda attacked organised religion as an enemy of ordinary workers. It pictures a top-hatted capitalist using a giant yellow cross as puppet strings over chained labourers, linking Christian belief directly to class exploitation. Because its purpose as a poster by Moscow’s League of the Militant Godless was persuasion rather than neutral reporting, it exaggerates popular hatred of churches and ignores quiet rural faith—yet that aggressive imagery proves the regime worked hard to crush rival loyalties. From my own knowledge, thousands of Orthodox churches were closed, clergy were arrested, and Moscow’s Cathedral of Christ the Saviour was demolished in 1931.</p><p>Source C is equally useful because it exposes the sharp gap between showcase rights and one-party dictatorship inside the 1936 Constitution. Article 125 promises “freedom of speech, freedom of the press and freedom of assembly”, yet Article 126 names the Communist Party the “leading core of all organisations, both public and state”. As an official constitutional text adopted in December 1936, it reliably displays the exact legal wording Stalin used to impress foreign observers and reassure citizens, even though formal laws conceal daily NKVD arrests. Context confirms 1936 sat right at the launch of the Moscow Show Trials, mass terror quotas, and strict Glavlit censorship over every newspaper and book.</p>",
+            "scaffolding": {
+              "acronym": "Evaluate Content + 1 NOP Point + Context (Separate Paragraphs)",
+              "button_label": "Sentence Starters",
+              "sentence_starters": [
+                "Source B is useful for studying how Stalin used propaganda, religion and the 1936 Constitution to strengthen his dictatorship because it shows…",
+                "Given its origin and purpose as…, Source B is reliable/limited because…",
+                "Source C is useful because it reveals… From my own knowledge…"
+              ]
+            },
+            "examiner_tip": "Paper 3 Q3(a) (8m): Evaluate Source B and Source C separately: Content + 1 specific Provenance point (Nature, Origin, or Purpose) + Contextual Knowledge. Never compare sources or add a conclusion.",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Surface Content Description)",
+                "text": "<p>Source B is useful because it is a poster showing a large cross and a rich capitalist holding workers on strings. It shows the government did not like churches. Source C is useful because it says Soviet citizens had freedom of speech, press, and assembly in the 1936 Constitution.</p>"
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Analysis",
+                "score": "5 / 8 Marks",
+                "level": "Level 2 (Developed Content & Context Analysis)",
+                "text": "<p>Source B is useful because it shows how the League of the Militant Godless tried to turn Soviet workers against Christianity by linking the cross to a rich capitalist pulling strings over chained workers. As state propaganda, it gives a biased attack on churches, yet it accurately reveals how fiercely the regime campaigned against religious faith across the USSR during the 1930s.</p><p>Source C is also useful because it quotes the 1936 Constitution promising free speech, free press, and assembly in Article 125 while preserving Communist Party dominance in Article 126. Because it is an official constitutional law, it reliably shows the public image Stalin promoted, even though Glavlit censorship and NKVD purges meant ordinary citizens did not enjoy real political freedom in practice.</p>"
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Source B is very useful for showing how Soviet propaganda attacked organised religion as an enemy of ordinary workers. It pictures a top-hatted capitalist using a giant yellow cross as puppet strings over chained labourers, linking Christian belief directly to class exploitation. Because its purpose as a poster by Moscow’s League of the Militant Godless was persuasion rather than neutral reporting, it exaggerates popular hatred of churches and ignores quiet rural faith—yet that aggressive imagery proves the regime worked hard to crush rival loyalties. From my own knowledge, thousands of Orthodox churches were closed, clergy were arrested, and Moscow’s Cathedral of Christ the Saviour was demolished in 1931.</p><p>Source C is equally useful because it exposes the sharp gap between showcase rights and one-party dictatorship inside the 1936 Constitution. Article 125 promises “freedom of speech, freedom of the press and freedom of assembly”, yet Article 126 names the Communist Party the “leading core of all organisations, both public and state”. As an official constitutional text adopted in December 1936, it reliably displays the exact legal wording Stalin used to impress foreign observers and reassure citizens, even though formal laws conceal daily NKVD arrests. Context confirms 1936 sat right at the launch of the Moscow Show Trials, mass terror quotas, and strict Glavlit censorship over every newspaper and book.</p>"
+              }
+            }
           }
         ],
         "section_b_link": {
@@ -18834,6 +19286,63 @@ window.unitData = {
               }
             },
             "examiner_tip": "Paper 3 Q3(d) (16 + 4 SPaG): Weigh both Interpretation 1 and Interpretation 2 on the reasons for the purges and use of terror in the 1930s? Explain your ans… using detailed own knowledge, comment on how each historian conveys their view, and finish with a sustained verdict."
+          },
+          {
+            "tariff": "16 marks (+4 SPaG)",
+            "marks": 16,
+            "spag_marks": 4,
+            "qCode": "3(d)",
+            "type": "verdict_16m",
+            "inWorkbook": true,
+            "workbook_source": "v3_classroom_lab",
+            "workbook_badge": "Classroom Interpretations Micro-Lab (p. 11)",
+            "question": "How far do you agree with Interpretation 2 about how Stalin maintained control over Soviet youth, culture and memory in the 1930s? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+            "interpretations": [
+              {
+                "interpNum": "1",
+                "title": "Interpretation 1: From a social history of Soviet youth enthusiasm in the 1930s.",
+                "author": "From a social history of Soviet youth enthusiasm in the 1930s.",
+                "content": "“Stalin secured genuine backing among young people through pride, opportunity, and constant visibility. Millions joined the Young Pioneers and Komsomol for sport, camping, and social promotion, while schools, posters, and films presenting Stalin as a wise father figure built real loyalty to the future Soviet state.”"
+              },
+              {
+                "interpNum": "2",
+                "title": "Interpretation 2: From a political history of censorship and fear in Stalin’s schools.",
+                "author": "From a political history of censorship and fear in Stalin’s schools.",
+                "content": "“Youth loyalty under Stalin relied far more on strict censorship, rewritten history, and quiet fear than on genuine belief. Teachers drilled approved myths from the 1938 Short Course, ink-erased purged leaders from textbooks, and warned families through stories like Pavlik Morozov that loyalty to Stalin outweighed private doubt.”"
+              }
+            ],
+            "model": "<p>Judged by which force stopped dissent when hardship grew in the 1930s, I largely agree with Interpretation 2’s argument that censorship, rewritten history, and quiet fear formed the core of Stalin’s control over youth and memory.</p><p>Its crisp, critical tone highlights deliberate manipulation—calling myths “drilled” from the 1938 <em>Short Course</em>—and historical evidence backs that firmly. State publishers turned history into a party script where Trotsky, Zinoviev, Kamenev, and Bukharin were written out as traitors or airbrushed from photographs beside Lenin. Teachers faced NKVD dismissal or arrest if they left disgraced generals like Tukhachevsky uncrossed in school libraries, and mandatory exams tested memorised party slogans rather than open questioning. Meanwhile, the official legend of Pavlik Morozov taught children to report even parents for hoarding grain, spreading caution inside homes as well as classrooms. Secret diaries like Moscow pupil Nina Lugovskaya’s reveal students praising Stalin loudly at assembly while whispering about arrests and bread queues behind closed doors.</p><p>However, Interpretation 1 exposes a real gap by stressing why many young people actually embraced the regime instead of merely obeying out of terror. Its warmer phrasing—“pride, opportunity, and constant visibility”—reminds us that Soviet schooling expanded literacy sharply and opened technical university places for workers’ and peasants’ children who had been locked out under Tsarism. Millions genuinely enjoyed Young Pioneer camps, Komsomol sports, aviation clubs, and marching parades celebrating giant projects like Dnieproges and the Moscow Metro. Socialist realism films, radio songs, and glowing portraits of Stalin smiling with children such as Mamlakat painted a hopeful modern future where loyal youth felt personally needed to build socialism and escape village poverty.</p><p>Weighing both views by depth and durability of control, genuine enthusiasm certainly strengthened Stalin’s appeal among ambitious urban youths during the 1930s, just as Interpretation 1 argues. Even so, I agree more strongly with Interpretation 2: optimism and youth clubs worked because censorship erased alternative ideas and the <em>Short Course</em> closed off debate, ensuring no pupil could publicly question shortages, collectivisation, or the Moscow Show Trials. Pride attracted loyal supporters and energetic activists, yet tight control over books, memory, and family trust kept silence intact whenever lived reality clashed with official propaganda.</p>",
+            "scaffolding": {
+              "acronym": "Evaluate Interp 2 vs Interp 1 + Own Knowledge + Criteria Verdict + 4 SPaG",
+              "button_label": "Sentence Starters",
+              "sentence_starters": [
+                "There is strong support for Interpretation 2 because… From my own knowledge…",
+                "However, Interpretation 1 offers an important counter-argument by showing… For example…",
+                "Overall, judging both interpretations against clear criteria, I agree most strongly with… because…"
+              ]
+            },
+            "examiner_tip": "Paper 3 Q3(d) (16 + 4 SPaG): Weigh both Interpretation 2 and Interpretation 1 with detailed own knowledge, comment on how each historian conveys their view, and end with a sustained verdict.",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/16 Simple View",
+                "score": "4 / 16 Marks",
+                "level": "Level 1 (Simple Judgement)",
+                "text": "<p>I mostly agree with Interpretation 2 because Stalin changed school history books like the 1938 Short Course and removed rival leaders from photographs so pupils only learned what the Communist Party wanted. Teachers had to cross out banned names from school libraries and children heard stories about Pavlik Morozov reporting his family. However, Interpretation 1 makes a good point because many young people enjoyed joining the Young Pioneers and Komsomol for camps, sports, and better schooling.</p>"
+              },
+              "tier_8m": {
+                "title": "8/16 Balanced Outline",
+                "score": "8 / 16 Marks",
+                "level": "Level 2 (Both Views with Context)",
+                "text": "<p>There is strong evidence supporting Interpretation 2. Stalin tightened control over schools and memory through the 1938 <em>Short Course</em> textbook, which presented him as Lenin’s closest ally and attacked Trotsky, Zinoviev, Kamenev, and Bukharin as traitors. Teachers had to ink out purged generals and leaders from library books and photographs to avoid arrest, while the story of Pavlik Morozov encouraged children to put loyalty to the state ahead of their own families. Pupils often feared speaking openly against shortages or purges because neighbours or classmates might inform the NKVD, as secret diaries like Nina Lugovskaya’s confirm.</p><p>On the other hand, Interpretation 1 makes a fair point about genuine enthusiasm. Millions joined the Young Pioneers and Komsomol for sports, camping trips, and friendships, and expanded schooling gave working-class children far greater chances to train as engineers, doctors, or teachers than before 1917. Posters, films, and newsreels made Stalin seem like a caring father protecting the nation.</p><p>Overall, I mostly agree with Interpretation 2. While youth clubs and education created real pride for many teenagers, strict fear of censorship and rewritten history stopped anyone from expressing doubts publicly whenever the Great Terror struck or bread queues worsened.</p>"
+              },
+              "tier_16m": {
+                "title": "16/16 Grade 9 Exam ★",
+                "score": "16 / 16 Marks (+4 SPaG)",
+                "level": "Level 4 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Judged by which force stopped dissent when hardship grew in the 1930s, I largely agree with Interpretation 2’s argument that censorship, rewritten history, and quiet fear formed the core of Stalin’s control over youth and memory.</p><p>Its crisp, critical tone highlights deliberate manipulation—calling myths “drilled” from the 1938 <em>Short Course</em>—and historical evidence backs that firmly. State publishers turned history into a party script where Trotsky, Zinoviev, Kamenev, and Bukharin were written out as traitors or airbrushed from photographs beside Lenin. Teachers faced NKVD dismissal or arrest if they left disgraced generals like Tukhachevsky uncrossed in school libraries, and mandatory exams tested memorised party slogans rather than open questioning. Meanwhile, the official legend of Pavlik Morozov taught children to report even parents for hoarding grain, spreading caution inside homes as well as classrooms. Secret diaries like Moscow pupil Nina Lugovskaya’s reveal students praising Stalin loudly at assembly while whispering about arrests and bread queues behind closed doors.</p><p>However, Interpretation 1 exposes a real gap by stressing why many young people actually embraced the regime instead of merely obeying out of terror. Its warmer phrasing—“pride, opportunity, and constant visibility”—reminds us that Soviet schooling expanded literacy sharply and opened technical university places for workers’ and peasants’ children who had been locked out under Tsarism. Millions genuinely enjoyed Young Pioneer camps, Komsomol sports, aviation clubs, and marching parades celebrating giant projects like Dnieproges and the Moscow Metro. Socialist realism films, radio songs, and glowing portraits of Stalin smiling with children such as Mamlakat painted a hopeful modern future where loyal youth felt personally needed to build socialism and escape village poverty.</p><p>Weighing both views by depth and durability of control, genuine enthusiasm certainly strengthened Stalin’s appeal among ambitious urban youths during the 1930s, just as Interpretation 1 argues. Even so, I agree more strongly with Interpretation 2: optimism and youth clubs worked because censorship erased alternative ideas and the <em>Short Course</em> closed off debate, ensuring no pupil could publicly question shortages, collectivisation, or the Moscow Show Trials. Pride attracted loyal supporters and energetic activists, yet tight control over books, memory, and family trust kept silence intact whenever lived reality clashed with official propaganda.</p>"
+              }
+            }
           }
         ],
         "section_b_link": {
@@ -20238,6 +20747,50 @@ window.unitData = {
         "tariff": "Section A (4 marks & 12 marks) + Section B Interpretations Suite",
         "section_b_key": "KT4",
         "questions": [
+          {
+            "tariff": "4 marks",
+            "type": "4-mark",
+            "marks": 4,
+            "source_letter": "A",
+            "source_image": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
+            "source_title": "Source A: Ukrainian Anti-Kulak & Anti-Religious Kolkhoz Poster (1930s)",
+            "question": "Give two things you can infer from Source A about Soviet attitudes towards kulaks and collective farms in the 1930s. [4 marks]",
+            "model": "<p>First, I can infer that the regime wanted collective farms seen as powerful and modern, shown by the giant peasant woman holding a rake beside a line of tractors crossing open fields.</p><p>Second, I can infer that kulaks and priests were portrayed as enemies to be excluded, shown by tiny grotesque figures holding crosses fleeing below the woman’s raised hand blocking entry.</p>",
+            "scaffolding": {
+              "acronym": "Source Inference: Two Supported Deductions (5 mins)",
+              "button_label": "Sentence Starters",
+              "sentence_starters": [
+                "One thing I can infer from Source A is that…",
+                "Details in Source A that show this are…",
+                "A second thing I can infer from Source A is…"
+              ]
+            },
+            "spag_marks": 0,
+            "examiner_tip": "Paper 3 Q1 (4m): Make two valid inferences directly supported by exact visual details from Source A (1m + 1m each). Zero own knowledge.",
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom (Unsupported Inference)",
+                "text": "<p>Source A shows a large red peasant woman holding a rake while tractors drive behind her and three small figures run off below.</p>"
+              },
+              "tier_2m": {
+                "title": "2/4 Single Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (One Supported Inference)",
+                "text": "<p>I can infer that the state promoted collective farms as strong and modern, shown by the huge woman standing in front of tractors ploughing behind her. Small priests and kulaks are chased away at the bottom.</p>"
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>First, I can infer that the regime wanted collective farms seen as powerful and modern, shown by the giant peasant woman holding a rake beside a line of tractors crossing open fields.</p><p>Second, I can infer that kulaks and priests were portrayed as enemies to be excluded, shown by tiny grotesque figures holding crosses fleeing below the woman’s raised hand blocking entry.</p>"
+              }
+            },
+            "inWorkbook": true,
+            "workbook_source": "v3_classroom_lab"
+          },
           {
             "tariff": "4 marks",
             "type": "4-mark",
@@ -23282,6 +23835,70 @@ window.unitData = {
               }
             },
             "inWorkbook": true
+          },
+          {
+            "tariff": "8 marks",
+            "marks": 8,
+            "qCode": "3(a)",
+            "type": "utility_8m",
+            "inWorkbook": true,
+            "workbook_source": "v3_classroom_lab",
+            "workbook_badge": "Classroom Utility Lab (p. 9)",
+            "question": "Study Sources B and C. How useful are Sources B and C for an enquiry into living and working conditions in Soviet towns and countryside in the 1930s? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "sources": [
+              {
+                "id": "russia_lesson_4_3_source_c",
+                "letter": "B",
+                "type": "photograph",
+                "image": "/images/russia_soviet_union/l14_src_a_stalingrad_tractor_1930.jpg",
+                "title": "Children of Deported Kulaks Outside a Snowy “Children’s Barrack”, Northern Krai (1930)",
+                "citation": "Archival photograph, Northern Krai special settlement, 1930.",
+                "content": "Families and young children in heavy winter coats stand in deep snow outside a rough log barrack bearing the Russian sign “Children’s Barrack” (“ДЕТСКИЙ БАРАК”).",
+                "provenance": "Archival photograph documenting families deported to remote northern special-settlement barracks, 1930."
+              },
+              {
+                "id": "russia_lesson_4_3_source_d",
+                "letter": "C",
+                "type": "primary_text",
+                "title": "Resident’s Account of Life Inside a Moscow Kommunalka (Mid-1930s)",
+                "citation": "Recollection collected from a 1930s Moscow communal flat resident.",
+                "content": "“Thirty-two people shared our six-room flat and one gas ring in the hall. Everyone hung their own enamel pan on a nail by the wall with little padlocks on tea canisters, and you had to schedule five minutes in the lavatory before seven o’clock factory sirens rang.”",
+                "provenance": "Personal recollection collected from a 1930s Moscow communal flat (“kommunalka”) survivor."
+              }
+            ],
+            "provenance_clue": "Compare the visual evidence of rural exile hardship inside a 1930 northern special settlement photograph with the intimate domestic detail of a survivor recalling crowded Moscow communal flats (kommunalki).",
+            "model": "<p>Source B is very useful for showing the harsh countryside price of Stalin’s policies on displaced peasant families. It shows dozens of children and adults in heavy winter coats standing in deep snow before a rough log shed labelled “Children’s Barrack”, visibly capturing cold isolation and makeshift exile shelter. Its origin as a 1930 archival photograph from Northern Krai reliably proves that entire families—not just adult farmers—were relocated to remote settlements, though a still snapshot cannot record disease rates, food rations, or later mortality. Contextual knowledge confirms dekulakisation deported over two million peasants to Siberia and the north, frequently arriving without proper tools, clinics, or reliable heating.</p><p>Source C is equally useful because it records everyday urban crowding hidden behind showcase achievements such as the Moscow Metro. Thirty-two residents shared one gas ring, hung enamel pans with padlocks on tea canisters, and timed five-minute lavatory slots before factory sirens. Because its nature is a personal recollection from a Moscow kommunalka survivor, memory could exaggerate minor quarrels—yet concrete details like padlocks on tea canisters ring genuinely authentic about constant scarcity and friction. From my own knowledge, 20 million rural migrants flooded Soviet cities during the 1930s, shrinking average living space toward four square metres per person while Stalin poured state spending into steel, coal, and armaments instead of housing.</p>",
+            "scaffolding": {
+              "acronym": "Evaluate Content + 1 NOP Point + Context (Separate Paragraphs)",
+              "button_label": "Sentence Starters",
+              "sentence_starters": [
+                "Source B is useful for studying living and working conditions in Soviet towns and countryside in the 1930s because it shows…",
+                "Given its origin and purpose as…, Source B is reliable/limited because…",
+                "Source C is useful because it reveals… From my own knowledge…"
+              ]
+            },
+            "examiner_tip": "Paper 3 Q3(a) (8m): Evaluate Source B and Source C separately: Content + 1 specific Provenance point (Nature, Origin, or Purpose) + Contextual Knowledge. Never compare sources or add a conclusion.",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Surface Content Description)",
+                "text": "<p>Source B is useful because it shows lots of children and adults standing in deep snow outside a rough wooden log barrack in 1930. Source C is useful because it says thirty-two people shared one Moscow flat with six rooms and only one gas ring in the hall.</p>"
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Analysis",
+                "score": "5 / 8 Marks",
+                "level": "Level 2 (Developed Content & Context Analysis)",
+                "text": "<p>Source B is useful because it shows deported peasant children and adults standing in deep snow outside a rough wooden log barrack in 1930. From my own knowledge, kulak families were exiled to harsh northern special settlements during forced collectivisation, although a single still photograph does not explain how many prisoners survived or show conditions across other Soviet republics.</p><p>Source C is also useful because it describes thirty-two residents sharing six rooms, one gas ring, and locked tea canisters inside a Moscow communal flat during the mid-1930s. Because it comes from a real communal flat survivor, it gives credible everyday evidence of how severely overcrowded Soviet cities became as millions arrived for factory work under the Five-Year Plans.</p>"
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Source B is very useful for showing the harsh countryside price of Stalin’s policies on displaced peasant families. It shows dozens of children and adults in heavy winter coats standing in deep snow before a rough log shed labelled “Children’s Barrack”, visibly capturing cold isolation and makeshift exile shelter. Its origin as a 1930 archival photograph from Northern Krai reliably proves that entire families—not just adult farmers—were relocated to remote settlements, though a still snapshot cannot record disease rates, food rations, or later mortality. Contextual knowledge confirms dekulakisation deported over two million peasants to Siberia and the north, frequently arriving without proper tools, clinics, or reliable heating.</p><p>Source C is equally useful because it records everyday urban crowding hidden behind showcase achievements such as the Moscow Metro. Thirty-two residents shared one gas ring, hung enamel pans with padlocks on tea canisters, and timed five-minute lavatory slots before factory sirens. Because its nature is a personal recollection from a Moscow kommunalka survivor, memory could exaggerate minor quarrels—yet concrete details like padlocks on tea canisters ring genuinely authentic about constant scarcity and friction. From my own knowledge, 20 million rural migrants flooded Soviet cities during the 1930s, shrinking average living space toward four square metres per person while Stalin poured state spending into steel, coal, and armaments instead of housing.</p>"
+              }
+            }
           }
         ],
         "section_b_link": {
@@ -25203,6 +25820,63 @@ window.unitData = {
               }
             },
             "examiner_tip": "Paper 3 Q3(d) (16 + 4 SPaG): Weigh both Interpretation 1 and Interpretation 2 on the achievements of Stalin’s Five-Year Plans, 1928–41? Explain your answer,… using detailed own knowledge, comment on how each historian conveys their view, and finish with a sustained verdict."
+          },
+          {
+            "tariff": "16 marks (+4 SPaG)",
+            "marks": 16,
+            "spag_marks": 4,
+            "qCode": "3(d)",
+            "type": "verdict_16m",
+            "inWorkbook": true,
+            "workbook_source": "v3_classroom_lab",
+            "workbook_badge": "Classroom Interpretations Micro-Lab (p. 11)",
+            "question": "How far do you agree with Interpretation 2 about the impact of Stalin’s policies on the lives of Soviet women, 1928–41? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+            "interpretations": [
+              {
+                "interpNum": "1",
+                "title": "Interpretation 1: From an economic study of female employment under Stalin.",
+                "author": "From an economic study of female employment under Stalin.",
+                "content": "“Between 1928 and 1941, Stalin’s Five-Year Plans transformed opportunities for Soviet women on a scale unseen in Western Europe. Millions left domestic isolation to enter factories, engineering colleges, and hospitals, making up over two-fifths of the industrial workforce and gaining paid independence, literacy, and maternity clinics.”"
+              },
+              {
+                "interpNum": "2",
+                "title": "Interpretation 2: From a social history of family life and inequality in the 1930s.",
+                "author": "From a social history of family life and inequality in the 1930s.",
+                "content": "“For most Soviet women, Stalin’s rule meant heavier pressure rather than real equality. The 1936 Family Code banned abortion and raised divorce fees, the closure of Zhenotdel silenced independent women’s campaigning, and mothers faced an exhausting double burden of ten-hour factory shifts plus housework with scarce nurseries.”"
+              }
+            ],
+            "model": "<p>Judging impact by genuine freedom and everyday wellbeing rather than raw job totals alone, I mostly agree with Interpretation 2’s view that Stalin’s policies brought exhausting pressure rather than true equality.</p><p>Its blunt emphasis on “heavier pressure” and “scarce nurseries” reflects the legal rollback known as the Great Retreat. After shutting down the Party’s independent women’s department, <em>Zhenotdel</em>, in 1930, Stalin reversed early Bolshevik freedoms with the June 1936 Family Code, which banned abortion except when life was endangered, made divorce far costlier, and offered cash bonuses only to mothers bearing seven or more children in order to reverse falling birth rates. At work, women remained shut out of senior Communist power, holding virtually zero Politburo seats and generally lower pay grades than male supervisors across heavy industry. Letters printed in <em>Rabotnitsa</em> magazine exposed the harsh double burden: mothers worked long industrial shifts before queuing for scarce bread, cooking inside crowded <em>kommunalki</em>, and competing for grossly underfunded crèches—sometimes only forty cots for three hundred factory mothers.</p><p>Yet Interpretation 1 prevents a one-sided verdict by highlighting major economic shifts that genuinely broadened women’s horizons across the Soviet Union. Its upbeat language—“transformed opportunities” and “paid independence”—rests on striking evidence. Thirteen million women entered waged employment between 1928 and 1941, rising to 43 per cent of industrial workers and roughly 40 per cent of trained engineers and doctors by 1940—far ahead of Britain or the United States during the same decade. Adult literacy drives, expanding rural maternity clinics, and the Central Asian <em>Hujum</em> unveiling campaign also challenged traditional male restrictions, although forceful unveiling often triggered fierce local backlash and danger in rural communities.</p><p>Overall, measured across real equality, independent political voice, and everyday home life, I agree more strongly with Interpretation 2 than Interpretation 1. The Five-Year Plans clearly pulled millions of women into skilled public work and vital professions, creating real economic independence for some younger single workers. However, Stalin pursued these changes chiefly to meet desperate industrial labour targets—not genuine women’s liberation—leaving the restrictive 1936 Family Code, low representation in leadership, and the exhausting double burden firmly in place across the USSR by 1941.</p>",
+            "scaffolding": {
+              "acronym": "Evaluate Interp 2 vs Interp 1 + Own Knowledge + Criteria Verdict + 4 SPaG",
+              "button_label": "Sentence Starters",
+              "sentence_starters": [
+                "There is strong support for Interpretation 2 because… From my own knowledge…",
+                "However, Interpretation 1 offers an important counter-argument by showing… For example…",
+                "Overall, judging both interpretations against clear criteria, I agree most strongly with… because…"
+              ]
+            },
+            "examiner_tip": "Paper 3 Q3(d) (16 + 4 SPaG): Weigh both Interpretation 2 and Interpretation 1 with detailed own knowledge, comment on how each historian conveys their view, and end with a sustained verdict.",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/16 Simple View",
+                "score": "4 / 16 Marks",
+                "level": "Level 1 (Simple Judgement)",
+                "text": "<p>I mostly agree with Interpretation 2 because the 1936 Family Code banned abortion and made divorce harder, while working mothers had to do long factory shifts as well as housework, cooking, and queuing because nurseries were too small. However, Interpretation 1 is partly right because millions of women took paid jobs in factories, hospitals, and engineering colleges during the Five-Year Plans, which gave them more skills and wages than under Tsarism.</p>"
+              },
+              "tier_8m": {
+                "title": "8/16 Balanced Outline",
+                "score": "8 / 16 Marks",
+                "level": "Level 2 (Both Views with Context)",
+                "text": "<p>There is strong support for Interpretation 2 in Soviet social history. Although women entered workplaces in huge numbers during the 1930s, the closure of <em>Zhenotdel</em> in 1930 ended independent campaigning for women’s rights inside the Communist Party. The June 1936 Family Code banned abortion and made divorce much more expensive because Stalin wanted higher birth rates to strengthen the Soviet population. Most working mothers also suffered an exhausting double burden: doing long ten-hour factory shifts alongside cooking, cleaning, and queuing for scarce food because workplace nurseries never had nearly enough spaces. Very few women ever reached senior Communist leadership positions such as the Politburo.</p><p>However, Interpretation 1 highlights real economic gains achieved under the Five-Year Plans. Thirteen million women left home to earn wages, making up 43 per cent of industrial workers by 1940. Many trained as skilled engineers, scientists, and doctors, while literacy classes and maternity clinics improved basic opportunities compared with Tsarist Russia.</p><p>On balance, I mostly agree with Interpretation 2. Paid jobs gave women new skills and independence, yet state policies pushed them back into strict family duties and left them overworked with very little political power or nursery support.</p>"
+              },
+              "tier_16m": {
+                "title": "16/16 Grade 9 Exam ★",
+                "score": "16 / 16 Marks (+4 SPaG)",
+                "level": "Level 4 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Judging impact by genuine freedom and everyday wellbeing rather than raw job totals alone, I mostly agree with Interpretation 2’s view that Stalin’s policies brought exhausting pressure rather than true equality.</p><p>Its blunt emphasis on “heavier pressure” and “scarce nurseries” reflects the legal rollback known as the Great Retreat. After shutting down the Party’s independent women’s department, <em>Zhenotdel</em>, in 1930, Stalin reversed early Bolshevik freedoms with the June 1936 Family Code, which banned abortion except when life was endangered, made divorce far costlier, and offered cash bonuses only to mothers bearing seven or more children in order to reverse falling birth rates. At work, women remained shut out of senior Communist power, holding virtually zero Politburo seats and generally lower pay grades than male supervisors across heavy industry. Letters printed in <em>Rabotnitsa</em> magazine exposed the harsh double burden: mothers worked long industrial shifts before queuing for scarce bread, cooking inside crowded <em>kommunalki</em>, and competing for grossly underfunded crèches—sometimes only forty cots for three hundred factory mothers.</p><p>Yet Interpretation 1 prevents a one-sided verdict by highlighting major economic shifts that genuinely broadened women’s horizons across the Soviet Union. Its upbeat language—“transformed opportunities” and “paid independence”—rests on striking evidence. Thirteen million women entered waged employment between 1928 and 1941, rising to 43 per cent of industrial workers and roughly 40 per cent of trained engineers and doctors by 1940—far ahead of Britain or the United States during the same decade. Adult literacy drives, expanding rural maternity clinics, and the Central Asian <em>Hujum</em> unveiling campaign also challenged traditional male restrictions, although forceful unveiling often triggered fierce local backlash and danger in rural communities.</p><p>Overall, measured across real equality, independent political voice, and everyday home life, I agree more strongly with Interpretation 2 than Interpretation 1. The Five-Year Plans clearly pulled millions of women into skilled public work and vital professions, creating real economic independence for some younger single workers. However, Stalin pursued these changes chiefly to meet desperate industrial labour targets—not genuine women’s liberation—leaving the restrictive 1936 Family Code, low representation in leadership, and the exhausting double burden firmly in place across the USSR by 1941.</p>"
+              }
+            }
           }
         ],
         "section_b_link": {

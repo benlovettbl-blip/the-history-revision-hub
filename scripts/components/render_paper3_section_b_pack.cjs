@@ -1,0 +1,1141 @@
+/**
+ * scripts/components/render_paper3_section_b_pack.cjs
+ *
+ * Shared parameterised compiler for Companion Tier 3 Paper 3 Section B Assessment Packs:
+ *   - Deliverable A: 8p Loose Duplex Source & Interpretation Insert (4 × 2p)
+ *   - Deliverable B: 20p Saddle-Stitch Assessment Answer Booklet (5 × A3 sheets)
+ *   - Deliverable C: Companion Teacher Mark Scheme & Grade 9 WAGOLLs
+ *
+ * Factored from scripts/render_weimar_section_b_assessment_pack.cjs so all Edexcel
+ * Paper 3 units (1HI0/30, 1HI0/31, 1HI0/32, 1HI0/33) share identical print geometry,
+ * pen-annotation margins, mirrored borders, and strict overflow/hygiene gates.
+ */
+
+const fs = require('fs');
+const path = require('path');
+const { execSync } = require('child_process');
+const puppeteer = require('puppeteer');
+const pdfParse = require('pdf-parse');
+const sharp = require('sharp');
+const { generateQrSvg } = require('./render_standard_cover.cjs');
+const {
+  getGcseBackCoverCss,
+  getGcseBackCoverCustomizerScript,
+} = require('./render_gcse_editorial_back_cover.cjs');
+const {
+  cleanEsc,
+  formatSpacedModelHtml,
+  buildGcseNqtPrintCss,
+} = require('./gcse_markscheme_nqt_helpers.cjs');
+const {
+  normalizePaper3QuestionType,
+  findQuestionByKind,
+  esc,
+  cleanStem,
+  formatMarksNowrap,
+  renderQrBadgeV3,
+  getAutoFillWritingLinesScript,
+} = require('./render_paper3_v3_skill_labs.cjs');
+
+const ROOT = path.resolve(__dirname, '..', '..');
+const PDFS_DIR = path.join(ROOT, 'public', 'pdfs');
+
+function normalizeSectionBData(raw) {
+  if (!raw || typeof raw !== 'object') throw new Error('Invalid sectionBData');
+  if (raw.KT1 && raw.KT2 && raw.KT3 && raw.KT4) return raw;
+  const firstVal = Object.values(raw).find((v) => v && typeof v === 'object' && v.KT1);
+  if (!firstVal) throw new Error('Could not locate KT1..KT4 inside sectionBData');
+  return firstVal;
+}
+
+function sanitizeArchiveText(s) {
+  return String(s || '')
+    .replace(/\s*\(Accession[^)]*\)/gi, '')
+    .replace(/\s*\((?:Shelfmark|Catalogue|Ref)[^)]*\)/gi, '')
+    .replace(/\bBA\s*183-[A-Z0-9-]+/gi, 'Bundesarchiv')
+    .replace(/\bBA-KOBLENZ\b/gi, 'Bundesarchiv')
+    .trim();
+}
+
+function stripOuterQuotes(s) {
+  return String(s || '')
+    .trim()
+    .replace(/^[“"]+/, '')
+    .replace(/[”"]+$/, '')
+    .trim();
+}
+
+function detectTargetInterpNum(stemText) {
+  const m = String(stemText || '').match(/Interpretation\s+([12])\b/i);
+  return m ? Number(m[1]) : 2;
+}
+
+async function buildCompressedImageMap(relPaths) {
+  const map = {};
+  for (const rel of relPaths || []) {
+    if (!rel || map[rel]) continue;
+    const clean = rel.replace(/^\//, '');
+    const diskPath = path.join(ROOT, 'public', clean);
+    if (!fs.existsSync(diskPath) || !fs.statSync(diskPath).isFile()) {
+      throw new Error(`Missing Section B image asset on disk: ${diskPath}`);
+    }
+    const isPng = rel.toLowerCase().endsWith('.png');
+    const buf = isPng
+      ? await sharp(diskPath)
+          .flatten({ background: '#ffffff' })
+          .resize({ width: 700, height: 700, fit: 'inside', withoutEnlargement: true })
+          .grayscale()
+          .png({ compressionLevel: 9 })
+          .toBuffer()
+      : await sharp(diskPath)
+          .flatten({ background: '#ffffff' })
+          .resize({ width: 960, height: 960, fit: 'inside', withoutEnlargement: true })
+          .grayscale()
+          .jpeg({ quality: 82, mozjpeg: true })
+          .toBuffer();
+    map[rel] = `data:${isPng ? 'image/png' : 'image/jpeg'};base64,${buf.toString('base64')}`;
+  }
+  return map;
+}
+
+const BASE_PRINT_CSS = `
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+  * {
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #e2e8f0;
+    color: #000000;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  .page {
+    width: 210mm;
+    height: 297mm;
+    margin: 10px auto;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+    page-break-after: always;
+    break-after: page;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.16);
+  }
+  .page.loose-sheet { padding: 7mm 8mm; }
+  .page.verso-page { padding: 7mm 9mm 7mm 6mm; }
+  .page.recto-page { padding: 7mm 6mm 7mm 9mm; }
+  .page.cover-page { padding: 0; }
+  .page-body-full {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .interior-monochrome {
+    color: #000000;
+    background: #ffffff;
+  }
+  .header-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 3px;
+    margin-bottom: 6px;
+    flex-shrink: 0;
+    gap: 8px;
+  }
+  .header-badge {
+    background: #000000;
+    color: #ffffff;
+    padding: 1.8px 6.5px;
+    border-radius: 2px;
+    font-family: 'Inter', sans-serif;
+    font-size: 7.9pt;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.35px;
+    white-space: nowrap;
+  }
+  .header-right {
+    font-family: 'Inter', sans-serif;
+    font-size: 7.7pt;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #000000;
+    white-space: nowrap;
+  }
+  .page-footer-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1.0px solid #000000;
+    padding-top: 3px;
+    margin-top: 4px;
+    flex-shrink: 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 7.0pt;
+    color: #000000;
+  }
+  .footer-page-num {
+    font-weight: 900;
+    font-size: 7.5pt;
+    white-space: nowrap;
+  }
+  .footer-quip {
+    font-weight: 600;
+    font-style: italic;
+    color: #000000;
+  }
+  .task-line, .wb-ruled-line {
+    height: 8.5mm !important;
+    flex: none !important;
+    border-bottom: 0.95px solid #000000;
+    width: 100%;
+    margin: 0;
+    box-sizing: border-box;
+    background: transparent;
+  }
+  svg { display: block; width: 100%; height: 100%; }
+  svg g { opacity: 1 !important; }
+  @media print {
+    html, body { background: #ffffff !important; }
+    .page { margin: 0 !important; box-shadow: none !important; }
+    .page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
+  }
+  ${getGcseBackCoverCss()}
+`;
+
+function renderFooter(pageNum, text, totalPages) {
+  const isEven = pageNum % 2 === 0;
+  return isEven
+    ? `<div class="page-footer-strip">
+         <span class="footer-page-num" style="margin-right: 8px;">${pageNum}/${totalPages}</span>
+         <span class="footer-quip" style="text-align: right; flex: 1;">${esc(text)}</span>
+       </div>`
+    : `<div class="page-footer-strip">
+         <span class="footer-quip" style="text-align: left; flex: 1; margin-right: 8px;">${esc(text)}</span>
+         <span class="footer-page-num">${pageNum}/${totalPages}</span>
+       </div>`;
+}
+
+function renderHeaderBar(badgeText, rightText) {
+  return `
+    <div class="header-bar">
+      <span class="header-badge">${badgeText}</span>
+      <span class="header-right">${rightText}</span>
+    </div>`;
+}
+
+function renderLooseSourcePanel({ src, examCode, imgMap, qr, layout, stripGloss }) {
+  const hasImage = Boolean(src.image && imgMap[src.image]);
+  const mode = layout || (hasImage ? 'photo_only' : 'text_only');
+  const cleanQuote =
+    typeof stripGloss === 'function' ? stripGloss(src) : String(src.text || '').trim();
+
+  const topMeta = `
+    <div style="flex-shrink: 0;">
+      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5px solid #000000; padding-bottom: 2px; margin-bottom: 3px;">
+        <strong style="font-family: 'Inter', sans-serif; font-size: 9.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; color: #000000;">${esc(src.tag)}</strong>
+        <span style="font-family: 'Inter', sans-serif; font-size: 7.9pt; font-weight: 800; color: #000000;">Edexcel ${esc(examCode)}</span>
+      </div>
+      <div style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-style: italic; line-height: 1.24; color: #000000;">
+        ${esc(sanitizeArchiveText(src.provenance))}
+      </div>
+    </div>`;
+
+  let centreHtml = '';
+  if (mode === 'photo_only' && hasImage) {
+    // Centred photograph with wide white pen-annotation margins & ZERO explanatory background paragraph
+    centreHtml = `
+      <div style="flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 6px 24mm;">
+        <img src="${imgMap[src.image]}" alt="${esc(src.heading)}" style="max-width: 82mm; max-height: 56mm; width: auto; height: auto; object-fit: contain; filter: grayscale(100%) contrast(1.1); display: block; margin: 0 auto; border: none;" />
+      </div>`;
+  } else if (mode === 'image_and_translation' && hasImage) {
+    // Foreign-language archival document scan + verbatim English translation centred at 126mm
+    centreHtml = `
+      <div style="flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 4px 0;">
+        <div style="width: 126mm; max-width: 126mm; border: 1.2px solid #000000; border-top: 2.5px solid #000000; padding: 7px 12px; background: #ffffff;">
+          <img src="${imgMap[src.image]}" alt="${esc(src.heading)}" style="max-height: 27mm; max-width: 58mm; width: auto; height: auto; object-fit: contain; display: block; margin: 0 auto 5px; border: none; filter: grayscale(100%) contrast(1.12);" />
+          <div style="font-family: 'Lora', Georgia, serif; font-size: 9.1pt; line-height: 1.38; color: #000000; text-align: left; border-top: 0.8px solid #cbd5e1; padding-top: 4px;">
+            ${esc(cleanQuote)}
+          </div>
+        </div>
+      </div>`;
+  } else {
+    // Text-only primary extract centred at 126mm (~34mm clean white annotation margin each side)
+    centreHtml = `
+      <div style="flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 6px 0;">
+        <div style="width: 126mm; max-width: 126mm; border: 1.2px solid #000000; border-top: 2.5px solid #000000; padding: 10px 14px; background: #ffffff;">
+          <div style="font-family: 'Lora', Georgia, serif; font-size: 9.6pt; line-height: 1.44; color: #000000;">
+            ${esc(cleanQuote)}
+          </div>
+        </div>
+      </div>`;
+  }
+
+  return `
+    <div style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 7px 0;">
+      ${topMeta}
+      ${centreHtml}
+      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; flex-shrink: 0;">
+        ${renderQrBadgeV3(qr.url, qr.label, 14.5)}
+      </div>
+    </div>`;
+}
+
+function writeDualHtml(unitId, fileName, html) {
+  const pubDir = path.join(ROOT, 'public', 'units', unitId);
+  const unitDir = path.join(ROOT, 'units', unitId);
+  fs.mkdirSync(pubDir, { recursive: true });
+  fs.mkdirSync(unitDir, { recursive: true });
+  const pubPath = path.join(pubDir, fileName);
+  const unitPath = path.join(unitDir, fileName);
+  fs.writeFileSync(pubPath, html, 'utf8');
+  fs.writeFileSync(unitPath, html, 'utf8');
+  return { pubPath, unitPath };
+}
+
+function writePdfAtomic(pdfPath, buf) {
+  fs.mkdirSync(path.dirname(pdfPath), { recursive: true });
+  const tmp = `${pdfPath}.tmp.${process.pid}`;
+  fs.writeFileSync(tmp, buf);
+  try { fs.unlinkSync(pdfPath); } catch (_) {}
+  fs.renameSync(tmp, pdfPath);
+}
+
+async function compilePaper3SectionBPack(config) {
+  const {
+    unitId,
+    unitTitle,
+    dateRange,
+    examCode,
+    optionLabel,
+    hubBase = 'https://historystep.co.uk',
+    sectionBData: rawSb,
+    ktMeta,
+    images,
+    extraBannedPatterns = [],
+    stripSourceGloss,
+  } = config;
+
+  const sectionB = normalizeSectionBData(rawSb);
+  const unitData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${unitId}.json`), 'utf8'));
+  const lessonMap = Object.fromEntries((unitData.lessons || []).map((l) => [l.id, l]));
+  const imgMap = await buildCompressedImageMap(images);
+  const checkOverflowsScript = path.join(ROOT, 'scripts', 'check_overflows.cjs');
+
+  // --- Deliverable A: 8-page Loose Duplex Source & Interpretation Insert ---
+  const insertPages = [];
+  for (const meta of ktMeta) {
+    const sb = sectionB[meta.ktId];
+    if (!sb) throw new Error(`Missing Section B data for ${meta.ktId}`);
+
+    insertPages.push(`
+  <div class="page loose-sheet interior-monochrome" id="page-${meta.insertFront}">
+    <div class="page-body-full">
+      ${renderHeaderBar(
+        `SECTION B LOOSE INSERT &bull; KEY TOPIC ${meta.ktNum}`,
+        `Sources B &amp; C &bull; Use Beside Answer Booklet pp. ${meta.bookletStart}&ndash;${meta.bookletEnd}`,
+      )}
+      <div style="flex-shrink: 0; margin-bottom: 5px;">
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.2pt; font-weight: 800; line-height: 1.24; color: #000000; margin-bottom: 4px;">
+          3(a) ${formatMarksNowrap(esc(cleanStem(sb.q3a.stem)) + ' [8 marks]')}
+        </div>
+        <div style="border-top: 1.1px solid #000000; border-bottom: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 4px 8px; font-family: 'Inter', sans-serif; font-size: 8.4pt; line-height: 1.26; color: #000000;">
+          Lay this loose sheet beside your Answer Booklet. <strong>Annotate directly around Sources B and C</strong> with arrows and pen notes before answering Question 3(a).
+        </div>
+      </div>
+
+      <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
+        ${renderLooseSourcePanel({
+          src: sb.sourceB,
+          examCode,
+          imgMap,
+          qr: meta.qrB,
+          layout: meta.sourceBLayout,
+          stripGloss: stripSourceGloss,
+        })}
+        <div style="border-top: 1.8px solid #000000; flex-shrink: 0;"></div>
+        ${renderLooseSourcePanel({
+          src: sb.sourceC,
+          examCode,
+          imgMap,
+          qr: meta.qrC,
+          layout: meta.sourceCLayout,
+          stripGloss: stripSourceGloss,
+        })}
+      </div>
+
+      ${renderFooter(
+        meta.insertFront,
+        `Key Topic ${meta.ktNum} (${meta.dateRange}) • Loose Source Sheet • Pair with Answer Booklet pp. ${meta.bookletStart}–${meta.bookletEnd} • HistoryStep`,
+        8,
+      )}
+    </div>
+  </div>`);
+
+    const maxLen = Math.max(String(sb.interp1.text || '').length, String(sb.interp2.text || '').length);
+    const interpFontPt = maxLen > 620 ? '9.15pt' : maxLen > 570 ? '9.35pt' : '9.55pt';
+    const interpLineH = maxLen > 620 ? '1.36' : '1.40';
+
+    insertPages.push(`
+  <div class="page loose-sheet interior-monochrome" id="page-${meta.insertBack}">
+    <div class="page-body-full">
+      ${renderHeaderBar(
+        `SECTION B LOOSE INSERT &bull; KEY TOPIC ${meta.ktNum}`,
+        `Interpretations 1 &amp; 2 &bull; Use for Q3(b), Q3(c) &amp; Q3(d)`,
+      )}
+      <div style="flex-shrink: 0; margin-bottom: 4px;">
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.8pt; font-weight: 900; line-height: 1.18; color: #000000; margin-bottom: 2px;">
+          Enquiry Focus: Differing Views on ${esc(String(sb.enquiryTopic || '').replace(/^The\s+/, 'the '))}
+        </div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 8.3pt; line-height: 1.24; color: #000000; border-bottom: 1.1px solid #000000; padding-bottom: 4px;">
+          Annotate all around both centred interpretations below with arrows and pen notes, then lay this sheet flat beside <strong>Answer Booklet pp. ${meta.bookletStart + 1}&ndash;${meta.bookletEnd}</strong> to answer Q3(b), Q3(c) and Q3(d).
+        </div>
+      </div>
+
+      <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
+        <div style="flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 6px 0;">
+          <div style="width: 120mm; max-width: 120mm; border: 1.2px solid #000000; border-top: 2.5px solid #000000; padding: 7px 11px; background: #ffffff;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 9.1pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px; color: #000000; margin-bottom: 1.5px;">${esc(sb.interp1.tag)}</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 8.1pt; font-style: italic; color: #000000; border-bottom: 0.9px solid #000000; padding-bottom: 2.5px; margin-bottom: 4.5px;">${esc(sb.interp1.author)}</div>
+            <div style="font-family: 'Lora', Georgia, serif; font-size: ${interpFontPt}; line-height: ${interpLineH}; color: #000000;">&ldquo;${esc(stripOuterQuotes(sb.interp1.text))}&rdquo;</div>
+          </div>
+        </div>
+
+        <div style="border-top: 1.8px solid #000000; flex-shrink: 0;"></div>
+
+        <div style="flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 6px 0;">
+          <div style="width: 120mm; max-width: 120mm; border: 1.2px solid #000000; border-top: 2.5px solid #000000; padding: 7px 11px; background: #ffffff;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 9.1pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px; color: #000000; margin-bottom: 1.5px;">${esc(sb.interp2.tag)}</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 8.1pt; font-style: italic; color: #000000; border-bottom: 0.9px solid #000000; padding-bottom: 2.5px; margin-bottom: 4.5px;">${esc(sb.interp2.author)}</div>
+            <div style="font-family: 'Lora', Georgia, serif; font-size: ${interpFontPt}; line-height: ${interpLineH}; color: #000000;">&ldquo;${esc(stripOuterQuotes(sb.interp2.text))}&rdquo;</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="flex-shrink: 0; border-top: 1.8px solid #000000; padding-top: 5px; margin-bottom: 2px;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.9pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 3px;">
+          Quick Source Reminder for Q3(c) &bull; Full Annotated Sources B &amp; C on Reverse (Page ${meta.insertFront})
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-family: 'Inter', sans-serif; font-size: 8.2pt; line-height: 1.28; color: #000000;">
+          <div style="border-left: 3px solid #000000; padding-left: 7px;">
+            <strong>Source B:</strong> ${esc(meta.reminderB)}
+          </div>
+          <div style="border-left: 3px solid #000000; padding-left: 7px;">
+            <strong>Source C:</strong> ${esc(meta.reminderC)}
+          </div>
+        </div>
+      </div>
+
+      ${renderFooter(
+        meta.insertBack,
+        `Key Topic ${meta.ktNum} (${meta.dateRange}) • Loose Interpretations Sheet • Cut or Print Duplex on A4 • HistoryStep`,
+        8,
+      )}
+    </div>
+  </div>`);
+  }
+
+  const insertHtml = `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>${esc(unitTitle)} — Paper 3 Section B Loose Source &amp; Interpretation Insert (8p, ${esc(examCode)})</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&display=swap" rel="stylesheet">
+  <style>${BASE_PRINT_CSS}</style>
+</head>
+<body>
+${insertPages.join('\n')}
+</body>
+</html>`;
+
+  // --- Deliverable B: 20-page Saddle-Stitch Assessment Answer Booklet ---
+  const hubQr = generateQrSvg(`${hubBase}/?unit=${unitId}`);
+  const suiteRows = ktMeta
+    .map((m) => {
+      const sb = sectionB[m.ktId];
+      return `
+      <tr>
+        <td style="padding: 6px 8px; border-top: 1px solid #cbd5e1; border-right: 1px solid #cbd5e1; font-weight: 900; white-space: nowrap;">${m.ktId} (${esc(m.dateRange)})</td>
+        <td style="padding: 6px 8px; border-top: 1px solid #cbd5e1; border-right: 1px solid #cbd5e1;">${esc(sb.enquiryTopic)}</td>
+        <td style="padding: 6px 8px; border-top: 1px solid #cbd5e1; border-right: 1px solid #cbd5e1; text-align: center; font-weight: 800; white-space: nowrap;">pp. ${m.bookletStart}&ndash;${m.bookletEnd}</td>
+        <td style="padding: 6px 8px; border-top: 1px solid #cbd5e1; border-right: 1px solid #cbd5e1; text-align: center; font-weight: 800; white-space: nowrap;">Insert pp. ${m.insertFront}&ndash;${m.insertBack}</td>
+        <td style="padding: 6px 8px; border-top: 1px solid #cbd5e1; text-align: center; font-weight: 800; white-space: nowrap;">/ 36</td>
+      </tr>`;
+    })
+    .join('');
+
+  const frontCover = `
+  <div class="page cover-page" id="page-1" data-department-name="The History Department">
+    <div style="width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: space-between; background: #ffffff;">
+      <div>
+        <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 58%, #334155 100%); color: #ffffff; padding: 14mm 16mm 12mm; border-bottom: 5px solid #b45309;">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10mm;">
+            <div>
+              <div style="font-family: 'Inter', sans-serif; font-size: 9.0pt; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #fcd34d;">
+                Pearson Edexcel GCSE History &bull; Paper 3 ${esc(optionLabel)}
+              </div>
+              <div style="font-family: 'Inter', sans-serif; font-size: 8.6pt; font-weight: 600; color: #e2e8f0; margin-top: 2px;">
+                <span class="school-brand-target">The History Department</span> &bull; Companion Tier 3 Assessment Pack
+              </div>
+            </div>
+            <div style="border: 1.5px solid #fcd34d; color: #fcd34d; padding: 5px 10px; border-radius: 3px; font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap;">
+              4 Unseen Suites &bull; 20 Pages
+            </div>
+          </div>
+
+          <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 27pt; font-weight: 900; line-height: 1.1; margin: 0 0 6px 0; color: #ffffff;">
+            ${esc(unitTitle)}
+          </h1>
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 16.0pt; font-weight: 700; line-height: 1.24; color: #f8fafc; margin-bottom: 10px;">
+            Paper 3 Section B Assessment Booklet (${esc(dateRange)})
+          </div>
+          <p style="font-family: 'Lora', Georgia, serif; font-size: 10.6pt; line-height: 1.48; color: #e2e8f0; margin: 0; max-width: 166mm;">
+            4 Complete Unseen Section B Exam Suites (KT1&ndash;KT4) &bull; 32 Marks + 4 SPaG per Suite &bull; Paired with the 8-Page Loose Source &amp; Interpretation Insert &bull; Zero Overlap with the 12-Page Classroom Workbooks.
+          </p>
+        </div>
+
+        <div style="padding: 10mm 16mm 0;">
+          <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 9mm;">
+            <div style="border: 1.4px solid #0f172a; border-top: 4px solid #b45309; padding: 8px 9px; background: #fffbeb;">
+              <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; color: #92400e; text-transform: uppercase;">Q3(a) &bull; AO3</div>
+              <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 14pt; font-weight: 900; color: #0f172a;">8 Marks</div>
+              <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; color: #334155; line-height: 1.25;">Source Utility (Sources B &amp; C) &bull; 12&ndash;15 Mins</div>
+            </div>
+            <div style="border: 1.4px solid #0f172a; border-top: 4px solid #0369a1; padding: 8px 9px; background: #f0f9ff;">
+              <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; color: #075985; text-transform: uppercase;">Q3(b) &bull; AO4</div>
+              <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 14pt; font-weight: 900; color: #0f172a;">4 Marks</div>
+              <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; color: #334155; line-height: 1.25;">Main Difference Between Views &bull; 5 Mins</div>
+            </div>
+            <div style="border: 1.4px solid #0f172a; border-top: 4px solid #0f766e; padding: 8px 9px; background: #f0fdfa;">
+              <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; color: #115e59; text-transform: uppercase;">Q3(c) &bull; AO4</div>
+              <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 14pt; font-weight: 900; color: #0f172a;">4 Marks</div>
+              <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; color: #334155; line-height: 1.25;">Why Historians&rsquo; Views Differ &bull; 5 Mins</div>
+            </div>
+            <div style="border: 1.4px solid #0f172a; border-top: 4px solid #1e293b; padding: 8px 9px; background: #f8fafc;">
+              <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; color: #1e293b; text-transform: uppercase;">Q3(d) &bull; AO4 + SPaG</div>
+              <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 14pt; font-weight: 900; color: #0f172a;">16 + 4</div>
+              <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; color: #334155; line-height: 1.25;">Evaluative Essay &amp; Verdict &bull; 25 Mins</div>
+            </div>
+          </div>
+
+          <div style="font-family: 'Inter', sans-serif; font-size: 9.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em; color: #0f172a; margin-bottom: 5px;">
+            Assessment Suite Contents &amp; Loose Insert Map
+          </div>
+          <table style="width: 100%; border-collapse: collapse; border: 1.4px solid #0f172a; font-family: 'Inter', sans-serif; font-size: 8.6pt; line-height: 1.32; margin-bottom: 8mm;">
+            <thead>
+              <tr style="background: #0f172a; color: #ffffff;">
+                <th style="text-align: left; padding: 6px 8px; border-right: 1px solid #475569;">Key Topic</th>
+                <th style="text-align: left; padding: 6px 8px; border-right: 1px solid #475569;">Unified Section B Enquiry Focus</th>
+                <th style="text-align: center; padding: 6px 8px; border-right: 1px solid #475569;">Booklet</th>
+                <th style="text-align: center; padding: 6px 8px; border-right: 1px solid #475569;">Loose Insert</th>
+                <th style="text-align: center; padding: 6px 8px;">Score</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${suiteRows}
+              <tr style="background: #f8fafc;">
+                <td style="padding: 6px 8px; border-top: 1.2px solid #0f172a; border-right: 1px solid #cbd5e1; font-weight: 800;">Extra Space</td>
+                <td style="padding: 6px 8px; border-top: 1.2px solid #0f172a; border-right: 1px solid #cbd5e1;">Additional Exam Continuation &amp; Redrafting Lines</td>
+                <td style="padding: 6px 8px; border-top: 1.2px solid #0f172a; border-right: 1px solid #cbd5e1; text-align: center; font-weight: 800;">pp. 18&ndash;19</td>
+                <td style="padding: 6px 8px; border-top: 1.2px solid #0f172a; border-right: 1px solid #cbd5e1; text-align: center;">&mdash;</td>
+                <td style="padding: 6px 8px; border-top: 1.2px solid #0f172a; text-align: center;">&mdash;</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div style="border-left: 4px solid #b45309; background: #f8fafc; padding: 8px 12px; font-family: 'Inter', sans-serif; font-size: 8.8pt; line-height: 1.4; color: #0f172a; margin-bottom: 9mm;">
+            <strong>Exam-Condition Rule &mdash; Zero Page Flipping:</strong> Place the matching 2-page <strong>Loose Source &amp; Interpretation Insert</strong> flat beside this Answer Booklet before starting. Annotate directly around Sources B &amp; C and Interpretations 1 &amp; 2 on the loose sheet while writing your timed responses here.
+          </div>
+
+          <div style="border: 1.5px solid #0f172a; padding: 10px 14px; background: #ffffff;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 8.3pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.08em; color: #0f172a; margin-bottom: 9px;">
+              Candidate Details &bull; Keep Booklet for Mock Revision
+            </div>
+            <div style="display: grid; grid-template-columns: 1.4fr 1fr; gap: 14px 18px; font-family: 'Inter', sans-serif; font-size: 9.2pt; font-weight: 700; color: #0f172a;">
+              <div style="border-bottom: 1.2px solid #0f172a; padding-bottom: 14px;">Pupil Name:</div>
+              <div style="border-bottom: 1.2px solid #0f172a; padding-bottom: 14px;">Class / Group:</div>
+              <div style="border-bottom: 1.2px solid #0f172a; padding-bottom: 14px;">Teacher:</div>
+              <div style="border-bottom: 1.2px solid #0f172a; padding-bottom: 14px;">Target Grade:</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="padding: 6mm 16mm 7mm; border-top: 1.2px solid #cbd5e1; display: flex; justify-content: space-between; align-items: center; gap: 14px;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; line-height: 1.38; color: #334155;">
+          <strong style="color: #0f172a;">HistoryStep Independent Curriculum Press</strong> &bull; <code>historystep.co.uk</code><br>
+          Digital source audio tours &amp; Exam Trainer models link straight from the QR badges on the Loose Insert. Saddle-stitch A3 booklet: 5 sheets, 20 pages.
+        </div>
+        <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
+          <div style="width: 16mm; height: 16mm; border: 1.1px solid #0f172a; padding: 1px; background: #ffffff;">${hubQr}</div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 800; color: #0f172a; line-height: 1.2; text-transform: uppercase;">Digital<br>Hub</div>
+        </div>
+      </div>
+    </div>
+  </div>`;
+
+  const bookletPages = [frontCover];
+  for (const meta of ktMeta) {
+    const sb = sectionB[meta.ktId];
+    const p0 = meta.bookletStart;
+    const p1 = p0 + 1;
+    const p2 = p0 + 2;
+    const p3 = p0 + 3;
+    const targetNum = detectTargetInterpNum(sb.q3d.stem);
+    const otherNum = targetNum === 1 ? 2 : 1;
+
+    // Verso: Q3(a) Utility [8m]
+    bookletPages.push(`
+  <div class="page verso-page interior-monochrome" id="page-${p0}">
+    <div class="page-body-full">
+      ${renderHeaderBar(`KEY TOPIC ${meta.ktNum} &bull; QUESTION 3(a) &bull; SOURCE UTILITY`, '8 Marks &bull; 12&ndash;15 Mins')}
+      <div data-v3-step1 style="flex-shrink: 0; margin-bottom: 4px;">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 3px;">
+          <strong style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 900; text-transform: uppercase;">Use your Loose Insert &bull; Page ${meta.insertFront} (Sources B &amp; C)</strong>
+          <span style="font-family: 'Inter', sans-serif; font-size: 9.0pt; font-weight: 900; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 8</span>
+        </div>
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.1pt; font-weight: 800; line-height: 1.24; color: #000000; margin-bottom: 4px;">
+          3(a) ${formatMarksNowrap(esc(cleanStem(sb.q3a.stem)) + ' [8 marks]')}
+        </div>
+        <div style="border-top: 1.1px solid #000000; border-bottom: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 4px 8px; font-family: 'Inter', sans-serif; font-size: 8.4pt; line-height: 1.26; color: #000000;">
+          Evaluate <strong>Source B</strong> and <strong>Source C</strong> separately using your Loose Insert (p. ${meta.insertFront}): integrate <strong>Content + 1 specific Provenance point (Nature, Origin, or Purpose) + Contextual Knowledge.</strong> Do not compare sources or add an overall conclusion. <em>(Extra lines pp. 18&ndash;19.)</em>
+        </div>
+      </div>
+      <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
+      ${renderFooter(p0, `KT${meta.ktNum} Assessment Suite • Q3(a) Source Utility (8m) • Keep Insert p. ${meta.insertFront} Beside Booklet`, 20)}
+    </div>
+  </div>`);
+
+    // Recto: Q3(b) [4m] + Q3(c) [4m]
+    bookletPages.push(`
+  <div class="page recto-page interior-monochrome" id="page-${p1}">
+    <div class="page-body-full">
+      ${renderHeaderBar(`KEY TOPIC ${meta.ktNum} &bull; QUESTIONS 3(b) &amp; 3(c) &bull; INTERPRETATIONS (AO4)`, '4 + 4 Marks &bull; 10 Mins')}
+
+      <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 2px; flex-shrink: 0;">
+          <strong style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 900; text-transform: uppercase;">Question 3(b) &bull; Main Difference (4 Marks &bull; 5 Mins) &bull; Insert p. ${meta.insertBack}</strong>
+          <span style="font-family: 'Inter', sans-serif; font-size: 8.9pt; font-weight: 900; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
+        </div>
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.85pt; font-weight: 800; line-height: 1.24; color: #000000; margin-bottom: 3px; flex-shrink: 0;">
+          3(b) ${formatMarksNowrap(esc(cleanStem(sb.q3b.stem)) + ' [4 marks]')}
+        </div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 8.2pt; line-height: 1.24; color: #000000; border-top: 0.9px solid #000000; border-bottom: 0.9px solid #000000; padding: 2.5px 0; margin-bottom: 3px; flex-shrink: 0;">
+          <strong>AO4 Rule:</strong> State ONE main difference in overall argument, then back BOTH interpretations with brief exact quotes. Zero provenance or own knowledge.
+        </div>
+        <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
+      </div>
+
+      <div style="border-top: 1.8px solid #000000; margin: 7px 0; flex-shrink: 0;"></div>
+
+      <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 2px; flex-shrink: 0;">
+          <strong style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 900; text-transform: uppercase;">Question 3(c) &bull; Why Views Differ (4 Marks &bull; 5 Mins) &bull; Insert p. ${meta.insertBack}</strong>
+          <span style="font-family: 'Inter', sans-serif; font-size: 8.9pt; font-weight: 900; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
+        </div>
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.85pt; font-weight: 800; line-height: 1.24; color: #000000; margin-bottom: 3px; flex-shrink: 0;">
+          3(c) ${formatMarksNowrap(esc(cleanStem(sb.q3c.stem)) + ' [4 marks]')}
+        </div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 8.2pt; line-height: 1.24; color: #000000; border-top: 0.9px solid #000000; border-bottom: 0.9px solid #000000; padding: 2.5px 0; margin-bottom: 3px; flex-shrink: 0;">
+          <strong>Link Sources to Interpretations:</strong> Match contrasting Sources B &amp; C (Insert p. ${meta.insertFront} / reminder p. ${meta.insertBack}) to Interpretations 1 &amp; 2 with brief quotes. Never guess author bias.
+        </div>
+        <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
+      </div>
+
+      ${renderFooter(p1, `KT${meta.ktNum} Assessment Suite • Q3(b) & Q3(c) Interpretations (4+4m) • Insert p. ${meta.insertBack}`, 20)}
+    </div>
+  </div>`);
+
+    // Verso: Q3(d) Planning & Essay (1 of 2)
+    bookletPages.push(`
+  <div class="page verso-page interior-monochrome" id="page-${p2}">
+    <div class="page-body-full">
+      ${renderHeaderBar(`KEY TOPIC ${meta.ktNum} &bull; QUESTION 3(d) &bull; EVALUATIVE ESSAY (1 OF 2)`, '16 Marks + 4 SPaG &bull; 25 Mins')}
+      <div data-v3-step1 style="flex-shrink: 0; margin-bottom: 4px;">
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.1pt; font-weight: 800; line-height: 1.24; color: #000000; margin-bottom: 4px;">
+          3(d) ${formatMarksNowrap(esc(cleanStem(sb.q3d.stem)) + ' [16 marks + 4 SPaG]')}
+        </div>
+        <div style="border-top: 1.1px solid #000000; border-bottom: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 4px 8px; font-family: 'Inter', sans-serif; font-size: 8.35pt; line-height: 1.26; color: #000000; margin-bottom: 6px;">
+          Use your Loose Insert (p. ${meta.insertBack}). Evaluate <strong>BOTH Interpretation ${targetNum} and Interpretation ${otherNum}</strong> with precise contextual knowledge, note <strong>how each historian conveys their view</strong>, and sustain a justified verdict.
+        </div>
+
+        <table style="width: 100%; border-collapse: collapse; table-layout: fixed; border: 1.2px solid #000000; margin-bottom: 6px;">
+          <thead>
+            <tr style="border-bottom: 1.2px solid #000000; background: #ffffff;">
+              <th style="font-family: 'Inter', sans-serif; font-size: 8.3pt; font-weight: 900; text-transform: uppercase; text-align: left; padding: 3.5px 7px; border-right: 1px solid #000000;">Support Interp ${targetNum}</th>
+              <th style="font-family: 'Inter', sans-serif; font-size: 8.3pt; font-weight: 900; text-transform: uppercase; text-align: left; padding: 3.5px 7px; border-right: 1px solid #000000;">Evaluate Interp ${otherNum}</th>
+              <th style="font-family: 'Inter', sans-serif; font-size: 8.3pt; font-weight: 900; text-transform: uppercase; text-align: left; padding: 3.5px 7px;">My Criteria &amp; Verdict</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="height: 24mm; border-right: 1px solid #000000; padding: 4px 7px; vertical-align: top;">&nbsp;</td>
+              <td style="height: 24mm; border-right: 1px solid #000000; padding: 4px 7px; vertical-align: top;">&nbsp;</td>
+              <td style="height: 24mm; padding: 4px 7px; vertical-align: top;">&nbsp;</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div style="font-family: 'Inter', sans-serif; font-size: 8.4pt; font-weight: 800; color: #000000;">
+          Begin your essay below (continues on facing page &bull; extra lines pp. 18&ndash;19):
+        </div>
+      </div>
+      <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
+      ${renderFooter(p2, `KT${meta.ktNum} Assessment Suite • Q3(d) Planning & Essay (1 of 2) • Insert p. ${meta.insertBack}`, 20)}
+    </div>
+  </div>`);
+
+    // Recto: Q3(d) Continued & Final Verdict (2 of 2)
+    bookletPages.push(`
+  <div class="page recto-page interior-monochrome" id="page-${p3}">
+    <div class="page-body-full">
+      ${renderHeaderBar(`KEY TOPIC ${meta.ktNum} &bull; QUESTION 3(d) CONTINUED &amp; FINAL VERDICT (2 OF 2)`, 'AO4: &nbsp;&nbsp;&nbsp;/ 16 &nbsp;|&nbsp; SPaG: &nbsp;&nbsp;/ 4 &nbsp;|&nbsp; Total: &nbsp;&nbsp;&nbsp;/ 20')}
+      <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; margin-bottom: 5px;"></div>
+      <div style="border: 1.3px solid #000000; border-radius: 2px; padding: 5.5px 9px; background: #ffffff; display: flex; justify-content: space-between; align-items: center; gap: 10px; font-family: 'Inter', sans-serif; font-size: 8.0pt; flex-shrink: 0;">
+        <div style="display: flex; gap: 9px; flex-wrap: wrap; align-items: center;">
+          <strong>Level 4 Check:</strong>
+          <span>[ &nbsp; ] Criteria Stated</span>
+          <span>[ &nbsp; ] Both Ints &amp; How Conveyed</span>
+          <span>[ &nbsp; ] Contextual Proof</span>
+          <span>[ &nbsp; ] Sustained Verdict</span>
+        </div>
+        <div style="white-space: nowrap; font-weight: 900;">
+          Suite Total: &nbsp;&nbsp;&nbsp; / 36
+        </div>
+      </div>
+      ${renderFooter(p3, `KT${meta.ktNum} Assessment Suite Complete • Record Marks on Back Cover Ledger (p. 20)`, 20)}
+    </div>
+  </div>`);
+  }
+
+  for (const extraP of [18, 19]) {
+    const cls = extraP % 2 === 0 ? 'verso-page' : 'recto-page';
+    bookletPages.push(`
+  <div class="page ${cls} interior-monochrome" id="page-${extraP}">
+    <div class="page-body-full">
+      ${renderHeaderBar('SECTION B ASSESSMENT PACK &bull; CONTINUATION &amp; REDRAFTING', 'KT / Q: ___________')}
+      <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
+      ${renderFooter(extraP, 'Label Key Topic and Question Number clearly (e.g. KT2 Q3d) • Additional Exam Continuation Lines • HistoryStep', 20)}
+    </div>
+  </div>`);
+  }
+
+  const ledgerRows = ktMeta
+    .map(
+      (m) => `
+      <tr>
+        <td style="padding: 7px 8px; border-top: 1px solid #000000; border-right: 1px solid #000000; font-weight: 900;">${m.ktId} (${esc(m.dateRange)})</td>
+        <td style="padding: 7px 8px; border-top: 1px solid #000000; border-right: 1px solid #000000; text-align: center;">&nbsp;&nbsp;&nbsp; / 8</td>
+        <td style="padding: 7px 8px; border-top: 1px solid #000000; border-right: 1px solid #000000; text-align: center;">&nbsp;&nbsp;&nbsp; / 4</td>
+        <td style="padding: 7px 8px; border-top: 1px solid #000000; border-right: 1px solid #000000; text-align: center;">&nbsp;&nbsp;&nbsp; / 4</td>
+        <td style="padding: 7px 8px; border-top: 1px solid #000000; border-right: 1px solid #000000; text-align: center;">&nbsp;&nbsp;&nbsp; / 16</td>
+        <td style="padding: 7px 8px; border-top: 1px solid #000000; border-right: 1px solid #000000; text-align: center;">&nbsp;&nbsp;&nbsp; / 4</td>
+        <td style="padding: 7px 8px; border-top: 1px solid #000000; text-align: center; font-weight: 900;">&nbsp;&nbsp;&nbsp;&nbsp; / 36</td>
+      </tr>`,
+    )
+    .join('');
+
+  bookletPages.push(`
+  <div class="page recto-page interior-monochrome" id="page-20" data-department-name="The History Department">
+    <div class="page-body-full" style="display: flex; flex-direction: column;">
+      <div style="flex-shrink: 0;">
+        <div style="border-bottom: 3px solid #0f172a; padding-bottom: 6px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: flex-end; gap: 12px;">
+          <div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.1em; color: #b45309;">
+              Pearson Edexcel ${esc(examCode)} &bull; Outside Back Cover
+            </div>
+            <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 19pt; font-weight: 900; margin: 2px 0 0; color: #0f172a;">
+              Section B Assessment Progress Record
+            </h2>
+          </div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 8.4pt; font-weight: 800; color: #0f172a; white-space: nowrap;">
+            <span class="school-brand-target">The History Department</span>
+          </div>
+        </div>
+
+        <table style="width: 100%; border-collapse: collapse; border: 1.5px solid #000000; font-family: 'Inter', sans-serif; font-size: 9.0pt; margin-bottom: 13px;">
+          <thead>
+            <tr style="background: #0f172a; color: #ffffff;">
+              <th style="padding: 8px 9px; text-align: left; border-right: 1px solid #475569;">Assessment Suite</th>
+              <th style="padding: 8px 9px; text-align: center; border-right: 1px solid #475569;">Q3(a)</th>
+              <th style="padding: 8px 9px; text-align: center; border-right: 1px solid #475569;">Q3(b)</th>
+              <th style="padding: 8px 9px; text-align: center; border-right: 1px solid #475569;">Q3(c)</th>
+              <th style="padding: 8px 9px; text-align: center; border-right: 1px solid #475569;">Q3(d)</th>
+              <th style="padding: 8px 9px; text-align: center; border-right: 1px solid #475569;">SPaG</th>
+              <th style="padding: 8px 9px; text-align: center;">Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${ledgerRows}
+            <tr style="background: #f8fafc;">
+              <td style="padding: 8px 9px; border-top: 1.6px solid #000000; border-right: 1px solid #000000; font-weight: 900;" colspan="6">Overall Course Section B Total (Optional Cumulative Check)</td>
+              <td style="padding: 8px 9px; border-top: 1.6px solid #000000; text-align: center; font-weight: 900;">&nbsp;&nbsp;&nbsp;&nbsp; / 144</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="flex: 1; min-height: 0; display: flex; flex-direction: column; border: 1.5px solid #000000; padding: 11px 13px; margin-bottom: 13px; background: #ffffff;">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.2px solid #000000; padding-bottom: 4px; margin-bottom: 7px; flex-shrink: 0;">
+          <strong style="font-family: 'Inter', sans-serif; font-size: 9.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.04em;">
+            Teacher Feedback &amp; DIRT Action Plan
+          </strong>
+          <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 700;">Date: ______________</span>
+        </div>
+        <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 8.7pt; font-weight: 800; margin-top: 2px; flex-shrink: 0;">Strengths / What Went Well:</div>
+          <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 26mm; display: flex; flex-direction: column;"></div>
+        </div>
+        <div style="flex: 1.15; min-height: 0; display: flex; flex-direction: column; margin-top: 8px;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 8.7pt; font-weight: 800; flex-shrink: 0;">Priority Target / Next Step:</div>
+          <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 30mm; display: flex; flex-direction: column;"></div>
+        </div>
+        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 9px; font-family: 'Inter', sans-serif; font-size: 8.4pt; font-weight: 800; flex-shrink: 0;">
+          <span>DIRT Redraft Completed: &nbsp;[ &nbsp; ] Yes &nbsp;&nbsp; [ &nbsp; ] In Progress</span>
+          <span>Signed: _________________________</span>
+        </div>
+      </div>
+
+      <div style="flex-shrink: 0;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 8.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.05em; color: #0f172a; margin-bottom: 6px;">
+          Paper 3 Section B Assessment Quick-Guide (32 Marks + 4 SPaG)
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin-bottom: 12px;">
+          <div style="border: 1.2px solid #000000; border-top: 3.5px solid #000000; padding: 8px 10px;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 900; text-transform: uppercase; margin-bottom: 3px;">Q3(a) Utility &bull; 8m</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 8.2pt; line-height: 1.34;">
+              Evaluate <strong>Source B</strong> and <strong>Source C</strong> separately: Content + 1 specific Provenance point (Nature, Origin or Purpose) + Contextual Knowledge. Never compare sources or add a conclusion.
+            </div>
+          </div>
+          <div style="border: 1.2px solid #000000; border-top: 3.5px solid #000000; padding: 8px 10px;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 900; text-transform: uppercase; margin-bottom: 3px;">Q3(b&ndash;c) Views &amp; Proof &bull; 4+4m</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 8.2pt; line-height: 1.34;">
+              <strong>3(b):</strong> State ONE clear difference in overall view and quote both extracts (zero provenance). <strong>3(c):</strong> Match contrasting sources (B vs C) to each interpretation to explain why views differ.
+            </div>
+          </div>
+          <div style="border: 1.2px solid #000000; border-top: 3.5px solid #000000; padding: 8px 10px;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 900; text-transform: uppercase; margin-bottom: 3px;">Q3(d) Verdict &bull; 16m + 4 SPaG</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 8.2pt; line-height: 1.34;">
+              Set clear criteria, evaluate <strong>both</strong> interpretations with precise own knowledge, comment on how each historian conveys their view, and deliver a sustained, justified verdict.
+            </div>
+          </div>
+        </div>
+
+        <div style="border: 1.2px solid #000000; padding: 8px 11px; display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 7px;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 8.3pt; line-height: 1.38;">
+            <strong>Revise with HistoryStep Online:</strong> Scan to access interactive source audio tours, Exam Trainer model answers, retrieval quizzes, and flashcards across all four Key Topics.<br>
+            <span style="font-weight: 700;">historystep.co.uk/?unit=${esc(unitId)}</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 7px; flex-shrink: 0;">
+            <div style="width: 17mm; height: 17mm; border: 1.1px solid #000000; padding: 1px; background: #ffffff;">${hubQr}</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; line-height: 1.2;">Full<br>Hub</div>
+          </div>
+        </div>
+
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; color: #334155; text-align: center; line-height: 1.32; margin-bottom: 4px;">
+          Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited.
+        </div>
+        ${renderFooter(20, `${unitTitle} • Paper 3 Section B Assessment Booklet Complete • HistoryStep`, 20)}
+      </div>
+    </div>
+  </div>`);
+
+  const bookletHtml = `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>${esc(unitTitle)} — Paper 3 Section B Assessment Answer Booklet (20p, ${esc(examCode)})</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&display=swap" rel="stylesheet">
+  <style>${BASE_PRINT_CSS}</style>
+</head>
+<body>
+${bookletPages.join('\n')}
+  <script>
+    ${getAutoFillWritingLinesScript()}
+    ${getGcseBackCoverCustomizerScript()}
+    window.addEventListener('DOMContentLoaded', autoFillWritingLines);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(autoFillWritingLines);
+    }
+    if (document.readyState !== 'loading') autoFillWritingLines();
+  </script>
+</body>
+</html>`;
+
+  // --- Deliverable C: Companion Teacher Mark Scheme & Grade 9 WAGOLLs ---
+  const escM = cleanEsc;
+  const formatProse = (text, mode = 'short') => formatSpacedModelHtml(text, '#047857', mode);
+
+  const msSections = ktMeta
+    .map((meta, idx) => {
+      const sb = sectionB[meta.ktId];
+      const capLesson = lessonMap[meta.lessonId];
+      if (!capLesson) throw new Error(`Missing capstone lesson ${meta.lessonId}`);
+      const qs = (capLesson.exam_practice && capLesson.exam_practice.questions) || [];
+
+      const q3a = findQuestionByKind(qs, 'q3a');
+      const q3b = findQuestionByKind(qs, 'q3b');
+      const q3c = findQuestionByKind(qs, 'q3c');
+      const q3d = findQuestionByKind(qs, 'q3d');
+
+      if (!q3a.sources || q3a.sources[0]?.id !== sb.sourceB.id) {
+        throw new Error(`Section B Source B mismatch on ${meta.ktId} (${meta.lessonId}): got ${q3a.sources?.[0]?.id} vs ${sb.sourceB.id}`);
+      }
+
+      const normCheck = normalizePaper3QuestionType(q3a.type);
+      if (normCheck !== 'q3a') throw new Error(`Unexpected q3a normalized type: ${normCheck}`);
+
+      const cleanQrLabel = (lbl) => String(lbl || '').replace(/<br\s*\/?>/gi, ' ');
+
+      return `
+    <div class="q-card ${idx > 0 ? 'break-page' : ''}" style="border-color: #0f284e;">
+      <div class="page-pill-row">
+        <span class="page-pill" style="background: #0f284e;">Loose Insert pp. ${meta.insertFront}&ndash;${meta.insertBack} &bull; Answer Booklet pp. ${meta.bookletStart}&ndash;${meta.bookletEnd}</span>
+        <span class="spec-pill">Key Topic ${meta.ktNum} (${escM(meta.dateRange)}) &bull; Digital Lesson: ${escM(meta.lessonId)}</span>
+      </div>
+      <div class="q-title">Key Topic ${meta.ktNum}: ${escM(sb.title)} &mdash; Section B Mark Scheme (32 Marks + 4 SPaG)</div>
+      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px; line-height: 1.45;">
+        <strong>Unified Enquiry Focus:</strong> ${escM(sb.enquiryTopic)}<br>
+        <strong>Companion QR Links (0% Overlap with 12p Workbook):</strong>
+        <a href="${escM(meta.qrB.url)}" target="_blank" style="color: #047857; font-weight: 700;">Source B (${escM(cleanQrLabel(meta.qrB.label))})</a>
+        &nbsp;&bull;&nbsp;
+        <a href="${escM(meta.qrC.url)}" target="_blank" style="color: #047857; font-weight: 700;">Source C (${escM(cleanQrLabel(meta.qrC.label))})</a>
+      </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Insert p. ${meta.insertFront} / Booklet p. ${meta.bookletStart} &bull; Question 3(a): Source Utility (Sources B &amp; C)</span>
+          <span class="tariff-chip">8 Marks (AO3 Source Evaluation)</span>
+        </div>
+        <div class="stem-line">${escM(sb.q3a.stem)}</div>
+        <div style="font-size: 0.80rem; color: #475569; margin-bottom: 6px;">
+          <strong>Printed Sources:</strong> Source B (<em>${escM(sb.sourceB.heading)}</em>) &amp; Source C (<em>${escM(sb.sourceC.heading)}</em>)
+        </div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(a) Utility Tariff (8 Marks &mdash; AO3):</strong><br>
+          &bull; <strong>Level 1 (1&ndash;2m):</strong> Simple judgements on utility from surface content or undeveloped provenance statements.<br>
+          &bull; <strong>Level 2 (3&ndash;5m):</strong> Reasoned judgements supported by content OR provenance evaluation with some contextual knowledge.<br>
+          &bull; <strong>Level 3 (6&ndash;8m):</strong> Sustained evaluation of <strong>BOTH Sources B and C</strong> separately for the enquiry, balancing Content + 1 specific Provenance point (Nature, Origin, or Purpose) + Contextual Knowledge. Do not compare sources or add an overall conclusion.
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
+          ${formatProse(q3a.model || sb.q3a.model || '', 'utility_8m')}
+        </div>
+      </div>
+
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header">
+          <span>Insert p. ${meta.insertBack} / Booklet p. ${meta.bookletStart + 1} &bull; Question 3(b): Main Difference Between Interpretations 1 &amp; 2</span>
+          <span class="tariff-chip">4 Marks (AO4)</span>
+        </div>
+        <div class="stem-line">${escM(sb.q3b.stem)}</div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(b) Tariff (4 Marks &mdash; AO4):</strong><br>
+          &bull; <strong>Level 1 (1&ndash;2m):</strong> Identifies a surface detail difference or supports only one interpretation.<br>
+          &bull; <strong>Level 2 (3&ndash;4m):</strong> Explains ONE fundamental difference in overall view/argument AND backs BOTH Interpretation 1 and Interpretation 2 with exact quotes or details. Zero provenance or own knowledge.
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
+          ${formatProse(q3b.model || sb.q3b.model || '')}
+        </div>
+      </div>
+
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header">
+          <span>Insert p. ${meta.insertBack} / Booklet p. ${meta.bookletStart + 1} &bull; Question 3(c): Why Interpretations 1 &amp; 2 Give Different Views</span>
+          <span class="tariff-chip">4 Marks (AO4)</span>
+        </div>
+        <div class="stem-line">${escM(sb.q3c.stem)}</div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(c) Tariff (4 Marks &mdash; AO4):</strong><br>
+          Valid reasons include: historians placed different weight on Sources B &amp; C (match Int 1 to one source and Int 2 to the other), asked different historical questions, or focused on different aspects. Back the link with brief quotes from both interpretations and sources for 4/4. Never guess author bias.
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
+          ${formatProse(q3c.model || sb.q3c.model || '')}
+        </div>
+      </div>
+
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header">
+          <span>Insert p. ${meta.insertBack} / Booklet pp. ${meta.bookletStart + 2}&ndash;${meta.bookletEnd} &bull; Question 3(d): Evaluative Essay on Interpretations</span>
+          <span class="tariff-chip">16 Marks (AO4) + 4 SPaG = 20 Marks</span>
+        </div>
+        <div class="stem-line">${escM(sb.q3d.stem)}</div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(d) Tariff (16 Marks + 4 SPaG):</strong><br>
+          &bull; <strong>Level 1 (1&ndash;4m):</strong> Simple agreement/disagreement using generalised statements.<br>
+          &bull; <strong>Level 2 (5&ndash;8m):</strong> Explains agreement/disagreement by selecting points from the extracts with limited own knowledge.<br>
+          &bull; <strong>Level 3 (9&ndash;12m):</strong> Evaluates both interpretations using accurate contextual knowledge to reach a supported judgement.<br>
+          &bull; <strong>Level 4 (13&ndash;16m):</strong> Sustained, criteria-led evaluation judging both interpretations side-by-side with precise own knowledge, showing <strong>how each historian conveys their view (tone, emphasis, or chosen details)</strong>, and delivering a justified verdict.<br>
+          &bull; <strong>SPaG (0&ndash;4m):</strong> Threshold (1m) &bull; Intermediate (2&ndash;3m) &bull; High performance with specialist historical terminology (4m).
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Evaluative Essay WAGOLL (16 / 16 + 4 SPaG):</div>
+          ${formatProse(q3d.model || sb.q3d.model || '', 'evaluative_essay_16m')}
+        </div>
+      </div>
+    </div>`;
+    })
+    .join('\n');
+
+  const msHtml = `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>${escM(unitTitle)} — Paper 3 Section B Assessment Pack Mark Scheme (KT1&ndash;KT4)</title>
+  <style>
+    * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
+    .banner { background: linear-gradient(135deg, #0f172a 0%, #1e293b 65%, #334155 100%); color: #ffffff; padding: 20px 24px; border-radius: 10px; border-bottom: 4px solid #b45309; margin-bottom: 18px; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 16px 18px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
+    .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 5px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 10px; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.80rem; font-weight: 800; color: #047857; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 0.92rem; color: #0f172a; margin-bottom: 7px; line-height: 1.38; }
+    .clue-box { background: #f0fdf4; border-left: 4px solid #059669; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-bottom: 8px; color: #1e293b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 11px 13px; border-radius: 6px; font-size: 0.87rem; line-height: 1.56; color: #0f172a; }
+    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #047857; margin-bottom: 4px; letter-spacing: 0.03em; }
+    .print-btn { background: #0f172a; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
+    ${buildGcseNqtPrintCss('#047857')}
+  </style>
+</head>
+<body>
+  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+    <a href="/?unit=${escM(unitId)}&view=lessons" style="color: #047857; text-decoration: none; font-weight: 700; font-size: 0.9rem;">&larr; Back to ${escM(unitTitle)} Hub</a>
+    <button class="print-btn" onclick="window.print()">Print Section B Mark Scheme &amp; WAGOLLs</button>
+  </div>
+  <div class="banner">
+    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fcd34d; font-weight: 800;">
+      HistoryStep &bull; Companion Tier 3 Paper 3 Section B Assessment Pack &bull; Teacher Mark Scheme
+    </div>
+    <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
+      ${escM(unitTitle)} (${escM(dateRange)}): Key Topics 1&ndash;4 Section B Suites
+    </h1>
+    <div style="font-size: 0.88rem; color: #e2e8f0;">
+      Pearson Edexcel GCSE History Paper 3 ${escM(optionLabel)} &bull; Matches 8p Loose Insert + 20p Answer Booklet Page-for-Page &bull; 16 Calibrated Grade 9 WAGOLLs
+    </div>
+  </div>
+  ${msSections}
+  <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
+  </footer>
+</body>
+</html>`;
+
+  const insertFiles = writeDualHtml(unitId, 'section_b_sources_insert.html', insertHtml);
+  const bookletFiles = writeDualHtml(unitId, 'section_b_assessment_booklet.html', bookletHtml);
+  const msFiles = writeDualHtml(unitId, 'section_b_markscheme.html', msHtml);
+
+  // Strict banned-copy scan across all 3 HTML bodies
+  const banned = [
+    [new RegExp('\\b' + ['Meon', 'cross'].join('') + '\\b', 'i'), 'prohibited school identifier'],
+    [/\bPEELs?\b/i, 'PEEL'],
+    [/\bHinge\b/i, 'Hinge'],
+    [/\bHalo\b/i, 'Halo'],
+    [/two_features/i, 'two_features'],
+    [/COPE Triangle/i, 'COPE Triangle'],
+    [/Mini-Judgement/i, 'Mini-Judgement'],
+    [/placed such (?:high|great) importance/i, 'placed such high importance'],
+    [/events and nature of/i, 'events and nature of'],
+    ...extraBannedPatterns,
+  ];
+  for (const [label, html] of [
+    ['section_b_sources_insert.html', insertHtml],
+    ['section_b_assessment_booklet.html', bookletHtml],
+    ['section_b_markscheme.html', msHtml],
+  ]) {
+    const body = html.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<style[\s\S]*?<\/style>/gi, '');
+    for (const [rx, name] of banned) {
+      if (rx.test(body)) throw new Error(`Banned term "${name}" found in ${label}!`);
+    }
+  }
+
+  const chromePath =
+    process.env.PUPPETEER_EXECUTABLE_PATH ||
+    (fs.existsSync('C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe')
+      ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
+      : undefined);
+
+  const browser = await puppeteer.launch({
+    headless: 'new',
+    executablePath: chromePath,
+    args: ['--allow-file-access-from-files', '--no-sandbox', '--disable-setuid-sandbox'],
+  });
+
+  try {
+    // 1. Loose Insert (8p)
+    const pInsert = await browser.newPage();
+    await pInsert.goto('file:///' + insertFiles.pubPath.replace(/\\/g, '/'), { waitUntil: 'networkidle0', timeout: 60000 });
+    await pInsert.evaluateHandle('document.fonts.ready');
+    execSync(`node "${checkOverflowsScript}" "${insertFiles.unitPath}" --strict`, { stdio: 'inherit' });
+    const insertPdfBuf = await pInsert.pdf({ format: 'A4', printBackground: true, preferCSSPageSize: true, timeout: 120000 });
+    await pInsert.close();
+    const insertPdfPath = path.join(PDFS_DIR, `${unitId}_section_b_sources_insert.pdf`);
+    writePdfAtomic(insertPdfPath, insertPdfBuf);
+
+    const insertParsed = await pdfParse(fs.readFileSync(insertPdfPath));
+    const insertMiB = fs.statSync(insertPdfPath).size / (1024 * 1024);
+    if (insertParsed.numpages !== 8) throw new Error(`Insert expected 8p, got ${insertParsed.numpages}p`);
+    if (insertMiB >= 18) throw new Error(`Insert exceeded 18 MiB (${insertMiB.toFixed(2)} MiB)`);
+    console.log(`✅ Deliverable A (Loose Insert): ${insertParsed.numpages}/8 pages, ${insertMiB.toFixed(2)} MiB -> ${insertPdfPath}`);
+
+    // 2. Answer Booklet (20p)
+    const pBooklet = await browser.newPage();
+    await pBooklet.goto('file:///' + bookletFiles.pubPath.replace(/\\/g, '/'), { waitUntil: 'networkidle0', timeout: 60000 });
+    await pBooklet.evaluateHandle('document.fonts.ready');
+    await pBooklet.evaluate(() => {
+      if (typeof window.autoFillWritingLines === 'function') window.autoFillWritingLines();
+    });
+    execSync(`node "${checkOverflowsScript}" "${bookletFiles.unitPath}" --strict`, { stdio: 'inherit' });
+    const bookletPdfBuf = await pBooklet.pdf({ format: 'A4', printBackground: true, preferCSSPageSize: true, timeout: 120000 });
+    await pBooklet.close();
+    const bookletPdfPath = path.join(PDFS_DIR, `${unitId}_section_b_assessment_booklet.pdf`);
+    writePdfAtomic(bookletPdfPath, bookletPdfBuf);
+
+    const bookletParsed = await pdfParse(fs.readFileSync(bookletPdfPath));
+    const bookletMiB = fs.statSync(bookletPdfPath).size / (1024 * 1024);
+    if (bookletParsed.numpages !== 20) throw new Error(`Booklet expected 20p, got ${bookletParsed.numpages}p`);
+    if (bookletMiB >= 18) throw new Error(`Booklet exceeded 18 MiB (${bookletMiB.toFixed(2)} MiB)`);
+    console.log(`✅ Deliverable B (Answer Booklet): ${bookletParsed.numpages}/20 pages, ${bookletMiB.toFixed(2)} MiB -> ${bookletPdfPath}`);
+
+    // 3. Companion Mark Scheme
+    const pMs = await browser.newPage();
+    await pMs.goto('file:///' + msFiles.pubPath.replace(/\\/g, '/'), { waitUntil: 'networkidle0', timeout: 60000 });
+    await pMs.evaluateHandle('document.fonts.ready');
+    const msPdfBuf = await pMs.pdf({ format: 'A4', printBackground: true, preferCSSPageSize: true, timeout: 120000 });
+    await pMs.close();
+    const msPdfPath = path.join(PDFS_DIR, `${unitId}_section_b_markscheme.pdf`);
+    writePdfAtomic(msPdfPath, msPdfBuf);
+
+    const msParsed = await pdfParse(fs.readFileSync(msPdfPath));
+    const msMiB = fs.statSync(msPdfPath).size / (1024 * 1024);
+    if (msParsed.numpages < 8) throw new Error(`Mark Scheme suspiciously short (${msParsed.numpages}p < 8p)`);
+    if (msMiB >= 18) throw new Error(`Mark Scheme exceeded 18 MiB (${msMiB.toFixed(2)} MiB)`);
+    console.log(`✅ Deliverable C (Mark Scheme): ${msParsed.numpages} pages, ${msMiB.toFixed(2)} MiB -> ${msPdfPath}`);
+  } finally {
+    await browser.close();
+  }
+}
+
+module.exports = {
+  normalizeSectionBData,
+  compilePaper3SectionBPack,
+};

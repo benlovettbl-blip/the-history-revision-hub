@@ -23,7 +23,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
         "Economic shortages"
       ],
       "connectives": "One main reason was that... • For example, ... • This was important because... • Therefore, this led to... • Another key factor was... • Consequently, this meant that...",
-      "wordBank": "Autocracy • Commander-in-Chief • State Duma • Inflation • Rasputin • Mogilev",
+      "wordBank": "Autocracy • Commander-in-Chief • State Duma • Inflation • Rasputin • Mogilev • Alexandra • Conscription • Bread queues • Munitions",
       "timelineMission": "Complete Stages 1–5 causal spine on the Verso page, then link evidence into your Paper 3 KT 1.1 evaluation on the Recto.",
       "leftPageQuip": "Aug 1915: Tsar Nicholas II moved to Mogilev HQ and took direct blame for Russia’s military disasters.",
       "rightPageQuip": "By January 1917, freezing bread queues and 300% inflation united striking workers and exhausted soldiers.",
@@ -109,7 +109,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
         "The Tsar’s absence from Petrograd"
       ],
       "connectives": "One main reason was that... • For example, ... • This was important because... • Therefore, this led to... • Another key factor was... • Consequently, this meant that...",
-      "wordBank": "International Women’s Day • Putilov • Petrograd Garrison • Mutiny • Pskov • Abdication",
+      "wordBank": "International Women’s Day • Putilov • Petrograd Garrison • Mutiny • Pskov • Abdication • Volynsky Regiment • Rodzianko • General strike • Romanovs",
       "timelineMission": "Complete Stages 1–5 causal spine on the Verso page, then link evidence into your Paper 3 KT 1.2 evaluation on the Recto.",
       "leftPageQuip": "23 Feb 1917: Women textile strikers marched across frozen Neva bridges; no party planned the uprising.",
       "rightPageQuip": "27 Feb 1917: Petrograd garrison regiments joined protestors rather than fire on their own neighbours.",
@@ -195,7 +195,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
         "The Kornilov Revolt"
       ],
       "connectives": "One main reason was that... • For example, ... • This was important because... • Therefore, this led to... • Another key factor was... • Consequently, this meant that...",
-      "wordBank": "Provisional Government • Dual Control • Soviet Order Number 1 • Alexander Kerensky • June Offensive • Kornilov Revolt",
+      "wordBank": "Provisional Government • Dual Control • Soviet Order Number 1 • Alexander Kerensky • June Offensive • Kornilov Revolt • Prince Lvov • Land reform • Red Guards • Petrograd Soviet",
       "timelineMission": "Complete Stages 1–5 causal spine on the Verso page, then link evidence into your Paper 3 KT 1.3 evaluation on the Recto.",
       "leftPageQuip": "Dual Control: Twelve unelected Duma ministers sat in one wing while the Petrograd Soviet held the army.",
       "rightPageQuip": "Order Number 1 gave Soviet soldier committees veto power over Provisional Government military decrees.",
@@ -281,7 +281,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
         "Lenin’s leadership"
       ],
       "connectives": "One main reason was that... • For example, ... • This was important because... • Therefore, this led to... • Another key factor was... • Consequently, this meant that...",
-      "wordBank": "April Theses • July Days • Leon Trotsky • Military Revolutionary Committee • Aurora • Sovnarkom",
+      "wordBank": "April Theses • July Days • Leon Trotsky • Military Revolutionary Committee • Aurora • Sovnarkom • Vladimir Lenin • Winter Palace • Finland Station • Peace, Bread & Land",
       "timelineMission": "Complete Stages 1–5 causal spine on the Verso page, then link evidence into your Paper 3 KT 1.4 evaluation on the Recto.",
       "leftPageQuip": "April Theses: Lenin rejected cooperation with Kerensky behind three crisp demands—Peace, Bread, and Land.",
       "rightPageQuip": "Even after July Days arrests, Trotsky’s Military Revolutionary Committee controlled bridges and rail hubs.",
@@ -369,7 +369,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
         "Bolshevik promises of peace"
       ],
       "connectives": "One main reason was that... • For example, ... • This was important because... • Therefore, this led to... • Another key factor was... • Consequently, this meant that...",
-      "wordBank": "Sovnarkom • decrees • Constituent Assembly • Cheka • Treaty of Brest-Litovsk • reparations",
+      "wordBank": "Sovnarkom • Decrees • Constituent Assembly • Cheka • Brest-Litovsk • Reparations • Land Decree • Felix Dzerzhinsky • Kadets • Socialist Revolutionaries",
       "timelineMission": "Complete Stages 1–5 causal spine on the Verso page, then link evidence into your Paper 3 KT 2.1 evaluation on the Recto.",
       "leftPageQuip": "Jan 1918: After winning just a quarter of Constituent Assembly seats, Lenin’s Red Guards shut parliament in one day.",
       "rightPageQuip": "Brest-Litovsk Mar 1918: Russia yielded Ukraine, Poland, and a third of Europe’s farmland to escape World War One.",
@@ -455,7 +455,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
         "Geographical control of central Russia"
       ],
       "connectives": "One main reason was that... • For example, ... • This was important because... • Therefore, this led to... • Another key factor was... • Consequently, this meant that...",
-      "wordBank": "Civil War • Whites • foreign intervention • Red Army • political commissar • pogrom",
+      "wordBank": "Civil War • Whites • Foreign intervention • Red Army • Political commissar • Kolchak • Denikin • Yudenich • Czech Legion • Armoured train",
       "timelineMission": "Complete Stages 1–5 causal spine on the Verso page, then link evidence into your Paper 3 KT 2.2 evaluation on the Recto.",
       "leftPageQuip": "Trotsky forged 5 million conscript soldiers aboard an armoured train, backed by commissars and former tsarists.",
       "rightPageQuip": "Reds commanded central railways, munitions depots, and 70 million inhabitants while fighting from one unified centre.",
@@ -544,7 +544,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
         "The Kronstadt Mutiny"
       ],
       "connectives": "One main reason was that... • For example, ... • This was important because... • Therefore, this led to... • Another key factor was... • Consequently, this meant that...",
-      "wordBank": "Red Terror • War Communism • unpopularity • Kronstadt Mutiny • centralisation • Politburo • USSR",
+      "wordBank": "Red Terror • War Communism • Kronstadt Mutiny • Centralisation • Politburo • USSR • Grain requisitioning • Tambov rising • Volga famine • Ban on Factions",
       "timelineMission": "Complete Stages 1–5 causal spine on the Verso page, then link evidence into your Paper 3 KT 2.3 evaluation on the Recto.",
       "leftPageQuip": "Cheka under Dzerzhinsky executed royalists, priests, and suspected class enemies—starting with the Romanovs in 1918.",
       "rightPageQuip": "War Communism seized village seed grain under armed squads, triggering the catastrophic 1921 Volga famine.",
@@ -632,7 +632,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
         "The Likbez literacy campaign"
       ],
       "connectives": "One main reason was that... • For example, ... • This was important because... • Therefore, this led to... • Another key factor was... • Consequently, this meant that...",
-      "wordBank": "New Economic Policy • Nepmen • Scissors Crisis • social changes • women • education • culture",
+      "wordBank": "New Economic Policy • Nepmen • Scissors Crisis • Tax in kind • Zhenotdel • Aleksandra Kollontai • Likbez • Agitprop • Tenth Congress • Young Pioneers",
       "timelineMission": "Complete Stages 1–5 causal spine on the Verso page, then link evidence into your Paper 3 KT 2.4 evaluation on the Recto.",
       "leftPageQuip": "NEP March 1921: Tax in kind replaced requisitioning as private Nepmen shops revived city trade and grain harvests.",
       "rightPageQuip": "Scissors Crisis: Farm surpluses pushed food prices down while manufactured factory goods remained expensive.",
@@ -725,7 +725,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
         "Weaknesses of his rivals"
       ],
       "connectives": "One main reason was that... • For example, ... • This was important because... • Therefore, this led to... • Another key factor was... • Consequently, this meant that...",
-      "wordBank": "struggle for power • General Secretary • Lenin’s Testament • Socialism in One Country • United Opposition • emergence",
+      "wordBank": "General Secretary • Lenin’s Testament • Socialism in One Country • United Opposition • Permanent Revolution • Bukharin • Zinoviev • Kamenev • Patronage • Right Opposition",
       "timelineMission": "Complete Stages 1–5 causal spine on the Verso page, then link evidence into your Paper 3 KT 3.1 evaluation on the Recto.",
       "leftPageQuip": "Lenin’s Testament stayed hidden in May 1924 after Kamenev and Zinoviev helped save Stalin’s job.",
       "rightPageQuip": "As General Secretary, Stalin packed Party Congresses while Trotsky stayed away and looked aloof.",
@@ -813,7 +813,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
         "Fear of rival groups and armed forces"
       ],
       "connectives": "One main reason was that... • For example, ... • This was important because... • Therefore, this led to... • Another key factor was... • Consequently, this meant that...",
-      "wordBank": "purges • NKVD • police state • show trials • purges of the armed forces • labour camps • Gulag",
+      "wordBank": "Great Purges • NKVD • Police state • Show Trials • Yezhov • Tukhachevsky • Kirov murder • Gulag • Troikas • Order 00447",
       "timelineMission": "Complete Stages 1–5 causal spine on the Verso page, then link evidence into your Paper 3 KT 3.2 evaluation on the Recto.",
       "leftPageQuip": "Kirov’s Dec 1934 murder unlocked emergency arrest decrees launching four years of accelerating purges.",
       "rightPageQuip": "Show Trials (1936–38): Kamenev, Zinoviev, and Bukharin recited coerced confessions in Moscow’s House of Unions.",
@@ -902,7 +902,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
         "The Cult of Stalin"
       ],
       "connectives": "One main reason was that... • For example, ... • This was important because... • Therefore, this led to... • Another key factor was... • Consequently, this meant that...",
-      "wordBank": "propaganda • censorship • official culture • socialist realism • religion • New Constitution of 1936 • Cult of Stalin",
+      "wordBank": "Propaganda • Censorship • Glavlit • Socialist realism • League of Godless • 1936 Constitution • Cult of Stalin • Article 125 • Article 126 • Pravda",
       "timelineMission": "Complete Stages 1–5 causal spine on the Verso page, then link evidence into your Paper 3 KT 3.3 evaluation on the Recto.",
       "leftPageQuip": "Glavlit censorship and Pravda ensured citizens read, watched, and heard only approved Party triumph.",
       "rightPageQuip": "Socialist Realism forced writers, sculptors, and composers like Shostakovich to celebrate heroic Soviet progress.",
@@ -993,7 +993,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
         "The 1938 Short Course"
       ],
       "connectives": "One main reason was that... • For example, ... • This was important because... • Therefore, this led to... • Another key factor was... • Consequently, this meant that...",
-      "wordBank": "Young Pioneers • Komsomol • Pavlik Morozov • Short Course • rewriting history • Stalin’s dictatorship",
+      "wordBank": "Young Pioneers • Komsomol • Pavlik Morozov • Short Course • Rewriting history • Nina Lugovskaya • Indoctrination • Airbrushing • Youth leagues • Textbooks",
       "timelineMission": "Complete Stages 1–5 causal spine on the Verso page, then link evidence into your Paper 3 KT 3.4 evaluation on the Recto.",
       "leftPageQuip": "Strict exams and uniforms returned in 1931 as Pioneers and Komsomol trained youth devotion over family.",
       "rightPageQuip": "Pavlik Morozov myth celebrated denouncing parents, while Article 58 punished private political jokes with camps.",
@@ -1086,7 +1086,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
         "Excessive state grain quotas"
       ],
       "connectives": "One main reason was that... • For example, ... • This was important because... • Therefore, this led to... • Another key factor was... • Consequently, this meant that...",
-      "wordBank": "NEP • collectivisation • mechanisation • kulaks • Famine in Ukraine • Kolkhoz",
+      "wordBank": "Collectivisation • Mechanisation • Kulaks • Dekulakisation • Famine in Ukraine • Kolkhoz • MTS • Five Ears Law • Livestock slaughter • Grain exports",
       "timelineMission": "Complete Stages 1–5 causal spine on the Verso page, then link evidence into your Paper 3 KT 4.1 evaluation on the Recto.",
       "leftPageQuip": "Ending NEP 1928–29: Stalin forced individual farms into state-supplied collective farms and MTS tractor stations.",
       "rightPageQuip": "Liquidation of the kulaks exiled millions of families while angry farmers slaughtered half the USSR’s livestock.",
@@ -1177,7 +1177,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
         "The Stakhanovite Movement"
       ],
       "connectives": "One main reason was that... • For example, ... • This was important because... • Therefore, this led to... • Another key factor was... • Consequently, this meant that...",
-      "wordBank": "industrialisation • Gosplan • Five-Year Plans • successes and failures • Stakhanovite Movement • Magnitogorsk",
+      "wordBank": "Industrialisation • Gosplan • Five-Year Plans • Stakhanovite • Magnitogorsk • Dnieproges • Kuznetsk • Belomor Canal • Heavy industry • Wreckers",
       "timelineMission": "Complete Stages 1–5 causal spine on the Verso page, then link evidence into your Paper 3 KT 4.2 evaluation on the Recto.",
       "leftPageQuip": "Gosplan pushed three Five-Year Plans building Magnitogorsk steelworks, Dnieproges dam, and the Turksib railway.",
       "rightPageQuip": "Heavy coal, iron, and electricity surged, creating eastern arms plants safe from European attack.",
@@ -1268,7 +1268,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
         "Harsh workplace laws and rural passports"
       ],
       "connectives": "One main reason was that... • For example, ... • This was important because... • Therefore, this led to... • Another key factor was... • Consequently, this meant that...",
-      "wordBank": "living • working conditions • towns • countryside • social groups • kommunalki • internal passport",
+      "wordBank": "Kommunalki • Internal passport • Working conditions • Rationing • Moscow Metro • Special settlement • Truancy law • Living space • Absenteeism • Clinics",
       "timelineMission": "Complete Stages 1–5 causal spine on the Verso page, then link evidence into your Paper 3 KT 4.3 evaluation on the Recto.",
       "leftPageQuip": "20m peasants moved to cities lacking homes, stuffing whole families into shared one-room kommunalki.",
       "rightPageQuip": "Internal passports (Dec 1932) tied peasants to farms while June 1940 decrees jailed late or departing workers.",
@@ -1359,7 +1359,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
         "The 1936 Family Code"
       ],
       "connectives": "One main reason was that... • For example, ... • This was important because... • Therefore, this led to... • Another key factor was... • Consequently, this meant that...",
-      "wordBank": "family life • employment • political position of women • persecution of ethnic minorities • Double burden • Koreans",
+      "wordBank": "1936 Family Code • Double burden • Zhenotdel • Rabotnitsa • Hujum • Soviet Koreans • Russification • Abortion ban • Deportations • Maternity clinics",
       "timelineMission": "Complete Stages 1–5 causal spine on the Verso page, then link evidence into your Paper 3 KT 4.4 evaluation on the Recto.",
       "leftPageQuip": "Great Retreat 1936: Stalin banned abortion and raised divorce fees to boost family stability and birth rates.",
       "rightPageQuip": "Women reached 43% of industrial hands and 79% of doctors by 1940—yet Zhenotdel closed and mothers bore double burdens.",

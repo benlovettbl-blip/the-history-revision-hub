@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-29T01:20:58.115Z",
+  "updatedAt": "2026-12-29T01:32:54.059Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -10168,32 +10168,32 @@
       "uploadedAt": "2026-12-09T23:55:49.646Z"
     },
     "pdfs/russia_soviet_union_pupil_workbook_KT1.pdf": {
-      "sha256": "92b08d6184933725a212901e131e1690af3282c142efa3e47100c39f3fb47fd9",
-      "md5": "211f0ed383151f1b0e60d59b1a081fe2",
-      "bytes": 3488718,
-      "mtimeMs": 1798067751671,
-      "uploadedAt": "2026-12-23T23:23:46.475Z"
+      "sha256": "f0ca3a946f43f40e6ea3daebabc20ea8cec5a015b2fd48547c0fdd5bbba5a32a",
+      "md5": "d0a533c6dee8589c83447718af42b391",
+      "bytes": 3328431,
+      "mtimeMs": 1798507800835,
+      "uploadedAt": "2026-12-29T01:32:53.229Z"
     },
     "pdfs/russia_soviet_union_pupil_workbook_KT2.pdf": {
-      "sha256": "5ada870dcf13cd80d24ece31f70f7279d910d629408c31a67ac3e96c44404af5",
-      "md5": "04fed5ac70547149f73f9a6e4e2cd7b9",
-      "bytes": 3163933,
-      "mtimeMs": 1798067757096,
-      "uploadedAt": "2026-12-23T23:23:46.491Z"
+      "sha256": "d05e87b3fef80490b266c0c5a7eb240d0f2f98746f5e51787bc2244ca83ca47b",
+      "md5": "842f56b22d81d64f9d3cd13adb175250",
+      "bytes": 3126244,
+      "mtimeMs": 1798507807658,
+      "uploadedAt": "2026-12-29T01:32:53.207Z"
     },
     "pdfs/russia_soviet_union_pupil_workbook_KT3.pdf": {
-      "sha256": "152722a9f8299444741366ea1ca7bd64a9234c6024f316a84bf69b54e2483762",
-      "md5": "97f6159086e44e696b196e7ed03fb11e",
-      "bytes": 3263125,
-      "mtimeMs": 1798067762292,
-      "uploadedAt": "2026-12-23T23:23:46.527Z"
+      "sha256": "92f7cc5c25a39255f47cebdc64120a380271c3c3157c9fd1af29e8ca93e1199f",
+      "md5": "aa3e825d5f8b933eea8ee8af19628528",
+      "bytes": 3238373,
+      "mtimeMs": 1798507814575,
+      "uploadedAt": "2026-12-29T01:32:53.258Z"
     },
     "pdfs/russia_soviet_union_pupil_workbook_KT4.pdf": {
-      "sha256": "6c1e4623218757d0588af3c7b4f8e4f6769bce70ef8dfe56c4aa2cf83d8decf8",
-      "md5": "722c05d9c89657001a0388bbd7bacccc",
-      "bytes": 2961466,
-      "mtimeMs": 1798067767359,
-      "uploadedAt": "2026-12-23T23:23:46.504Z"
+      "sha256": "e965ef8831d0c45db3898e42963c17b47623e9e0241bc8de696a1ad5cfd8c4a6",
+      "md5": "13a50b7585ac38c45da317d948c8ac65",
+      "bytes": 3012725,
+      "mtimeMs": 1798507820845,
+      "uploadedAt": "2026-12-29T01:32:53.166Z"
     },
     "pdfs/russia_soviet_union_pupil_workbook_MASTER.pdf": {
       "sha256": "e6a0bce72beac2aaee560437977d76dbc4a3a2f3a79d6611e3194ae5d029b282",
@@ -10210,11 +10210,11 @@
       "uploadedAt": "2026-12-12T13:56:28.599Z"
     },
     "pdfs/russia_soviet_union_pupil_workbook.pdf": {
-      "sha256": "e6a0bce72beac2aaee560437977d76dbc4a3a2f3a79d6611e3194ae5d029b282",
-      "md5": "e3622176244681c0afc5cd33cd009811",
-      "bytes": 11203874,
-      "mtimeMs": 1798067777392,
-      "uploadedAt": "2026-12-23T23:23:47.434Z"
+      "sha256": "e0f51e280fbe8c038d233a750d040b45b7ce1280868b3837150e89474d69c460",
+      "md5": "0d5bff693b0a5861231682d1674febe4",
+      "bytes": 11124321,
+      "mtimeMs": 1798507830565,
+      "uploadedAt": "2026-12-29T01:32:53.956Z"
     },
     "pdfs/russia_soviet_union_retrieval_companion.pdf": {
       "sha256": "2d758096738298a9d2eb52fb5a52740303adbe9b6fb2d3fab3b762db023c5d6f",
@@ -10301,39 +10301,39 @@
       "uploadedAt": "2026-12-26T22:48:08.109Z"
     },
     "pdfs/russia_soviet_union_workbook_markscheme_KT1.pdf": {
-      "sha256": "cf9100ceff748049e0b356d6b3b4aa63d986f15c5caf4d14c4c9651ec4780d90",
-      "md5": "4156275dd7f99fd9fe1ec76c9cbff370",
-      "bytes": 1136354,
-      "mtimeMs": 1798067184147,
-      "uploadedAt": "2026-12-23T23:23:47.398Z"
+      "sha256": "45ec2fa0abf8fa6fd1420cd1439d5e691671a035119ff9e7c9d1b36b8a6c62e2",
+      "md5": "8795ac6c0159f73d64c75b90d42ed17a",
+      "bytes": 348643,
+      "mtimeMs": 1798507834102,
+      "uploadedAt": "2026-12-29T01:32:53.154Z"
     },
     "pdfs/russia_soviet_union_workbook_markscheme_KT3.pdf": {
-      "sha256": "f649474103ae6e203d6142c97dc305b2bc0b10f6a0354c824ce13fe53945d989",
-      "md5": "01ed8b03332c23087e1fe425a9289eb8",
-      "bytes": 1164120,
-      "mtimeMs": 1798067189151,
-      "uploadedAt": "2026-12-23T23:23:47.574Z"
+      "sha256": "58bb626ecd71c9af14ac6fc0c9345dab6341bc0471bb95724274903066602417",
+      "md5": "e416f7d2a2c04a6247a66c3d1a1173f5",
+      "bytes": 360010,
+      "mtimeMs": 1798507837010,
+      "uploadedAt": "2026-12-29T01:32:53.299Z"
     },
     "pdfs/russia_soviet_union_workbook_markscheme_KT4.pdf": {
-      "sha256": "1ec26b130303e5c6c91ed99f4c87c93a8890d33f0ed71c50df68c74f1ad4f819",
-      "md5": "0fc2d15721cfd8fc50f4ddc1c194fd6c",
-      "bytes": 1138746,
-      "mtimeMs": 1798067191742,
-      "uploadedAt": "2026-12-23T23:23:47.561Z"
+      "sha256": "74ab03146464f0c0fc7bb03df848ecd5643e8ca0cd11b591aef98f6daa57a6b0",
+      "md5": "762881714f9c1ddd4f1d5d211d8ea460",
+      "bytes": 353515,
+      "mtimeMs": 1798507838279,
+      "uploadedAt": "2026-12-29T01:32:53.455Z"
     },
     "pdfs/russia_soviet_union_workbook_markscheme_KT2.pdf": {
-      "sha256": "3ce43ac6aed7e7429cdb407f6f902245b81da7dd1cae019a820750719fd542a3",
-      "md5": "b6699bbc93ca0c30f7809f3a5447e787",
-      "bytes": 1148876,
-      "mtimeMs": 1798067186818,
-      "uploadedAt": "2026-12-23T23:23:47.580Z"
+      "sha256": "d4f1436c319c325a6837e647c1deffe04c7191b69ba93f19f7298af23bdc21e9",
+      "md5": "daf87831efc94990bf3ad6a3a301bf58",
+      "bytes": 354488,
+      "mtimeMs": 1798507835574,
+      "uploadedAt": "2026-12-29T01:32:53.303Z"
     },
     "pdfs/russia_soviet_union_workbook_markscheme_MASTER.pdf": {
-      "sha256": "83894da746884a4e04059a5c8b91b70e61c62261bf5dd96c33cce331d2f887a4",
-      "md5": "ff32d72c02fdf41fd42b517f8976a75a",
-      "bytes": 3548063,
-      "mtimeMs": 1798067197385,
-      "uploadedAt": "2026-12-23T23:23:48.034Z"
+      "sha256": "ba98c7fff06236ca555ae1d43b355083f957ae5d4dc8a17ff32eebabc4066001",
+      "md5": "f309a48cfc208e36c65f165e66096301",
+      "bytes": 920396,
+      "mtimeMs": 1798507839133,
+      "uploadedAt": "2026-12-29T01:32:53.516Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_kt1_mastery_pack.pdf": {
       "sha256": "27d5da7b10da100dbaf8807f1e39fb272a9c26dbda85813806f97f3c38fec44d",
@@ -10364,25 +10364,25 @@
       "uploadedAt": "2026-12-09T23:55:51.630Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_lesson_01_workbook.pdf": {
-      "sha256": "998ce84f93f092d9642b8766f69182264e66868cd62524a5432bc01a2c93babc",
-      "md5": "88b33a2052bd3dba08750c29cd61c0ec",
-      "bytes": 616402,
-      "mtimeMs": 1798067813030,
-      "uploadedAt": "2026-12-23T23:23:47.613Z"
+      "sha256": "6a69c8769a66e165fbe6b6d83c4d97b9f25b2fa053aaf85c08e18cde5084d106",
+      "md5": "45447b9ba82b35280cee7097d61509a1",
+      "bytes": 877496,
+      "mtimeMs": 1798507862316,
+      "uploadedAt": "2026-12-29T01:32:53.465Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_lesson_03_workbook.pdf": {
-      "sha256": "b469b55c68a2c2c4809a8a7fe1d2b56ff440e3706599aad5c4f99f458f1ab01f",
-      "md5": "e6890870710a2be895b01def7bbc810e",
-      "bytes": 1202452,
-      "mtimeMs": 1798067814244,
-      "uploadedAt": "2026-12-23T23:23:47.832Z"
+      "sha256": "742ac5da406dbfff108c75be0639ceac84720d7da7f6b26394255712dfa6df20",
+      "md5": "ec741a94d8241579ba17c0642e29fd17",
+      "bytes": 1153437,
+      "mtimeMs": 1798507863314,
+      "uploadedAt": "2026-12-29T01:32:53.511Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_lesson_04_workbook.pdf": {
-      "sha256": "af8921c3839bdde6b78009ea12e0827ddebbfe51bbd612edbbf3720dcc24f89b",
-      "md5": "511f9abb2de919e7ca8595a539a06b0d",
-      "bytes": 585664,
-      "mtimeMs": 1798067814956,
-      "uploadedAt": "2026-12-23T23:23:47.767Z"
+      "sha256": "eff5bc8b4b8f40970a0c2efe23f5a7d4b7fe56e03c268059e865ff69cc89f9ff",
+      "md5": "fc1f782cdae15d373f97c18d8476ad7e",
+      "bytes": 489539,
+      "mtimeMs": 1798507863856,
+      "uploadedAt": "2026-12-29T01:32:53.502Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_Guided_Quick_Story_Pack.pdf": {
       "sha256": "25a1fefbdc864e99359ec3d9dcc22aa844288ac5e6c1710f96bc7283f0046e01",
@@ -10392,95 +10392,95 @@
       "uploadedAt": "2026-12-09T23:55:51.730Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_lesson_05_workbook.pdf": {
-      "sha256": "a488777a48fdb0e5bf1b4e4b01fda61901bc159992cc0077cf84b6a5c29725aa",
-      "md5": "e9dee1f29b1dd4f5501740a20f01eff3",
-      "bytes": 844159,
-      "mtimeMs": 1798067816183,
-      "uploadedAt": "2026-12-23T23:23:47.783Z"
+      "sha256": "a4cd154a76c5c477654a8b09cb37d1f9e2d37041f3b5e38db2ced69d62ff4fe9",
+      "md5": "c6f81aac2ec78188a8702427c7916237",
+      "bytes": 1003897,
+      "mtimeMs": 1798507864963,
+      "uploadedAt": "2026-12-29T01:32:53.675Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_lesson_06_workbook.pdf": {
-      "sha256": "629ebba6d7a42f27ba33f9ce693f26457365b9b32975b97ca405d5660e44f08d",
-      "md5": "f3b6897e0e3456980d0045d5a3c2a9c4",
-      "bytes": 886941,
-      "mtimeMs": 1798067816846,
-      "uploadedAt": "2026-12-23T23:23:47.906Z"
+      "sha256": "2ce5a124b35a2bedac3639ef01a7440d9b6e28278720c479119d15281de26aea",
+      "md5": "79f16d7cede54982437de3fd02591068",
+      "bytes": 475525,
+      "mtimeMs": 1798507865506,
+      "uploadedAt": "2026-12-29T01:32:53.625Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_lesson_07_workbook.pdf": {
-      "sha256": "0ff8abe1c8445f41b4f13d270837d7235d8b80d4844cc0f96349666187e1e435",
-      "md5": "df130aa30521ecc82210073d4e1a661c",
-      "bytes": 597537,
-      "mtimeMs": 1798067817550,
-      "uploadedAt": "2026-12-23T23:23:47.854Z"
+      "sha256": "8e647362f781be14dd1a3fa2f15a06008f34e90545d30312cfdf96922d5be222",
+      "md5": "bf7c76d3b9f7f8ca4a0c7199aa014e57",
+      "bytes": 772852,
+      "mtimeMs": 1798507866058,
+      "uploadedAt": "2026-12-29T01:32:53.654Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_lesson_02_workbook.pdf": {
-      "sha256": "cbdd214ba9cc1029152c3bd49cae8159f663eb6ef47256951611d27f785caeb3",
-      "md5": "4d26d95944d30f9dd5918210624531af",
-      "bytes": 585455,
-      "mtimeMs": 1798067813688,
-      "uploadedAt": "2026-12-23T23:23:47.646Z"
+      "sha256": "28a7b69c140ada4bfdf29af35d5ba95cc0b489692f2133bd93f38e1b6fcbc327",
+      "md5": "5c1165cffa8c9184fb0123582b12a718",
+      "bytes": 479170,
+      "mtimeMs": 1798507862721,
+      "uploadedAt": "2026-12-29T01:32:53.446Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_lesson_08_workbook.pdf": {
-      "sha256": "d85103d1073296be586f0592a8a9bfbd9fb29a4b090d77d0dc19353929de0a1d",
-      "md5": "c1bc379b6e17c3b6bf65a2eb77b6ae41",
-      "bytes": 597050,
-      "mtimeMs": 1798067818136,
-      "uploadedAt": "2026-12-23T23:23:47.961Z"
+      "sha256": "4492e25d64c7cdbc3978217e733a3cd49f89509afad528ee3a0b7e973e7877e9",
+      "md5": "c5198e2dbe9943b0880afb4bddff17ee",
+      "bytes": 543661,
+      "mtimeMs": 1798507866589,
+      "uploadedAt": "2026-12-29T01:32:54.059Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_lesson_09_workbook.pdf": {
-      "sha256": "41134db225ff75a76cdb39d48dfd0b1989f304c60bf7300bfd89bbf2098059f0",
-      "md5": "0b97e521aa213b3a23e707ac5be6f473",
-      "bytes": 587725,
-      "mtimeMs": 1798067819423,
-      "uploadedAt": "2026-12-23T23:23:47.973Z"
+      "sha256": "15752e18e7555723332845d637b3e748839709ceb0ba94eba1b1fda541598fb3",
+      "md5": "778826c81404b95da9c4889a8f3bd97a",
+      "bytes": 867350,
+      "mtimeMs": 1798507867718,
+      "uploadedAt": "2026-12-29T01:32:53.723Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_lesson_10_workbook.pdf": {
-      "sha256": "0744665ff4f116aaddccde58408f7fa6c6ce9602b951cbf8262c166a31f1bf9a",
-      "md5": "ffe5db5c620d24968813b5cdf3c408d9",
-      "bytes": 714964,
-      "mtimeMs": 1798067820093,
-      "uploadedAt": "2026-12-23T23:23:47.982Z"
+      "sha256": "d79b910157418732ae77f615eedee11b71f003ad74d7e6d536b53b42b65a217d",
+      "md5": "ccc8b31fcdf987699371051c589eff32",
+      "bytes": 479369,
+      "mtimeMs": 1798507868238,
+      "uploadedAt": "2026-12-29T01:32:53.701Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_lesson_12_workbook.pdf": {
-      "sha256": "5b917626a87ab4e231c4db2c5b2bd8bf22be0d6a50e3bab006a705178c3238b3",
-      "md5": "4e7b6a37d6157ff8a466aea6d1d6647d",
-      "bytes": 601868,
-      "mtimeMs": 1798067821438,
-      "uploadedAt": "2026-12-23T23:23:48.073Z"
+      "sha256": "ab9f09e5b640f2621dce3ed06c691d6caf2cab9d3762f19b4e9a4b1c6b5ecf08",
+      "md5": "09001421ce1bf9773f4b52dafd29388e",
+      "bytes": 548036,
+      "mtimeMs": 1798507869495,
+      "uploadedAt": "2026-12-29T01:32:53.852Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_lesson_14_workbook.pdf": {
-      "sha256": "6e736646bbaa05e8dd29a948d6fe0bd1c5ee220cd4036dea0e78acc11444587a",
-      "md5": "56f175fed3dc1293a152a287b96219b9",
-      "bytes": 577120,
-      "mtimeMs": 1798067823325,
-      "uploadedAt": "2026-12-23T23:23:48.147Z"
+      "sha256": "c5aef2243d82b4c7b03c232b846542cea30bd83c76685096a512373835cd4dbd",
+      "md5": "a7b9e1578ad07c0e02c2e140f548067c",
+      "bytes": 475725,
+      "mtimeMs": 1798507871120,
+      "uploadedAt": "2026-12-29T01:32:53.921Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_lesson_16_workbook.pdf": {
-      "sha256": "c8df51c342cb9a4f6a1013f4d820afeea0b0d7ba8ae8cb0521ff6ce9bc280caf",
-      "md5": "aec95e1ba05fb4c3ecf04da4246e26b4",
-      "bytes": 577214,
-      "mtimeMs": 1798067824603,
-      "uploadedAt": "2026-12-23T23:23:48.163Z"
+      "sha256": "7a595b1ae28149a1d11851ed8799b4476b13c9bad2a64bfa2cfbdd7c3a1aa699",
+      "md5": "dd306708bbe4011cc522c8012a68e09e",
+      "bytes": 547589,
+      "mtimeMs": 1798507872621,
+      "uploadedAt": "2026-12-29T01:32:53.997Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_lesson_11_workbook.pdf": {
-      "sha256": "56053b78c6b5dd05e0e20f3fa023c7ded9ff40a85a63657afb37e8efc91e37d2",
-      "md5": "21e650dc879f6f277e2766dcbff8f8c1",
-      "bytes": 1014054,
-      "mtimeMs": 1798067820765,
-      "uploadedAt": "2026-12-23T23:23:48.080Z"
+      "sha256": "c03151ae02e9c7f3a7ad9875d8650217857721630b6dd7e56489d3a364f2fb87",
+      "md5": "3f4d1eab6ca33400a9cca644b727c7c4",
+      "bytes": 904417,
+      "mtimeMs": 1798507868869,
+      "uploadedAt": "2026-12-29T01:32:53.806Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_lesson_13_workbook.pdf": {
-      "sha256": "925a7f871b39ba3c07e0af9fd371b91fb71f75d7b83ec47fb080bf515fe7e702",
-      "md5": "757cddb3f354513353582d00e665a2d1",
-      "bytes": 655908,
-      "mtimeMs": 1798067822669,
-      "uploadedAt": "2026-12-23T23:23:48.186Z"
+      "sha256": "dc6939d68e7a8ef587152cfcc4503fbb2d6ab9c4adecdb9e068dc9a6f8f27414",
+      "md5": "dac70ec5e1c797ee50a39dd63fcf5b26",
+      "bytes": 724131,
+      "mtimeMs": 1798507870617,
+      "uploadedAt": "2026-12-29T01:32:53.955Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_lesson_15_workbook.pdf": {
-      "sha256": "75205a0c8298ce40501ce37ffe776a86c7efbe5412b23f8d6ccfc200bb57f75e",
-      "md5": "cfb7b42f1f859cb76b7f7393e2664c40",
-      "bytes": 587844,
-      "mtimeMs": 1798067823977,
-      "uploadedAt": "2026-12-23T23:23:48.177Z"
+      "sha256": "aced31aa8289802db6b055a34c56e0e5789d79e0a6a10bf59369c33d7794e8b2",
+      "md5": "db339676d21b3061fc4f68ff9c082c0c",
+      "bytes": 976611,
+      "mtimeMs": 1798507871745,
+      "uploadedAt": "2026-12-29T01:32:53.918Z"
     },
     "pdfs/samples/gcse_cold_war_lesson_01_sheet.pdf": {
       "sha256": "1117aa425dde214f2c5b247b2c4fe5cd81f08c94ed8ba0c4672c067639421456",
@@ -18846,6 +18846,34 @@
       "bytes": 2196046,
       "mtimeMs": 1798503935982,
       "uploadedAt": "2026-12-29T00:26:18.582Z"
+    },
+    "pdfs/russia_soviet_union_section_b_markscheme.pdf": {
+      "sha256": "1e4ed1c31c666e5c850c72ea334cdbf4835b64ffb312fe5a2a2c5ae040302c24",
+      "md5": "5daa69030f03be361f66dd909b7dcab7",
+      "bytes": 329440,
+      "mtimeMs": 1798507848033,
+      "uploadedAt": "2026-12-29T01:32:52.833Z"
+    },
+    "pdfs/russia_soviet_union_section_b_assessment_booklet.pdf": {
+      "sha256": "6db84b179d6129433f38827e8c84eb3defaa91221f8e96f87e91ee308d2dcd8c",
+      "md5": "9499ae7fae8e2369503a1aa26c4cb847",
+      "bytes": 1098352,
+      "mtimeMs": 1798507846655,
+      "uploadedAt": "2026-12-29T01:32:52.938Z"
+    },
+    "pdfs/russia_soviet_union_section_b_sources_insert.pdf": {
+      "sha256": "435bac532fb77a9feb189e1a1d66e689f4a70fdb3e2206d07ebc12e1ee61b415",
+      "md5": "5700e30d85fd9ccfd6a93d4aaa50c3c2",
+      "bytes": 1917792,
+      "mtimeMs": 1798507843540,
+      "uploadedAt": "2026-12-29T01:32:53.311Z"
+    },
+    "pdfs/russia_soviet_union_pupil_workbook_master.pdf": {
+      "sha256": "e0f51e280fbe8c038d233a750d040b45b7ce1280868b3837150e89474d69c460",
+      "md5": "0d5bff693b0a5861231682d1674febe4",
+      "bytes": 11124321,
+      "mtimeMs": 1798507830560,
+      "uploadedAt": "2026-12-29T01:32:54.031Z"
     }
   }
 }
