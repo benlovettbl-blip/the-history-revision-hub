@@ -16,7 +16,7 @@
 import { resolveAudioUrl, resolvePdfUrl } from './engine/assets.js';
 import { canAccessUnitPdfs } from './data/unit_resources_catalog.js';
 
-export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new', 'edexcel_medicine', 'eee', 'gcse_cold_war', 'american_west', 'spain_new_world', 'british_america', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'usa', 'russia_soviet_union', 'maos_china', 'crime_punishment', 'migrants_britain', 'warfare_british_society']);
+export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new', 'edexcel_medicine', 'eee', 'gcse_cold_war', 'american_west', 'spain_new_world', 'british_america', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'usa', 'russia_soviet_union', 'maos_china', 'crime_punishment', 'migrants_britain', 'warfare_british_society', 'aqa_he_elizabeth_2027_spanish_armada', 'aqa_he_norman_2027_battle_of_hastings', 'aqa_germany', 'aqa_elizabethan_england', 'aqa_norman_england', 'aqa_health_people', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_america_opportunity', 'aqa_conflict_ww1', 'aqa_conflict_asia', 'aqa_power_people', 'aqa_migration_empires', 'ocr_persian_empire', 'ocr_alexander', 'ocr_foundations_of_rome', 'ocr_cleopatra']);
 export const RAPID_MAP_COUNTS = {
   weimar_nazi_germany: 23,
   cme_new: 16,
@@ -35,6 +35,23 @@ export const RAPID_MAP_COUNTS = {
   crime_punishment: 21,
   migrants_britain: 21,
   warfare_british_society: 23,
+  aqa_he_elizabeth_2027_spanish_armada: 7,
+  aqa_he_norman_2027_battle_of_hastings: 7,
+  aqa_germany: 12,
+  aqa_elizabethan_england: 13,
+  aqa_norman_england: 13,
+  aqa_health_people: 16,
+  aqa_conflict_interwar: 12,
+  aqa_cold_war: 12,
+  aqa_america_opportunity: 12,
+  aqa_conflict_ww1: 12,
+  aqa_conflict_asia: 12,
+  aqa_power_people: 16,
+  aqa_migration_empires: 16,
+  ocr_persian_empire: 12,
+  ocr_alexander: 12,
+  ocr_foundations_of_rome: 12,
+  ocr_cleopatra: 12,
 };
 export const RAPID_REVISION_PACK_PDFS = {
   weimar_nazi_germany: '/pdfs/weimar_nazi_germany_1min_revision_pack.pdf',
@@ -54,6 +71,21 @@ export const RAPID_REVISION_PACK_PDFS = {
   crime_punishment: '/pdfs/crime_punishment_1min_revision_pack.pdf',
   migrants_britain: '/pdfs/migrants_britain_1min_revision_pack.pdf',
   warfare_british_society: '/pdfs/warfare_british_society_1min_revision_pack.pdf',
+  aqa_germany: '/pdfs/aqa_germany_1min_revision_pack.pdf',
+  aqa_elizabethan_england: '/pdfs/aqa_elizabethan_england_1min_revision_pack.pdf',
+  aqa_norman_england: '/pdfs/aqa_norman_england_1min_revision_pack.pdf',
+  aqa_health_people: '/pdfs/aqa_health_people_1min_revision_pack.pdf',
+  aqa_conflict_interwar: '/pdfs/aqa_conflict_interwar_1min_revision_pack.pdf',
+  aqa_cold_war: '/pdfs/aqa_cold_war_1min_revision_pack.pdf',
+  aqa_america_opportunity: '/pdfs/aqa_america_opportunity_1min_revision_pack.pdf',
+  aqa_conflict_ww1: '/pdfs/aqa_conflict_ww1_1min_revision_pack.pdf',
+  aqa_conflict_asia: '/pdfs/aqa_conflict_asia_1min_revision_pack.pdf',
+  aqa_power_people: '/pdfs/aqa_power_people_1min_revision_pack.pdf',
+  aqa_migration_empires: '/pdfs/aqa_migration_empires_1min_revision_pack.pdf',
+  ocr_persian_empire: '/pdfs/ocr_persian_empire_1min_revision_pack.pdf',
+  ocr_alexander: '/pdfs/ocr_alexander_1min_revision_pack.pdf',
+  ocr_foundations_of_rome: '/pdfs/ocr_foundations_of_rome_1min_revision_pack.pdf',
+  ocr_cleopatra: '/pdfs/ocr_cleopatra_1min_revision_pack.pdf',
 };
 export const RAPID_REVISION_CARDS_PDFS = {
   weimar_nazi_germany: '/pdfs/weimar_nazi_germany_1min_revision_cards.pdf',
@@ -73,6 +105,21 @@ export const RAPID_REVISION_CARDS_PDFS = {
   crime_punishment: '/pdfs/crime_punishment_1min_revision_cards.pdf',
   migrants_britain: '/pdfs/migrants_britain_1min_revision_cards.pdf',
   warfare_british_society: '/pdfs/warfare_british_society_1min_revision_cards.pdf',
+  aqa_germany: '/pdfs/aqa_germany_1min_revision_cards.pdf',
+  aqa_elizabethan_england: '/pdfs/aqa_elizabethan_england_1min_revision_cards.pdf',
+  aqa_norman_england: '/pdfs/aqa_norman_england_1min_revision_cards.pdf',
+  aqa_health_people: '/pdfs/aqa_health_people_1min_revision_cards.pdf',
+  aqa_conflict_interwar: '/pdfs/aqa_conflict_interwar_1min_revision_cards.pdf',
+  aqa_cold_war: '/pdfs/aqa_cold_war_1min_revision_cards.pdf',
+  aqa_america_opportunity: '/pdfs/aqa_america_opportunity_1min_revision_cards.pdf',
+  aqa_conflict_ww1: '/pdfs/aqa_conflict_ww1_1min_revision_cards.pdf',
+  aqa_conflict_asia: '/pdfs/aqa_conflict_asia_1min_revision_cards.pdf',
+  aqa_power_people: '/pdfs/aqa_power_people_1min_revision_cards.pdf',
+  aqa_migration_empires: '/pdfs/aqa_migration_empires_1min_revision_cards.pdf',
+  ocr_persian_empire: '/pdfs/ocr_persian_empire_1min_revision_cards.pdf',
+  ocr_alexander: '/pdfs/ocr_alexander_1min_revision_cards.pdf',
+  ocr_foundations_of_rome: '/pdfs/ocr_foundations_of_rome_1min_revision_cards.pdf',
+  ocr_cleopatra: '/pdfs/ocr_cleopatra_1min_revision_cards.pdf',
 };
 
 export function getRapidMapCount(unitId, fallback = 16) {

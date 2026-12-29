@@ -112,11 +112,12 @@ const DEMO_MUSEUM_VO = {
 };
 
 function parseArgs(argv) {
-  const opts = { voiceKey: 'yt_teacher_male', humanVoicePath: '', skipTts: false };
+  const opts = { voiceKey: 'yt_teacher_male', humanVoicePath: '', skipTts: false, useBatch: false };
   for (const a of argv) {
     if (a.startsWith('--voice-key=')) opts.voiceKey = a.slice('--voice-key='.length).trim();
     else if (a.startsWith('--voice=')) opts.humanVoicePath = a.slice('--voice='.length).trim();
     else if (a === '--skip-tts') opts.skipTts = true;
+    else if (a === '--batch') opts.useBatch = true;
   }
   return opts;
 }
@@ -271,6 +272,84 @@ async function synthClip(apiKey, voiceId, clipId, spokenText, skipTts) {
     if (attempt < 3) await new Promise((r) => setTimeout(r, attempt * 2000));
   }
   throw new Error(`Gemini TTS failed for ${clipId}: ${lastErr}`);
+}
+
+async function runBatchClips(apiKey, voiceId, entries) {
+  const inlineRequests = entries.map(([, spokenText]) => ({
+    request: {
+      contents: [{ role: 'user', parts: [{ text: spokenText, speech_metadata: { style: PEER_STYLE } }] }],
+      generationConfig: {
+        responseModalities: ['AUDIO'],
+        speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voiceId } } },
+      },
+    },
+  }));
+  const createRes = await fetch(
+    'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash-tts:batchGenerateContent',
+    {
+      method: 'POST',
+      headers: { 'x-goog-api-key': apiKey, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        batch: {
+          display_name: `hrh-schools-showcase-${Date.now()}`,
+          input_config: { requests: { requests: inlineRequests } },
+        },
+      }),
+    },
+  );
+  if (!createRes.ok) {
+    throw new Error(`Batch create failed (${createRes.status}): ${(await createRes.text()).slice(0, 240)}`);
+  }
+  const created = await createRes.json();
+  const batchName = created.name;
+  console.log(`📦 Submitted Batch ${batchName} (${entries.length} clips · 50% Batch discount)...`);
+  for (let poll = 1; poll <= 180; poll++) {
+    await new Promise((r) => setTimeout(r, 5000));
+    const pollRes = await fetch(`https://generativelanguage.googleapis.com/v1beta/${batchName}`, {
+      headers: { 'x-goog-api-key': apiKey },
+    }).catch(() => null);
+    if (!pollRes || !pollRes.ok) continue;
+    const pollJson = await pollRes.json();
+    const state = pollJson.metadata?.state || '';
+    if (state === 'BATCH_STATE_SUCCEEDED') {
+      const responses =
+        pollJson.response?.inlinedResponses?.inlinedResponses ||
+        pollJson.response?.inlinedResponses ||
+        [];
+      responses.forEach((entry, idx) => {
+        const [clipId] = entries[idx] || [];
+        if (!clipId) return;
+        const b64 = entry?.response?.candidates?.[0]?.content?.parts?.find((p) => p.inlineData?.data)
+          ?.inlineData?.data;
+        if (!b64) throw new Error(`Empty batch audio response for ${clipId}`);
+        const rawWav = path.join(TMP_DIR, `${clipId}_raw.wav`);
+        const normWav = path.join(VO_CACHE_DIR, `${clipId}.wav`);
+        fs.writeFileSync(rawWav, ensureRiffWav(Buffer.from(b64, 'base64')));
+        execFileSync(
+          'ffmpeg',
+          [
+            '-y',
+            '-i',
+            rawWav,
+            '-af',
+            `silenceremove=start_periods=1:start_silence=0.06:start_threshold=-45dB,${EQ_CHAIN}`,
+            '-ar',
+            '48000',
+            '-ac',
+            '2',
+            normWav,
+          ],
+          { stdio: 'pipe' },
+        );
+        console.log(`🎙️ [batch] Synthesized ${clipId}.wav (${getDurationSec(normWav).toFixed(2)}s)`);
+      });
+      return;
+    }
+    if (state === 'BATCH_STATE_FAILED' || state === 'BATCH_STATE_CANCELLED') {
+      throw new Error(`Batch ${batchName} failed: ${JSON.stringify(pollJson.error || {})}`);
+    }
+  }
+  throw new Error(`Timed out polling Batch ${batchName}`);
 }
 
 function makeSilenceWav(durSec, outPath) {
@@ -831,8 +910,18 @@ async function main() {
   console.log(`🎙️ Voice selected: ${opts.humanVoicePath ? `HUMAN (${opts.humanVoicePath})` : `${opts.voiceKey} (${voiceId})`}`);
 
   // 1. Synthesise all conversational British peer-teacher VO clips
+  const allVoEntries = Object.entries({ ...TOUR_VO, ...DEMO_PRINT_VO, ...DEMO_SEND_VO, ...DEMO_MUSEUM_VO });
   const vo = {};
-  for (const [k, text] of Object.entries({ ...TOUR_VO, ...DEMO_PRINT_VO, ...DEMO_SEND_VO, ...DEMO_MUSEUM_VO })) {
+  if (opts.useBatch && !opts.skipTts && !opts.humanVoicePath) {
+    const missingEntries = allVoEntries.filter(([k]) => {
+      const normWav = path.join(VO_CACHE_DIR, `${k}.wav`);
+      return !(fs.existsSync(normWav) && fs.statSync(normWav).size > 8000);
+    });
+    if (missingEntries.length > 0) {
+      await runBatchClips(apiKey, voiceId, missingEntries);
+    }
+  }
+  for (const [k, text] of allVoEntries) {
     vo[k] = await synthClip(apiKey, voiceId, k, text, opts.skipTts);
   }
 

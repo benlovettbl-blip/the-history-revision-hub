@@ -1,0 +1,695 @@
+{
+  "unitId": "aqa_norman_england",
+  "schemaVersion": "v1-card-backs-1to1",
+  "lessons": {
+    "lesson_1": [
+      [
+        {
+          "title": "Edward died 5 Jan 1066",
+          "detail": "Edward died on **5 January 1066** inside his palace beside **Westminster Abbey**, leaving wealthy, tightly taxed England without an agreed successor.",
+          "link": "Sudden royal death created an urgent power vacuum across England."
+        },
+        {
+          "title": "Childless king, no heir",
+          "detail": "Married twenty years to **Edith of Wessex**, Edward left **no sons or daughters**, inviting armed claimants from both sides of the sea.",
+          "link": "Lacking a direct royal heir shattered smooth succession traditions immediately."
+        },
+        {
+          "title": "Edgar Ætheling, age 14",
+          "detail": "Young **Edgar Ætheling** held pure royal blood as **Edmund Ironside’s grandson**, yet arrived from Hungary without estates, followers, or battle skill.",
+          "link": "Passing over a weak boy pushed nobles toward experienced warriors."
+        }
+      ],
+      [
+        {
+          "title": "Crowned 6 January 1066",
+          "detail": "The **Witan** rapidly chose **Earl Harold Godwinson**, crowning him on 6 January 1066 because he owned vast lands and defeated Welsh raiders.",
+          "link": "Fast backing secured London quickly while angering overseas royal claimants."
+        },
+        {
+          "title": "Tostig backed Hardrada",
+          "detail": "Northumbrians exiled **Earl Tostig** in 1065 over harsh taxes; bitter at Harold, he joined **Harald Hardrada’s** fleet of three hundred longships.",
+          "link": "Sibling revenge turned a distant Viking threat into real danger."
+        },
+        {
+          "title": "1042 Magnus–Harthacnut",
+          "detail": "Norway’s **Harald Hardrada** based his claim on a **1042 agreement** between his nephew Magnus and Harthacnut, England’s last Danish ruler.",
+          "link": "Old Scandinavian treaties supplied Hardrada’s excuse for attacking northern England."
+        }
+      ],
+      [
+        {
+          "title": "1051 promise claim",
+          "detail": "Distantly linked through **Queen Emma**, **Duke William** claimed Edward promised him England in 1051 during his long earlier exile connections.",
+          "link": "Cross-Channel promises armed Normandy with an inheritance claim against Harold."
+        },
+        {
+          "title": "1064 holy relic oath",
+          "detail": "Normans alleged Harold swore in **1064** over **hidden saintly bones** to uphold William’s succession, branding him a dangerous perjurer afterwards.",
+          "link": "Breaking sacred oaths gave William moral leverage across Christian Europe."
+        },
+        {
+          "title": "Pope’s consecrated flag",
+          "detail": "Promising to remove Stigand and reform England, William won **Pope Alexander II’s banner**, gathering knights for **seven hundred transport ships**.",
+          "link": "Papal blessing turned political invasion into a holy crusading army."
+        }
+      ]
+    ],
+    "lesson_2": [
+      [
+        {
+          "title": "190-mile march north",
+          "detail": "After Earls **Edwin and Morcar** lost at Gate Fulford, Harold rushed **190 miles north** in four days catching Vikings unarmoured.",
+          "link": "Blistering speed won surprise yet drained England’s toughest fighting troops."
+        },
+        {
+          "title": "25 Sep Vikings crushed",
+          "detail": "On **25 September 1066**, housecarls held the narrow **River Derwent bridge**, slaying Hardrada and Tostig until only twenty-four ships escaped.",
+          "link": "Victory ended Viking danger but killed irreplaceable English housecarl veterans."
+        },
+        {
+          "title": "28 Sep Pevensey landing",
+          "detail": "Three days after Stamford Bridge, **southerly winds** carried William into **Pevensey Bay**, where Normans raised pre-cut timber motte-and-bailey castles immediately.",
+          "link": "Unopposed landing gave William fresh rest while burning Harold’s estates."
+        }
+      ],
+      [
+        {
+          "title": "7,000 men on Senlac",
+          "detail": "On **14 October 1066**, roughly **seven thousand soldiers** per side faced across hills, with Harold blocking exit routes atop Senlac Ridge.",
+          "link": "High steep ground boosted defensive shields against uphill horsemen charges."
+        },
+        {
+          "title": "Housecarls & fyrd wall",
+          "detail": "Chainmailed **housecarls** stood upfront swinging **Danish battle-axes**, stiffening part-time fyrd spearmen inside a dense overlapping shieldwall all morning.",
+          "link": "Locked shields stopped early Norman infantry and Breton cavalry waves."
+        },
+        {
+          "title": "Cavalry & massed bows",
+          "detail": "William blended **mounted cavalry** with **massed archers** angling arrows high onto weary defenders, hitting a foot army almost lacking bows.",
+          "link": "Combined weapons battered the shieldwall from distance and close quarters."
+        }
+      ],
+      [
+        {
+          "title": "Fake flights lured fyrd",
+          "detail": "After midday panic rallied, Normans launched **deliberate feigned retreats**, tempting eager **fyrdmen** downhill before wheeling back to destroy them.",
+          "link": "Repeated fake flights broke English discipline and thinned the crest."
+        },
+        {
+          "title": "Gyrth & Leofwine died",
+          "detail": "Four knights breached the weakening line by dusk, cutting down Harold’s loyal brothers **Gyrth and Leofwine** guarding his **golden dragon banner**.",
+          "link": "Losing senior family commanders deepened chaos across the tired defenders."
+        },
+        {
+          "title": "King killed at banner",
+          "detail": "Whether struck by an **arrow or cavalry sword**, **King Harold’s fall** broke resistance; fyrd fled and survivors surrendered later at Berkhamsted.",
+          "link": "One leader’s death cleared William’s road to Westminster Abbey’s crown."
+        }
+      ]
+    ],
+    "lesson_3": [
+      [
+        {
+          "title": "500 timber motte forts",
+          "detail": "Facing two million English with under **ten thousand Normans**, William planted **five hundred castles** across rivers, roads, and restless towns.",
+          "link": "Permanent forts anchored small garrisons safely inside hostile local regions."
+        },
+        {
+          "title": "Built in 1 to 2 weeks",
+          "detail": "Forced villagers heaped steep **earth mottes**, timber keeps, and **fenced baileys** in under two weeks, clearing houses in Lincoln and York.",
+          "link": "Speedy construction projected sudden terror before rebels organised major armies."
+        },
+        {
+          "title": "3 Marcher border earls",
+          "detail": "William awarded loyal barons three **Marcher earldoms** at **Chester, Shrewsbury, and Hereford**, granting free power to build castles against Wales.",
+          "link": "Independent border lords contained Welsh raids and guarded western England."
+        }
+      ],
+      [
+        {
+          "title": "Edgar & Danes took York",
+          "detail": "In **1069**, rebels killed Earl Robert Cumin in Durham, rallied behind **Edgar Ætheling**, and burned York with two hundred Danish ships.",
+          "link": "Combined foreign and native pressure threatened total collapse of rule."
+        },
+        {
+          "title": "Winter 1069–70 scorch",
+          "detail": "After paying Danes silver to leave, William marched columns from **Yorkshire to Durham** across **winter 1069–70**, burning barns and villages.",
+          "link": "Merciless destruction punished northern support so defiance never rose again."
+        },
+        {
+          "title": "Ploughs & cattle ruined",
+          "detail": "Soldiers smashed **iron ploughs**, slaughtered cattle, and destroyed seed grain; chroniclers claimed **100,000 starved**, leaving northern estates marked “waste” later.",
+          "link": "Starvation crushed future northern armies for an entire suffering generation."
+        }
+      ],
+      [
+        {
+          "title": "Exeter 18-day siege",
+          "detail": "Harold’s mother **Gytha** led Exeter against royal taxes in 1068; William undermined walls over **eighteen days**, then granted merciful terms.",
+          "link": "Firm siege paired with mercy deterred wider southern town rebellion."
+        },
+        {
+          "title": "Hereward at Ely (1071)",
+          "detail": "**Hereward the Wake** looted Peterborough Abbey and resisted in Ely’s **watery Fens** until monks guided Normans across a two-mile bridge.",
+          "link": "Local betrayal ended the final native English pocket of defiance."
+        },
+        {
+          "title": "1075 Earls betrayed",
+          "detail": "Norman **Ralph and Roger** plotted with English **Waltheof** to split England; Waltheof confessed to Lanfranc, leading to his 1076 beheading.",
+          "link": "Swift betrayal ended serious armed rebellion throughout William’s remaining reign."
+        }
+      ]
+    ],
+    "lesson_4": [
+      [
+        {
+          "title": "Double-sided Great Seal",
+          "detail": "William kept Anglo-Saxon **royal writs**, stamping parchment orders with his **double-sided Great Seal** showing English King and Norman Duke together.",
+          "link": "Fast written commands kept distant shire sheriffs accountable across England."
+        },
+        {
+          "title": "Winchester silver vault",
+          "detail": "Inside **Winchester Castle** sat England’s **royal treasury**, overflowing with Danegeld silver taxes and feudal fines to pay troops and builders.",
+          "link": "Steady silver reserves bought mercenaries and stone fortresses unmatched nearby."
+        },
+        {
+          "title": "Trusted regent Lanfranc",
+          "detail": "Spending half his reign fighting in France, William left **Archbishop Lanfranc** and sheriffs governing smoothly as loyal **regents** back home.",
+          "link": "Reliable deputies kept royal authority strong despite frequent overseas absences."
+        }
+      ],
+      [
+        {
+          "title": "Scattered county fiefs",
+          "detail": "Outside the Welsh Marches, William rewarded loyal barons with **scattered estates** across multiple counties rather than giant compact regional earldoms.",
+          "link": "Breaking up lands stopped barons summoning instant single-county rebel armies."
+        },
+        {
+          "title": "3 crown-wearing feasts",
+          "detail": "At **Easter, Whitsun, and Christmas**, William wore his crown at Winchester, Westminster, and Gloucester before assembled barons in solemn majesty.",
+          "link": "Grand yearly spectacle reinforced personal obedience to one supreme monarch."
+        },
+        {
+          "title": "Odo jailed in 1082",
+          "detail": "When **Bishop Odo** hired knights chasing the papacy without consent, William jailed him personally as **Earl of Kent** in Rouen.",
+          "link": "Punishing his own half-brother proved nobody stood above royal law."
+        }
+      ],
+      [
+        {
+          "title": "1087 split inheritance",
+          "detail": "Dying on **9 September 1087**, William left Normandy to rebel Robert Curthose, England to **William II Rufus**, and silver to Henry.",
+          "link": "Divided lands left barons torn between two competing cross-Channel rulers."
+        },
+        {
+          "title": "Odo backed Curthose",
+          "detail": "Freed **Bishop Odo** led barons across Kent and Sussex during 1088, aiming to crown pliable **Robert Curthose** over reunited lands.",
+          "link": "Barons gambled on one weak ruler rather than two rivals."
+        },
+        {
+          "title": "Fyrd backed Rufus (1088)",
+          "detail": "Promising lower taxes and fairer laws, **Rufus** rallied **English fyrd troops** and starved Pevensey and Rochester before banishing uncle Odo.",
+          "link": "Swift English loyalty secured Rufus’s crown and defeated Norman barons."
+        }
+      ]
+    ],
+    "lesson_5": [
+      [
+        {
+          "title": "King owned every acre",
+          "detail": "Claiming personal ownership of **every English acre**, William kept roughly **one-fifth** directly as royal demesne and leased the remaining fiefs.",
+          "link": "Crown ownership turned every lord’s estate into a conditional reward."
+        },
+        {
+          "title": "200 tenants-in-chief",
+          "detail": "Around **two hundred tenants-in-chief**—barons, earls, and rich bishops—collected peasant rents, held manor courts, and owed counsel and taxes.",
+          "link": "Privilege bound England’s strongest landlords tightly to serving the throne."
+        },
+        {
+          "title": "Homage & Salisbury oath",
+          "detail": "Barons knelt swearing **feudal homage**, later renewed directly at **Salisbury (1086)** where knights swore loyalty above their own immediate lords.",
+          "link": "Direct royal oaths blocked barons turning knights against the Crown."
+        }
+      ],
+      [
+        {
+          "title": "40 days knight service",
+          "detail": "Through **subinfeudation**, barons granted manors for **forty unpaid days** of cavalry fighting yearly plus extra weeks guarding castles like Dover.",
+          "link": "Land replaced cash wages, cutting wartime pressure on royal taxes."
+        },
+        {
+          "title": "5,000 mounted horsemen",
+          "detail": "Combined knight quotas supplied around **five thousand armoured horsemen**; by the 1090s Rufus accepted **scutage cash** to hire mercenaries.",
+          "link": "Flexible quotas gave Norman kings unmatched cavalry power at short notice."
+        },
+        {
+          "title": "Villeins owed week-work",
+          "detail": "Free ceorls dropped into **unfree villeins** owing **two or three days** weekly work, harvest boon-days, plus mill and oven fees.",
+          "link": "Heavy peasant labour financed horses, armour, and food for knights."
+        }
+      ],
+      [
+        {
+          "title": "Eldest son got all",
+          "detail": "Norman **primogeniture** gave an entire estate to the **eldest son**, ending older Anglo-Saxon habits of dividing lands between several brothers.",
+          "link": "Intact estates ensured one heir could still afford knight quotas."
+        },
+        {
+          "title": "Reliefs & wardship",
+          "detail": "Heirs paid **cash reliefs** reclaiming land; the Crown took **wardship** over underage estates and marriages, while treason brought instant forfeiture.",
+          "link": "Financial levers let kings punish disobedient families without fighting wars."
+        },
+        {
+          "title": "Under 5% Saxon land",
+          "detail": "By **1086**, native English lords kept **under five per cent** of land; eleven Norman families controlled half of England’s wealth.",
+          "link": "Total aristocracy replacement removed wealthy native leaders able to rebel."
+        }
+      ]
+    ],
+    "lesson_6": [
+      [
+        {
+          "title": "Tithings & trial ordeal",
+          "detail": "Keeping **shire and hundred courts**, every male over twelve joined a **ten-man tithing**; clashing claims used hot-iron or cold-water ordeals.",
+          "link": "Proven Saxon village policing kept order cheaply without paid officers."
+        },
+        {
+          "title": "Trial by battle added",
+          "detail": "William added **trial by battle** for serious Norman land disputes; knights duelled with swords and commoners fought with **horned staves**.",
+          "link": "New warrior duels stamped Norman pride straight onto English justice."
+        },
+        {
+          "title": "46-mark murdrum fine",
+          "detail": "Replacing family wergild with **royal fines**, hiding a murdered Norman’s killer past five days cost the hundred **forty-six silver marks**.",
+          "link": "Whole-village punishment deterred secret revenge killings against conqueror lords."
+        }
+      ],
+      [
+        {
+          "title": "Third of England forest",
+          "detail": "Royal **Forest laws** covered nearly **one-third of England**, led by Hampshire’s New Forest, mixing royal hunting leisure with heavy fines.",
+          "link": "Turning woods into royal preserves displayed absolute power over countryside."
+        },
+        {
+          "title": "No bows, wood or fences",
+          "detail": "Villagers lost rights carrying **bows**, gathering firewood, or **fencing crops** against hungry deer, while hunting dogs needed their claws clipped.",
+          "link": "Strict woodland bans squeezed poor households’ food and winter heating."
+        },
+        {
+          "title": "Blinding for poachers",
+          "detail": "Poachers caught killing royal stags faced **blinding or mutilation**, while chroniclers blamed William for clearing **New Forest hamlets** and churches.",
+          "link": "Savage penalties terrified villagers and fueled bitter hatred of Normans."
+        }
+      ],
+      [
+        {
+          "title": "1085 Danish scare spark",
+          "detail": "At **Gloucester (1085)**, facing invasion threats from Denmark’s **King Cnut IV**, William needed accurate cash totals to fund costly mercenaries.",
+          "link": "Emergency war fear triggered England’s most thorough medieval wealth audit."
+        },
+        {
+          "title": "13,418 places checked",
+          "detail": "In eight months, **seven commissioner teams** surveyed **13,418 settlements** using sworn panels counting ploughs, peasants, livestock, and past estate owners.",
+          "link": "Mixed juries stopped Norman barons hiding extra taxable manor profits."
+        },
+        {
+          "title": "No appeal against record",
+          "detail": "Compiled into **Great and Little Domesday** at Winchester, no appeal existed against its verdicts, legalising twenty years of land seizures.",
+          "link": "Permanent parchment proof sealed royal tax control and Norman ownership."
+        }
+      ]
+    ],
+    "lesson_7": [
+      [
+        {
+          "title": "Open-field oxen strips",
+          "detail": "Peasants still shared **scattered open-field strips** rotating wheat, barley, oats, and fallow, guided by English reeves driving **eight-oxen ploughs**.",
+          "link": "Profitable harvests depended on keeping familiar English farming rhythms unchanged."
+        },
+        {
+          "title": "Bread, pottage & ale",
+          "detail": "Village diets stayed plain: **dark barley bread**, salted herring, cheese, eggs, **vegetable pottage**, and weak ale safer than ditch water.",
+          "link": "Ordinary meals remained almost meat-free just like before Hastings."
+        },
+        {
+          "title": "Wattle & daub cottages",
+          "detail": "Families inhabited low oak-framed cottages of **woven hazel and mud**, without glass or chimneys, sometimes sheltering prized cows indoors overnight.",
+          "link": "Peasant housing barely changed across the entire eleventh-century conquest."
+        }
+      ],
+      [
+        {
+          "title": "Steeper cash rents",
+          "detail": "Funding wars in Normandy, lords squeezed **free ceorls** down into **unfree villeins**, raising cash rents and pushing Domesday manor values higher.",
+          "link": "Quiet financial pressure shrank freedom even inside peaceful southern shires."
+        },
+        {
+          "title": "Mill & bread-oven tolls",
+          "detail": "Villagers had to grind wheat at the **lord’s watermill** and bake loaves inside his oven, paying steep **monopoly fees** yearly.",
+          "link": "Compulsory tolls taxed daily bread to swell distant lords’ incomes."
+        },
+        {
+          "title": "Stone parish churches",
+          "detail": "Spending tithes and penance cash, wealthy Norman lords rebuilt **wooden Saxon churches** and manor halls using neat **carved limestone**.",
+          "link": "Permanent stone churches visibly reminded villages who held local power."
+        }
+      ],
+      [
+        {
+          "title": "1066 Sussex march scorch",
+          "detail": "During late **1066**, William’s invading armies burned estates across **Sussex, Kent, and Berkshire**, destroying barns and winter grain stores.",
+          "link": "Regional terror struck southern harvest communities well before Christmas Day."
+        },
+        {
+          "title": "Welsh border raid scars",
+          "detail": "Frontier skirmishes and Marcher castle clashes scarred rural **Herefordshire and Shropshire**, disrupting farming seasons far longer than quiet Midlands shires.",
+          "link": "Location determined whether villagers met steady peace or repeated raids."
+        },
+        {
+          "title": "Third of Yorkshire waste",
+          "detail": "Sixteen years after the **1069–70 Harrying**, Domesday scribes still labelled roughly **one-third of Yorkshire’s** once-thriving farmland as “waste”.",
+          "link": "Long-term devastation proved northern loss dwarfed southern daily continuity."
+        }
+      ]
+    ],
+    "lesson_8": [
+      [
+        {
+          "title": "21 new castle boroughs",
+          "detail": "Despite early clearances damaging Oxford and York, lords founded **21 new towns** beside castles, adding separate **French quarters** in Norwich.",
+          "link": "Peace and stone building drew eager craftsmen into walled boroughs."
+        },
+        {
+          "title": "Wool, wine & Caen stone",
+          "detail": "Channel routes eclipsed Denmark; ports exported **Lincoln and Cotswold wool** to Flanders while importing **Gascon wine** and Caen limestone.",
+          "link": "Redirected commerce tied England’s economy tightly to northern France."
+        },
+        {
+          "title": "London past 15,000",
+          "detail": "Licensed weekly **markets and Saint’s-day fairs** enriched Bury St Edmunds and Boston, swelling trading hub **London** past fifteen thousand.",
+          "link": "Booming town trade delivered steady silver tolls directly to kings."
+        }
+      ],
+      [
+        {
+          "title": "Fixed burgage cash rent",
+          "detail": "Urban **burgesses** held plots under **burgage tenure**, paying fixed annual cash rent instead of unpaid farm work and selling workshops freely.",
+          "link": "Cash rents rewarded enterprise and boosted independent town workshop wealth."
+        },
+        {
+          "title": "Year-and-day freedom",
+          "detail": "Borough charters let towns collect their own taxes, and runaway **villeins** residing inside for a **year and a day** won freedom.",
+          "link": "Rare legal liberty lured ambitious rural workers toward growing towns."
+        },
+        {
+          "title": "Craft guilds set rules",
+          "detail": "Weavers, bakers, and shoemakers formed **merchant and craft guilds** checking weights, cloth quality, apprentice training, and sick members’ funerals.",
+          "link": "Trusted standards protected livelihoods and strengthened a rising middle class."
+        }
+      ],
+      [
+        {
+          "title": "Stone houses & keeps",
+          "detail": "Towering keeps like the **White Tower** and fireproof **two-storey stone houses** in Lincoln replaced Edward’s mostly wooden urban skylines.",
+          "link": "Monumental stone displayed Norman permanence, wealth, and royal might clearly."
+        },
+        {
+          "title": "Jewish lenders invited",
+          "detail": "Because Christian law banned interest lending, William invited **Jewish families from Rouen** to settle under royal protection in major towns.",
+          "link": "Essential Jewish credit funded castles, abbeys, and booming wool trade."
+        },
+        {
+          "title": "French, Latin & English",
+          "detail": "Courts spoke **Anglo-Norman French** and monks wrote **Latin**, while peasants kept Old English—splitting field “cows” from dining-hall “beef”.",
+          "link": "Two languages cemented deep social divisions between conquerors and conquered."
+        }
+      ]
+    ],
+    "lesson_9": [
+      [
+        {
+          "title": "Devout parish worship",
+          "detail": "Before 1066, England boasted **stone parish churches**, illuminated Gospels, and faithful villagers attending Mass and honouring saints in **Old English**.",
+          "link": "Healthy local devotion contradicted harsh Norman claims of total decay."
+        },
+        {
+          "title": "Stigand’s pluralism",
+          "detail": "**Archbishop Stigand** held Canterbury and Winchester together through **pluralism**, taking his pallium from an anti-pope until deposed in Easter 1070.",
+          "link": "Removing Stigand let William claim Papal backing for Church reform."
+        },
+        {
+          "title": "Wulfstan kept Worcester",
+          "detail": "Under **Lanfranc**, Norman monks replaced dying or rebel native bishops until pious **Wulfstan of Worcester** stood alone by 1080.",
+          "link": "Complete Normanisation placed loyal allies atop every major English diocese."
+        }
+      ],
+      [
+        {
+          "title": "Simony & nepotism banned",
+          "detail": "Italian scholar **Lanfranc** outlawed **simony** (buying posts), pluralism, and nepotism, insisting bishops actually live cleanly inside their own dioceses.",
+          "link": "Strict morality brought English Church leadership closer to Roman standards."
+        },
+        {
+          "title": "1076 celibacy compromise",
+          "detail": "Championing **clerical celibacy**, Lanfranc met reality in **1076**, allowing already-married village priests to keep their wives for life peacefully.",
+          "link": "Thoughtful compromise prevented parish uproar across hundreds of rural villages."
+        },
+        {
+          "title": "No new married priests",
+          "detail": "After 1076, **no future priest** or cathedral canon could marry, ending habits of passing parish churches down like family property.",
+          "link": "Ending hereditary posts protected Church lands and deepened clergy obedience."
+        }
+      ],
+      [
+        {
+          "title": "Frequent councils/synods",
+          "detail": "Lanfranc held regular **national councils and synods** uniting bishops and abbots to issue binding rules on liturgy, conduct, and fasting.",
+          "link": "National assemblies forged disciplined unity across every English cathedral diocese."
+        },
+        {
+          "title": "Separate Church courts",
+          "detail": "William’s **1072–76 decree** moved spiritual cases out of sheriffs’ shire courts into **separate Church courts** following Roman Canon Law.",
+          "link": "Clergy independence strengthened Rome yet planted future royal power clashes."
+        },
+        {
+          "title": "Canterbury over York",
+          "detail": "Shifting sees into castle towns, Lanfranc proved ancient letters at the **1072 Accord of Winchester**, winning **York’s obedience** to Canterbury.",
+          "link": "One united English Church eliminated northern clerical splits against William."
+        }
+      ]
+    ],
+    "lesson_10": [
+      [
+        {
+          "title": "26% land owned in 1086",
+          "detail": "According to **Domesday (1086)**, bishops and monasteries owned **twenty-six per cent** of English land—more than the king’s private estates.",
+          "link": "Immense landed wealth explained royal obsession with picking loyal bishops."
+        },
+        {
+          "title": "Compulsory 10% tithes",
+          "detail": "Villagers paid compulsory annual **tithes** worth one-tenth of crops and livestock, alongside extra **burial and feast dues** to parishes.",
+          "link": "Steady rural income poured silver into ambitious Norman building projects."
+        },
+        {
+          "title": "Bishops acted as regents",
+          "detail": "Holding fiefs as **tenants-in-chief**, bishops like **Lanfranc and Odo** served as regents, judges, chancellors, and knight commanders for kings.",
+          "link": "Church leaders fused spiritual authority directly with royal wartime government."
+        }
+      ],
+      [
+        {
+          "title": "Old minsters swept away",
+          "detail": "Disliking smaller Saxon churches, Normans replaced cathedrals at **Canterbury, Winchester, Ely**, Lincoln, Norwich, and Durham inside one rapid generation.",
+          "link": "Monumental rebuilding erased old English pride behind soaring Norman stone."
+        },
+        {
+          "title": "Round Romanesque arches",
+          "detail": "Inspired by **Caen’s Saint-Étienne**, **Romanesque** designs featured thick stone walls, narrow windows, massive cylindrical piers, and three-storey rounded arches.",
+          "link": "Symmetrical stone grandeur impressed crowds with heavenly strength and order."
+        },
+        {
+          "title": "Durham 1093 rib vault",
+          "detail": "Durham’s pioneering **1093 stone rib vault** crowned bold architecture adorned with **chevron zigzags** and carved beasts imported in Caen limestone.",
+          "link": "Cutting-edge engineering broadcast Norman wealth across all western Christian Europe."
+        }
+      ],
+      [
+        {
+          "title": "Yearly archdeacon checks",
+          "detail": "Dioceses split into **archdeaconries and rural deaneries**; trusted Norman **archdeacons** toured parishes yearly checking altars, books, behaviour, and fines.",
+          "link": "Close supervision carried central reforms straight down to village altars."
+        },
+        {
+          "title": "2,000 stone parish ends",
+          "detail": "Mostly native **secular parish priests** lived modestly on glebe strips beside peasants, serving over **two thousand** newly rebuilt stone chancels.",
+          "link": "English-born local priests bridged the gap beneath foreign-born bishops."
+        },
+        {
+          "title": "Cathedral Latin schools",
+          "detail": "Masters from **Bec and Paris** grew cathedral schools in Canterbury, York, and Lincoln, teaching **Latin grammar** and Canon Law.",
+          "link": "Latin schooling supplied skilled clerks running writs, audits, and courts."
+        }
+      ]
+    ],
+    "lesson_11": [
+      [
+        {
+          "title": "Paid tax Peter’s Pence",
+          "detail": "Despite **Pope Gregory VII’s** bold reforms, William I politely paid England’s traditional **Peter’s Pence** tax while funding active Church renewal.",
+          "link": "Keeping customary tax payments maintained warm peace with assertive Rome."
+        },
+        {
+          "title": "Refused vassal homage",
+          "detail": "When Gregory demanded **feudal homage** in 1080, William flatly refused because earlier English kings never knelt as **vassals of Rome**.",
+          "link": "Firm historical precedent guarded Crown dignity without causing papal war."
+        },
+        {
+          "title": "King vetted pope letters",
+          "detail": "William barred recognising any pope, reading **papal letters**, or **excommunicating barons** without royal consent; Gregory stayed quiet over Lanfranc’s reforms.",
+          "link": "Careful royal customs kept supreme authority inside England’s own palace."
+        }
+      ],
+      [
+        {
+          "title": "Lanfranc died May 1089",
+          "detail": "Cooperation collapsed after **Archbishop Lanfranc** died in **May 1089**, leaving young irreverent Rufus without a wise moderating spiritual partner.",
+          "link": "Losing Lanfranc removed the brake restraining royal greed over churches."
+        },
+        {
+          "title": "Empty sees drained cash",
+          "detail": "Cunning clerk **Ranulf Flambard** left bishoprics and abbeys **vacant for years**, diverting manor profits straight into Winchester’s war treasury.",
+          "link": "Exploiting vacancies outraged monks and turned holy posts into cash."
+        },
+        {
+          "title": "1093 forced Anselm in",
+          "detail": "Seriously ill in **March 1093**, terrified Rufus jammed Canterbury’s staff into **Anselm’s fist**, who feared being yoked to an untamed bull.",
+          "link": "Recovery snapped Rufus back to greed, guaranteeing immediate bitter clashes."
+        }
+      ],
+      [
+        {
+          "title": "Pallium from Urban II",
+          "detail": "Anselm insisted on collecting his woollen **pallium** directly from **Pope Urban II**, whom Rufus stubbornly refused to recognise without permission.",
+          "link": "One ceremonial garment raised the core clash over ultimate loyalty."
+        },
+        {
+          "title": "1095 Rockingham standoff",
+          "detail": "At **Rockingham (March 1095)**, Rufus charged treason; bishops urged Anselm submit, yet **lay barons** refused to strip an archbishop’s office.",
+          "link": "Baronial resistance blocked Rufus and forced an uneasy royal truce."
+        },
+        {
+          "title": "1097 exile controversy",
+          "detail": "Bullied over Welsh knights, Anselm entered exile in **1097** joining Europe’s **Investiture Controversy**, while Flambard claimed rich Durham in 1099.",
+          "link": "Disputes over investing bishops outlived Rufus into Henry I’s reign."
+        }
+      ]
+    ],
+    "lesson_12": [
+      [
+        {
+          "title": "Only 3 native abbots",
+          "detail": "Suspicious of patriotic abbots backing Ely, William replaced native leaders until **three remained**; Abbot Thurstan even shot **Glastonbury monks**.",
+          "link": "Aggressive replacements silenced English cloisters acting as hubs of resistance."
+        },
+        {
+          "title": "Over 250 abbeys built",
+          "detail": "Haunted by Hastings guilt, king and barons funded prayers, expanding **sixty monasteries** past **two hundred fifty**, including Battle Abbey.",
+          "link": "Spiritual remorse fuelled England’s fastest wave of monastic expansion ever."
+        },
+        {
+          "title": "Cluniac Lewes (1077)",
+          "detail": "Famed for grand sung worship free of local lords, **William de Warenne** founded Cluniac **Lewes (1077)**, then Castle Acre (1089).",
+          "link": "Cluniac daughter houses imported fresh continental zeal directly into England."
+        }
+      ],
+      [
+        {
+          "title": "Lanfranc’s 1077 handbook",
+          "detail": "**Monastic Constitutions (c1077)** blended **St Benedict’s Rule** with Cluniac discipline, banning private cash, hunting dogs, and rich meat feasts.",
+          "link": "Uniform written standards swept away loose pre-1066 monastic habits swiftly."
+        },
+        {
+          "title": "2 a.m. Matins & silence",
+          "detail": "Monks rose at **2 a.m.** for candlelit Matins, praying **eight Latin offices** daily using hand signs and holding strict Chapter meetings.",
+          "link": "Relentless routines kept abbey devotion disciplined, silent, and tightly ordered."
+        },
+        {
+          "title": "Bread alms & herbal care",
+          "detail": "Gatehouse **almoners** fed widows surplus bread and ale, while abbey **infirmaries** healed sick monks and travellers using local herbal gardens.",
+          "link": "Daily charity bound strict cloisters closely to needy surrounding villages."
+        }
+      ],
+      [
+        {
+          "title": "Calfskin vellum copying",
+          "detail": "Inside warmed **scriptoria**, patient monks copied manuscripts onto **calfskin vellum**, building treasured abbey libraries at Canterbury, Durham, and St Albans.",
+          "link": "Skilled manuscript copying safeguarded knowledge and supplied educated future bishops."
+        },
+        {
+          "title": "Imported European texts",
+          "detail": "Norman abbots imported **classical works**, Church fathers, and **medicine books** from France and Italy, anchoring schools training oblates and clerks.",
+          "link": "European books connected English abbey classrooms to wider continental learning."
+        },
+        {
+          "title": "Shift to Latin usage",
+          "detail": "Only **Peterborough Abbey** kept Old English until 1154; Eadmer and Orderic Vitalis wrote vivid **Latin histories** preserving conquest memories.",
+          "link": "Universal Latin usage edged out older English prose across monasteries."
+        }
+      ]
+    ],
+    "lesson_13": [
+      [
+        {
+          "title": "750m steep Senlac Ridge",
+          "detail": "Harold placed his **shieldwall** atop steep **750-metre Senlac Ridge**, turning natural slope into a powerful barrier against charging cavalry.",
+          "link": "Physical ridge height explains why early morning Norman attacks failed."
+        },
+        {
+          "title": "Mud flanks & Weald road",
+          "detail": "Blocking the narrow **Weald road** with muddy valleys guarding both flanks, terrain forced Normans uphill until **feigned retreats** lured fyrdmen.",
+          "link": "Linking ground with tactics explains battlefield outcomes without mere storytelling."
+        },
+        {
+          "title": "Battle Abbey high altar",
+          "detail": "William built **Battle Abbey’s high altar** straight over King Harold’s fall spot, praying for souls as **penance for 1066 bloodshed**.",
+          "link": "Physical abbey stones turned military triumph into permanent Christian memory."
+        }
+      ],
+      [
+        {
+          "title": "27m tall, 4.6m walls",
+          "detail": "Rising **27 metres** with **4.6-metre thick walls**, the White Tower added a first-floor entry, spiral stairs, and an internal well.",
+          "link": "Fortress engineering let small garrisons withstand long sieges inside London."
+        },
+        {
+          "title": "Bishop Gundulf’s design",
+          "detail": "Monk-architect **Bishop Gundulf** of Rochester started the keep around **1078**, trimming grey stone with pale imported Caen limestone.",
+          "link": "Skilled Norman churchmen turned foreign stone into symbols of permanence."
+        },
+        {
+          "title": "St John’s Chapel & hall",
+          "detail": "Watching **Thames shipping** beside London’s Roman wall, upper Council halls and **St John’s Chapel** blended royal majesty with defence.",
+          "link": "Layout proves kings sought both admiration and intimidating urban control."
+        }
+      ],
+      [
+        {
+          "title": "Warenne II around 1089",
+          "detail": "**William de Warenne II** moved Cluniac monks from his cramped castle bailey into Norfolk’s sheltered **River Nar valley** around 1089.",
+          "link": "Site relocation shows baronial patronage balancing monastic peace with status."
+        },
+        {
+          "title": "Barnack West Front",
+          "detail": "An ornate **Barnack-limestone West Front** dazzled rural Norfolk with **Romanesque blind arches** and chevron carvings announcing wealth and devotion.",
+          "link": "Grand decorative masonry reveals aristocratic pride inside reformed Cluniac worship."
+        },
+        {
+          "title": "Cloister & river drains",
+          "detail": "Behind stood a square **cloister, chapter house**, piped **river reredorter drains**, and heated Prior’s Lodging serving noble guests and local poor.",
+          "link": "Precinct buildings reveal ordered prayer, hygiene, comfort, and daily charity."
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,642 @@
+{
+  "unitId": "aqa_america_opportunity",
+  "schemaVersion": "v1-card-backs-1to1",
+  "lessons": {
+    "aqa_america_opportunity_l01": [
+      [
+        {
+          "title": "Ford Model T ($295)",
+          "detail": "Henry Ford’s **moving assembly line** cut Model T prices from $850 to **$295 by 1925**, putting cars within working reach.",
+          "link": "Mass production created four million jobs across steel, glass, rubber, and roads."
+        },
+        {
+          "title": "Hire purchase plans",
+          "detail": "Easy **hire purchase plans** let families take home cars, radios, and fridges for tiny deposits plus **monthly instalment payments**.",
+          "link": "Buy-now credit fuelled booming sales while hiding fragile household debt underneath."
+        },
+        {
+          "title": "Advertising boom",
+          "detail": "Glossy magazines, highway billboards, and **radio slogans** turned cautious savers into eager urban buyers chasing **modern status and comfort**.",
+          "link": "Clever adverts kept factory orders climbing until poorer households ran dry."
+        }
+      ],
+      [
+        {
+          "title": "Laissez-faire rules",
+          "detail": "Republican presidents Harding, Coolidge, and Hoover kept **government rules weak**, letting factory owners limit **trade union power** and wages.",
+          "link": "Light regulation boosted corporate profits over sixty per cent before 1929."
+        },
+        {
+          "title": "Fordney-McCumber 1922",
+          "detail": "The **Fordney-McCumber Tariff** taxed foreign imports heavily in 1922, shielding American factories from **cheaper European competition** across domestic markets.",
+          "link": "Foreign retaliation slammed farm exports, hurting American wheat and cotton growers."
+        },
+        {
+          "title": "Stock market boom",
+          "detail": "Secretary **Andrew Mellon’s** tax cuts handed rich investors spare cash that flooded into **Wall Street shares** throughout the twenties.",
+          "link": "Rising share prices climbed far faster than genuine factory sales grew."
+        }
+      ],
+      [
+        {
+          "title": "30m farmers hit hard",
+          "detail": "After wartime loans, **thirty million farmers** faced crushing surpluses and falling prices, forcing **600,000 rural families** off foreclosed land.",
+          "link": "Collapsing farm incomes shut half of rural America out of spending."
+        },
+        {
+          "title": "Coal, textiles, rail",
+          "detail": "Workers in **coal, textiles, and railways** suffered shrinking orders as buyers switched toward oil, electricity, **rayon, and road trucks**.",
+          "link": "Old trades missed booming city wages across northern and eastern towns."
+        },
+        {
+          "title": "42% earned under $1,500",
+          "detail": "By 1929, the richest five per cent took one-third of income while **42% of households** earned under **$1,500 a year**.",
+          "link": "Wide wealth gaps left warehouses full once rich families finished shopping."
+        }
+      ]
+    ],
+    "aqa_america_opportunity_l02": [
+      [
+        {
+          "title": "Harlem Renaissance",
+          "detail": "Black writers and musicians moving north sparked the **Harlem Renaissance**, with jazz pioneers **Louis Armstrong** and Duke Ellington leading.",
+          "link": "African-American creativity reshaped city nightlife despite segregated white-only clubs."
+        },
+        {
+          "title": "Talkies from 1927",
+          "detail": "Warner Brothers released **The Jazz Singer (1927)**, launching sound films as weekly cinema visits doubled to **100 million**.",
+          "link": "Hollywood talkies spread shared fashions, slang, and romance across every state."
+        },
+        {
+          "title": "Radio, sport & cars",
+          "detail": "Ten million homes tuned into **NBC radio**, cheering stars like **Babe Ruth**, while cheap cars freed weekend youth trips.",
+          "link": "New machines turned isolated American towns into one national leisure crowd."
+        }
+      ],
+      [
+        {
+          "title": "19th Amendment (1920)",
+          "detail": "Ratified in **August 1920**, the **Nineteenth Amendment** granted American women the legal right to vote after decades of campaigning.",
+          "link": "Formal voting rights lifted expectations, though southern Black women stayed blocked."
+        },
+        {
+          "title": "Flappers & bobbed hair",
+          "detail": "Young middle-class **flappers** wore knee-length dresses, bobbed hair, and lipstick, dancing the Charleston in **jazz clubs without chaperones**.",
+          "link": "Bold city style challenged old rules while angering rural Protestant ministers."
+        },
+        {
+          "title": "10.6m women in work",
+          "detail": "Expanding offices, banks, and shops lifted employed women by a quarter to **10.6 million** as typists, clerks, and **teachers**.",
+          "link": "Own wages brought city independence even while female pay stayed lower."
+        }
+      ],
+      [
+        {
+          "title": "85% farms had no power",
+          "detail": "By 1929, **85% of American farms** still lacked electricity or indoor plumbing, forcing wives to haul **well water daily**.",
+          "link": "Exhausting countryside chores kept millions far outside glossy flapper magazines."
+        },
+        {
+          "title": "Low mill & home pay",
+          "detail": "Working-class immigrant and **Black mothers** laboured long hours inside textile mills, sweatshops, or white kitchens for **very low wages**.",
+          "link": "Tight family budgets left neither spare cash nor nights for clubs."
+        },
+        {
+          "title": "Black women barred",
+          "detail": "Southern **Jim Crow laws** used poll taxes and rigged reading tests to stop **Black women voting** despite the 1920 amendment.",
+          "link": "Legal equality remained unfinished wherever white councils controlled local ballot boxes."
+        }
+      ]
+    ],
+    "aqa_america_opportunity_l03": [
+      [
+        {
+          "title": "18th Amendment (1920)",
+          "detail": "Taking effect in **January 1920**, the **18th Amendment** began Prohibition across America, hailed by supporters as the Noble Experiment.",
+          "link": "A nationwide constitutional ban clashed fiercely with daily big-city drinking habits."
+        },
+        {
+          "title": "Volstead Act (1920)",
+          "detail": "Passed to enforce Prohibition, Congress’s **Volstead Act** banned making, selling, or transporting any drink above **0.5% alcohol** nationwide.",
+          "link": "Even light beer became illegal, turning millions of ordinary voters into lawbreakers."
+        },
+        {
+          "title": "Moral & war motives",
+          "detail": "Temperance groups blamed saloons for abuse, the **Anti-Saloon League** preached rural morality, and war anger targeted **German-American brewers**.",
+          "link": "Combined rural and wartime pressure forced a ban unwilling cities rejected."
+        }
+      ],
+      [
+        {
+          "title": "32,000 NY speakeasies",
+          "detail": "Demand drove drinking underground into secret **speakeasies**; New York City alone held **32,000 hidden bars**, twice pre-1920 saloons.",
+          "link": "Open defiance by respectable citizens made the law impossible to respect."
+        },
+        {
+          "title": "Bootleggers & bribes",
+          "detail": "Barely **3,000 federal agents** guarded 19,000 border miles, while bootleggers paid **police, judges, and mayors** huge weekly bribes.",
+          "link": "Massive corruption ruined honest enforcement and let raided bars reopen overnight."
+        },
+        {
+          "title": "Al Capone ($60m/yr)",
+          "detail": "Chicago crime boss **Al Capone** earned roughly **$60 million yearly** from bootlegging, gambling, and rackets protected by armed gunmen.",
+          "link": "Illegal liquor handed violent gangs wealth rivalling major legitimate city businesses."
+        }
+      ],
+      [
+        {
+          "title": "Valentine’s Day (1929)",
+          "detail": "On **14 February 1929**, Capone’s gunmen dressed partly as police shot seven rivals from **Bugs Moran’s gang** dead in Chicago.",
+          "link": "Brutal gang warfare turned horrified taxpayers firmly against keeping Prohibition alive."
+        },
+        {
+          "title": "Capone jailed (1931)",
+          "detail": "Honest federal agents bypassed bribed courts by investigating unpaid taxes, convicting **Al Capone** in 1931 for **eleven years in prison**.",
+          "link": "Jailing one boss still failed to close thousands of city speakeasies."
+        },
+        {
+          "title": "21st Amendment (1933)",
+          "detail": "In **December 1933**, President Roosevelt backed the **21st Amendment**, repealing Prohibition to revive brewery jobs and federal tax income.",
+          "link": "Great Depression cash needs finally ended America’s failed thirteen-year alcohol ban."
+        }
+      ]
+    ],
+    "aqa_america_opportunity_l04": [
+      [
+        {
+          "title": "Red Scare (1919–20)",
+          "detail": "Strikes and parcel bombs sparked the **Red Scare**; federal **Palmer Raids** arrested 6,000 suspected communists across thirty cities without warrants.",
+          "link": "Panic about Russian revolution fuelled lasting suspicion of foreign-born factory workers."
+        },
+        {
+          "title": "Quota Act (1921)",
+          "detail": "The **Emergency Quota Act (1921)** capped arrivals at **357,000 yearly**, granting three per cent of each nationality’s 1910 census total.",
+          "link": "First strict quota slammed America’s door on southern and eastern Europeans."
+        },
+        {
+          "title": "National Origins 1924",
+          "detail": "The **National Origins Act (1924)** slashed quotas to **2% of 1890 census** figures while banning Asian entry into America completely.",
+          "link": "Older census figures favoured Britain and Germany while starving poorer nations."
+        }
+      ],
+      [
+        {
+          "title": "Sacco & Vanzetti (1920)",
+          "detail": "In **April 1920**, police arrested Italian anarchists **Nicola Sacco** and Bartolomeo Vanzetti over a deadly Massachusetts factory payroll robbery.",
+          "link": "Foreign accents and radical beliefs made them instant targets during anti-red panic."
+        },
+        {
+          "title": "Shaky 1921 trial",
+          "detail": "Ballistics failed to match Sacco’s pistol and Vanzetti had **strong alibis**, yet **Judge Webster Thayer** mocked both men openly.",
+          "link": "Prejudice overwhelmed weak evidence, denying immigrant defendants a fair jury hearing."
+        },
+        {
+          "title": "Executed August 1927",
+          "detail": "Despite global protests and another killer’s confession, both men died in the **electric chair** in **August 1927** in Massachusetts.",
+          "link": "Their executions exposed how fiercely intolerance shaped American courts in the 1920s."
+        }
+      ],
+      [
+        {
+          "title": "Jim Crow & lynching",
+          "detail": "Southern **Jim Crow laws** segregated schools and buses, while white mobs murdered over **400 Black citizens** through public lynching.",
+          "link": "All-white juries and poll taxes protected racists from voting or justice."
+        },
+        {
+          "title": "Great Migration (1.5m)",
+          "detail": "Between **1916 and 1930**, over **1.5 million African Americans** fled southern terror for northern factory jobs during the Great Migration.",
+          "link": "Migrants gained safer wages yet still faced cramped northern housing riots."
+        },
+        {
+          "title": "KKK revival (5m)",
+          "detail": "Reborn in 1915, the **Ku Klux Klan** grew near **five million members**, terrorising Black, Catholic, Jewish, and immigrant neighbours.",
+          "link": "Huge political influence collapsed after Indiana leader David Stephenson’s 1925 murder."
+        }
+      ]
+    ],
+    "aqa_america_opportunity_l05": [
+      [
+        {
+          "title": "Buying on the margin",
+          "detail": "Investors chasing fast gains put **10% cash down** and borrowed ninety per cent from brokers to gamble on **Wall Street shares**.",
+          "link": "Tiny cash deposits turned falling share prices into immediate personal ruin."
+        },
+        {
+          "title": "Black Tuesday (1929)",
+          "detail": "On **29 October 1929**, panicked traders dumped **16 million shares**, wiping out thirty billion dollars in paper wealth within weeks.",
+          "link": "Sudden panic froze credit nationwide and stopped factories ordering new goods."
+        },
+        {
+          "title": "5,000 bank failures",
+          "detail": "Because banks gambled deposits on shares, over **5,000 bank failures** wiped out **nine million savings accounts** across America by 1932.",
+          "link": "Ordinary savers lost everything even when they never owned single shares."
+        }
+      ],
+      [
+        {
+          "title": "13m jobless by 1933",
+          "detail": "Closed factories pushed mass unemployment to **13 million workers** by 1933, leaving **one quarter of Americans** without regular weekly pay.",
+          "link": "Zero national insurance forced hungry families straight into church soup queues."
+        },
+        {
+          "title": "Hoovervilles & Dust Bowl",
+          "detail": "Evicted city families lived inside cardboard **Hoovervilles**, while drought whipped **Dust Bowl storms**, pushing 2.5 million ruined farmers west.",
+          "link": "Both urban workers and ruined sharecroppers lost homes simultaneously without aid."
+        },
+        {
+          "title": "Bonus Army (1932)",
+          "detail": "Twenty thousand war veterans camped in Washington seeking **promised wartime bonuses**; **General MacArthur** torched their camp using tear gas.",
+          "link": "Attacking hungry veterans destroyed President Hoover’s remaining public respect before elections."
+        }
+      ],
+      [
+        {
+          "title": "Rugged individualism",
+          "detail": "Hoover backed **rugged individualism**, fearing direct federal handouts damaged character, so he left relief mainly to **cities and charities**.",
+          "link": "Local relief funds ran dry quickly, leaving desperate families without food."
+        },
+        {
+          "title": "Hawley-Smoot Tariff",
+          "detail": "Passed in **1930**, Hoover’s **Hawley-Smoot Tariff** hiked import taxes further, sparking foreign retaliation that choked American factory and farm exports.",
+          "link": "Shrinking world trade deepened unsold surpluses and accelerated nationwide factory layoffs."
+        },
+        {
+          "title": "FDR victory (1932)",
+          "detail": "Promising a bold **New Deal**, Democrat **Franklin D. Roosevelt** crushed Hoover in November 1932, capturing forty-two of forty-eight states.",
+          "link": "Voters demanded active federal intervention instead of waiting for recovery quietly."
+        }
+      ]
+    ],
+    "aqa_america_opportunity_l06": [
+      [
+        {
+          "title": "Emergency Banking Act",
+          "detail": "During his **four-day bank holiday**, Roosevelt passed the **Emergency Banking Act**, reopening only financially sound banks with federal approval.",
+          "link": "Rapid checks ended bank runs and brought over a billion back."
+        },
+        {
+          "title": "Fireside Chats radio",
+          "detail": "Calm Sunday radio **Fireside Chats** explained banking rules in plain English, reassuring anxious households their **redeposited savings were safe**.",
+          "link": "Direct presidential trust prevented fresh panic without using armed force anywhere."
+        },
+        {
+          "title": "CCC, AAA, NRA & TVA",
+          "detail": "Alphabet Agencies put **three million** men in CCC camps, paid AAA farm subsidies, set NRA codes, and built **21 TVA dams**.",
+          "link": "Targeted agencies tackled unemployment, farm prices, wages, and southern flooding together."
+        }
+      ],
+      [
+        {
+          "title": "WPA (8m jobs, 1935–43)",
+          "detail": "The **Works Progress Administration** hired **eight million people** building schools, bridges, and airstrips while funding writers and photographer Dorothea Lange.",
+          "link": "Useful paid labour kept skills alive and improved towns across America."
+        },
+        {
+          "title": "Wagner Act (1935)",
+          "detail": "The **1935 Wagner Act** guaranteed workers federal rights to join **trade unions** and bargain fairly without employers sacking organisers.",
+          "link": "Legal backing gave factory staff real strength to raise low wages."
+        },
+        {
+          "title": "Social Security Act",
+          "detail": "Guided by **Frances Perkins**, the **Social Security Act (1935)** created national pensions over sixty-five, unemployment insurance, and disability aid.",
+          "link": "Permanent payroll taxes ended complete reliance on stretched private city charities."
+        }
+      ],
+      [
+        {
+          "title": "AAA hurt sharecroppers",
+          "detail": "AAA subsidies paid owners to **plough up cotton** and cull six million piglets, doubling prices while **evicting poor sharecroppers**.",
+          "link": "Landowners kept federal cheques while Black tenant farmers lost homes immediately."
+        },
+        {
+          "title": "Maids & farms excluded",
+          "detail": "To win **southern Democratic votes**, early Social Security left out **farmhands and domestic maids**, excluding many Black and female workers.",
+          "link": "Political deals locked deep racial and gender gaps inside new welfare."
+        },
+        {
+          "title": "10m still jobless (1935)",
+          "detail": "Even after two years of Alphabet Agencies, roughly **ten million Americans** stayed unemployed in 1935 until **war orders arrived**.",
+          "link": "Continuing mass joblessness proved early relief could not fully restart demand."
+        }
+      ]
+    ],
+    "aqa_america_opportunity_l07": [
+      [
+        {
+          "title": "9m union members (1939)",
+          "detail": "Under **John L. Lewis’s CIO**, union membership tripled to **nine million by 1939**, highlighted by the Flint sit-down strike.",
+          "link": "Workers won higher wages, though police still attacked Chicago steel strikers."
+        },
+        {
+          "title": "Women & Black Cabinet",
+          "detail": "**Frances Perkins** and Mary McLeod Bethune’s **Black Cabinet** opened WPA jobs and training, though NRA codes paid women less.",
+          "link": "Symbolic progress sat beside lower wages and missing anti-lynching laws."
+        },
+        {
+          "title": "Indian Reorg Act (1934)",
+          "detail": "John Collier’s **1934 Indian Reorganisation Act** ended the **Dawes land system**, restored tribal land, and backed day schools on reservations.",
+          "link": "Over seventy tribes rejected federal rules and poverty stayed painfully high."
+        }
+      ],
+      [
+        {
+          "title": "Huey Long wealth plan",
+          "detail": "Louisiana Senator **Huey Long** signed four million supporters for **Share Our Wealth**, capping fortunes above five million dollars.",
+          "link": "Radical redistribution pressure pushed Roosevelt toward bolder Second New Deal laws."
+        },
+        {
+          "title": "Father Coughlin radio",
+          "detail": "Detroit priest **Father Coughlin** addressed **thirty million weekly listeners**, attacking Wall Street bankers and claiming FDR moved too slowly.",
+          "link": "Popular anger showed millions remained impatient for fairer economic recovery."
+        },
+        {
+          "title": "Liberty League critics",
+          "detail": "Wealthy firms including **DuPont and General Motors** backed the **American Liberty League**, calling TVA dams and unions wasteful socialism.",
+          "link": "Voters ignored business attacks, handing FDR forty-six states in November 1936."
+        }
+      ],
+      [
+        {
+          "title": "11 bills struck down",
+          "detail": "Conservative Republican judges called the **Nine Old Men** struck down **eleven New Deal measures** between 1935 and 1936.",
+          "link": "Hostile court verdicts blocked national reforms passed by huge Congress majorities."
+        },
+        {
+          "title": "NRA & AAA annulled",
+          "detail": "The Supreme Court killed the **NRA in 1935** for seizing state trade powers and annulled the **AAA farm tax** in 1936.",
+          "link": "Losing two flagship agencies forced Roosevelt to rewrite labour and farm laws."
+        },
+        {
+          "title": "Court-packing failed",
+          "detail": "Roosevelt’s February 1937 plan adding **six younger justices** was rejected by Congress as a **threat to constitutional checks**.",
+          "link": "Even though judges spared Social Security, Roosevelt lost key Democratic allies."
+        }
+      ]
+    ],
+    "aqa_america_opportunity_l08": [
+      [
+        {
+          "title": "85m weekly cinema",
+          "detail": "For **25 cents**, roughly **85 million Americans** packed air-conditioned cinemas weekly for Snow White (1937) and The Wizard of Oz.",
+          "link": "Bright Hollywood escapism offered affordable comfort during freezing Depression winters."
+        },
+        {
+          "title": "Superman comics (1938)",
+          "detail": "In **1938**, two Cleveland teenagers created **Superman inside Action Comics**, fighting crooked landlords and corrupt bosses for ten cents.",
+          "link": "Affordable heroes gave young readers hopeful stories against everyday economic unfairness."
+        },
+        {
+          "title": "Swing, jazz & radio",
+          "detail": "By 1939, **82% owned radios** playing swing by **Duke Ellington** and Benny Goodman, whose quartet integrated Black and white players.",
+          "link": "Free nightly music boosted morale while quietly challenging colour bars onstage."
+        }
+      ],
+      [
+        {
+          "title": "Lend-Lease Act (1941)",
+          "detail": "Passed in **March 1941**, **Lend-Lease** sent $50 billion of tanks, planes, and food to Britain and Russia before combat.",
+          "link": "Huge Allied orders restarted depressed factories across northern American towns."
+        },
+        {
+          "title": "17m new war jobs",
+          "detail": "After **Pearl Harbor (1941)**, car plants built bombers and shipyards welded Liberty ships, creating **17 million civilian jobs**.",
+          "link": "Full wartime production doubled wages and smashed long-term Depression stagnation."
+        },
+        {
+          "title": "1.2% jobless by 1944",
+          "detail": "War mobilisation slashed unemployment from **14.6% in 1940** down to **1.2% by 1944**, achieving full national economic recovery.",
+          "link": "Military spending succeeded swiftly where eight New Deal years fell short."
+        }
+      ],
+      [
+        {
+          "title": "6m women entered work",
+          "detail": "Hailed as **Rosie the Riveter**, **six million women** welded bombers and ran cranes, though paid roughly 60% of male rates.",
+          "link": "Most wanted to keep jobs, yet returning men took posts in 1945."
+        },
+        {
+          "title": "Double V campaign",
+          "detail": "Black newspapers launched **Double V (1942)** seeking victory over fascism abroad and racism at home, while **Tuskegee Airmen** flew combat.",
+          "link": "Fighting Hitler exposed deep hypocrisy inside segregated southern army camps."
+        },
+        {
+          "title": "1943 Detroit riots",
+          "detail": "One million Black migrants sought shipyard jobs, sparking fierce housing rivalry and **1943 Detroit riots** killing **thirty-four people**.",
+          "link": "Wartime violence hardened returning veterans’ determination to destroy Jim Crow laws."
+        }
+      ]
+    ],
+    "aqa_america_opportunity_l09": [
+      [
+        {
+          "title": "1944 GI Bill & boom",
+          "detail": "Holding **$140 billion savings**, veterans used the **1944 GI Bill** for college and cheap mortgages, doubling average American incomes by 1960.",
+          "link": "Post-war spending sparked thriving supermarkets, highways, and sixty million cars."
+        },
+        {
+          "title": "Levittown suburbs",
+          "detail": "Builder **William Levitt** built **17,400 assembly-line homes** on Long Island for $8,000, yet deeds barred sales to Black families.",
+          "link": "Cheap mortgages built white suburban wealth while confining minorities to cities."
+        },
+        {
+          "title": "American Dream homes",
+          "detail": "By 1960, **90% owned TVs** inside quiet suburbs promising safety and lawns, though **one in four** still lived in poverty.",
+          "link": "Glossy consumer comfort hid neglected farms and inner-city housing deprivation."
+        }
+      ],
+      [
+        {
+          "title": "Rock ’n’ roll boom",
+          "detail": "Stars **Chuck Berry, Little Richard**, and **Elvis Presley** blended rhythm and blues with country guitar, thrilling Black and white youth.",
+          "link": "Youth records crossed racial divides while shocking conservative church ministers."
+        },
+        {
+          "title": "$10bn teen spending",
+          "detail": "Staying in school until eighteen, teenagers held **$10 billion yearly** to spend at milk bars, **bowling alleys, and drive-ins**.",
+          "link": "Independent pocket money invented modern teenage fashion, slang, and music markets."
+        },
+        {
+          "title": "Rebel Without a Cause",
+          "detail": "James Dean’s **1955 film** mirrored restless teenage angst, prompting anxious parents and pastors to blame **rock music** for youth crime.",
+          "link": "Prosperity widened cultural distance between cautious parents and confident teenagers."
+        }
+      ],
+      [
+        {
+          "title": "HUAC & Hollywood Ten",
+          "detail": "Congress’s **HUAC** investigated film stars, jailing the **Hollywood Ten** writers and blacklisting hundreds amid fierce Cold War anti-communist panic.",
+          "link": "Fear silenced creative debate and ruined careers without proving real spying."
+        },
+        {
+          "title": "Alger Hiss & Rosenbergs",
+          "detail": "**Alger Hiss** was jailed for perjury in 1950; **Julius and Ethel Rosenberg** were executed in June 1953 for atomic spying.",
+          "link": "Sensational trials convinced anxious families that hidden traitors worked inside Washington."
+        },
+        {
+          "title": "Joseph McCarthy (1950)",
+          "detail": "Senator **Joseph McCarthy** waved lists claiming **205 secret Communists** until 1954 live Army hearings exposed his bullying on TV.",
+          "link": "Televised shame ended McCarthyism swiftly, prompting Senate censure in December 1954."
+        }
+      ]
+    ],
+    "aqa_america_opportunity_l10": [
+      [
+        {
+          "title": "Brown v. Board (1954)",
+          "detail": "In **May 1954**, the Supreme Court’s **Brown ruling** ended segregated schools, sparking fierce white massive resistance across southern states.",
+          "link": "Landmark legal victory opened the fight yet needed troops to enforce."
+        },
+        {
+          "title": "Emmett Till (1955)",
+          "detail": "White men murdered fourteen-year-old **Emmett Till** in Mississippi; his mother’s **open-casket funeral** exposed brutal racism to horrified Americans.",
+          "link": "Acquitting confessed killers in 67 minutes drove outraged youths into protest."
+        },
+        {
+          "title": "Boycott & Little Rock",
+          "detail": "**Rosa Parks** sparked the **381-day Montgomery boycott**; in 1957, Eisenhower sent 101st Airborne paratroopers to guard the Little Rock Nine.",
+          "link": "Disciplined protest and TV coverage forced federal intervention inside southern towns."
+        }
+      ],
+      [
+        {
+          "title": "70,000 joined Sit-Ins",
+          "detail": "After four Greensboro students sat at **Woolworth’s (1960)**, **70,000 peaceful protesters** integrated lunch counters across over 100 southern cities.",
+          "link": "Lost diner revenue pushed shops to drop segregation faster than courts."
+        },
+        {
+          "title": "CORE Freedom Rides",
+          "detail": "In May 1961, **CORE** volunteers tested bus laws; after an Anniston Klan bomb, **Diane Nash** led riders until marshals arrived.",
+          "link": "Brutal attacks forced Washington to enforce interstate bus desegregation openly."
+        },
+        {
+          "title": "March on Washington",
+          "detail": "In August 1963, **250,000 people** filled the Lincoln Memorial to hear **Martin Luther King Jr.** deliver his Dream speech.",
+          "link": "Huge peaceful unity pressed Congress powerfully ahead of the 1964 law."
+        }
+      ],
+      [
+        {
+          "title": "Civil Rights Act (1964)",
+          "detail": "Steered by **Lyndon B. Johnson**, the **July 1964 Act** banned segregation in hotels, restaurants, and schools plus workplace bias.",
+          "link": "Federal courts could finally pull grant money from defiant local councils."
+        },
+        {
+          "title": "Voting Rights Act 1965",
+          "detail": "After **Selma’s Bloody Sunday**, Congress ended **literacy tests (1965)** and sent federal registrars, lifting Mississippi Black voters to 60%.",
+          "link": "Protected ballots ended legal white control across stubborn Deep South counties."
+        },
+        {
+          "title": "MLK killed (Apr 1968)",
+          "detail": "In **April 1968**, **Martin Luther King Jr.** was assassinated in Memphis backing dustmen, sparking riots across over 100 cities.",
+          "link": "Loss of non-violence’s leader deepened anger over stubborn urban poverty."
+        }
+      ]
+    ],
+    "aqa_america_opportunity_l11": [
+      [
+        {
+          "title": "Nation of Islam (1950s)",
+          "detail": "Led by **Elijah Muhammad**, the **Nation of Islam** rejected white integration, built Black-owned businesses, and inspired young Malcolm Little.",
+          "link": "Economic self-reliance spoke directly to poor northern ghetto communities left behind."
+        },
+        {
+          "title": "Black Muslims pride",
+          "detail": "Known popularly as **Black Muslims**, members preached **strict discipline and pride** until Malcolm X left in 1964 seeking allies.",
+          "link": "Bold identity shifted attention away from southern pews towards city streets."
+        },
+        {
+          "title": "Critique non-violence",
+          "detail": "**Malcolm X** urged self-defence **by any means necessary**, arguing loving attackers left beaten families unprotected until his 1965 murder.",
+          "link": "Sharp speeches gave impatient youths alternatives to King’s peaceful marches."
+        }
+      ],
+      [
+        {
+          "title": "Watts riot (Aug 1965)",
+          "detail": "Days after the Voting Rights Act, **30% youth joblessness** ignited six days of **Watts riots**; 14,000 Guardsmen entered, 34 died.",
+          "link": "Burning blocks proved southern laws left Los Angeles poverty untouched."
+        },
+        {
+          "title": "Detroit riot (1967)",
+          "detail": "Over **150 cities rioted** between 1965 and 1968, climaxing in **Detroit (1967)** where harsh policing sparked forty-three deaths.",
+          "link": "Violent unrest frightened white suburban voters away from further reforms."
+        },
+        {
+          "title": "Kerner Report (1968)",
+          "detail": "Johnson’s **1968 Kerner Report** blamed **white racism** and slums, warning America formed two unequal societies, Black and white.",
+          "link": "Official findings disproved claims outside troublemakers caused city riots."
+        }
+      ],
+      [
+        {
+          "title": "Stokely Carmichael",
+          "detail": "In June 1966, SNCC leader **Stokely Carmichael** launched **Black Power** in Mississippi, urging Black control over schools and politics.",
+          "link": "Soon SNCC and CORE cut white leaders to champion independent pride."
+        },
+        {
+          "title": "Black Panthers (1966)",
+          "detail": "Founded by Newton and Seale, the **Black Panthers** patrolled police armed and served **20,000 free breakfasts** to pupils daily.",
+          "link": "Practical clinics helped poor families until FBI raids broke the group."
+        },
+        {
+          "title": "Mexico Olympics (1968)",
+          "detail": "On the **1968 Olympics podium**, **Tommie Smith** and John Carlos stood barefoot raising black-gloved fists backed by Peter Norman.",
+          "link": "Television beamed Black Power solidarity instantaneously to millions around Earth."
+        }
+      ]
+    ],
+    "aqa_america_opportunity_l12": [
+      [
+        {
+          "title": "JFK New Frontier",
+          "detail": "President **John F. Kennedy** raised the **minimum wage to $1.25**, boosted Social Security, and founded the 1961 Peace Corps.",
+          "link": "Conservative Congress blocked bigger healthcare bills before Dallas in 1963."
+        },
+        {
+          "title": "War on Poverty (1964)",
+          "detail": "After 1964’s landslide, **Lyndon Johnson** declared a **War on Poverty**, funding Job Corps training, Head Start, and poor schools.",
+          "link": "Targeted grants rescued children early and lowered national poverty sharply."
+        },
+        {
+          "title": "Medicare & Medicaid",
+          "detail": "Signed in July 1965, **Medicare** insured Americans over sixty-five while **Medicaid** funded healthcare for poor households and disabled citizens.",
+          "link": "Federal cover helped halve poverty from twenty-two per cent to twelve."
+        }
+      ],
+      [
+        {
+          "title": "Equal Pay Act (1963)",
+          "detail": "After women earned **59 cents** per male dollar, the **1963 Equal Pay Act** required equal pay for identical tasks.",
+          "link": "Exempting executives kept wide wage gaps alive for feminist lawsuits."
+        },
+        {
+          "title": "Friedan, NOW & Title IX",
+          "detail": "Betty Friedan wrote The Feminine Mystique and co-founded **NOW (1966)**; **Title IX (1972)** barred sex bias across US universities.",
+          "link": "Organised pressure turned quiet suburban frustration into strong nationwide reform."
+        },
+        {
+          "title": "Roe v. Wade (1973)",
+          "detail": "In January 1973, the Supreme Court voted **7–2** in **Roe v. Wade**, striking state bans protecting early-pregnancy abortion rights.",
+          "link": "Historic court victory expanded autonomy while triggering fierce ongoing debate."
+        }
+      ],
+      [
+        {
+          "title": "Congress stalled JFK",
+          "detail": "Southern Democrats and Republicans feared federal meddling, blocking **Kennedy’s elderly healthcare** and school bills until his **1963 assassination**.",
+          "link": "Strong conservative resistance proved ambition needed huge election majorities first."
+        },
+        {
+          "title": "Overseas war drained aid",
+          "detail": "Escalating **defence bills after 1966** drained billions from Job Corps; after 1969, **President Nixon** narrowed anti-poverty programmes sharply.",
+          "link": "Foreign military spending starved domestic welfare before poverty was eliminated."
+        },
+        {
+          "title": "STOP ERA (Schlafly)",
+          "detail": "**Phyllis Schlafly’s STOP ERA** argued the **Equal Rights Amendment** risked family protections, stalling ratification three states short of law.",
+          "link": "Effective grassroots opposition stopped feminists winning full constitutional equality."
+        }
+      ]
+    ]
+  }
+}

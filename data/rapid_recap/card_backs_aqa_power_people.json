@@ -1,0 +1,854 @@
+{
+  "unitId": "aqa_power_people",
+  "schemaVersion": "v1-card-backs-1to1",
+  "lessons": {
+    "lesson_1": [
+      [
+        {
+          "title": "Normandy lost (1204)",
+          "detail": "In **1204**, Philip II of France seized **Normandy, Anjou, and Maine**, stripping Anglo-Norman barons of rich family estates across the English Channel.",
+          "link": "Lost French wealth made English nobles blame John personally for failure."
+        },
+        {
+          "title": "Bouvines defeat (1214)",
+          "detail": "In July **1214**, French armies crushed John’s allies at the **Battle of Bouvines**, ending every hope of winning back Normandy.",
+          "link": "Returning defeated and demanding tax pushed northern barons into open revolt."
+        },
+        {
+          "title": "Softsword nickname",
+          "detail": "John’s bitter nickname **Softsword** mocked his repeated military defeats, contrasting sharply with barons’ memories of his warrior brother **Richard the First**.",
+          "link": "Losing fighting respect destroyed a medieval king’s grip over noble loyalty."
+        }
+      ],
+      [
+        {
+          "title": "11 scutage levies",
+          "detail": "John demanded **eleven scutage payments** in sixteen years at inflated rates, draining cash from barons to fund failed foreign campaigns.",
+          "link": "Excessive wartime taxes turned ordinary feudal grumbling into organised armed defiance."
+        },
+        {
+          "title": "De Braose starved",
+          "detail": "John harassed rival **William de Braose**, starving his wife and son inside **royal dungeons**, terrifying English barons about arbitrary royal power.",
+          "link": "Personal cruelty proved written laws were needed to restrain future kings."
+        },
+        {
+          "title": "London gates opened",
+          "detail": "On **17 May 1215**, sympathetic citizens opened **London’s gates** to Robert Fitzwalter’s Army of God, cutting off John’s chief tax base.",
+          "link": "Losing the capital trapped John and forced peace talks at Runnymede."
+        }
+      ],
+      [
+        {
+          "title": "1208 papal Interdict",
+          "detail": "When John blocked **Stephen Langton** as Archbishop, Pope Innocent III imposed a **1208 Interdict**, halting regular weddings, burials, and Mass.",
+          "link": "Halting Church life isolated John from both bishops and ordinary subjects."
+        },
+        {
+          "title": "England a papal fief",
+          "detail": "Fearing French invasion in **1213**, John knelt before envoy **Pandulf** and paid Rome annual tribute, making England a papal fief.",
+          "link": "Submitting to Rome deeply humiliated proud English lords guarding royal honour."
+        },
+        {
+          "title": "Runnymede (15 June 1215)",
+          "detail": "Between rebel London and loyal Windsor, John pressed his **Great Seal** onto Magna Carta at **Runnymede** on 15 June 1215.",
+          "link": "Written resolution ended immediate fighting without healing deep mutual suspicion."
+        }
+      ]
+    ],
+    "lesson_2": [
+      [
+        {
+          "title": "63 Latin clauses",
+          "detail": "Sealed in June **1215**, Magna Carta listed **sixty-three Latin clauses** guaranteeing Church freedom, capping barony relief at £100, and protecting merchants.",
+          "link": "Detailed written clauses turned vague noble complaints into fixed royal promises."
+        },
+        {
+          "title": "Clauses 12 & 14 taxes",
+          "detail": "Clauses **12 and 14** banned extra scutage or feudal aid without summoning the **common counsel** of bishops, earls, and major barons.",
+          "link": "Early tax consent planted the seed for later parliamentary budget control."
+        },
+        {
+          "title": "Clause 39 fair trial",
+          "detail": "Clause **39** declared no **free man** could be jailed, stripped of land, or outlawed except by lawful judgement of equals.",
+          "link": "Fair-trial rules became the backbone of British and American legal rights."
+        }
+      ],
+      [
+        {
+          "title": "Only free men covered",
+          "detail": "Because Clause 39 protected only **free men**, roughly **three-quarters of rural people** living under unfree serfdom stayed outside royal protection.",
+          "link": "Early liberties guarded elite landowners first rather than ordinary farming families."
+        },
+        {
+          "title": "Clause 61 council (25)",
+          "detail": "Clause **61** allowed **twenty-five elected barons** to seize royal castles if John broke promises within forty days, humiliating royal dignity.",
+          "link": "This radical enforcement rule provoked John to seek immediate papal cancellation."
+        },
+        {
+          "title": "Annulled after 9 weeks",
+          "detail": "On **24 August 1215**, Pope Innocent III declared Magna Carta **null and void**, triggering the bloody First Barons’ War within weeks.",
+          "link": "Instant collapse showed parchment alone could not keep bitter rivals peaceful."
+        }
+      ],
+      [
+        {
+          "title": "Reissued 1216 & 1217",
+          "detail": "After John died in October **1216**, regent **William Marshal** reissued Magna Carta without Clause 61 to win moderate rebels from France.",
+          "link": "Careful compromise saved the charter while rescuing young Henry III’s throne."
+        },
+        {
+          "title": "1225 law (37 clauses)",
+          "detail": "In **1225**, adult Henry III freely confirmed a shortened **thirty-seven-clause** Magna Carta in exchange for tax consent from grateful barons.",
+          "link": "Voluntary royal confirmation converted an annulled treaty into lasting statute law."
+        },
+        {
+          "title": "3 clauses remain today",
+          "detail": "Cited by **Sir Edward Coke** and echoed in the **1948 UN Declaration**, three clauses from 1225 still stand inside UK law.",
+          "link": "Seven centuries of reuse prove Magna Carta’s huge long-term authority."
+        }
+      ]
+    ],
+    "lesson_3": [
+      [
+        {
+          "title": "Poitevin favourites",
+          "detail": "Once ruling personally, **Henry III** handed rich castles and bishoprics to his French **Poitevin and Savoyard** relatives instead of English barons.",
+          "link": "Excluding native nobles from patronage bred fierce anger inside royal councils."
+        },
+        {
+          "title": "Sicily debt (1254)",
+          "detail": "In 1254, Henry rashly promised the Pope vast sums to buy **Sicily’s throne** for his young son **Edmund**, straining royal finances.",
+          "link": "Reckless foreign ambition pushed English barons toward direct constitutional control."
+        },
+        {
+          "title": "Third of estate tax",
+          "detail": "In April 1258, Henry demanded a **third of estate revenue** for papal debts, triggering armed barons inside **Westminster Hall**.",
+          "link": "Crushing taxes sparked the confrontation producing the Provisions of Oxford."
+        }
+      ],
+      [
+        {
+          "title": "Provisions of Oxford",
+          "detail": "In June 1258, Henry swore to obey the **Provisions of Oxford**, drafted by twenty-four reformers including brother-in-law **Simon de Montfort**.",
+          "link": "Written rules went far beyond Magna Carta in sharing daily government."
+        },
+        {
+          "title": "Council of 15 (1258)",
+          "detail": "The Provisions placed royal spending, sheriffs, and castles under a **Council of Fifteen** barons, alongside **three regular parliaments** each year.",
+          "link": "Elected noble oversight stripped Henry III of unchecked personal decision-making."
+        },
+        {
+          "title": "Knights & burgesses 1265",
+          "detail": "Needing allies in January 1265, Montfort called **two county knights** and **two town burgesses** alongside lords inside Westminster Hall.",
+          "link": "Welcoming gentry and townsmen launched Parliament’s journey toward commoner representation."
+        }
+      ],
+      [
+        {
+          "title": "Mise of Amiens (1263)",
+          "detail": "French King **Louis IX** annulled the Provisions in the **Mise of Amiens**, siding with royal authority and triggering open civil war.",
+          "link": "Foreign arbitration split reformers and forced Montfort to fight at Lewes."
+        },
+        {
+          "title": "Killed at Evesham (1265)",
+          "detail": "On **4 August 1265**, Prince Edward trapped Montfort at **Evesham**, where a twelve-man royalist squad killed and mutilated the earl.",
+          "link": "Defeat restored Henry III and collapsed Montfort’s personal regime within days."
+        },
+        {
+          "title": "1295 Model Parliament",
+          "detail": "Needing war taxes thirty years later, **Edward I** copied Montfort’s writs in his **1295 Model Parliament** summoning knights and burgesses.",
+          "link": "Temporary wartime innovation hardened into England’s lasting House of Commons."
+        }
+      ]
+    ],
+    "lesson_4": [
+      [
+        {
+          "title": "1351 Wage Freeze Act",
+          "detail": "After the Black Death killed forty percent of England, Parliament’s **1351 Statute of Labourers** froze wages at **1346 levels**, angering ploughmen.",
+          "link": "Restricting post-plague pay brewed decades of resentment across southern villages."
+        },
+        {
+          "title": "3 Poll Taxes (1377–81)",
+          "detail": "To pay for French wars, **Richard II’s** council levied three flat **Poll Taxes**, forcing every poor adult to pay one shilling.",
+          "link": "Unfair flat taxation lit the final spark for coordinated rebellion."
+        },
+        {
+          "title": "1,500 rebels executed",
+          "detail": "After dispersing the crowds, royal judges toured **East Anglia**, executing around **1,500 rebels** including preacher John Ball and village leaders.",
+          "link": "Harsh royal retaliation proved medieval kings still commanded crushing short-term force."
+        }
+      ],
+      [
+        {
+          "title": "John Ball preaching",
+          "detail": "Freed from Maidstone jail, radical priest **John Ball** preached biblical equality, asking why gentlemen ruled while **Adam delved** and worked.",
+          "link": "Equality slogans turned tax protest into a challenge against feudal hierarchy."
+        },
+        {
+          "title": "Savoy Palace burned",
+          "detail": "On **13 June 1381**, disciplined Kent and Essex rebels burned John of Gaunt’s **Savoy Palace** and manor tax rolls without looting.",
+          "link": "Targeted destruction showed rebels attacked unjust government rather than greedy theft."
+        },
+        {
+          "title": "Mile End & Smithfield",
+          "detail": "At **Mile End**, Richard promised freedom charters before London Mayor William Walworth killed Wat Tyler at **Smithfield** on 15 June.",
+          "link": "Dramatic meetings proved unarmed subjects could temporarily corner medieval royalty."
+        }
+      ],
+      [
+        {
+          "title": "No Poll Tax 600 years",
+          "detail": "After 1381, no English parliament dared impose another flat **Poll Tax** for **six hundred years**, remembering fierce resistance from villages.",
+          "link": "Fear of fresh revolt limited how heavily governments taxed ordinary workers."
+        },
+        {
+          "title": "Cash rents replaced dues",
+          "detail": "Wary of triggering new unrest, landlords gradually dropped **unpaid feudal labour** and leased manor plots for **cash rents** and wages.",
+          "link": "Quiet economic shifts gave ordinary families greater everyday freedom than charters."
+        },
+        {
+          "title": "Serfdom gone in 70 yrs",
+          "detail": "Within **seventy years** of the revolt, **unfree serfdom** had virtually vanished across England, leaving labourers free to move for pay.",
+          "link": "Long-term social victory outlasted the brutal hangings of summer 1381."
+        }
+      ]
+    ],
+    "lesson_5": [
+      [
+        {
+          "title": "376 abbeys closed",
+          "detail": "Thomas Cromwell launched the **Dissolution of the Monasteries**, shutting **376 smaller houses** worth under £200 yearly across Tudor England.",
+          "link": "Closing northern abbeys attacked daily worship and vital local support systems."
+        },
+        {
+          "title": "Five Wounds banner",
+          "detail": "Pilgrims wore badges carrying the **Five Wounds of Christ**, deliberately echoing medieval crusading piety while restoring expelled northern monks.",
+          "link": "Shared religious symbols united separate counties into one disciplined rebel host."
+        },
+        {
+          "title": "Monk charity ended",
+          "detail": "Abbeys like **Fountains and Rievaulx** offered food, village schooling, shelter for widows, and prayers for departed northern families.",
+          "link": "Losing practical monastic charity angered humble villagers alongside devout Catholic gentry."
+        }
+      ],
+      [
+        {
+          "title": "1535–36 poor harvests",
+          "detail": "Bad harvests in **1535–36** pushed bread prices higher while Cromwell collected **peacetime subsidy taxes** and cut traditional holy days.",
+          "link": "Economic hardship convinced struggling tenants London ministers ignored northern suffering."
+        },
+        {
+          "title": "Statute of Uses anger",
+          "detail": "Henry VIII’s **Statute of Uses** closed inheritance tax loopholes while low-born **Cromwell** sidelined ancient Percy and Neville noble families.",
+          "link": "Frustrated northern lords supplied crucial leadership, prestige, and armed followers."
+        },
+        {
+          "title": "Evil councillors blamed",
+          "detail": "Lawyer **Robert Aske** led 30,000 pilgrims under an oath to remove **evil councillors** without threatening Henry VIII’s royal crown.",
+          "link": "Claiming loyalty to the King kept rebel support broad and disciplined."
+        }
+      ],
+      [
+        {
+          "title": "30,000 vs 8,000 troops",
+          "detail": "Lacking a standing army, the **Duke of Norfolk** mustered only **8,000 unpaid troops** facing 30,000 veteran northern border fighters.",
+          "link": "Huge rebel numbers posed grave short-term danger to Tudor royal authority."
+        },
+        {
+          "title": "Pontefract Articles (24)",
+          "detail": "Leaders wrote twenty-four **Pontefract Articles** demanding restored abbeys, Cromwell’s removal, and a free **northern Parliament** meeting at York.",
+          "link": "Written political demands proved pilgrims aimed far beyond simple village rioting."
+        },
+        {
+          "title": "216 rebels executed",
+          "detail": "Using **Sir Francis Bigod’s** January 1537 rising as an excuse, Henry executed **216 rebels**, hanging Aske in chains at York.",
+          "link": "Merciless punishment crushed resistance and cleared every remaining abbey by 1540."
+        }
+      ]
+    ],
+    "lesson_6": [
+      [
+        {
+          "title": "Divine Right of Kings",
+          "detail": "James I and Charles I preached **Divine Right**, insisting God appointed monarchs and MPs owed silent obedience on **tax and faith**.",
+          "link": "Absolute royal claims clashed squarely with wealthy, confident Commons gentlemen."
+        },
+        {
+          "title": "11-year Personal Rule",
+          "detail": "After MPs passed anti-Catholic resolutions in March **1629**, Charles locked Parliament’s doors and governed **eleven years** without calling MPs.",
+          "link": "Silencing Parliament made gentry fear England was sliding into absolute tyranny."
+        },
+        {
+          "title": "Ship Money (1635)",
+          "detail": "Blocked from grants, Charles extended **Ship Money** inland in **1635**, taxing counties without MPs and making John Hampden a hero.",
+          "link": "Creative royal levies deepened national suspicion against arbitrary Stuart taxation."
+        }
+      ],
+      [
+        {
+          "title": "Laud & Scottish war",
+          "detail": "Archbishop **William Laud** forced an English prayer book on **Scotland in 1637**, triggering defeats that bankrupted Charles by 1640.",
+          "link": "Scottish victory forced Charles to recall a furious, defiant Parliament."
+        },
+        {
+          "title": "Grand Remonstrance",
+          "detail": "In late 1641, John Pym’s narrow majority passed the **Grand Remonstrance** listing two hundred faults and claiming **army control**.",
+          "link": "Sharp divisions over controlling troops split Westminster into two warring sides."
+        },
+        {
+          "title": "Five Members raid (1642)",
+          "detail": "On **4 January 1642**, Charles led **300 armed guards** into the Commons seeking Five Members, then fled hostile London.",
+          "link": "Threatening MPs with soldiers shattered the final hope of peaceful settlement."
+        }
+      ],
+      [
+        {
+          "title": "New Model Army (1645)",
+          "detail": "Parliament’s **1645 New Model Army** replaced reluctant county militias with **22,000 paid red-coats** under Thomas Fairfax and Oliver Cromwell.",
+          "link": "Professional discipline broke three years of indecisive early Civil War fighting."
+        },
+        {
+          "title": "Merit over noble birth",
+          "detail": "Promoting officers by **skill rather than birth** created politically outspoken captains who fiercely debated rights and religion around campfires.",
+          "link": "Meritocratic command bred radical army demands straight after royalist defeat."
+        },
+        {
+          "title": "Battle of Naseby (1645)",
+          "detail": "On 14 June 1645, Cromwell’s disciplined **Ironside cavalry** smashed royalist infantry at **Naseby**, capturing secret letters seeking foreign troops.",
+          "link": "Decisive victory doomed Charles I’s war effort and alienated moderates."
+        }
+      ]
+    ],
+    "lesson_7": [
+      [
+        {
+          "title": "Levellers & Agitators",
+          "detail": "Unpaid soldiers elected **Agitators** backing John Lilburne’s **Levellers**, demanding near-universal male voting, equal seats, and broad religious tolerance.",
+          "link": "Victory turned disciplined fighters into outspoken critics of gentry-only politics."
+        },
+        {
+          "title": "Putney Debates (1647)",
+          "detail": "At **October 1647 Putney**, Colonel Rainborough argued poor men deserved votes, while Cromwell and Ireton defended **property-based voting**.",
+          "link": "Public argument exposed deep tension between radical soldiers and rich officers."
+        },
+        {
+          "title": "Diggers on common land",
+          "detail": "In April **1649**, Gerrard Winstanley’s **Diggers** farmed Surrey common land without landlords or rent until angry landowners burned their huts.",
+          "link": "Extreme equality visions showed how widely Civil War ideas had spread."
+        }
+      ],
+      [
+        {
+          "title": "Burford execution (1649)",
+          "detail": "When Leveller regiments mutinied in May 1649, **Cromwell and Fairfax** marched overnight and shot **three ringleaders** at Burford churchyard.",
+          "link": "Ruthless discipline proved army generals would defend existing property order."
+        },
+        {
+          "title": "Major-Generals disliked",
+          "detail": "During the 1650s, Puritan **Major-Generals** closed theatres and curbed Christmas festivities, breeding bitter resentment against **military-style rule** across England.",
+          "link": "Strict moral policing turned ordinary people away from Cromwell’s republic."
+        },
+        {
+          "title": "1660 Restoration",
+          "detail": "After Cromwell died in **1658**, MPs restored **Charles II in 1660**, returning bishops, nobles, and the House of Lords.",
+          "link": "Short-term backlash swept radicals out and appeared to restore old order."
+        }
+      ],
+      [
+        {
+          "title": "Charles I tried (1649)",
+          "detail": "Placed on public trial in **Westminster Hall** on **20 January 1649**, Charles was beheaded for treason ten days later.",
+          "link": "Executing a monarch smashed Britain’s thousand-year taboo against judging kings."
+        },
+        {
+          "title": "Commonwealth republic",
+          "detail": "Abolishing monarchy and the Lords, Parliament created a **Commonwealth republic** under Cromwell’s later **written constitution** as Lord Protector.",
+          "link": "Eleven kingless years proved Britain could govern without hereditary monarchs."
+        },
+        {
+          "title": "1689 Bill of Rights",
+          "detail": "When James II threatened Catholic absolutism, MPs backed the **1688 Glorious Revolution** and sealed supremacy in **1689’s Bill of Rights**.",
+          "link": "Permanent parliamentary supremacy confirmed absolute Divine Right died in 1649."
+        }
+      ]
+    ],
+    "lesson_8": [
+      [
+        {
+          "title": "£140m war debt (1763)",
+          "detail": "Defeating France in **1763** left George III’s government facing **£140 million debt**, prompting ministers to tax American colonies directly.",
+          "link": "Postwar financial pressure sparked Britain’s deepest crisis over colonial rights."
+        },
+        {
+          "title": "1765 Stamp Act boycott",
+          "detail": "Parliament’s **1765 Stamp Act** taxed newspapers and contracts, uniting thirteen assemblies behind **boycotts** and forcing repeal by 1766.",
+          "link": "Coordinated economic resistance proved colonial protest could bend Westminster MPs."
+        },
+        {
+          "title": "Declaratory Act clash",
+          "detail": "Repealing stamps alongside the **Declaratory Act**, Parliament insisted it held **absolute taxing power** over Americans electing zero MPs.",
+          "link": "Unresolved constitutional authority guaranteed future taxes would trigger fiercer clashes."
+        }
+      ],
+      [
+        {
+          "title": "Common Sense (1776)",
+          "detail": "In January 1776, English immigrant **Thomas Paine** sold 120,000 copies of **Common Sense**, mocking kings and urging independence.",
+          "link": "Simple, fiery prose pushed hesitant colonists beyond mere tax protest."
+        },
+        {
+          "title": "4 July 1776 Declaration",
+          "detail": "Congress adopted **Thomas Jefferson’s Declaration** on **4 July 1776**, proclaiming unalienable rights while still permitting southern plantation slavery.",
+          "link": "Bold liberty language inspired future reformers despite glaring racial exclusions."
+        },
+        {
+          "title": "Yorktown victory (1781)",
+          "detail": "After France and Spain joined **George Washington**, warships trapped **Lord Cornwallis** at Yorktown, forcing surrender in October 1781.",
+          "link": "Combined allied power ended Britain’s realistic hope of keeping America."
+        }
+      ],
+      [
+        {
+          "title": "George III stepped back",
+          "detail": "Humiliated by American defeat, **George III** abandoned personal meddling in picking ministers, strengthening **cabinet government** under William Pitt.",
+          "link": "Loss overseas shifted everyday political leadership further inside Parliament itself."
+        },
+        {
+          "title": "Manchester had 0 MPs",
+          "detail": "British reformers noticed booming **Manchester and Birmingham** elected **zero MPs**, mirroring the exact unfairness Boston protested before 1776.",
+          "link": "Colonial slogans sharpened domestic criticism of unreformed rotten boroughs."
+        },
+        {
+          "title": "Rights of Man (1791)",
+          "detail": "Paine’s **1791 Rights of Man** attacked hereditary privilege directly and carried American **democratic ideas** into British radical clubs.",
+          "link": "Transatlantic ideas fuelled nineteenth-century working-class campaigns for fair voting."
+        }
+      ]
+    ],
+    "lesson_9": [
+      [
+        {
+          "title": "56 rotten seats cut",
+          "detail": "In June 1832, Earl Grey’s **Great Reform Act** stripped both MPs from **56 rotten boroughs** and one MP from thirty others.",
+          "link": "Scrapping corrupt pocket seats broke aristocratic control over general elections."
+        },
+        {
+          "title": "42 new town MPs",
+          "detail": "Redistributed seats went to **42 growing industrial towns**, giving **Manchester and Birmingham**, plus Sheffield and Leeds, their very first MPs.",
+          "link": "Factory cities finally won a legal voice inside British parliamentary debates."
+        },
+        {
+          "title": "Old Sarum scrapped",
+          "detail": "Uninhabited **Old Sarum**, where seven sheep-grazing voters once elected two MPs, lost every seat, ending Britain’s **most notorious borough**.",
+          "link": "Ending absurd symbols convinced observers Parliament could be modernised peacefully."
+        }
+      ],
+      [
+        {
+          "title": "£10 property rule",
+          "detail": "Whig ministers set a **£10 annual property** rule, widening the electorate from 400,000 to **650,000 middle-class men** while excluding workers.",
+          "link": "Moderate property thresholds deliberately separated factory owners from working-class allies."
+        },
+        {
+          "title": "18% men could vote",
+          "detail": "Even after 1832, only **eighteen percent** of adult males could vote, and **open public voting** kept landlord bribery thriving.",
+          "link": "Four in five men stayed shut out, fuelling furious Chartist campaigns."
+        },
+        {
+          "title": "Women barred by law",
+          "detail": "Inserting the explicit word **male** into the 1832 statute formally **barred women** from voting in parliamentary general elections altogether.",
+          "link": "Written exclusion sharpened future legal battles fought by women’s suffrage groups."
+        }
+      ],
+      [
+        {
+          "title": "Final myth shattered",
+          "detail": "Whig leaders hoped 1832 was a **final settlement**, yet it shattered the myth that Britain’s **ancient constitution** could never change.",
+          "link": "Breaking resistance once left MPs exposed to stronger future reform waves."
+        },
+        {
+          "title": "Hyde Park rally (1866)",
+          "detail": "In 1866, mass **Reform League rallies** surged through London’s **Hyde Park**, reminding rival party leaders of growing working-class strength.",
+          "link": "Public pressure pushed Gladstone and Disraeli into debating fresh reform bills."
+        },
+        {
+          "title": "1867 Act (2.5m voters)",
+          "detail": "Disraeli’s **1867 Second Reform Act** gave votes to over **one million skilled men**, doubling total British voters to 2.5 million.",
+          "link": "Further reform proved the logical long-term outcome of 1832’s first breach."
+        }
+      ]
+    ],
+    "lesson_10": [
+      [
+        {
+          "title": "1839 vote lost 235–46",
+          "detail": "In July 1839, Chartists wheeled **1.28 million signatures** into Westminster, only for MPs to laugh and reject it **235 to 46**.",
+          "link": "Contemptuous rejection drove angry workers toward sharper protests across industrial towns."
+        },
+        {
+          "title": "Newport killed 22 (1839)",
+          "detail": "On 4 November 1839, soldiers guarding Newport’s **Westgate Hotel** fired on John Frost’s miners, **killing twenty-two** armed Chartists.",
+          "link": "Fatal defeat ended immediate armed insurrection and sent leaders into exile."
+        },
+        {
+          "title": "Kennington blocked 1848",
+          "detail": "On 10 April 1848, **85,000 special constables** under Wellington held Thames bridges, dispersing O’Connor’s rally peacefully at **Kennington Common**.",
+          "link": "Calm state strength prevented revolution while mocking forged petition signatures."
+        }
+      ],
+      [
+        {
+          "title": "People’s Charter (1838)",
+          "detail": "Drafted by **William Lovett** and Francis Place, the **1838 People’s Charter** set out six clear democratic points transforming Parliament.",
+          "link": "Concise written demands gave millions of workers one shared political focus."
+        },
+        {
+          "title": "Moral vs Physical Force",
+          "detail": "Chartists split sharply between **Lovett’s peaceful Moral Force** petitions and **O’Connor’s Physical Force** threats if Westminster refused demands.",
+          "link": "Public quarrels drained unity and frightened potential middle-class parliamentary allies."
+        },
+        {
+          "title": "Northern Star (50,000)",
+          "detail": "Feargus O’Connor’s weekly **Northern Star** sold **50,000 copies**, read aloud in pubs to unite weavers, miners, and city labourers.",
+          "link": "Cheap shared news built Britain’s first truly nationwide working-class political movement."
+        }
+      ],
+      [
+        {
+          "title": "5 of 6 points passed",
+          "detail": "Between **1858 and 1918**, Parliament quietly enacted **five Chartist points**, omitting only impractical annual general elections for MPs.",
+          "link": "Long-term adoption proved Chartist ideas won the battle over British democracy."
+        },
+        {
+          "title": "1872 secret ballot",
+          "detail": "Passing the **1872 Ballot Act** finally introduced the **secret ballot**, shielding ordinary voters from landlord eviction or boss intimidation.",
+          "link": "Protected voting achieved a central demand mocked by MPs thirty years earlier."
+        },
+        {
+          "title": "Working-class voice",
+          "detail": "Even after 1848 collapse, Chartism taught **millions of workers** to organise, petition, and **demand MPs** answer factory grievances.",
+          "link": "Shared campaigning confidence flowed directly into late-Victorian unions and Labour politics."
+        }
+      ]
+    ],
+    "lesson_11": [
+      [
+        {
+          "title": "1807 & 1833 Abolition",
+          "detail": "Witness books by Equiano and Mary Prince, Clarkson’s evidence, and Wilberforce’s bills pushed **1807 slave-trade** and **1833 slavery abolition**.",
+          "link": "Moral proof alongside Caribbean revolts overcame rich plantation-owner resistance."
+        },
+        {
+          "title": "Sugar boycotts (300,000)",
+          "detail": "Quaker **Elizabeth Heyrick** helped mobilise **300,000 British families** to boycott slave-grown sugar, hitting West Indian plantation profits directly.",
+          "link": "Everyday consumer action let women without votes shape parliamentary decisions."
+        },
+        {
+          "title": "Corn Laws gone (1846)",
+          "detail": "Funded by Cobden and Bright, the **Anti-Corn Law League** used rail tours and 1845’s famine to win **1846 repeal**.",
+          "link": "Wealthy middle-class backing achieved complete victory in only eight years."
+        }
+      ],
+      [
+        {
+          "title": "Sadler Report (1832)",
+          "detail": "Michael **Sadler’s 1832 committee** published sworn testimony from **scarred child piecers** exhausted by gruelling sixteen-hour cotton mill shifts.",
+          "link": "Shocking parliamentary records shamed sceptical MPs into curbing child labour."
+        },
+        {
+          "title": "1833 Factory Act",
+          "detail": "Parliament’s **1833 Factory Act** banned textile work under age nine, cut teen shifts, and hired **four paid inspectors**.",
+          "link": "Paid inspection ensured factory limits became enforceable rather than empty promises."
+        },
+        {
+          "title": "1847 Ten Hours Act",
+          "detail": "Uniting **Oastler, Lord Shaftesbury**, and northern workers, reformers passed the 1842 Mines Act and **1847 Ten Hours Act**.",
+          "link": "Steady cross-class campaigning gradually shortened dangerous industrial shifts nationwide."
+        }
+      ],
+      [
+        {
+          "title": "Elizabeth Fry (1813)",
+          "detail": "Quaker **Elizabeth Fry** visited Newgate Gaol in 1813, starting schools and sewing work that inspired Peel’s **1823 Gaols Act**.",
+          "link": "Practical pilot projects proved humane prison reform worked without chaos."
+        },
+        {
+          "title": "Chadwick Report (1842)",
+          "detail": "Edwin **Chadwick’s 1842 Sanitary Report** proved **cholera struck filthy slums**, not laziness, transforming polite Victorian public health debate.",
+          "link": "Empirical data backed by John Snow’s map dismantled old laissez-faire excuses."
+        },
+        {
+          "title": "1875 Public Health Act",
+          "detail": "Backed by new **1867 urban voters**, Parliament passed the compulsory **1875 Public Health Act**, forcing councils to provide clean sewers.",
+          "link": "National duties replaced weak voluntary boards across growing British cities."
+        }
+      ]
+    ],
+    "lesson_12": [
+      [
+        {
+          "title": "GNCTU (500,000, 1834)",
+          "detail": "In 1834, **Robert Owen** launched the Grand National Consolidation Trades Union, signing **500,000 workers** before coordinated lockouts crushed it.",
+          "link": "Early mass ambition collapsed quickly against united, wealthy Victorian employers."
+        },
+        {
+          "title": "Tolpuddle Martyrs (1834)",
+          "detail": "Dorset preacher **George Loveless** and five labourers formed a farm society for wages, receiving **seven years’ transportation** to Australia.",
+          "link": "Cruel sentences proved local magistrates stood ready to break union solidarity."
+        },
+        {
+          "title": "1797 mutiny oath law",
+          "detail": "Magistrates prosecuted Tolpuddle workers under an **obsolete 1797 naval mutiny** law banning secret oaths, ignoring peaceful wage aims.",
+          "link": "Bending old statutes showed how hard early workers struggled for legality."
+        }
+      ],
+      [
+        {
+          "title": "ASE founded (1851)",
+          "detail": "Skilled engineers formed the 1851 **Amalgamated Society of Engineers**, charging **one-shilling weekly dues** to fund insurance and calm negotiators.",
+          "link": "Cautious organisation rebuilt union survival after 1834’s crushing defeats."
+        },
+        {
+          "title": "1871 Trade Union Act",
+          "detail": "Respectable ASE testimony before the 1867 Royal Commission helped secure the **1871 Trade Union Act**, protecting **union funds** legally.",
+          "link": "Legal recognition freed cautious unions to grow stronger without courtroom fear."
+        },
+        {
+          "title": "1875 picketing rights",
+          "detail": "Parliament’s **1875 reform** legalised **peaceful picketing**, letting union workers persuade colleagues calmly outside gates without facing criminal charges.",
+          "link": "Won legal leverage for skilled men while excluding poorly paid labourers."
+        }
+      ],
+      [
+        {
+          "title": "Match girls’ strike 1888",
+          "detail": "In July 1888, **Sarah Chapman** and Annie Besant led **1,400 match girls** against phossy jaw, winning victory inside two weeks.",
+          "link": "Public triumph shattered the myth that low-paid women could never win."
+        },
+        {
+          "title": "Dockers’ Tanner (1889)",
+          "detail": "Led by **Ben Tillett**, Tom Mann, and John Burns, London dockers won **sixpence hourly** in 1889 aided by £30,000 Australian funds.",
+          "link": "Unskilled victories doubled total British union membership toward two million."
+        },
+        {
+          "title": "Labour Party root (1900)",
+          "detail": "Facing hostile lockouts, **TUC delegates** joined **Keir Hardie in 1900** to launch the Labour Representation Committee inside Parliament.",
+          "link": "Workplace unions created a lasting party protecting working-class rights legally."
+        }
+      ]
+    ],
+    "lesson_13": [
+      [
+        {
+          "title": "NUWSS founded (1897)",
+          "detail": "In 1897, **Millicent Garrett Fawcett** united local societies into the **NUWSS**, campaigning peacefully through petitions, meetings, and MP lobbying.",
+          "link": "Law-abiding persuasion proved women deserved full citizenship inside parliamentary debates."
+        },
+        {
+          "title": "50,000 members (1914)",
+          "detail": "By 1914, the NUWSS grew past **50,000 members** across five hundred branches, winning support from **Keir Hardie’s Labour** Party.",
+          "link": "Mass nationwide organisation kept women’s voting rights firmly on political agendas."
+        },
+        {
+          "title": "1913 Great Pilgrimage",
+          "detail": "During the **1913 Great Pilgrimage**, thousands of peaceful women marched from northern cities straight into **London’s Hyde Park**.",
+          "link": "Dignified public marches countered stereotypes created by militant property damage."
+        }
+      ],
+      [
+        {
+          "title": "WSPU (1903, Pankhursts)",
+          "detail": "In 1903, **Emmeline Pankhurst** and daughters founded the militant **WSPU**, adopting Deeds not words to seize front-page headlines.",
+          "link": "Smashing windows and heckling ministers forced indifferent papers to cover suffrage."
+        },
+        {
+          "title": "Epsom Derby (1913)",
+          "detail": "In June 1913, Suffragette **Emily Wilding Davison** stepped before the King’s horse at **Epsom Derby** and died, drawing vast funerals.",
+          "link": "Her shocking sacrifice turned public eyes sharply toward voting injustice."
+        },
+        {
+          "title": "Cat & Mouse Act (1913)",
+          "detail": "To end outrage over prison force-feeding, **Asquith’s 1913 Act** freed **starving hunger strikers** temporarily before rearresting healthy women.",
+          "link": "Cruel prison cycles deepened sympathy while failing to halt militant anger."
+        }
+      ],
+      [
+        {
+          "title": "1 million war workers",
+          "detail": "From 1914, nearly **one million women** replaced conscripted men inside **munitions factories**, farms, and hospitals as vital Canary Girls.",
+          "link": "Running Britain’s war economy shattered excuses keeping women off voter rolls."
+        },
+        {
+          "title": "1918 Act (women 30+)",
+          "detail": "Lloyd George’s **1918 Representation Act** gave votes to all men at 21 and **propertied women aged 30**, rewarding war service.",
+          "link": "Partial victory breached Westminster’s male barrier for over eight million women."
+        },
+        {
+          "title": "1928 Equal Franchise",
+          "detail": "Continued NUWSS lobbying and female MPs won the **1928 Equal Franchise Act**, granting women **equal votes at 21**.",
+          "link": "Ten years of steady pressure completed Britain’s century-long franchise struggle."
+        }
+      ]
+    ],
+    "lesson_14": [
+      [
+        {
+          "title": "Ford Dagenham (1968)",
+          "detail": "In June 1968, **187 sewing machinists** struck **Ford Dagenham** over Grade B pay, halting car lines and winning ninety-two percent.",
+          "link": "Working-class women forced ministers straight toward nationwide equal-pay laws."
+        },
+        {
+          "title": "Equal Pay Act (1970)",
+          "detail": "Steered by **Barbara Castle**, the **1970 Equal Pay Act** outlawed lower pay for equal work, taking full force in 1975.",
+          "link": "Statutory law banned separate female pay columns inside British wage contracts."
+        },
+        {
+          "title": "Sex Discrim. Act (1975)",
+          "detail": "The **1975 Sex Discrimination Act** barred gender bias in jobs, mortgages, and universities, enforced by the **Equal Opportunities Commission**.",
+          "link": "Broad legal checks opened professions and banking doors to married women."
+        }
+      ],
+      [
+        {
+          "title": "4 Liberation demands",
+          "detail": "At **1970’s Oxford conference**, six hundred activists launched **four demands**: equal pay, equal education, free contraception, and 24-hour nurseries.",
+          "link": "Shared demands connected workplace wages directly to everyday family freedom."
+        },
+        {
+          "title": "Greenham Common (1982)",
+          "detail": "In December 1982, **30,000 women** linked hands to **Embrace the Base** at RAF Greenham Common protesting nuclear missiles.",
+          "link": "Sustained peace camps kept women’s political voices visible throughout the 1980s."
+        },
+        {
+          "title": "First female PM (1979)",
+          "detail": "In 1979, **Margaret Thatcher** became Britain’s first female Prime Minister, followed by Commons Speaker **Betty Boothroyd** in 1992.",
+          "link": "Top political milestones broke historic barriers inside Westminster leadership."
+        }
+      ],
+      [
+        {
+          "title": "53% factory pay (1950s)",
+          "detail": "During the 1950s and early 1960s, average **female factory wages** lagged at roughly **53 percent** of male earnings for similar hours.",
+          "link": "Sharp postwar pay gaps proved equal votes had not guaranteed fair pay."
+        },
+        {
+          "title": "Mortgage signature ban",
+          "detail": "Throughout the **1950s and 1960s**, banks refused women **independent mortgages or loans** without a husband’s or father’s signature.",
+          "link": "Financial rules trapped many women inside unequal economic dependence."
+        },
+        {
+          "title": "Childcare & pay gap",
+          "detail": "Even after 1975, **re-graded care jobs** and cleaning plus expensive nurseries forced mothers into **part-time shifts**, preserving pay gaps.",
+          "link": "Ongoing cultural pressures kept real workplace equality still partly unfinished."
+        }
+      ]
+    ],
+    "lesson_15": [
+      [
+        {
+          "title": "1.7m struck (May 1926)",
+          "detail": "On 4 May 1926, over **1.7 million railwaymen**, dockers, printers, and steelworkers struck for **nine days** backing locked-out miners.",
+          "link": "Massive solidarity halted transport yet frightened cautious TUC leaders into ending early."
+        },
+        {
+          "title": "OMS & British Gazette",
+          "detail": "Baldwin’s **OMS volunteers** kept food moving while Churchill’s **British Gazette** and BBC broadcasts portrayed strikers as constitutional enemies.",
+          "link": "State planning and media control overwhelmed union papers like British Worker."
+        },
+        {
+          "title": "1927 Trade Disputes Act",
+          "detail": "After miners surrendered, the **1927 Act** outlawed **sympathy strikes** and forced members to opt in before funding Labour.",
+          "link": "Punitive laws reversed prewar gains until Clement Attlee’s 1946 repeal."
+        }
+      ],
+      [
+        {
+          "title": "13m members (1970s)",
+          "detail": "Between 1945 and 1978, British union power peaked as membership hit **thirteen million**, helping miners defeat **Edward Heath’s** government.",
+          "link": "Heightened bargaining clout convinced many Conservatives unions grew too strong."
+        },
+        {
+          "title": "Grunwick strike (1976)",
+          "detail": "Between 1976 and 1978, **Jayaben Desai** led Asian women at **Grunwick** seeking union recognition, drawing 20,000 solidarity marchers.",
+          "link": "Grassroots courage linked workplace rights closely with race and gender justice."
+        },
+        {
+          "title": "Winter of Discontent",
+          "detail": "During 1978–79, striking bin crews left **rubbish in Leicester Square** and halted hospitals, turning voters against **unaccountable union power**.",
+          "link": "Public frustration helped elect Margaret Thatcher promising strict union reform."
+        }
+      ],
+      [
+        {
+          "title": "1980–84 Employment Acts",
+          "detail": "Thatcher’s **1980–84 Employment Acts** ended closed shops, banned flying pickets, removed legal immunity, and mandated **secret postal ballots**.",
+          "link": "Tough new rules stripped unions of rapid solidarity strike tactics."
+        },
+        {
+          "title": "Orgreave & Pit strike",
+          "detail": "Without a national ballot, Arthur Scargill’s **1984–85 Miners’ Strike** faced huge coal stocks and **Orgreave clashes**, ending defeated in 1985.",
+          "link": "Defeating Britain’s strongest union broke remaining opposition to economic reform."
+        },
+        {
+          "title": "Membership halved 2000",
+          "detail": "Following **pit closures**, deindustrialisation, and legal limits, UK trade union membership **almost halved by 2000** from 1970s peaks.",
+          "link": "Late-century defeats left British labour movements far weaker than 1978."
+        }
+      ]
+    ],
+    "lesson_16": [
+      [
+        {
+          "title": "Windrush arrived (1948)",
+          "detail": "Under the **1948 Nationality Act**, **HMT Empire Windrush** docked at Tilbury carrying Caribbean workers rebuilding the NHS, buses, and factories.",
+          "link": "Postwar migration built Britain’s modern multi-racial society amid harsh racism."
+        },
+        {
+          "title": "Bristol Bus Boycott",
+          "detail": "In 1963, **Paul Stephenson** and Roy Hackett led a sixty-day **Bristol Bus Boycott**, ending the company’s colour bar.",
+          "link": "Peaceful community action embarrassed Westminster straight into anti-discrimination laws."
+        },
+        {
+          "title": "1965–76 Race Acts",
+          "detail": "Wilson’s **1965 Act** banned bias in buses and hotels, while **1968 and 1976 Acts** covered housing, jobs, and one Racial Equality Commission.",
+          "link": "Steady protest widened legal protection across everyday British workplaces and homes."
+        }
+      ],
+      [
+        {
+          "title": "1824 Sus Law searches",
+          "detail": "Police used an outdated **1824 Sus Law** to stop and search young **Black men disproportionately** across Brixton, Notting Hill, and Chapeltown.",
+          "link": "Targeted street harassment steadily destroyed trust between youth and officers."
+        },
+        {
+          "title": "Mangrove Nine (1971)",
+          "detail": "After twelve raids on **The Mangrove restaurant**, nine activists won **1971 acquittal**, forcing a judge to cite police racial hatred.",
+          "link": "Historic courtroom victory challenged police bias openly before British juries."
+        },
+        {
+          "title": "Brixton Riots (1981)",
+          "detail": "Amid fifty percent youth unemployment, **Operation Swamp’s 900 searches** ignited **April 1981 Brixton Riots**, injuring nearly 300 police officers.",
+          "link": "Explosive unrest spread across UK cities and forced urgent government inquiry."
+        }
+      ],
+      [
+        {
+          "title": "Scarman Report (1981)",
+          "detail": "Lord **Scarman’s November 1981 Report** blamed Brixton on **poverty and heavy policing**, urging unemployment action, community boards, and diverse recruits.",
+          "link": "Official findings shifted public debate away from blame toward social reform."
+        },
+        {
+          "title": "1984 PACE search rules",
+          "detail": "Following Scarman, Parliament passed the 1984 **Police and Criminal Evidence** Act, setting strict legal rules around **stop-and-search checks**.",
+          "link": "Written safeguards began curbing unchecked street powers across British cities."
+        },
+        {
+          "title": "Macpherson & 2010 Act",
+          "detail": "After Stephen Lawrence’s murder, **1999’s Macpherson Report** named institutional racism, driving the 2000 Amendment and **2010 Equality Act**.",
+          "link": "Persistent family campaigns forced deeper legal accountability across public bodies."
+        }
+      ]
+    ]
+  }
+}

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-29T20:25:54.204Z",
+  "updatedAt": "2026-12-29T21:24:47.202Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -272612,46 +272612,46 @@
       "uploadedAt": "2026-12-22T01:31:14.323Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_1.mp3": {
-      "sha256": "93b9b570146e75532b05f094d8c6449117511b202d2278ed71cff5a2f5ffe7c7",
-      "md5": "d66eba4a5e1fae216afafa24c9da95d4",
-      "bytes": 668973,
-      "mtimeMs": 1798366430541,
-      "uploadedAt": "2026-12-27T10:21:22.122Z"
+      "sha256": "b08c59aa21d3e185a016a91ee0ff85f3512aeb4c207d0379bb39aa748553590d",
+      "md5": "a1731e8426b5b0e353fa454a7da55cd0",
+      "bytes": 1114413,
+      "mtimeMs": 1798577948276,
+      "uploadedAt": "2026-12-29T21:24:46.126Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_3.mp3": {
-      "sha256": "3fe28e40d26743f7f5b623bb438f27afbe9bd565c3eb114fcdd6456f89dad8b1",
-      "md5": "2d2e98dddf94e81f1e915d9b948c61c5",
-      "bytes": 680109,
-      "mtimeMs": 1797991420953,
-      "uploadedAt": "2026-12-23T01:20:06.916Z"
+      "sha256": "4e8cd249b007a1d740914b8a1e8c1f29cdfa3291ef55159cba29c50dbf7cf149",
+      "md5": "f98ea1fa3aaaca80224fbcf39663c06b",
+      "bytes": 1013037,
+      "mtimeMs": 1798578348377,
+      "uploadedAt": "2026-12-29T21:24:46.160Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_8.mp3": {
-      "sha256": "d6126e09976a5566dfdddf4f16903a2f91211e1586d97d03b192f26479df9ead",
-      "md5": "3d3aaeca057ac93b94e44eaf58d5b7bb",
-      "bytes": 650541,
-      "mtimeMs": 1797991420994,
-      "uploadedAt": "2026-12-22T13:38:33.020Z"
+      "sha256": "5b962900960ee84f3142f046fc2bf10a4c2233fe3184e2b6427b82a3ac55da49",
+      "md5": "a24baaf5a7f977810d92dfcda0b05684",
+      "bytes": 978477,
+      "mtimeMs": 1798579229004,
+      "uploadedAt": "2026-12-29T21:24:46.272Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_5.mp3": {
-      "sha256": "cc683beff0115101d636d94f117b795500db4f67e67cf9b7daee7c9f2ab49f78",
-      "md5": "813ab76073f167f5c50f83405e937c83",
-      "bytes": 655917,
-      "mtimeMs": 1797991420973,
-      "uploadedAt": "2026-12-23T17:01:39.942Z"
+      "sha256": "ed122df9c6e20c1d69ae5d84d487f2125ee4c4b31cacc959d33645ed85ae6930",
+      "md5": "9adecf66233cbdd7e22f82f6273e8288",
+      "bytes": 991917,
+      "mtimeMs": 1798578782800,
+      "uploadedAt": "2026-12-29T21:24:46.250Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_0.mp3": {
-      "sha256": "260de560714484ccd5bbd788698e64e25c7300cf2be0247da525eca165599f5a",
-      "md5": "ecc42d09c455409d2000c812e91b33bd",
-      "bytes": 655917,
-      "mtimeMs": 1797991420912,
-      "uploadedAt": "2026-12-22T13:38:33.243Z"
+      "sha256": "f93b5747260fbaccbbf29afb771a10d0eb495fef209c5bcb2fe089b12507d027",
+      "md5": "15427d9bff6e5d96b2c9845de20d09d3",
+      "bytes": 1076781,
+      "mtimeMs": 1798577838114,
+      "uploadedAt": "2026-12-29T21:24:46.103Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_6.mp3": {
-      "sha256": "39a3727407ea88c39cd079fe955b5e0a73f3b5f2fee16a11123ac27f15983d6e",
-      "md5": "2757a1ddbc57d36c11bca6477345f104",
-      "bytes": 652077,
-      "mtimeMs": 1797991420980,
-      "uploadedAt": "2026-12-23T17:01:40.037Z"
+      "sha256": "9eb33772c8d60cb2737f7c9e7d68957b5c2f5c070538bf8923fdb8f33e9e0fe3",
+      "md5": "896888307aed97b0941a1f803c58c55a",
+      "bytes": 1032237,
+      "mtimeMs": 1798578894795,
+      "uploadedAt": "2026-12-29T21:24:46.288Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_11.mp3": {
       "sha256": "fdeb03f0ad90fb3ca681cb9297faf578da7b1c5685ab95d99c6b3cf27f3206e5",
@@ -272661,18 +272661,18 @@
       "uploadedAt": "2026-12-23T17:01:39.874Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_4.mp3": {
-      "sha256": "1adba5a029110c698df6f76bdeb83bf3af1e7c43d184a8e698b1ffed4f4f254b",
-      "md5": "0dbed8dfe68aee22607cdf64b79da80f",
-      "bytes": 669357,
-      "mtimeMs": 1797991420967,
-      "uploadedAt": "2026-12-23T17:01:39.887Z"
+      "sha256": "a8804e5ffeaae47f139df2a06ba16266a00dcfbe963caa6f42b2bd777ca488c5",
+      "md5": "b572157a04d1f79b44b81ec1f8e8a40c",
+      "bytes": 1031853,
+      "mtimeMs": 1798578482445,
+      "uploadedAt": "2026-12-29T21:24:46.206Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_7.mp3": {
-      "sha256": "389b7dbfd19e5997d3ee7d5c047c343ca1c46d9bbbe9841c8e111e307695a64d",
-      "md5": "89114d251a627e326de889efd869ce86",
-      "bytes": 689325,
-      "mtimeMs": 1797991420980,
-      "uploadedAt": "2026-12-23T01:20:06.804Z"
+      "sha256": "8f362a5238be3ea9a1a2bc2565f6e20d99a5660d48abf97fc75f0a1036177b08",
+      "md5": "deb8d0cd229428fb15a8f9844b0a307a",
+      "bytes": 1064877,
+      "mtimeMs": 1798579008687,
+      "uploadedAt": "2026-12-29T21:24:46.317Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_12.mp3": {
       "sha256": "92e16c6daf7924457862b46a6ffe633eab6d4b540ce5ef0722d5c4842235e64d",
@@ -272682,25 +272682,25 @@
       "uploadedAt": "2026-12-23T01:20:06.875Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_9.mp3": {
-      "sha256": "a347d0cd52692ba3db5fda69ef8368a87d11b3b05d320b2e0e2cc003edb9e5f7",
-      "md5": "9fadf66960e847d66001cac1de1b6d7a",
-      "bytes": 685485,
-      "mtimeMs": 1797991421001,
-      "uploadedAt": "2026-12-23T17:01:39.921Z"
+      "sha256": "7fcd729b2cd3d6f01d78b47814a05ab2d9c0b52357be0dd131a2e257feb4dbda",
+      "md5": "0e4ec553efc25290deece98c82e089c9",
+      "bytes": 1062957,
+      "mtimeMs": 1798579331071,
+      "uploadedAt": "2026-12-29T21:24:46.346Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_10.mp3": {
-      "sha256": "1751c6345f00efb8d6ac1c12902926fa384044ded30e7472ce780499954bd4bf",
-      "md5": "3557247eb5d964549d518338384b6461",
-      "bytes": 698925,
-      "mtimeMs": 1797991420933,
-      "uploadedAt": "2026-12-23T17:01:39.881Z"
+      "sha256": "310f7c9b36cbc8af206993e709ba746f6597f31c0ace641b785e156846b641b1",
+      "md5": "3b24b805744f224376e101e03fd2b5f2",
+      "bytes": 1053357,
+      "mtimeMs": 1798579424491,
+      "uploadedAt": "2026-12-29T21:24:46.174Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_2.mp3": {
-      "sha256": "7ed1247e068ce603777c840f7032ee070811c157653fafe8d20f9303f53b9eae",
-      "md5": "924a143cd7f51bf3d20b621d9487bd92",
-      "bytes": 716589,
-      "mtimeMs": 1797991420938,
-      "uploadedAt": "2026-12-23T01:20:06.903Z"
+      "sha256": "6befd7fa899071116831eb8ffba42c99e92db8771e21beb202220253718c1828",
+      "md5": "779354997931b15fe75a4fb2ac887fbb",
+      "bytes": 1132845,
+      "mtimeMs": 1798578236045,
+      "uploadedAt": "2026-12-29T21:24:46.191Z"
     },
     "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_1_1b.mp3": {
       "sha256": "cb60046a6309c0bedd8ac7e5a980d062ccc02c4b5e565121ef8c7691af39f302",
@@ -272710,11 +272710,11 @@
       "uploadedAt": "2026-12-29T20:25:48.620Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_2a.mp3": {
-      "sha256": "f7168eb6eb9e32e1f5b9e44ab24c9f35188ec045e39235bae9daae5364648ad9",
-      "md5": "0d180b8332009c9319822038e7ab956d",
-      "bytes": 717741,
-      "mtimeMs": 1797991420953,
-      "uploadedAt": "2026-12-23T17:01:39.925Z"
+      "sha256": "f9358346c91bf8221b7812cbd925786e8a9892592ac5c84e2a661ea63cfb7ee7",
+      "md5": "a9e51a4787d6698ccfb6aea531454b35",
+      "bytes": 1077165,
+      "mtimeMs": 1798578114986,
+      "uploadedAt": "2026-12-29T21:24:46.234Z"
     },
     "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_2_2b.mp3": {
       "sha256": "a915d27af9401a3b9fdb9310640288d91466c71c5b963256c6ea11a402a8b04d",
@@ -272731,11 +272731,11 @@
       "uploadedAt": "2026-12-29T20:25:48.499Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_5a.mp3": {
-      "sha256": "b1bf5259a74b55713432e318cefc51e0b7e867dbdf052bc062dd24b7c8fd831c",
-      "md5": "74ada29290d1da69fbe6107d83c94e1f",
-      "bytes": 685869,
-      "mtimeMs": 1797991420978,
-      "uploadedAt": "2026-12-22T13:38:33.037Z"
+      "sha256": "c51d1b85371124c620a3e78ffc803e9edcf1ee09d1a0d7af37912a251642858c",
+      "md5": "0ec62099247a90c6add556c319a2a291",
+      "bytes": 1042605,
+      "mtimeMs": 1798578662981,
+      "uploadedAt": "2026-12-29T21:24:46.218Z"
     },
     "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_4_1b.mp3": {
       "sha256": "9241808ec315933d07daad3166b139695b0afbde32f6c3e64af0cf175bc4c7e2",
@@ -272752,11 +272752,11 @@
       "uploadedAt": "2026-12-29T20:25:48.568Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_8a.mp3": {
-      "sha256": "aa84f65a98635296c8e0c28289dbfb04a646d8d3e53422b95e5e4077901a46e1",
-      "md5": "a9805c8fe25e7afb13348e43531d8aaf",
-      "bytes": 747309,
-      "mtimeMs": 1797991421000,
-      "uploadedAt": "2026-12-22T13:38:33.099Z"
+      "sha256": "15b9b5955de07207c183c4f9aaa5d6d62f0bfa462d106a9971dbaae703e03b0c",
+      "md5": "9a81585c401dbc732fa490b9c216245f",
+      "bytes": 1067949,
+      "mtimeMs": 1798579129043,
+      "uploadedAt": "2026-12-29T21:24:46.371Z"
     },
     "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_2_3b.mp3": {
       "sha256": "e5ee3cc626bde93f340c6a0e56b5f39f6f210c23c9ecaa9190fe0d29749d32a6",
@@ -287219,6 +287219,1406 @@
       "bytes": 841197,
       "mtimeMs": 1798566562792,
       "uploadedAt": "2026-12-29T17:51:34.809Z"
+    },
+    "audio/rapid_recap/aqa_america_opportunity/rapid_map_aqa_america_opportunity_l08.mp3": {
+      "sha256": "fd08f6a05ede9967f45365d20bcd358c07cd36f0b30d46fb80930ea79ba6dddf",
+      "md5": "3dca028b5e75e7a10da5336879a108d4",
+      "bytes": 1216941,
+      "mtimeMs": 1798574356101,
+      "uploadedAt": "2026-12-29T21:24:43.101Z"
+    },
+    "audio/rapid_recap/aqa_cold_war/rapid_map_lesson_11.mp3": {
+      "sha256": "0792b263f4945c9c40707e4e18af618178e48b949d8f6ac5e8b946b1998d35c6",
+      "md5": "bf64745a1b943e1849cf4b11b2bdbe5c",
+      "bytes": 1052205,
+      "mtimeMs": 1798573345196,
+      "uploadedAt": "2026-12-29T21:24:43.116Z"
+    },
+    "audio/rapid_recap/aqa_cold_war/rapid_map_lesson_10.mp3": {
+      "sha256": "9b7e7fe8759c3f601297185c9a3b013f1a08124196652d81490df499ee532ca4",
+      "md5": "cebc02f72d9202f96792bbbd4c7fe301",
+      "bytes": 1067949,
+      "mtimeMs": 1798573206307,
+      "uploadedAt": "2026-12-29T21:24:43.128Z"
+    },
+    "audio/rapid_recap/aqa_america_opportunity/rapid_map_aqa_america_opportunity_l02.mp3": {
+      "sha256": "090173ed2e6f8cb92b0603554d4d04f746bff313174ddcd2f992c1f79f276543",
+      "md5": "d7cfb78cd24b0ed54e31608de47d343f",
+      "bytes": 1169709,
+      "mtimeMs": 1798573662884,
+      "uploadedAt": "2026-12-29T21:24:43.141Z"
+    },
+    "audio/rapid_recap/aqa_america_opportunity/rapid_map_aqa_america_opportunity_l10.mp3": {
+      "sha256": "d2786b63f82d392716121a7b6426be5df1ea2671759bf8a5bc2dea0af84db344",
+      "md5": "0a333a7892ebdc3bf1d5c903fbd1f545",
+      "bytes": 1200813,
+      "mtimeMs": 1798574588533,
+      "uploadedAt": "2026-12-29T21:24:43.153Z"
+    },
+    "audio/rapid_recap/aqa_america_opportunity/rapid_map_aqa_america_opportunity_l07.mp3": {
+      "sha256": "7365ffc35ec67606823d9888cc48b0f431c6ee0b59e430da19d5fe0652fcf88f",
+      "md5": "da4324598c42e2399e3cca8fca86b04a",
+      "bytes": 1210029,
+      "mtimeMs": 1798574232867,
+      "uploadedAt": "2026-12-29T21:24:43.164Z"
+    },
+    "audio/rapid_recap/aqa_america_opportunity/rapid_map_aqa_america_opportunity_l05.mp3": {
+      "sha256": "3901f479d086205b6b6f1f477adc4a0f39b96e908cd1e636008d866acb1b4bb9",
+      "md5": "549b87f92173fd14aa7a6e3d37189847",
+      "bytes": 1216557,
+      "mtimeMs": 1798573980115,
+      "uploadedAt": "2026-12-29T21:24:43.180Z"
+    },
+    "audio/rapid_recap/aqa_cold_war/rapid_map_lesson_1.mp3": {
+      "sha256": "c025a0b71b78dd9ed5824f606ba8255a4308531f683b5f875196aab7bccc58ea",
+      "md5": "f068e9f01b578f1e1564564e18350a96",
+      "bytes": 1076013,
+      "mtimeMs": 1798571985907,
+      "uploadedAt": "2026-12-29T21:24:43.196Z"
+    },
+    "audio/rapid_recap/aqa_america_opportunity/rapid_map_aqa_america_opportunity_l03.mp3": {
+      "sha256": "5ac092c5f618ba0c83a51c85e76b3e1d3f7e60bb0fe9fae5c0ee63d5e269b00d",
+      "md5": "f549317469fd048a83e2f8cd5bd38939",
+      "bytes": 1204653,
+      "mtimeMs": 1798573761214,
+      "uploadedAt": "2026-12-29T21:24:43.212Z"
+    },
+    "audio/rapid_recap/aqa_america_opportunity/rapid_map_aqa_america_opportunity_l06.mp3": {
+      "sha256": "b707cbd3203e6ad8fc936452af89f51c31012cef2a6b471466e74ea4924009dc",
+      "md5": "cb8438e0f8f0b975e784b6586b20436c",
+      "bytes": 1181229,
+      "mtimeMs": 1798574116159,
+      "uploadedAt": "2026-12-29T21:24:43.234Z"
+    },
+    "audio/rapid_recap/aqa_america_opportunity/rapid_map_aqa_america_opportunity_l04.mp3": {
+      "sha256": "c15eb79b0b4542f3b86b566f34c0916347193557b6d51aa53dd514254479262e",
+      "md5": "7b55046065550fc3c255f062ce19074a",
+      "bytes": 1201197,
+      "mtimeMs": 1798573876458,
+      "uploadedAt": "2026-12-29T21:24:43.251Z"
+    },
+    "audio/rapid_recap/aqa_america_opportunity/rapid_map_aqa_america_opportunity_l01.mp3": {
+      "sha256": "159c28d773c0a1749be8b0c33fab147a4128f6d72f75d6379c1d63d7de9930a4",
+      "md5": "646ffefc675c2273b8d7cf2514ed6823",
+      "bytes": 1205421,
+      "mtimeMs": 1798573554655,
+      "uploadedAt": "2026-12-29T21:24:43.265Z"
+    },
+    "audio/rapid_recap/aqa_cold_war/rapid_map_lesson_12.mp3": {
+      "sha256": "0ba449ca1218ac2c0aa88e6b0a3170fcb112ddab9f7308f7b5aab6b4e0e068da",
+      "md5": "031031fb29c3010e303168c9258fe875",
+      "bytes": 1061421,
+      "mtimeMs": 1798573446992,
+      "uploadedAt": "2026-12-29T21:24:43.296Z"
+    },
+    "audio/rapid_recap/aqa_america_opportunity/rapid_map_aqa_america_opportunity_l09.mp3": {
+      "sha256": "3b35759df417fa5be8c42675eddb8acae2092a7f6f48735ad3d9c0c01ab372ba",
+      "md5": "674abbdb6f74206b6d3fd90cba651a2b",
+      "bytes": 1173933,
+      "mtimeMs": 1798574460771,
+      "uploadedAt": "2026-12-29T21:24:43.308Z"
+    },
+    "audio/rapid_recap/aqa_america_opportunity/rapid_map_aqa_america_opportunity_l12.mp3": {
+      "sha256": "e4beedd7895a018637f4e8077411f4d688e0fe231d3e71d39a3bccafe09ebbc3",
+      "md5": "0f74576e9b54073ac8774d0adbcc3efc",
+      "bytes": 1295277,
+      "mtimeMs": 1798574862244,
+      "uploadedAt": "2026-12-29T21:24:43.328Z"
+    },
+    "audio/rapid_recap/aqa_america_opportunity/rapid_map_aqa_america_opportunity_l11.mp3": {
+      "sha256": "1b97b444c0fe06ca27a8c8e6bbe18835e9f195901d26e75d1724ab81452e8441",
+      "md5": "5a2debfb7897b04d7abf36f6f890a495",
+      "bytes": 1208493,
+      "mtimeMs": 1798574714352,
+      "uploadedAt": "2026-12-29T21:24:43.351Z"
+    },
+    "audio/rapid_recap/aqa_cold_war/rapid_map_lesson_3.mp3": {
+      "sha256": "8c66ec220739b5e96d7afd49fff58dc6d5728628a52f5971317070b078358b2b",
+      "md5": "6f16ec76adb9057a7ad4cea978a4ceec",
+      "bytes": 1080237,
+      "mtimeMs": 1798572204675,
+      "uploadedAt": "2026-12-29T21:24:43.366Z"
+    },
+    "audio/rapid_recap/aqa_conflict_asia/rapid_map_lesson_10.mp3": {
+      "sha256": "b61b7455c609ade284096e2c31a852a94101a96bf94465bd937cabd3f91d8558",
+      "md5": "74912589d9276d2f7f07981192a72fdf",
+      "bytes": 1085997,
+      "mtimeMs": 1798577031682,
+      "uploadedAt": "2026-12-29T21:24:43.464Z"
+    },
+    "audio/rapid_recap/aqa_cold_war/rapid_map_lesson_8.mp3": {
+      "sha256": "443499aec18211d741c25661ea3f3298cb74a5667786f27b7cd764fc54ed5183",
+      "md5": "9129df655ea70f4226b9b2ce3d4b8cd4",
+      "bytes": 1073709,
+      "mtimeMs": 1798572851860,
+      "uploadedAt": "2026-12-29T21:24:43.476Z"
+    },
+    "audio/rapid_recap/aqa_cold_war/rapid_map_lesson_9.mp3": {
+      "sha256": "1bbaceff6539080fc477fc49a1cf6f0fa996002ef16922cea011463d930abdd7",
+      "md5": "830ba1bd5a6aaf38a441765f43e97909",
+      "bytes": 1027629,
+      "mtimeMs": 1798573062952,
+      "uploadedAt": "2026-12-29T21:24:43.488Z"
+    },
+    "audio/rapid_recap/aqa_cold_war/rapid_map_lesson_7.mp3": {
+      "sha256": "f7e68af436440dcc4768611bf95ac905698762ebc298b3eeadb98e9092cb66ef",
+      "md5": "9e3c3708841d6f682a1d4351e3a63988",
+      "bytes": 1072557,
+      "mtimeMs": 1798572646814,
+      "uploadedAt": "2026-12-29T21:24:43.508Z"
+    },
+    "audio/rapid_recap/aqa_conflict_asia/rapid_map_lesson_3.mp3": {
+      "sha256": "347dde56ed3c53db8ef6c0d2e57d200c84cb580ec134e8d90512776e869416a6",
+      "md5": "cf9d25a635e54d15b7e417008ea560af",
+      "bytes": 1102125,
+      "mtimeMs": 1798576509097,
+      "uploadedAt": "2026-12-29T21:24:43.562Z"
+    },
+    "audio/rapid_recap/aqa_conflict_asia/rapid_map_lesson_2.mp3": {
+      "sha256": "6b824cbee212c755bbdf949bc47945207f495d316e938a7b6a77f65c65907a49",
+      "md5": "951f010f8017f35193b319a42e22eda1",
+      "bytes": 1085997,
+      "mtimeMs": 1798576425160,
+      "uploadedAt": "2026-12-29T21:24:43.576Z"
+    },
+    "audio/rapid_recap/aqa_conflict_asia/rapid_map_lesson_4.mp3": {
+      "sha256": "07df44217e4c03f85eb8aac8192f1cbc72024cb5fc1075dabfe0429bf9292ee8",
+      "md5": "f429802b3743bbe1d71ae163994c9fc4",
+      "bytes": 1093293,
+      "mtimeMs": 1798576580625,
+      "uploadedAt": "2026-12-29T21:24:43.583Z"
+    },
+    "audio/rapid_recap/aqa_cold_war/rapid_map_lesson_4.mp3": {
+      "sha256": "550240cbdc471e3de2ba3d27c172a74d70bd039f23b8219c19be85567d55aef5",
+      "md5": "9f9675726fdc17fa05eb7afe439c4bcd",
+      "bytes": 1037997,
+      "mtimeMs": 1798572307224,
+      "uploadedAt": "2026-12-29T21:24:43.598Z"
+    },
+    "audio/rapid_recap/aqa_conflict_asia/rapid_map_lesson_1.mp3": {
+      "sha256": "546c22021ff12eb26470e87db54511318fe3b1a07240c5dcd0d2ba21703783d3",
+      "md5": "17eb373330a561120a9c5036bb327f45",
+      "bytes": 1120557,
+      "mtimeMs": 1798576350049,
+      "uploadedAt": "2026-12-29T21:24:43.618Z"
+    },
+    "audio/rapid_recap/aqa_cold_war/rapid_map_lesson_6.mp3": {
+      "sha256": "d374aa817f7fe695aea706b5ef8ea684e5427decd3f01ccd65d50025eabe8954",
+      "md5": "a6cbccfc8504d17a76b2abd67425315e",
+      "bytes": 1044525,
+      "mtimeMs": 1798572530449,
+      "uploadedAt": "2026-12-29T21:24:43.634Z"
+    },
+    "audio/rapid_recap/aqa_conflict_asia/rapid_map_lesson_6.mp3": {
+      "sha256": "b3e2793094b556127d3109498bbf8f5ecc162268ed65e5b02b2bf4f208bc21c3",
+      "md5": "73bf61e22f52f2c9512795f8666296a8",
+      "bytes": 1119021,
+      "mtimeMs": 1798576719229,
+      "uploadedAt": "2026-12-29T21:24:43.648Z"
+    },
+    "audio/rapid_recap/aqa_cold_war/rapid_map_lesson_5.mp3": {
+      "sha256": "a4d8da135e51d478f7b2838e0221c027069492202ca2ed79b6d2517165f45623",
+      "md5": "946f6824a05957f83d3542e09a029703",
+      "bytes": 1076781,
+      "mtimeMs": 1798572404132,
+      "uploadedAt": "2026-12-29T21:24:43.663Z"
+    },
+    "audio/rapid_recap/aqa_conflict_asia/rapid_map_lesson_5.mp3": {
+      "sha256": "bbfc8b0803e0e732911c0a1ca7ffceb87c912a151245634d81e6f79d692b886a",
+      "md5": "6bc391cc6599f2de3d7c37b6e467aca2",
+      "bytes": 1087149,
+      "mtimeMs": 1798576647365,
+      "uploadedAt": "2026-12-29T21:24:43.695Z"
+    },
+    "audio/rapid_recap/aqa_conflict_asia/rapid_map_lesson_12.mp3": {
+      "sha256": "07772d6ea4cf2fa6eabe3a3417979449b4c575778f9a66e73b21558283dd63b3",
+      "md5": "284b756adbc723f831a71017d5ca23eb",
+      "bytes": 1146669,
+      "mtimeMs": 1798577214552,
+      "uploadedAt": "2026-12-29T21:24:43.726Z"
+    },
+    "audio/rapid_recap/aqa_conflict_asia/rapid_map_lesson_7.mp3": {
+      "sha256": "a4e5f719478a79f8480ecc8bb44d20747ad43eb44df5b2169544971a0eec0a92",
+      "md5": "b2932fb1d455a7cea9ce3099d026f530",
+      "bytes": 1077165,
+      "mtimeMs": 1798576794915,
+      "uploadedAt": "2026-12-29T21:24:43.746Z"
+    },
+    "audio/rapid_recap/aqa_conflict_asia/rapid_map_lesson_9.mp3": {
+      "sha256": "890d1ec7a3855570651249b871e9967dc3dba829546f9a1234fdbc2cfc147283",
+      "md5": "8f50da130449f80b533dea966c1f0dc6",
+      "bytes": 1105581,
+      "mtimeMs": 1798576951624,
+      "uploadedAt": "2026-12-29T21:24:43.756Z"
+    },
+    "audio/rapid_recap/aqa_conflict_asia/rapid_map_lesson_8.mp3": {
+      "sha256": "eebdb4f302ce1ee3b3351960a81772c848918490f7100bf61a1609bc5f655d88",
+      "md5": "2a5f07d870ac1a574744d0a90ad2f33f",
+      "bytes": 1085613,
+      "mtimeMs": 1798576864127,
+      "uploadedAt": "2026-12-29T21:24:43.766Z"
+    },
+    "audio/rapid_recap/aqa_conflict_interwar/rapid_map_lesson_1.mp3": {
+      "sha256": "ba4455c0622df05e00168b9f241efab4874a43e72c002ac5180e110d439ac40a",
+      "md5": "02ab7cb048c302febd449331556699ae",
+      "bytes": 1052973,
+      "mtimeMs": 1798578012894,
+      "uploadedAt": "2026-12-29T21:24:43.777Z"
+    },
+    "audio/rapid_recap/aqa_cold_war/rapid_map_lesson_2.mp3": {
+      "sha256": "18090e19fe112174e6375a44cbe3241f4a62c06f77535347bba302648f8e737a",
+      "md5": "396b2b9877b017835586bbb69126971e",
+      "bytes": 1069869,
+      "mtimeMs": 1798572106419,
+      "uploadedAt": "2026-12-29T21:24:43.790Z"
+    },
+    "audio/rapid_recap/aqa_conflict_asia/rapid_map_lesson_11.mp3": {
+      "sha256": "884282be665296a7fa487698fcb47e04fd6ce2ed3ba9c06b21a6e85f5689d285",
+      "md5": "e9194ebd59c82b1e26c5d185d28efae6",
+      "bytes": 1200429,
+      "mtimeMs": 1798577125245,
+      "uploadedAt": "2026-12-29T21:24:43.805Z"
+    },
+    "audio/rapid_recap/aqa_conflict_interwar/rapid_map_lesson_10.mp3": {
+      "sha256": "bd8b2a38d7f19b3e81806f73cea99f402f92f655f487adb2e12d9199db962e3c",
+      "md5": "ebc3ebae9622a7be1c401aa48a9e6f9a",
+      "bytes": 1074477,
+      "mtimeMs": 1798579241445,
+      "uploadedAt": "2026-12-29T21:24:43.827Z"
+    },
+    "audio/rapid_recap/aqa_conflict_interwar/rapid_map_lesson_11.mp3": {
+      "sha256": "d04e22cb2b666a307c4814360d9bb342e28871abb6c144ade1f70498db8aa35a",
+      "md5": "fc9804625d2aee1b70e094dfaacdbae7",
+      "bytes": 1014957,
+      "mtimeMs": 1798579343946,
+      "uploadedAt": "2026-12-29T21:24:43.841Z"
+    },
+    "audio/rapid_recap/aqa_conflict_interwar/rapid_map_lesson_3.mp3": {
+      "sha256": "dcae2e0b3e77684de0624691b288c83ffa0dfda6429446bfba9a70dbf0a2ca49",
+      "md5": "ed2351fb1d1e79f44338eab7a932f525",
+      "bytes": 1011501,
+      "mtimeMs": 1798578298038,
+      "uploadedAt": "2026-12-29T21:24:43.855Z"
+    },
+    "audio/rapid_recap/aqa_conflict_interwar/rapid_map_lesson_2.mp3": {
+      "sha256": "26e5c22e7b4a8cd3b094163ba65ea140e954d96ea0fbf46e6282fc21d154dcee",
+      "md5": "5e3ed346dc9d7997c2bcea667ca509e4",
+      "bytes": 1079853,
+      "mtimeMs": 1798578167509,
+      "uploadedAt": "2026-12-29T21:24:43.875Z"
+    },
+    "audio/rapid_recap/aqa_conflict_interwar/rapid_map_lesson_12.mp3": {
+      "sha256": "4657c5018a59813ac7ec4ada46e3785f6c078871ceddf0455c6d4d4cdaa4b519",
+      "md5": "3130c9b1b5420914dd621aef25cb8423",
+      "bytes": 1093677,
+      "mtimeMs": 1798579436769,
+      "uploadedAt": "2026-12-29T21:24:43.916Z"
+    },
+    "audio/rapid_recap/aqa_conflict_interwar/rapid_map_lesson_4.mp3": {
+      "sha256": "83d1a82b8a3c441902146a86f9bd6def4758f1e7600f1ef6d934281c07c894f3",
+      "md5": "8445b20ca93f3e82900bba945aed2f8c",
+      "bytes": 1123629,
+      "mtimeMs": 1798578476160,
+      "uploadedAt": "2026-12-29T21:24:43.930Z"
+    },
+    "audio/rapid_recap/aqa_conflict_interwar/rapid_map_lesson_6.mp3": {
+      "sha256": "fc84b719dc92547bb13049c82eea5d15a73d0b8f0f64716e1b5017e1008c3e75",
+      "md5": "939fadb7acbbf9c51f46b7340548a91a",
+      "bytes": 1063725,
+      "mtimeMs": 1798578787071,
+      "uploadedAt": "2026-12-29T21:24:43.946Z"
+    },
+    "audio/rapid_recap/aqa_conflict_interwar/rapid_map_lesson_7.mp3": {
+      "sha256": "3f6921ee443a4b6be4af95383555ccf5f9e5efae31980fe23bc8598d945ed5db",
+      "md5": "a0bda8a26d517d5f5ce2de61af3018a2",
+      "bytes": 1019565,
+      "mtimeMs": 1798578904069,
+      "uploadedAt": "2026-12-29T21:24:43.967Z"
+    },
+    "audio/rapid_recap/aqa_conflict_interwar/rapid_map_lesson_5.mp3": {
+      "sha256": "6610a4f8fca23b0263dbdcda2d1676d45d4ad2f9b88951f3e3d454c01e8a8f3b",
+      "md5": "b678cbb5c2df65a144138c2dec2b888e",
+      "bytes": 1095597,
+      "mtimeMs": 1798578652790,
+      "uploadedAt": "2026-12-29T21:24:43.993Z"
+    },
+    "audio/rapid_recap/aqa_conflict_interwar/rapid_map_lesson_9.mp3": {
+      "sha256": "052f47ccddaf82357731de3512c6d7fd6af1befe7271c3bc470bb91a189eb019",
+      "md5": "78ebb3ee2b0c3519a504273bf14ac078",
+      "bytes": 1124013,
+      "mtimeMs": 1798579142996,
+      "uploadedAt": "2026-12-29T21:24:44.009Z"
+    },
+    "audio/rapid_recap/aqa_conflict_ww1/rapid_map_lesson_10.mp3": {
+      "sha256": "d171f8664fbf9c482bf2225431b484fb5babd7c10359a8e5966a2181a7003310",
+      "md5": "72421dfd6562b29eead7915a10038d58",
+      "bytes": 1205421,
+      "mtimeMs": 1798576061339,
+      "uploadedAt": "2026-12-29T21:24:44.035Z"
+    },
+    "audio/rapid_recap/aqa_conflict_ww1/rapid_map_lesson_1.mp3": {
+      "sha256": "f645167baed4744fcb41896e90dd5d161e6487fd8c5e4d03638521f2d10c6891",
+      "md5": "576c7302c029116f73077926768ae9dc",
+      "bytes": 1187757,
+      "mtimeMs": 1798574967325,
+      "uploadedAt": "2026-12-29T21:24:44.052Z"
+    },
+    "audio/rapid_recap/aqa_conflict_interwar/rapid_map_lesson_8.mp3": {
+      "sha256": "7ad56a57982d2ec453c62a48f68ed62a36c1364b16adaae6d2ff93ca5b0c0010",
+      "md5": "c00ca81ddca5473c8d4aaad6b51d2523",
+      "bytes": 1139757,
+      "mtimeMs": 1798579028653,
+      "uploadedAt": "2026-12-29T21:24:44.080Z"
+    },
+    "audio/rapid_recap/aqa_conflict_ww1/rapid_map_lesson_11.mp3": {
+      "sha256": "84bf66caae624c5c7a50feb978cc7adc6cf47ac27c7478fb86991c83d3e6f0ec",
+      "md5": "4317e7a375d44ab0e44fdd01467ee589",
+      "bytes": 1180845,
+      "mtimeMs": 1798576149844,
+      "uploadedAt": "2026-12-29T21:24:44.101Z"
+    },
+    "audio/rapid_recap/aqa_conflict_ww1/rapid_map_lesson_2.mp3": {
+      "sha256": "fab14583acd00441825faa63c5ef0accacb004db258da1f76e4fdb87d4d1825d",
+      "md5": "16825100a5a02874b3357b07bb577d15",
+      "bytes": 1152813,
+      "mtimeMs": 1798575080995,
+      "uploadedAt": "2026-12-29T21:24:44.119Z"
+    },
+    "audio/rapid_recap/aqa_conflict_ww1/rapid_map_lesson_12.mp3": {
+      "sha256": "2b7c22b47c010a947b80925dfa7da620445af5f4723fe83af4c28e8a6475010e",
+      "md5": "3f0f965623082a4e912ac0f7c41a89e6",
+      "bytes": 1186605,
+      "mtimeMs": 1798576252258,
+      "uploadedAt": "2026-12-29T21:24:44.133Z"
+    },
+    "audio/rapid_recap/aqa_conflict_ww1/rapid_map_lesson_5.mp3": {
+      "sha256": "00eed8b47a869cd3aca3c11d72e2b45c266a7298f84ad65c86f68546b963c6d1",
+      "md5": "e836e92a157dc3c394f895b359cd02d7",
+      "bytes": 1083309,
+      "mtimeMs": 1798575487016,
+      "uploadedAt": "2026-12-29T21:24:44.157Z"
+    },
+    "audio/rapid_recap/aqa_conflict_ww1/rapid_map_lesson_6.mp3": {
+      "sha256": "a583f7cc348b95d3c41972c63eb46509dd2022a333dc035284edb8d593fb636a",
+      "md5": "477a09520a1794bde3469001bc4b9e3d",
+      "bytes": 1122861,
+      "mtimeMs": 1798575620512,
+      "uploadedAt": "2026-12-29T21:24:44.180Z"
+    },
+    "audio/rapid_recap/aqa_conflict_ww1/rapid_map_lesson_3.mp3": {
+      "sha256": "ffab3750e57fb68d30d459e3912e41658993d2f2d591cf3a10fbdfe93c7a925a",
+      "md5": "c5c90d6fde6dd1e93e0a625b2659d7e2",
+      "bytes": 1226541,
+      "mtimeMs": 1798575237796,
+      "uploadedAt": "2026-12-29T21:24:44.211Z"
+    },
+    "audio/rapid_recap/aqa_conflict_ww1/rapid_map_lesson_4.mp3": {
+      "sha256": "d19766a0700fbfdd0016cdbc79fcc27b38443542d68124c539c8d676194ce937",
+      "md5": "2d64c7a216e0f8b900266fdd63d3bdd1",
+      "bytes": 1122861,
+      "mtimeMs": 1798575360026,
+      "uploadedAt": "2026-12-29T21:24:44.234Z"
+    },
+    "audio/rapid_recap/aqa_conflict_ww1/rapid_map_lesson_7.mp3": {
+      "sha256": "83861efef34979df7f1996b53a6b966e82870a0e758e4e64ca8795e31c74b2d6",
+      "md5": "2112135b513e7ee8233cd7774a003840",
+      "bytes": 1202349,
+      "mtimeMs": 1798575745377,
+      "uploadedAt": "2026-12-29T21:24:44.251Z"
+    },
+    "audio/rapid_recap/aqa_conflict_ww1/rapid_map_lesson_8.mp3": {
+      "sha256": "ed93173bcbab00f5d7651ec2de5277b966fb7a4fc689e56c7819579ba4f0ccfb",
+      "md5": "d0bcf8490a07993fb298c90db057cd96",
+      "bytes": 1149357,
+      "mtimeMs": 1798575855376,
+      "uploadedAt": "2026-12-29T21:24:44.270Z"
+    },
+    "audio/rapid_recap/aqa_conflict_ww1/rapid_map_lesson_9.mp3": {
+      "sha256": "dba73c516fad16ff532daeeefa6a888dc9e33a816707238b61e2be25600327fb",
+      "md5": "29e539e801213cdfe8b96b6f2434270b",
+      "bytes": 1183149,
+      "mtimeMs": 1798575938390,
+      "uploadedAt": "2026-12-29T21:24:44.291Z"
+    },
+    "audio/rapid_recap/aqa_elizabethan_england/rapid_map_lesson_1.mp3": {
+      "sha256": "815db83ba7bdfe771be73ffe67fd3c32e16f0c04347484c9affef380d67eecb9",
+      "md5": "7bb46c4b89f1014c088702cda007c953",
+      "bytes": 1077933,
+      "mtimeMs": 1798573558049,
+      "uploadedAt": "2026-12-29T21:24:44.327Z"
+    },
+    "audio/rapid_recap/aqa_elizabethan_england/rapid_map_lesson_11.mp3": {
+      "sha256": "1b17b95806946099f85218014378c8377886f76547f777f6c2854787f7e465bd",
+      "md5": "318e2651d9a89d2b65e2ea448647746d",
+      "bytes": 1091373,
+      "mtimeMs": 1798574512108,
+      "uploadedAt": "2026-12-29T21:24:44.350Z"
+    },
+    "audio/rapid_recap/aqa_elizabethan_england/rapid_map_lesson_12.mp3": {
+      "sha256": "ee5f83a0b3923b53496c6a66e32bfccde21056825421b7e1171f4343d35318db",
+      "md5": "c31d9b9876554674ddec37f47b32865d",
+      "bytes": 1098285,
+      "mtimeMs": 1798574685192,
+      "uploadedAt": "2026-12-29T21:24:44.376Z"
+    },
+    "audio/rapid_recap/aqa_elizabethan_england/rapid_map_lesson_2.mp3": {
+      "sha256": "5f8da1c3ecb491ab57b38366e390f7ace2726e2ce722c1dcf95d97f695a69c65",
+      "md5": "b410332d4a57c2fd85946e1c70d075cb",
+      "bytes": 1055661,
+      "mtimeMs": 1798573641120,
+      "uploadedAt": "2026-12-29T21:24:44.401Z"
+    },
+    "audio/rapid_recap/aqa_elizabethan_england/rapid_map_lesson_10.mp3": {
+      "sha256": "b5d4f95da3ac27b08a313695bbe872c69d583629acf5ae81b685d179b1041d6b",
+      "md5": "46445d571afcca3d52c19f1e98d40f70",
+      "bytes": 1144365,
+      "mtimeMs": 1798574386096,
+      "uploadedAt": "2026-12-29T21:24:44.418Z"
+    },
+    "audio/rapid_recap/aqa_elizabethan_england/rapid_map_lesson_13.mp3": {
+      "sha256": "4727e500791d11bc48737f171953fe9cbbbe48fdaf3f56b5c118560d54c64a2a",
+      "md5": "9214380273cd302eea4dae7e04a70c1c",
+      "bytes": 1158957,
+      "mtimeMs": 1798574795323,
+      "uploadedAt": "2026-12-29T21:24:44.444Z"
+    },
+    "audio/rapid_recap/aqa_elizabethan_england/rapid_map_lesson_3.mp3": {
+      "sha256": "e2abe7365543c6c40ea1991caedcbfac5c5da74ffaf2d882f578bf9308a54636",
+      "md5": "f89e907d7cf663f4df0be55b34939873",
+      "bytes": 1122093,
+      "mtimeMs": 1798573707379,
+      "uploadedAt": "2026-12-29T21:24:44.465Z"
+    },
+    "audio/rapid_recap/aqa_elizabethan_england/rapid_map_lesson_5.mp3": {
+      "sha256": "a41a062a714413c7e7877942277a39db6aee45283a1cc27881604e7dc9e7aefb",
+      "md5": "c6422b5e11b3f4e582705f760923df9e",
+      "bytes": 1065261,
+      "mtimeMs": 1798573882359,
+      "uploadedAt": "2026-12-29T21:24:44.479Z"
+    },
+    "audio/rapid_recap/aqa_elizabethan_england/rapid_map_lesson_7.mp3": {
+      "sha256": "c6627cb890f6d651b1baa0882f4f2e9d1cba6225b9f97af5568f4fd24ddb850a",
+      "md5": "605c96c5f8e21d5e346ae3d48dfc4a5f",
+      "bytes": 1157421,
+      "mtimeMs": 1798574059145,
+      "uploadedAt": "2026-12-29T21:24:44.492Z"
+    },
+    "audio/rapid_recap/aqa_elizabethan_england/rapid_map_lesson_4.mp3": {
+      "sha256": "3e906e3797b7a8f22fec98db1db0fcab86cae2748139f03e4c90f0f96d551483",
+      "md5": "08d09dae97b5626426f9ea48230890ad",
+      "bytes": 1168941,
+      "mtimeMs": 1798573781132,
+      "uploadedAt": "2026-12-29T21:24:44.505Z"
+    },
+    "audio/rapid_recap/aqa_elizabethan_england/rapid_map_lesson_6.mp3": {
+      "sha256": "8fa167666bdf2f59435da8ed8016f0cabb1f186fda0826a21bb7cc873024b417",
+      "md5": "3bb15dd3a9bb2d59572c8d77386315ed",
+      "bytes": 1096749,
+      "mtimeMs": 1798573966695,
+      "uploadedAt": "2026-12-29T21:24:44.521Z"
+    },
+    "audio/rapid_recap/aqa_germany/rapid_map_lesson_11.mp3": {
+      "sha256": "c517c5c23fb3fa4f1237537f247687fd487d152c99448ac5a4f8070ea90962a9",
+      "md5": "d0525138b11b232bef1a18fe287a63a4",
+      "bytes": 1106349,
+      "mtimeMs": 1798573354139,
+      "uploadedAt": "2026-12-29T21:24:44.549Z"
+    },
+    "audio/rapid_recap/aqa_germany/rapid_map_lesson_1.mp3": {
+      "sha256": "e5fe445a72e6760f9b4df98cea815544b9181cb00f036c11d59d6c109c9a1791",
+      "md5": "cbf8833bf6f2c285245de314c36464a0",
+      "bytes": 1138221,
+      "mtimeMs": 1798571859762,
+      "uploadedAt": "2026-12-29T21:24:44.576Z"
+    },
+    "audio/rapid_recap/aqa_germany/rapid_map_lesson_10.mp3": {
+      "sha256": "051620647568e5ebb34968b8dae1074b1b1d1beb538b752a453b6f43be8a0ca2",
+      "md5": "1a6786f347069b1478e40fa20315ff57",
+      "bytes": 1074861,
+      "mtimeMs": 1798573222353,
+      "uploadedAt": "2026-12-29T21:24:44.586Z"
+    },
+    "audio/rapid_recap/aqa_germany/rapid_map_lesson_2.mp3": {
+      "sha256": "07741b8bdf58777854a2692944ccd89d144f78b6470cb0171ced64bdcb9818f6",
+      "md5": "4cff285256bab09dd0fb064f7b15e43a",
+      "bytes": 1009197,
+      "mtimeMs": 1798571989781,
+      "uploadedAt": "2026-12-29T21:24:44.637Z"
+    },
+    "audio/rapid_recap/aqa_germany/rapid_map_lesson_3.mp3": {
+      "sha256": "4821933cf44e36c4ca3393b20d93dbb2ce74bb4793c294880f5e8868fda51b0c",
+      "md5": "a59c2ea118615c7750f1ea6943118cf4",
+      "bytes": 1176237,
+      "mtimeMs": 1798572160194,
+      "uploadedAt": "2026-12-29T21:24:44.649Z"
+    },
+    "audio/rapid_recap/aqa_elizabethan_england/rapid_map_lesson_8.mp3": {
+      "sha256": "36662fc5f843facd6450a4e10cd879a7353c54f6b26fec43e3c0e3adfe3a210a",
+      "md5": "d89200724d701dce5ac7f498bb14ca17",
+      "bytes": 1095981,
+      "mtimeMs": 1798574149629,
+      "uploadedAt": "2026-12-29T21:24:44.661Z"
+    },
+    "audio/rapid_recap/aqa_germany/rapid_map_lesson_6.mp3": {
+      "sha256": "6fa8cc02671c134010f2bbc6caaa418094a1652b64a0d26dd2197e72dfd3a5e0",
+      "md5": "9a0bcd3d11713c5c7708b56d864a62e4",
+      "bytes": 1066413,
+      "mtimeMs": 1798572497763,
+      "uploadedAt": "2026-12-29T21:24:44.680Z"
+    },
+    "audio/rapid_recap/aqa_germany/rapid_map_lesson_5.mp3": {
+      "sha256": "a97e5ba8ef0ebeaac26ce55568191ee95895445eec03f5db8c5a7680b832f51e",
+      "md5": "9488867677125bb6a50ca368194e8ed9",
+      "bytes": 1046829,
+      "mtimeMs": 1798572368590,
+      "uploadedAt": "2026-12-29T21:24:44.693Z"
+    },
+    "audio/rapid_recap/aqa_elizabethan_england/rapid_map_lesson_9.mp3": {
+      "sha256": "ce41d402515413e9f1e9c9ae730bd092406f3fe372f57417041f7007eece678d",
+      "md5": "da58fd09ccfa2b511b575dec01dcda19",
+      "bytes": 1168557,
+      "mtimeMs": 1798574271653,
+      "uploadedAt": "2026-12-29T21:24:44.704Z"
+    },
+    "audio/rapid_recap/aqa_germany/rapid_map_lesson_7.mp3": {
+      "sha256": "8e2e37aa543f9919381fe8d1c731bdb6420dc935bc2fdc9069a42f661b3fedf1",
+      "md5": "273d2279d5174ea488a21367823e5e7d",
+      "bytes": 1115565,
+      "mtimeMs": 1798572629003,
+      "uploadedAt": "2026-12-29T21:24:44.716Z"
+    },
+    "audio/rapid_recap/aqa_germany/rapid_map_lesson_4.mp3": {
+      "sha256": "e2dd851c256132b51cc5ed445117d48234e5d974ff75dbdbac7507ef2d610074",
+      "md5": "46e9520c4925fe9e6190ba535e32c456",
+      "bytes": 1197357,
+      "mtimeMs": 1798572268968,
+      "uploadedAt": "2026-12-29T21:24:44.734Z"
+    },
+    "audio/rapid_recap/aqa_germany/rapid_map_lesson_9.mp3": {
+      "sha256": "2e89f8d1946715415e6df35aa847c344b97514534ec798277a93493c2dd51ea5",
+      "md5": "2ee21cd0c8d24754e959d8af9cb98473",
+      "bytes": 1069101,
+      "mtimeMs": 1798573087816,
+      "uploadedAt": "2026-12-29T21:24:44.745Z"
+    },
+    "audio/rapid_recap/aqa_germany/rapid_map_lesson_8.mp3": {
+      "sha256": "f3f26161f916ac6bb161d25d126503a12e34390590e91e322d6591a0632c405f",
+      "md5": "7f42cdae0e095eb37b41579d9db0ab7e",
+      "bytes": 1101741,
+      "mtimeMs": 1798572861548,
+      "uploadedAt": "2026-12-29T21:24:44.757Z"
+    },
+    "audio/rapid_recap/aqa_he_elizabeth_2027_spanish_armada/rapid_map_criterion_1.mp3": {
+      "sha256": "91616daee71d2e5e43c8c5641d197bb03be42373ad20d73153e9fc173c47db76",
+      "md5": "9ede2d1344d5629f51de367145108b3f",
+      "bytes": 1168941,
+      "mtimeMs": 1798578999587,
+      "uploadedAt": "2026-12-29T21:24:44.772Z"
+    },
+    "audio/rapid_recap/aqa_he_elizabeth_2027_spanish_armada/rapid_map_criterion_3.mp3": {
+      "sha256": "486c0497cbd07368e8b15d053db51f777aa3550e0583e83c398873a1127c9cf5",
+      "md5": "69b1b8bf2c16f3c68a26ff3d96cda297",
+      "bytes": 1171245,
+      "mtimeMs": 1798579260128,
+      "uploadedAt": "2026-12-29T21:24:44.785Z"
+    },
+    "audio/rapid_recap/aqa_he_elizabeth_2027_spanish_armada/rapid_map_criterion_2.mp3": {
+      "sha256": "77d6998e3be2cd045ba6f9a925344353de414a50bb5bef89143f491f0f7b0f3a",
+      "md5": "d632856d41eeba03929fe029b6bdbcd4",
+      "bytes": 1172781,
+      "mtimeMs": 1798579121921,
+      "uploadedAt": "2026-12-29T21:24:44.796Z"
+    },
+    "audio/rapid_recap/aqa_he_elizabeth_2027_spanish_armada/rapid_map_criterion_4.mp3": {
+      "sha256": "85b41587da047377542b998542e143e61adb7a5cacea3644fb6c7a92eb6ffdec",
+      "md5": "d638d37ac53a50ed62be78e1c5e8b59b",
+      "bytes": 1190829,
+      "mtimeMs": 1798579366111,
+      "uploadedAt": "2026-12-29T21:24:44.814Z"
+    },
+    "audio/rapid_recap/aqa_health_people/rapid_map_lesson_1.mp3": {
+      "sha256": "603eaac34a8745437de35ae9cca51ba4a9606b27d89765497689284419817434",
+      "md5": "19465c091cd56fb1ee0e9597f7d44f65",
+      "bytes": 1120173,
+      "mtimeMs": 1798576419222,
+      "uploadedAt": "2026-12-29T21:24:44.888Z"
+    },
+    "audio/rapid_recap/aqa_he_elizabeth_2027_spanish_armada/rapid_map_criterion_5.mp3": {
+      "sha256": "904ed4a27a246f0bab53c5e8dfecfb2efe64f3bf8981925620cab503860bcb52",
+      "md5": "ff87e2c42d8a16253a6c3b64feae2d47",
+      "bytes": 1128237,
+      "mtimeMs": 1798579450649,
+      "uploadedAt": "2026-12-29T21:24:44.909Z"
+    },
+    "audio/rapid_recap/aqa_he_norman_2027_battle_of_hastings/rapid_map_criterion_1.mp3": {
+      "sha256": "ab148d6cdde06c5ceb0cc6bcf7ef6a0788b9d8ccd44760b8bc886277b8ca5b4d",
+      "md5": "1db7accc71132f667f6773f0b8422241",
+      "bytes": 1173549,
+      "mtimeMs": 1798578937030,
+      "uploadedAt": "2026-12-29T21:24:44.918Z"
+    },
+    "audio/rapid_recap/aqa_health_people/rapid_map_lesson_11.mp3": {
+      "sha256": "e1102de124b6c4ff35abda9f5e4338f421abca62ba56bcb4609cca288c94bdbc",
+      "md5": "cca568f63409ea6341be8ce9c46eaaac",
+      "bytes": 1180077,
+      "mtimeMs": 1798577230352,
+      "uploadedAt": "2026-12-29T21:24:44.935Z"
+    },
+    "audio/rapid_recap/aqa_health_people/rapid_map_lesson_12.mp3": {
+      "sha256": "2fbbee9aeddc73a343dd5d29211345b64f6ed24a5be4876aa25c7c562d42d8de",
+      "md5": "b2410645afa680c47b97025094f55336",
+      "bytes": 1237293,
+      "mtimeMs": 1798577322082,
+      "uploadedAt": "2026-12-29T21:24:44.965Z"
+    },
+    "audio/rapid_recap/aqa_health_people/rapid_map_lesson_10.mp3": {
+      "sha256": "1982425dccbea8b6ca2e746e62bef18f578a123ee4b16053053290836c579ce8",
+      "md5": "ae5f54fe579b0e4bb885c0e0c9b46be3",
+      "bytes": 1196589,
+      "mtimeMs": 1798577139151,
+      "uploadedAt": "2026-12-29T21:24:44.981Z"
+    },
+    "audio/rapid_recap/aqa_health_people/rapid_map_lesson_14.mp3": {
+      "sha256": "3af60a8af861d47d7ca4790a7d8bbc355e63baf4403fb74790c6950a351476ab",
+      "md5": "c9e27bf5bad727bbd93d5fcfe0922e5e",
+      "bytes": 1228077,
+      "mtimeMs": 1798577616977,
+      "uploadedAt": "2026-12-29T21:24:44.994Z"
+    },
+    "audio/rapid_recap/aqa_health_people/rapid_map_lesson_15.mp3": {
+      "sha256": "6de6e08df109e21caa91f6cd9827223e02b6a417f6e34a0dcadf2c3a231f8732",
+      "md5": "ff7908c76fad188596cc81db44674a4e",
+      "bytes": 1230381,
+      "mtimeMs": 1798577732404,
+      "uploadedAt": "2026-12-29T21:24:45.021Z"
+    },
+    "audio/rapid_recap/aqa_health_people/rapid_map_lesson_13.mp3": {
+      "sha256": "d9430e6077091f0437382e1cdae671f6089ab10d0ffc37353a878bea1de1123e",
+      "md5": "2344cba83a767e62c6e8926690520f67",
+      "bytes": 1208877,
+      "mtimeMs": 1798577484587,
+      "uploadedAt": "2026-12-29T21:24:45.033Z"
+    },
+    "audio/rapid_recap/aqa_health_people/rapid_map_lesson_4.mp3": {
+      "sha256": "a58757c65ad82f7f13fd985f7ee651f1b4e53f288105dcfd2b7d79dbc1a53803",
+      "md5": "a43c12527c551d03637dd292f774d7cb",
+      "bytes": 1134765,
+      "mtimeMs": 1798576646005,
+      "uploadedAt": "2026-12-29T21:24:45.048Z"
+    },
+    "audio/rapid_recap/aqa_health_people/rapid_map_lesson_5.mp3": {
+      "sha256": "0245dcfd5b5b39b4a1de8dd1190698a0c521be43bd1bf2be9296fc7564c3501e",
+      "md5": "c49524b12dae503d05f2851305a4e442",
+      "bytes": 1152813,
+      "mtimeMs": 1798576717533,
+      "uploadedAt": "2026-12-29T21:24:45.061Z"
+    },
+    "audio/rapid_recap/aqa_health_people/rapid_map_lesson_3.mp3": {
+      "sha256": "42e6fd6e6e37d9b06bb20bf8f77e4cc100dfc2bc4b9596f52dd9517db4347f2e",
+      "md5": "a99e6ccf4611b7e19c09dfe94f4faac2",
+      "bytes": 1183149,
+      "mtimeMs": 1798576577456,
+      "uploadedAt": "2026-12-29T21:24:45.088Z"
+    },
+    "audio/rapid_recap/aqa_health_people/rapid_map_lesson_16.mp3": {
+      "sha256": "03a3ad903331e5f8be9957c0bd2ff5dc4869545bfe9fab8dbfd32f8f07f5f785",
+      "md5": "fb50cd1dc9f614773c4c2e04e78e0da9",
+      "bytes": 1262637,
+      "mtimeMs": 1798577857435,
+      "uploadedAt": "2026-12-29T21:24:45.103Z"
+    },
+    "audio/rapid_recap/aqa_germany/rapid_map_lesson_12.mp3": {
+      "sha256": "78aeb3ad490ac2fe651aebb4a26933732cf4f9fc2e5177c11caba1394ea08d9a",
+      "md5": "f1273bca0f936ac0b20805da3134633e",
+      "bytes": 1104045,
+      "mtimeMs": 1798573479638,
+      "uploadedAt": "2026-12-29T21:24:45.118Z"
+    },
+    "audio/rapid_recap/aqa_health_people/rapid_map_lesson_6.mp3": {
+      "sha256": "2257301dbc5e0edd19af3c96777d4d94e903c7fc0cfd9392a71b9a8a8373a015",
+      "md5": "660530f8ef3665b2bf3d31aebf94397e",
+      "bytes": 1199277,
+      "mtimeMs": 1798576797213,
+      "uploadedAt": "2026-12-29T21:24:45.133Z"
+    },
+    "audio/rapid_recap/aqa_health_people/rapid_map_lesson_7.mp3": {
+      "sha256": "dda55c384cd52fb50a5e37a109e9020c1f8f49605a7aaf56b3437178e7c95ab6",
+      "md5": "9f4c44e283ec9e7cfa446952872928f9",
+      "bytes": 1211949,
+      "mtimeMs": 1798576866724,
+      "uploadedAt": "2026-12-29T21:24:45.149Z"
+    },
+    "audio/rapid_recap/aqa_health_people/rapid_map_lesson_8.mp3": {
+      "sha256": "77a1be3f78c7d04a0040b787ce1c7a613a62ed6960ca8805d2419179d7e48f02",
+      "md5": "067d8e063ca4ac50ebb358c9fc1e4c96",
+      "bytes": 1218861,
+      "mtimeMs": 1798576959600,
+      "uploadedAt": "2026-12-29T21:24:45.166Z"
+    },
+    "audio/rapid_recap/aqa_migration_empires/rapid_map_lesson_1.mp3": {
+      "sha256": "869c6181ecdd01d4820acbd0c29c98bc211a89ce0ca3f4e263913985d1d8809d",
+      "md5": "0c6162471645d6147ad37223b457a2eb",
+      "bytes": 1224621,
+      "mtimeMs": 1798573498718,
+      "uploadedAt": "2026-12-29T21:24:45.181Z"
+    },
+    "audio/rapid_recap/aqa_health_people/rapid_map_lesson_9.mp3": {
+      "sha256": "d6692bd27db04d397ff9480b592ec4368db7fdd053e5dbfabfa648f5ec29a66e",
+      "md5": "3971b72310d4e2cb86f0e1e256e30b94",
+      "bytes": 1221165,
+      "mtimeMs": 1798577056873,
+      "uploadedAt": "2026-12-29T21:24:45.211Z"
+    },
+    "audio/rapid_recap/aqa_migration_empires/rapid_map_lesson_10.mp3": {
+      "sha256": "2daf201e808b1c8d157b166b1e3a907fb61159489596773b345141044a673f36",
+      "md5": "2454b56d0d25c437a78ebcbeca8e09f3",
+      "bytes": 1284141,
+      "mtimeMs": 1798574518942,
+      "uploadedAt": "2026-12-29T21:24:45.224Z"
+    },
+    "audio/rapid_recap/aqa_health_people/rapid_map_lesson_2.mp3": {
+      "sha256": "b698969e164e3438bab91c9d3881f2bcc28d3c99afcba59bab6585d066a724f1",
+      "md5": "2f8310d755fdd0b4ab9dce00c646e055",
+      "bytes": 1209261,
+      "mtimeMs": 1798576505692,
+      "uploadedAt": "2026-12-29T21:24:45.242Z"
+    },
+    "audio/rapid_recap/aqa_migration_empires/rapid_map_lesson_11.mp3": {
+      "sha256": "95c7981be92670e3cb807b79cc73630a4ca756174e698508bd86fa7363a0dafc",
+      "md5": "1e8fab1dacf5c2468308618603583450",
+      "bytes": 1266477,
+      "mtimeMs": 1798574705070,
+      "uploadedAt": "2026-12-29T21:24:45.254Z"
+    },
+    "audio/rapid_recap/aqa_migration_empires/rapid_map_lesson_12.mp3": {
+      "sha256": "7b5090321b3a9796501e0b300614c4d42c94659b00d8918e6f5095a686c4f7df",
+      "md5": "ab6cf0414cb5459766af05a979c0ccaa",
+      "bytes": 1317933,
+      "mtimeMs": 1798574873133,
+      "uploadedAt": "2026-12-29T21:24:45.290Z"
+    },
+    "audio/rapid_recap/aqa_migration_empires/rapid_map_lesson_2.mp3": {
+      "sha256": "4f0c07958720f8ee178102be22629a111c3286ead4532b5611e43aedece8a548",
+      "md5": "940d8032c05474b57546d0ffa1b04eca",
+      "bytes": 1247277,
+      "mtimeMs": 1798573583059,
+      "uploadedAt": "2026-12-29T21:24:45.379Z"
+    },
+    "audio/rapid_recap/aqa_migration_empires/rapid_map_lesson_14.mp3": {
+      "sha256": "79302952772b3307e6b2d18a3ce85d0679cab62beed6bd446ad1168e33b084a0",
+      "md5": "34899b996ebd7a302ffec2d67afeab93",
+      "bytes": 1383981,
+      "mtimeMs": 1798575099340,
+      "uploadedAt": "2026-12-29T21:24:45.392Z"
+    },
+    "audio/rapid_recap/aqa_migration_empires/rapid_map_lesson_13.mp3": {
+      "sha256": "45118e7668259989301450443f8b52d56c1b0fa789491bdfb9eb838a29c558b8",
+      "md5": "9f580f96e788b64f9b065dd63c619649",
+      "bytes": 1261101,
+      "mtimeMs": 1798574977481,
+      "uploadedAt": "2026-12-29T21:24:45.404Z"
+    },
+    "audio/rapid_recap/aqa_migration_empires/rapid_map_lesson_3.mp3": {
+      "sha256": "4dfb2a4f00cefd7054b1c0c851ccd52336d072f6ef963c894b3df34418f80fc5",
+      "md5": "3160e29ce6634cb5921180fd1cbbd80c",
+      "bytes": 1211181,
+      "mtimeMs": 1798573689796,
+      "uploadedAt": "2026-12-29T21:24:45.414Z"
+    },
+    "audio/rapid_recap/aqa_migration_empires/rapid_map_lesson_15.mp3": {
+      "sha256": "00f19ad1707b969581f1c6fcc43fb12f55d92017b570184ced3e8b445a73eb89",
+      "md5": "f36cfcf98515de3a2dad62d988f8a002",
+      "bytes": 1339437,
+      "mtimeMs": 1798575229269,
+      "uploadedAt": "2026-12-29T21:24:45.432Z"
+    },
+    "audio/rapid_recap/aqa_migration_empires/rapid_map_lesson_5.mp3": {
+      "sha256": "fc6ec5d2860a0bbf62ae40075c7f0cfcfadf7d765cc7356eb7f1ebb964bf9ff6",
+      "md5": "6f6e03d1a88afbb19149d4810f3a2882",
+      "bytes": 1284909,
+      "mtimeMs": 1798573900712,
+      "uploadedAt": "2026-12-29T21:24:45.443Z"
+    },
+    "audio/rapid_recap/aqa_migration_empires/rapid_map_lesson_6.mp3": {
+      "sha256": "5cf6f27f140c868ca2ed8ad5d3ea170e1e7d0bc825818bf81bf371988413e990",
+      "md5": "ad05355e5f7623941f017dfe8774f65a",
+      "bytes": 1355949,
+      "mtimeMs": 1798574008687,
+      "uploadedAt": "2026-12-29T21:24:45.457Z"
+    },
+    "audio/rapid_recap/aqa_migration_empires/rapid_map_lesson_8.mp3": {
+      "sha256": "d21425b57eef9a6b8a5059ab82e324e8102ca3f45ccccbb527fcac3f15f814d3",
+      "md5": "d2381f72f483118321793a06cf6476b4",
+      "bytes": 1258029,
+      "mtimeMs": 1798574272908,
+      "uploadedAt": "2026-12-29T21:24:45.472Z"
+    },
+    "audio/rapid_recap/aqa_migration_empires/rapid_map_lesson_16.mp3": {
+      "sha256": "15b0dca62d32f226d833e1b91308b9711d01914041c005167145ca324786d9b8",
+      "md5": "edf6cbfe5d903a46d94872a94f3263d6",
+      "bytes": 1338669,
+      "mtimeMs": 1798575361542,
+      "uploadedAt": "2026-12-29T21:24:45.486Z"
+    },
+    "audio/rapid_recap/aqa_migration_empires/rapid_map_lesson_4.mp3": {
+      "sha256": "6c4c06603c7fdc61aec22c42e660a0c3f23ceb6ba89c0e96cdf34717f2de6287",
+      "md5": "8b36679e74d84ccea32a9243138209e2",
+      "bytes": 1270317,
+      "mtimeMs": 1798573786734,
+      "uploadedAt": "2026-12-29T21:24:45.498Z"
+    },
+    "audio/rapid_recap/aqa_norman_england/rapid_map_lesson_11.mp3": {
+      "sha256": "9640b7d48e6492d19a7aa039e6209afe48bf5dea831b9023c4010c3e09f9a913",
+      "md5": "beb85a008c666ddf63a0d5f8220b843e",
+      "bytes": 1201581,
+      "mtimeMs": 1798576138000,
+      "uploadedAt": "2026-12-29T21:24:45.512Z"
+    },
+    "audio/rapid_recap/aqa_migration_empires/rapid_map_lesson_7.mp3": {
+      "sha256": "cbcc5aa12b69988faed55e0276ee997b525b6d9d9ba9fd50632d99fd748f8b84",
+      "md5": "9afaebc3c435adc3d3a0554a562f009c",
+      "bytes": 1317933,
+      "mtimeMs": 1798574120102,
+      "uploadedAt": "2026-12-29T21:24:45.524Z"
+    },
+    "audio/rapid_recap/aqa_migration_empires/rapid_map_lesson_9.mp3": {
+      "sha256": "44c4b4eefc316241d0b09edf1db0b0034e56e59db57cd619f0be7293aca09993",
+      "md5": "a465e03e743502d2437f04ef5fb93811",
+      "bytes": 1238445,
+      "mtimeMs": 1798574393328,
+      "uploadedAt": "2026-12-29T21:24:45.541Z"
+    },
+    "audio/rapid_recap/aqa_norman_england/rapid_map_lesson_1.mp3": {
+      "sha256": "fb8c32943051ebc2b171c1f37dda28fa4e0e624bba5f44c3d43f94add5c717bd",
+      "md5": "9e418a1430b84dad62be7c068682bf60",
+      "bytes": 1153581,
+      "mtimeMs": 1798574945292,
+      "uploadedAt": "2026-12-29T21:24:45.553Z"
+    },
+    "audio/rapid_recap/aqa_norman_england/rapid_map_lesson_12.mp3": {
+      "sha256": "c622a6797c786223808f1a5560fd8278992b3f4a91b9a4ca7619dcae9844231a",
+      "md5": "acaef9c992e6452a1176fdb7e51b00cd",
+      "bytes": 1179693,
+      "mtimeMs": 1798576241814,
+      "uploadedAt": "2026-12-29T21:24:45.563Z"
+    },
+    "audio/rapid_recap/aqa_norman_england/rapid_map_lesson_10.mp3": {
+      "sha256": "706a7b85732ee238a523a9988cc1016d94c07de19199b1aaa1dae482c05e4e26",
+      "md5": "5d08ec1d03fc9729c44ec0f8ffd94d94",
+      "bytes": 1196205,
+      "mtimeMs": 1798576043851,
+      "uploadedAt": "2026-12-29T21:24:45.576Z"
+    },
+    "audio/rapid_recap/aqa_norman_england/rapid_map_lesson_13.mp3": {
+      "sha256": "9d6f29d4e7f4717c23a0e7acb1d50dd1062a476074b19c67973031f23b26a950",
+      "md5": "fcd98d562d61b2165f7290938eb657e7",
+      "bytes": 1132461,
+      "mtimeMs": 1798576336146,
+      "uploadedAt": "2026-12-29T21:24:45.617Z"
+    },
+    "audio/rapid_recap/aqa_norman_england/rapid_map_lesson_2.mp3": {
+      "sha256": "637144f24bebdfdee88fceee8adc75d5052b3ca5d289f18a86aed37107845640",
+      "md5": "3446a1897c315f8d2acc07554b24f5ae",
+      "bytes": 1153197,
+      "mtimeMs": 1798575049404,
+      "uploadedAt": "2026-12-29T21:24:45.629Z"
+    },
+    "audio/rapid_recap/aqa_norman_england/rapid_map_lesson_3.mp3": {
+      "sha256": "2c4afc7ee4d3b2296b6eaad31b28cddfee29531193462b415ebb1f2da40190df",
+      "md5": "0a7b76340d334da7856f5ed118a6b9ab",
+      "bytes": 1133997,
+      "mtimeMs": 1798575179627,
+      "uploadedAt": "2026-12-29T21:24:45.680Z"
+    },
+    "audio/rapid_recap/aqa_norman_england/rapid_map_lesson_4.mp3": {
+      "sha256": "5ecf68fb3031437b5abe022bbd90c8570e97b03fbc9a385c9348b840b2568054",
+      "md5": "41c5d723535a81b1b01e17298f0b051b",
+      "bytes": 1181997,
+      "mtimeMs": 1798575325495,
+      "uploadedAt": "2026-12-29T21:24:45.708Z"
+    },
+    "audio/rapid_recap/aqa_norman_england/rapid_map_lesson_6.mp3": {
+      "sha256": "f189064081634545b0681e23b12786ae20bcad2f45cb34117177f609d0bff1a7",
+      "md5": "b8f747bd99f2c255bb700a2b324093b8",
+      "bytes": 1140141,
+      "mtimeMs": 1798575659510,
+      "uploadedAt": "2026-12-29T21:24:45.724Z"
+    },
+    "audio/rapid_recap/aqa_norman_england/rapid_map_lesson_7.mp3": {
+      "sha256": "52d9a1cab19e515c5d33a464cbb6b428baff36cfb98de1c88ad25d67ed7579b8",
+      "md5": "1884356f8834d06915df7b2184e05a1d",
+      "bytes": 1197357,
+      "mtimeMs": 1798575762309,
+      "uploadedAt": "2026-12-29T21:24:45.740Z"
+    },
+    "audio/rapid_recap/aqa_norman_england/rapid_map_lesson_8.mp3": {
+      "sha256": "95c1ddcca542567b50520cbf05aac8844a67347073cfa5e6a477bfb0304a929e",
+      "md5": "d4375cec2bd6a90fb6160749e871887b",
+      "bytes": 1171245,
+      "mtimeMs": 1798575867568,
+      "uploadedAt": "2026-12-29T21:24:45.750Z"
+    },
+    "audio/rapid_recap/aqa_norman_england/rapid_map_lesson_5.mp3": {
+      "sha256": "8a55ff0b4db41edca13de22c0602084d29f9223138f0d9f89447d3742cf3dee7",
+      "md5": "65cfa5a06ab07eb727d90ff7c2f648e6",
+      "bytes": 1107501,
+      "mtimeMs": 1798575514166,
+      "uploadedAt": "2026-12-29T21:24:45.760Z"
+    },
+    "audio/rapid_recap/aqa_norman_england/rapid_map_lesson_9.mp3": {
+      "sha256": "b69c7f9c48541dca5f7008c715dce157dd00b70c54a148729c484924b03a4e68",
+      "md5": "91c0db84c4a385d0bd1acb31cdd505d2",
+      "bytes": 1197357,
+      "mtimeMs": 1798575948044,
+      "uploadedAt": "2026-12-29T21:24:45.778Z"
+    },
+    "audio/rapid_recap/aqa_power_people/rapid_map_lesson_11.mp3": {
+      "sha256": "8234eb642af2a7756da95ef57290d36d39656795ea338f47f1cb12f6075cbd7e",
+      "md5": "3b8e70bda1fb52ee1be9b31a2d740aa1",
+      "bytes": 1169325,
+      "mtimeMs": 1798578784844,
+      "uploadedAt": "2026-12-29T21:24:45.804Z"
+    },
+    "audio/rapid_recap/aqa_power_people/rapid_map_lesson_10.mp3": {
+      "sha256": "c3e8957a5305d4ae2d8741118aeaf1d2f06fc4539038874af9421b565fc1abc9",
+      "md5": "da2e25b29314b2d8e8ad95db5c4dcd0d",
+      "bytes": 1204269,
+      "mtimeMs": 1798578648556,
+      "uploadedAt": "2026-12-29T21:24:45.820Z"
+    },
+    "audio/rapid_recap/aqa_power_people/rapid_map_lesson_1.mp3": {
+      "sha256": "c52a1f2b2a1dd09d56de44cf4fc186593c9369e58ade5c8445f0b214569f3a4c",
+      "md5": "3fde75be8bca08a79295f501a0186363",
+      "bytes": 1128621,
+      "mtimeMs": 1798577313070,
+      "uploadedAt": "2026-12-29T21:24:45.834Z"
+    },
+    "audio/rapid_recap/aqa_power_people/rapid_map_lesson_13.mp3": {
+      "sha256": "6c5084b61d496840e4c92305b47408ebc71451a29529ad6bf8301a55056c6d65",
+      "md5": "06b01dfe69aa2a1e6c59a9a9bf90f5d0",
+      "bytes": 1185453,
+      "mtimeMs": 1798579048532,
+      "uploadedAt": "2026-12-29T21:24:45.844Z"
+    },
+    "audio/rapid_recap/aqa_power_people/rapid_map_lesson_14.mp3": {
+      "sha256": "42f13b9c49bcd8e3ce0645ff0a2c7d8fc61d821eb16b252e0e0218d92414120d",
+      "md5": "5b526a23b4fdd0bf717ab7e852e4d2eb",
+      "bytes": 1198125,
+      "mtimeMs": 1798579157756,
+      "uploadedAt": "2026-12-29T21:24:45.858Z"
+    },
+    "audio/rapid_recap/aqa_power_people/rapid_map_lesson_12.mp3": {
+      "sha256": "e045119c61055d122fab52c71ae52ef2efc78909684363d26a784073e128addb",
+      "md5": "331f0b50ea458490769db90cd80f75f0",
+      "bytes": 1259949,
+      "mtimeMs": 1798578911742,
+      "uploadedAt": "2026-12-29T21:24:45.876Z"
+    },
+    "audio/rapid_recap/aqa_power_people/rapid_map_lesson_15.mp3": {
+      "sha256": "0282aa61062ad7c81d89ec1c3d754d0d93110650300343b977ebebae00a3c927",
+      "md5": "a86e84b05a35654eabc83b209fa49acc",
+      "bytes": 1236909,
+      "mtimeMs": 1798579261590,
+      "uploadedAt": "2026-12-29T21:24:45.889Z"
+    },
+    "audio/rapid_recap/aqa_power_people/rapid_map_lesson_2.mp3": {
+      "sha256": "a8f8430b838d68e3dece7affe2091cdaf9da92591abf890cc78888dd90e1dc98",
+      "md5": "823c48b63b4f3404bea49070c47f9282",
+      "bytes": 1084845,
+      "mtimeMs": 1798577481081,
+      "uploadedAt": "2026-12-29T21:24:45.900Z"
+    },
+    "audio/rapid_recap/aqa_power_people/rapid_map_lesson_3.mp3": {
+      "sha256": "ffbbff9ab2b0f810a81f3b904a5c6c6c01faf1354f33ad62cc46459f6c2c8f22",
+      "md5": "b57aec339254112f9d46e28fe7462661",
+      "bytes": 1159725,
+      "mtimeMs": 1798577622808,
+      "uploadedAt": "2026-12-29T21:24:45.933Z"
+    },
+    "audio/rapid_recap/aqa_power_people/rapid_map_lesson_5.mp3": {
+      "sha256": "459811bf10644c1d30cc2aad6c4ce4c8c7cbd97b428e7263635cf271a3bf111f",
+      "md5": "4bb985b89fe5d151cbba697ddf94e566",
+      "bytes": 1112877,
+      "mtimeMs": 1798577855205,
+      "uploadedAt": "2026-12-29T21:24:46.004Z"
+    },
+    "audio/rapid_recap/aqa_power_people/rapid_map_lesson_7.mp3": {
+      "sha256": "845229c510acdf45f66705d3850c4d88ea8ca72c4cd16a79749b1c8ca1e3bb01",
+      "md5": "f48b07b305d186d8769760dda3ac15c0",
+      "bytes": 1149357,
+      "mtimeMs": 1798578187438,
+      "uploadedAt": "2026-12-29T21:24:46.015Z"
+    },
+    "audio/rapid_recap/aqa_power_people/rapid_map_lesson_16.mp3": {
+      "sha256": "b1d9407f53d99d8d28fd8c42ede160f5f4b4091749d26cd0d8362b28b4a77927",
+      "md5": "d7eba077e7d1d9ba38f96bd1d2ac0ebc",
+      "bytes": 1168173,
+      "mtimeMs": 1798579384729,
+      "uploadedAt": "2026-12-29T21:24:46.041Z"
+    },
+    "audio/rapid_recap/aqa_power_people/rapid_map_lesson_4.mp3": {
+      "sha256": "882a3b4e7c49200d7ddf62dc6e5bc5c19be1d508a19ee7b4edc5eb2a6bc95aaf",
+      "md5": "9f4e25fd039fb039f07af8c5f5ec7742",
+      "bytes": 1161261,
+      "mtimeMs": 1798577733497,
+      "uploadedAt": "2026-12-29T21:24:46.054Z"
+    },
+    "audio/rapid_recap/aqa_power_people/rapid_map_lesson_9.mp3": {
+      "sha256": "89fe2ffdb4f7bad53ebbaa4a82baca0fd0d9c2bcb1ef01b74f774612193a392f",
+      "md5": "9b776e02cc9fb158ec52523c88f9597e",
+      "bytes": 1150125,
+      "mtimeMs": 1798578454212,
+      "uploadedAt": "2026-12-29T21:24:46.074Z"
+    },
+    "audio/rapid_recap/aqa_power_people/rapid_map_lesson_6.mp3": {
+      "sha256": "6dedea6400851da163d07fe1d395da80fd081261c756fed8adc305651a9bf005",
+      "md5": "e4ab3067abd028fb0f0d3184ca7ea067",
+      "bytes": 1173165,
+      "mtimeMs": 1798578034335,
+      "uploadedAt": "2026-12-29T21:24:46.091Z"
+    },
+    "audio/rapid_recap/aqa_power_people/rapid_map_lesson_8.mp3": {
+      "sha256": "b1278ff4cd651c481fc6b7404076e88638fcba7e48a20fd9e8e59a133d3cffb6",
+      "md5": "9cfff7b279cf284e8d66b0e484d2ee66",
+      "bytes": 1197357,
+      "mtimeMs": 1798578320207,
+      "uploadedAt": "2026-12-29T21:24:46.144Z"
+    },
+    "audio/rapid_recap/ocr_alexander/rapid_map_lesson_1_1.mp3": {
+      "sha256": "bc89404597c4585fd0e4bbe048e33c6ec865f17c970c5e6c361788731a666d10",
+      "md5": "cba8b22bd066a547ec8fd6f08c1f75fc",
+      "bytes": 1078701,
+      "mtimeMs": 1798575505546,
+      "uploadedAt": "2026-12-29T21:24:46.308Z"
+    },
+    "audio/rapid_recap/ocr_alexander/rapid_map_lesson_1_2.mp3": {
+      "sha256": "217afc2f9b81f61abd09c9eb9615377ffcfdf6dfbd2c1319b3b4132a945e16c8",
+      "md5": "2b91729626bb56af67805349c3789074",
+      "bytes": 1159341,
+      "mtimeMs": 1798575640528,
+      "uploadedAt": "2026-12-29T21:24:46.359Z"
+    },
+    "audio/rapid_recap/ocr_alexander/rapid_map_lesson_1_3.mp3": {
+      "sha256": "1ad061ce18635794b2e5f1590173490d6d8c756b58eabe855e85f5e11e226637",
+      "md5": "1b1ee99a3f6dc5e50ea5ac426f2837f1",
+      "bytes": 1109421,
+      "mtimeMs": 1798575846554,
+      "uploadedAt": "2026-12-29T21:24:46.415Z"
+    },
+    "audio/rapid_recap/ocr_alexander/rapid_map_lesson_2_2.mp3": {
+      "sha256": "3380b5dd716d6568ad8a38c83cb57a7857d293a6093b06d6e3800dea5f9d8b3b",
+      "md5": "36d1e8eec6d4bd1512ddea5d192cf2eb",
+      "bytes": 1102893,
+      "mtimeMs": 1798576013068,
+      "uploadedAt": "2026-12-29T21:24:46.444Z"
+    },
+    "audio/rapid_recap/ocr_alexander/rapid_map_lesson_2_3.mp3": {
+      "sha256": "a4801ef0afa5f9e69a93a7d594f9429eac80bcf224f7e071f6e0391ee210347f",
+      "md5": "ef2fb913295c5e76bbc176626f1f0180",
+      "bytes": 1112493,
+      "mtimeMs": 1798576105803,
+      "uploadedAt": "2026-12-29T21:24:46.458Z"
+    },
+    "audio/rapid_recap/ocr_alexander/rapid_map_lesson_2_1.mp3": {
+      "sha256": "f5287a08e2dc1d4851ca30dc22272d95ca47c9c6c643732f63ec1125dcc33668",
+      "md5": "1e6afc84d2af3e0a1a695cbca2a4645d",
+      "bytes": 1064493,
+      "mtimeMs": 1798575926030,
+      "uploadedAt": "2026-12-29T21:24:46.467Z"
+    },
+    "audio/rapid_recap/ocr_alexander/rapid_map_lesson_3_2.mp3": {
+      "sha256": "c836200b5596418ef251fe6b2ef921cf5a77668e943636b1f833d58c19333236",
+      "md5": "94a77b5545216fc687133cea2452afb4",
+      "bytes": 1048749,
+      "mtimeMs": 1798576323971,
+      "uploadedAt": "2026-12-29T21:24:46.484Z"
+    },
+    "audio/rapid_recap/ocr_alexander/rapid_map_lesson_4_2.mp3": {
+      "sha256": "1d18505949346ed801a0a7a5fe6db2235519cb86f9fb31ecedc0ade34ac1f182",
+      "md5": "7a55454d78b03e064631b46e1ef3f0e4",
+      "bytes": 1060269,
+      "mtimeMs": 1798576565693,
+      "uploadedAt": "2026-12-29T21:24:46.512Z"
+    },
+    "audio/rapid_recap/ocr_alexander/rapid_map_lesson_4_3.mp3": {
+      "sha256": "c08951cbb66664a7f93b948f93ccd26991f58cc2876922453320fb63780079b0",
+      "md5": "26f58ffbb597c76d23d8a612bf5b61ff",
+      "bytes": 1058349,
+      "mtimeMs": 1798576634034,
+      "uploadedAt": "2026-12-29T21:24:46.524Z"
+    },
+    "audio/rapid_recap/ocr_alexander/rapid_map_lesson_3_1.mp3": {
+      "sha256": "c30e74413964a4f273e8fe01951c8093464e8076cb1d581c94d69c7e0370949c",
+      "md5": "23d892c2d72f0746c4fcb71a9c1fb5c3",
+      "bytes": 1103661,
+      "mtimeMs": 1798576206097,
+      "uploadedAt": "2026-12-29T21:24:46.540Z"
+    },
+    "audio/rapid_recap/ocr_alexander/rapid_map_lesson_4_1.mp3": {
+      "sha256": "daa345988e3d22dfc639bbff89a2c4480e7586e4e7b7a13c8057cc21646310cf",
+      "md5": "cf8aa92d92a982d9cde5d5dea1b4bfc7",
+      "bytes": 1090221,
+      "mtimeMs": 1798576494167,
+      "uploadedAt": "2026-12-29T21:24:46.550Z"
+    },
+    "audio/rapid_recap/ocr_alexander/rapid_map_lesson_3_3.mp3": {
+      "sha256": "4658368f8c0ba6670acda3d720a639067009cc4a63d04b2d28aee1d9cd78b8e4",
+      "md5": "03568a2ec508e14d3f373c9db3d75171",
+      "bytes": 1054509,
+      "mtimeMs": 1798576407466,
+      "uploadedAt": "2026-12-29T21:24:46.575Z"
+    },
+    "audio/rapid_recap/ocr_cleopatra/rapid_map_lesson_1_3.mp3": {
+      "sha256": "efa3363bd1172ea6376ec3ab968b9c45be140ce80f64fdc85b989a684616e1cf",
+      "md5": "2d087c761724b2757460cc78687be1e3",
+      "bytes": 1059885,
+      "mtimeMs": 1798578328389,
+      "uploadedAt": "2026-12-29T21:24:46.595Z"
+    },
+    "audio/rapid_recap/ocr_cleopatra/rapid_map_lesson_1_2.mp3": {
+      "sha256": "edc9f374ba8ccf340e8a200ff76092e0fdf20008559900c557cd9d6a98bee2b5",
+      "md5": "687b76745d9ade81dd3d9114632f9df6",
+      "bytes": 1051053,
+      "mtimeMs": 1798578198394,
+      "uploadedAt": "2026-12-29T21:24:46.608Z"
+    },
+    "audio/rapid_recap/ocr_cleopatra/rapid_map_lesson_1_1.mp3": {
+      "sha256": "bff29876b99e0658d6f69249eb5212e1ff8685d15b27d57689ba61e6a524edd0",
+      "md5": "80ca768aa7c8a440b2f72b75b67f3aca",
+      "bytes": 1039149,
+      "mtimeMs": 1798578040188,
+      "uploadedAt": "2026-12-29T21:24:46.619Z"
+    },
+    "audio/rapid_recap/ocr_cleopatra/rapid_map_lesson_2_1.mp3": {
+      "sha256": "0d3189d5b3a5a03aa8c78f191388b96f6ce595ce0eb69e1851115f7d79f80cb4",
+      "md5": "c9ce54f6bf53bfedcccf7decfba05e8c",
+      "bytes": 1073325,
+      "mtimeMs": 1798578470395,
+      "uploadedAt": "2026-12-29T21:24:46.640Z"
+    },
+    "audio/rapid_recap/ocr_cleopatra/rapid_map_lesson_2_2.mp3": {
+      "sha256": "d50c55c00c4f96a80f3ab707c0857f3a0aa8dbc196e014b211639837d18fc4bd",
+      "md5": "c0e3d87e73ccc14d89d1f64cc70d7e31",
+      "bytes": 1069485,
+      "mtimeMs": 1798578662878,
+      "uploadedAt": "2026-12-29T21:24:46.658Z"
+    },
+    "audio/rapid_recap/ocr_cleopatra/rapid_map_lesson_4_1.mp3": {
+      "sha256": "d7ae6bf8c581543476fe007e98ecbb755035a5c884a1bed2529d26bcf3a09cd0",
+      "md5": "ec1b1b323edbbb0efa7c23f6ae32675e",
+      "bytes": 1026861,
+      "mtimeMs": 1798579256635,
+      "uploadedAt": "2026-12-29T21:24:46.684Z"
+    },
+    "audio/rapid_recap/ocr_cleopatra/rapid_map_lesson_3_2.mp3": {
+      "sha256": "04d8593510562f07e69b5099615ec2bacc6fceecfd2b9b4288f37423e3e5e05a",
+      "md5": "dbbe0f2fb97cb87af94ffece4295e540",
+      "bytes": 1074861,
+      "mtimeMs": 1798579047583,
+      "uploadedAt": "2026-12-29T21:24:46.709Z"
+    },
+    "audio/rapid_recap/ocr_cleopatra/rapid_map_lesson_4_2.mp3": {
+      "sha256": "0248ff67364ecf1ebc800959bac782b668fb6adcb966dbb539f7472efe0de57e",
+      "md5": "e20648fb41981b5ba08488c8575276ec",
+      "bytes": 1064109,
+      "mtimeMs": 1798579364048,
+      "uploadedAt": "2026-12-29T21:24:46.729Z"
+    },
+    "audio/rapid_recap/ocr_cleopatra/rapid_map_lesson_2_3.mp3": {
+      "sha256": "a1e23bb3d33d07aefca9da3e043a01221f7139fdf29eb73a19c584ba9ce74bc8",
+      "md5": "ec751b4b5b8dabf29e2a97de23e9ac5a",
+      "bytes": 1086381,
+      "mtimeMs": 1798578783284,
+      "uploadedAt": "2026-12-29T21:24:46.741Z"
+    },
+    "audio/rapid_recap/ocr_cleopatra/rapid_map_lesson_3_1.mp3": {
+      "sha256": "3af96376b88cacd0e388eff1defa388d4a1ecda6b8e2bd1cb8284cf22622d8e5",
+      "md5": "f6f8bc1624dea069f4c5014b81323e83",
+      "bytes": 1027629,
+      "mtimeMs": 1798578909038,
+      "uploadedAt": "2026-12-29T21:24:46.756Z"
+    },
+    "audio/rapid_recap/ocr_cleopatra/rapid_map_lesson_3_3.mp3": {
+      "sha256": "43607e18d1d88cd475827f42d5ef374c16beb22079b2372a2c342dbb0de4b70d",
+      "md5": "9df6e0aa0aa2f11acc0704d406db4e41",
+      "bytes": 1117869,
+      "mtimeMs": 1798579156011,
+      "uploadedAt": "2026-12-29T21:24:46.769Z"
+    },
+    "audio/rapid_recap/ocr_cleopatra/rapid_map_lesson_4_3.mp3": {
+      "sha256": "6b7df7b2bea6fd977b9ec2db0ea5dc69ab02355e4c44f335a7fb9bc22d347a6a",
+      "md5": "7c226526f69f60b71d3e7f7a61acd815",
+      "bytes": 1090221,
+      "mtimeMs": 1798579452684,
+      "uploadedAt": "2026-12-29T21:24:46.781Z"
+    },
+    "audio/rapid_recap/ocr_foundations_of_rome/rapid_map_lesson_1_1.mp3": {
+      "sha256": "d4afc89d0f428103d29099de1f110e2c24e8a26462b4ba316acd8c1e0d546332",
+      "md5": "f5d2d2f1ae3480abb304967c1438d135",
+      "bytes": 1054509,
+      "mtimeMs": 1798576706588,
+      "uploadedAt": "2026-12-29T21:24:46.792Z"
+    },
+    "audio/rapid_recap/ocr_foundations_of_rome/rapid_map_lesson_1_3.mp3": {
+      "sha256": "68ab6fd64c86259aae219cd9803cd9e83ad0bed3762c248ed07cb39163ceada1",
+      "md5": "08c9794942e4863b762928f9b6f29193",
+      "bytes": 1102125,
+      "mtimeMs": 1798576861146,
+      "uploadedAt": "2026-12-29T21:24:46.809Z"
+    },
+    "audio/rapid_recap/ocr_foundations_of_rome/rapid_map_lesson_1_2.mp3": {
+      "sha256": "d00c97e0ab01699f0de086e89960b5854bc2f5fad740cfeaa6a54c1bbbc5d5b0",
+      "md5": "44715cc5f8ebcf34a06c41843e64a28c",
+      "bytes": 1145901,
+      "mtimeMs": 1798576788158,
+      "uploadedAt": "2026-12-29T21:24:46.833Z"
+    },
+    "audio/rapid_recap/ocr_foundations_of_rome/rapid_map_lesson_2_1.mp3": {
+      "sha256": "2d098b8fdbec647e050059e04972ebbdfcbf77ff7943b4facde9505c05c0a558",
+      "md5": "92da812a1ccede8c90b64635b7c33088",
+      "bytes": 1137837,
+      "mtimeMs": 1798576957454,
+      "uploadedAt": "2026-12-29T21:24:46.865Z"
+    },
+    "audio/rapid_recap/ocr_foundations_of_rome/rapid_map_lesson_2_2.mp3": {
+      "sha256": "13ebf4e5eb231f947fd7e95bd998eeab9a0ebf7c868eca69f303b50ba41fbbe5",
+      "md5": "511dc2fd6ce3cb1b5bf794617f03fe6a",
+      "bytes": 1051437,
+      "mtimeMs": 1798577048611,
+      "uploadedAt": "2026-12-29T21:24:46.882Z"
+    },
+    "audio/rapid_recap/ocr_foundations_of_rome/rapid_map_lesson_3_2.mp3": {
+      "sha256": "b57603386e6b005dde3139008683093e08f93ad3cf58cc941e6baf42e3e68b15",
+      "md5": "e0d98c1d2048bab1412001dfd53049ee",
+      "bytes": 1156653,
+      "mtimeMs": 1798577320831,
+      "uploadedAt": "2026-12-29T21:24:46.894Z"
+    },
+    "audio/rapid_recap/ocr_foundations_of_rome/rapid_map_lesson_3_3.mp3": {
+      "sha256": "81f58f28a7544d4e0b93ccad9f7b49db15ff45d42be5f3c2be981dc7a126e018",
+      "md5": "085b75046f54905acc0335096bda8a80",
+      "bytes": 1126317,
+      "mtimeMs": 1798577489848,
+      "uploadedAt": "2026-12-29T21:24:46.911Z"
+    },
+    "audio/rapid_recap/ocr_foundations_of_rome/rapid_map_lesson_3_1.mp3": {
+      "sha256": "6d6dcd5f82ebcba3f4fbe6cef875d7a4f2773fe34c3a965ff3854309e17a8af5",
+      "md5": "9d7a26dca1832e7a00bfda23e7675b71",
+      "bytes": 1111341,
+      "mtimeMs": 1798577232998,
+      "uploadedAt": "2026-12-29T21:24:46.950Z"
+    },
+    "audio/rapid_recap/ocr_foundations_of_rome/rapid_map_lesson_2_3.mp3": {
+      "sha256": "4c9b9698833d759cdd15e80c6b9b35be8a8e2aa400e8dab51dedcebff11236bf",
+      "md5": "68f2b5ba000f872519f16a2a0bc8279c",
+      "bytes": 1138989,
+      "mtimeMs": 1798577148647,
+      "uploadedAt": "2026-12-29T21:24:46.978Z"
+    },
+    "audio/rapid_recap/ocr_foundations_of_rome/rapid_map_lesson_4_1.mp3": {
+      "sha256": "233761d9f9e96c32585e5856a8b5fbbe16b3b5c053cc67e1a85e1e5b2b4a6e3b",
+      "md5": "eadc997e13fe59f3874d3953890f9ad2",
+      "bytes": 1112877,
+      "mtimeMs": 1798577621257,
+      "uploadedAt": "2026-12-29T21:24:46.979Z"
+    },
+    "audio/rapid_recap/ocr_persian_empire/rapid_map_lesson_1_2.mp3": {
+      "sha256": "9484406528b5de40ae7557e52a488b355775fb0b04775ea40dd18994ec875d8b",
+      "md5": "35241edb33b67e3fed6d9d7535acfd95",
+      "bytes": 1123629,
+      "mtimeMs": 1798571990922,
+      "uploadedAt": "2026-12-29T21:24:47.003Z"
+    },
+    "audio/rapid_recap/ocr_foundations_of_rome/rapid_map_lesson_4_3.mp3": {
+      "sha256": "15a786e521edebaa161258492839c8939e7157193e6ed7ed58bdaa38d6bb3743",
+      "md5": "6bf778f1acb243a3c7c444cca2a76ba5",
+      "bytes": 1162029,
+      "mtimeMs": 1798577883982,
+      "uploadedAt": "2026-12-29T21:24:47.006Z"
+    },
+    "audio/rapid_recap/ocr_foundations_of_rome/rapid_map_lesson_4_2.mp3": {
+      "sha256": "a084498cb6de830bd3b3a3775a52dd02c6dfe9aea38d9973a7aee31e53b03cac",
+      "md5": "668146629f6525cd15d2043f49d118af",
+      "bytes": 1177005,
+      "mtimeMs": 1798577738258,
+      "uploadedAt": "2026-12-29T21:24:47.017Z"
+    },
+    "audio/rapid_recap/ocr_persian_empire/rapid_map_lesson_2_2.mp3": {
+      "sha256": "066f9134669910a8978f4e4a0a81483960c50249e4b69679f534dc9db731e099",
+      "md5": "278af732b37df5646dcf2b85e50c32b2",
+      "bytes": 1132845,
+      "mtimeMs": 1798572290113,
+      "uploadedAt": "2026-12-29T21:24:47.039Z"
+    },
+    "audio/rapid_recap/ocr_persian_empire/rapid_map_lesson_2_3.mp3": {
+      "sha256": "6c141b11d0c0687c4df26fbaf839230bf257eace4dac6b2c8c799427ebae917d",
+      "md5": "6541d8a7b9a8fbbc11fbced2e11dbbf2",
+      "bytes": 1132845,
+      "mtimeMs": 1798572386384,
+      "uploadedAt": "2026-12-29T21:24:47.062Z"
+    },
+    "audio/rapid_recap/ocr_persian_empire/rapid_map_lesson_1_1.mp3": {
+      "sha256": "1b0e5a06ad328c93f5ba553065ea14f84c860f65c36e87f3ff2cc0c62a981a98",
+      "md5": "ce489b1eafb289bd598e9c207c4cf8de",
+      "bytes": 1127853,
+      "mtimeMs": 1798571865337,
+      "uploadedAt": "2026-12-29T21:24:47.070Z"
+    },
+    "audio/rapid_recap/ocr_persian_empire/rapid_map_lesson_2_1.mp3": {
+      "sha256": "16b217828a0ade195c56e351facab04b4204f557c570b87a092d1800f37b7a7c",
+      "md5": "b921fc5693608cd33fb0e90e047af3ba",
+      "bytes": 1075629,
+      "mtimeMs": 1798572187174,
+      "uploadedAt": "2026-12-29T21:24:47.075Z"
+    },
+    "audio/rapid_recap/ocr_persian_empire/rapid_map_lesson_1_3.mp3": {
+      "sha256": "8648582c0f9a14be52e66c97c836483e6599c27398bedba3df692359e20b3d9c",
+      "md5": "8aa0ed42c9251941761ed86c7d14e239",
+      "bytes": 1129773,
+      "mtimeMs": 1798572095540,
+      "uploadedAt": "2026-12-29T21:24:47.085Z"
+    },
+    "audio/rapid_recap/ocr_persian_empire/rapid_map_lesson_3_1.mp3": {
+      "sha256": "b70c657a63d7c0232bac39bc1400a30a6f8d4ba41399bfc614f8b1ddc49f5a6d",
+      "md5": "6e7d8c87b25026c08c8f62a17afa584b",
+      "bytes": 1142061,
+      "mtimeMs": 1798572565200,
+      "uploadedAt": "2026-12-29T21:24:47.117Z"
+    },
+    "audio/rapid_recap/ocr_persian_empire/rapid_map_lesson_3_3.mp3": {
+      "sha256": "2daec142be6ee72c73887fcf99a1cd65e2d1099f9d133e8a6faccbe74c705670",
+      "md5": "d0a2e40ff07d7b0c4a4bb216f2af96e9",
+      "bytes": 1215021,
+      "mtimeMs": 1798572866719,
+      "uploadedAt": "2026-12-29T21:24:47.143Z"
+    },
+    "audio/rapid_recap/ocr_persian_empire/rapid_map_lesson_3_2.mp3": {
+      "sha256": "7c1f10584f03090e00a3be9c8002bffe93097ca22e3559cfdfdfd647b8776467",
+      "md5": "b40f5b86bf77467a5248b6da7ed2e632",
+      "bytes": 1104045,
+      "mtimeMs": 1798572666404,
+      "uploadedAt": "2026-12-29T21:24:47.167Z"
+    },
+    "audio/rapid_recap/ocr_persian_empire/rapid_map_lesson_4_2.mp3": {
+      "sha256": "86d5b4b7efde4830a485ab96509b762108c51987687156564e5c5b29088bf93d",
+      "md5": "4bbc9a78b185e4d3f3d628a83dbe427a",
+      "bytes": 1156269,
+      "mtimeMs": 1798573229760,
+      "uploadedAt": "2026-12-29T21:24:47.172Z"
+    },
+    "audio/rapid_recap/ocr_persian_empire/rapid_map_lesson_4_3.mp3": {
+      "sha256": "6d553346a9af7f73572a0fdc64708a0c88eab13003beb534769352e303aa2cff",
+      "md5": "c0f81312ada439e51c1fd3773716428f",
+      "bytes": 1122093,
+      "mtimeMs": 1798573358958,
+      "uploadedAt": "2026-12-29T21:24:47.185Z"
+    },
+    "audio/rapid_recap/ocr_persian_empire/rapid_map_lesson_4_1.mp3": {
+      "sha256": "e4b87578e27c40da69617f21cb05b38c08fcfd6c96d35140d601bef4ee198cfa",
+      "md5": "05747131972386cc86893d40b09b59f5",
+      "bytes": 1193517,
+      "mtimeMs": 1798573099543,
+      "uploadedAt": "2026-12-29T21:24:47.202Z"
     }
   }
 }

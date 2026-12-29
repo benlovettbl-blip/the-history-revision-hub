@@ -1,0 +1,1511 @@
+{
+  "schemaVersion": "v3-rapid-map-2pass",
+  "unitId": "aqa_conflict_asia",
+  "unitTitle": "Conflict & Tension in Asia, 1950–75",
+  "boards": [
+    "AQA 8145 Paper 1B"
+  ],
+  "designNotes": "Board-agnostic 1-Min Recaps (Facts to Verdict + optional Grade 5-9 Boost). 12 chronological recaps across KT1–KT3. Pure British Studio voices (Orus 1.06x Facts, Kore 1.04x Verdict), zero background music, zero exam boards, tariffs or paragraph counts in scripts or cards.",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "lessonId": "lesson_1",
+      "kt": "KT 1.1",
+      "title": "Origins of the Korean War, 1945–50",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "Why Did Korea Erupt Into War in June 1950?",
+      "hookSpoken": "Why did Korea erupt into war in June 1950?",
+      "nodes": [
+        {
+          "tag": "1945–1948",
+          "headline": "Division at the 38th Parallel",
+          "chips": [
+            "38th parallel border",
+            "Kim Il Sung (North)",
+            "Syngman Rhee (South)"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, the Cold War background cut Korea along the 38th parallel border in 1945, with Kim Il Sung ruling the North and Syngman Rhee leading the South.",
+          "judgementLine": "Two rival states vowed to unite by force",
+          "judgementSpoken": "On point one, partition along the parallel created two rival states determined to reunite Korea by force.",
+          "boost": [
+            "Temporary 1945 border",
+            "UN elections blocked",
+            "1948–50 border raids"
+          ],
+          "boostDetails": [
+            {
+              "title": "A Hastily Drawn 1945 Border",
+              "detail": "When Japan surrendered in August 1945, Soviet troops entered northern Korea and US troops entered the south. American planners quickly picked the 38th parallel as a temporary line, splitting thirty million people, families, and railways.",
+              "link": "A quick military convenience hardened into a dangerous political frontier."
+            },
+            {
+              "title": "Two States Formed in 1948",
+              "detail": "The United Nations called for free nationwide elections to reunite Korea. Growing Cold War distrust blocked agreement between the superpowers. In 1948, Pyongyang and Seoul set up rival governments, each claiming lawful rule over the whole peninsula.",
+              "link": "Neither leader accepted the border, making lasting peace almost impossible."
+            },
+            {
+              "title": "Deadly Border Clashes, 1948–50",
+              "detail": "Kim Il Sung purged rivals in the North while Syngman Rhee jailed opponents and crushed revolts in the South. Between 1948 and 1950, artillery fire and guerrilla raids killed thousands along the 38th parallel.",
+              "link": "Local hostility already boiled before superpowers backed a full invasion."
+            }
+          ]
+        },
+        {
+          "tag": "1949–1950",
+          "headline": "Containment & Domino Theory",
+          "chips": [
+            "China fell (Oct 1949)",
+            "Domino Theory fear",
+            "NSC-68 containment"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, after China fell in October 1949's Communist Revolution, Domino Theory fear gripped US foreign policy, pushing NSC-68 containment across Cold War Asia.",
+          "judgementLine": "Raised stakes yet sent a weak signal",
+          "judgementSpoken": "On point two, American fears raised the stakes yet still signalled Korea lay outside its defence line.",
+          "boost": [
+            "Soviet atom bomb (1949)",
+            "Acheson's defence speech",
+            "Secret NSC-68 report"
+          ],
+          "boostDetails": [
+            {
+              "title": "Double Shock in Autumn 1949",
+              "detail": "In 1949, Moscow tested its first atomic bomb weeks before Mao Zedong founded communist China. US leaders panicked that communist power was sweeping across Asia and threatened key allies like Japan.",
+              "link": "These twin shocks forced Washington to rethink its Asian defence strategy."
+            },
+            {
+              "title": "Dean Acheson's January 1950 Speech",
+              "detail": "In January 1950, US Secretary of State Dean Acheson outlined America's Pacific defence line. He named Japan and the Philippines but omitted South Korea, hinting Washington might stay out of a Korean fight.",
+              "link": "That public gap encouraged Stalin to believe an invasion would stay local."
+            },
+            {
+              "title": "NSC-68 Global Containment",
+              "detail": "In April 1950, secret US paper NSC-68 argued Moscow sought global control and urged huge defence spending. It committed America to active containment wherever communism threatened to expand by force.",
+              "link": "NSC-68 meant Truman felt unable to ignore any open communist assault."
+            }
+          ]
+        },
+        {
+          "tag": "JUNE 1950",
+          "headline": "Stalin, Mao & the Invasion",
+          "chips": [
+            "Stalin sent T-34 tanks",
+            "Mao backed Kim's plan",
+            "Invasion (25 June 1950)"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, Stalin sent T-34 tanks and aircraft after Mao backed Kim's plan, launching North Korea's full invasion across the border on 25 June 1950.",
+          "judgementLine": "Turned local rivalry into open war",
+          "judgementSpoken": "Most decisively, point three, Stalin's tanks and Mao's approval turned local rivalry directly into open war.",
+          "boost": [
+            "Stalin's 1950 U-turn",
+            "Civil war veterans",
+            "Seoul fell in 3 days"
+          ],
+          "boostDetails": [
+            {
+              "title": "Why Stalin Changed His Mind",
+              "detail": "Throughout 1949, Stalin barred Kim Il Sung from attacking South Korea because he feared war with America. Early in 1950, after signing a pact with China, he approved the invasion without sending Soviet combat troops.",
+              "link": "Stalin saw a chance to spread communism at low risk to Moscow."
+            },
+            {
+              "title": "Mao's Approval & Veteran Troops",
+              "detail": "Stalin told Kim to win Mao Zedong's backing before striking south. Mao agreed and released battle-hardened Korean soldiers who had fought in China's civil war to strengthen North Korea's attack divisions.",
+              "link": "Chinese support gave Kim experienced infantry alongside Soviet heavy armour."
+            },
+            {
+              "title": "Three-Day Capture of Seoul",
+              "detail": "Before dawn on 25 June 1950, 90,000 northern troops and 150 T-34 tanks crossed the border in heavy rain. Outgunned southern forces retreated fast, and Seoul fell within three days.",
+              "link": "Rapid northern gains forced President Truman into immediate military action."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • DECISIVE CAUSE",
+        "winningNodeIndex": 2,
+        "headline": "Stalin & Mao Armed the Invasion",
+        "sub": "Division created tension — outside backing lit the fuse",
+        "introSpoken": "Verdict: Stalin and Mao armed the invasion. Let's weigh all three.",
+        "counter": "The 1945 division along the 38th parallel created two rival dictators who wanted war regardless."
+      }
+    },
+    {
+      "id": "lesson_2",
+      "lessonId": "lesson_2",
+      "kt": "KT 1.2",
+      "title": "UN Intervention, Inchon & the Yalu, 1950",
+      "lens": "importance",
+      "lensLabel": "3 WAYS IT MATTERED + VERDICT",
+      "hookQuestion": "How Did the UN Reverse Near-Defeat in 1950?",
+      "hookSpoken": "How did the United Nations turn near-defeat into an advance to the Yalu River in 1950?",
+      "nodes": [
+        {
+          "tag": "JUNE–AUG 1950",
+          "headline": "UN Resolution & Pusan Holdout",
+          "chips": [
+            "Soviet UN boycott",
+            "Resolution 83 passed",
+            "Pusan Perimeter held"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, during the Soviet UN boycott, Resolution 83 passed, letting a US-led coalition land supplies while defending the Pusan Perimeter so it held firmly.",
+          "judgementLine": "Saved South Korea from total collapse",
+          "judgementSpoken": "On point one, holding Pusan saved South Korea from total collapse and kept counter-attack possible.",
+          "boost": [
+            "Why Moscow walked out",
+            "16-nation UN coalition",
+            "US supplied 90% share"
+          ],
+          "boostDetails": [
+            {
+              "title": "The Soviet Security Council Walkout",
+              "detail": "In 1950, the Soviet Union boycotted the UN Security Council because members refused to seat Mao's communist China. Without Moscow present to use its veto, the USA pushed Resolution 83 through quickly.",
+              "link": "Soviet absence handed Washington legal cover for fighting under the UN flag."
+            },
+            {
+              "title": "Sixteen Nations Under UN Command",
+              "detail": "Resolution 83 asked member states to help defend South Korea against northern aggression. Sixteen countries sent combat forces, including Britain and Commonwealth regiments, fighting behind the Naktong River around Pusan.",
+              "link": "Global backing made the war appear as collective defence against invasion."
+            },
+            {
+              "title": "America Dominated the Effort",
+              "detail": "Although the coalition wore UN badges, the United States provided ninety per cent of foreign troops, weapons, and funds. Safe harbour at Pusan allowed US cargo ships to supply the line constantly.",
+              "link": "Superior American logistics kept battered defenders alive through summer 1950."
+            }
+          ]
+        },
+        {
+          "tag": "SEPT 1950",
+          "headline": "MacArthur's Inchon Landings",
+          "chips": [
+            "Inchon (15 Sept 1950)",
+            "260 warships landed",
+            "Seoul retaken swiftly"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, MacArthur's amphibious Inchon attack on 15 September 1950 saw 260 warships land Marines, cutting enemy roads and leaving Seoul retaken swiftly inside two weeks.",
+          "judgementLine": "Flipped retreat into total victory",
+          "judgementSpoken": "Most decisively, point two, Inchon broke northern supply lines and flipped retreat straight into total victory.",
+          "boost": [
+            "30-foot tides gamble",
+            "Pusan pincer breakout",
+            "Northern army shattered"
+          ],
+          "boostDetails": [
+            {
+              "title": "An Impossible Target on Paper",
+              "detail": "Naval officers warned General Douglas MacArthur that Inchon was too dangerous to attack. Its narrow channel held thirty-foot tides, deep mudflats, and high stone seawalls that could trap landing craft.",
+              "link": "Choosing such an unlikely beach achieved total tactical surprise over northern commanders."
+            },
+            {
+              "title": "The Pincer Movement Trap",
+              "detail": "On 15 September 1950, US Marines scaled Inchon's seawalls near Seoul while UN troops broke out from Pusan. The two allied armies trapped retreating northern divisions between them.",
+              "link": "Cutting roads south starved northern forces fighting far from their home bases."
+            },
+            {
+              "title": "Swift Collapse of North Korea",
+              "detail": "Within two weeks of Inchon, UN forces recaptured Seoul and drove battered northern armies back past the 38th parallel. MacArthur's gamble turned near-defeat into an astonishing military triumph.",
+              "link": "Rapid success tempted Washington to widen its original war aims dramatically."
+            }
+          ]
+        },
+        {
+          "tag": "OCT 1950",
+          "headline": "Yalu Advance & Civilian Toll",
+          "chips": [
+            "Crossed 38th parallel",
+            "Pushed to Yalu River",
+            "Severe civilian toll"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, UN troops crossed the 38th parallel and pushed to the Yalu River, bringing severe hardship and a grim civilian toll across Korea.",
+          "judgementLine": "Overreach provoked Chinese intervention",
+          "judgementSpoken": "On point three, pushing north to the Yalu overreached badly and provoked massive Chinese intervention.",
+          "boost": [
+            "Containment to rollback",
+            "Mass refugee suffering",
+            "Zhou Enlai's warning"
+          ],
+          "boostDetails": [
+            {
+              "title": "Shifting War Aims to Rollback",
+              "detail": "Truman's first aim was saving South Korea, not conquering the North. After Inchon succeeded, he allowed UN troops to cross the 38th parallel in October 1950 to unite Korea by force.",
+              "link": "Changing war aims mid-campaign turned defensive containment into risky expansion."
+            },
+            {
+              "title": "Heavy Cost for Ordinary Koreans",
+              "detail": "Rapid advances and retreats crushed Korean civilians between armies. Retreating northern soldiers and southern police killed political suspects, while US aircraft bombed crowded bridges, villages, and refugee columns.",
+              "link": "Ordinary families bore the worst suffering throughout 1950's shifting front lines."
+            },
+            {
+              "title": "Ignoring Beijing's Clear Warning",
+              "detail": "Chinese Premier Zhou Enlai warned through Indian diplomats that China would fight if US forces reached the Yalu River. MacArthur split his troops and dismissed the threat as an empty bluff.",
+              "link": "Overconfidence walked UN armies straight into a massive Chinese ambush."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • BIGGEST SHIFT",
+        "winningNodeIndex": 1,
+        "headline": "Inchon Turned the Whole War",
+        "sub": "Pusan held the door — Inchon swung it open",
+        "introSpoken": "Verdict: Inchon turned the whole war. Let's weigh all three.",
+        "counter": "Holding the Pusan Perimeter mattered more because Inchon could never have launched after defeat."
+      }
+    },
+    {
+      "id": "lesson_3",
+      "lessonId": "lesson_3",
+      "kt": "KT 1.3",
+      "title": "China Enters & MacArthur Is Sacked, 1950–51",
+      "lens": "consequence",
+      "lensLabel": "3 IMPACTS + KEY IMPACT",
+      "hookQuestion": "How Did Chinese Entry Change the Korean War?",
+      "hookSpoken": "How did China entering the war change Korea and lead to MacArthur's dismissal?",
+      "nodes": [
+        {
+          "tag": "OCT–DEC 1950",
+          "headline": "China Enters at Chosin",
+          "chips": [
+            "300,000 PVA troops",
+            "Peng Dehuai led attack",
+            "Chosin Reservoir fight"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Mao Zedong sent 300,000 People's Volunteer Army, PVA, troops, as Peng Dehuai led a fierce attack at the Chosin Reservoir fight.",
+          "judgementLine": "Turned quick victory into brutal retreat",
+          "judgementSpoken": "On point one, China's sudden entry turned quick victory into a brutal, freezing allied retreat.",
+          "boost": [
+            "Manchuria & Taiwan fears",
+            "White-sheet night march",
+            "Seoul lost (Jan 1951)"
+          ],
+          "boostDetails": [
+            {
+              "title": "Why Mao Sent Chinese Troops",
+              "detail": "Mao feared hostile US armies along Manchuria's industrial frontier after Truman sent the Seventh Fleet near Taiwan. Labelling soldiers 'volunteers' let Beijing fight inside Korea without declaring formal war on America.",
+              "link": "Protecting China's border outweighed the cost of facing US firepower."
+            },
+            {
+              "title": "Surprise Tactics in Freezing Cold",
+              "detail": "Peng Dehuai's troops marched only at night and hid beneath white sheets by day to fool US scout planes. In November 1950, bugles and mortars struck in minus-thirty cold that jammed rifles.",
+              "link": "Stealth cancelled out American air power and caught split columns unprepared."
+            },
+            {
+              "title": "Longest Retreat in US History",
+              "detail": "Outnumbered US Marines fought sixty miles down icy roads from the Chosin Reservoir to waiting rescue ships. Heavy frostbite hit allied units, and Chinese troops recaptured Seoul in January 1951.",
+              "link": "Shocking defeat immediately split Washington's political and military leaders."
+            }
+          ]
+        },
+        {
+          "tag": "EARLY 1951",
+          "headline": "Limited War vs Bombing China",
+          "chips": [
+            "Ridgway held 38th line",
+            "MacArthur: bomb China",
+            "30+ atomic weapons row"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, while Ridgway held the 38th parallel line, MacArthur urged America to bomb China, triggering a fierce 30+ atomic weapons row with President Truman over limited war.",
+          "judgementLine": "Exposed a dangerous split over escalation",
+          "judgementSpoken": "On point two, fierce disagreements exposed a dangerous clash between battlefield glory and nuclear escalation.",
+          "boost": [
+            "Britain feared global war",
+            "Wake Island bluff miss",
+            "Limited war strategy"
+          ],
+          "boostDetails": [
+            {
+              "title": "Allied Pressure Against Wider War",
+              "detail": "Key Western allies such as Britain strongly opposed expanding the war beyond Korea's borders. They worried attacking China would pull the nuclear-armed Soviet Union directly into a global conflict over Europe.",
+              "link": "Truman had to balance alliance unity against demands for harsher retaliation."
+            },
+            {
+              "title": "MacArthur's Wake Island Mistake",
+              "detail": "At Wake Island in October 1950, MacArthur told Truman that China would almost certainly stay out. After his forecast collapsed, he refused to accept holding a stalemate near the 38th parallel.",
+              "link": "Humiliation drove the general to push bolder and riskier escalation plans."
+            },
+            {
+              "title": "Truman's Case for Limited War",
+              "detail": "MacArthur urged bombing Manchuria, using Taiwanese troops, and dropping thirty or more atomic weapons along the frontier. Truman rejected those plans, keeping fighting inside Korea to protect NATO allies.",
+              "link": "Choosing limited war accepted deadlock as the price of avoiding nuclear ruin."
+            }
+          ]
+        },
+        {
+          "tag": "APRIL 1951",
+          "headline": "Dismissal of General MacArthur",
+          "chips": [
+            "Sabotaged truce talks",
+            "Sacked (11 April 1951)",
+            "Civilian rule upheld"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, after MacArthur sabotaged truce talks with public threats, Truman sacked him on 11 April 1951, leaving civilian rule upheld over America's armed forces.",
+          "judgementLine": "Saved civilian control and stopped WW3",
+          "judgementSpoken": "Most decisively, point three, sacking MacArthur saved civilian control and capped the risk of world war.",
+          "boost": [
+            "Public letter to Congress",
+            "Joint Chiefs backed sack",
+            "Ticker-tape outrage"
+          ],
+          "boostDetails": [
+            {
+              "title": "Going Over the President's Head",
+              "detail": "When Truman quietly prepared a March 1951 ceasefire plan, MacArthur publicly threatened Beijing with wider attacks. A Republican congressman then read out MacArthur's letter attacking White House policy as weak.",
+              "link": "Public defiance broke military discipline and wrecked early peace diplomacy."
+            },
+            {
+              "title": "Backed by Military Chiefs",
+              "detail": "On 11 April 1951, Truman sacked MacArthur for repeated insubordination with unanimous backing from the Joint Chiefs of Staff. General Matthew Ridgway smoothly took over command of UN forces.",
+              "link": "Unified support at the top kept the army loyal during a fierce crisis."
+            },
+            {
+              "title": "Fury at Home, Praise Later",
+              "detail": "Angry Americans cheered MacArthur at huge ticker-tape parades as he told Congress old soldiers just fade away. Truman's popularity plunged, yet firing him stopped a wider nuclear war with China.",
+              "link": "Civilian control over generals survived one of America's toughest wartime tests."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY IMPACT",
+        "winningNodeIndex": 2,
+        "headline": "Sacking MacArthur Capped the War",
+        "sub": "China reversed the front — Truman stopped global escalation",
+        "introSpoken": "Verdict: sacking MacArthur capped the war. Let's weigh all three.",
+        "counter": "China's Chosin offensive was the bigger shock, making total UN victory impossible from 1950 onwards."
+      }
+    },
+    {
+      "id": "lesson_4",
+      "lessonId": "lesson_4",
+      "kt": "KT 1.4",
+      "title": "Stalemate, Peace Talks & Impact, 1951–53",
+      "lens": "importance",
+      "lensLabel": "3 WAYS IT MATTERED + VERDICT",
+      "hookQuestion": "What Finally Ended Fighting in July 1953?",
+      "hookSpoken": "What finally ended fighting in Korea in July 1953?",
+      "nodes": [
+        {
+          "tag": "1951–1952",
+          "headline": "Stalemate & Panmunjom Deadlock",
+          "chips": [
+            "Trench stalemate (1951)",
+            "600,000 tons US bombs",
+            "POW talks deadlocked"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, a 1951 trench stalemate dragged on under heavy US aerial bombs, 600,000 tons dropped, while Panmunjom POW talks deadlocked over returning captives.",
+          "judgementLine": "Kept soldiers dying during two talk years",
+          "judgementSpoken": "On point one, bitter disputes over prisoners kept soldiers dying through two grim years of deadlock.",
+          "boost": [
+            "Pork Chop Hill ridges",
+            "B-29 raids on Pyongyang",
+            "Voluntary repatriation"
+          ],
+          "boostDetails": [
+            {
+              "title": "Brutal Ridge Warfare Near 38th",
+              "detail": "From July 1951, neither army could break deep bunkers, trenches, and minefields along rocky ridges like Pork Chop Hill. Night patrols fought repeatedly over barren hilltops that kept swapping hands.",
+              "link": "High casualties without ground gains exhausted troops and voters alike."
+            },
+            {
+              "title": "Air Bombing Against Deep Tunnels",
+              "detail": "American B-29 bombers dropped over 600,000 tons of explosives and napalm across North Korea, wrecking railways, dams, and Pyongyang. Even so, enemy soldiers survived inside deep hillside tunnels.",
+              "link": "Air power devastated northern cities without forcing Beijing or Pyongyang to quit."
+            },
+            {
+              "title": "Deadlock Over Captive Choice",
+              "detail": "At Panmunjom, Truman backed voluntary repatriation so captives could refuse returning under communist rule. China and North Korea demanded every prisoner back, stalling any truce for two bitter years.",
+              "link": "Pride and Cold War propaganda mattered more than quickly stopping front-line deaths."
+            }
+          ]
+        },
+        {
+          "tag": "1952–1953",
+          "headline": "Eisenhower & Stalin's Death",
+          "chips": [
+            "Eisenhower (Nov 1952)",
+            "Stalin died (Mar 1953)",
+            "New Soviet peace push"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, Eisenhower's November 1952 election raised pressure before Stalin died in March 1953, sparking a new Soviet peace push that broke deadlock.",
+          "judgementLine": "Removed the barrier blocking a ceasefire",
+          "judgementSpoken": "Most decisively, point two, Stalin's death removed Moscow's barrier and finally unlocked a workable ceasefire.",
+          "boost": [
+            "Eisenhower's nuclear hint",
+            "Stalin died (5 Mar 1953)",
+            "Operation Big Switch"
+          ],
+          "boostDetails": [
+            {
+              "title": "Eisenhower's Tough New Stance",
+              "detail": "Voters elected war hero Dwight D. Eisenhower in November 1952 promising to end Korea's stalemate. He flew to Korea and quietly hinted at wider bombing or nuclear strikes unless talks moved.",
+              "link": "Fresh leadership signalled Washington might not tolerate endless trench delay."
+            },
+            {
+              "title": "Moscow Changed Course in March",
+              "detail": "Stalin died on 5 March 1953, leaving collective leaders worried about heavy war costs. Seeking calmer Cold War ties, Moscow promptly told Mao Zedong and Kim Il Sung to settle prisoners.",
+              "link": "Losing Soviet enthusiasm stripped Beijing of backing for prolonged deadlock."
+            },
+            {
+              "title": "Checking Prisoners Fairly",
+              "detail": "Under Operation Big Switch, neutral inspectors interviewed reluctant captives without pressure. Most prisoners who refused communist rule resettled in Taiwan or South Korea once the shooting stopped.",
+              "link": "A practical compromise let both sides claim honour while signing the truce."
+            }
+          ]
+        },
+        {
+          "tag": "JULY 1953",
+          "headline": "Armistice & Global Impact",
+          "chips": [
+            "Armistice (27 Jul 1953)",
+            "4 km DMZ divided Korea",
+            "3 million Koreans dead"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, the Armistice on 27 July 1953 built a 4 km DMZ that divided Korea permanently, ending fighting after roughly 3 million Koreans lay dead.",
+          "judgementLine": "Frozen division shaped the Cold War",
+          "judgementSpoken": "On point three, the truce froze Korea's division and hurt ordinary people across Cold War Asia.",
+          "boost": [
+            "Rhee refused to sign",
+            "SEATO & Vietnam aid",
+            "China kept out of UN"
+          ],
+          "boostDetails": [
+            {
+              "title": "A Truce Without a Peace Treaty",
+              "detail": "On 27 July 1953, UN, northern, and Chinese commanders signed at Panmunjom, leaving a mined Demilitarised Zone. Syngman Rhee refused to sign, so both Koreas stayed technically at war.",
+              "link": "Permanent armed division left Korea a tense flashpoint for decades."
+            },
+            {
+              "title": "Human Cost & Cold War Rearming",
+              "detail": "Roughly three million Koreans, 36,000 US troops, and 1,100 British soldiers died. Abroad, America quadrupled defence budgets, formed SEATO, and expanded funding for French forces fighting in Vietnam.",
+              "link": "Korea directly deepened Western military involvement across South-East Asia."
+            },
+            {
+              "title": "Mixed Gains for UN and China",
+              "detail": "Containment saved South Korea and lifted UN prestige, though America clearly steered allied strategy. China gained confidence after halting US armies yet remained locked out of the UN for decades.",
+              "link": "Every major power drew tough lessons that shaped future Asian wars."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • BIGGEST SHIFT",
+        "winningNodeIndex": 1,
+        "headline": "Stalin's Death Unlocked Peace",
+        "sub": "Eisenhower applied pressure — Moscow opened the door",
+        "introSpoken": "Verdict: Stalin's death unlocked peace. Let's weigh all three.",
+        "counter": "Trench stalemate and exhausting losses forced both capitals to accept compromise before Stalin died."
+      }
+    },
+    {
+      "id": "lesson_5",
+      "lessonId": "lesson_5",
+      "kt": "KT 2.1",
+      "title": "Dien Bien Phu, Geneva & Diem, 1954–60",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "Why Did Peace Fail After France Left in 1954?",
+      "hookSpoken": "Why did the end of French rule in 1954 fail to bring lasting peace to Vietnam?",
+      "nodes": [
+        {
+          "tag": "MAY 1954",
+          "headline": "Dien Bien Phu Ends France",
+          "chips": [
+            "French colonial rule",
+            "Dien Bien Phu (1954)",
+            "Giap's hill artillery"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, French colonial rule in Indochina collapsed at Dien Bien Phu in 1954, where Vo Nguyen Giap's hill artillery trapped France's valley garrison.",
+          "judgementLine": "Ended empire and left a power gap",
+          "judgementSpoken": "On point one, ending France's empire left a power gap that drew America closer.",
+          "boost": [
+            "US paid 80% of war",
+            "Trapped valley fortress",
+            "Surrender (7 May 1954)"
+          ],
+          "boostDetails": [
+            {
+              "title": "US Money Backed France",
+              "detail": "After the Korean War, Washington paid eighty per cent of France's war costs in Indochina. American leaders hoped French armies would block Ho Chi Minh's communist fighters without sending US troops.",
+              "link": "Heavy US funding tied American prestige directly to France's doomed campaign."
+            },
+            {
+              "title": "Fortress Trap in a Valley",
+              "detail": "French commanders fortified Dien Bien Phu inside a deep valley, trusting air drops for supplies. General Vo Nguyen Giap dug trenches above them and hauled artillery up jungle slopes by hand.",
+              "link": "Brilliant logistics smashed France's airstrip and exposed Western overconfidence."
+            },
+            {
+              "title": "Surrender on 7 May 1954",
+              "detail": "Cut off from air drops, the battered French garrison surrendered on 7 May 1954 after fifty-six days. French colonial rule ended after nearly a century, opening talks in Geneva.",
+              "link": "Defeat left Vietnam split between triumphant nationalists and anxious Cold War powers."
+            }
+          ]
+        },
+        {
+          "tag": "JULY 1954",
+          "headline": "Geneva Split & Cancelled Polls",
+          "chips": [
+            "Geneva Accords (1954)",
+            "17th parallel split",
+            "1956 elections halted"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, the 1954 Geneva Accords conference drew a temporary 17th parallel split, yet Eisenhower's Domino Theory halted the promised 1956 national unity elections.",
+          "judgementLine": "Turned temporary pause into partition",
+          "judgementSpoken": "On point two, halting those elections turned a temporary pause into lasting division.",
+          "boost": [
+            "China & USSR pressed Ho",
+            "SEATO alliance formed",
+            "80% vote estimate"
+          ],
+          "boostDetails": [
+            {
+              "title": "Compromise Forced on Ho Chi Minh",
+              "detail": "At Geneva in July 1954, China and the USSR urged Ho Chi Minh to accept a temporary pause. Viet Minh troops moved north while French units withdrew from the southern zone.",
+              "link": "Accepting split territory left Ho trusting the promised 1956 nationwide vote."
+            },
+            {
+              "title": "Eisenhower's Domino Theory",
+              "detail": "In April 1954, Eisenhower warned losing Vietnam would topple Burma, Thailand, and India like falling dominoes. Washington declined to sign Geneva and swiftly built SEATO to shield regional allies.",
+              "link": "Cold War fear outweighed local Vietnamese wishes for quick national unity."
+            },
+            {
+              "title": "Halting the 1956 Election",
+              "detail": "Eisenhower admitted eighty per cent of Vietnamese voters would pick national hero Ho Chi Minh. With American support, South Vietnam refused to hold the July 1956 poll required by Geneva.",
+              "link": "Denying free votes convinced southern opponents only armed struggle could unite Vietnam."
+            }
+          ]
+        },
+        {
+          "tag": "1955–1960",
+          "headline": "Diem's Rule & Rise of Vietcong",
+          "chips": [
+            "Diem's unpopular rule",
+            "US aid & 900 advisers",
+            "Vietcong (NLF) formed"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, Ngo Dinh Diem's unpopular rule survived on US financial aid and 900 advisers, fuelling the newly formed Vietcong National Liberation Front, NLF.",
+          "judgementLine": "Turned angry peasants into armed rebels",
+          "judgementSpoken": "Most decisively, point three, Diem's harsh regime turned frustrated peasants directly into armed Vietcong rebels.",
+          "boost": [
+            "Rigged votes & brother Nhu",
+            "Catholic vs Buddhist bias",
+            "Land taken from peasants"
+          ],
+          "boostDetails": [
+            {
+              "title": "Corruption & Secret Police",
+              "detail": "Backed by one billion dollars in US aid, Ngo Dinh Diem rigged votes and censored critics. His brother Ngo Dinh Nhu ran secret police who arrested and beat suspects without fair trial.",
+              "link": "Heavy-handed control destroyed any claim that Saigon defended genuine freedom."
+            },
+            {
+              "title": "Angering the Buddhist Majority",
+              "detail": "Diem promoted wealthy fellow Catholics while restricting rites for South Vietnam's seventy per cent Buddhist majority. Many ordinary citizens felt treated like foreigners inside their own country.",
+              "link": "Religious favouritism stripped Diem of loyal support in towns and villages."
+            },
+            {
+              "title": "Reversing Land Reform",
+              "detail": "Diem took back village land given out by the Viet Minh and returned it to rich landlords. Furious peasants rallied behind the National Liberation Front, launched in December 1960 with Hanoi's supplies.",
+              "link": "Rural anger turned local protests into a fast-growing southern insurgency."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • DECISIVE CAUSE",
+        "winningNodeIndex": 2,
+        "headline": "Diem's Regime Fuelled Civil War",
+        "sub": "Geneva froze unity — Diem drove peasants to the Vietcong",
+        "introSpoken": "Verdict: Diem's regime fuelled civil war. Let's weigh all three.",
+        "counter": "America's Domino Theory at Geneva guaranteed partition before Diem ever jailed a single opponent."
+      }
+    },
+    {
+      "id": "lesson_6",
+      "lessonId": "lesson_6",
+      "kt": "KT 2.2",
+      "title": "Kennedy, Hamlets & Gulf of Tonkin, 1961–65",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "How Did US Advisers Become a Combat War?",
+      "hookSpoken": "How did Kennedy's advisers and Johnson's Tonkin Resolution turn South Vietnam into a US war?",
+      "nodes": [
+        {
+          "tag": "1961–1963",
+          "headline": "Kennedy, Hamlets & Diem's Fall",
+          "chips": [
+            "16,000 US advisers",
+            "Strategic Hamlet plan",
+            "1963 Buddhist Crisis"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Kennedy backed an expansion to 16,000 US advisers and the Strategic Hamlet Programme, before the 1963 Buddhist Crisis sealed Diem's overthrow.",
+          "judgementLine": "Locked US prestige to failing generals",
+          "judgementSpoken": "On point one, deeper advice and Diem's fall locked American prestige to failing generals.",
+          "boost": [
+            "Ancestral village anger",
+            "Monk burned in Saigon",
+            "Secret Cable 243 coup"
+          ],
+          "boostDetails": [
+            {
+              "title": "Strategic Hamlets Backfired",
+              "detail": "In 1962, troops forced farmers into fenced camps watched by Saigon guards to block Vietcong contact. Separating families from ancestral village graves provoked fury and drove fresh recruits to the rebels.",
+              "link": "Heavy-handed security ruined trust faster than advisers could train Saigon's army."
+            },
+            {
+              "title": "The 1963 Buddhist Crisis",
+              "detail": "In May 1963, Diem's forces shot unarmed Buddhist protesters in Hue. Soon monk Thich Quang Duc set himself alight on a Saigon street, shocking television viewers across America.",
+              "link": "Horrifying images made backing Diem politically toxic inside Washington."
+            },
+            {
+              "title": "Cable 243 & Diem's Murder",
+              "detail": "After Diem raided sacred pagodas, Washington sent secret Cable 243 approving army plotters if Diem kept his brother. Generals killed both men on 2 November 1963, sparking repeated coups.",
+              "link": "Removing Diem worsened instability and pulled America into running Saigon's survival."
+            }
+          ]
+        },
+        {
+          "tag": "AUG 1964",
+          "headline": "Gulf of Tonkin Escalation",
+          "chips": [
+            "USS Maddox (Aug 1964)",
+            "Phantom second attack",
+            "Tonkin Resolution (88–2)"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, after clashes around USS Maddox in August 1964 and a phantom second attack, Congress passed the Tonkin Resolution 88 to 2, widening war powers.",
+          "judgementLine": "Gave one president unlimited war power",
+          "judgementSpoken": "Most decisively, point two, Tonkin gave one president unlimited power without ever declaring war.",
+          "boost": [
+            "Secret coastal raids",
+            "Election year pressure",
+            "88–2 Senate passage"
+          ],
+          "boostDetails": [
+            {
+              "title": "Real Clash & Doubtful Second Strike",
+              "detail": "On 2 August 1964, northern torpedo boats fired on USS Maddox while it backed coastal raids. Two stormy nights later, radar ghosts triggered reports of a second strike that never happened.",
+              "link": "Withholding doubts let Johnson present an incident as deliberate unprovoked attack."
+            },
+            {
+              "title": "1964 Election Pressure",
+              "detail": "Running against hawkish rival Barry Goldwater, Johnson refused to appear soft on communism. Swift retaliation and tough congressional backing reassured anxious voters before November polling.",
+              "link": "Domestic politics pushed the White House towards bolder military action."
+            },
+            {
+              "title": "Resolution Passed 88 Votes to 2",
+              "detail": "On 7 August 1964, Congress backed 'all necessary measures' unanimously in the House and 88–2 in the Senate. No formal war declaration ever passed, yet Johnson won sweeping authority.",
+              "link": "Congress surrendered control over how big the Vietnam war could grow."
+            }
+          ]
+        },
+        {
+          "tag": "MARCH 1965",
+          "headline": "Rolling Thunder & Da Nang",
+          "chips": [
+            "Rolling Thunder (1965)",
+            "Da Nang Marines land",
+            "184,000 troops by Dec"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, Operation Rolling Thunder began in 1965, followed swiftly as Da Nang Marines landed onshore, pushing American forces to 184,000 troops by December that year.",
+          "judgementLine": "Crossed the line into US ground combat",
+          "judgementSpoken": "On point three, combat landings crossed the line straight into full American ground war.",
+          "boost": [
+            "Pleiku base attack spark",
+            "3,500 Marines landed",
+            "536,000 peak by 1968"
+          ],
+          "boostDetails": [
+            {
+              "title": "Pleiku Sparked Heavy Bombing",
+              "detail": "In February 1965, Vietcong sappers attacked the US base at Pleiku as Saigon nearly collapsed. Johnson replied with Operation Rolling Thunder, pounding bridges, depots, and railways across the North.",
+              "link": "Sustained air strikes failed to break Hanoi and quickly needed ground protection."
+            },
+            {
+              "title": "First Combat Marines at Da Nang",
+              "detail": "On 8 March 1965, 3,500 US combat Marines waded ashore at Da Nang to guard busy airfields. Advisors had stopped fighting from the sidelines and joined open combat.",
+              "link": "Putting troops in danger made pulling out far harder politically."
+            },
+            {
+              "title": "Relentless Troop Escalation",
+              "detail": "US forces jumped to 184,000 by December 1965 and climbed to a peak of 536,000 during 1968. America had replaced Saigon's army as the main force fighting Hanoi.",
+              "link": "Each setback pushed commanders to ask for even more young drafted soldiers."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • DECISIVE CAUSE",
+        "winningNodeIndex": 1,
+        "headline": "Tonkin Opened the Floodgates",
+        "sub": "Advisers dug in — Tonkin legalised full US war",
+        "introSpoken": "Verdict: Tonkin opened the floodgates. Let's weigh all three.",
+        "counter": "Kennedy sending 16,000 advisers and backing Diem's overthrow already locked America into Vietnam."
+      }
+    },
+    {
+      "id": "lesson_7",
+      "lessonId": "lesson_7",
+      "kt": "KT 2.3",
+      "title": "Guerrilla Warfare vs US Tactics, 1965–68",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "Why Did US Firepower Fail Against Guerrillas?",
+      "hookSpoken": "Why did overwhelming US firepower fail against Vietcong guerrilla warfare between 1965 and 1968?",
+      "nodes": [
+        {
+          "tag": "VIETCONG TACTICS",
+          "headline": "Guerrillas, Tunnels & Trail",
+          "chips": [
+            "Booby traps & tunnels",
+            "Peasant village support",
+            "Ho Chi Minh Trail"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Vietcong fighters used booby traps and tunnels backed by loyal peasant village support, receiving weapons and rice steadily down the hidden Ho Chi Minh Trail.",
+          "judgementLine": "Denied US firepower a clear fixed target",
+          "judgementSpoken": "Most decisively, point one, guerrilla stealth denied superior American firepower any clear fixed target.",
+          "boost": [
+            "Punji stakes & ambushes",
+            "Hidden Cu Chi clinics",
+            "Bicycle supply teams"
+          ],
+          "boostDetails": [
+            {
+              "title": "Ambush & Booby Trap Warfare",
+              "detail": "Outgunned by US helicopters, Vietcong fighters avoided open battles and struck swiftly at night. Concealed bamboo punji stakes and tripwire grenades maimed patrols and wrecked American morale.",
+              "link": "Fear of unseen traps kept US soldiers stressed on every quiet march."
+            },
+            {
+              "title": "Life Beneath Cu Chi Tunnels",
+              "detail": "Near Saigon, guerrillas dug sprawling Cu Chi tunnels hiding workshops, sleeping rooms, and field clinics beneath jungle soil. Tiny trapdoors shielded fighters safely from overhead bombs.",
+              "link": "Underground bases let rebels vanish moments after attacking nearby US camps."
+            },
+            {
+              "title": "Rebuilding the Ho Chi Minh Trail",
+              "detail": "Ho Chi Minh called guerrillas fish inside a sea of peasant support. Across Laos and Cambodia, crews pushed heavy rifles on bicycles and repaired bombed tracks every night.",
+              "link": "Constant supplies meant air strikes could never starve southern resistance out."
+            }
+          ]
+        },
+        {
+          "tag": "US TACTICS",
+          "headline": "Search, Destroy & Chemicals",
+          "chips": [
+            "Search and Destroy",
+            "Zippo raids & napalm",
+            "Agent Orange poison"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, US Search and Destroy sweeps relied on brutal Zippo raids, burning napalm and Agent Orange poison, wrecking farmland and driving furious survivors toward rebels.",
+          "judgementLine": "Won ground briefly while losing hearts",
+          "judgementSpoken": "On point two, brutal tactics won ground briefly while steadily losing ordinary villagers' hearts.",
+          "boost": [
+            "Westmoreland body count",
+            "25,000 civilians a year",
+            "20m gallons defoliant"
+          ],
+          "boostDetails": [
+            {
+              "title": "Measuring War by Body Counts",
+              "detail": "General William Westmoreland fought a slow war counted strictly in enemy dead. Huey helicopters swept hamlets in Search and Destroy raids, yet fighters slipped back once troops flew away.",
+              "link": "Chasing body counts hid the truth that Saigon never secured rural villages."
+            },
+            {
+              "title": "Zippo Raids Alienated Farmers",
+              "detail": "Unable to spot rebels among ordinary farmers, anxious US soldiers burned huts with petrol lighters and torched stored rice. Roughly 25,000 innocent civilians died each year.",
+              "link": "Wrecking family homes drove grieving survivors directly into Vietcong ranks."
+            },
+            {
+              "title": "Napalm & Agent Orange Damage",
+              "detail": "Aircraft dropped sticky burning napalm and sprayed twenty million gallons of Agent Orange to strip leaves away. Toxins poisoned farmland and caused cancers without cutting supply lines.",
+              "link": "Poisoned land left lasting hatred against American forces for generations."
+            }
+          ]
+        },
+        {
+          "tag": "HUMAN RESOLVE",
+          "headline": "Lived Endurance on the Trail",
+          "chips": [
+            "Dr Đặng Thùy Trâm",
+            "Wartime field diary",
+            "Bomb-proof resilience"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, Dr Đặng Thùy Trâm revealed civilian experience along the trail, leaving a wartime field diary capturing quiet courage and bomb-proof resilience.",
+          "judgementLine": "Proved bombs could not break human will",
+          "judgementSpoken": "On point three, everyday medical courage proved heavy bombing could not break human will.",
+          "boost": [
+            "Quang Ngai jungle clinic",
+            "Field diary endurance",
+            "Saved by US translator"
+          ],
+          "boostDetails": [
+            {
+              "title": "Treating Wounded by Torchlight",
+              "detail": "From 1968 to 1970, twenty-five-year-old Hanoi doctor Đặng Thùy Trâm worked inside hidden Quang Ngai huts. She operated using scarce bandages while bombers shook the forest above.",
+              "link": "Quiet medical duty saved fighters and inspired communities to endure hardship."
+            },
+            {
+              "title": "Voice Inside Her Field Diary",
+              "detail": "Her wartime field diary recorded exhaustion, homesickness, and fierce belief in defending Vietnam's independence. It shows civilian resolve far beyond simple battle maps or bomb totals.",
+              "link": "Primary diaries reveal why US leaders misjudged Vietnamese willpower so badly."
+            },
+            {
+              "title": "Preserved After Her 1970 Death",
+              "detail": "After troops killed Dr Trâm in 1970, an American translator refused orders to burn her notebooks. Returning them decades later turned a private diary into a famous witness account.",
+              "link": "Human stories help explain endurance unmatched by foreign troops on short tours."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • DECISIVE CAUSE",
+        "winningNodeIndex": 0,
+        "headline": "Guerrilla Tactics Beat Firepower",
+        "sub": "US bombs hit trees — guerrillas held villages and trails",
+        "introSpoken": "Verdict: guerrilla tactics beat firepower. Let's weigh all three.",
+        "counter": "US Search and Destroy raids and Agent Orange did more damage by turning peaceful farmers against America."
+      }
+    },
+    {
+      "id": "lesson_8",
+      "lessonId": "lesson_8",
+      "kt": "KT 2.4",
+      "title": "Tet Offensive & My Lai Massacre, 1968",
+      "lens": "consequence",
+      "lensLabel": "3 IMPACTS + KEY IMPACT",
+      "hookQuestion": "Why Did Tet and My Lai Shatter US Support?",
+      "hookSpoken": "Why did the 1968 Tet Offensive and My Lai Massacre shatter American belief in victory?",
+      "nodes": [
+        {
+          "tag": "JAN–FEB 1968",
+          "headline": "Tet Offensive Surprise & Loss",
+          "chips": [
+            "Tet Offensive (Jan 1968)",
+            "Saigon & Hue attacked",
+            "40,000 Vietcong killed"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, in January 1968's Tet Offensive, surprise fighters attacked Saigon and Hue, yet heavy losses left roughly 40,000 Vietcong killed across South Vietnam.",
+          "judgementLine": "Military defeat yet giant political shock",
+          "judgementSpoken": "On point one, Tet was a battlefield defeat yet delivered a massive political shock.",
+          "boost": [
+            "Khe Sanh decoy battle",
+            "US Embassy & Hue live",
+            "40,000 fighters lost"
+          ],
+          "boostDetails": [
+            {
+              "title": "Decoy Attack at Khe Sanh",
+              "detail": "General Vo Nguyen Giap first besieged remote Khe Sanh to pull US units away from busy cities. On 31 January 1968, fighters broke the New Year truce nationwide.",
+              "link": "Clever deception caught American commanders completely off guard in major cities."
+            },
+            {
+              "title": "Embassy Compound Filmed Live",
+              "detail": "Nineteen Vietcong attackers blasted into Saigon's US Embassy compound as television crews filmed bullets flying. In Hue, northern troops held the citadel twenty-five days and executed thousands.",
+              "link": "Live scenes of chaos contradicted official claims that victory lay close."
+            },
+            {
+              "title": "Heavy Cost for Southern Rebels",
+              "detail": "US and South Vietnamese troops killed roughly 40,000 fighters and crushed hope of a southern uprising. After Tet, Hanoi's regular army carried most of the remaining war.",
+              "link": "Communists lost the battle tactically yet won a decisive shockwave in America."
+            }
+          ]
+        },
+        {
+          "tag": "FEB–MAR 1968",
+          "headline": "TV Shock & Johnson Quits",
+          "chips": [
+            "Walter Cronkite shock",
+            "Credibility gap grew",
+            "LBJ quit race (Mar 1968)"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, Walter Cronkite's television shock meant the credibility gap grew, so LBJ quit the race in March 1968 rather than seek re-election.",
+          "judgementLine": "Ended US goal of total battlefield win",
+          "judgementSpoken": "Most decisively, point two, that decision ended total war hopes and triggered the opening of peace talks.",
+          "boost": [
+            "Mired in stalemate TV",
+            "206,000 troops request",
+            "31 March TV broadcast"
+          ],
+          "boostDetails": [
+            {
+              "title": "Cronkite's 27 February Broadcast",
+              "detail": "After visiting ruined Hue, CBS anchor Walter Cronkite told millions the war looked mired in stalemate. Johnson reportedly sighed that losing Cronkite meant losing ordinary Middle America.",
+              "link": "Respected television voices broke official spin far faster than campus marches."
+            },
+            {
+              "title": "New Hampshire & Troop Demand",
+              "detail": "Anti-war senator Eugene McCarthy stunned Johnson in New Hampshire's primary vote. Days later, Westmoreland asked for 206,000 extra troops, alarming exhausted advisers inside the White House.",
+              "link": "Escalation suddenly looked politically ruinous even inside Johnson's own party."
+            },
+            {
+              "title": "31 March Peace Announcement",
+              "detail": "On 31 March 1968, Johnson curbed bombing over northern Vietnam, offered peace talks, and withdrew from the presidential race. American aims shifted quietly from winning to exiting.",
+              "link": "Tet directly ended escalation and drove the White House toward negotiation."
+            }
+          ]
+        },
+        {
+          "tag": "1968–1969",
+          "headline": "My Lai Massacre & Exposure",
+          "chips": [
+            "My Lai (16 Mar 1968)",
+            "Hugh Thompson rescue",
+            "1969 press exposure"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, at My Lai on 16 March 1968, Lieutenant William Calley's troops killed villagers before Warrant Officer Hugh Thompson's rescue; 1969 press exposure shocked America.",
+          "judgementLine": "Destroyed moral support for the war",
+          "judgementSpoken": "On point three, exposing My Lai shattered remaining moral backing for staying in Vietnam.",
+          "boost": [
+            "500 unarmed villagers",
+            "Thompson saved 10 lives",
+            "1969 Hersh press leak"
+          ],
+          "boostDetails": [
+            {
+              "title": "Four Hours Inside My Lai",
+              "detail": "Expecting tough ambush fire, Charlie Company entered My Lai on 16 March 1968 and found only women, elders, and children. Under Lieutenant Calley, troops killed roughly 500 unarmed civilians.",
+              "link": "No shots hit US troops, proving the killings were deliberate atrocity."
+            },
+            {
+              "title": "Thompson's Scout Chopper Rescue",
+              "detail": "Pilot Hugh Thompson landed between bleeding villagers and firing US troops. He ordered his gunner to defend survivors, lifting ten civilians out alive and reporting the crime.",
+              "link": "His courage exposed army leaders who chose silence over swift justice."
+            },
+            {
+              "title": "1969 Leak Shattered US Claims",
+              "detail": "Officers hid the crime until veteran Ronald Ridenhour alerted Congress and journalist Seymour Hersh published details in November 1969. Global anger shattered America's claim to defend freedom.",
+              "link": "Graphic photographs turned doubtful moderates firmly against staying in Vietnam."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY IMPACT",
+        "winningNodeIndex": 1,
+        "headline": "TV Shock Broke Political Will",
+        "sub": "Tet beat US optimism — My Lai killed US moral standing",
+        "introSpoken": "Verdict: TV shock broke political will. Let's weigh all three.",
+        "counter": "The 1969 exposure of the My Lai Massacre dealt the deepest lasting blow to America's image worldwide."
+      }
+    },
+    {
+      "id": "lesson_9",
+      "lessonId": "lesson_9",
+      "kt": "KT 3.1",
+      "title": "Vietnamisation, Cambodia & Laos, 1969–72",
+      "lens": "consequence",
+      "lensLabel": "3 IMPACTS + KEY IMPACT",
+      "hookQuestion": "Why Did Nixon Widen War While Pulling Out?",
+      "hookSpoken": "Why did President Nixon widen the war into Cambodia and Laos while withdrawing US troops?",
+      "nodes": [
+        {
+          "tag": "1969–1972",
+          "headline": "Vietnamisation & ARVN Limits",
+          "chips": [
+            "Vietnamisation policy",
+            "US troops under 30,000",
+            "ARVN stayed fragile"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Nixon and Henry Kissinger's Vietnamisation policy cut US troops under 30,000 while training Saigon's army, yet ARVN forces stayed fragile and corrupt.",
+          "judgementLine": "Cut US deaths yet left weak allies",
+          "judgementSpoken": "On point one, cutting American troops eased home pressure without strengthening weak southern allies.",
+          "boost": [
+            "Peace with Honour aim",
+            "Phoenix Programme raids",
+            "Corrupt ARVN officers"
+          ],
+          "boostDetails": [
+            {
+              "title": "Nixon's Peace with Honour",
+              "detail": "Winning election in 1968, Nixon promised Peace with Honour rather than swift surrender. Under his doctrine, Asian allies supplied ground troops while America offered weapons, cash, and planes.",
+              "link": "Protecting US Cold War credibility ruled out leaving South Vietnam instantly."
+            },
+            {
+              "title": "CIA Phoenix Programme",
+              "detail": "Alongside troop withdrawals, the CIA backed the Phoenix Programme to hunt suspected Vietcong agents in southern villages. Heavy-handed raids arrested innocents and failed to crush rebel networks.",
+              "link": "Covert sweeps could not build honest local loyalty for Saigon's rulers."
+            },
+            {
+              "title": "Training Could Not Fix Morale",
+              "detail": "Modern tanks and helicopters never cured ARVN's corrupt leaders, low pay, or high desertion rates. Remaining US soldiers grew bitter and avoided risking their lives in a fading war.",
+              "link": "Superior gear failed when southern conscripts lacked Vietcong determination."
+            }
+          ]
+        },
+        {
+          "tag": "1969–1971",
+          "headline": "Cambodia & Laos Expansion",
+          "chips": [
+            "Operation Menu (1969)",
+            "Cambodia raid (1970)",
+            "Laos incursion (1971)"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, expanding war via 1969's Operation Menu bombing, the 1970 Cambodia raid and 1971 Laos incursion destabilised neighbours and sparked huge US campus protests.",
+          "judgementLine": "Destabilised neighbours and inflamed home",
+          "judgementSpoken": "Most decisively, point two, wider war destabilised neighbours and inflamed fierce anger at home.",
+          "boost": [
+            "Faked B-52 flight logs",
+            "Khmer Rouge recruited",
+            "Lam Son 719 panic"
+          ],
+          "boostDetails": [
+            {
+              "title": "Secret Operation Menu Raids",
+              "detail": "From March 1969, B-52 bombers struck neutral Cambodia 3,600 times, dropping 110,000 tons of bombs. Officers faked flight logs so neither voters nor Congress learned about the secret campaign.",
+              "link": "Lying to lawmakers deepened fury once secret bombing finally became public."
+            },
+            {
+              "title": "1970 Raid Fed Khmer Rouge",
+              "detail": "In April 1970, Nixon sent US and ARVN troops into Cambodia to smash border camps. Shattered villages drove frightened peasants straight toward Pol Pot's brutal Khmer Rouge rebels.",
+              "link": "Widening the conflict triggered lasting ruin far beyond Vietnam's borders."
+            },
+            {
+              "title": "1971 Laos Retreat Exposed ARVN",
+              "detail": "Operation Lam Son 719 sent ARVN divisions into Laos during 1971 without US infantry support. Heavy losses caused panicked retreats, exposing southern weakness before Hanoi's armies.",
+              "link": "Laos proved Vietnamisation still relied heavily on American air protection."
+            }
+          ]
+        },
+        {
+          "tag": "1972",
+          "headline": "Madman, Summits & Linebacker",
+          "chips": [
+            "Madman Theory bluff",
+            "China & USSR diplomacy",
+            "Linebacker I & II raids"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, Nixon's Madman Theory bluff joined China and USSR diplomacy before Linebacker I and II raids, including Christmas bombing, pushed envoys back to Paris.",
+          "judgementLine": "Forced talks without winning the war",
+          "judgementSpoken": "On point three, summits and bombing forced talks without ever delivering lasting southern victory.",
+          "boost": [
+            "Beijing summit (Feb 1972)",
+            "1972 Easter Offensive",
+            "Christmas Bombing raids"
+          ],
+          "boostDetails": [
+            {
+              "title": "Splitting China & the USSR",
+              "detail": "In February 1972, Nixon visited Mao Zedong in Beijing, then flew to Moscow months later. Exploiting rivalry between both communist giants pushed them to urge Hanoi toward compromise.",
+              "link": "Superpower diplomacy achieved more leverage than years of jungle bombing."
+            },
+            {
+              "title": "Madman Theory & Easter Fight",
+              "detail": "Nixon hoped Hanoi would fear he might use extreme force unpredictably. When North Vietnam launched its 1972 Easter Offensive, Nixon mined northern harbours and started Linebacker I.",
+              "link": "Stopping Hanoi's push relied on massive US air power, not ARVN strength."
+            },
+            {
+              "title": "Eleven Days of Christmas Bombs",
+              "detail": "After talks stalled in December 1972, Linebacker II struck Hanoi's factories and railways for eleven days. Exhausted delegates returned to Paris in January 1973, signing terms close to before.",
+              "link": "Severe raids bought an exit deal rather than genuine long-term victory."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY IMPACT",
+        "winningNodeIndex": 1,
+        "headline": "Wider War Backfired Worst",
+        "sub": "Withdrawals eased pressure — Cambodia & Laos wrecked trust",
+        "introSpoken": "Verdict: wider war backfired worst. Let's weigh all three.",
+        "counter": "Linebacker II and diplomacy with China and the USSR mattered more because they finally unlocked Paris peace."
+      }
+    },
+    {
+      "id": "lesson_10",
+      "lessonId": "lesson_10",
+      "kt": "KT 3.2",
+      "title": "US Media, Anti-War Protests & Kent State",
+      "lens": "importance",
+      "lensLabel": "3 WAYS IT MATTERED + VERDICT",
+      "hookQuestion": "How Deeply Did Protest Weaken the War Effort?",
+      "hookSpoken": "How deeply did US media coverage, anti-war protests and Kent State weaken the war effort?",
+      "nodes": [
+        {
+          "tag": "1965–1968",
+          "headline": "TV War & Fulbright Hearings",
+          "chips": [
+            "Living-room war on TV",
+            "Fulbright Hearings",
+            "Veterans threw medals"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, television brought America's living-room war on TV home nightly, while sharp criticism at the Fulbright Hearings and veterans who threw medals cracked official claims.",
+          "judgementLine": "Turned distant combat into nightly doubt",
+          "judgementSpoken": "On point one, evening broadcasts turned a distant war into nightly doubt at home.",
+          "boost": [
+            "No wartime censorship",
+            "Doubt inside Congress",
+            "Capitol medal protest"
+          ],
+          "boostDetails": [
+            {
+              "title": "Uncensored Reporting on TV",
+              "detail": "Unlike World War Two, reporters in Vietnam rode US helicopters without strict army censorship. Families watched blood, body bags, and ruined villages directly during evening dinners.",
+              "link": "Raw pictures challenged upbeat military briefings night after night."
+            },
+            {
+              "title": "Televised Fulbright Hearings",
+              "detail": "Senator J. William Fulbright aired Senate hearings packed with blunt criticism from former diplomats and generals. Millions watched respected insiders question whether Vietnam served US interests.",
+              "link": "Elite doubts made protesting the war look patriotic rather than extreme."
+            },
+            {
+              "title": "Veterans Against the War",
+              "detail": "Wounded soldiers in Vietnam Veterans Against the War tossed their combat medals onto Capitol steps. Seeing former fighters reject the war hit pro-war arguments hard.",
+              "link": "First-hand veterans carried far greater weight than angry student slogans."
+            }
+          ]
+        },
+        {
+          "tag": "1967–1971",
+          "headline": "Draft, Kent State & Leaks",
+          "chips": [
+            "Draft & Muhammad Ali",
+            "Kent State (May 1970)",
+            "Pentagon Papers (1971)"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, draft inequality, civil rights protests, Muhammad Ali and student marches peaked at Kent State University shootings in May 1970 and 1971 Pentagon Papers.",
+          "judgementLine": "United campus anger with public mistrust",
+          "judgementSpoken": "Most decisively, point two, campus gunfire and leaked secrets united public anger with Congress.",
+          "boost": [
+            "50,000 fled to Canada",
+            "Kent State (4 May 1970)",
+            "Ellsberg's 47 volumes"
+          ],
+          "boostDetails": [
+            {
+              "title": "Unfair Draft & Moral Refusal",
+              "detail": "College deferments spared wealthier youths while working-class and Black men died at higher rates. Boxer Muhammad Ali refused call-up in 1967, and over 50,000 Americans fled into Canada.",
+              "link": "Draft inequality tied Vietnam directly to America's fierce civil rights struggle."
+            },
+            {
+              "title": "Kent State & Jackson State",
+              "detail": "After Nixon invaded Cambodia, four hundred colleges shut in protest. On 4 May 1970, National Guardsmen fired sixty-seven shots at Kent State, killing four unarmed students.",
+              "link": "Eleven days later, police killed two Black students at Jackson State, shocking America."
+            },
+            {
+              "title": "1971 Pentagon Papers Leak",
+              "detail": "Analyst Daniel Ellsberg leaked forty-seven secret volumes showing four presidents hid escalation plans. The Supreme Court backed press freedom, and Congress scrapped the Tonkin Resolution.",
+              "link": "Written proof of deceit destroyed remaining patience inside Congress."
+            }
+          ]
+        },
+        {
+          "tag": "1969–1972",
+          "headline": "Silent Majority Backlash",
+          "chips": [
+            "Silent Majority (1969)",
+            "Hard Hat NYC clash",
+            "Nixon won 1972 vote"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, backlash backed Nixon's 1969 Silent Majority appeal, sparking the New York City Hard Hat clash before Nixon won the 1972 vote by a landslide.",
+          "judgementLine": "Divided voters while slowing withdrawal",
+          "judgementSpoken": "On point three, voter backlash divided America and slowed withdrawal to Nixon's own timetable.",
+          "boost": [
+            "Anger at militant flags",
+            "May 1970 Hard Hat clash",
+            "1972 landslide victory"
+          ],
+          "boostDetails": [
+            {
+              "title": "Why Ordinary Voters Pushed Back",
+              "detail": "Many blue-collar families resented small groups waving Vietcong flags or insulting drafted soldiers. They viewed loud campus strikes as spoiled students disrespecting ordinary troops.",
+              "link": "Protest excesses accidentally drove moderate voters closer toward Nixon."
+            },
+            {
+              "title": "Nixon's Silent Majority Speech",
+              "detail": "In November 1969, Nixon asked the quiet Silent Majority to back his slow withdrawal plan. In May 1970, New York construction workers physically attacked anti-war marchers.",
+              "link": "Appealing to order helped the White House blunt massive street demonstrations."
+            },
+            {
+              "title": "Nixon's 1972 Re-Election",
+              "detail": "Nixon crushed anti-war rival George McGovern across almost every state in November 1972. Protesters raised pressure yet never forced an immediate pullout before Paris talks ended.",
+              "link": "Deep national division shaped how slowly America exited rather than instant surrender."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • BIGGEST SHIFT",
+        "winningNodeIndex": 1,
+        "headline": "Kent State & Leaks Broke Trust",
+        "sub": "TV sparked doubt — gunfire and secrets moved Congress",
+        "introSpoken": "Verdict: Kent State and leaks broke trust. Let's weigh all three.",
+        "counter": "Television's living-room war started the collapse first by shattering optimistic briefings in millions of homes."
+      }
+    },
+    {
+      "id": "lesson_11",
+      "lessonId": "lesson_11",
+      "kt": "KT 3.3",
+      "title": "Paris Peace Accords & Fall of Saigon, 1973–75",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "Why Did Saigon Collapse So Fast in 1975?",
+      "hookSpoken": "Why did South Vietnam collapse so rapidly after the 1973 Paris Peace Accords?",
+      "nodes": [
+        {
+          "tag": "JAN 1973",
+          "headline": "Flawed Paris Peace Accords",
+          "chips": [
+            "Paris Accords (Jan 1973)",
+            "Kissinger, Tho & Binh",
+            "100,000 troops stayed"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Paris Accords signed in January 1973 by Henry Kissinger, Le Duc Tho and Nguyễn Thị Bình secured the return of US prisoners, yet 100,000 troops stayed.",
+          "judgementLine": "Paused combat without securing the South",
+          "judgementSpoken": "On point one, leaving northern divisions inside the South paused combat without securing peace.",
+          "boost": [
+            "Four-party Paris signing",
+            "Thieu's secret US pledge",
+            "60-day exit timetable"
+          ],
+          "boostDetails": [
+            {
+              "title": "Four-Party Signature in Paris",
+              "detail": "Signed on 27 January 1973 by Kissinger, Le Duc Tho, and southern diplomat Nguyễn Thị Bình, the deal ended direct US fighting. Hanoi freed 591 prisoners under Operation Homecoming.",
+              "link": "Every side signed to gain breathing space rather than permanent compromise."
+            },
+            {
+              "title": "Nixon's Secret Pledge to Thieu",
+              "detail": "President Nguyen Van Thieu resisted signing until Nixon secretly promised renewed US bombing if Hanoi attacked. That promise held zero legal force without congressional approval.",
+              "link": "Saigon relied on a private presidential promise that soon vanished completely."
+            },
+            {
+              "title": "Dangerous Troops Left Inside South",
+              "detail": "The accord gave US forces sixty days to exit while letting over 100,000 North Vietnamese troops remain inside South Vietnam. Hanoi paused only to rebuild fuel and supply depots.",
+              "link": "No truce could survive once well-armed northern divisions waited inside southern territory."
+            }
+          ]
+        },
+        {
+          "tag": "1973–1974",
+          "headline": "Exit, Watergate & Aid Cuts",
+          "chips": [
+            "US exit (29 Mar 1973)",
+            "Watergate forced Nixon",
+            "War Powers Act (1973)"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, after the US exit on 29 March 1973, Watergate forced Nixon out while the 1973 War Powers Act and aid cuts left Saigon exposed.",
+          "judgementLine": "Removed the lifeline keeping Saigon alive",
+          "judgementSpoken": "Most decisively, point two, Watergate and aid cuts removed the lifeline keeping Saigon alive.",
+          "boost": [
+            "Case-Church ban (1973)",
+            "Nixon quit (Aug 1974)",
+            "ARVN lacked fuel & parts"
+          ],
+          "boostDetails": [
+            {
+              "title": "Final Withdrawal & Homecoming",
+              "detail": "On 29 March 1973, America's last combat units left Saigon as cheering crowds greeted returning POWs at home. Only a small squad of Marine guards stayed at the embassy.",
+              "link": "To ordinary American voters, Vietnam felt completely closed and finished."
+            },
+            {
+              "title": "Watergate & Case-Church Ban",
+              "detail": "Disgraced by the Watergate cover-up, Nixon resigned in August 1974, handing power to Gerald Ford. Congress passed the Case-Church Amendment banning fresh combat or bombing across Indochina.",
+              "link": "Presidential promises to defend South Vietnam became legally impossible to keep."
+            },
+            {
+              "title": "War Powers Act & Aid Cuts",
+              "detail": "Congress passed the 1973 War Powers Act over Nixon's veto, demanding approval within sixty days of troop moves. Shrinking aid left ARVN desperately short of fuel, shells, and spare parts.",
+              "link": "Cutting money turned Hanoi's advantage in armour and morale into total victory."
+            }
+          ]
+        },
+        {
+          "tag": "APR 1975",
+          "headline": "Spring Offensive & Fall",
+          "chips": [
+            "1975 Spring Offensive",
+            "Frequent Wind airlift",
+            "Fall of Saigon (30 Apr)"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, Hanoi's 1975 Spring Offensive swept aside weak southern lines, sparking the Frequent Wind helicopter airlift before tanks forced the Fall of Saigon on 30 April.",
+          "judgementLine": "Finished thirty years of war in weeks",
+          "judgementSpoken": "On point three, rapid collapse ended thirty years of brutal fighting in just weeks.",
+          "boost": [
+            "Phuoc Long test (Jan 1975)",
+            "ARVN panic in Hue",
+            "Tank 843 smashed gates"
+          ],
+          "boostDetails": [
+            {
+              "title": "Testing US Nerve at Phuoc Long",
+              "detail": "In January 1975, northern general Van Tien Dung captured Phuoc Long near Saigon. Not one US bomber responded, proving Washington would never rescue Thieu again.",
+              "link": "Zero American reaction green-lit Hanoi's full assault months ahead of schedule."
+            },
+            {
+              "title": "ARVN Panic Through Hue & Da Nang",
+              "detail": "Launching in March 1975, northern tanks overwhelmed fuel-starved ARVN troops. Chaotic retreat orders sparked mass panic along southern highways as terrified refugees flooded south.",
+              "link": "Low morale and poor leadership accelerated Saigon's collapse to just fifty-five days."
+            },
+            {
+              "title": "Operation Frequent Wind & Tank 843",
+              "detail": "On 29 April 1975, helicopters lifted over 7,000 Americans and allies onto ships like USS Midway. Next day, northern Tank 843 smashed Saigon's palace gates, renaming it Ho Chi Minh City.",
+              "link": "Victory united Vietnam under communist rule after thirty brutal years."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • DECISIVE CAUSE",
+        "winningNodeIndex": 1,
+        "headline": "US Exit & Aid Cuts Doomed Saigon",
+        "sub": "Paris left the trap — Watergate stopped rescue",
+        "introSpoken": "Verdict: US exit and aid cuts doomed Saigon. Let's weigh all three.",
+        "counter": "The January 1973 Paris Peace Accords mattered most because leaving 100,000 northern troops inside South Vietnam made attack certain."
+      }
+    },
+    {
+      "id": "lesson_12",
+      "lessonId": "lesson_12",
+      "kt": "KT 3.4",
+      "title": "Why the USA Failed in Vietnam & Legacy",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "Why Did the USA Lose the Vietnam War?",
+      "hookSpoken": "Why did the world's mightiest superpower fail in Vietnam between 1954 and 1975?",
+      "nodes": [
+        {
+          "tag": "NORTHERN STRENGTH",
+          "headline": "Guerrillas, Unity & Backing",
+          "chips": [
+            "Nationalist commitment",
+            "Vietcong guerrilla skill",
+            "USSR & China supplies"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, nationalist commitment and Vietcong guerrilla skill pitted local will against US might, backed by Soviet USSR, China and Chinese supplies down hidden trails.",
+          "judgementLine": "Fought for survival, not just containment",
+          "judgementSpoken": "Most decisively, point one, fighting for national survival outlasted America's limited Cold War commitment.",
+          "boost": [
+            "12-month US tour gap",
+            "Soviet & Chinese weapons",
+            "Bombing failed in North"
+          ],
+          "boostDetails": [
+            {
+              "title": "Survival Versus Limited War",
+              "detail": "US troops served twelve-month tours fighting a limited Cold War test of containment. Vietnamese fighters battled for thirty years to unite and free their own homeland.",
+              "link": "Different stakes meant Hanoi could outlast American voters and presidents."
+            },
+            {
+              "title": "Soviet & Chinese Weapons Aid",
+              "detail": "Moscow and Beijing poured radar, surface-to-air missiles, rifles, artillery, and vital rice into North Vietnam. Porters kept supplies flowing down jungle routes despite constant bombing.",
+              "link": "Foreign aid replaced shattered equipment so guerrilla warfare never ran dry."
+            },
+            {
+              "title": "Why Bombing Failed to Break Will",
+              "detail": "Agricultural North Vietnam held few giant factory targets for US B-52 raids. Heavy attacks hardened local defiance rather than forcing Ho Chi Minh to surrender.",
+              "link": "High technology struggled badly against determined people hidden in rural terrain."
+            }
+          ]
+        },
+        {
+          "tag": "US & SAIGON FLAWS",
+          "headline": "Weak Tactics & Corrupt Allies",
+          "chips": [
+            "US tactical weaknesses",
+            "Corrupt Saigon regimes",
+            "Fragile ARVN morale"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, US tactical weaknesses alienated villagers, while corruption inside Saigon regimes left fragile ARVN morale unable to hold ground without American air support.",
+          "judgementLine": "Bombs wrecked villages and props failed",
+          "judgementSpoken": "On point two, flawed tactics wrecked villages while propping up weak southern governments failed.",
+          "boost": [
+            "Body counts & My Lai",
+            "Diem to Thieu corruption",
+            "McNamara's later regret"
+          ],
+          "boostDetails": [
+            {
+              "title": "Violent Tactics Lost Villagers",
+              "detail": "Body counts, Zippo raids, napalm, Agent Orange, and My Lai terrified ordinary southern farmers. Washington tried blasting rebels out rather than winning rural hearts and minds.",
+              "link": "Harsh tactics produced fresh recruits faster than bombers could kill them."
+            },
+            {
+              "title": "Corrupt Regimes & ARVN Weakness",
+              "detail": "From Diem to Thieu, US money propped up leaders known for rigged votes and family favouritism. Low pay and high ARVN desertions drained southern fighting strength.",
+              "link": "Even billions in US tanks could not make unpopular governments defend themselves."
+            },
+            {
+              "title": "Misreading Local Nationalism",
+              "detail": "Former Defence Secretary Robert McNamara later admitted America misread a nationalist struggle as pure Cold War expansion. Treating Vietnam as a domino caused fatal errors.",
+              "link": "Wrong assumptions drove leaders deeper into a war they could not win."
+            }
+          ]
+        },
+        {
+          "tag": "HOME & LEGACY",
+          "headline": "Protests, Cost & Long Legacy",
+          "chips": [
+            "US media opposition",
+            "58,000 US dead & wall",
+            "2–3m dead & Syndrome"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, US media opposition rose alongside 58,000 US dead on the wall, 2 to 3 million Indochinese dead, Agent Orange devastation, refugees and Vietnam Syndrome.",
+          "judgementLine": "Broke US unity and reshaped foreign war",
+          "judgementSpoken": "On point three, massive human, economic and political legacy broke unity and reshaped future foreign wars.",
+          "boost": [
+            "$168bn budget drain",
+            "Boat people refugees",
+            "Vietnam Syndrome caution"
+          ],
+          "boostDetails": [
+            {
+              "title": "Home-Front & Budget Strain",
+              "detail": "Vietnam drained $168 billion from US budgets, fuelling inflation and starving reforms at home. Nightly television, Kent State, and leaked secrets destroyed trust inside Congress.",
+              "link": "Democratic leaders could not sustain endless cost without steady public backing."
+            },
+            {
+              "title": "Human Cost Across Indochina",
+              "detail": "Roughly 2–3 million Indochinese died across Vietnam, Cambodia, and Laos, while millions fled as refugees. Toxic Agent Orange poisoned farmland and newborn children for decades.",
+              "link": "Local devastation far dwarfed the losses remembered on America's black memorial wall."
+            },
+            {
+              "title": "Birth of the Vietnam Syndrome",
+              "detail": "Over 58,000 US names line the Vietnam Veterans Memorial Wall in Washington. Defeat created the Vietnam Syndrome, making leaders wary of sending ground troops abroad.",
+              "link": "Memories of Vietnam shaped US military caution for decades after 1975."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • DECISIVE CAUSE",
+        "winningNodeIndex": 0,
+        "headline": "Resolve & Aid Beat Superpower Might",
+        "sub": "US flaws hurt badly — Vietnamese endurance outlasted all",
+        "introSpoken": "Verdict: resolve and aid beat superpower might. Let's weigh all three.",
+        "counter": "US media opposition and anti-war protest stopped America winning by stripping away Congress's money and backing."
+      }
+    }
+  ]
+}

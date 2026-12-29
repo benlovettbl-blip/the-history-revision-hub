@@ -204,7 +204,10 @@
       "examBoard": "AQA GCSE (9-1) History (8145)",
       "code": "8145/2B/C",
       "specFile": "aqa_8145_elizabethan_england.json",
-      "skipLesson0": false
+      "skipLesson0": false,
+      "metaSkillTopics": [
+        "KT4:1"
+      ]
     },
     "aqa_america_opportunity": {
       "examBoard": "AQA GCSE (9-1) History (8145)",
@@ -216,7 +219,10 @@
       "examBoard": "AQA GCSE (9-1) History (8145)",
       "code": "8145/2B/A",
       "specFile": "aqa_8145_norman_england.json",
-      "skipLesson0": false
+      "skipLesson0": false,
+      "metaSkillTopics": [
+        "KT4:1"
+      ]
     },
     "aqa_power_people": {
       "examBoard": "AQA GCSE (9-1) History (8145)",

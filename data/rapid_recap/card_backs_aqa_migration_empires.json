@@ -1,0 +1,854 @@
+{
+  "unitId": "aqa_migration_empires",
+  "schemaVersion": "v1-card-backs-1to1",
+  "lessons": {
+    "lesson_1": [
+      [
+        {
+          "title": "793 Lindisfarne raid",
+          "detail": "In June **793**, Norse raiders attacked **Lindisfarne Abbey**, seizing church silver, sacred books, and captives for distant slave markets.",
+          "link": "Early summer raids proved coastal monasteries lay open without shared defence."
+        },
+        {
+          "title": "Shallow river longships",
+          "detail": "Flexible **clinker-built hulls** crossed the North Sea, rowed deep inland up rivers, and beached quickly on **sandy riverbanks**.",
+          "link": "Fast vessels let raiders vanish long before English horsemen arrived."
+        },
+        {
+          "title": "Thin Nordic soils",
+          "detail": "Rocky hillsides and **thin soils** across Norway and western Denmark left younger sons eager for **fertile eastern England** farmland.",
+          "link": "Economic push pressures drove Vikings from brief piracy into permanent farming."
+        }
+      ],
+      [
+        {
+          "title": "878 Athelney marshes",
+          "detail": "After Guthrum’s **January 878** surprise attack at Chippenham, **King Alfred** hid inside flooded Somerset marshes near Athelney to regroup.",
+          "link": "Survival in Wessex kept independent Anglo-Saxon resistance alive against total defeat."
+        },
+        {
+          "title": "878 Battle of Edington",
+          "detail": "At **Edington (May 878)**, Alfred’s shield wall broke Guthrum’s army, forcing peace and **Christian baptism** with Alfred as sponsor.",
+          "link": "Decisive victory halted Danish conquest and forced a lasting border treaty."
+        },
+        {
+          "title": "Walled burh market towns",
+          "detail": "Alfred built fortified **market towns called burhs** within twenty miles of villages, rotating half his **peasant army** on guard.",
+          "link": "Planned defences stopped raiders and boosted safe local trade across Wessex."
+        }
+      ],
+      [
+        {
+          "title": "Watling Street border",
+          "detail": "Alfred’s treaties set the **Danelaw frontier** along Roman **Watling Street**, stretching northwest from London toward Chester across England.",
+          "link": "Splitting the realm turned warring raiders into settled northern landowners."
+        },
+        {
+          "title": "-by & -thorpe towns",
+          "detail": "East of Watling Street, **Danish laws**, outdoor thing courts, and village names ending in **-by and -thorpe** reshaped rural life.",
+          "link": "Village names prove Scandinavian families settled peacefully beside English neighbours."
+        },
+        {
+          "title": "Jorvik Coppergate crafts",
+          "detail": "Norse **Jorvik** workshops along **Coppergate** produced combs, amber jewellery, and coins, shipping English wool toward Baghdad and Byzantium.",
+          "link": "Booming international trade fused Viking migrants firmly into English urban wealth."
+        }
+      ]
+    ],
+    "lesson_2": [
+      [
+        {
+          "title": "1002 St Brice’s massacre",
+          "detail": "After heavy Danegeld tributes, **King Æthelred II** ordered the bloody **1002 St Brice’s Day** massacre of Danes living inside England.",
+          "link": "Brutal fear triggered full Danish invasion under Sweyn Forkbeard shortly after."
+        },
+        {
+          "title": "1016 Cnut won throne",
+          "detail": "Sweyn’s son **King Cnut** won the English crown in **1016**, dismissing costly paid fleets and ruling alongside English earls.",
+          "link": "Danish kingship ended decades of devastating raids through steady royal rule."
+        },
+        {
+          "title": "North Sea Empire trade",
+          "detail": "From **1016 to 1035**, Cnut linked England, Denmark, and Norway inside a **North Sea Empire**, enriching London and York merchants.",
+          "link": "Safe northern sea lanes pulled England firmly into Scandinavian trading networks."
+        }
+      ],
+      [
+        {
+          "title": "Kept shire courts intact",
+          "detail": "Rather than smashing local order, **King Cnut** kept **English earls** and shire courts running across every county safely.",
+          "link": "Preserving old institutions let foreign kings govern smoothly without constant revolt."
+        },
+        {
+          "title": "Fair Anglo-Saxon laws",
+          "detail": "Cnut issued **fair laws** honouring older English customs while Queen **Emma of Normandy** backed native bishops and Winchester abbeys.",
+          "link": "Respecting local law and church blended Danish rulers with Anglo-Saxon society."
+        },
+        {
+          "title": "1086 Domesday tax list",
+          "detail": "William’s **1086 Domesday Book** used old English tax lists to record every farm, plough, and village value across England.",
+          "link": "Efficient inherited tax machinery financed Norman castles and royal wars reliably."
+        }
+      ],
+      [
+        {
+          "title": "1066 Stamford & Hastings",
+          "detail": "Harold beat **Harald Hardrada** at Stamford Bridge, then lost to **Duke William** on 14 October 1066 at Hastings.",
+          "link": "One autumn ended Scandinavian conquest and swung England decisively toward France."
+        },
+        {
+          "title": "1069–70 Harrying",
+          "detail": "Crushing Yorkshire revolts in **1069–70**, William burned crops and homes, seizing estates for roughly **200 Norman barons** holding French lands.",
+          "link": "Ruthless land seizure replaced native lords with cross-Channel French nobles."
+        },
+        {
+          "title": "500 castles & French law",
+          "detail": "Over **500 motte-and-bailey castles** secured shires while **Norman French** replaced Old English in royal courts, law, and stone cathedrals.",
+          "link": "Military power and French speech bound England to Europe for centuries."
+        }
+      ]
+    ],
+    "lesson_3": [
+      [
+        {
+          "title": "1154 Henry II crowned",
+          "detail": "Count Henry of Anjou inherited England in 1154 as **King Henry II**, assembling a sprawling **Angevin Empire** across western France.",
+          "link": "Cross-Channel inheritance stretched English rule from Scotland down toward Spain."
+        },
+        {
+          "title": "Eleanor’s Aquitaine",
+          "detail": "His **1152 marriage** to **Eleanor of Aquitaine** added rich Gascony, Poitou, and Bordeaux lands to Henry’s northern French territories.",
+          "link": "Dynastic marriage handed Henry more French land than France’s own king."
+        },
+        {
+          "title": "Gascon wine for wool",
+          "detail": "Barrels of **Gascon red wine** sailed from Bordeaux to Southampton and London, traded directly for **Cotswold wool** and Devon tin.",
+          "link": "Rich sea trade financed mercenary armies guarding fragile French borders."
+        }
+      ],
+      [
+        {
+          "title": "1169 Dermot sought aid",
+          "detail": "In **1169**, exiled Irish king **Dermot MacMurrough** recruited Anglo-Norman knights from Wales to help reclaim his lost Leinster kingdom.",
+          "link": "Foreign invitation opened England’s first permanent medieval military foothold in Ireland."
+        },
+        {
+          "title": "1170 Strongbow & Aoife",
+          "detail": "Warlord **Strongbow** married Dermot’s daughter **Aoife in 1170** and seized Waterford and Dublin, alarming Henry II across the sea.",
+          "link": "Rapid knightly conquest risked creating an independent Norman rival beside England."
+        },
+        {
+          "title": "1171 Henry at Waterford",
+          "detail": "Landing at **Waterford in 1171** with 4,000 troops, Henry asserted royal overlordship and planted English law inside **The Pale**.",
+          "link": "This colonial border sparked centuries of conflict with Gaelic Irish clans."
+        }
+      ],
+      [
+        {
+          "title": "1204 Château Gaillard",
+          "detail": "French king **Philip II** outspent John and seized **Château Gaillard** in March 1204, stripping Normandy, Anjou, and Brittany from England.",
+          "link": "Collapse of northern fortresses broke cross-Channel estates held since 1066."
+        },
+        {
+          "title": "1214 Battle of Bouvines",
+          "detail": "John’s expensive rescue alliance collapsed at the **Battle of Bouvines** in July 1214, leaving England holding only **Gascony** and Dublin.",
+          "link": "Costly defeat destroyed hopes of reconquering lost northern French territories."
+        },
+        {
+          "title": "1215 Magna Carta sealed",
+          "detail": "Drained by heavy **scutage war taxes**, angry barons cornered King John at Runnymede, sealing **Magna Carta** in June 1215.",
+          "link": "Defeat overseas forced monarchs to respect stronger baronial limits inside England."
+        }
+      ]
+    ],
+    "lesson_4": [
+      [
+        {
+          "title": "1337 Aquitaine seized",
+          "detail": "French king **Philip VI** seized Aquitaine in **1337**, threatening Flanders wool sales and provoking Edward III to claim France’s throne.",
+          "link": "Trade survival and dynastic pride triggered 116 years of cross-Channel war."
+        },
+        {
+          "title": "1346 Crécy longbows",
+          "detail": "Massed Welsh and English **longbows** shattered armoured French knights at **Crécy (1346)** and again at Poitiers ten years later.",
+          "link": "Early victories filled England with plunder and dreams of ruling France."
+        },
+        {
+          "title": "1347 Calais Wool Staple",
+          "detail": "After a harsh siege, English troops captured **walled Calais in 1347**, turning it into England’s prized **Wool Staple** port.",
+          "link": "Controlling Calais protected raw wool exports shipped closely toward Flanders towns."
+        }
+      ],
+      [
+        {
+          "title": "1429 Joan lifted Orléans",
+          "detail": "Peasant teenager **Joan of Arc** relieved besieged **Orléans in 1429**, inspiring fierce French pride that survived her 1431 execution.",
+          "link": "Renewed French morale began reversing Henry V’s sweeping wartime gains rapidly."
+        },
+        {
+          "title": "1435 Burgundy switched",
+          "detail": "Powerful **Burgundy** abandoned England in 1435, backing reunited French **King Charles VII** and modern royal gunpowder artillery forces.",
+          "link": "Losing its strongest ally left outnumbered English armies facing united France."
+        },
+        {
+          "title": "1453 Castillon defeat",
+          "detail": "French gunpowder cannons broke English troops at **Castillon in 1453**, stripping **Gascony** away and leaving only walled Calais overseas.",
+          "link": "Final defeat ended continental land wars and turned England permanently homeward."
+        }
+      ],
+      [
+        {
+          "title": "1362 Statute of Pleading",
+          "detail": "Parliament’s **1362 Statute of Pleading** ordered English law courts to use **spoken English** instead of Norman French during trials.",
+          "link": "Official court language pushed French out and boosted shared national identity."
+        },
+        {
+          "title": "Chaucer & Henry V",
+          "detail": "Poet **Geoffrey Chaucer** elevated English in The Canterbury Tales, while **Henry V** wrote royal battle dispatches in English.",
+          "link": "Literature and royal letters made English respectable across every social class."
+        },
+        {
+          "title": "Flemish weavers in cloth",
+          "detail": "Merchants settled **Flemish weavers** in towns like Lavenham, turning raw wool into valuable **finished woollen cloth** exported across Europe.",
+          "link": "Cloth wealth enriched guilds, funded parish churches, and grew merchant fleets."
+        }
+      ]
+    ],
+    "lesson_5": [
+      [
+        {
+          "title": "Drake & Raleigh raids",
+          "detail": "Shut out of Spanish treasure mines, captains **Francis Drake** and **Walter Raleigh** raided Spanish Atlantic fleets under royal licences.",
+          "link": "Stolen silver drew Tudor merchants westward toward profitable American sea routes."
+        },
+        {
+          "title": "1562 John Hawkins seized",
+          "detail": "In **1562**, Devon captain **John Hawkins** seized 300 West Africans in Sierra Leone, selling them illegally in Spanish colonies.",
+          "link": "One brutal voyage launched England’s profitable involvement in human trafficking."
+        },
+        {
+          "title": "Elizabeth lent ships",
+          "detail": "Queen **Elizabeth I** lent royal warships for **Hawkins’s later voyages**, tying the English Crown directly to transatlantic slaving profits.",
+          "link": "Royal sponsorship turned lone sea piracy into organised state-backed trade."
+        }
+      ],
+      [
+        {
+          "title": "1620s Barbados settled",
+          "detail": "From the **1620s**, English settlers planted small tobacco plots on **Barbados** before copying Dutch methods to grow profitable sugar cane.",
+          "link": "Permanent plantation colonies replaced fleeting coastal treasure raids across the Caribbean."
+        },
+        {
+          "title": "1655 Jamaica captured",
+          "detail": "In **1655**, Oliver Cromwell’s forces seized **Jamaica** from Spain, creating a vast new hub for expanding sugar estates.",
+          "link": "Capturing Jamaica multiplied British demand for enslaved West African field labour."
+        },
+        {
+          "title": "Harsh Slave Codes passed",
+          "detail": "By the **1660s**, planters replaced small farms with estates governed by **Slave Codes**, defining captives and children as lifelong property.",
+          "link": "Brutal colonial laws locked Caribbean sugar profits firmly to lifelong slavery."
+        }
+      ],
+      [
+        {
+          "title": "Bristol & Liverpool",
+          "detail": "Slaving and sugar wealth financed stone docks, shipyards, and refineries across **London, Bristol, and Liverpool**, feeding rum imports.",
+          "link": "Colonial exploitation reshaped major British port cities far from Caribbean fields."
+        },
+        {
+          "title": "Barclays & Lloyd’s",
+          "detail": "Plantation profits backed **Heywood’s and Barclays banks**, **Lloyd’s of London** insurers, Welsh copper smelters, early canals, and industrial factories.",
+          "link": "Caribbean money helped finance Britain’s expanding financial and manufacturing economy."
+        },
+        {
+          "title": "1807 & 1833 abolition",
+          "detail": "Writer **Olaudah Equiano** and MP William Wilberforce led campaigns winning the **1807 Slave Trade Act** and 1833 Abolition Act.",
+          "link": "Rising public outrage finally outlawed human trafficking across most British colonies."
+        }
+      ]
+    ],
+    "lesson_6": [
+      [
+        {
+          "title": "1585–87 Roanoke vanished",
+          "detail": "Sir Walter Raleigh funded **Roanoke** settlements in **1585 and 1587**, yet drought and Algonquian clashes left 115 settlers vanished.",
+          "link": "Loss proved single courtiers lacked funds to sustain distant Atlantic colonies."
+        },
+        {
+          "title": "1607 Jamestown built",
+          "detail": "In 1607, the joint-stock **Virginia Company** built **Jamestown** inside Chesapeake Bay on marshy land claimed from Chief Powhatan.",
+          "link": "Pooled merchant money launched Britain’s first lasting North American settlement."
+        },
+        {
+          "title": "1609–10 Starving Time",
+          "detail": "Built on malarial swamps while gentlemen hunted gold, **two-thirds of Jamestown died** during the harsh **1609–10 Starving Time**.",
+          "link": "Early disaster proved American colonies needed food crops rather than gold."
+        }
+      ],
+      [
+        {
+          "title": "Pocahontas maize gifts",
+          "detail": "Chief Powhatan’s daughter **Matoaka (Pocahontas)** brokered maize gifts and married **John Rolfe** in 1614, calming violent tensions briefly.",
+          "link": "Indigenous food aid kept starving Jamestown settlers alive through fragile winters."
+        },
+        {
+          "title": "1612 Rolfe sweet tobacco",
+          "detail": "Around 1612, **John Rolfe** grew smooth sweet tobacco; exports soared from 2,000 pounds to **500,000 pounds** within ten years.",
+          "link": "Profitable tobacco exports finally gave struggling Virginia a steady commercial lifeline."
+        },
+        {
+          "title": "Cod, masts & beaver furs",
+          "detail": "Further north, **Newfoundland cod**, tall **pine ship masts**, and Hudson’s Bay beaver furs linked British shipping westward reliably.",
+          "link": "Diverse natural resources expanded British Atlantic trade far beyond southern tobacco."
+        }
+      ],
+      [
+        {
+          "title": "1620 Mayflower Compact",
+          "detail": "In 1620, 102 **Pilgrim Fathers** sailed aboard the Mayflower, signing the **Mayflower Compact** pledging local self-government at Plymouth.",
+          "link": "Religious exile created tight-knit settler towns driven by shared local laws."
+        },
+        {
+          "title": "1630s Puritan families",
+          "detail": "During the 1630s, twenty thousand **Puritan families** crossed west to build orderly farming towns right across fertile **Massachusetts**.",
+          "link": "Family migration built stable northern communities growing steadily without royal gold."
+        },
+        {
+          "title": "4–7 year bound labour",
+          "detail": "Poor English, Scottish, and Irish **indentured servants** signed **four-to-seven-year unpaid contracts** clearing swamps before dying or winning land.",
+          "link": "Bound migrant labour powered tobacco growth until planters chose African slavery."
+        }
+      ]
+    ],
+    "lesson_7": [
+      [
+        {
+          "title": "1763 Proclamation line",
+          "detail": "George III’s **1763 Royal Proclamation** banned settlers from claiming Indigenous land west of the mountains, angering **George Washington**.",
+          "link": "Blocking frontier land angered wealthy colonists eager for western expansion profits."
+        },
+        {
+          "title": "1765 Stamp Act taxes",
+          "detail": "Buried in Seven Years’ War debt, London passed the **1765 Stamp Act**, sparking cries of **no taxation without representation**.",
+          "link": "Taxing unrepresented colonists turned local merchants fiercely against Westminster rule."
+        },
+        {
+          "title": "1773 Boston Tea Party",
+          "detail": "In **1773**, Patriots dressed as Mohawks dumped **342 chests** of taxed tea into Boston Harbour, provoking harsh port closures.",
+          "link": "Escalating protests united scattered colonies behind shared resistance to Britain."
+        }
+      ],
+      [
+        {
+          "title": "3,000-mile supply line",
+          "detail": "Orders, food, and reinforcements crossed **3,000 miles of Atlantic**, delaying British generals while **Washington** kept rebel troops united.",
+          "link": "Vast ocean distance wore down Britain’s army despite capturing key cities."
+        },
+        {
+          "title": "1777 Saratoga surrender",
+          "detail": "In October 1777, British General Burgoyne surrendered at **Saratoga**, convincing rival **France** to sign a war pact in 1778.",
+          "link": "One major rebel victory turned a colonial revolt into global war."
+        },
+        {
+          "title": "1781 Yorktown siege",
+          "detail": "French warships sealed **Chesapeake Bay** in October 1781, trapping Cornwallis at **Yorktown** with 8,000 troops and ending resistance.",
+          "link": "Lost command of the sea forced Britain into permanent 1783 defeat."
+        }
+      ],
+      [
+        {
+          "title": "80,000 white Loyalists",
+          "detail": "After 1783, roughly **80,000 white Loyalists** fled rebel reprisals aboard British ships, resettling mainly across **Nova Scotia** and Canada.",
+          "link": "Defeat triggered major loyalist migrations strengthening Britain’s remaining Canadian colonies."
+        },
+        {
+          "title": "3,000 Black Loyalists",
+          "detail": "Around **3,000 freed Black Loyalists** escaped former masters aboard British vessels, building new homes in **Canada and Sierra Leone**.",
+          "link": "Promises of freedom shifted wartime allies permanently around the Atlantic basin."
+        },
+        {
+          "title": "Botany Bay & India pivot",
+          "detail": "Losing **Georgia gaols** pushed convicts to **Botany Bay** in Australia while Britain expanded profitable India trade and commerce.",
+          "link": "American loss redirected British imperial ambition toward Asia and Pacific colonies."
+        }
+      ]
+    ],
+    "lesson_8": [
+      [
+        {
+          "title": "1685 Nantes revoked",
+          "detail": "French king **Louis XIV** revoked the **Edict of Nantes (1685)**, smashing Protestant churches and ending safe legal protection overnight.",
+          "link": "Religious persecution pushed skilled French workers urgently across the English Channel."
+        },
+        {
+          "title": "50,000 Huguenots arrived",
+          "detail": "Over **50,000 Huguenot refugees** settled in London, Dover, and Norwich, welcomed warmly by **William III** with relief cash.",
+          "link": "Shared Protestant faith earned Huguenots rare royal backing and lasting safety."
+        },
+        {
+          "title": "Spitalfields silk trade",
+          "detail": "Master weavers and **Anna Maria Garthwaite** turned East London’s **Spitalfields** into a booming silk hub replacing costly imports.",
+          "link": "Refugee talent strengthened British textiles, clockmaking, and early Bank of England."
+        }
+      ],
+      [
+        {
+          "title": "1609 Ulster seized",
+          "detail": "After Gaelic earls fled in 1607, **King James I** seized six northern Irish counties from **1609** for Protestant planters.",
+          "link": "State-backed settlement replaced native landlords to lock down rebellious northern Ireland."
+        },
+        {
+          "title": "Guilds walled Derry",
+          "detail": "Wealthy **London merchant guilds** built thick stone walls around **Derry / Londonderry** and laid neat streets for steady rents.",
+          "link": "English commercial wealth directly funded permanent fortified colonisation across northern Ulster."
+        },
+        {
+          "title": "Catholics pushed to bogs",
+          "detail": "Scottish and English settlers took prime Ulster valleys while pushing **Irish Catholic families** onto poor **rocky bogland** nearby.",
+          "link": "Forced land loss created deep religious and political divisions lasting centuries."
+        }
+      ],
+      [
+        {
+          "title": "1746 Culloden crushed",
+          "detail": "Royal troops crushed Bonnie Prince Charlie’s **Jacobite rising** at **Culloden in 1746**, burning northern estates and clan homes.",
+          "link": "Military defeat broke centuries-old Highland clan power and loyalty inside Scotland."
+        },
+        {
+          "title": "Tartans & arms banned",
+          "detail": "After Culloden, Parliament banned **tartans and weapons**, nudging ambitious Highland lairds to chase **London rent money** instead of clans.",
+          "link": "Disarming laws cleared the path for landlords to value wool over people."
+        },
+        {
+          "title": "Sheep evicted crofters",
+          "detail": "Paid richly by Yorkshire mills for **Cheviot sheep fleece**, estate agents burned turf huts, driving families to **Glasgow or Canada**.",
+          "link": "Mass evictions emptied Highland glens while feeding cities and distant colonies."
+        }
+      ]
+    ],
+    "lesson_9": [
+      [
+        {
+          "title": "1600 East India Company",
+          "detail": "Queen Elizabeth I chartered the **East India Company** (1600) for Asian pepper and cotton, running coastal forts with local **sepoy soldiers**.",
+          "link": "Private merchant armies slowly shifted trade bases into political stepping stones."
+        },
+        {
+          "title": "1757 Battle of Plassey",
+          "detail": "Clerk-turned-soldier **Robert Clive** bribed Bengali commander Mir Jafar, winning **Plassey (1757)** and seizing £200,000 from Bengal’s royal treasury.",
+          "link": "One decisive betrayal handed British merchants vast territory and military confidence."
+        },
+        {
+          "title": "1765 Bengal Diwani taxes",
+          "detail": "After Buxar (1764), the Treaty of Allahabad granted the **Diwani**, letting the Company collect **Bengal’s land taxes** legally.",
+          "link": "Direct tax cash financed bigger armies without relying on London funds."
+        }
+      ],
+      [
+        {
+          "title": "1770 Bengal Famine",
+          "detail": "Harsh Company land taxes worsened the devastating **1770 Bengal Famine**, killing millions and shocking London with tales of **rich nabobs**.",
+          "link": "Scandal forced Westminster MPs to step into private Indian corporate rule."
+        },
+        {
+          "title": "1773 Warren Hastings",
+          "detail": "Parliament’s **1773 Regulating Act** named **Warren Hastings** Governor-General; he cut tolls and translated laws before facing a seven-year trial.",
+          "link": "Crown oversight started curbing corrupt trading abuses across expanding British Bengal."
+        },
+        {
+          "title": "1784 India Act control",
+          "detail": "Fearing another American loss, Pitt’s **1784 India Act** set a London Board of Control supervising wars and **Subsidiary Alliances**.",
+          "link": "State supervision steered Company treaties covering almost all India by 1850."
+        }
+      ],
+      [
+        {
+          "title": "Indian cloth duties",
+          "detail": "Under Company control, Britain placed **steep duties** on handmade **Dhaka muslin**, shutting famous Bengal weavers out of global markets.",
+          "link": "Biased tariffs destroyed Indian manufacturing while boosting northern British factory profits."
+        },
+        {
+          "title": "Lancashire cotton surge",
+          "detail": "Cheap **Lancashire factory cotton** flooded Calcutta markets, forcing millions of ruined **Indian artisans** back onto crowded farms to survive.",
+          "link": "One-sided trade turned a rich textile exporter into a captive market."
+        },
+        {
+          "title": "China tea & Opium Wars",
+          "detail": "Bengal tax revenue bought **Chinese tea** for British homes, sparking later **Opium Wars** forcing open ports across East Asia.",
+          "link": "Indian wealth financed wider British global empire well beyond South Asia."
+        }
+      ]
+    ],
+    "lesson_10": [
+      [
+        {
+          "title": "Doctrine of Lapse grabs",
+          "detail": "Governor-General Lord Dalhousie’s **Doctrine of Lapse** seized princely kingdoms lacking natural male heirs, taking **Satara, Jhansi, and Oudh**.",
+          "link": "Stripping traditional rulers angered both deposed elites and thousands of Bengal sepoys."
+        },
+        {
+          "title": "Enfield cow & pig grease",
+          "detail": "Soldiers bit paper **Enfield rifle cartridges** rumoured to mix sacred **cow and pig fat**, offending Hindu and Muslim sepoys.",
+          "link": "Fears of forced conversion turned long-simmering army resentment into open mutiny."
+        },
+        {
+          "title": "10 May 1857 Meerut spark",
+          "detail": "After 85 sepoys were chained at **Meerut**, comrades freed them on **10 May 1857**, killing officers and marching onto Delhi.",
+          "link": "Barracks anger quickly widened into popular uprising across north-central India."
+        }
+      ],
+      [
+        {
+          "title": "1858 India Act passed",
+          "detail": "Westminster’s **1858 India Act** abolished Company rule forever, putting a Crown Viceroy inside Calcutta for direct **British Raj**.",
+          "link": "Parliament ended merchant governance after rebellion nearly lost its richest colony."
+        },
+        {
+          "title": "1876 Empress of India",
+          "detail": "Queen Victoria halted land grabs, promised respect for Indian faiths, and became **Empress of India** in 1876 under royal splendour.",
+          "link": "Imperial grandeur aimed to bind loyal Indian princes firmly to Britain."
+        },
+        {
+          "title": "25,000 miles of railways",
+          "detail": "After 1858, Britain built **25,000 miles of railways** and telegraphs, moving troops first and grain during the **1877 Madras Famine**.",
+          "link": "Modern tracks united British trade and security ahead of village survival."
+        }
+      ],
+      [
+        {
+          "title": "European troops doubled",
+          "detail": "Shocked by 1857 violence, commanders **doubled European army units** inside India to watch Indian regiments closely every day.",
+          "link": "Racial distrust forced Britain to spend heavily policing its own colony."
+        },
+        {
+          "title": "Sikh & Gurkha recruited",
+          "detail": "Military chiefs cut Bengal recruitment and favoured **Sikh and Gurkha** troops who had fought alongside Britain during **1857**.",
+          "link": "Dividing Indian regiments by region stopped future united army rebellions forming."
+        },
+        {
+          "title": "Cannons kept white-only",
+          "detail": "Post-1858 rules locked **every heavy artillery cannon** strictly inside **white European hands**, denying Indian soldiers decisive firepower permanently.",
+          "link": "Open distrust showed royal goodwill never replaced armed racial control underneath."
+        }
+      ]
+    ],
+    "lesson_11": [
+      [
+        {
+          "title": "1869 Suez Canal opened",
+          "detail": "Egypt’s **1869 Suez Canal** halved steam voyages to **British India**, prompting warships to shell Alexandria and occupy Egypt in 1882.",
+          "link": "Protecting imperial sea routes pulled Britain sharply from coast into inland control."
+        },
+        {
+          "title": "1884 Berlin Conference",
+          "detail": "At the **1884–85 Berlin Conference**, European envoys drew straight **African borders** without asking African leaders, sparking rapid land grabs.",
+          "link": "Rivalry with France and Germany accelerated Britain’s formal Scramble for Africa."
+        },
+        {
+          "title": "1898 Omdurman Maxim gun",
+          "detail": "At Omdurman (1898), rapid-fire **Maxim machine guns** killed 11,000 Sudanese fighters for just **48 British dead**, sealing control.",
+          "link": "Factory weapons let tiny forces conquer vast inland territories rapidly."
+        }
+      ],
+      [
+        {
+          "title": "Cecil Rhodes De Beers",
+          "detail": "Mining boss **Cecil Rhodes** used Kimberley diamonds and **De Beers wealth** to grab Shona and Ndebele land, naming it Rhodesia.",
+          "link": "Private mining greed pushed British southern African borders relentlessly northward."
+        },
+        {
+          "title": "1899–1902 Boer War",
+          "detail": "Boer guerrillas stunned generals during Black Week, forcing London to ship **450,000 imperial troops** across **1899–1902** before winning.",
+          "link": "Three exhausting years shattered easy dreams of cheap colonial military victories."
+        },
+        {
+          "title": "Deadly Boer camp deaths",
+          "detail": "Lord Kitchener burned farms and filled **concentration camps**; roughly **28,000 Boers** and 20,000 Black captives died before Emily Hobhouse protested.",
+          "link": "Camp scandals shocked British voters and cracked blind pride in empire."
+        }
+      ],
+      [
+        {
+          "title": "Pears’ Soap & Jubilees",
+          "detail": "**Pears’ Soap adverts**, biscuit tins, and **1897 Jubilee parades** spread pink world maps celebrating British rule across every continent.",
+          "link": "Household adverts sold distant military conquest as cheerful British national pride."
+        },
+        {
+          "title": "1899 Kipling burden poem",
+          "detail": "Rudyard Kipling’s **1899 poem** The White Man’s Burden framed ruthless land grabs as a noble, selfless **duty** abroad.",
+          "link": "Popular writing dressed economic greed and warfare in moral self-justification."
+        },
+        {
+          "title": "Social Darwinism racism",
+          "detail": "False **Social Darwinism** twisted science to rank races unequally, echoing what Edward Said later exposed as Western **Orientalism** views.",
+          "link": "Racist theories helped politicians defend empire despite brutal African civilian losses."
+        }
+      ]
+    ],
+    "lesson_12": [
+      [
+        {
+          "title": "1851 half lived in towns",
+          "detail": "New farm machines and enclosed fields pushed families into cities; by **1851**, **over half** lived inside Manchester, Birmingham, and Glasgow.",
+          "link": "Internal industrial migration turned farming Britain into an urban workshop nation."
+        },
+        {
+          "title": "Navvies dug railways",
+          "detail": "Mobile gangs called **navvies** lived in rough camps, digging deep **canals and railway cuttings** carrying coal and cotton quickly.",
+          "link": "Tough migrant workers physically wired Britain’s fast-growing industrial transport network together."
+        },
+        {
+          "title": "Farm machines cut jobs",
+          "detail": "Steam threshers and **enclosed fields** shrank village harvest jobs across Wales, Norfolk, and Scotland, pushing workers toward **factory wages**.",
+          "link": "Rural hardship drove domestic moves decades before steam liners crossed oceans."
+        }
+      ],
+      [
+        {
+          "title": "1845–52 Irish Famine",
+          "detail": "Potato blight killed **one million** during **1845–52** while grain sailed out; starving families boarded coffin ships for Liverpool and Glasgow.",
+          "link": "Desperate Irish workers built Britain’s docks and railways despite anti-Catholic bias."
+        },
+        {
+          "title": "120,000 Russian Jews",
+          "detail": "From 1881 to 1905, Russian **pogroms** drove **120,000 Jewish refugees** into London’s East End, Leeds, and Manchester tailoring workshops.",
+          "link": "Persecuted families enriched urban clothing trades while building supportive charity kitchens."
+        },
+        {
+          "title": "1905 Aliens Act border",
+          "detail": "Hostile newspaper claims pushed MPs to pass the **1905 Aliens Act**, creating Britain’s very first **peacetime border control** law.",
+          "link": "Public backlash turned open refugee doors into regulated modern immigration rules."
+        }
+      ],
+      [
+        {
+          "title": "162,000 convicts shipped",
+          "detail": "After losing American gaols, ships carried **162,000 convicts**, unionists, and Irish rebels to **Botany Bay and Tasmania** (1788–1868).",
+          "link": "Forced transport built Australia’s early colonies while displacing native Eora clans."
+        },
+        {
+          "title": "1.5m Indian workers",
+          "detail": "After **1833 slavery ended**, agents recruited **1.5 million Indian workers** on five-year contracts for Natal, Mauritius, and West Indies sugar.",
+          "link": "Indentured Asian labour replaced enslaved workers across Britain’s global sugar empire."
+        },
+        {
+          "title": "32,000 Uganda Railway",
+          "detail": "In the 1890s, over **32,000 Asian builders** laid Britain’s **Uganda Railway**, founding towns before the 1972 Ugandan expulsion.",
+          "link": "Sideways imperial migration shaped East African cities and future refugee waves."
+        }
+      ]
+    ],
+    "lesson_13": [
+      [
+        {
+          "title": "1.3m Indian war troops",
+          "detail": "Over **1.3 million Indian soldiers** fought beside African and Caribbean units in world wars, expecting **self-government** after broken 1918 vows.",
+          "link": "Wartime sacrifice hardened colonial demands while exposing Britain’s military limits."
+        },
+        {
+          "title": "1942 Singapore fell",
+          "detail": "Japan’s shocking **1942 capture of Singapore** destroyed long-held British myths of **unbeatable white rule** right across colonial Asia.",
+          "link": "Military humiliation shattered prestige needed to hold distant colonies cheaply."
+        },
+        {
+          "title": "Broke & in US debt",
+          "detail": "By **1945**, Britain stood deeply broke and indebted to **anti-colonial America**, lacking spare cash or troops to crush revolts.",
+          "link": "Financial exhaustion forced Whitehall toward rapid post-war retreat across Asia."
+        }
+      ],
+      [
+        {
+          "title": "1930 Gandhi Salt March",
+          "detail": "**Mahatma Gandhi** led cotton boycotts and the **1930 Salt March**, filling gaols until Attlee exited in August 1947 Partition.",
+          "link": "Mass peaceful protests made governing huge India impossible for broke Britain."
+        },
+        {
+          "title": "1957 Ghana & Nkrumah",
+          "detail": "**Kwame Nkrumah’s** 1950 strikes won a 1951 prison-cell election; Whitehall handed **Ghana independence** peacefully in March 1957 to joy.",
+          "link": "Ghana lit an unstoppable beacon encouraging decolonisation across sub-Saharan Africa."
+        },
+        {
+          "title": "1963 Kenya & Kenyatta",
+          "detail": "After the fierce **1952–60 Mau Mau revolt** and camp scandals, freed leader **Jomo Kenyatta** led independent Kenya in 1963.",
+          "link": "Rising costs and voter anger ended British settler power in East Africa."
+        }
+      ],
+      [
+        {
+          "title": "July 1956 Canal seized",
+          "detail": "In July 1956, Egyptian leader **Gamal Abdel Nasser** seized the **Suez Canal** to fund Egypt’s Aswan Dam without foreign loans.",
+          "link": "Bold defiance challenged Britain’s remaining influence across vital Middle East routes."
+        },
+        {
+          "title": "Eden secret pact exposed",
+          "detail": "Prime Minister **Anthony Eden** secretly colluded with **Israel and France** to invade Port Said without informing Washington beforehand.",
+          "link": "Failed secrecy isolated Britain internationally and sparked bitter protests at home."
+        },
+        {
+          "title": "US blocked UK pound loan",
+          "detail": "Furious US President **Eisenhower** blocked **American rescue loans** for Britain’s falling pound, halting invasion and forcing Eden’s resignation.",
+          "link": "Suez proved Britain could never wage independent colonial wars again."
+        }
+      ]
+    ],
+    "lesson_14": [
+      [
+        {
+          "title": "1948 492 on Windrush",
+          "detail": "After the **1948 British Nationality Act**, **492 Caribbean passengers** docked aboard HMT Empire Windrush at Tilbury on 22 June.",
+          "link": "Post-war labour shortages drew Commonwealth veterans eagerly to rebuild Britain."
+        },
+        {
+          "title": "NHS, buses & mills",
+          "detail": "Caribbean, Indian, Pakistani, and Bangladeshi migrants staffed the **new NHS**, London buses, **Yorkshire woollen mills**, and Heathrow airport kitchens.",
+          "link": "Steady migrant labour powered vital British services through post-war recovery."
+        },
+        {
+          "title": "1972 Ugandan Asians",
+          "detail": "When dictator **Idi Amin** gave 80,000 Ugandan Asians ninety days to leave in 1972, Britain resettled **28,000 passport holders**.",
+          "link": "Refugees overcame hostile panic and revived Leicester’s struggling Belgrave Road shops."
+        }
+      ],
+      [
+        {
+          "title": "Claudia Jones & Carnival",
+          "detail": "Trinidad-born **Claudia Jones** founded the West Indian Gazette (1958) and launched the **1959 St Pancras Carnival** after Notting Hill.",
+          "link": "Black journalism and joyful culture pushed back proudly against street racism."
+        },
+        {
+          "title": "1963 Bristol Bus Boycott",
+          "detail": "Led by **Paul Stephenson** and backed by **Tony Benn**, a 60-day boycott forced Bristol’s bus firm to drop its racist ban.",
+          "link": "Successful local protest directly spurred Britain’s 1965 Race Relations Act."
+        },
+        {
+          "title": "1965–76 Race Relations",
+          "detail": "Stronger 1965, 1968, and 1976 **Race Relations Acts** outlawed racial bias across **public spaces, housing**, and British employment.",
+          "link": "Campaigners like Jayaben Desai forced equal dignity firmly into British law."
+        }
+      ],
+      [
+        {
+          "title": "No Blacks, No Dogs signs",
+          "detail": "Warm recruitment adverts clashed with **colour bar** window signs reading **No Blacks, No Dogs** and violent 1958 riots.",
+          "link": "Daily street racism exposed Britain’s deep gap between adverts and reality."
+        },
+        {
+          "title": "1962–71 Immigrants Acts",
+          "detail": "Rising prejudice drove MPs to pass three **Commonwealth Immigrants Acts** (1962–71), adding strict **work vouchers** and ancestry tests.",
+          "link": "Parliament ended open Commonwealth entry rights just as settled communities grew."
+        },
+        {
+          "title": "1968 Rivers of Blood",
+          "detail": "Politician **Enoch Powell’s** divisive **1968 speech** warned fiercely against continued Commonwealth migration, sharpening public anger across British cities.",
+          "link": "Hostile speeches pushed migrant communities to organise firmly for lasting rights."
+        }
+      ]
+    ],
+    "lesson_15": [
+      [
+        {
+          "title": "1949 London Declaration",
+          "detail": "The **1949 London Declaration** allowed republican India to stay without swearing Crown oaths, launching the modern voluntary **Commonwealth**.",
+          "link": "Flexible diplomacy preserved British friendships peacefully after formal empire retreated."
+        },
+        {
+          "title": "56 voluntary members",
+          "detail": "Opening its **Marlborough House Secretariat (1965)**, the Commonwealth links **56 equal nations** sharing legal systems, scholarships, and Games.",
+          "link": "Old imperial ties evolved into global trade, education, and diplomatic cooperation."
+        },
+        {
+          "title": "1961 South Africa out",
+          "detail": "African and Asian leaders like **Nehru and Nkrumah** forced racist **apartheid South Africa** out of the Commonwealth in 1961.",
+          "link": "Former colonies proved they now exercised real moral power beside London."
+        }
+      ],
+      [
+        {
+          "title": "Apr 1982 Junta invaded",
+          "detail": "In April 1982, Argentina’s military dictator **General Galtieri** swiftly seized the **Falkland Islands**, 8,000 miles south of London.",
+          "link": "Unexpected attack triggered Thatcher’s fierce military response defending distant territory."
+        },
+        {
+          "title": "28,000-strong Task Force",
+          "detail": "Rejecting compromise amidst three million jobless, **Margaret Thatcher** swiftly sent a **28,000-strong naval Task Force** into icy southern waters.",
+          "link": "Sending huge forces proved old naval habits outlasted formal decolonisation."
+        },
+        {
+          "title": "14 June 1982 victory",
+          "detail": "After losing ships to Exocets and yomping 50 miles, troops forced surrender at **Stanley (14 June)**; **255 Britons died**.",
+          "link": "Victory erased 1956 Suez shame yet carried high human and defence costs."
+        }
+      ],
+      [
+        {
+          "title": "1,800 stayed British",
+          "detail": "Around **1,800 sheep farmers** living on the **Falkland Islands (Islas Malvinas)** firmly wished to remain British citizens in 1982.",
+          "link": "Defending citizens’ choice showed lingering ties beyond nineteenth-century empire grabs."
+        },
+        {
+          "title": "Shared Games & degrees",
+          "detail": "Four-yearly **Commonwealth Games**, shared law courts, and **university student scholarships** bind third of humanity together without colonial rule.",
+          "link": "Cultural and legal continuity survived long after Britain lowered colonial flags."
+        },
+        {
+          "title": "Brixton & Leicester life",
+          "detail": "After Hong Kong’s 1997 handover, Britain’s truest **legacy of Empire** thrives across multicultural streets in **Brixton and Leicester**.",
+          "link": "Everyday British communities preserve deeper global ties than distant island bases."
+        }
+      ]
+    ],
+    "lesson_16": [
+      [
+        {
+          "title": "150,000 Polish soldiers",
+          "detail": "Alongside Belgian and Kindertransport refugees, the **1947 Polish Resettlement Act** settled **150,000 allied Polish soldiers** permanently inside Britain.",
+          "link": "Shared wartime suffering bound European migrants directly to modern British towns."
+        },
+        {
+          "title": "1960 rival EFTA founded",
+          "detail": "Churchill kept Britain outside 1957’s Common Market, founding the rival **European Free Trade** Association (1960) with six partners.",
+          "link": "Early hesitation showed Britain prized Atlantic and Commonwealth links over Europe."
+        },
+        {
+          "title": "1973 EEC joined (67%)",
+          "detail": "After de Gaulle blocked two bids, **Edward Heath** joined the **EEC in 1973**; 67 per cent voted yes in 1975.",
+          "link": "Slow growth and lost colonies turned hesitation into firm European membership."
+        }
+      ],
+      [
+        {
+          "title": "1989–91 Cold War ended",
+          "detail": "Falling **Berlin Wall** and collapsing **Soviet rule (1989–91)** freed Poland, Hungary, and Lithuania to seek Western European markets.",
+          "link": "Ending Europe’s split opened historic expansion reshaping Britain’s borders and trade."
+        },
+        {
+          "title": "1992 Maastricht Treaty",
+          "detail": "The **1992 Maastricht Treaty** launched the unified **European Union**, combining shared trade laws with freedom of movement across borders.",
+          "link": "Deeper European integration raised future arguments over Westminster sovereignty and migration."
+        },
+        {
+          "title": "2004 1m+ EU workers",
+          "detail": "Tony Blair placed zero curbs in May 2004; over **one million EU workers** staffed **farms, trades, and wards**.",
+          "link": "Open movement paid billions in taxes while making Polish Britain’s second tongue."
+        }
+      ],
+      [
+        {
+          "title": "Boston schools strained",
+          "detail": "Sudden arrivals into small fenland towns like **Boston** stretched local **schools and GP surgeries**, fuelling fierce local anger.",
+          "link": "Uneven community strain drove backlash even while national employment stayed strong."
+        },
+        {
+          "title": "Channel asylum debates",
+          "detail": "Brutal wars in **Bosnia, Iraq, and Syria** pushed desperate refugees across the **English Channel** inside lorries or small boats.",
+          "link": "Global conflict kept modern asylum border checks at Britain’s political centre."
+        },
+        {
+          "title": "2016 Brexit 51.9% vote",
+          "detail": "Clashes over Brussels laws and migration climaxed in June 2016: **51.9 per cent** chose **Brexit**, exiting formally in January 2020.",
+          "link": "Leaving reclaimed borders while sparking export friction and NHS staff shortages."
+        }
+      ]
+    ]
+  }
+}

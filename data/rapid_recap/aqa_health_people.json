@@ -1,0 +1,2012 @@
+{
+  "schemaVersion": "v3-rapid-map-2pass",
+  "unitId": "aqa_health_people",
+  "unitTitle": "Britain: Health and the people, c1000–present",
+  "boards": [
+    "AQA 8145 Paper 2A",
+    "Edexcel 1HI0 Paper 1 (11)"
+  ],
+  "designNotes": "Board-neutral 2-Pass 1-Min Recaps for Britain: Health and the people, c1000–present (16 lessons across Parts 1–4). Pure British English, zero exam boards/paper numbers/mark tariffs/Pass-1/Pass-2 strings inside spoken or printed copy.",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "lessonId": "lesson_1",
+      "kt": "KT 1.1",
+      "title": "Medieval Beliefs, Doctors & Treatments (c1000–c1500)",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "Why Did Ancient Theories Rule Medieval Medicine?",
+      "hookSpoken": "Why did ancient Greek and Roman theories dominate medieval British medicine for five centuries?",
+      "nodes": [
+        {
+          "tag": "GOD & ASTROLOGY",
+          "headline": "Supernatural Causes & Faith",
+          "chips": [
+            "God sent illness for sin",
+            "Zodiac Man star charts",
+            "Shrines, prayer & charms"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, believing God sent illness for sin led Britons to shrines, prayer, and charms, while doctors checked Zodiac Man star charts before treating sick patients.",
+          "judgementLine": "Made faith outrank testing sick bodies",
+          "judgementSpoken": "Most decisively, point one, tying illness to sin limited medical progress by shielding ancient Church-approved books.",
+          "boost": [
+            "Pilgrims & miracle shrines",
+            "Moon timing & bleeding",
+            "Church approved Galen"
+          ],
+          "boostDetails": [
+            {
+              "title": "Pilgrims Walking to Holy Shrines",
+              "detail": "The Christian Church taught that God sent disease to punish sin or test faith. Sick pilgrims therefore walked to holy shrines, prayed to saints, fasted, and bought amulets. Most ordinary Britons hoped for a miracle cure before trusting human doctors.",
+              "link": "Supernatural faith gave fearful communities comfort without testing physical causes of sickness."
+            },
+            {
+              "title": "Astrology Almanacs & Moon Timing",
+              "detail": "Educated medieval doctors carried folding almanacs showing a Zodiac Man diagram. Each star sign matched a specific body part. Before cutting a vein or mixing drugs, doctors checked whether the moon stood in a safe position.",
+              "link": "Star charts made medical guesswork look learned while keeping doctors focused on the sky."
+            },
+            {
+              "title": "Why the Christian Church Approved Galen",
+              "detail": "Roman physician Claudius Galen praised one Creator who designed every human organ with purpose. That view matched Christian teaching closely. Monks copied Galen’s Latin texts by hand, turning ancient books into sacred university truth.",
+              "link": "Church backing shielded Galen’s mistakes from open criticism for over a thousand years."
+            }
+          ]
+        },
+        {
+          "tag": "HUMOURS & MIASMA",
+          "headline": "Hippocratic & Galenic Theory",
+          "chips": [
+            "Four Humours balance",
+            "Theory of Opposites",
+            "Miasma foul-air fear"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, natural approaches followed Hippocrates and Galen: keeping the Four Humours in balance using the Theory of Opposites, alongside strong miasma foul-air fear.",
+          "judgementLine": "Fit visible symptoms like coughs and fevers",
+          "judgementSpoken": "On point two, coughs and rotting smells made humours and bad air seem logical at sickbeds.",
+          "boost": [
+            "Hippocratic Oath (400 BC)",
+            "Galen’s animal dissections",
+            "Pepper & cooling cucumber"
+          ],
+          "boostDetails": [
+            {
+              "title": "Hippocrates & the Hippocratic Oath (c400 BC)",
+              "detail": "Around 400 BC, Greek doctor Hippocrates rejected supernatural myths about sickness. He argued disease grew from physical changes inside the body. He urged careful observation of symptoms and wrote the Hippocratic Oath promising to protect patients.",
+              "link": "Hippocratic observation launched natural approaches, yet later doctors copied books instead of testing."
+            },
+            {
+              "title": "Galen’s Animal Dissection Errors",
+              "detail": "Five hundred years after Hippocrates, Claudius Galen expanded humoral medicine into a complete system. Because Roman law restricted cutting human corpses, Galen dissected pigs and apes instead. His books carried major anatomical errors into medieval Britain.",
+              "link": "Unchallenged animal anatomy left medieval doctors with a deeply flawed map of human organs."
+            },
+            {
+              "title": "Hot Pepper & Cooling Cucumber",
+              "detail": "Galenic methods used the Theory of Opposites to rebalance excess fluids. A cold, wet phlegm cough called for hot, dry pepper. A fiery summer fever called for cooling cucumber to restore calm inside the body.",
+              "link": "Simple opposite recipes gave physicians an easy, repeatable rulebook for every illness."
+            }
+          ]
+        },
+        {
+          "tag": "TRAINING & CURES",
+          "headline": "Doctors, Bleeding & Purging",
+          "chips": [
+            "7–10 years Latin study",
+            "Urine flasks & pulse",
+            "Bloodletting & purging"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, university doctors spent 7 to 10 years in Latin study, checking urine flasks and pulse beats before ordering weakening bloodletting and harsh purging.",
+          "judgementLine": "Prestige locked elite doctors to old texts",
+          "judgementSpoken": "On point three, high fees and Latin degrees kept physicians loyal to unchallenged ancient cures.",
+          "boost": [
+            "Rare human dissections",
+            "Under 100 doctors in England",
+            "Leeches, emetics & enemas"
+          ],
+          "boostDetails": [
+            {
+              "title": "Rare Dissections at University",
+              "detail": "Students at Oxford, Cambridge, Paris, or Bologna spent seven to ten years memorising Hippocrates, Galen, and Islamic scholars. In rare dissections, a barber cut the corpse below. The professor stayed high at a desk reading Galen aloud.",
+              "link": "Memorising ancient lectures stopped students from trusting their own eyes during training."
+            },
+            {
+              "title": "Fewer Than 100 University Physicians",
+              "detail": "Fewer than a hundred university-trained physicians practised across England at once. Only royalty and rich nobles could pay their steep fees. Physicians rarely touched wounds, checking pulses and twenty-colour urine charts instead.",
+              "link": "Scarcity and wealth protected medieval doctors from ordinary patients demanding better cures."
+            },
+            {
+              "title": "Bloodletting, Emetics & Enemas",
+              "detail": "To drain excess humours, barber-surgeons sliced veins, attached live leeches, or applied heated glass cups. Doctors also forced violent purging with bitter emetics, laxatives, and metal-pipe enemas. Rich buyers paid for seventy-ingredient herbal blends.",
+              "link": "Harsh draining weakened sick bodies further, yet families trusted familiar Galenic rituals."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 0,
+        "headline": "Church Authority Froze Ancient Ideas",
+        "sub": "Humours looked logical — faith silenced critics",
+        "introSpoken": "Verdict: Church authority froze ancient ideas. Let's weigh all three.",
+        "counter": "The Four Humours and miasma looked persuasive beside sickbeds because phlegm, blood, and foul drains matched everyday symptoms directly."
+      }
+    },
+    {
+      "id": "lesson_2",
+      "lessonId": "lesson_2",
+      "kt": "KT 1.2",
+      "title": "Medieval Surgery, John of Arderne & Islamic Medicine",
+      "lens": "change_continuity",
+      "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
+      "hookQuestion": "How Far Did Medieval Surgeons & Islam Advance Care?",
+      "hookSpoken": "How far did Islamic scholarship and skilled medieval surgeons overcome the dangers of medieval surgery?",
+      "nodes": [
+        {
+          "tag": "ISLAMIC MEDICINE",
+          "headline": "Rhazes, Avicenna & Abulcasis",
+          "chips": [
+            "Bimaristan hospitals",
+            "Rhazes & Avicenna texts",
+            "Abulcasis: 200+ tools"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Islamic medicine thrived inside bimaristan hospitals through Rhazes and Avicenna’s texts, while Abulcasis illustrated over 200 surgical tools centuries ahead of Europe.",
+          "judgementLine": "Preserved and expanded practical surgery",
+          "judgementSpoken": "On point one, Islamic medicine's importance showed in clean hospitals and texts centuries ahead of Europe.",
+          "boost": [
+            "Rhazes: smallpox vs measles",
+            "Avicenna: 760 listed drugs",
+            "Toledo & Salerno versions"
+          ],
+          "boostDetails": [
+            {
+              "title": "Rhazes Separated Smallpox from Measles",
+              "detail": "Rhazes (Al-Razi, c865–925) worked inside Baghdad’s clean bimaristan hospitals with separate infectious wards. He championed careful bedside observation and wrote over 150 books. Most famously, he separated smallpox from measles and dared to question Galen.",
+              "link": "Testing ideas at real bedsides showed Islamic scholars went beyond blindly copying Greek texts."
+            },
+            {
+              "title": "Avicenna’s Million-Word Canon of Medicine",
+              "detail": "Avicenna (Ibn Sina, 980–1037) wrote the million-word Canon of Medicine, covering everything from anorexia to diabetes. It catalogued 760 drugs cleanly for students. Once translated into Latin, the Canon became standard reading at Oxford and Cambridge.",
+              "link": "Clear encyclopaedias carried Islamic medical knowledge directly into Britain’s medieval universities."
+            },
+            {
+              "title": "Abulcasis & Translation Centres",
+              "detail": "In Muslim Spain, Abulcasis (Al-Zahrawi, 936–1013) wrote Al-Tasrif, showing over 200 scalpels, forceps, and bone saws. He pioneered dissolving catgut stitches and silk artery ties. Scholars in Toledo and Salerno translated Arabic books after trade and Crusades.",
+              "link": "Practical Arabic manuals upgraded surgical training once Western Europe regained access to them."
+            }
+          ]
+        },
+        {
+          "tag": "ENGLISH CRAFT & CARE",
+          "headline": "Arderne, Apothecaries & Women",
+          "chips": [
+            "John of Arderne (1376)",
+            "Apothecary guild shops",
+            "Wise women & herbals"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, English surgeon John of Arderne wrote Practica in 1376, while apothecary guild shops and wise women gave ordinary families affordable herbals and remedies.",
+          "judgementLine": "Gave ordinary people real practical relief",
+          "judgementSpoken": "On point two, skilled surgeons, guild shops, and wise women provided most safe everyday healing.",
+          "boost": [
+            "Anal fistula survival (50%+)",
+            "Hemlock & opium salve",
+            "Bald’s Leechbook eye salve"
+          ],
+          "boostDetails": [
+            {
+              "title": "John of Arderne’s Fistula Operations",
+              "detail": "John of Arderne learned his craft on battlefields during the Hundred Years’ War before working in Newark and London. He specialised in painful anal fistulas caused by horse-riding. Over half his patients survived, an exceptional medieval success rate.",
+              "link": "Steady hands and personal experience let Arderne surpass ordinary book-trained healers."
+            },
+            {
+              "title": "Arderne’s Practica & Ointment (1376)",
+              "detail": "Instead of red-hot cauterisation, Arderne brewed painkilling ointment from hemlock, opium, and henbane. His 1376 English manual Practica urged clean hands, calm bedside words, and free care for the poor. He also helped found London’s Guild of Surgeons.",
+              "link": "Sharing clear English instructions raised standards among skilled medieval surgeons."
+            },
+            {
+              "title": "Apothecaries, Wise Women & Herbal Remedies",
+              "detail": "Guild-trained apothecaries mixed imported spices and local plants into cheap syrups for townspeople. In villages, wise women delivered babies and passed down herbal remedies. Modern tests show Bald’s Leechbook garlic, onion, and oxgall salves killed bacteria.",
+              "link": "Household herbal care quietly provided Britain’s safest everyday treatment for minor wounds."
+            }
+          ]
+        },
+        {
+          "tag": "SURGICAL LIMITS",
+          "headline": "Pain, Blood Loss & Cautery",
+          "chips": [
+            "Barber-surgeon cutters",
+            "Wound Men injury charts",
+            "Hot-iron cauterisation"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, medieval barber-surgeon cutters used Wound Men injury charts yet still relied on red-hot-iron cauterisation, leaving patients facing fatal pain, bleeding, and infection.",
+          "judgementLine": "Blocked deep internal operations entirely",
+          "judgementSpoken": "Most decisively, point three, surgical techniques in medieval times lacked anaesthetics or germ knowledge, keeping deep cuts deadly.",
+          "boost": [
+            "Apprentice bone & limb cuts",
+            "Wound Men & trepanning",
+            "Wine, opium & hot irons"
+          ],
+          "boostDetails": [
+            {
+              "title": "Barber-Surgeons & Apprentice Training",
+              "detail": "Most medieval surgical work fell to barber-surgeons trained through practical apprenticeships, not universities. Alongside cutting hair and pulling teeth, they set broken bones and cut off damaged limbs fast. Speed mattered because patients stayed wide awake.",
+              "link": "Apprenticeship skill handled surface injuries well yet could not overcome raw surgical shock."
+            },
+            {
+              "title": "Wound Men Charts & Trepanning",
+              "detail": "Army surgeons carried illustrated Wound Men charts showing arrows, cuts, and blows across the body to guide quick repairs. Some drilled holes into skulls, called trepanning, to relieve pressure. Survival stayed low whenever bone met the brain.",
+              "link": "Visual charts improved battlefield recognition without making risky deep cuts safe."
+            },
+            {
+              "title": "Hot-Iron Cauterisation & Weak Antiseptics",
+              "detail": "To halt heavy bleeding, surgeons pressed red-hot iron cauterisation straight onto torn flesh, causing extreme shock. They dabbed wounds with wine as a mild antiseptic and gave opium sponges. Still, unknown germs killed patients days after operations.",
+              "link": "Uncontrolled pain, blood loss, and infection blocked internal surgery until the nineteenth century."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • CHANGE VS CONTINUITY",
+        "winningNodeIndex": 2,
+        "headline": "Surgical Limits Outweighed Skill Continuity",
+        "sub": "Skilled craft improved — deep surgery stayed fatal",
+        "introSpoken": "Verdict: Surgical limits outweighed skill continuity. Let's weigh all three.",
+        "counter": "Islamic manuals by Abulcasis and John of Arderne’s 1376 Practica proved careful hygiene, painkilling ointment, and custom tools saved many surface-wound patients."
+      }
+    },
+    {
+      "id": "lesson_3",
+      "lessonId": "lesson_3",
+      "kt": "KT 1.3",
+      "title": "Medieval Public Health: Monasteries vs Towns & Church",
+      "lens": "change_continuity",
+      "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
+      "hookQuestion": "Why Were Monasteries Cleaner Than Medieval Towns?",
+      "hookSpoken": "Why were medieval monasteries so much cleaner than medieval English towns?",
+      "nodes": [
+        {
+          "tag": "MONASTIC HYGIENE",
+          "headline": "Clean Water & Abbey Hospitals",
+          "chips": [
+            "1,100+ abbey hospitals",
+            "Lead pipes & water tanks",
+            "Rere-dorter toilets"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Christianity’s contribution built over 1,100 abbey hospitals and clean monastic hygiene, using lead pipes, settling water tanks, and flushing rere-dorter toilets downstream.",
+          "judgementLine": "Abbey wealth funded clean rural engineering",
+          "judgementSpoken": "On point one, rich river sites let monastic hygiene systems separate clean water supplies from sewage safely.",
+          "boost": [
+            "St Bartholomew’s (1123)",
+            "Christ Church map (1165)",
+            "Church vs Roger Bacon"
+          ],
+          "boostDetails": [
+            {
+              "title": "St Bartholomew’s & 1,100+ Hospitals",
+              "detail": "Between 1000 and 1500, the Christian Church built over 1,100 hospitals, including St Bartholomew’s in London (1123). Most held twelve beds for travellers and orphans. Nuns washed sheets and served broth, offering care rather than doctors or cures.",
+              "link": "Religious charity widened shelter for poor people even while excluding infectious plague sufferers."
+            },
+            {
+              "title": "Canterbury Waterworks Map (1165)",
+              "detail": "The 1165 map of Christ Church Priory in Canterbury shows impressive monastic hygiene systems. Lead pipes drew fresh river water upstream through settling tanks to trap mud. Clean water served kitchens, infirmaries, and stone lavatorium washbasins.",
+              "link": "Planned underground plumbing kept monks far healthier than crowded town neighbours."
+            },
+            {
+              "title": "Contribution of Christianity: Two Sides",
+              "detail": "Monks preserved ancient books by hand, ran early universities, and built separate rere-dorter toilets flushed downstream. Yet the Church restricted human dissection for Judgement Day. When monk Roger Bacon urged experiments in the 1260s, leaders imprisoned him.",
+              "link": "Church wealth helped everyday hygiene while its censorship slowed new scientific discoveries."
+            }
+          ]
+        },
+        {
+          "tag": "URBAN EFFORTS",
+          "headline": "Town Rakers & Cesspit Workers",
+          "chips": [
+            "Public river toilets",
+            "Night-time gong farmers",
+            "Rakers cleared dung"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, medieval towns tried hard: councils built public river toilets, paid night-time gong farmers to empty cesspits, and hired rakers who cleared street dung.",
+          "judgementLine": "Proved councils cared about street cleanliness",
+          "judgementSpoken": "On point two, hired cleaners improved street sanitation, overturning the myth that nobody swept medieval towns.",
+          "boost": [
+            "Butchers & leather tanners",
+            "Leaking stone cesspits",
+            "Street fines for dumping"
+          ],
+          "boostDetails": [
+            {
+              "title": "Butchers, Pigs & Tanners in Crowded Lanes",
+              "detail": "Growing trade packed timber houses tight inside London, York, and Bristol. Pigs roamed lanes, butchers tossed animal guts into gutters, and tanners poisoned streams with leather chemicals. Townspeople judged danger mainly by foul rotting smells.",
+              "link": "Busy craft trades overwhelmed cramped streets far faster than workers could clear them."
+            },
+            {
+              "title": "Cesspits Seeping Into Drinking Wells",
+              "detail": "Urban water supplies came from rivers, wells, and piped conduits. Sadly, stone-lined cesspits sat close to household wells inside tiny yards. Human sewage seeped silently underground into drinking water, spreading fevers without visible smells.",
+              "link": "Hidden underground contamination poisoned town wells long before scientists knew about germs."
+            },
+            {
+              "title": "Gong Farmers, Rakers & Dumping Fines",
+              "detail": "Town councils hired night-time gong farmers to scoop waste from cesspits and paid rakers to cart street dung outside city walls. Councils also fined residents emptying chamber-pots from upper windows onto busy lanes.",
+              "link": "Local cleanup crews showed active effort, even without modern sewer engineering."
+            }
+          ]
+        },
+        {
+          "tag": "COUNCIL LIMITS",
+          "headline": "Weak Taxes & King’s Ordinances",
+          "chips": [
+            "Edward III order (1349)",
+            "Cambridge Statute (1388)",
+            "No regular taxes"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, king’s ordinances like Edward III’s 1349 order and the 1388 Cambridge Statute failed because towns had no regular taxes or paid inspectors.",
+          "judgementLine": "Patchy rules faded once plagues ended",
+          "judgementSpoken": "Most decisively, point three, missing regular taxes and inspectors stopped town hygiene laws lasting.",
+          "boost": [
+            "Edward III 1349 order",
+            "Cambridge Statute unpaid",
+            "No taxes & miasma fear"
+          ],
+          "boostDetails": [
+            {
+              "title": "King Edward III’s 1349 Ordinance",
+              "detail": "Alarmed by stench and arriving plague in 1349, King Edward III ordered London’s Mayor to clear rotting rubbish from lanes. English monarchs issued repeated king’s ordinances demanding cleaner urban streets and safer butcher stalls.",
+              "link": "Royal commands raised awareness during crises without building permanent public sewers."
+            },
+            {
+              "title": "Statute of Cambridge (1388)",
+              "detail": "Parliament’s 1388 Statute of Cambridge became Britain’s first nationwide anti-pollution law. It banned dumping dung, guts, and filth into rivers and town ditches. However, with no permanent police or sanitary inspectors, fines often went unpaid.",
+              "link": "National laws sounded firm on paper yet failed without local enforcement staff."
+            },
+            {
+              "title": "No Steady Local Taxes or Germ Theory",
+              "detail": "Rich monasteries owned vast farms to pay engineers for lead pipes. Town councils had no regular local taxes to copy them. Worse, blaming miasma led officials to sweep smells away while leaking cesspits kept poisoning drinking water.",
+              "link": "Missing funds, missing inspectors, and wrong theories trapped towns in dirt."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • CHANGE VS CONTINUITY",
+        "winningNodeIndex": 2,
+        "headline": "Weak Enforcement Maintained Urban Continuity",
+        "sub": "Abbeys stayed clean — towns lacked tax power",
+        "introSpoken": "Verdict: Weak enforcement maintained urban continuity. Let's weigh all three.",
+        "counter": "Monastic waterworks like Canterbury Priory’s 1165 lead pipes and settling tanks proved medieval engineers could already build clean systems when properly funded."
+      }
+    },
+    {
+      "id": "lesson_4",
+      "lessonId": "lesson_4",
+      "kt": "KT 1.4",
+      "title": "The Black Death in Britain (1348–1350)",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "Why Couldn’t Britain Stop the 1348 Black Death?",
+      "hookSpoken": "Why were medieval Britons powerless to stop the Black Death, and how did it change society?",
+      "nodes": [
+        {
+          "tag": "FALSE CAUSES",
+          "headline": "God, Planets, Miasma & Humours",
+          "chips": [
+            "Melcombe Regis (1348)",
+            "Paris 1345 planet theory",
+            "God’s wrath & bad air"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, when plague hit Melcombe Regis in 1348, Britons blamed Paris’s 1345 planet theory, God’s wrath, and bad air instead of fleas and bacteria.",
+          "judgementLine": "Misread real spread by fleas and coughs",
+          "judgementSpoken": "Most decisively, point one, blaming sin and planets guaranteed prevention missed real fleas and coughs.",
+          "boost": [
+            "Buboes & 3–5 day deaths",
+            "Fleas & airborne coughs",
+            "1290 expulsion in England"
+          ],
+          "boostDetails": [
+            {
+              "title": "Arrival, Buboes & Mass Burial Pits",
+              "detail": "In June 1348 a French ship reached Melcombe Regis in Dorset, spreading plague swiftly through Bristol and London. Sufferers developed apple-sized buboes and black skin blotches from internal bleeding. Most victims died within three to five days.",
+              "link": "Fast, terrifying deaths overwhelmed churchyards and convinced panic-stricken towns God was angry."
+            },
+            {
+              "title": "March 1345 Planet Alignment",
+              "detail": "Scholars at Paris University claimed a rare March 1345 alignment of Saturn, Jupiter, and Mars had poisoned Earth’s air. Doctors added that inhaled miasma corrupted the Four Humours. Real plague bacteria spread unseen via rat fleas and coughs.",
+              "link": "Elite planetary theories sounded educated yet hid the biological cause of mass death."
+            },
+            {
+              "title": "Blame Across Europe & England (1290)",
+              "detail": "Most English bishops and villagers blamed human pride, greed, and sin for divine punishment. Across continental Europe, terror sparked brutal attacks blaming Jewish communities for poisoning wells. England saw no attacks only because Jews had been expelled in 1290.",
+              "link": "Panic mixed religious guilt with scapegoating when communities lacked scientific answers."
+            }
+          ]
+        },
+        {
+          "tag": "FAILED RESPONSES",
+          "headline": "Flagellants, Cures & Quarantine",
+          "chips": [
+            "Flagellants lashed backs",
+            "Live chickens & bleeding",
+            "40-day port quarantine"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, flagellants lashed backs in crowds, doctors tried live chickens and bleeding, yet 40-day port quarantine actually helped keep sick ships isolated.",
+          "judgementLine": "Crowds spread plague; isolation helped slightly",
+          "judgementSpoken": "On point two, crowds and bleeding sped death, whereas rare quarantine helped isolate sick arrivals.",
+          "boost": [
+            "Fasting, relics & candles",
+            "Chicken & emerald cures",
+            "Herbal posies & fires"
+          ],
+          "boostDetails": [
+            {
+              "title": "Flagellants & Nationwide Prayer Walks",
+              "detail": "Archbishops ordered fasting, special Masses, and barefoot walks carrying saints’ relics. Bands of flagellants marched between towns whipping their backs with spiked leather cords for God’s mercy. Ironically, dense watching crowds spread airborne plague even faster.",
+              "link": "Extreme religious penance brought emotional relief while speeding person-to-person infection."
+            },
+            {
+              "title": "Harmful Bedside Cures",
+              "detail": "Doctors tried bloodletting and lancing swollen buboes, then smeared sores with butter, onion, and human dung. Some strapped shaved live chickens onto boils or fed nobles crushed emeralds. Cutting and bleeding worsened fatal shock and infection.",
+              "link": "Traditional humoral cures stripped strength from dying patients instead of treating bacteria."
+            },
+            {
+              "title": "Herbal Posies & 40-Day Quarantine",
+              "detail": "To block miasma, townspeople held sweet herbal posies and lit smoky street fires. Rich landowners fled to country estates. Most usefully, ports and councils introduced quarantine, shutting arriving ships and infected households indoors for forty days.",
+              "link": "Practical separation accidentally slowed transmission centuries before germ theory existed."
+            }
+          ]
+        },
+        {
+          "tag": "AFTERMATH (1348–88)",
+          "headline": "Social Change vs Medical Stillness",
+          "chips": [
+            "30–40% of Britain died",
+            "Labourers Statute (1351)",
+            "Peasants’ Revolt (1381)"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, 30 to 40% of Britain died, triggering the 1351 Labourers Statute and the 1381 Peasants’ Revolt while medical beliefs barely shifted.",
+          "judgementLine": "Reshaped society far faster than medicine",
+          "judgementSpoken": "On point three, mass death reshaped peasant wages quickly while leaving humoral medicine untouched.",
+          "boost": [
+            "1.5–2 million dead",
+            "1351 freeze & 1381 revolt",
+            "300 more years unchanged"
+          ],
+          "boostDetails": [
+            {
+              "title": "1.5 to 2 Million Dead Across Britain",
+              "detail": "By 1350, the Black Death killed thirty to forty per cent of Britain’s people, roughly 1.5 to two million lives. Crops rotted unharvested across abandoned villages. Labour shortages suddenly gave surviving farmworkers rare bargaining power for higher pay.",
+              "link": "Demographic collapse weakened medieval feudal serfdom far faster than any royal reform."
+            },
+            {
+              "title": "1351 Statute of Labourers & 1381 Revolt",
+              "detail": "Worried landlords pushed Parliament to pass the 1351 Statute of Labourers, freezing peasant wages at pre-plague levels. Anger over frozen pay and new taxes helped spark the 1381 Peasants’ Revolt. Public health saw only the short-term 1388 Statute of Cambridge.",
+              "link": "Economic tension after plague triggered lasting political unrest across England."
+            },
+            {
+              "title": "Medical Beliefs Unchanged for 300 Years",
+              "detail": "Despite witnessing unprecedented death, Britain’s doctors abandoned neither Galen nor God. Survivors kept blaming stars, sin, miasma, and unbalanced humours right through to the 1665 Great Plague. Real medical understanding waited three centuries.",
+              "link": "Shock alone could not overturn ancient medical books without new tools or experiments."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 0,
+        "headline": "Wrong Beliefs Doomed Prevention",
+        "sub": "Society shifted fast — theories stayed blind",
+        "introSpoken": "Verdict: Wrong beliefs doomed prevention. Let's weigh all three.",
+        "counter": "Even accurate theories would have struggled against fast airborne spread and missing antibiotics, yet blaming God and planets guaranteed wasted remedies."
+      }
+    },
+    {
+      "id": "lesson_5",
+      "lessonId": "lesson_5",
+      "kt": "KT 2.1",
+      "title": "Challenging Galen: Vesalius, Paré & Harvey (c1500–c1800)",
+      "lens": "change_continuity",
+      "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
+      "hookQuestion": "Why Did Ideas Change Faster Than Everyday Cures?",
+      "hookSpoken": "Why did Renaissance breakthroughs transform medical knowledge faster than everyday medical cures?",
+      "nodes": [
+        {
+          "tag": "PRINT & ROYAL SOCIETY",
+          "headline": "New Methods Spread Ideas",
+          "chips": [
+            "Gutenberg printing press",
+            "Royal Society (1660)",
+            "Scientific method proof"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Gutenberg’s printing press ended Church control over books, while the 1660 Royal Society spread the scientific method and repeatable proof across Europe.",
+          "judgementLine": "Let critics spread tested facts outside Church",
+          "judgementSpoken": "Most decisively, point one, printing and shared journals turned single discoveries into unstoppable European knowledge.",
+          "boost": [
+            "Accurate woodcut diagrams",
+            "“Take nobody’s word” motto",
+            "Thomas Geminus in England"
+          ],
+          "boostDetails": [
+            {
+              "title": "Gutenberg Press & Identical Woodcuts",
+              "detail": "Johannes Gutenberg’s printing press replaced slow hand-copying by monks in abbey libraries. Printers produced cheap, identical books packed with sharp woodcut diagrams completely outside Church control. Accurate drawings reached students across Europe rapidly.",
+              "link": "Print broke the Church monopoly over reading lists and let new anatomy travel fast."
+            },
+            {
+              "title": "Royal Society & Scientific Method (1660)",
+              "detail": "In 1660 King Charles II chartered London’s Royal Society with the motto \"take nobody’s word for it.\" Members championed the scientific method, using repeatable experiments to test theories. Their printed journal spread microscope discoveries nationwide.",
+              "link": "Organised science turned curiosity into shared evidence rather than quoting ancient authors."
+            },
+            {
+              "title": "Thomas Geminus Copied Vesalius in England",
+              "detail": "Soon after 1543, engraver Thomas Geminus copied Vesalius’s copperplate anatomical diagrams for English readers. Cheap English versions spread accurate human drawings into barber-surgeon halls and universities despite traditional lecturers resisting change.",
+              "link": "Fast cross-border copying carried Italian breakthroughs directly into British medical training."
+            }
+          ]
+        },
+        {
+          "tag": "BIG THREE PIONEERS",
+          "headline": "Vesalius, Paré & Harvey",
+          "chips": [
+            "Vesalius Fabrica (1543)",
+            "Paré ointment & ties",
+            "Harvey’s book (1628)"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, Andreas Vesalius published Fabrica in 1543, Ambroise Paré used ointment and silk ties, and William Harvey’s 1628 book proved blood circulation.",
+          "judgementLine": "Overturned Galen in anatomy and physiology",
+          "judgementSpoken": "On point two, hands-on dissection, wound care, and pump tests shattered ancient Galenic errors.",
+          "boost": [
+            "Jaw one bone, 300+ errors",
+            "Turin 1536 & silk ties",
+            "Pump maths & Malpighi 1661"
+          ],
+          "boostDetails": [
+            {
+              "title": "Andreas Vesalius & Fabrica (1543)",
+              "detail": "Belgian professor Andreas Vesalius dissected executed criminals personally at Padua instead of reading Galen aloud. In 1543 he published On the Fabric of the Human Body. He proved the jaw had one bone and heart walls held no holes.",
+              "link": "Over 300 proven errors broke blind trust in Galen’s ape-and-pig anatomy."
+            },
+            {
+              "title": "Ambroise Paré at Turin (1536) & Ligatures",
+              "detail": "At the 1536 siege of Turin, French army surgeon Ambroise Paré ran out of boiling oil. Mixing egg yolk, rose oil, and turpentine healed soldiers far better. Later he used silk ligatures and prosthetic limbs, printed in England by 1575.",
+              "link": "War forced gentler surgery, though unwashed silk still carried deadly germs."
+            },
+            {
+              "title": "William Harvey & Blood Circulation (1628)",
+              "detail": "English royal doctor William Harvey watched reptile hearts and pushed rods into vein valves discovered by Fabricius. Using pump maths, his 1628 book proved one closed blood supply circulated. Marcello Malpighi later spotted tiny capillaries in 1661.",
+              "link": "Harvey overturned Galen’s liver-fuel myth using repeatable scientific measurements."
+            }
+          ]
+        },
+        {
+          "tag": "CONTINUITY & LIMITS",
+          "headline": "Everyday Cures Stayed Stuck",
+          "chips": [
+            "No germ theory clue",
+            "Doctors mocked Harvey",
+            "Charles II bled (1685)"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, with no germ theory clue yet, traditional doctors mocked Harvey and royal physicians bled dying King Charles II in 1685 just like medieval times.",
+          "judgementLine": "Better maps could not cure hidden infections",
+          "judgementSpoken": "On point three, mapping bones and blood still gave sick families zero protection against bacteria.",
+          "boost": [
+            "Scared patients left Harvey",
+            "Slow ligatures in battle",
+            "King Charles II bled (1685)"
+          ],
+          "boostDetails": [
+            {
+              "title": "Mockery & Slow University Adoption",
+              "detail": "Conservative London doctors mocked William Harvey as \"crack-brained,\" and scared patients stopped visiting his practice. Universities kept Galen’s Latin textbooks for decades. Even sharp anatomical proof took generations to replace familiar classroom habits.",
+              "link": "Social conservatism slowed acceptance long after Harvey published watertight proof."
+            },
+            {
+              "title": "Missing Capillaries & Battlefield Limits",
+              "detail": "Weak Renaissance microscopes stopped Harvey seeing how arteries linked to veins until Malpighi found capillaries in 1661. Meanwhile, Paré’s silk ligatures took too long during frantic battles and introduced unseen dirt straight into open wounds.",
+              "link": "Early tools limited how quickly brilliant pioneers could perfect new techniques."
+            },
+            {
+              "title": "Royal Doctors Bled King Charles II (1685)",
+              "detail": "Because nobody understood infectious germs, doctors kept blaming humours and miasma. In 1685, royal physicians drained pints of blood from dying King Charles II, burned his head, and forced purging. Even Britain’s ruler received medieval treatment.",
+              "link": "Breakthroughs in theory brought little immediate relief to sickbeds before Germ Theory."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • CHANGE VS CONTINUITY",
+        "winningNodeIndex": 0,
+        "headline": "Print & Science Sparked Biggest Shift",
+        "sub": "Pioneers discovered truth — print spread it",
+        "introSpoken": "Verdict: Print and science sparked biggest shift. Let's weigh all three.",
+        "counter": "On everyday sickbeds, continuity stayed dominant because doctors still blamed humours, lacked germ theory, and bled dying patients like Charles II."
+      }
+    },
+    {
+      "id": "lesson_6",
+      "lessonId": "lesson_6",
+      "kt": "KT 2.2",
+      "title": "Great Plague (1665), Quackery & Voluntary Hospitals",
+      "lens": "change_continuity",
+      "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
+      "hookQuestion": "How Much Changed in Care From 1348 to the 1750s?",
+      "hookSpoken": "How much had everyday medical treatments and hospitals really changed between 1348 and the 1750s?",
+      "nodes": [
+        {
+          "tag": "TRADITIONAL & QUACKS",
+          "headline": "New Trade Drugs vs Fake Bottles",
+          "chips": [
+            "Cinchona bark & Sydenham",
+            "Quackery & patent ads",
+            "Opium, alcohol & mercury"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, trade brought cinchona bark alongside Thomas Sydenham, yet quackery and patent ads pushed dangerous mixtures packed with hidden opium, alcohol, and mercury.",
+          "judgementLine": "Mixed rare real cures with dangerous fakes",
+          "judgementSpoken": "On point one, helpful new imports sat beside unregulated patent medicines packed with hidden poisons.",
+          "boost": [
+            "Culpeper’s Herbal (1653)",
+            "“English Hippocrates” care",
+            "Daffy’s Elixir & fever dust"
+          ],
+          "boostDetails": [
+            {
+              "title": "Culpeper & New Overseas Cures",
+              "detail": "Families still bled, purged, and consulted Nicholas Culpeper’s Complete Herbal (1653). Yet overseas trade brought useful drugs including ipecacuanha for dysentery and Peruvian cinchona bark. Cinchona bark genuinely cured malaria fevers despite nobody knowing why.",
+              "link": "Global trade slowly widened useful drugs while ancient English remedies stayed popular."
+            },
+            {
+              "title": "Thomas Sydenham: \"English Hippocrates\"",
+              "detail": "London doctor Thomas Sydenham (1624–1689) shut dusty books to observe sickbeds closely. He separated scarlet fever from measles and gave iron pills for anaemia. For smallpox, he replaced stifling hot rooms with fresh air and cool drinks.",
+              "link": "Practical observation moved diagnosis forward independently of dead humoral theory."
+            },
+            {
+              "title": "Quackery & Branded Patent Medicines",
+              "detail": "With real doctors costly and zero drug laws, fairground quacks sold miracle tonics. Newspapers advertised patent medicines like Daffy’s Elixir, Turlington’s Balsam, and Dr James’s Fever Powder. Hidden opium dulled pain, while toxic mercury poisoned buyers slowly.",
+              "link": "Growing print adverts let profit-seeking fakes exploit desperate working families."
+            }
+          ]
+        },
+        {
+          "tag": "1665 PLAGUE • CONTINUITY",
+          "headline": "Old Beliefs, Tougher Orders",
+          "chips": [
+            "70k–100k London deaths",
+            "Beak-mask plague doctors",
+            "Lord Mayor’s orders"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, the 1665 Great Plague caused 70,000 to 100,000 London deaths; beak-mask plague doctors fought miasma while strict Lord Mayor’s orders locked houses shut.",
+          "judgementLine": "Ideas copied 1348; policing grew far stricter",
+          "judgementSpoken": "On point two, red crosses and stricter policing showed civic authority despite unchanged 1348 beliefs.",
+          "boost": [
+            "Bills of Mortality weekly",
+            "Waxed coat & beak masks",
+            "Red crosses & pet culls"
+          ],
+          "boostDetails": [
+            {
+              "title": "Weekly Bills of Mortality (1665)",
+              "detail": "London’s Great Plague killed 70,000 to 100,000 people, nearly a quarter of the city. Printed weekly Bills of Mortality tracked deaths parish by parish, peaking above 7,000 in September. King Charles II fled, trapping poor residents inside.",
+              "link": "Better printing measured outbreaks precisely even though causes stayed completely misunderstood."
+            },
+            {
+              "title": "Beak-Mask Plague Doctors & Miasma",
+              "detail": "Londoners still blamed God, comets, humours, and miasma just like 1348. Cities hired plague doctors wearing waxed leather coats and herb-stuffed beak masks to filter bad air. Waxed leather accidentally blocked some fleas, though germs remained unknown.",
+              "link": "Unchanged beliefs meant doctors still fought smells instead of hidden bacteria."
+            },
+            {
+              "title": "Lord Mayor’s Orders & Pet Culls",
+              "detail": "London’s Lord Mayor’s orders hired women \"searchers\" to report cases and painted red crosses. Guards nailed sick houses shut for forty days. Sadly, officials killed 40,000 dogs and 200,000 cats—destroying natural predators of plague-carrying rats.",
+              "link": "Tougher council policing marked stronger state action despite flawed medical logic."
+            }
+          ]
+        },
+        {
+          "tag": "VOLUNTARY HOSPITALS",
+          "headline": "From Monasteries to Active Wards",
+          "chips": [
+            "Monasteries shut (1530s)",
+            "Guy’s Hospital (1724)",
+            "Foundling Hospital 1741"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, after Henry VIII shut monasteries in the 1530s, donors built voluntary wards like Guy’s Hospital in 1724 and Coram’s Foundling Hospital in 1741.",
+          "judgementLine": "Turned hospitals from prayer into treatment",
+          "judgementSpoken": "Most decisively, point three, active wards hired surgeons and turned hospitals from prayer into treatment.",
+          "boost": [
+            "Westminster & St George’s",
+            "Thomas Coram’s sea charity",
+            "Clinical student ward rounds"
+          ],
+          "boostDetails": [
+            {
+              "title": "Closure of Abbeys & New Subscriptions",
+              "detail": "Henry VIII’s closure of monasteries in the 1530s left England with only five London hospitals. During the 1700s, wealthy merchants funded new voluntary hospitals through private donations. London gained Westminster (1720), Guy’s (1724), St George’s (1733), and London Hospital (1740).",
+              "link": "Merchant charity rebuilt hospital beds around medical care instead of monastic prayer."
+            },
+            {
+              "title": "Thomas Coram’s Foundling Hospital (1741)",
+              "detail": "Retired sea captain Thomas Coram opened London’s Foundling Hospital in 1741 after seeing abandoned babies dying in streets. Funded by donors and artists, it rescued infants with proper nursing, wholesome food, and practical schooling.",
+              "link": "Dedicated charity extended organised care towards vulnerable mothers and orphaned infants."
+            },
+            {
+              "title": "Wards for Curing & Teaching Students",
+              "detail": "Unlike medieval hospices focused on quiet rest and seven daily Masses, voluntary hospitals hired active physicians and surgeons. They treated specific illnesses rather than just travellers and turned hospital wards into real classrooms for medical students.",
+              "link": "Clinical ward teaching laid the direct foundation for modern British hospitals."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • CHANGE VS CONTINUITY",
+        "winningNodeIndex": 2,
+        "headline": "Voluntary Hospitals Marked Biggest Shift",
+        "sub": "Plague beliefs stuck — wards began curing",
+        "introSpoken": "Verdict: Voluntary hospitals marked biggest shift. Let's weigh all three.",
+        "counter": "During the 1665 Great Plague, continuity dominated beliefs because Londoners still blamed God and miasma while buying untested patent medicines."
+      }
+    },
+    {
+      "id": "lesson_7",
+      "lessonId": "lesson_7",
+      "kt": "KT 2.3",
+      "title": "Scientific Surgery: John Hunter & Medical Training",
+      "lens": "change_continuity",
+      "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
+      "hookQuestion": "How Did John Hunter Make Surgery a Science?",
+      "hookSpoken": "How did John Hunter turn eighteenth-century surgery from a rough craft into a respected science?",
+      "nodes": [
+        {
+          "tag": "SURGICAL TRAINING",
+          "headline": "Rising Status & Hospital Wards",
+          "chips": [
+            "Company of Surgeons 1745",
+            "Royal College (1800)",
+            "Edinburgh & ward walking"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, the 1745 Company of Surgeons and 1800 Royal College boosted status, while Edinburgh medical school and hospital ward walking upgraded practical surgical training.",
+          "judgementLine": "Lifted surgeons beside university physicians",
+          "judgementSpoken": "On point one, formal colleges and ward rounds turned rough cutting into a respected profession.",
+          "boost": [
+            "Split from lowly barbers",
+            "Walking hospital wards",
+            "Edinburgh medical school"
+          ],
+          "boostDetails": [
+            {
+              "title": "Breaking From Barbers (1745 & 1800)",
+              "detail": "For centuries, university doctors at the Royal College of Physicians looked down on surgeons as lowly barbers. In 1745 London surgeons broke away to start the Company of Surgeons. In 1800 it won a royal charter as the Royal College of Surgeons.",
+              "link": "Independent colleges gave surgeons professional exams, prestige, and legal equality."
+            },
+            {
+              "title": "Walking Wards in Voluntary Hospitals",
+              "detail": "Instead of memorising dusty Latin notes alone, trainee doctors paid to walk the wards of Guy’s, St Bartholomew’s, and St George’s hospitals. Watching real operations and healing patients replaced outdated textbook-only schooling.",
+              "link": "Practical bedside training prepared British surgeons far better for live emergencies."
+            },
+            {
+              "title": "University of Edinburgh’s Practical Lead",
+              "detail": "The University of Edinburgh became Europe’s finest medical school during the 1700s. It welcomed Protestant, Scottish, and non-English pupils excluded elsewhere. Professors stressed hands-on anatomy and clinical observation over blind ancient theory.",
+              "link": "Edinburgh graduated a confident generation of evidence-minded British doctors."
+            }
+          ]
+        },
+        {
+          "tag": "JOHN HUNTER",
+          "headline": "Experiments, Specimens & Pupils",
+          "chips": [
+            "1785 aneurysm operation",
+            "14,000 museum specimens",
+            "Trained Edward Jenner"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, John Hunter pioneered his 1785 aneurysm operation, preserved 14,000 museum specimens, and trained hundreds of British surgeons including Edward Jenner through direct experiment.",
+          "judgementLine": "Turned experiment into the surgeon’s rule",
+          "judgementSpoken": "Most decisively, point two, Hunter's anatomical collections and experiments proved observation saved limbs and guided future pioneers.",
+          "boost": [
+            "1785 aneurysm & army war",
+            "Hunterian Museum & corpses",
+            "“Why not try experiment?”"
+          ],
+          "boostDetails": [
+            {
+              "title": "1785 Popliteal Aneurysm Operation",
+              "detail": "Scottish anatomist John Hunter learned on Seven Years’ War battlefields not to dig out deep harmless bullets. In 1785, remembering deer-antler tests showing side vessels reroute blood, he tied a coachman’s upper thigh artery. Six weeks later the patient walked home.",
+              "link": "Linking animal experiments to human care saved a limb from certain amputation."
+            },
+            {
+              "title": "14,000 Anatomical Specimens & Body-Snatchers",
+              "detail": "Hunter preserved nearly 14,000 human and animal anatomical collections at Leicester Square, later bought by Parliament for surgeons. Because law gave schools only executed murderers, anatomists paid illegal \"resurrection men.\" Outrage forced the 1832 Anatomy Act.",
+              "link": "Vast specimen libraries taught normal and diseased anatomy across Britain."
+            },
+            {
+              "title": "Training Hundreds of British Surgeons",
+              "detail": "Working at St George’s Hospital and treating King George III, Hunter lectured to hundreds of British and American pupils. He wrote English surgical textbooks and urged Edward Jenner: \"Why think? Why not try the experiment?\"",
+              "link": "Hunter passed scientific thinking straight to the next generation of pioneers."
+            }
+          ]
+        },
+        {
+          "tag": "PERSISTENT LIMITS",
+          "headline": "Pain, Sepsis & Women Excluded",
+          "chips": [
+            "No safe anaesthetics yet",
+            "Dirty coats & 50% sepsis",
+            "Women barred licences"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, surgeons still lacked safe anaesthetics yet, wore dirty coats causing 50% sepsis deaths, and women were barred from licences and midwifery training.",
+          "judgementLine": "Pain, rot, and bias kept operations deadly",
+          "judgementSpoken": "On point three, agonising pain, fatal sepsis, and female exclusion kept everyday operations deeply dangerous.",
+          "boost": [
+            "Helpers pinned patients down",
+            "Unwashed knives on rags",
+            "Man-midwives & forceps"
+          ],
+          "boostDetails": [
+            {
+              "title": "Agony Without Safe Anaesthetics",
+              "detail": "Eighteenth-century surgeons still raced screaming pain because safe anaesthetics did not exist. Strong assistants pinned terrified patients onto wooden tables during amputations. Only deep speed kept victims alive from brutal shock.",
+              "link": "Uncontrolled pain prevented careful, calm internal operations throughout Hunter’s lifetime."
+            },
+            {
+              "title": "Dirty Coats & Half Dying of Sepsis",
+              "detail": "Nobody knew living germs existed. Surgeons wore blood-stained frock coats proudly and wiped unwashed knives on dirty rags between patients. Up to half of hospital surgery patients died later from post-operative wound infection.",
+              "link": "Without germ theory, rising hospital use accidentally multiplied fatal ward sepsis."
+            },
+            {
+              "title": "Barred Women & Rise of Man-Midwives",
+              "detail": "Tighter college licences completely locked women out of official medical practice. In childbirth, rich families increasingly hired male \"man-midwives\" carrying steel forceps, pushing experienced female midwives aside despite higher infection risks.",
+              "link": "Growing professional status excluded half the population from skilled healthcare."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • CHANGE VS CONTINUITY",
+        "winningNodeIndex": 1,
+        "headline": "Hunter’s Method Sparked Biggest Shift",
+        "sub": "Pain lasted — surgery became scientific",
+        "introSpoken": "Verdict: Hunter's method sparked biggest shift. Let's weigh all three.",
+        "counter": "Severe limits persisted because dirty coats, unwashed blades, and missing anaesthetics still killed up to half of hospital patients after operations."
+      }
+    },
+    {
+      "id": "lesson_8",
+      "lessonId": "lesson_8",
+      "kt": "KT 2.4",
+      "title": "Prevention: Inoculation, Jenner & Opposition (1717–1853)",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "Why Did Jenner’s Vaccine Face Fierce Opposition?",
+      "hookSpoken": "Why did Edward Jenner’s smallpox vaccine face fierce opposition before transforming global health?",
+      "nodes": [
+        {
+          "tag": "INOCULATION TO COWPOX",
+          "headline": "Montagu & Jenner’s Breakthrough",
+          "chips": [
+            "Montagu variolation 1721",
+            "Jenner cowpox (1796)",
+            "Safe 23-case proof"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Lady Mary Wortley Montagu brought smallpox variolation in 1721, before Edward Jenner tested cowpox in 1796, publishing safe 23-case proof against smallpox.",
+          "judgementLine": "Replaced lethal live pus with safe cowpox",
+          "judgementSpoken": "On point one, harmless cowpox replaced risky live pus with safe lifelong smallpox protection.",
+          "boost": [
+            "Constantinople pus scratch",
+            "Sarah Nelmes & James Phipps",
+            "Vacca (cow) Inquiry (1798)"
+          ],
+          "boostDetails": [
+            {
+              "title": "Lady Mary Wortley Montagu (1717–1721)",
+              "detail": "Smallpox killed roughly thirty per cent of victims and scarred survivors badly. In 1717 Lady Mary Wortley Montagu saw elderly Turkish women scratch mild pus into arms in Constantinople. Bringing inoculation to London in 1721 helped royals, yet killed one in fifty.",
+              "link": "Variolation proved protection was possible yet stayed too costly and risky for all."
+            },
+            {
+              "title": "Jenner, Sarah Nelmes & James Phipps (1796)",
+              "detail": "Gloucestershire doctor Edward Jenner tested folk stories that milkmaids catching cowpox avoided smallpox. On 14 May 1796 he scratched cowpox from Sarah Nelmes into eight-year-old James Phipps. When exposed to live smallpox later, Phipps stayed completely healthy.",
+              "link": "Direct clinical testing gave Britain its first safe weapon against a deadly killer."
+            },
+            {
+              "title": "1798 Inquiry & Coining \"Vaccination\"",
+              "detail": "In 1798 Jenner published twenty-three successful cases in his Inquiry. He coined the word \"vaccination\" from vacca, the Latin word for cow. Unlike live inoculation, vaccinated children could not trigger dangerous village smallpox epidemics.",
+              "link": "Jenner ended the cruel choice between risking smallpox or risking deadly variolation."
+            }
+          ]
+        },
+        {
+          "tag": "FIERCE OPPOSITION",
+          "headline": "Money, Religion & Missing Proof",
+          "chips": [
+            "Inoculators lost profits",
+            "Gillray cow cartoon 1802",
+            "No germ explanation yet"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, inoculators feared lost profits, religious critics backed Gillray’s 1802 cow cartoon, and doctors rejected Jenner because there was no germ explanation yet.",
+          "judgementLine": "Fear and greed stalled an obvious lifesaver",
+          "judgementSpoken": "Most decisively, point two, missing germ proof combined with lost profits and fear to stall vaccination.",
+          "boost": [
+            "Inoculators & lost profits",
+            "Religious & Gillray fear",
+            "Dirty lancets & mix-ups"
+          ],
+          "boostDetails": [
+            {
+              "title": "Profits of Rich Smallpox Inoculators",
+              "detail": "Wealthy London inoculation specialists like Thomas Dimsdale made huge fortunes charging rich families for variolation. Cheap, simple cowpox vaccination threatened their livelihoods directly. Many attacked Jenner publicly to protect their profitable monopoly.",
+              "link": "Financial self-interest kept influential doctors campaigning against safer medicine."
+            },
+            {
+              "title": "Religious Fear & James Gillray (1802)",
+              "detail": "Religious critics insisted mixing animal disease into human bodies defied God’s natural order. In 1802 cartoonist James Gillray mocked public panic, drawing vaccinated Londoners sprouting tiny cows from arms and faces. Scared parents hesitated.",
+              "link": "Vivid cartoons turned religious anxiety into widespread working-class distrust."
+            },
+            {
+              "title": "Missing Germ Proof & Early Mix-Ups",
+              "detail": "The Royal Society initially snubbed Jenner’s paper because he could not explain how cowpox stopped smallpox; microbes stayed unseen sixty years longer. Worse, careless doctors mixed up cowpox with live smallpox or used dirty lancets, causing rare deaths.",
+              "link": "Early mistakes and missing theory gave critics genuine reasons to doubt vaccination."
+            }
+          ]
+        },
+        {
+          "tag": "STATE BACKING",
+          "headline": "Grants, Compulsory Act & Legacy",
+          "chips": [
+            "Jennerian Society (1803)",
+            "1853 compulsory Act",
+            "WHO wiped smallpox 1980"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, Parliament funded the 1803 Royal Jennerian Society and passed the 1853 compulsory Act, until the WHO wiped out smallpox globally in 1980.",
+          "judgementLine": "State laws turned discovery into mass safety",
+          "judgementSpoken": "On point three, state funds and compulsory laws finally overcame hesitation and slashed smallpox deaths.",
+          "boost": [
+            "£30,000 grants & 1840 ban",
+            "Anti-Vaccination League",
+            "1871 officers & 1980 end"
+          ],
+          "boostDetails": [
+            {
+              "title": "£30,000 Grants & Royal Jennerian Society",
+              "detail": "Falling death rates won powerful allies. Parliament granted Jenner £10,000 (1802) and £20,000 (1807). In 1803 the Royal Jennerian Society vaccinated over 12,000 free, slashing London deaths by two-thirds. Napoleon vaccinated France’s army in 1805.",
+              "link": "Public money and free clinics scaled vaccination beyond Jenner’s quiet country practice."
+            },
+            {
+              "title": "1840 Ban & 1853 Compulsory Act",
+              "detail": "After an 1837–40 epidemic, Parliament’s 1840 Act banned inoculation and funded free cowpox through Poor Law unions. The 1853 compulsory Vaccination Act fined parents refusing jabs for babies. Angry protesters formed the Anti-Vaccination League over private liberty.",
+              "link": "Compulsory vaccination marked an early breach in Victorian laissez-faire attitudes."
+            },
+            {
+              "title": "1871 Enforcement & Global End (1980)",
+              "detail": "Strict fines only worked once the 1871 Act hired paid Vaccination Officers, driving British smallpox deaths sharply downward. Pasteur’s Germ Theory finally explained immunity in the 1870s. By 1980 the WHO wiped out smallpox worldwide.",
+              "link": "Combining Jenner’s experiment with state enforcement achieved humanity’s greatest disease victory."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 1,
+        "headline": "Missing Germ Proof Fuelled Opposition",
+        "sub": "Doctors resisted — fear needed science",
+        "introSpoken": "Verdict: Missing germ proof fuelled opposition. Let's weigh all three.",
+        "counter": "Parliament’s £30,000 grants, the 1803 Royal Jennerian Society, and the 1853 compulsory Vaccination Act ultimately overcame resistance even before Germ Theory arrived."
+      }
+    },
+    {
+      "id": "lesson_9",
+      "lessonId": "lesson_9",
+      "kt": "KT 3.1",
+      "title": "Fighting Pain & Infection: Simpson, Lister & Aseptic Surgery",
+      "lens": "change_continuity",
+      "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
+      "hookQuestion": "Why Did Painless Surgery Stay Deadly Until Lister?",
+      "hookSpoken": "Why did painless anaesthetics initially make Victorian surgery more deadly until Joseph Lister fought infection?",
+      "nodes": [
+        {
+          "tag": "ANAESTHETICS (1846–53)",
+          "headline": "Ether, Chloroform & John Snow",
+          "chips": [
+            "James Simpson (1847)",
+            "Hannah Greener (1848)",
+            "Snow inhaler & Victoria"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, James Simpson found chloroform in 1847, yet Hannah Greener died in 1848 before John Snow’s inhaler and Queen Victoria calmed anaesthetic fears.",
+          "judgementLine": "Ended agony yet started Black Period deaths",
+          "judgementSpoken": "On point one, asleep patients eased agony yet briefly raised deaths during the Black Period.",
+          "boost": [
+            "Liston & flammable ether",
+            "Overdose & clergy protests",
+            "Black Period of Surgery"
+          ],
+          "boostDetails": [
+            {
+              "title": "Robert Liston & Flammable Ether (1846)",
+              "detail": "In 1800, speed-surgeon Robert Liston sawed off legs in under thirty seconds. In December 1846 he tested American ether publicly in London. However, ether irritated lungs, caused vomiting, and risked exploding near gas lamps inside operating theatres.",
+              "link": "Early pain relief worked physically yet introduced dangerous fumes and fire risks."
+            },
+            {
+              "title": "Hannah Greener (1848) & Opposition",
+              "detail": "Edinburgh professor James Simpson discovered smooth chloroform after sniffing chemicals in November 1847. Opposition flared when fifteen-year-old Hannah Greener died from an overdose during a toenail operation in 1848. Generals feared soft soldiers and clergy opposed painless childbirth.",
+              "link": "Uncontrolled doses and social resistance initially slowed Victorian acceptance of chloroform."
+            },
+            {
+              "title": "John Snow, Victoria & the Black Period",
+              "detail": "London doctor John Snow invented an inhaler regulating exact chloroform doses, and Queen Victoria used it during childbirth in 1853. Even so, deaths jumped during the Black Period of Surgery because surgeons cut deeper with unwashed hands.",
+              "link": "Solving pain alone worsened sepsis until doctors understood living germs."
+            }
+          ]
+        },
+        {
+          "tag": "ANTISEPTICS & LISTER",
+          "headline": "Carbolic Acid Cut Ward Deaths",
+          "chips": [
+            "Carbolic acid (1865)",
+            "Jamie Greenlees saved",
+            "Deaths fell 46% to 15%"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, Joseph Lister sprayed carbolic acid in 1865, saving young Jamie Greenlees and proving amputation ward deaths fell sharply from 46% to 15%.",
+          "judgementLine": "Proved germs killed surgical patients after cuts",
+          "judgementSpoken": "Most decisively, point two, despite opposition to Lister, carbolic acid stopped germs and slashed ward gangrene deaths.",
+          "boost": [
+            "Sewage spray inspiration",
+            "Hand-washing & sterile gut",
+            "Opposition & Simpson doubt"
+          ],
+          "boostDetails": [
+            {
+              "title": "Carbolic Acid & Jamie Greenlees (1865)",
+              "detail": "Glasgow surgeon Joseph Lister read Pasteur’s 1861 Germ Theory and noticed towns sprayed carbolic acid onto sewage. In August 1865 he dressed eleven-year-old Jamie Greenlees’s broken leg with carbolic lint. Six weeks later Jamie walked out healed.",
+              "link": "Connecting sewage chemicals to Germ Theory sparked Britain’s antiseptic breakthrough."
+            },
+            {
+              "title": "The Lancet Results (46% to 15%)",
+              "detail": "Lister added hand-washing, sterile catgut ligatures, and carbolic mist sprays across his ward. Publishing results in The Lancet, he proved amputation death rates plunged from 46% to 15% by 1867. Fewer patients died from ward gangrene.",
+              "link": "Hard published numbers gave British medicine undeniable proof against infection."
+            },
+            {
+              "title": "Opposition to Lister Until 1878",
+              "detail": "Just as Vienna doctors ignored Ignaz Semmelweis’s handwashing in 1847, British rivals resisted Lister. Carbolic acid smelled foul, cracked hands, and made knives slippery. Even James Simpson doubted invisible germs until Koch proved wound sepsis in 1878.",
+              "link": "Stubborn disbelief delayed life-saving antiseptics across British hospitals for a decade."
+            }
+          ]
+        },
+        {
+          "tag": "ASEPTIC THEATRES",
+          "headline": "Keeping Germs Out Completely",
+          "chips": [
+            "Steam sterilisers (1886)",
+            "Rubber gloves (1889)",
+            "White-tiled theatres"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, aseptic surgery introduced steam sterilisers in 1886, rubber gloves in 1889, and spotless white-tiled operating theatres that kept deadly microbes out completely.",
+          "judgementLine": "Made deep internal surgery safe by 1900",
+          "judgementSpoken": "On point three, excluding germs completely made deep internal surgery safe across modern hospitals.",
+          "boost": [
+            "Bergmann boiled metal tools",
+            "Halsted & Caroline Hampton",
+            "Elizabeth Garrett Anderson"
+          ],
+          "boostDetails": [
+            {
+              "title": "Ernst von Bergmann’s Steam Sterilisers (1886)",
+              "detail": "By the 1880s, doctors shifted from chemical sprays to aseptic surgery, excluding all germs beforehand. In 1886 German surgeon Ernst von Bergmann used steam sterilisers to boil metal instruments and dressings completely germ-free.",
+              "link": "Heat sterilisation replaced harsh sprays while keeping surgical wounds spotless."
+            },
+            {
+              "title": "William Halsted’s Rubber Gloves (1889)",
+              "detail": "In 1889 American surgeon William Halsted ordered thin rubber gloves to protect nurse Caroline Hampton’s burned hands from carbolic acid. Surgeons soon realised gloved hands kept deadly bacteria safely away from open flesh.",
+              "link": "A practical workplace fix became a permanent rule of sterile surgery."
+            },
+            {
+              "title": "White-Tiled Theatres & Women Pioneers",
+              "detail": "Stained wooden rooms became spotless white-tiled aseptic theatres with scrubbed floors, masks, and boiled gowns. Combined with 1901 blood groups, surgeons tackled appendices safely. Meanwhile, Elizabeth Garrett Anderson (1865) and Florence Nightingale’s nurses lifted hospital standards.",
+              "link": "Sterile rooms and professional staff ended the deadly race against surgical rot."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • CHANGE VS CONTINUITY",
+        "winningNodeIndex": 1,
+        "headline": "Lister’s Antiseptics Sparked Biggest Shift",
+        "sub": "Sleep brought risk — Lister beat infection",
+        "introSpoken": "Verdict: Lister's antiseptics sparked biggest shift. Let's weigh all three.",
+        "counter": "James Simpson’s chloroform and John Snow’s inhaler solved surgical pain first, without which long operations inside aseptic theatres remained impossible."
+      }
+    },
+    {
+      "id": "lesson_10",
+      "lessonId": "lesson_10",
+      "kt": "KT 3.2",
+      "title": "Germ Theory: Pasteur, Koch, Ehrlich & Magic Bullets",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "Why Was Germ Theory a Huge Turning Point?",
+      "hookSpoken": "Why was the discovery of Germ Theory the greatest intellectual turning point in the history of medicine?",
+      "nodes": [
+        {
+          "tag": "PASTEUR & GERM THEORY",
+          "headline": "Ending Spontaneous Generation",
+          "chips": [
+            "Swan-neck flasks (1861)",
+            "Killed miasma theory",
+            "Anthrax & rabies jabs"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Louis Pasteur’s 1861 swan-neck flasks killed miasma theory and spontaneous generation, later producing weakened-germ vaccines and jabs protecting against deadly anthrax and rabies.",
+          "judgementLine": "Proved invisible microbes caused real decay",
+          "judgementSpoken": "Most decisively, point one, Pasteur demolished two thousand years of bad-air guesswork and unlocked real germ science.",
+          "boost": [
+            "French brewers & sour beer",
+            "Chamberland weak germs 1879",
+            "Tyndall & Bastian debate"
+          ],
+          "boostDetails": [
+            {
+              "title": "Swan-Neck Flasks & Sour Beer (1861)",
+              "detail": "French brewers asked chemist Louis Pasteur why beer and wine turned sour. Using stronger microscopes, he saw living microorganisms. In 1861 boiled broth stayed clear inside curved swan-neck flasks until snapped necks let airborne microbes in.",
+              "link": "One simple glass test demolished spontaneous generation and miasma theory permanently."
+            },
+            {
+              "title": "Vaccines for Anthrax (1881) & Rabies (1885)",
+              "detail": "In 1879 assistant Charles Chamberland left chicken cholera germs out over summer. Weakened microbes trained birds to survive lethal doses. This explained Jenner’s 1796 smallpox vaccine and created new vaccines for anthrax (1881) and rabies (1885).",
+              "link": "Understanding germs turned accidental vaccination into a deliberate lab science."
+            },
+            {
+              "title": "Britain Accepts Germ Theory (1870s–90s)",
+              "detail": "Leading London doctor Henry Bastian defended spontaneous generation throughout the 1870s. Lectures by physicist John Tyndall, Lister’s survival statistics, and Koch’s 1882 TB proof converted Britain. By the 1890s British vaccines like Almroth Wright’s typhoid jab appeared.",
+              "link": "Shared evidence steadily overcame conservative British resistance to microbes."
+            }
+          ]
+        },
+        {
+          "tag": "KOCH’S MICROBE HUNTING",
+          "headline": "One Specific Germ Per Disease",
+          "chips": [
+            "Agar & Petri-dish dyeing",
+            "Anthrax 1876 & TB 1882",
+            "Cholera microbe (1883)"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, Robert Koch used agar jelly and Petri-dish dyeing to isolate exact germs for anthrax in 1876, TB in 1882, and the cholera microbe in 1883.",
+          "judgementLine": "Linked single microbes to human killers",
+          "judgementSpoken": "On point two, Koch turned Germ Theory into a repeatable hunting toolkit copied across world labs.",
+          "boost": [
+            "Franco-Prussian War rivalry",
+            "Wound sepsis germ (1878)",
+            "British vaccines (Wright)"
+          ],
+          "boostDetails": [
+            {
+              "title": "War Rivalry, Agar & Industrial Dyes",
+              "detail": "Spurred by rivalry after the 1870–71 Franco-Prussian War and German state grants, doctor Robert Koch pioneered microbe hunting. He grew pure bacteria on potato slices and solid agar jelly in Petri dishes, staining germs with chemical dyes.",
+              "link": "Government funding and industrial dyes let doctors photograph invisible killers clearly."
+            },
+            {
+              "title": "Anthrax, Wound Sepsis, TB & Cholera",
+              "detail": "Koch identified exact bacteria causing anthrax (1876), wound sepsis (1878), tuberculosis or TB (1882), and cholera (1883). His proven step-by-step rules gave scientists worldwide a clear checklist to identify typhoid and diphtheria germs quickly.",
+              "link": "Linking one germ to one disease ended vague guesswork about fevers forever."
+            },
+            {
+              "title": "Almroth Wright’s British Vaccines (1896)",
+              "detail": "Following Pasteur and Koch’s methods, British scientists developed antitoxins and British vaccines. In 1896 Almroth Wright introduced Britain’s typhoid vaccine, later protecting thousands of soldiers during wartime outbreaks.",
+              "link": "Microbe hunting quickly crossed borders into everyday British disease prevention."
+            }
+          ]
+        },
+        {
+          "tag": "EHRLICH & LIMITS",
+          "headline": "First Magic Bullet — Not All Cured",
+          "chips": [
+            "Paul Ehrlich & dyes",
+            "Salvarsan 606 (1909)",
+            "Viruses still unseen"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, Paul Ehrlich used chemical dyes to create Salvarsan 606 in 1909 curing syphilis, though tiny viruses stayed still unseen by optical microscopes.",
+          "judgementLine": "Opened chemical cures yet left major gaps",
+          "judgementSpoken": "On point three, Salvarsan opened chemical cures yet left most killer bacterial infections still untreatable.",
+          "boost": [
+            "Dyes target one microbe",
+            "605 tests & Sahachiro Hata",
+            "No safe pill for TB yet"
+          ],
+          "boostDetails": [
+            {
+              "title": "Paul Ehrlich’s Magic Bullet Idea",
+              "detail": "Koch’s former colleague Paul Ehrlich noticed industrial dyes stained specific microbes while leaving healthy human cells clear. He imagined chemical \"magic bullets\" travelling inside bloodstreams to destroy one germ without harming human bodies.",
+              "link": "Chemical targeting opened an entirely new way to cure patients already sick."
+            },
+            {
+              "title": "Salvarsan 606 & Sahachiro Hata (1909)",
+              "detail": "Hunting a cure for deadly syphilis, Ehrlich’s team suffered 605 failures testing arsenic compounds. In 1909 Japanese bacteriologist Sahachiro Hata re-tested compound 606 and proved it cured syphilis. Named Salvarsan 606, it demanded tiny careful doses.",
+              "link": "International teamwork produced medicine’s first targeted chemical cure against infection."
+            },
+            {
+              "title": "Real Limits Remaining in 1910",
+              "detail": "Salvarsan 606 cured syphilis alone and risked arsenic poisoning. Optical microscopes could not yet see tiny viruses, and thousands still died from TB, pneumonia, and blood poisoning. Safe mass cures waited for Prontosil (1932) and penicillin.",
+              "link": "Scientific revolution explained illness decades before delivering everyday pills for most killers."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 0,
+        "headline": "Pasteur Broke Ancient Theories Forever",
+        "sub": "Koch proved details — Pasteur sparked shift",
+        "introSpoken": "Verdict: Pasteur broke ancient theories forever. Let's weigh all three.",
+        "counter": "Robert Koch turned Pasteur’s broad idea into practical medicine by isolating anthrax, TB, and cholera germs, convincing doubting British doctors."
+      }
+    },
+    {
+      "id": "lesson_11",
+      "lessonId": "lesson_11",
+      "kt": "KT 3.3",
+      "title": "Industrial Cities, Cholera, Chadwick & John Snow",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "Why Did Victorians Resist Cleaning Industrial Slums?",
+      "hookSpoken": "Why did Victorian governments resist cleaning industrial slums even after Chadwick and John Snow proved the danger?",
+      "nodes": [
+        {
+          "tag": "SLUMS & LAISSEZ-FAIRE",
+          "headline": "Overcrowding, Cholera & Votes",
+          "chips": [
+            "Back-to-back housing",
+            "Cholera (1831, 1848)",
+            "Laissez-faire attitudes"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, cramped back-to-back housing spread deadly cholera outbreaks in 1831 and 1848, yet strict laissez-faire attitudes kept wealthy MPs refusing compulsory slum taxes.",
+          "judgementLine": "Let rich voters dodge rates while poor died",
+          "judgementSpoken": "Most decisively, point one, despite cholera epidemics, low-tax ideology and voting rules blocked working-class sewer funding.",
+          "boost": [
+            "Manchester life age 17",
+            "30k (1831) & 53k (1848)",
+            "Only rich men voted"
+          ],
+          "boostDetails": [
+            {
+              "title": "Overcrowding & Back-to-Back Housing",
+              "detail": "Industrial mills packed millions into damp, windowless back-to-back housing sharing three walls. Twenty or thirty houses shared one overflowing toilet built beside a drinking pump. By the 1840s Manchester labourers lived an average of just seventeen years.",
+              "link": "Rapid factory growth overwhelmed basic sanitation and spread lethal water-borne illness."
+            },
+            {
+              "title": "Cholera Epidemics Across Britain",
+              "detail": "Landing at Sunderland in October 1831, cholera caused violent vomiting and dehydration, turning skin blue and killing within twenty-four hours. Over 30,000 died in 1831–32, then 53,000 in 1848–49, terrifying wealthy middle-class streets too.",
+              "link": "Sudden epidemics frightened property owners yet initially failed to force lasting reform."
+            },
+            {
+              "title": "Laissez-Faire Attitudes & Voting Limits",
+              "detail": "Early Victorian MPs followed laissez-faire (\"leave it alone\"), keeping taxes low and leaving landlords and water firms unregulated. Before 1867 only wealthy property-owners voted, so Parliament felt little pressure to fund slum sewers.",
+              "link": "Political power belonging solely to ratepayers shielded slum landlords from clean-up costs."
+            }
+          ]
+        },
+        {
+          "tag": "CHADWICK & 1848 ACT",
+          "headline": "Cost Arguments & Weak Action",
+          "chips": [
+            "Chadwick 1842 Report",
+            "1848 Public Health Act",
+            "Dirty Party stopped laws"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, Chadwick’s 1842 Report sparked the voluntary 1848 Public Health Act, but angry Dirty Party landlords stopped laws from reaching most towns.",
+          "judgementLine": "Voluntary laws failed against landlord anger",
+          "judgementSpoken": "On point two, landlord anger defeated Edwin Chadwick's voluntary reform once immediate cholera panic faded.",
+          "boost": [
+            "Poor rates cost argument",
+            "23 per 1,000 threshold",
+            "Board shut down in 1854"
+          ],
+          "boostDetails": [
+            {
+              "title": "Edwin Chadwick’s 1842 Sanitary Report",
+              "detail": "Civil servant Edwin Chadwick proved filthy slums killed young breadwinners, pushing widows and orphans onto expensive poor rates. He pitched clean glazed sewers and rubbish carts as cheaper for taxpayers. Though he blamed miasma, his drains worked.",
+              "link": "Appealing to taxpayers’ wallets cracked laissez-faire arguments far better than pity."
+            },
+            {
+              "title": "1848 Public Health Act (Voluntary)",
+              "detail": "Panic from 53,000 cholera deaths pushed MPs to pass the 1848 Public Health Act with Chadwick’s Central Board of Health. Councils could hire Medical Officers and build sewers. Yet action stayed voluntary unless deaths passed 23 per 1,000.",
+              "link": "Weak wording let reluctant councils ignore urgent clean-water advice legally."
+            },
+            {
+              "title": "The Dirty Party & Sacking (1854)",
+              "detail": "Landlords, private water companies, and rate-hating councillors nicknamed the \"Dirty Party\" fiercely opposed government meddling. Only 182 towns acted, including Liverpool. When cholera eased in 1854, MPs sacked Chadwick and closed the Board.",
+              "link": "Self-interest reversed early reform the moment immediate epidemic panic subsided."
+            }
+          ]
+        },
+        {
+          "tag": "JOHN SNOW (1854)",
+          "headline": "Broad Street Pump Discovery",
+          "chips": [
+            "500 Soho deaths, 10 days",
+            "Broad Street spot map",
+            "Water firms (14x gap)"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, after 500 Soho deaths in ten days, John Snow’s Broad Street spot map proved a 14x gap between rival London water firms.",
+          "judgementLine": "Proved water link without winning instant laws",
+          "judgementSpoken": "On point three, Snow mapped the water link clearly, yet officials clung to miasma without microbes.",
+          "boost": [
+            "Brewery workers drank beer",
+            "Cracked cesspit 1m away",
+            "Southwark vs Lambeth water"
+          ],
+          "boostDetails": [
+            {
+              "title": "Broad Street Pump & Spot Map (1854)",
+              "detail": "When cholera killed over 500 Soho neighbours in ten days in August 1854, Dr John Snow doubted miasma. Plotting victims on a spot map pinned deaths around Broad Street pump. Nearby brewery workers drank free beer and survived.",
+              "link": "Careful local mapping replaced vague bad-air guesses with concrete drinking-water evidence."
+            },
+            {
+              "title": "Handle Removed & Cracked Cesspit",
+              "detail": "Snow persuaded local officials to remove the pump handle, and Soho deaths fell sharply. Digging later uncovered a cracked cesspit leaking sewage just one metre from the drinking well. Infected waste flowed straight into family buckets.",
+              "link": "Physical proof confirmed Snow’s exact link between human sewage and cholera."
+            },
+            {
+              "title": "Grand Experiment & Slow Acceptance",
+              "detail": "Snow also compared London water firms, proving Southwark and Vauxhall customers died fourteen times faster than Lambeth customers. Still, because microscopes could not yet show cholera germs, officials clung to miasma until Pasteur and Koch.",
+              "link": "Even brilliant evidence could not beat miasma before Germ Theory arrived."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 0,
+        "headline": "Laissez-Faire & Voting Blocked Reform",
+        "sub": "Evidence existed — taxpayers kept control",
+        "introSpoken": "Verdict: Laissez-faire and voting blocked reform. Let's weigh all three.",
+        "counter": "John Snow could not show invisible cholera microbes in 1854, allowing officials and landlords to cling comfortably to miasma theory."
+      }
+    },
+    {
+      "id": "lesson_12",
+      "lessonId": "lesson_12",
+      "kt": "KT 3.4",
+      "title": "The Great Stink, Bazalgette & 1875 Public Health Act",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "What Finally Ended Victorian Laissez-Faire by 1875?",
+      "hookSpoken": "What finally forced the British government to abandon laissez-faire and clean Britain’s cities by 1875?",
+      "nodes": [
+        {
+          "tag": "GREAT STINK & SEWERS",
+          "headline": "Bazalgette’s London Network",
+          "chips": [
+            "Great Stink (July 1858)",
+            "1,100 miles of drains",
+            "£3m passed in 18 days"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, July 1858’s Great Stink drove MPs from Westminster, who passed three million pounds in 18 days for Bazalgette’s 1,100 miles of London drains.",
+          "judgementLine": "Hit MPs’ own noses and ended London cholera",
+          "judgementSpoken": "On point one, choking Parliament forced London sewers that finally wiped out capital cholera outbreaks.",
+          "boost": [
+            "Lime curtains & Disraeli",
+            "318m bricks & Abbey Mills",
+            "Wide tunnels end cholera"
+          ],
+          "boostDetails": [
+            {
+              "title": "July 1858 Great Stink at Westminster",
+              "detail": "Flushing toilets poured raw sewage into the River Thames. July’s 1858 heatwave baked sewage mud right outside Parliament. Clerks hung lime-soaked curtains while Benjamin Disraeli fled, calling the Thames a \"Stygian pool.\" Punch drew Father Thames.",
+              "link": "Fearing miasma inside Westminster panicked MPs into passing £3 million in 18 days."
+            },
+            {
+              "title": "Bazalgette’s Gravity Sewer Network",
+              "detail": "Engineer Joseph Bazalgette used 318 million bricks and Portland cement to build 1,100 miles of drains. They fed 83 miles of oval tunnels beneath the Thames Embankments. Steam stations at Abbey Mills and Crossness pumped waste east to sea.",
+              "link": "Far-sighted engineering built extra-wide tunnels London still relies upon today."
+            },
+            {
+              "title": "Cholera Vanished From London (1866)",
+              "detail": "Bazalgette built tunnels twice as wide as experts requested in 1858, allowing for huge city growth. After one final East End outbreak in 1866 on an unconnected section, cholera never returned to London again.",
+              "link": "Completed sewer networks delivered undeniable proof that clean infrastructure saved lives."
+            }
+          ]
+        },
+        {
+          "tag": "SCIENCE & VOTES",
+          "headline": "Germ Theory & 1867 Reform Act",
+          "chips": [
+            "Germ Theory proof (1861)",
+            "1867 Reform Act voters",
+            "Rivals wooed poor votes"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, 1861 Germ Theory proof silenced sceptics, while the 1867 Reform Act created working-class voters so rival parties wooed poor votes with hygiene promises.",
+          "judgementLine": "Turned slum hygiene into an election winner",
+          "judgementSpoken": "Most decisively, point two, giving workers the vote turned slum hygiene into an urgent national duty.",
+          "boost": [
+            "Sewage held real microbes",
+            "1m+ working-class voters",
+            "Disraeli 1874 election win"
+          ],
+          "boostDetails": [
+            {
+              "title": "Pasteur Silenced Clean-Water Sceptics (1861)",
+              "detail": "Even after London built sewers, northern industrial towns lacked compulsory laws. Louis Pasteur’s 1861 Germ Theory proved rotting sewage carried real, living microbes. Critics could no longer dismiss clean water pipes as an expensive fad.",
+              "link": "Hard laboratory proof destroyed excuses for leaving working-class lanes filthy."
+            },
+            {
+              "title": "1867 Reform Act Doubled Voters",
+              "detail": "The 1867 Reform Act transformed British politics by doubling the electorate. Over one million urban working-class men gained the vote for the first time. Rival Conservative and Liberal parties suddenly needed support from crowded factory towns.",
+              "link": "Giving workers the ballot turned public health into urgent national politics."
+            },
+            {
+              "title": "Sanitary Reform Won the 1874 Election",
+              "detail": "Recognising new working-class voters wanted safer homes and cleaner streets, Benjamin Disraeli campaigned on bold sanitary promises. Winning the 1874 election gave his government a clear mandate to pass compulsory national hygiene laws.",
+              "link": "Democracy forced central government to protect health across every British town."
+            }
+          ]
+        },
+        {
+          "tag": "1875 ACT & TURNING POINT",
+          "headline": "Compulsory Law Ended Laissez-Faire",
+          "chips": [
+            "1875 Public Health Act",
+            "Medical Health Officers",
+            "End of laissez-faire era"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, Disraeli’s compulsory 1875 Public Health Act ordered sewers and permanent Medical Officers of Health nationwide, marking the clear end of Britain’s laissez-faire era.",
+          "judgementLine": "Made safe streets a legal duty nationwide",
+          "judgementSpoken": "On point three, compulsory council duties and companion laws permanently ended deadly cholera across Britain.",
+          "boost": [
+            "Compulsory 1875 council law",
+            "Artisans’ Dwellings & Food",
+            "Life expectancy 40 to 50"
+          ],
+          "boostDetails": [
+            {
+              "title": "Compulsory 1875 Public Health Act",
+              "detail": "Unlike 1848’s voluntary rules, Disraeli’s 1875 Public Health Act legally bound every British council. They had to supply piped water, sewers, lit streets, rubbish carts, public toilets, and lodging checks. Councils also hired permanent Medical Officers of Health.",
+              "link": "National compulsion guaranteed poor towns received the same protection as London."
+            },
+            {
+              "title": "Slum Clearance & Pure Food Laws (1875)",
+              "detail": "Two companion 1875 laws went further. The Artisans’ Dwellings Act helped councils clear slums, as Mayor Joseph Chamberlain did in Birmingham. The Sale of Food and Drugs Act banned sellers mixing chalk in bread or watering down milk.",
+              "link": "Housing and food rules widened state care beyond drains alone."
+            },
+            {
+              "title": "Cholera Gone & Remaining Limits",
+              "detail": "Together, these 1875 laws marked the end of laissez-faire in public health. Cholera vanished permanently, and average life expectancy jumped from forty in 1850 to nearly fifty by 1900. Yet clean streets alone could not cure poverty or medical bills.",
+              "link": "Compulsory hygiene won the sewer battle yet left welfare reforms for 1906."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 1,
+        "headline": "1867 Reform Act Forced National Laws",
+        "sub": "Stink cleaned London — votes cleaned Britain",
+        "introSpoken": "Verdict: 1867 Reform Act forced national laws. Let's weigh all three.",
+        "counter": "The 1858 Great Stink mattered first because it panicked Westminster into funding Bazalgette’s London sewers, proving giant public works could eliminate cholera."
+      }
+    },
+    {
+      "id": "lesson_13",
+      "lessonId": "lesson_13",
+      "kt": "KT 4.1",
+      "title": "Penicillin, Pharmaceuticals & Antibiotic Resistance",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "How Did Penicillin Spark a Medical Revolution?",
+      "hookSpoken": "How did chance, teamwork, and the Second World War turn penicillin into a global medical revolution?",
+      "nodes": [
+        {
+          "tag": "CHANCE & OXFORD TEAM",
+          "headline": "Fleming, Florey & Chain",
+          "chips": [
+            "Fleming mould (1928)",
+            "Florey, Chain & Heatley",
+            "Albert Alexander (1941)"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Alexander Fleming spotted penicillin mould in 1928, then Howard Florey, Ernst Chain, and Heatley purified it at Oxford, treating Albert Alexander in 1941.",
+          "judgementLine": "Teamwork saved a forgotten chance discovery",
+          "judgementSpoken": "On point one, Oxford teamwork rescued a forgotten chance discovery ten years after Fleming's paper.",
+          "boost": [
+            "Untidy St Mary’s bench",
+            "Milk churns & four mice",
+            "Ran out of drug in 1941"
+          ],
+          "boostDetails": [
+            {
+              "title": "Alexander Fleming’s Chance Dish (1928)",
+              "detail": "In September 1928 at St Mary’s Hospital, Scottish scientist Alexander Fleming returned to an untidy bench. Blue-green mould had dissolved bacteria inside an unwashed dish. Naming it penicillin in 1929, he lacked chemistry skills and funding to extract it.",
+              "link": "Chance sparked the discovery, yet weak extraction left penicillin shelved ten years."
+            },
+            {
+              "title": "Oxford Team: Florey, Chain & Heatley",
+              "detail": "In 1938 Howard Florey and Ernst Chain rediscovered Fleming’s paper at Oxford. With Norman Heatley’s help, they grew mould inside milk churns, bath tubs, and bedpans. In May 1940 pure penicillin saved four infected mice while untreated mice died.",
+              "link": "Skilled teamwork and stubborn ingenuity turned mould juice into a real medicine."
+            },
+            {
+              "title": "Policeman Albert Alexander (1941)",
+              "detail": "In February 1941 Oxford policeman Albert Alexander lay dying from blood poisoning after a rose-thorn scratch. Penicillin dropped his fever rapidly. Even after recycling drug from his urine, supplies ran out and he died, showing factories were essential.",
+              "link": "One tragic human trial proved Britain urgently needed industrial mass production."
+            }
+          ]
+        },
+        {
+          "tag": "WAR MASS PRODUCTION",
+          "headline": "US Factories & D-Day Supply",
+          "chips": [
+            "US wartime loans ($80m)",
+            "Deep vats & corn liquid",
+            "2.3m doses for D-Day"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, US wartime loans of 80 million dollars funded deep vats fed cheap corn liquid, turning out 2.3 million penicillin doses for D-Day in 1944.",
+          "judgementLine": "Turned lab drops into global lifesaving supply",
+          "judgementSpoken": "Most decisively, point two, American wartime factories scaled lab drops into a global lifesaving medicine.",
+          "boost": [
+            "Bombed Britain in 1941",
+            "Rotten melon richer strain",
+            "1945 Nobel, zero patents"
+          ],
+          "boostDetails": [
+            {
+              "title": "Bombed Britain Turned to US Firms",
+              "detail": "Under German air raids in July 1941, Britain lacked spare factories, so Florey flew to America. After December 1941, curing wound gangrene turned urgent. Washington lent $80 million interest-free to Pfizer, Merck, and Squibb for mass production.",
+              "link": "Wartime government money financed risky industrial scale-up peacetime firms avoided."
+            },
+            {
+              "title": "Deep Vats & Rotten Melon Strain",
+              "detail": "American engineers built deep fermentation vats, fed mould cheap corn liquid, and found a far stronger strain growing on a rotten melon. Output multiplied rapidly compared with Oxford’s fragile glass flasks and bedpans.",
+              "link": "Modern chemical engineering solved the supply bottleneck holding back penicillin."
+            },
+            {
+              "title": "D-Day (1944) & Nobel Prize (1945)",
+              "detail": "By June 1944 medics landed on D-Day beaches carrying 2.3 million doses, saving roughly 15% of wounded troops. In 1945 Fleming, Florey, and Chain shared the Nobel Prize and refused patents so penicillin belonged to everyone.",
+              "link": "Wartime supply proved antibiotics could conquer deadly battlefield and everyday infections."
+            }
+          ]
+        },
+        {
+          "tag": "PHARMA & RESISTANCE",
+          "headline": "New Drugs, Safety & Superbugs",
+          "chips": [
+            "Pharmaceutical industry",
+            "Antibiotic resistance",
+            "Alternative treatments"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, the booming pharmaceutical industry built streptomycin and vaccines, yet overuse sparked antibiotic resistance and rising public interest in alternative treatments like acupuncture.",
+          "judgementLine": "Huge gains demanded safety laws and restraint",
+          "judgementSpoken": "On point three, miracle pills carried fresh risks from birth defects and dangerous resistant superbugs.",
+          "boost": [
+            "Prontosil 1932 & TB pill",
+            "Thalidomide & 1968 Act",
+            "MRSA & gentle therapies"
+          ],
+          "boostDetails": [
+            {
+              "title": "Pharmaceutical Industry & New Pills",
+              "detail": "Building on Domagk’s 1932 sulphonamide dye Prontosil and penicillin, the pharmaceutical industry expanded fast. Labs produced streptomycin (1943, the first TB cure), heart tablets, and polio, diphtheria, and measles vaccines. Routine cuts stopped killing patients.",
+              "link": "Corporate research labs turned lucky breakthroughs into steady global drug pipelines."
+            },
+            {
+              "title": "Thalidomide & 1968 Medicines Act",
+              "detail": "Between 1957 and 1961, doctors prescribed poorly tested thalidomide for morning sickness. Over 10,000 babies worldwide were born with shortened limbs. Public outrage forced Britain’s 1968 Medicines Act demanding years of strict animal and human clinical trials.",
+              "link": "One tragic rush showed strong drug-safety regulation had to match commercial speed."
+            },
+            {
+              "title": "Antibiotic Resistance & Alternative Treatments",
+              "detail": "In 1945 Fleming warned of antibiotic resistance. Prescribing pills for viral colds or stopping courses early bred tough superbugs like MRSA by 2000. Meanwhile, seeking fewer side-effects, millions explored alternative treatments like acupuncture, herbal medicine, and osteopathy.",
+              "link": "Modern medicine must guard antibiotics carefully while testing unproven therapies honestly."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 1,
+        "headline": "War Production Made Penicillin Global",
+        "sub": "Chance found it — war factories saved millions",
+        "introSpoken": "Verdict: War production made penicillin global. Let's weigh all three.",
+        "counter": "Without Alexander Fleming’s 1928 observation and the Oxford team’s purification by Florey, Chain, and Heatley, American factories would have had nothing to copy."
+      }
+    },
+    {
+      "id": "lesson_14",
+      "lessonId": "lesson_14",
+      "kt": "KT 4.2",
+      "title": "Impact of War & Technology on Surgery & Health",
+      "lens": "change_continuity",
+      "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
+      "hookQuestion": "How Did War & Tech Transform Modern Survival?",
+      "hookSpoken": "How did two world wars and modern technology transform diagnosis, surgery, and human survival?",
+      "nodes": [
+        {
+          "tag": "WORLD WAR SURGERY",
+          "headline": "X-Rays, Blood Banks & Burns",
+          "chips": [
+            "X-rays & transfusions",
+            "Gillies & McIndoe work",
+            "Shell shock treatment"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, two world wars sped mobile X-rays and blood transfusions, Harold Gillies and Archibald McIndoe’s plastic-surgery work, and specialist shell shock treatment at Craiglockhart.",
+          "judgementLine": "Trench crises solved bleeding and face repair",
+          "judgementSpoken": "On point one, trench disasters forced swift breakthroughs in bleeding control, splints, and burn repair.",
+          "boost": [
+            "Thomas Splint (80% to 20%)",
+            "Cambrai 1917 blood bank",
+            "Tubed pedicle & Guinea Pigs"
+          ],
+          "boostDetails": [
+            {
+              "title": "Mobile X-Rays & Thomas Splint (1914–18)",
+              "detail": "Industrial shrapnel pushed surgeons to mount Wilhelm Röntgen’s 1895 X-rays inside mobile lorries to locate deep bullets before cutting. Meanwhile, the Thomas Splint slashed deaths from broken thigh bones sharply from 80% down to 20%.",
+              "link": "War forced lifesaving diagnostic tools straight onto muddy front-line battlefields."
+            },
+            {
+              "title": "Blood Transfusions & Shell Shock",
+              "detail": "Using Landsteiner’s 1901 ABO blood groups and sodium citrate, Oswald Robertson built 1917’s first chilled blood bank at Cambrai. War also forced generals to recognise shell shock, treating traumatised troops at specialist hospitals like Craiglockhart.",
+              "link": "Solving bleeding ended surgery’s third killer while recognising mental trauma too."
+            },
+            {
+              "title": "Gillies (1917) & McIndoe (WWII)",
+              "detail": "Cousin surgeons pioneered modern plastic surgery. Harold Gillies built Queen’s Hospital, Sidcup, using tubed pedicle grafts across 11,000 facial operations. In WWII, Archibald McIndoe treated burned RAF pilots at East Grinstead with saline baths and the Guinea Pig Club.",
+              "link": "Reconstructive care restored dignity and confidence after catastrophic war injuries."
+            }
+          ]
+        },
+        {
+          "tag": "DNA & SCANNERS",
+          "headline": "Genetics, Imaging & Cancer Care",
+          "chips": [
+            "DNA & genetics (1953)",
+            "CT & MRI scanners",
+            "Radiation therapy"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, 1953 DNA and genetics decoded inherited risk, while CT and MRI scanners ended blind surgery and focused radiation therapy lifted cancer survival.",
+          "judgementLine": "Let doctors see inside without cutting skin",
+          "judgementSpoken": "Most decisively, point two, modern diagnostic technology and scanners let doctors see inside before lifting a scalpel.",
+          "boost": [
+            "Franklin Photo 51 & Helix",
+            "Human Genome (1990–2003)",
+            "Hounsfield CT (1971) & MRI"
+          ],
+          "boostDetails": [
+            {
+              "title": "DNA Double Helix & Rosalind Franklin (1953)",
+              "detail": "In 1953 Francis Crick and James Watson decoded DNA’s twisted double helix carrying human heredity. Their breakthrough depended directly on sharp X-ray Photograph 51 captured in London by chemist Rosalind Franklin and Maurice Wilkins.",
+              "link": "Physics imaging revealed the chemical blueprint behind inherited illnesses."
+            },
+            {
+              "title": "Genetics & Human Genome Project",
+              "detail": "By 2003 the Human Genome Project mapped all three billion letters of human DNA. Modern genetics lets doctors screen embryos for cystic fibrosis, test women for high-risk BRCA genes early, and tailor cancer drugs precisely.",
+              "link": "Knowing personal DNA shifted medicine from reacting late towards early prevention."
+            },
+            {
+              "title": "CT/MRI Scanners & Radiation Therapy",
+              "detail": "British engineer Godfrey Hounsfield invented the 1971 CT scanner uniting X-rays with 3D computers. Soon MRI scanners imaged organs using magnets without radiation. Guided linear accelerators fire focused radiation therapy onto tumours while sparing healthy tissue.",
+              "link": "High-tech imaging and beams ended blind opening and boosted cancer survival."
+            }
+          ]
+        },
+        {
+          "tag": "KEYHOLE & TRANSPLANTS",
+          "headline": "Replacing Organs & Tiny Cuts",
+          "chips": [
+            "Heart transplant (1967)",
+            "Cyclosporine (1980s)",
+            "Keyhole & robot surgery"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, Christiaan Barnard’s 1967 heart transplant, anti-rejection cyclosporine in the 1980s, and modern keyhole and robot surgery slashed bleeding and recovery times.",
+          "judgementLine": "Slashed trauma, blood loss, and recovery time",
+          "judgementSpoken": "On point three, modern surgical tools, anti-rejection drugs, and cameras pushed survival far beyond nineteen-hundred care.",
+          "boost": [
+            "Barnard & organ rejection",
+            "Cyclosporine calmed bodies",
+            "Keyhole, laser & robots"
+          ],
+          "boostDetails": [
+            {
+              "title": "Barnard’s 1967 Heart Transplant",
+              "detail": "After 1950s kidney operations, South African surgeon Christiaan Barnard performed the world’s first human heart transplant in 1967. Early transplant patients still faced deadly immune-system rejection within weeks, limiting how widely surgery could succeed.",
+              "link": "Bold surgical skill briefly outpaced the drugs needed to protect donor organs."
+            },
+            {
+              "title": "Cyclosporine Made Transplants Routine",
+              "detail": "During the 1980s, the anti-rejection drug cyclosporine calmed patients’ immune systems safely. Heart, kidney, liver, and lung transplants rapidly became routine NHS operations extending thousands of lives every single year.",
+              "link": "Combining pharmaceutical science with surgical skill solved organ rejection."
+            },
+            {
+              "title": "Keyhole, Laser & Robotic Surgery",
+              "detail": "Guided by fibre-optic cameras on video screens, surgeons perform keyhole surgery through centimetre-wide cuts instead of opening whole abdomens. Paired with laser eye care and tremor-free robotic arms, blood loss and hospital stays fell sharply.",
+              "link": "Gentle precision technology cut surgical shock dramatically compared with 1900."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • CHANGE VS CONTINUITY",
+        "winningNodeIndex": 1,
+        "headline": "Tech & Scanners Sparked Biggest Shift",
+        "sub": "War fixed trauma — tech saw inside",
+        "introSpoken": "Verdict: Tech and scanners sparked biggest shift. Let's weigh all three.",
+        "counter": "The First and Second World Wars accelerated urgent practical breakthroughs like chilled blood banks, mobile X-rays, and plastic surgery far faster than peacetime budgets."
+      }
+    },
+    {
+      "id": "lesson_15",
+      "lessonId": "lesson_15",
+      "kt": "KT 4.3",
+      "title": "Liberal Social Reforms (1906–11) & Beveridge Report (1942)",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "What Shifted Britain to the Modern Welfare State?",
+      "hookSpoken": "How did poverty surveys and two world wars shift Britain from laissez-faire to the Welfare State?",
+      "nodes": [
+        {
+          "tag": "SURVEYS & BOER WAR",
+          "headline": "Booth, Rowntree & Unfit Recruits",
+          "chips": [
+            "Booth (30%) & Rowntree",
+            "Boer War fitness crisis",
+            "40% volunteers rejected"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Booth found 30% poverty beside Rowntree’s York survey, while the Boer War fitness crisis saw 40% of British army volunteers rejected as unfit.",
+          "judgementLine": "Killed the myth that poverty meant laziness",
+          "judgementSpoken": "On point one, hard survey statistics ended the Victorian myth that poverty came purely from laziness.",
+          "boost": [
+            "Booth London colour maps",
+            "Rowntree York (28% poor)",
+            "Rickets & German rivalry"
+          ],
+          "boostDetails": [
+            {
+              "title": "Charles Booth’s London Maps (1889–1903)",
+              "detail": "Rich Victorians still blamed poverty on laziness or drink. Shipowner Charles Booth colour-coded London streets between 1889 and 1903. His careful evidence proved thirty per cent of Londoners lived in dire poverty through illness, age, or low pay.",
+              "link": "Irrefutable survey data challenged elite excuses for ignoring working-class suffering."
+            },
+            {
+              "title": "Seebohm Rowntree’s York Survey (1901)",
+              "detail": "In 1901 chocolate maker Seebohm Rowntree surveyed York, proving twenty-eight per cent lacked money for basic food and fuel. He introduced the poverty line and proved hunger struck workers even outside giant London slums.",
+              "link": "Twin independent surveys convinced Liberals poverty was a nationwide structural problem."
+            },
+            {
+              "title": "Boer War Fitness Crisis (1899–1902)",
+              "detail": "During the Boer War in South Africa, army doctors rejected roughly forty per cent of British volunteers. Rickets, rotting teeth, and malnutrition ruled them unfit. Fearing Britain could not defend its empire against Germany, MPs acted.",
+              "link": "National security alarm sped up social reform faster than charity ever could."
+            }
+          ]
+        },
+        {
+          "tag": "LIBERAL REFORMS (1906–11)",
+          "headline": "Meals, Pensions & National Insurance",
+          "chips": [
+            "Free School Meals (1906)",
+            "Old Age Pensions (1908)",
+            "1911 National Insurance"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, Liberal reforms passed 1906 Free School Meals, 1908 Old Age Pensions, and 1911 National Insurance, though families and hospitals still stayed uncovered.",
+          "judgementLine": "First safety net — left big healthcare gaps",
+          "judgementSpoken": "On point two, Liberal tax support broke laissez-faire yet left huge unpaid hospital gaps for families.",
+          "boost": [
+            "14m meals & 1907 checks",
+            "5s/wk & People’s Budget",
+            "“Ninepence for fourpence”"
+          ],
+          "boostDetails": [
+            {
+              "title": "Free School Meals (1906) & Checks (1907)",
+              "detail": "David Lloyd George and Winston Churchill led the Liberal Social Reforms after 1906. The Free School Meals Act let councils feed hungry pupils, serving 14 million meals yearly by 1914. Medical inspections (1907) and free clinics (1912) followed.",
+              "link": "Helping children early aimed to prevent lifelong rickets and weak army recruits."
+            },
+            {
+              "title": "Old Age Pensions Act (1908)",
+              "detail": "The 1908 Old Age Pensions Act paid five shillings weekly to poor Britons aged over seventy, rescuing older workers from feared workhouses. Land taxes inside Lloyd George’s 1909 People’s Budget funded it despite many dying before seventy.",
+              "link": "State pensions broke decisively with Victorian fears of encouraging idleness."
+            },
+            {
+              "title": "1911 National Insurance & Its Limits",
+              "detail": "Promoted as \"ninepence for fourpence,\" workers paid 4d, bosses 3d, and the state 2d weekly for sick pay and doctor visits. Yet wives, children, hospitals, glasses, and dentists stayed excluded, leaving gaps during the 1930s Depression.",
+              "link": "Partial insurance proved useful yet exposed the need for healthcare open to all."
+            }
+          ]
+        },
+        {
+          "tag": "WWII & BEVERIDGE (1942)",
+          "headline": "Shared War & the Five Giants",
+          "chips": [
+            "WWII evacuation & EMS",
+            "Beveridge Report (1942)",
+            "Five Giants & free care"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, WWII evacuation and the free Emergency Medical Service, or EMS, inspired the 1942 Beveridge Report naming Five Giants and free care.",
+          "judgementLine": "Made universal welfare unstoppable after 1945",
+          "judgementSpoken": "Most decisively, point three, shared war sacrifice raised expectations of cradle-to-grave welfare and security after 1945.",
+          "boost": [
+            "1.5m barefoot evacuees",
+            "Rationing & free EMS",
+            "Want, Disease & Squalor"
+          ],
+          "boostDetails": [
+            {
+              "title": "1939 Evacuation Exposed Slum Poverty",
+              "detail": "In September 1939 over 1.5 million city children evacuated to rural homes. Wealthy country hosts saw youngsters arriving barefoot, underfed, infested with lice, and bow-legged from rickets. Shared shock exposed Britain’s hidden slum crisis nationwide.",
+              "link": "Direct contact across social classes sparked widespread demand for post-war reform."
+            },
+            {
+              "title": "Rationing & Emergency Medical Service",
+              "detail": "Total war proved state planning worked. Fair food rationing with free cod-liver oil and orange juice actually improved poorer children’s health. Meanwhile, Britain’s Emergency Medical Service united hospitals to treat Blitz casualties completely free.",
+              "link": "Wartime state organisation gave ordinary citizens a successful preview of free healthcare."
+            },
+            {
+              "title": "1942 Beveridge Report & Five Giants",
+              "detail": "In December 1942 William Beveridge’s report sold over 600,000 copies. It demanded Britain slay Five Giants: Want, Disease, Ignorance, Squalor, and Idleness through cradle-to-grave welfare and a free health service. Labour won 1945 promising it.",
+              "link": "Beveridge turned wartime unity into Britain’s blueprint for the modern Welfare State."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 2,
+        "headline": "WWII & Beveridge Built Universal Demand",
+        "sub": "1906 cracked ice — 1942 united Britain",
+        "introSpoken": "Verdict: WWII and Beveridge built universal demand. Let's weigh all three.",
+        "counter": "Without Booth, Rowntree, and the Boer War crisis forcing Lloyd George’s 1906–11 Liberal reforms first, Britain would have lacked the tax and insurance foundation."
+      }
+    },
+    {
+      "id": "lesson_16",
+      "lessonId": "lesson_16",
+      "kt": "KT 4.4",
+      "title": "The NHS (1948), Modern Debates & Seven Key Factors",
+      "lens": "change_continuity",
+      "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
+      "hookQuestion": "How Did the NHS Transform Modern Britain?",
+      "hookSpoken": "How did the NHS transform British life after 1948, and which seven key factors shaped health most since c1000?",
+      "nodes": [
+        {
+          "tag": "NHS LAUNCH & BMA",
+          "headline": "Bevan’s Deal & 1948 Impact",
+          "chips": [
+            "Bevan & NHS (5 Jul 1948)",
+            "90% BMA opposed plan",
+            "Life age 66 to 80+"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Aneurin Bevan overcame 90% of BMA doctors who opposed his plan, launching the NHS on 5 July 1948 and lifting life expectancy from 66 to 80.",
+          "judgementLine": "Ended fear of medical bills for millions",
+          "judgementSpoken": "Most decisively, point one, overcoming fierce BMA opposition gave millions free universal NHS care overnight.",
+          "boost": [
+            "2,600 hospitals nationalised",
+            "“Stuffed mouths with gold”",
+            "1951–52 small charges"
+          ],
+          "boostDetails": [
+            {
+              "title": "1946 Act & BMA Doctors’ Opposition",
+              "detail": "Welsh Health Minister Aneurin Bevan nationalised over 2,600 hospitals to provide care free at the point of use. Nearly ninety per cent of British Medical Association (BMA) doctors opposed him, fearing civil-servant wages and lost independence.",
+              "link": "Tough political resistance nearly derailed Britain’s free health service before opening day."
+            },
+            {
+              "title": "Bevan’s Compromise & 5 July 1948",
+              "detail": "Bevan allowed consultants private pay beds inside NHS hospitals, joking he \"stuffed their mouths with gold,\" while GPs stayed independent contractors. On 5 July 1948 he launched the NHS at Park Hospital, Manchester.",
+              "link": "Practical compromise won doctors over without abandoning universal free hospital access."
+            },
+            {
+              "title": "Instant Impact & First Charges (1951)",
+              "detail": "Year one delivered five million spectacles, 8.5 million dental visits, and 187 million prescriptions, later helped by Caribbean Windrush nurses. Life expectancy jumped from 66 to over 80 today. Soaring costs forced small 1951–52 charges.",
+              "link": "Massive early demand proved just how badly working families had lacked healthcare."
+            }
+          ]
+        },
+        {
+          "tag": "MODERN STRAIN & COSTS",
+          "headline": "Costs, Ageing & Campaigns",
+          "chips": [
+            "Ageing population strain",
+            "Rising healthcare costs",
+            "Smoking, obesity, COVID"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, ageing population strain and rising healthcare costs pushed spending past 180 billion pounds, driving modern campaigns tackling smoking, obesity, and epidemics like COVID.",
+          "judgementLine": "Success created costly new modern pressures",
+          "judgementSpoken": "On point two, longer lives and costly scanners forced governments to focus harder on prevention.",
+          "boost": [
+            "80s–90s long-term care",
+            "£437m to £180bn+ costs",
+            "Doll, Sugar Tax & COVID"
+          ],
+          "boostDetails": [
+            {
+              "title": "Ageing Population & Long-Term Care",
+              "detail": "Success created an ageing population: millions now reach their eighties and nineties instead of dying young. Longer lives bring dementia, arthritis, hip replacements, and heart failure, needing years of costly NHS hospital and social care.",
+              "link": "Winning earlier infection battles created far heavier chronic-illness demand later."
+            },
+            {
+              "title": "Rising Healthcare Costs & Technology",
+              "detail": "In 1948 a GP bag held aspirin and penicillin. Modern hospitals buy million-pound CT/MRI scanners, radiotherapy machines, and targeted cancer drugs. Spending surged from £437 million in 1948 to £180 billion today, sparking waiting-list debates.",
+              "link": "Expensive breakthroughs force hard choices over finite public health budgets."
+            },
+            {
+              "title": "Smoking, Obesity & Modern Epidemics",
+              "detail": "Richard Doll proved smoking caused lung cancer (1950), driving 2007 indoor bans. Change4Life and the 2018 Sugar Tax tackled obesity. Modern epidemics saw 1987 HIV/AIDS leaflets and 2020 COVID-19 lockdowns paired with rapid vaccines.",
+              "link": "Prevention campaigns combine 1665 quarantine instincts with modern media and genetics."
+            }
+          ]
+        },
+        {
+          "tag": "SEVEN KEY FACTORS",
+          "headline": "Connecting 1,000 Years of Health",
+          "chips": [
+            "Individuals & Print",
+            "War, Chance & Science",
+            "Government & Religion"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, seven factors interlocked since 1000: individuals and print spread ideas, war, chance, and science drove breakthroughs, while government and religion shaped lasting change.",
+          "judgementLine": "Factors combined differently in every era",
+          "judgementSpoken": "On point three, no single factor worked alone, because government turned breakthroughs into national laws.",
+          "boost": [
+            "Religion copied yet blocked",
+            "Chance + War sped cures",
+            "Government scaled all laws"
+          ],
+          "boostDetails": [
+            {
+              "title": "Religion, Individuals & Communication",
+              "detail": "Medieval religion copied books and ran hospitals yet defended Galen. From 1500, individuals like Vesalius, Paré, Harvey, Hunter, Jenner, and Snow tested ideas directly. Lister, Fleming, and Bevan used printing and The Lancet to spread discoveries nationwide.",
+              "link": "Brilliant pioneers relied on fast communication to overturn stubborn old beliefs."
+            },
+            {
+              "title": "Chance, War & Science Working Together",
+              "detail": "Chance sparked Paré’s oil, Pasteur’s weak germs, and Fleming’s mould. War sped up chilled blood banks, plastic surgery, and penicillin factories. Science and technology turned lucky clues into vaccines, scanners, and smoking evidence.",
+              "link": "War and science repeatedly unlocked discoveries that chance alone left half-finished."
+            },
+            {
+              "title": "Government Enforced Lasting Change",
+              "detail": "Individuals discovered truth, yet government possessed power and taxes to protect everyone. From the 1853 Vaccination Act and 1875 Public Health Act to the 1948 NHS and 2007 smoking ban, law turned medicine universal.",
+              "link": "Government action turned isolated science into nationwide public survival."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • CHANGE VS CONTINUITY",
+        "winningNodeIndex": 0,
+        "headline": "NHS Transformed Everyday Life Most",
+        "sub": "Costs stayed hard — free care changed Britain",
+        "introSpoken": "Verdict: NHS transformed everyday life most. Let's weigh all three.",
+        "counter": "Long-term pressures persisted because modern healthcare still fights scarce budgets, ageing-population care, and lifestyle illnesses just as governments once fought slums."
+      }
+    }
+  ]
+}
