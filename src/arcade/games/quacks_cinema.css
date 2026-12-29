@@ -742,6 +742,11 @@
 .qac-shell.hh-er-bda-mode .qac-audio-transcript summary,
 .qac-shell.hh-er-bda-mode .qac-clue-toggle { color: #78350f !important; }
 .qac-shell.hh-er-bda-mode .qac-goal-box { background: #fef3c7 !important; border-color: #b45309 !important; color: #451a03 !important; }
+.qac-shell.hh-er-bda-mode .qac-goal-box strong { color: #78350f !important; }
+.qac-shell.hh-er-bda-mode .qac-audio-guide-btn { background: #fef3c7 !important; border-color: #92400e !important; color: #451a03 !important; }
+.qac-shell.hh-er-bda-mode .hh-er-glossary-term { color: #7c2d12 !important; background: #fef3c7 !important; border-bottom-color: #92400e !important; }
+.qac-shell.hh-er-bda-mode .qac-voice-card strong,
+.qac-shell.hh-er-bda-mode .qac-audio-transcript summary { color: #451a03 !important; }
 .qac-shell.hh-er-bda-mode .qac-claim-btn,
 .qac-shell.hh-er-bda-mode .qac-chip,
 .qac-shell.hh-er-bda-mode .qac-witness-tab,
@@ -753,3 +758,465 @@
 .qac-shell.hh-er-bda-mode .qac-reveal { background: #dcfce7 !important; border-color: #15803d !important; color: #14532d !important; }
 .qac-shell.hh-er-line-focus .qac-story,
 .qac-shell.hh-er-line-focus .qac-goal-box { background: rgba(250, 204, 21, 0.14); border-left: 3px solid var(--qc-gold); padding: 6px 10px; border-radius: 6px; }
+
+/* ── ROOM ENTER TRANSITION & ACTIVE DOORWAY PUSH ────────────────────────── */
+@keyframes qacRoomEnter {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.qac-stage {
+  animation: qacRoomEnter 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes qacDoorProgress {
+  from { width: 100%; }
+  to { width: 0%; }
+}
+
+.qac-door-push {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 13px 15px;
+  border-radius: 12px;
+  border: 1.5px solid #fde047;
+  background: linear-gradient(135deg, rgba(180, 83, 9, 0.32), rgba(15, 23, 42, 0.94));
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.42);
+}
+
+.qac-door-push-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.qac-door-push-kicker {
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fde047;
+}
+
+.qac-door-push-line {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.44;
+  color: #fef3c7;
+  font-style: italic;
+}
+
+.qac-door-bar {
+  width: 100%;
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+}
+
+.qac-door-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #facc15, #34d399);
+  border-radius: 999px;
+  animation: qacDoorProgress 3.2s linear forwards;
+}
+
+.qac-door-bar-fill.is-paused {
+  animation: none !important;
+  width: 100%;
+}
+
+/* ── ROOM 2: INTERACTIVE HARVEY & VESALIUS PLATES + VALVE RIG ───────────── */
+.qac-plate-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.qac-plate-tab {
+  appearance: none;
+  padding: 8px 10px;
+  border-radius: 9px;
+  border: 1.5px solid rgba(148, 163, 184, 0.35);
+  background: var(--qc-surface-soft);
+  color: #cbd5e1;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.qac-plate-tab.is-active {
+  border-color: #fde047;
+  background: rgba(180, 83, 9, 0.3);
+  color: #fef3c7;
+}
+
+.qac-exp-plate-wrap {
+  position: relative;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #92663c;
+  background: #f5f5f0;
+}
+
+.qac-exp-plate-wrap.is-portrait {
+  max-width: 390px;
+  margin: 0 auto;
+}
+
+.qac-exp-plate-wrap img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@keyframes qacPinPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(250, 204, 21, 0.72), 0 4px 12px rgba(0,0,0,0.6); }
+  50% { box-shadow: 0 0 0 9px rgba(250, 204, 21, 0), 0 4px 12px rgba(0,0,0,0.6); }
+}
+
+.qac-exp-pin {
+  appearance: none;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 2px solid #fef3c7;
+  background: rgba(15, 23, 42, 0.92);
+  color: #fef08a;
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 900;
+  cursor: pointer;
+  white-space: nowrap;
+  z-index: 4;
+  animation: qacPinPulse 2.4s ease-in-out infinite;
+  touch-action: manipulation;
+}
+
+.qac-exp-pin.is-checked {
+  animation: none;
+  background: #047857;
+  border-color: #a7f3d0;
+  color: #ecfdf5;
+}
+
+.qac-exp-pin.is-active {
+  background: #b45309;
+  border-color: #fde047;
+  color: #ffffff;
+}
+
+.qac-exp-note {
+  padding: 10px 12px;
+  border-radius: 9px;
+  border: 1px solid rgba(253, 230, 138, 0.36);
+  background: rgba(10, 14, 24, 0.88);
+  font-size: 0.83rem;
+  line-height: 1.48;
+  color: #f1f5f9;
+}
+
+.qac-circuit-board {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1.5px solid rgba(212, 175, 92, 0.44);
+  background: #0a0f1a;
+}
+
+.qac-circuit-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: rgba(127, 29, 29, 0.35);
+  border: 1px solid rgba(248, 113, 113, 0.48);
+  color: #fecaca;
+}
+
+.qac-circuit-status.is-healthy {
+  background: rgba(6, 78, 59, 0.44);
+  border-color: rgba(52, 211, 153, 0.6);
+  color: #d1fae5;
+}
+
+@keyframes qacPipeFlow {
+  from { background-position: 0 0; }
+  to { background-position: 36px 0; }
+}
+
+.qac-circuit-flow {
+  display: grid;
+  grid-template-columns: 1fr 22px 1fr 22px 1fr;
+  align-items: center;
+  gap: 4px;
+}
+
+.qac-chamber {
+  padding: 8px 6px;
+  border-radius: 9px;
+  border: 1.5px solid rgba(248, 113, 113, 0.55);
+  background: rgba(69, 10, 10, 0.42);
+  text-align: center;
+  font-size: 0.69rem;
+  font-weight: 800;
+  color: #fecaca;
+  line-height: 1.25;
+}
+
+.qac-chamber.is-ok {
+  border-color: #34d399;
+  background: rgba(6, 78, 59, 0.42);
+  color: #a7f3d0;
+}
+
+.qac-chamber.is-bad {
+  border-color: #ef4444;
+  background: rgba(153, 27, 27, 0.55);
+  box-shadow: 0 0 0 2px rgba(248, 113, 113, 0.35);
+}
+
+.qac-pipe {
+  height: 8px;
+  border-radius: 999px;
+  background: repeating-linear-gradient(
+    90deg,
+    rgba(248, 113, 113, 0.3) 0 8px,
+    rgba(248, 113, 113, 0.85) 8px 18px
+  );
+  background-size: 36px 100%;
+}
+
+.qac-pipe.is-flowing {
+  background: repeating-linear-gradient(
+    90deg,
+    rgba(220, 38, 38, 0.4) 0 8px,
+    rgba(52, 211, 153, 0.95) 8px 18px
+  );
+  background-size: 36px 100%;
+  animation: qacPipeFlow 1.05s linear infinite;
+}
+
+.qac-valve-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.qac-valve-btn {
+  appearance: none;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1.5px solid rgba(212, 175, 92, 0.45);
+  background: linear-gradient(135deg, #1e2636 0%, #141a27 100%);
+  color: #f8fafc;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.16s ease, transform 0.12s ease;
+  touch-action: manipulation;
+}
+
+.qac-valve-btn:hover:not(:disabled) {
+  border-color: #fde047;
+  transform: translateY(-1px);
+}
+
+.qac-valve-btn.is-locked-ok {
+  border-color: #34d399;
+  background: rgba(6, 78, 59, 0.34);
+}
+
+.qac-valve-btn.is-bad-flash {
+  border-color: #f87171;
+  background: rgba(127, 29, 29, 0.35);
+}
+
+.qac-valve-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.qac-valve-label {
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #fde68a;
+}
+
+.qac-valve-val {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.qac-valve-dial {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 2px solid #eab308;
+  background: radial-gradient(circle at 30% 30%, #4b3916, #1c1507);
+  color: #fef08a;
+  font-size: 0.88rem;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── ROOM 5: TACTILE SUPPLY TRAY & STATION BAY DROPS ────────────────────── */
+.qac-bay-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.qac-bay-slot {
+  appearance: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  padding: 10px 11px;
+  border-radius: 10px;
+  border: 1.5px dashed rgba(148, 163, 184, 0.42);
+  background: rgba(15, 23, 42, 0.78);
+  color: #cbd5e1;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  min-height: 76px;
+  touch-action: manipulation;
+  transition: border-color 0.16s ease, background 0.16s ease;
+}
+
+.qac-bay-slot:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.qac-bay-slot.is-ordered {
+  border-style: solid;
+  border-color: rgba(212, 175, 92, 0.56);
+  background: rgba(30, 41, 59, 0.85);
+}
+
+.qac-bay-slot.is-ready-drop {
+  border-color: #fde047;
+  background: rgba(180, 83, 9, 0.24);
+  box-shadow: 0 0 0 2px rgba(250, 204, 21, 0.25);
+}
+
+.qac-bay-slot.is-kit-ok {
+  border-color: #34d399;
+  background: rgba(6, 78, 59, 0.34);
+}
+
+.qac-bay-head {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #fef3c7;
+}
+
+.qac-bay-sub {
+  font-size: 0.69rem;
+  color: #94a3b8;
+}
+
+.qac-bay-kit {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.22);
+  border: 1px solid #34d399;
+  color: #a7f3d0;
+  font-size: 0.69rem;
+  font-weight: 800;
+}
+
+.qac-crate-tray {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.qac-crate-btn {
+  appearance: none;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1.5px solid rgba(148, 163, 184, 0.42);
+  background: var(--qc-surface-soft);
+  color: #f8fafc;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.qac-crate-btn.is-picked {
+  border-color: #fde047;
+  background: rgba(180, 83, 9, 0.32);
+  box-shadow: 0 0 0 2px rgba(250, 204, 21, 0.28);
+}
+
+.qac-crate-btn.is-placed {
+  border-color: #34d399;
+  background: rgba(6, 78, 59, 0.32);
+  color: #d1fae5;
+}
+
+@media (max-width: 900px) {
+  .qac-bay-grid { grid-template-columns: 1fr; }
+  .qac-circuit-flow { grid-template-columns: 1fr; gap: 6px; }
+  .qac-pipe { height: 6px; width: 60%; margin: 0 auto; }
+  .qac-exp-pin { font-size: 0.66rem; padding: 3px 7px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .qac-stage, .qac-exp-pin, .qac-pipe.is-flowing, .qac-door-bar-fill { animation: none !important; }
+}
+
+/* Easy Read overrides for new interactive pieces */
+.qac-shell.hh-er-bda-mode .qac-door-push { background: #fef3c7 !important; border-color: #b45309 !important; }
+.qac-shell.hh-er-bda-mode .qac-door-push-kicker,
+.qac-shell.hh-er-bda-mode .qac-door-push-line { color: #451a03 !important; }
+.qac-shell.hh-er-bda-mode .qac-circuit-board,
+.qac-shell.hh-er-bda-mode .qac-exp-note,
+.qac-shell.hh-er-bda-mode .qac-valve-btn,
+.qac-shell.hh-er-bda-mode .qac-bay-slot,
+.qac-shell.hh-er-bda-mode .qac-crate-btn,
+.qac-shell.hh-er-bda-mode .qac-plate-tab { background: #fdfbf4 !important; border-color: #64748b !important; color: #0f172a !important; }
+.qac-shell.hh-er-bda-mode .qac-valve-label,
+.qac-shell.hh-er-bda-mode .qac-valve-val,
+.qac-shell.hh-er-bda-mode .qac-bay-head { color: #0f172a !important; }

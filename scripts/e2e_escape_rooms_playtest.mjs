@@ -636,26 +636,36 @@ async function playWw2(browser, bag, brokenAll) {
   await waitForShell(p, meta.shell);
   const reloadOk = await p.evaluate(() => /1\/4 LOCKS/.test(document.querySelector('.ww2-shell')?.innerText || '') && !/Welcome to Platform Four/i.test(document.querySelector('.ww2-shell .ww2-speech-text')?.innerText || ''));
 
-  // Beat 2: Blitz
+  // Beat 2: Blitz (ARP Tool-to-Hazard Board + Morrison check)
   await safeClick(p, '[data-step-jump="beat2"]');
   await wait(450);
   brokenAll.push(...(await captureBlindSnapshot(p, 'ww2_homefront', 'beat2_blitz', meta.shell)));
-  await p.evaluate(() => {
-    document.querySelectorAll('[data-blitz-check]').forEach((el) => el.click());
-  });
-  await wait(200);
+  for (const id of ['blackout', 'tape', 'stirrup', 'anderson']) {
+    await safeClick(p, `[data-blitz-tool="${id}"]`);
+    await wait(90);
+    await safeClick(p, `[data-blitz-hazard="${id}"]`);
+    await wait(120);
+  }
+  await wait(180);
   await safeClick(p, '[data-morrison-opt="morrison"]');
   await wait(250);
 
-  // Beat 3: Rations (4 items + veg quiz + dial 1-2-4-8)
+  // Beat 3: Rations (5-parcel Grocer's Coupon Tray + dial 1-2-4-8)
   await safeClick(p, '[data-step-jump="beat3"]');
   await wait(450);
   brokenAll.push(...(await captureBlindSnapshot(p, 'ww2_homefront', 'beat3_rations', meta.shell)));
-  for (const id of ['egg', 'butter_bacon', 'sugar_tea', 'woolton_veg']) {
-    await safeClick(p, `[data-ration-item="${id}"]`);
-    await wait(100);
+  for (const [id, tray] of [
+    ['egg', 'coupon'],
+    ['woolton_veg', 'free'],
+    ['butter_bacon', 'coupon'],
+    ['cabbage_pie', 'free'],
+    ['sugar_tea', 'coupon'],
+  ]) {
+    await safeClick(p, `[data-ration-pick="${id}"]`);
+    await wait(80);
+    await safeClick(p, `[data-ration-sort="${tray}"]`);
+    await wait(110);
   }
-  await safeClick(p, '[data-ration-quiz="veg"]');
   await wait(150);
   // Dial targets: 1, 2, 4, 8
   const targets = [1, 2, 4, 8];
@@ -1133,12 +1143,22 @@ async function playQuacks(browser, bag, brokenAll) {
   await safeClick(p, '[data-qac-continue="room2"]');
   await wait(450);
 
-  // Room 2: Vesalius vs Galen Audit (Visual Forensics)
+  // Room 2: Interactive Harvey 1628 & Vesalius 1543 Plates + Circulatory Valve Rig
   brokenAll.push(...(await captureBlindSnapshot(p, 'quacks', 'room2', meta.shell)));
-  for (const id of ['jawbone', 'septum', 'liver']) {
-    await safeClick(p, `[data-qac-r2-claim="${id}"]`);
-    await wait(90);
+  await safeClick(p, '[data-qac-r2-pin="H"]');
+  await wait(80);
+  await safeClick(p, '[data-qac-r2-plate="vesalius"]');
+  await wait(120);
+  await safeClick(p, '[data-qac-r2-pin="septum"]');
+  await wait(80);
+  const valveClicks = { septum: 1, veins: 2, engine: 2 };
+  for (const [vid, nClicks] of Object.entries(valveClicks)) {
+    for (let k = 0; k < nClicks; k += 1) {
+      await safeClick(p, `[data-qac-r2-valve="${vid}"]`);
+      await wait(70);
+    }
   }
+  await safeClick(p, '#qac-r2-test');
   await wait(250);
   await safeClick(p, '[data-qac-continue="room3"]');
   await wait(450);
@@ -1171,15 +1191,17 @@ async function playQuacks(browser, bag, brokenAll) {
   await safeClick(p, '[data-qac-continue="room5"]');
   await wait(450);
 
-  // Room 5: 1917 RAMC Chain + Breakthrough Pairing
+  // Room 5: 1917 RAMC Chain + Tactile Supply-Bay Drops
   brokenAll.push(...(await captureBlindSnapshot(p, 'quacks', 'room5', meta.shell)));
   for (const st of ['rap', 'ads', 'ccs', 'base']) {
     await safeClick(p, `[data-qac-r5-station="${st}"]`);
     await wait(80);
   }
-  for (const pr of ['splint:rap', 'blood:ccs', 'xray:base']) {
-    await safeClick(p, `[data-qac-r5-pair="${pr}"]`);
+  for (const [tool, bay] of [['splint', 'rap'], ['blood', 'ccs'], ['xray', 'base']]) {
+    await safeClick(p, `[data-qac-r5-pick="${tool}"]`);
     await wait(80);
+    await safeClick(p, `[data-qac-r5-bay="${bay}"]`);
+    await wait(90);
   }
   await wait(280);
   await safeClick(p, '[data-qac-continue="room6"]');
@@ -1264,13 +1286,8 @@ async function playWeimar(browser, bag, brokenAll) {
 
   brokenAll.push(...(await captureBlindSnapshot(p, 'weimar_desk', 'cover', meta.shell)));
 
-  // Policy & factor indices from exact source flags:
-  // 0: policy 0, factor 0
-  // 1: policy 1, factor 0
-  // 2: policy 0, factor 0
-  // 3: policy 0, factor 0
-  // 4: policy 1, factor 0
-  const policyIdx = [2, 0, 1, 2, 0];
+  // Structural weakness (Step 2B) indices per dossier:
+  // 0 (kapp): 1, 1 (ruhr): 2, 2 (munich): 0, 3 (golden): 1, 4 (intrigue): 2
   const factorIdx = [1, 2, 0, 1, 2];
 
   await p.evaluate(() => {
@@ -1285,7 +1302,32 @@ async function playWeimar(browser, bag, brokenAll) {
     brokenAll.push(...(await captureBlindSnapshot(p, 'weimar_desk', `crisis${d + 1}`, meta.shell)));
     await p.evaluate(() => document.querySelector('.wcd-shell [data-loupe-spot]')?.click());
     await wait(120);
-    await safeClick(p, `[data-wcd-policy="${policyIdx[d]}"]`);
+    if (d === 0) {
+      for (const sw of ['power', 'water', 'trams']) {
+        await safeClick(p, `[data-wcd-switch="${sw}"]`);
+        await wait(70);
+      }
+    } else if (d === 1) {
+      for (const tok of ['end_strike', 'rentenmark', 'reichsmark']) {
+        await safeClick(p, `[data-wcd-ruhr-tok="${tok}"]`);
+        await wait(70);
+      }
+    } else if (d === 2) {
+      for (const st of ['c1:verified', 'c2:myth', 'c3:verified', 'c4:verified']) {
+        await safeClick(p, `[data-wcd-stamp="${st}"]`);
+        await wait(70);
+      }
+    } else if (d === 3) {
+      for (const v of ['t1:surface', 't2:volcano', 't3:surface', 't4:volcano', 't5:surface']) {
+        await safeClick(p, `[data-wcd-volcano="${v}"]`);
+        await wait(70);
+      }
+    } else if (d === 4) {
+      await safeClick(p, '[data-wcd-party="nsdap"]');
+      await wait(80);
+      await safeClick(p, '[data-wcd-policy="0"]');
+      await wait(80);
+    }
     await safeClick(p, `[data-wcd-factor="${factorIdx[d]}"]`);
     await wait(100);
     await safeClick(p, '#wcd-submit-btn');
@@ -1336,7 +1378,7 @@ async function playWeimar(browser, bag, brokenAll) {
   });
   await wait(400);
   await cp.evaluate(() => document.querySelector('.wcd-shell [data-loupe-spot]')?.click());
-  await safeClick(cp, '[data-wcd-policy="1"]');
+  await safeClick(cp, '[data-wcd-switch="army"]');
   await safeClick(cp, '[data-wcd-factor="1"]');
   await safeClick(cp, '#wcd-submit-btn');
   await wait(300);
@@ -1345,7 +1387,10 @@ async function playWeimar(browser, bag, brokenAll) {
     cp,
     () => /1\/5 LOCKS/.test(document.querySelector('.wcd-shell')?.innerText || ''),
     async () => {
-      await safeClick(cp, '[data-wcd-policy="1"]', true);
+      await cp.evaluate(() => {
+        const sw = document.querySelector('[data-wcd-switch="army"]');
+        if (sw && sw.getAttribute('aria-pressed') !== 'true') sw.click();
+      });
       await safeClick(cp, '[data-wcd-factor="1"]', true);
       await safeClick(cp, '#wcd-submit-btn', true);
     },
@@ -1385,14 +1430,16 @@ async function playMustFarm(browser, bag, brokenAll) {
   await safeClick(p, '[data-s1-check="correct"]');
   await wait(250);
 
-  // Stage 2: Fire phases + Dry soil
+  // Stage 2: 4-Layer Stratigraphy Stacker + Dry soil
   await safeClick(p, '[data-step-go="stage2"]');
   await wait(450);
   brokenAll.push(...(await captureBlindSnapshot(p, 'ks2_must_farm_lab', 'stage2', meta.shell)));
-  await p.evaluate(() => {
-    document.querySelectorAll('[data-fire-phase]').forEach((b) => b.click());
-  });
-  await wait(200);
+  for (const lid of ['fire', 'silt', 'peat', 'dig']) {
+    await safeClick(p, `[data-strata-pick="${lid}"]`);
+    await wait(90);
+  }
+  await safeClick(p, '#mf-check-strata-btn');
+  await wait(220);
   await safeClick(p, '[data-soil-mode="dry"]');
   await wait(250);
 
@@ -1401,14 +1448,18 @@ async function playMustFarm(browser, bag, brokenAll) {
   await waitForShell(p, meta.shell);
   const reloadOk = await p.evaluate(() => /1\/4 LOCKS|2\/4 LOCKS/.test(document.querySelector('.ks2lab-shell')?.innerText || ''));
 
-  // Stage 3: Dig all 6 tiles
+  // Stage 3: Dig all 6 tiles + 4-find Preservation Sort
   await safeClick(p, '[data-step-go="stage3"]');
   await wait(450);
   brokenAll.push(...(await captureBlindSnapshot(p, 'ks2_must_farm_lab', 'stage3', meta.shell)));
   const tiles = await p.evaluate(() => [...document.querySelectorAll('[data-dig-tile]')].map((b) => b.getAttribute('data-dig-tile')));
   for (const t of tiles) {
     await safeClick(p, `[data-dig-tile="${t}"]`);
-    await wait(100);
+    await wait(90);
+  }
+  for (const bucket of ['wet_only', 'dry_ok', 'wet_only', 'dry_ok']) {
+    await safeClick(p, `[data-pres-sort="${bucket}"]`);
+    await wait(120);
   }
 
   // Stage 4: Trade sorter
@@ -1489,39 +1540,34 @@ async function playVindolanda(browser, bag, brokenAll) {
   await safeClick(p, '[data-s1-check="correct"]');
   await wait(250);
 
-  // Stage 2: Decode 3 tablet passages
+  // Stage 2: Split Birch-Wood Letter Reassembly + Handwriting Detective
   await safeClick(p, '[data-step-go="stage2"]');
   await wait(450);
   brokenAll.push(...(await captureBlindSnapshot(p, 'ks2_vindolanda_lab', 'stage2', meta.shell)));
-  const pIds = await p.evaluate(() => [...document.querySelectorAll('[data-pick-passage]')].map((b) => b.getAttribute('data-pick-passage')));
-  const decodeAns = ['bday', 'warm', 'sister'];
-  for (let i = 0; i < pIds.length; i++) {
-    await safeClick(p, `[data-pick-passage="${pIds[i]}"]`);
-    await wait(150);
-    // Click the matching right option by checking text clues
-    await p.evaluate((idx) => {
-      const opts = [...document.querySelectorAll('[data-decode-opt]')];
-      const matchers = [/birthday|11 September/i, /warm|look forward|see you|come|friend|happy|miss/i, /handwrit|sister|farewell|dear|soul/i];
-      const target = opts.find((o) => matchers[idx]?.test(o.innerText)) || opts[0];
-      if (target) target.click();
-    }, i);
-    await wait(220);
+  for (const sid of ['greeting', 'date', 'warm', 'hand']) {
+    await safeClick(p, `[data-strip-pick="${sid}"]`);
+    await wait(90);
   }
+  await safeClick(p, '#vin-check-tablet-btn');
+  await wait(220);
+  await safeClick(p, '[data-hand-pick="hand"]');
+  await wait(250);
 
   // Reload check
   await p.reload({ waitUntil: 'load', timeout: 45000 });
   await waitForShell(p, meta.shell);
   const reloadOk = await p.evaluate(() => /1\/4 LOCKS|2\/4 LOCKS/.test(document.querySelector('.ks2lab-shell')?.innerText || ''));
 
-  // Stage 3: Kit bag + myth item
+  // Stage 3: 4-Slot Supply Crate (4 authentic, leave 2 decoys out)
   await safeClick(p, '[data-step-go="stage3"]');
   await wait(450);
   brokenAll.push(...(await captureBlindSnapshot(p, 'ks2_vindolanda_lab', 'stage3', meta.shell)));
-  for (const k of ['socks', 'sandals', 'underpants', 'pepper', 'myth_tunic']) {
-    const b = await p.$(`[data-kit-pick="${k}"]`);
-    if (b) await b.click();
-    await wait(120);
+  for (const k of ['socks', 'sandals', 'underpants', 'pepper']) {
+    await safeClick(p, `[data-kit-pick="${k}"]`);
+    await wait(100);
   }
+  await safeClick(p, '#vin-seal-crate-btn');
+  await wait(220);
 
   // Stage 4: Match frontier profiles
   await safeClick(p, '[data-step-go="stage4"]');
@@ -1621,9 +1667,9 @@ async function playTutankhamun(browser, bag, brokenAll) {
   await safeClick(p, '[data-kv62-continue="room3"]');
   await wait(450);
 
-  // Room 3: 5x4 Mirror & Sunlight Beam Reflection (flip all 5 mirrors)
+  // Room 3: 5x4 Mirror & Sunlight Beam Reflection (m2 & m4 start aligned; flip m1, m3, m5)
   brokenAll.push(...(await captureBlindSnapshot(p, 'ks2_tutankhamun_lab', 'room3', meta.shell)));
-  for (const m of ['m1', 'm2', 'm3', 'm4', 'm5']) {
+  for (const m of ['m1', 'm3', 'm5']) {
     await safeClick(p, `[data-r3-mirror="${m}"]`);
     await wait(110);
   }

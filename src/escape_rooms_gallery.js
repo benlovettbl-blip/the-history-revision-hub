@@ -62,11 +62,11 @@ export async function copyEscapeRoomShareLink(item, unitIdOverride = '', trigger
 
 function getAgeBadgeText(item) {
   const stages = Array.isArray(item.keyStages) ? item.keyStages : [];
-  if (stages.includes('KS2') && stages.includes('KS3')) return 'KS2–KS3 (Ages 9–14)';
-  if (stages.includes('KS2')) return 'KS2 (Ages 7–11)';
-  if (stages.includes('KS3') && stages.includes('GCSE')) return 'KS3 & GCSE (Ages 11–16)';
-  if (stages.includes('GCSE')) return 'GCSE (Ages 14–16)';
-  return stages.join(' • ') || 'All Ages';
+  if (stages.includes('KS2') && stages.includes('KS3')) return 'KS2–KS3';
+  if (stages.includes('KS2')) return 'KS2';
+  if (stages.includes('KS3') && stages.includes('GCSE')) return 'KS3–GCSE';
+  if (stages.includes('GCSE')) return 'GCSE';
+  return stages.join('–') || 'All Ages';
 }
 
 export function renderEscapeRoomsGallery(options = {}) {
@@ -149,7 +149,10 @@ export function renderEscapeRoomsGallery(options = {}) {
 
     const list = getFilteredItems();
     if (countEl) {
-      countEl.textContent = `${list.length} of ${visibleCatalog.length} interactive ${visibleCatalog.length === 1 ? 'experience' : 'experiences'} ready to play`;
+      countEl.textContent =
+        list.length === visibleCatalog.length
+          ? `${list.length} ${list.length === 1 ? 'Room' : 'Rooms'}`
+          : `${list.length} / ${visibleCatalog.length} Rooms`;
     }
 
     if (list.length === 0) {
@@ -157,7 +160,7 @@ export function renderEscapeRoomsGallery(options = {}) {
         <div class="er-empty-state">
           <i class="fa-solid fa-compass"></i>
           <strong>No rooms match "${escHtml(searchQuery)}"</strong>
-          <p>Try searching by topic or exam board — e.g. <em>Elizabeth</em>, <em>American West</em>, <em>1086 Domesday</em>, <em>Medicine</em>, <em>Weimar</em>, or <em>WW2</em>.</p>
+          <p>Try searching by topic — e.g. <em>Elizabeth</em>, <em>Tutankhamun</em>, <em>Medicine</em>, <em>Weimar</em>, or <em>WW2</em>.</p>
           <button type="button" class="er-btn-secondary" id="er-clear-filters-btn">Show All Rooms</button>
         </div>
       `;
@@ -177,49 +180,40 @@ export function renderEscapeRoomsGallery(options = {}) {
       .map(
         (item) => `
         <article class="er-cover-card" data-launch-id="${escHtml(item.id)}" style="--er-accent:${escHtml(item.accent)};">
-          <div class="er-cover-art">
-            <img
-              src="${escHtml(getAssetUrl(item.coverImage))}"
-              alt="${escHtml(item.coverAlt)}"
-              style="object-position:${escHtml(item.coverPosition || 'center center')};"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="er-cover-vignette"></div>
-            <div class="er-cover-top-bar">
-              <span class="er-cover-brand">
-                <i class="fa-solid ${item.category === 'lab' ? 'fa-landmark' : item.category === 'simulation' ? 'fa-scale-balanced' : 'fa-key'}"></i>
-                <span>${escHtml(item.categoryLabel)}</span>
-              </span>
-              <span class="er-cover-era">${escHtml(getAgeBadgeText(item))} &bull; ${escHtml(item.playtime)}</span>
-            </div>
-            <div class="er-cover-title-lockup">
-              <h3>${escHtml(item.title)}</h3>
-              <p class="er-cover-sub">${escHtml(item.era)} &bull; ${escHtml(item.subtitle)}</p>
+          <img
+            class="er-poster-img"
+            src="${escHtml(getAssetUrl(item.coverImage))}"
+            alt="${escHtml(item.coverAlt)}"
+            style="object-position:${escHtml(item.coverPosition || 'center center')};"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="er-cover-vignette"></div>
+
+          <div class="er-cover-top-bar">
+            <span class="er-cover-era-pill">
+              <i class="fa-solid ${item.category === 'lab' ? 'fa-landmark' : item.category === 'simulation' ? 'fa-scale-balanced' : 'fa-key'}"></i>
+              <span>${escHtml(getAgeBadgeText(item))} &bull; ${escHtml(item.era)}</span>
+            </span>
+            <div class="er-top-icon-actions">
+              <button type="button" class="er-icon-action" data-share-id="${escHtml(item.id)}" title="Copy share link" aria-label="Share ${escHtml(item.shortTitle || item.title)}">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <button type="button" class="er-icon-action" data-unit-id="${escHtml(item.defaultUnitId)}" title="Open full unit lessons" aria-label="Open full lessons for ${escHtml(item.shortTitle || item.title)}">
+                <i class="fa-solid fa-book-open"></i>
+              </button>
             </div>
           </div>
 
-          <div class="er-cover-body">
-            <div class="er-board-tags">
-              ${item.boardTags
-                .slice(0, 3)
-                .map((tag) => `<span class="er-board-chip">${escHtml(tag)}</span>`)
-                .join('')}
-            </div>
-
-            <p class="er-cover-desc">${escHtml(item.desc)}</p>
-
-            <div class="er-cover-actions">
+          <div class="er-poster-bottom">
+            <h3 class="er-poster-title">${escHtml(item.shortTitle || item.title)}</h3>
+            <p class="er-poster-teaser">${escHtml(item.subtitle)}</p>
+            <div class="er-poster-footer">
               <button type="button" class="er-btn-primary" data-play-id="${escHtml(item.id)}">
-                <i class="fa-solid fa-play"></i> <span>Play Now</span>
+                <span>Enter Room</span> <i class="fa-solid fa-arrow-right"></i>
               </button>
-              <button type="button" class="er-btn-share" data-share-id="${escHtml(item.id)}" title="Copy direct link to share with pupils or colleagues">
-                <i class="fa-solid fa-share-nodes"></i> <span>Share</span>
-              </button>
+              <span class="er-poster-meta">${escHtml(item.playtime)}</span>
             </div>
-            <button type="button" class="er-btn-unit-link" data-unit-id="${escHtml(item.defaultUnitId)}">
-              <i class="fa-solid fa-book-open"></i> <span>Explore Full Unit Lessons &rarr;</span>
-            </button>
           </div>
         </article>
       `,
@@ -285,38 +279,29 @@ export function renderEscapeRoomsGallery(options = {}) {
 
   container.innerHTML = `
     <div class="er-shell">
-      <header class="er-hero is-compact">
-        <div class="er-hero-copy">
-          <div class="er-brand-seal">
-            <i class="fa-solid fa-key"></i>
-            <span>HistoryStep &bull; Free History Escape Rooms &amp; Labs</span>
+      <header class="er-hero">
+        <div class="er-hero-top">
+          <div class="er-hero-copy">
+            <h1>${isKs2Fenced ? 'Primary History Escape Rooms' : 'History Escape Rooms'}</h1>
+            <p>${isKs2Fenced ? 'Real wartime archives &amp; hands-on digs — zero login, ages 7–11.' : 'Step inside real historical archives — zero login, built for classrooms &amp; mobile.'}</p>
           </div>
-          <h1>${isKs2Fenced ? 'Primary History Escape Rooms &amp; Archaeology Labs' : 'History Escape Rooms &amp; Archival Labs'}</h1>
-          <p>
-            ${
-              isKs2Fenced
-                ? 'Explore real wartime archives and hands-on archaeology digs — zero login, Easy Read support, and built for ages 7–11.'
-                : 'Zero login &bull; Works on Chromebooks, tablets &amp; phones &bull; Built for KS2, KS3 &amp; GCSE with Easy Read, Studio audio hints, and instant revision takeaways.'
-            }
-          </p>
+          <div class="er-hero-right">
+            <span class="er-count-badge" id="er-results-count"></span>
+            <button type="button" class="er-btn-secondary" id="er-open-games-hub-btn">
+              <i class="fa-solid fa-puzzle-piece"></i> <span>Revision Games</span>
+            </button>
+          </div>
         </div>
-        <div class="er-hero-actions">
-          <button type="button" class="er-btn-secondary" id="er-open-games-hub-btn">
-            <i class="fa-solid fa-puzzle-piece"></i> <span>Revision Games</span>
-          </button>
-        </div>
-      </header>
 
-      <section class="er-toolbar is-compact" aria-label="Filter Escape Rooms and Labs">
-        <div class="er-filter-groups">
+        <div class="er-filter-strip" aria-label="Filter Escape Rooms and Labs">
           ${
             !isKs2Fenced
               ? `
             <div class="er-pill-group" role="group" aria-label="Choose age group">
-              <button type="button" class="er-filter-pill is-active" data-er-stage="all">All Ages (${counts.all})</button>
-              <button type="button" class="er-filter-pill" data-er-stage="KS2">KS2 (Ages 7–11)</button>
-              <button type="button" class="er-filter-pill" data-er-stage="KS3">KS3 (Ages 11–14)</button>
-              <button type="button" class="er-filter-pill" data-er-stage="GCSE">GCSE (Ages 14–16)</button>
+              <button type="button" class="er-filter-pill is-active" data-er-stage="all">All (${counts.all})</button>
+              <button type="button" class="er-filter-pill" data-er-stage="KS2">KS2</button>
+              <button type="button" class="er-filter-pill" data-er-stage="KS3">KS3</button>
+              <button type="button" class="er-filter-pill" data-er-stage="GCSE">GCSE</button>
             </div>
           `
               : `
@@ -328,35 +313,18 @@ export function renderEscapeRoomsGallery(options = {}) {
           `
           }
 
-          <div class="er-search-wrap er-search-inline">
+          <div class="er-search-wrap">
             <i class="fa-solid fa-magnifying-glass"></i>
             <input
               type="search"
               id="er-search-input"
               class="er-search-input"
-              placeholder="${isKs2Fenced ? 'Search WW2, Romans, Egypt, Bronze Age…' : 'Search topic or exam board…'}"
+              placeholder="${isKs2Fenced ? 'Search WW2, Romans, Egypt…' : 'Search topic…'}"
               aria-label="Search Escape Rooms by topic or exam board"
             />
           </div>
         </div>
-
-        ${
-          !isKs2Fenced && (counts.lab > 0 || counts.simulation > 0)
-            ? `
-          <div class="er-pill-group er-format-row" role="group" aria-label="Filter by format">
-            <button type="button" class="er-filter-pill is-active" data-er-cat="all">All Formats</button>
-            ${counts.escape > 0 ? `<button type="button" class="er-filter-pill" data-er-cat="escape">Escape Rooms (${counts.escape})</button>` : ''}
-            ${counts.lab > 0 ? `<button type="button" class="er-filter-pill" data-er-cat="lab">Archaeology Labs (${counts.lab})</button>` : ''}
-            ${counts.simulation > 0 ? `<button type="button" class="er-filter-pill" data-er-cat="simulation">Crisis Simulations (${counts.simulation})</button>` : ''}
-          </div>
-        `
-            : ''
-        }
-      </section>
-
-      <div class="er-results-bar">
-        <span id="er-results-count"></span>
-      </div>
+      </header>
 
       <div class="er-cover-grid" id="er-cover-grid"></div>
     </div>

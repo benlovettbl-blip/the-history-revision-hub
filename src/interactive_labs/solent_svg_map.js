@@ -194,6 +194,7 @@ export function renderSolentGisSvgHTML({
 
     return `
       <g class="solent-manor-node" data-manor-id="${m.id}" transform="translate(${m.x}, ${m.y})" style="cursor:pointer;">
+        <rect x="${-pillW / 2 - 4}" y="-34" width="${pillW + 8}" height="78" fill="transparent" />
         <circle r="30" fill="transparent" />
         ${
           targetTapManorMode
@@ -212,8 +213,8 @@ export function renderSolentGisSvgHTML({
               fill="none" stroke="rgba(15,23,42,0.4)" stroke-width="1" pointer-events="none"/>
         <text y="3.5" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="700" fill="${glyphCol}" pointer-events="none">${icon}</text>
 
-        <!-- Serif dark-slate nameplate -->
-        <g transform="translate(0, 31)" pointer-events="none">
+        <!-- Serif dark-slate nameplate (clickable part of manor node!) -->
+        <g transform="translate(0, 31)">
           <rect x="${-pillW / 2}" y="-9.5" width="${pillW}" height="18.5" rx="4" fill="#151921" fill-opacity="0.94" stroke="${isSelected ? '#e5bc5b' : '#b89450'}" stroke-width="${isSelected ? '1.6' : '1.1'}"/>
           <text y="3.5" text-anchor="middle" font-family="Georgia, serif" font-size="10.2" font-weight="700" fill="#f7eed8">${m.name}</text>
         </g>

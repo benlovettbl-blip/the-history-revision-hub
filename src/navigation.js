@@ -1275,7 +1275,9 @@ export function updateBreadcrumbs(customTrail = null) {
     else if (viewName === 'profile') currentSectionLabel = 'Student Profile';
     else if (viewName === 'curriculum') currentSectionLabel = 'Curriculum Map';
     else if (viewName === 'schools') currentSectionLabel = 'For Schools & HoDs';
-    else if (viewName === 'escape-rooms' || viewName === 'research-labs')
+    else if (viewName === 'escape-rooms')
+      currentSectionLabel = 'Escape Rooms';
+    else if (viewName === 'research-labs')
       currentSectionLabel = 'Research Labs';
     else if (viewName === 'department-portal') currentSectionLabel = 'Department Portal';
     else if (viewName === 'homework-studio') currentSectionLabel = 'Homework Studio & Diary';

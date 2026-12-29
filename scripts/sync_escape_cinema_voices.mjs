@@ -7,6 +7,7 @@
  *  - KS2 Must Farm, Vindolanda & Tutankhamun (2 Opening + 2 Ending each = 12 MP3s)
  *  - Weimar Crisis Desk & Quacks & Cures (2 Opening + 2 Ending each = 8 MP3s)
  *  - American West: The Frontier Chronicle (4 Opening + 4 Act Briefings + 4 Debriefs + 3 Finale = 15 MP3s)
+ *  - TTS-ER-02 In-Stage Audio Guides: Must Farm (5), Vindolanda (5), Weimar Crisis Desk (5) = 15 MP3s
  */
 
 import fs from 'node:fs';
@@ -167,13 +168,13 @@ const CLIPS = [
     id: 'kv62_pro_1',
     voiceKey: 'male_historian',
     style: 'hushed, golden, cinematic British Egyptology narrator in November 1922',
-    text: "The Valley of the Kings, Egypt—fourth of November, nineteen twenty-two. Beneath ancient workmen's huts and tonnes of limestone rubble, Egyptian excavators uncover a single smooth step cut into the white desert rock.",
+    text: "The Valley of the Kings, Egypt—fourth of November, nineteen twenty-two. Beneath ancient workmen's huts and tonnes of limestone rubble, Egyptian excavators—remembered in later family oral history as guided by water-boy Hussein Abdel Rassoul—uncover a single smooth step cut into the white desert rock.",
   },
   {
     id: 'kv62_pro_2',
     voiceKey: 'female_historian',
     style: 'breathless, reverent British museum narrator holding a flickering candle at the sealed door',
-    text: "Sixteen steps down stands a plastered doorway stamped with intact royal jackal seals! Step into the candlelight, uncover wonderful things, and discover why real archaeology means ten years of patient science—never treasure-hunting.",
+    text: "Sixteen steps down stands a plastered doorway stamped with royal jackal seals! Although thieves broke in twice in antiquity, priests hastily repacked and resealed the tomb—leaving the inner burial chamber sealed. Step into the candlelight and discover why real archaeology means ten years of patient science.",
   },
   {
     id: 'kv62_end_1',
@@ -185,7 +186,7 @@ const CLIPS = [
     id: 'kv62_end_2',
     voiceKey: 'female_historian',
     style: 'warm, authoritative British historian connecting Tutankhamun to Egyptian beliefs',
-    text: "Every chariot, food box, golden shrine, and royal cartouche had one sacred purpose: guiding the young pharaoh Tutankhamun safely through the Duat into eternal life!",
+    text: "Inside four gilded shrines and three nested coffins lay Tutankhamun's ten-point-two-three kilogram solid gold mask—guiding the young pharaoh safely through the Duat into eternal life!",
   },
 
   // === WEIMAR CRISIS DESK (2 OPENING + 2 ENDING) ===
@@ -374,7 +375,7 @@ const CLIPS = [
     id: 'quacks_room_2',
     voiceKey: 'female_historian',
     style: 'sharp, intriguing British historian inside a Renaissance candlelight anatomy room',
-    text: "Fast-forward two centuries to Padua in fifteen forty-three. Candles flicker over Andrea Vesalius's open sketchbook. For fourteen hundred years, doctors copied Galen's mistakes from dissecting animals instead of people. Look closely at the real Renaissance plates and reject the three textbook claims that human dissection proved wrong.",
+    text: "Fast-forward two centuries to Padua in fifteen forty-three and London in sixteen twenty-eight. Inspect the anatomical pins on William Harvey's arm-vein plate and Andreas Vesalius's Fabrica. For fourteen hundred years, doctors copied Galen's mistakes from dissecting animals instead of people. Turn the three brass valves to restore true human circulation, then pull Test Blood Flow.",
   },
   {
     id: 'quacks_room_3',
@@ -406,19 +407,115 @@ const CLIPS = [
     id: 'quacks_voice_a',
     voiceKey: 'ww1_british_woman',
     style: 'calm, determined, brisk Victorian British lady nursing pioneer reporting from Scutari hospital in 1854',
-    text: "The stench across these barrack wards is unbearable. I have ordered the drains flushed, the windows thrown wide open, every bed sheet scrubbed clean in hot water, and fresh food cooked for the men. Our mortality charts show far fewer soldiers dying from fever than from battle wounds—and clean wards are already slashing the death rate in half.",
+    text: "The stench across these Scutari barrack wards is unbearable. Our mortality charts prove nearly ten times MORE soldiers are dying from fever and foul drains than from battle wounds. Once the Sanitary Commission flushed the drains and we scrubbed every bed sheet in hot water, opened the windows, and cooked fresh food, the death rate plunged.",
   },
   {
     id: 'quacks_voice_b',
     voiceKey: 'ww1_british_officer',
     style: 'measured, authoritative Victorian Scottish-British surgeon describing antiseptic operating rooms in Glasgow, 1865',
-    text: "Gentlemen, before we make a single incision, soak every steel scalpel, every bandage, and both of your hands in sharp-smelling carbolic acid. Our new steam spray fills the operating room with a fine mist. Since we began killing the invisible germs around compound fractures, post-surgery deaths on my Glasgow ward have dropped from forty-six percent to fifteen.",
+    text: "Gentlemen in Glasgow, before treating these compound fractures, soak every instrument, every dressing, and both hands in sharp-smelling carbolic acid to kill invisible germs. By eighteen seventy my Lancet figures showed amputation deaths dropping from forty-six percent to fifteen, followed by the eighteen seventy-one carbolic spray.",
   },
   {
     id: 'quacks_voice_c',
     voiceKey: 'male_historian',
     style: 'thoughtful, enthusiastic nineteenth-century European-calm laboratory scientist demonstrating swan-neck flasks',
     text: "Everyone insisted that rotting broth created tiny creatures out of thin air. Yet look at my glass swan-neck flask! I boiled the liquid clean, and dust from the room trapped inside the curved glass neck. As long as the neck stays unbroken, the broth stays crystal clear for months. Invisible microbes travel in from outside—they do not appear by magic.",
+  },
+
+  // === TTS-ER-02: MUST FARM PER-STAGE AUDIO GUIDES (5 MP3s) ===
+  {
+    id: 'mustfarm_stage_1',
+    voiceKey: 'female_historian',
+    style: 'warm, evocative BBC Radio 4 British archaeologist inviting young explorers into a Bronze Age stilt village',
+    text: "Picture standing on oak stilts above a slow Cambridgeshire river, nearly three thousand years ago. Reeds rustle beneath your feet, hearth smoke curls through the thatch, and log boats wait below. Explore all four parts of the roundhouse first!",
+  },
+  {
+    id: 'mustfarm_stage_2',
+    voiceKey: 'female_historian',
+    style: 'calm, suspenseful British archaeologist guiding pupils through Bronze Age fire and river-silt preservation',
+    text: "Now imagine the night sparks caught the dry roofs. Everyone escaped safely, yet burning timbers splashed straight into cold, airless river silt. Think like an archaeologist: stack the trench layers from oldest at the bottom to today at the top.",
+  },
+  {
+    id: 'mustfarm_stage_3',
+    voiceKey: 'female_historian',
+    style: 'warm, encouraging British museum archaeologist working carefully in a muddy excavation trench',
+    text: "Step down into the muddy Cambridgeshire dig trench! Brush away the wet river silt across all six grid squares, inspect every find closely, and then test which objects survive only in airless mud versus ordinary dry soil.",
+  },
+  {
+    id: 'mustfarm_stage_4',
+    voiceKey: 'female_historian',
+    style: 'vivid, curious British historian describing Bronze Age Channel boats and European trade',
+    text: "Bronze Age Britain was never cut off from the world. Oak plank boats stitched with yew branches carried precious cargoes across the Channel. Read each scientific clue and sort what was made locally from long-distance trade.",
+  },
+  {
+    id: 'mustfarm_stage_5',
+    voiceKey: 'female_historian',
+    style: 'proud, congratulatory British archaeologist wrapping up a KS2 fieldwork investigation',
+    text: "Brilliant fieldwork! You have climbed inside a stilt home, stacked the river mud layers, dug the trench, and mapped prehistoric trade routes. Now review your evidence to complete your Chief Archaeologist’s Field Report!",
+  },
+
+  // === TTS-ER-02: VINDOLANDA PER-STAGE AUDIO GUIDES (5 MP3s) ===
+  {
+    id: 'vindolanda_stage_1',
+    voiceKey: 'female_historian',
+    style: 'atmospheric, windswept BBC Radio 4 British archaeologist standing at Vindolanda Fort around AD 100',
+    text: "Wind sweeps across northern Britain around A.D. one hundred—even before stone Hadrian’s Wall stood here. Inside timber-and-turf Vindolanda Fort, soldiers baked bread, bathed outside the walls, and dropped scraps into wet clay ditches. Inspect every building!",
+  },
+  {
+    id: 'vindolanda_stage_2',
+    voiceKey: 'female_historian',
+    style: 'hushed, delighted British epigrapher cradling a fragile 2,000-year-old wooden Roman letter',
+    text: "Hold your breath—this wafer-thin sliver of birch wood is almost two thousand years old! Two different Roman writers inked this birthday invitation from Claudia Severa to Sulpicia Lepidina. Piece the four strips together and spot Claudia’s own handwriting.",
+  },
+  {
+    id: 'vindolanda_stage_3',
+    voiceKey: 'female_historian',
+    style: 'brisk, vivid British historian describing winter rain on the northern Roman frontier',
+    text: "Winter rain is lashing the northern frontier, and the fort quartermaster needs a supply parcel packed. Look carefully at all six items on the bench—four belong in an A.D. one hundred northern fort, while two are clever decoys!",
+  },
+  {
+    id: 'vindolanda_stage_4',
+    voiceKey: 'female_historian',
+    style: 'warm, respectful British historian introducing diverse soldiers and families along Hadrian’s Wall',
+    text: "Roman Britain’s northern wall was never guarded by soldiers from Rome alone. Auxiliary regiments and their families travelled here from across Europe, the Middle East, and North Africa. Read each frontier clue and match every person to their homeland.",
+  },
+  {
+    id: 'vindolanda_stage_5',
+    voiceKey: 'female_historian',
+    style: 'proud, inspiring British museum guide closing the Vindolanda archive lab',
+    text: "Outstanding detective work at Vindolanda! Wet, oxygen-free mud preserved everyday voices that stone monuments never record—from birthday greetings to families from three continents. Complete your final Frontier Dispatch to claim your certificate!",
+  },
+
+  // === TTS-ER-02: WEIMAR CRISIS DESK PER-FILE BRIEFINGS (5 MP3s) ===
+  {
+    id: 'weimar_file_1',
+    voiceKey: 'male_historian',
+    style: 'tense, crisp BBC Radio 4 political documentary narrator in Berlin, March 1920',
+    text: "Berlin, March nineteen twenty. Armed Freikorps veterans march through the Brandenburg Gate while the regular army refuses to fire on fellow soldiers. President Ebert’s cabinet flees the capital. Inspect the photograph with your loupe, then decide how the Republic can paralyse the coup.",
+  },
+  {
+    id: 'weimar_file_2',
+    voiceKey: 'male_historian',
+    style: 'grave, incisive British historical narrator describing the 1923 Ruhr crisis and hyperinflation',
+    text: "Nineteen twenty-three: the year of crisis. French and Belgian troops occupy the industrial Ruhr, striking workers are paid with freshly printed banknotes, and savings evaporate overnight. Examine the archive photograph closely, then reconstruct the three-step sequence that rescued the currency.",
+  },
+  {
+    id: 'weimar_file_3',
+    voiceKey: 'male_historian',
+    style: 'measured, analytical British documentary narrator reviewing the Munich Putsch courtroom file',
+    text: "Munich, November nineteen twenty-three. Adolf Hitler’s beer-hall putsch collapses under Bavarian police fire in minutes—yet the courtroom trial hands him national headlines and a remarkably light sentence. Audit each claim on your desk as Verified History or Putsch Myth.",
+  },
+  {
+    id: 'weimar_file_4',
+    voiceKey: 'male_historian',
+    style: 'poised, perceptive British historian contrasting 1924–29 Weimar culture with Stresemann’s volcano warning',
+    text: "Nineteen twenty-four to twenty-nine: Berlin’s cabarets glitter and Stresemann wins international respect at Locarno and Geneva. Yet Stresemann himself warns that Germany is dancing on a volcano. Sort each policy card into Surface Recovery or Hidden Volcano Danger.",
+  },
+  {
+    id: 'weimar_file_5',
+    voiceKey: 'male_historian',
+    style: 'sombre, commanding BBC Radio 4 narrator closing the Weimar Republic in winter 1932–33',
+    text: "Winter, nineteen thirty-two to thirty-three. Six million Germans are out of work, democracy is paralysed by Article forty-eight decrees, and no party holds a Reichstag majority. Model the November nineteen thirty-two seats, inspect the intrigue, and stamp the fatal appointment.",
   },
 ];
 
@@ -519,7 +616,17 @@ async function main() {
         hashes.clips[clip.id] = digest;
       }),
     );
-    fs.writeFileSync(HASH_PATH, JSON.stringify(hashes, null, 2) + '\n', 'utf8');
+    const tmpHash = `${HASH_PATH}.tmp.${process.pid}`;
+    for (let wTry = 1; wTry <= 5; wTry += 1) {
+      try {
+        fs.writeFileSync(tmpHash, JSON.stringify(hashes, null, 2) + '\n', 'utf8');
+        fs.renameSync(tmpHash, HASH_PATH);
+        break;
+      } catch (wErr) {
+        if (wTry === 5) throw wErr;
+        await new Promise((r) => setTimeout(r, 150 * wTry));
+      }
+    }
     if (i + CONCURRENCY < pending.length) {
       await new Promise((r) => setTimeout(r, 3200));
     }

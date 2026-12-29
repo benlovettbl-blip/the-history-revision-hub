@@ -44,7 +44,11 @@ import {
   renderDiagnosticCooldownHTML,
   renderAutomatedSelfDebriefHTML,
   bindAutomatedSelfDebrief,
+  parseEscapePreviewParams,
+  createDoorwayPushController,
+  renderDoorwayPushBannerHTML,
 } from './escape_room_brand.js';
+import { createEscapeRoomAmbience } from './escape_room_ambience.js';
 
 const SESSION_SAVE_KEY = 'hh_domesday_session_v3';
 
@@ -60,7 +64,7 @@ const HINT_STAGE_DEFS = {
       tier1:
         'Compare the dates of the tools mentioned in Clauses A, B, and C. Which clause names technology from centuries AFTER 1086?',
       tier2:
-        'In 1086, King Cnut IV of Denmark really threatened invasion and local juries really swore on oath. Look closely at Clause B’s printing press and Tudor muskets.',
+        'Check which writ clause describes record-making tools that did not exist in medieval England (compare printing presses and muskets with sheepskin parchment).',
       tier3:
         'Clause B is the planted anachronism (printing arrived in England in 1476, muskets in the 1500s). Click below to flag it and check 2 coastal towns on the Solent map.',
     },
@@ -74,7 +78,7 @@ const HINT_STAGE_DEFS = {
       tier2:
         'Compare Reeve Odo’s claim of 2 mills against Bishop Walkelin’s tally in Slip A, then check oak-wood pannage rent (Slip B) and enslaved workers beside plough-oxen (Slip C).',
       tier3:
-        'Walkthrough: Fareham’s Folio 40r entry records 5 watermills, woodland for 13 pigs, and 10 enslaved servi who owned zero land and stayed unnamed. Confirm below to proceed.',
+        'Walkthrough: Fareham’s Folio 40v (Hampshire 2,15) entry records 5 watermills, woodland for 13 pigs, and 10 enslaved servi who owned zero land and stayed unnamed. Confirm below to proceed.',
     },
     guidedLabel: 'Confirm Fareham Figures & Unlock Stage 3',
   },
@@ -84,9 +88,9 @@ const HINT_STAGE_DEFS = {
       tier1:
         'Drag the 1066↔1086 X-Ray slider past 60% and compare who held each manor before and after Hastings. For Clue #2, look west for a Crown shield.',
       tier2:
-        'Every local Anglo-Saxon thegn lost their manor to Norman lords like Hugh de Port. Titchfield stayed with King William, and marching troops drove 1067 values down.',
+        'Compare who held each manor before 1066 and in 1086 using the shield legend. Notice which single estate passed straight from king to king, and why values dropped when armies moved through.',
       tier3:
-        'Walkthrough: 0 out of 6 private Saxon owners kept their estates; Titchfield stayed royal; and invading armies trampled crops in 1066–67. Confirm below to unlock Stage 4.',
+        'Walkthrough: 0 out of 6 private Saxon owners kept their estates; Titchfield stayed royal; and invading armies trampled crops after 1066. Confirm below to unlock Stage 4.',
     },
     guidedLabel: 'Confirm 1066 Land-Shift Findings & Unlock Stage 4',
   },
@@ -120,7 +124,7 @@ const HINT_STAGE_DEFS = {
       tier1:
         'Use the Scribe Key above the clues: match past-tense “held” (tenuit), Roman numerals for villagers/smallholders (v & iiij), and “T.R.E.” (in 1066).',
       tier2:
-        'Check Line 2 for Godwin’s past ownership, Line 4 for the 9 peasant households, and Line 6 for the rise from £2 10s (1066) to £3 (1086).',
+        'Compare the Latin verb tense for former ownership ("tenuit"), the household counts ("villani" & "bordarii"), and the three valuations across 1066–1086 ("T.R.E.").',
       tier3:
         'Walkthrough: Lines 2, 4, and 6 prove Saxon dispossession, 9 peasant households, and a 10-shilling rise under Sheriff Hugh de Port. Confirm below to enter Stage 7.',
     },
@@ -200,7 +204,7 @@ const DOMESDAY_EPILOGUE_SLIDES = [
     alt: 'The Great Seal of King William I enthroned and mounted',
     caption: 'Great Seal of William I • Proof of the total transfer of wealth at the top of English society',
     narration:
-      'Domesday proved a total revolution at the top of society: out of roughly 1,000 chief landowners, barely 13 were English. Saxon freemen like Godwin of Stubbington vanished, replaced by Norman barons like Sheriff Hugh of Port.',
+      'Domesday proved a total revolution at the top of society: out of roughly 180–200 tenants-in-chief holding land directly from King William, barely two or three were English (with native thegns losing over 80% of England’s land). Saxon freemen like Godwin of Stubbington vanished, replaced by Norman barons like Sheriff Hugh of Port.',
   },
   {
     voClip: 'domesday_end_3',
@@ -495,8 +499,46 @@ function computeRankFromScore(score) {
 export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
   if (!stageEl) return () => {};
 
+  const { previewAll, requestedRoom } = parseEscapePreviewParams({
+    cover: 'cover',
+    prologue: 'prologue',
+    '0': 'beat0', '1': 'beat0', beat0: 'beat0',
+    '2': 'beat1', beat1: 'beat1',
+    '3': 'beat2', beat2: 'beat2',
+    '4': 'beat3', beat3: 'beat3',
+    '5': 'beat4', beat4: 'beat4',
+    '6': 'beat5', beat5: 'beat5',
+    '7': 'beat6', beat6: 'beat6',
+    debrief: 'beat6',
+    epilogue: 'epilogue',
+  });
+
+  const SCENE_BY_STEP = {
+    cover: 'norman_chancery',
+    prologue: 'norman_chancery',
+    beat0: 'solent_coast',
+    beat1: 'norman_vault',
+    beat2: 'solent_coast',
+    beat3: 'norman_court',
+    beat4: 'norman_hut',
+    beat5: 'norman_chancery',
+    beat6: 'norman_finale',
+    epilogue: 'norman_finale',
+  };
+
+  const DOORWAY_PULL = {
+    beat0: { next: 'beat1', line: 'Leaving the salt-marsh — entering Fareham’s brass tax vault (Room 2)…' },
+    beat1: { next: 'beat2', line: 'Vault unsealed — rolling out the 1066 vs 1086 Solent land map (Room 3)…' },
+    beat2: { next: 'beat3', line: 'Dispossession logged — stepping into the torch-lit Royal Assize Court (Room 4)…' },
+    beat3: { next: 'beat4', line: 'Gavel down — walking south to Edith’s timber cottage in Stubbington (Room 5)…' },
+    beat4: { next: 'beat5', line: 'Unrolling Folio 46v on the Winchester scribe desk (Room 6)…' },
+    beat5: { next: 'beat6', line: 'Latin decoded — stamping the Final Exchequer Seal & Historian’s Report…' },
+  };
+
   const audio = new DomesdayAudioDirector();
+  const ambience = createEscapeRoomAmbience();
   const cinemaVoice = createEscapeCinemaVoicePlayer();
+  let cinemaAdvanceTimer = null;
   const instanceSvgUid = `sol${Math.random().toString(36).slice(2, 7)}`;
   let activeFx = null;
   let data = null;
@@ -513,7 +555,8 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
   let pointerDownTime = 0;
 
   const state = {
-    step: ctx.startAtBeat0 ? 'beat0' : 'cover',
+    step: requestedRoom || (previewAll ? 'beat0' : ctx.startAtBeat0 ? 'beat0' : 'cover'),
+    autoPushPaused: false,
     stageMode: resolveInitialStageMode(ctx),
     isFullscreen: Boolean(ctx.autoFullscreen),
     hintShimmer: false,
@@ -739,6 +782,19 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     return total;
   }
 
+  function allFourLocksComplete() {
+    return (
+      isStepTrulyComplete('beat0') &&
+      isStepTrulyComplete('beat1') &&
+      isStepTrulyComplete('beat2') &&
+      isStepTrulyComplete('beat5')
+    );
+  }
+
+  function allThreeStampsCorrect() {
+    return STAMP_CHALLENGES.every((x) => state.stampAnswers[x.id] === x.isReal);
+  }
+
   function isStepTrulyComplete(stepId) {
     if (stepId === 'cover') return state.step !== 'cover' || state.coverSecretsFound.size >= 2;
     if (stepId === 'beat0') return state.charterSolved && state.testedPinIds.size >= 2;
@@ -754,7 +810,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       );
     }
     if (stepId === 'beat5') return state.b5SolvedClues.size >= 3;
-    if (stepId === 'beat6') return Object.keys(state.stampAnswers).length >= 3;
+    if (stepId === 'beat6') return allFourLocksComplete() && allThreeStampsCorrect();
     return false;
   }
 
@@ -925,7 +981,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       if (!raw) return;
       const s = JSON.parse(raw);
       if (!s || typeof s !== 'object') return;
-      if (s.step && STEPS.some((x) => x.id === s.step)) state.step = s.step;
+      if (s.step && STEPS.some((x) => x.id === s.step) && !requestedRoom) state.step = s.step;
       if (!ctx.stageMode && ctx.unitId !== 'anglo_saxon_norman' && (s.stageMode === 'ks3' || s.stageMode === 'gcse')) {
         state.stageMode = s.stageMode;
       }
@@ -1000,6 +1056,8 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     try {
       sessionStorage.removeItem(SESSION_SAVE_KEY);
     } catch (_) {}
+    doorPush.clear();
+    clearCinemaTimer();
     cinemaVoice.stop();
     stopEscapeReadAloud();
     audio.stopVoice();
@@ -1007,6 +1065,9 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     hintCtrl.reset();
     pacingTimer.reset();
     state.step = 'cover';
+    state.prologueIdx = 0;
+    state.epilogueIdx = 0;
+    state.xpAwarded = false;
     state.gracefulTimeout = false;
     state.resetArmed = false;
     state.closeArmed = false;
@@ -1205,15 +1266,102 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     return state.step;
   }
 
+  function canAutoPush() {
+    return (
+      !unmounted &&
+      !previewAll &&
+      !state.autoPushPaused &&
+      !shellEl?.classList.contains('hh-er-bda-mode')
+    );
+  }
+
+  function clearCinemaTimer() {
+    if (cinemaAdvanceTimer) {
+      clearTimeout(cinemaAdvanceTimer);
+      cinemaAdvanceTimer = null;
+    }
+  }
+
+  const doorPush = createDoorwayPushController({
+    durationMs: 3200,
+    canAutoPush,
+    onAdvance: (nextStep) => {
+      if (!unmounted) goToStep(nextStep);
+    },
+  });
+
+  function triggerDstDoorPush(beatId) {
+    const info = DOORWAY_PULL[beatId];
+    if (!info) return;
+    ambience.playSfx('door_rumble');
+    doorPush.trigger(info.next, info.line);
+  }
+
+  function renderDstDoorPushHTML(beatId) {
+    const info = DOORWAY_PULL[beatId];
+    if (!info) return '';
+    const ps = doorPush.getState();
+    const active = ps.active && ps.targetStep === info.next;
+    return renderDoorwayPushBannerHTML({
+      active,
+      line: info.line,
+      continueLabel: 'Enter Now →',
+      continueClass: 'dst-next-btn',
+      continueAttrs: `data-complete-next="${info.next}"`,
+      stayAttrs: 'data-hh-cancel-push="1"',
+    });
+  }
+
+  function playDstCinemaClip(kind, idx) {
+    const prefix = kind === 'epilogue' ? 'domesday_end' : 'domesday_pro';
+    const maxLen = kind === 'epilogue' ? DOMESDAY_EPILOGUE_SLIDES.length : DOMESDAY_PROLOGUE_SLIDES.length;
+    clearCinemaTimer();
+    audio.setCinemaDuck?.(true);
+    ambience.setDucked(true);
+    cinemaVoice.play(`${prefix}_${idx + 1}`, () => {
+      audio.setCinemaDuck?.(false);
+      ambience.setDucked(false);
+      if (!canAutoPush() || state.step !== kind) return;
+      cinemaAdvanceTimer = setTimeout(() => {
+        cinemaAdvanceTimer = null;
+        if (!canAutoPush() || state.step !== kind) return;
+        if (kind === 'prologue') {
+          if (state.prologueIdx < maxLen - 1) {
+            state.prologueIdx += 1;
+            mountedSceneSignature = '';
+            render();
+            playDstCinemaClip('prologue', state.prologueIdx);
+          } else {
+            goToStep('beat0');
+          }
+        } else if (kind === 'epilogue') {
+          if (state.epilogueIdx < maxLen - 1) {
+            state.epilogueIdx += 1;
+            mountedSceneSignature = '';
+            render();
+            playDstCinemaClip('epilogue', state.epilogueIdx);
+          } else {
+            goToStep('beat6');
+          }
+        }
+      }, 1400);
+    });
+  }
+
   function goToStep(nextStep) {
+    doorPush.clear();
+    clearCinemaTimer();
     cinemaVoice.stop();
     stopEscapeReadAloud();
     audio.stopVoice();
+    audio.setCinemaDuck?.(false);
+    ambience.setDucked(false);
     cooldown.reset();
     state.step = nextStep;
     state.resetArmed = false;
     state.closeArmed = false;
     lastHintWaitKey = '';
+    ambience.setScene(SCENE_BY_STEP[nextStep] ?? null);
 
     if (HINT_STAGE_DEFS[nextStep]) {
       hintCtrl.enterStage(nextStep, HINT_STAGE_DEFS[nextStep].label);
@@ -1226,24 +1374,26 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       audio.setMode('overture');
       persistSessionState();
       render({ isStepNavigation: true });
-      cinemaVoice.play(`domesday_pro_${state.prologueIdx + 1}`);
+      playDstCinemaClip('prologue', state.prologueIdx);
       return;
     }
     if (nextStep === 'epilogue') {
       audio.setMode('victory_jubilee');
       persistSessionState();
       render({ isStepNavigation: true });
-      cinemaVoice.play(`domesday_end_${state.epilogueIdx + 1}`);
+      playDstCinemaClip('epilogue', state.epilogueIdx);
       return;
     }
     audio.setMode(resolveMusicMode());
 
     if (nextStep === 'beat6') {
-      if (!state.xpAwarded) {
-        state.xpAwarded = true;
-        ctx.onRoundComplete?.();
+      if (allFourLocksComplete() && allThreeStampsCorrect()) {
+        if (!state.xpAwarded) {
+          state.xpAwarded = true;
+          ctx.onRoundComplete?.();
+        }
+        saveArcadePersonalBest('medieval_england', 'domesday_stubitone', 'all', state.score);
       }
-      saveArcadePersonalBest('medieval_england', 'domesday_stubitone', 'all', state.score);
     }
     const sp = getDefaultSpeechForStep(nextStep);
     setSpeech(sp.avatarKey, sp.speakerName, sp.speechText, sp.voClipId);
@@ -1320,12 +1470,12 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         <p style="font-size:14.5px;color:#44403c;margin:0 0 8px;">Awarded for completing <em>The 1086 Domesday Survey: Stubitone</em> &amp; investigating genuine 1086 Hampshire Domesday records</p>
         <div><span class="line"></span><div style="font-size:12px;color:#57534e;">Royal Commissioner’s Name</div></div>
         <div class="pills">
-          <span class="pill">✓ 1086 Solent Town Audit</span>
-          <span class="pill">✓ Fareham’s 5 Mills &amp; 10 Servi</span>
-          <span class="pill">✓ 1066 Saxon Land Shift</span>
-          <span class="pill">✓ Fareham Viking Tax Verdict</span>
-          <span class="pill">✓ Stubbington Hidden Households</span>
-          <span class="pill">✓ Folio 46v Latin Decoded</span>
+          <span class="pill">${isStepTrulyComplete('beat0') ? '✓' : '○'} 1086 Solent Town Audit</span>
+          <span class="pill">${isStepTrulyComplete('beat1') ? '✓' : '○'} Fareham’s 5 Mills &amp; 10 Servi</span>
+          <span class="pill">${isStepTrulyComplete('beat2') ? '✓' : '○'} 1066 Saxon Land Shift</span>
+          <span class="pill">${isStepTrulyComplete('beat3') ? '✓' : '○'} Fareham Viking Tax Verdict</span>
+          <span class="pill">${isStepTrulyComplete('beat4') ? '✓' : '○'} Stubbington Hidden Households</span>
+          <span class="pill">${isStepTrulyComplete('beat5') ? '✓' : '○'} Folio 46v Latin Decoded</span>
           <span class="pill">📜 Archival Field Notes: ${state.bennetSightings.size}/3</span>
         </div>
         <div style="font-size:12.5px;color:#57534e;">Sealed at Winchester • ${dateStr}</div>
@@ -1384,12 +1534,12 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       if (state.testedPinIds.size < 2) {
         return `🎯 Step 2/2: Tap ${2 - state.testedPinIds.size} more town${2 - state.testedPinIds.size === 1 ? '' : 's'} on the Solent map to rewind to 1086`;
       }
-      return '✅ Stage 1 Complete — click the green Next Stage button!';
+      return '✅ Stage 1 Complete — click the Enter Now button!';
     }
     if (state.step === 'beat1') {
       if (state.beat1SubMode === 'servi') {
         return state.serviQuizAnswer === 'mills_servi'
-          ? '✅ Stage 2 Complete — click the green Next Stage button!'
+          ? '✅ Stage 2 Complete — click the Enter Now button!'
           : '🎯 Answer Gyrth’s quick check below to unlock Stage 3';
       }
       if (!state.vaultUnlocked) {
@@ -1402,7 +1552,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       if (done < 3) {
         return `🎯 Drag the 1066↔1086 X-Ray bar on the map, then answer the 3 clues (${done}/3 solved)`;
       }
-      return '✅ Stage 3 Complete — click the green Next Stage button!';
+      return '✅ Stage 3 Complete — click the Enter Now button!';
     }
     if (state.step === 'beat3') {
       if (state.assizeVerdictRevealed) return '✅ Verdict revealed — click Next Stage!';
@@ -1420,7 +1570,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       if (state.hutQuizAnswer !== 'about45') {
         return '🎯 Step 2/2: Answer the real Stubbington headcount question below';
       }
-      return '✅ Stage 5 Complete — click the green Next Stage button!';
+      return '✅ Stage 5 Complete — click the Enter Now button!';
     }
     if (state.step === 'beat5') {
       if (state.b5SolvedClues.size < 3) {
@@ -1820,9 +1970,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
             <div id="dst-b0-next-slot">
               ${
                 state.charterSolved && state.testedPinIds.size >= 2
-                  ? `<button type="button" class="dst-next-btn" data-complete-next="beat1">
-                       🔓 Escape Lock #1 Cracked! Enter Room 2: Fareham Tax Vault <i class="fa-solid fa-arrow-right"></i>
-                     </button>`
+                  ? renderDstDoorPushHTML('beat0')
                   : `<div style="margin-top:8px;padding:7px 10px;border-radius:9px;background:#292524;border:1px solid #57534e;font-size:0.78rem;color:#fde68a;text-align:center;">
                        🔒 <strong>To unlock Room 2:</strong> ${!state.charterSolved ? 'Flag the 1 fake anachronism above' : '✓ Charter Authenticated'} &bull; ${state.testedPinIds.size >= 2 ? '✓ 2/2 Map Places Tested' : `Tap ${2 - state.testedPinIds.size} more coastal place${2 - state.testedPinIds.size === 1 ? '' : 's'} on the left map`}
                      </div>`
@@ -1847,7 +1995,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         <span class="dst-lbl-full">${state.vaultUnlocked ? '✓ ' : '🔎 '}Part A: Crack Reeve Odo’s Vault (${foundCount}/3 Slips)</span>
         <span class="dst-lbl-short">${state.vaultUnlocked ? '✓ ' : '🔎 '}Part A (${foundCount}/3)</span>
       </button>
-      <button type="button" class="dst-step-pill ${state.beat1SubMode === 'servi' ? 'is-active' : ''} ${state.serviQuizAnswer === 'mills_servi' ? 'is-done' : ''}" id="dst-b1-tab-servi">
+      <button type="button" class="dst-step-pill ${state.beat1SubMode === 'servi' ? 'is-active' : ''} ${state.serviQuizAnswer === 'mills_servi' ? 'is-done' : ''}" id="dst-b1-tab-servi" ${all3Found ? '' : 'disabled'}>
         <span class="dst-lbl-full">${state.serviQuizAnswer === 'mills_servi' ? '✓ ' : '⚖️ '}${state.vaultUnlocked ? 'Part B: Meet Gyrth — 10 Enslaved Workers' : 'Part B: Meet Gyrth — Enslaved Worker'} ${all3Found ? '' : '🔒'}</span>
         <span class="dst-lbl-short">${state.serviQuizAnswer === 'mills_servi' ? '✓ ' : '⚖️ '}${state.vaultUnlocked ? 'Part B: 10 Servi' : 'Part B: Gyrth'} ${all3Found ? '' : '🔒'}</span>
       </button>
@@ -1924,13 +2072,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
             : ''
         }
       </div>
-      ${
-        isRight
-          ? `<button type="button" class="dst-next-btn" data-complete-next="beat2">
-               Stage 3 → Compare the 1066 vs 1086 Land-Shift Map! <i class="fa-solid fa-arrow-right"></i>
-             </button>`
-          : ''
-      }
+      ${isRight ? renderDstDoorPushHTML('beat1') : ''}
       <div id="dst-hint-slot">${renderHintPanelForStage('beat1')}</div>
     `;
   }
@@ -1978,8 +2120,8 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         <span style="color:#fca5a5;"><strong>1086:</strong> ${selManor.lord1086}</span>
       </div>
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:7px;font-size:0.74rem;text-align:center;">
-        <div style="background:#14532d;padding:5px;border-radius:6px;">1066: <strong>£${selManor.val1066}</strong></div>
-        <div style="background:#7f1d1d;padding:5px;border-radius:6px;">1067 Crash: <strong>£${selManor.val1067}</strong></div>
+        <div style="background:#14532d;padding:5px;border-radius:6px;">1066 (T.R.E.): <strong>£${selManor.val1066}</strong></div>
+        <div style="background:#7f1d1d;padding:5px;border-radius:6px;">Post-Conquest Dip: <strong>£${selManor.val1067}</strong></div>
         <div style="background:#78350f;padding:5px;border-radius:6px;">1086: <strong>£${selManor.val1086}</strong></div>
       </div>
     `;
@@ -2042,31 +2184,31 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       `
           : state.b2MissionIdx === 1
             ? `
-        <h4 style="margin:0 0 7px 0;font-size:0.95rem;color:#fef3c7;">Clue #2: Tap Directly on the Solent Map! 👑</h4>
+        <h4 style="margin:0 0 7px 0;font-size:0.95rem;color:#fef3c7;">Clue #2: Tap Directly on the Solent Map!</h4>
         <p style="margin:0 0 9px 0;font-size:0.84rem;color:#d6d3d1;line-height:1.4;">
-          Click the shield <strong>directly on the map</strong> for the <strong>ONLY local manor</strong> kept personally by <strong>King William (👑)</strong> instead of going to a Baron or Bishop!
+          Inspect the shields on the map and tap the <strong>ONLY local manor</strong> kept personally by <strong>King William</strong> instead of going to a Baron or Bishop!
         </p>
         ${
           state.b2WrongAttempt && !state.b2WrongAttempt.startsWith('m') && !state.b2Solved.has('m2')
             ? `<div style="padding:8px 10px;border-radius:9px;background:rgba(220,38,38,0.22);border:1px solid #ef4444;font-size:0.8rem;color:#fecaca;margin-bottom:8px;">
-                 ❌ Not <strong>${state.b2WrongAttempt}</strong>! Hint: Look west along the <strong>River Meon</strong> for the golden Crown shield (👑)!
+                 ✗ Not <strong>${state.b2WrongAttempt}</strong>! Hint: Look west along the <strong>River Meon</strong> for the royal shield.
                </div>`
             : ''
         }
         ${
           state.b2Solved.has('m2')
             ? `<div style="padding:9px 11px;border-radius:9px;background:rgba(22,163,74,0.22);border:1px solid #22c55e;font-size:0.82rem;color:#dcfce7;">
-                 ✅ <strong>TITCHFIELD (Ticefelle) FOUND!</strong> Capital of Titchfield Hundred—kept personally by King William!
+                 ✓ <strong>TITCHFIELD (Ticefelle) FOUND!</strong> Capital of Titchfield Hundred—kept personally by King William!
                </div>
                ${
                  !state.b2Solved.has('m3')
                    ? `<button type="button" class="dst-next-btn" data-b2-step="2" style="background:linear-gradient(180deg,#d97706 0%,#92400e 100%);">
-                        Next → Clue #3: Solve the 1067 Value Crash! <i class="fa-solid fa-arrow-right"></i>
+                        Next → Clue #3: Solve the Post-Conquest Value Dip! <i class="fa-solid fa-arrow-right"></i>
                       </button>`
                    : ''
                }`
             : `<div style="padding:10px;border-radius:9px;background:#292524;border:1px dashed #fde047;font-size:0.81rem;color:#fde68a;text-align:center;">
-                 👆 Tap the 👑 shield directly on the map (on the River Meon)!
+                 👆 Tap the royal manor directly on the map (west along the River Meon)!
                </div>`
         }
       `
@@ -2089,13 +2231,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
 
       <div data-dst-cooldown-slot="beat2">${getCooldownHTML('Check the 1066↔1086 Map')}</div>
 
-      ${
-        mCount >= 3
-          ? `<button type="button" class="dst-next-btn" data-complete-next="beat3">
-               Stage 4 → Enter Torch-Lit Royal Courtroom! <i class="fa-solid fa-arrow-right"></i>
-             </button>`
-          : ''
-      }
+      ${mCount >= 3 ? renderDstDoorPushHTML('beat2') : ''}
       <div id="dst-hint-slot">${renderHintPanelForStage('beat2')}</div>
     `;
   }
@@ -2217,9 +2353,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
             In the genuine 1086 Fareham entry, royal scribes <strong>KEPT the 20-hide Viking discount</strong> (<em>"because of the Vikings, since it is on the sea"</em>) AND shamed Bishop Walkelin in writing: <strong><em>"it pays £20, but it cannot bear it"</em></strong>!
           </p>
         </div>
-        <button type="button" class="dst-next-btn" data-complete-next="beat4">
-          Stage 5 → Step Inside Edith’s Stubbington Cottage! <i class="fa-solid fa-arrow-right"></i>
-        </button>
+        ${renderDstDoorPushHTML('beat3')}
       `
       }
       <div id="dst-hint-slot">${renderHintPanelForStage('beat3')}</div>
@@ -2334,13 +2468,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
              </div>`
           : ''
       }
-      ${
-        stageDone
-          ? `<button type="button" class="dst-next-btn" data-complete-next="beat5">
-               Stage 6 → Crack Stubbington’s Real 1086 Latin Parchment! <i class="fa-solid fa-scroll"></i>
-             </button>`
-          : ''
-      }
+      ${stageDone ? renderDstDoorPushHTML('beat4') : ''}
       <div id="dst-hint-slot">${renderHintPanelForStage('beat4')}</div>
     `;
   }
@@ -2387,8 +2515,9 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     return chunks
       .map((ch, idx) => {
         const threshold = Math.round(((idx + 0.5) / chunks.length) * 100);
-        const showEnglish = state.translationPct >= threshold;
         const isCracked = crackedTargets.has(idx);
+        const isTargetLine = [1, 3, 5].includes(idx);
+        const showEnglish = isCracked || (state.translationPct >= threshold && !isTargetLine);
         const isWrong = state.b5WrongChunkIdx === idx && !isCracked;
         const formattedLatin = ch.latin.replace(
           'STVBITONE',
@@ -2499,13 +2628,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
 
       <div data-dst-cooldown-slot="beat5">${getCooldownHTML('Check the Scribe Key')}</div>
 
-      ${
-        all3Cracked
-          ? `<button type="button" class="dst-next-btn" data-complete-next="beat6">
-               Final Stage 7 → 3-Stamp Check &amp; Historian’s Report! <i class="fa-solid fa-file-signature"></i>
-             </button>`
-          : ''
-      }
+      ${all3Cracked ? renderDstDoorPushHTML('beat5') : ''}
       <div id="dst-hint-slot">${renderHintPanelForStage('beat5')}</div>
     `;
   }
@@ -2581,7 +2704,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         stageLabel: 'Lock 2 • Fareham Vault & Servi',
         aoTag: 'AO1 / AO2',
         substantive:
-          'Folio 40r listed 5 watermills, woodland for 13 pigs in pannage, and 10 enslaved servi counted without names beside oxen.',
+          'Folio 40v (Hampshire 2,15) listed 5 watermills, woodland for 13 pigs in pannage, and 10 enslaved servi counted without names beside oxen.',
         disciplinary:
           'Corroborated estate records against a local reeve’s spoken claim to expose hidden wealth.',
       },
@@ -2589,7 +2712,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         stageLabel: 'Lock 3 • 1066 Land-Shift Map',
         aoTag: 'AO2',
         substantive:
-          'All 6 private local Anglo-Saxon thegns were replaced by Norman lords like Hugh de Port (54 manors); 1067 values fell after invading armies passed.',
+          'All 6 private local Anglo-Saxon thegns were replaced by Norman lords like Hugh de Port (54 manors); post-Conquest values fell after invading armies passed.',
         disciplinary:
           'Tracked change and continuity between 1066 (T.R.E.) and 1086 across mapped Hampshire manors.',
       },
@@ -2656,7 +2779,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       facts: [
         'Trigger (Christmas 1085): King Cnut IV (Knut IV) of Denmark threatened invasion, forcing William to audit wealth at Gloucester for tax & mercenaries.',
         'Land Revolution (1086): Native Anglo-Saxon thegns lost over 80% of land to ~200 Norman tenants-in-chief (e.g. Hugh de Port held 54 Hampshire manors).',
-        'Fareham (Folio 40r): 5 watermills, woodland for 13 pigs (pannage), 10 enslaved servi, and Viking raid tax discount (30 hides taxed at 20).',
+        'Fareham (Folio 40v • Hampshire 2,15): 5 watermills, woodland for 13 pigs (pannage), 10 enslaved servi, and Viking raid tax discount (30 hides taxed at 20).',
         'Stubbington (Folio 46v): 9 households (~40–50 real people); Saxon Godwin replaced by Hugh de Port (£2 10s T.R.E. → £3 in 1086).',
         isGcse
           ? 'Significance (AO2): Strengthened royal finance (geld tax), law (sworn hundred juries & clamores), and military control (Oath of Salisbury, 1 Aug 1086).'
@@ -2686,15 +2809,36 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       beyondTheRoom,
       coldTransfer,
       revisionCard,
-      verificationPhrase: 'WILLIAM’S 1086 SURVEY RECORDED EVERY HIDE AND PLOUGH',
+      verificationPhrase:
+        allFourLocksComplete() && allThreeStampsCorrect()
+          ? 'WILLIAM’S 1086 SURVEY RECORDED EVERY HIDE AND PLOUGH'
+          : '',
       verificationSlotLabel: 'OFFICIAL HISTORICAL VERDICT PHRASE • DOMESDAY (1086)',
       unitBridge,
     };
   }
 
   function renderBeat6VictoryBannerHTML() {
+    const locksDone = allFourLocksComplete();
+    const stampsCorrect = allThreeStampsCorrect();
     const all3Stamped = Object.keys(state.stampAnswers).length >= 3;
     if (!all3Stamped && !state.gracefulTimeout) return '';
+    if (!locksDone || !stampsCorrect) {
+      return `
+        <div class="dst-debrief-score-strip" role="status">
+          <h3 style="margin:0 0 6px;font-family:'Playfair Display',Georgia,serif;font-size:1.05rem;color:#fde68a;">
+            🔒 Royal Warrant Not Yet Unlocked
+          </h3>
+          <p style="margin:0;font-size:0.84rem;color:#e7e5e4;line-height:1.45;">
+            ${
+              !locksDone
+                ? 'Complete all 4 core investigation locks (Stages 1, 2, 3, and 6) before sealing your Royal Warrant and Homework Verification Phrase.'
+                : 'Re-check your 3 Royal Stamp verdicts above — all 3 must be classified accurately to unlock your Royal Warrant and Homework Verification Phrase.'
+            }
+          </p>
+        </div>
+      `;
+    }
 
     const rank = computeRankFromScore(state.score);
     const unlockedBennet = state.bennetSightings.size >= 3;
@@ -2959,8 +3103,6 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     switch (key) {
       case 'cov:bennet':
         return state.coverSecretsFound.has('bennet');
-      case 'cov:gull':
-        return state.coverSecretsFound.has('gull');
       case 'cov:pigs':
         return state.coverSecretsFound.has('pigs');
       case 'cov:quill':
@@ -2975,8 +3117,6 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         return state.coverSecretsFound.has('edith');
       case 'swamp:bennet':
         return state.bennetSightings.has('swamp');
-      case 'swamp:gull':
-        return state.swampSecretsFound.has('gull');
       case 'swamp:mill':
         return state.swampSecretsFound.has('mill');
       case 'swamp:torch':
@@ -3113,9 +3253,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         if (nextSlot) {
           nextSlot.innerHTML =
             state.charterSolved && state.testedPinIds.size >= 2
-              ? `<button type="button" class="dst-next-btn" data-complete-next="beat1">
-                   🔓 Escape Lock #1 Cracked! Enter Room 2: Fareham Tax Vault <i class="fa-solid fa-arrow-right"></i>
-                 </button>`
+              ? renderDstDoorPushHTML('beat0')
               : `<div style="margin-top:8px;font-size:0.78rem;color:#fde68a;text-align:center;">
                    🔒 To unlock Room 2: ${!state.charterSolved ? 'Flag the 1 fake anachronism above' : 'Charter Authenticated ✓'} &bull; ${state.testedPinIds.size >= 2 ? '2/2 Towns ✓' : `Test ${2 - state.testedPinIds.size} more coastal place${2 - state.testedPinIds.size === 1 ? '' : 's'} on the map`}
                  </div>`;
@@ -3297,6 +3435,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
   function render({ isStepNavigation = false } = {}) {
     if (unmounted || !stageEl.isConnected) return;
     ensureShellMounted();
+    if (shellEl) cinemaVoice.bindHost(shellEl);
 
     shellEl.classList.toggle('dst-is-fullscreen', state.isFullscreen);
     shellEl.classList.toggle('dst-hint-shimmer', state.hintShimmer);
@@ -3649,10 +3788,17 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         return;
       }
 
+      if (e.target.closest('[data-hh-cancel-push]')) {
+        doorPush.cancel();
+        syncCurrentStagePanelsInPlace();
+        return;
+      }
+
       // Stage Navigation
       const gotoBtn = e.target.closest('[data-goto-step]');
       if (gotoBtn && !gotoBtn.disabled) {
         audio.ensureContext();
+        ambience.unlock();
         goToStep(gotoBtn.dataset.gotoStep);
         return;
       }
@@ -3688,6 +3834,9 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         } else if (act === 'mute') {
           const isMuted = audio.toggleMute();
           cinemaVoice.setMuted(isMuted);
+          ambience.setMuted(isMuted);
+          if (isMuted) ambience.setDucked(false);
+          else ambience.setScene(SCENE_BY_STEP[state.step] ?? null);
           syncHudOnly();
         } else if (act === 'drama') {
           state.activeModal = 'drama';
@@ -3734,6 +3883,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       if (e.target.closest('#dst-btn-start-cinema')) {
         state.prologueIdx = 0;
         audio.ensureContext();
+        ambience.unlock();
         goToStep('prologue');
         return;
       }
@@ -3744,7 +3894,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
           audio.chimeSuccess();
           mountedSceneSignature = '';
           render();
-          cinemaVoice.play(`domesday_pro_${state.prologueIdx + 1}`);
+          playDstCinemaClip('prologue', state.prologueIdx);
         }
         return;
       }
@@ -3754,7 +3904,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         state.prologueIdx = Number(dstPrologueDot.dataset.dstPrologueIdx) || 0;
         mountedSceneSignature = '';
         render();
-        cinemaVoice.play(`domesday_pro_${state.prologueIdx + 1}`);
+        playDstCinemaClip('prologue', state.prologueIdx);
         return;
       }
 
@@ -3771,7 +3921,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
           audio.chimeSuccess();
           mountedSceneSignature = '';
           render();
-          cinemaVoice.play(`domesday_end_${state.epilogueIdx + 1}`);
+          playDstCinemaClip('epilogue', state.epilogueIdx);
         }
         return;
       }
@@ -3781,7 +3931,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         state.epilogueIdx = Number(dstEpilogueDot.dataset.dstEpilogueIdx) || 0;
         mountedSceneSignature = '';
         render();
-        cinemaVoice.play(`domesday_end_${state.epilogueIdx + 1}`);
+        playDstCinemaClip('epilogue', state.epilogueIdx);
         return;
       }
 
@@ -3806,7 +3956,10 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
           state.charterSolved = true;
           awardOnce('b0_charter_puzzle', 'beat0', 80);
           audio.chimeSuccess();
-          if (state.testedPinIds.size >= 2) hintCtrl.markSolved('beat0');
+          if (state.testedPinIds.size >= 2) {
+            hintCtrl.markSolved('beat0');
+            triggerDstDoorPush('beat0');
+          }
           setSpeech(
             'bennet',
             'Bennet Luvet • Charter Authenticated!',
@@ -3895,7 +4048,10 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         const wasUnder2 = state.testedPinIds.size < 2;
         state.testedPinIds.add(pinId);
         awardOnce(`b0_pin_${pinId}`, 'beat0', 40);
-        if (state.charterSolved && state.testedPinIds.size >= 2) hintCtrl.markSolved('beat0');
+        if (state.charterSolved && state.testedPinIds.size >= 2) {
+          hintCtrl.markSolved('beat0');
+          triggerDstDoorPush('beat0');
+        }
 
         const pin = data.modernPins.find((p) => p.id === pinId);
         if (pin) {
@@ -4060,7 +4216,10 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         if (ans === 'mills_servi') {
           cooldown.reset();
           awardOnce('b1_servi_quiz', 'beat1', 65);
-          if (state.vaultUnlocked) hintCtrl.markSolved('beat1');
+          if (state.vaultUnlocked) {
+            hintCtrl.markSolved('beat1');
+            triggerDstDoorPush('beat1');
+          }
           audio.chimeSuccess();
           setSpeech(
             'gyrth',
@@ -4257,7 +4416,10 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
           awardOnce('b2_m3', 'beat2', 70);
           state.b2Solved.add('m3');
           state.b2WrongAttempt = '';
-          if (state.b2Solved.size >= 3) hintCtrl.markSolved('beat2');
+          if (state.b2Solved.size >= 3) {
+            hintCtrl.markSolved('beat2');
+            triggerDstDoorPush('beat2');
+          }
           audio.chimeSuccess();
           setSpeech(
             'monk',
@@ -4318,7 +4480,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         } else if (sp === 'clerk') {
           setSpeech(
             'guy',
-            'Sir Guy de Rouen • Exchequer Hawk',
+            'Master Guy of Winchester • Exchequer Hawk',
             'Bah! Viking longships haven’t burned Fareham Creek in years! Cancel their soft Saxon discount, and force them to pay every penny of that £20!',
             'beat3_clerk_demand',
           );
@@ -4357,10 +4519,24 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
 
       const gavelBtn = e.target.closest('#dst-btn-slam-gavel');
       if (gavelBtn && !gavelBtn.disabled) {
-        state.assizeVerdictRevealed = true;
-        hintCtrl.markSolved('beat3');
         const matchedBoth = state.rulingVikings === 'keep20' && state.rulingBishop === 'shame20';
-        awardOnce('b3_gavel', 'beat3', matchedBoth ? 120 : 80);
+        if (!matchedBoth) {
+          hintCtrl.recordWrongAttempt(
+            'beat3',
+            'Compare Fareham’s true output (£16) and coastal Viking tax break with the Bishop’s £20 demand.',
+          );
+          cooldown.trigger(
+            'Check the witness evidence on the left — did royal clerks remove the Viking tax discount, or keep it and record that Fareham “cannot bear” £20?',
+          );
+          audio.mudSquelch();
+          syncCurrentStagePanelsInPlace();
+          return;
+        }
+        state.assizeVerdictRevealed = true;
+        cooldown.reset();
+        hintCtrl.markSolved('beat3');
+        triggerDstDoorPush('beat3');
+        awardOnce('b3_gavel', 'beat3', 120);
         audio.waxSealSlam();
         setSpeech(
           'guy',
@@ -4444,7 +4620,10 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         if (ans === 'about45') {
           cooldown.reset();
           awardOnce('b4_hut_quiz', 'beat4', 70);
-          if (isStepTrulyComplete('beat4')) hintCtrl.markSolved('beat4');
+          if (isStepTrulyComplete('beat4')) {
+            hintCtrl.markSolved('beat4');
+            triggerDstDoorPush('beat4');
+          }
           audio.chimeSuccess();
           setSpeech(
             'edith',
@@ -4492,6 +4671,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
             awardOnce(`b5_${curMission.id}`, 'beat5', 65);
             if (state.b5SolvedClues.size >= 3) {
               hintCtrl.markSolved('beat5');
+              triggerDstDoorPush('beat5');
               audio.waxSealSlam();
               setSpeech(
                 'guy',
@@ -4535,7 +4715,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         const item = STAMP_CHALLENGES.find((x) => x.id === sId);
         if (!item) return;
 
-        const wasComplete = Object.keys(state.stampAnswers).length >= 3;
+        const wasComplete = allThreeStampsCorrect() && allFourLocksComplete();
         if (val === item.isReal) {
           awardOnce(`stamp_${sId}`, 'beat6', 50);
           audio.waxSealSlam();
@@ -4544,8 +4724,13 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         }
         state.stampAnswers[sId] = val;
 
-        const nowComplete = Object.keys(state.stampAnswers).length >= 3;
+        const nowComplete = allThreeStampsCorrect() && allFourLocksComplete();
         if (!wasComplete && nowComplete) {
+          if (!state.xpAwarded) {
+            state.xpAwarded = true;
+            ctx.onRoundComplete?.();
+          }
+          saveArcadePersonalBest('medieval_england', 'domesday_stubitone', 'all', state.score);
           audio.waxSealSlam();
           setSpeech(
             'guy',
@@ -4605,6 +4790,8 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
   function teardown() {
     if (unmounted) return;
     unmounted = true;
+    doorPush.destroy();
+    clearCinemaTimer();
     if (disconnectObserver) {
       disconnectObserver.disconnect();
       disconnectObserver = null;
@@ -4623,12 +4810,14 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     if (closeArmTimeout) clearTimeout(closeArmTimeout);
     pacingTimer.destroy();
     cooldown.destroy();
+    ambience.destroy();
     stopEscapeReadAloud();
     cleanupFx();
     cinemaVoice.destroy();
     audio.destroy();
   }
 
+  ambience.setScene(SCENE_BY_STEP[state.step] ?? null);
   render({ isStepNavigation: true });
 
   if (typeof MutationObserver !== 'undefined' && typeof document !== 'undefined' && document.body) {

@@ -3,19 +3,14 @@
  */
 export const DOMESDAY_VO_CLIPS = new Set([
   "cover_welcome",
-  "cover_salty_intro",
   "cover_bennet_poke",
   "cover_odo_pigs",
   "cover_guy_quill",
   "cover_guy_torso",
-  "cover_salty_viking",
-  "cover_salty_castle",
   "cover_edith_ladle",
-  "beat0_salty_guide",
   "beat0_swamp_splash",
   "beat0_survived_village",
   "beat0_bennet_swamp",
-  "beat0_swamp_gull",
   "beat0_swamp_mill",
   "beat0_swamp_torch",
   "beat1_odo_oath",
@@ -30,7 +25,6 @@ export const DOMESDAY_VO_CLIPS = new Set([
   "beat1_gyrth_servi",
   "beat1_servi_oxen",
   "beat1_servi_bailiff",
-  "beat2_salty_xray",
   "beat2_hugh_boast",
   "beat2_titchfield_crown",
   "beat2_crash_solved",
@@ -49,6 +43,5 @@ export const DOMESDAY_VO_CLIPS = new Set([
   "beat4_bennet_stump",
   "beat5_stubitone_latin",
   "beat5_all_cracked",
-  "beat6_salty_finale",
   "beat5_debrief_historian"
 ]);

@@ -971,10 +971,33 @@
 }
 
 /* Outer carved frame edges make corner/edge tile orientation immediately readable */
-.kv62-seal-tile.edge-t { border-top: 6px solid #ca8a04; }
-.kv62-seal-tile.edge-b { border-bottom: 6px solid #ca8a04; }
-.kv62-seal-tile.edge-l { border-left: 6px solid #ca8a04; }
-.kv62-seal-tile.edge-r { border-right: 6px solid #ca8a04; }
+.kv62-seal-tile.edge-t { border-top: 6px solid #fde047; box-shadow: inset 0 2px 0 rgba(15, 23, 42, 0.85); }
+.kv62-seal-tile.edge-b { border-bottom: 6px solid #fde047; box-shadow: inset 0 -2px 0 rgba(15, 23, 42, 0.85); }
+.kv62-seal-tile.edge-l { border-left: 6px solid #fde047; box-shadow: inset 2px 0 0 rgba(15, 23, 42, 0.85); }
+.kv62-seal-tile.edge-r { border-right: 6px solid #fde047; box-shadow: inset -2px 0 0 rgba(15, 23, 42, 0.85); }
+
+.kv62-seal-tile.edge-t.edge-l::before,
+.kv62-seal-tile.edge-t.edge-r::before,
+.kv62-seal-tile.edge-b.edge-l::before,
+.kv62-seal-tile.edge-b.edge-r::before {
+  content: '';
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: #fde047;
+  border: 2px solid #0f172a;
+  transform: rotate(45deg);
+  z-index: 2;
+  pointer-events: none;
+}
+.kv62-seal-tile.edge-t.edge-l::before { top: 4px; left: 4px; }
+.kv62-seal-tile.edge-t.edge-r::before { top: 4px; right: 4px; }
+.kv62-seal-tile.edge-b.edge-l::before { bottom: 4px; left: 4px; }
+.kv62-seal-tile.edge-b.edge-r::before { bottom: 4px; right: 4px; }
+
+.kv62-seal-grid.is-sealed .kv62-seal-tile::before {
+  display: none;
+}
 
 /* ── ROOM 3: 5×4 MIRROR & SUNLIGHT BEAM ─────────────────────────────────── */
 .kv62-mirror-grid {
@@ -1159,10 +1182,30 @@
   box-shadow: inset 0 0 0 3px #34d399;
   background: rgba(16, 185, 129, 0.24);
 }
+.kv62-crate-cell.is-preview-ok::after {
+  content: '✓';
+  position: absolute;
+  top: 3px;
+  right: 5px;
+  font-size: 0.72rem;
+  font-weight: 900;
+  color: #ecfdf5;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75);
+}
 
 .kv62-crate-cell.is-preview-bad {
   box-shadow: inset 0 0 0 3px #f87171;
   background: rgba(239, 68, 68, 0.24);
+}
+.kv62-crate-cell.is-preview-bad::after {
+  content: '✗';
+  position: absolute;
+  top: 3px;
+  right: 5px;
+  font-size: 0.72rem;
+  font-weight: 900;
+  color: #fef2f2;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75);
 }
 
 .kv62-crate-cell .kv62-crate-label {
@@ -1750,6 +1793,20 @@
   color: #14532d !important;
 }
 
+.kv62-shell.hh-er-bda-mode .kv62-cipher-word {
+  color: #451a03 !important;
+  background: #fef3c7 !important;
+  border: 1px solid #b45309 !important;
+  padding: 1px 6px;
+  border-radius: 5px;
+}
+
+.kv62-shell.hh-er-bda-mode .kv62-dial-sightline {
+  background: #78350f !important;
+  color: #fffbeb !important;
+  border-color: #451a03 !important;
+}
+
 .kv62-shell.hh-er-bda-mode .kv62-tray-btn.is-selected {
   background: #fef3c7 !important;
   border-color: #b45309 !important;
@@ -1760,6 +1817,35 @@
   border-color: #15803d !important;
 }
 
+.kv62-shell.hh-er-bda-mode .kv62-cryptex,
+.kv62-shell.hh-er-bda-mode .kv62-drum,
+.kv62-shell.hh-er-bda-mode .kv62-rosetta-card,
+.kv62-shell.hh-er-bda-mode .kv62-rosetta-row,
+.kv62-shell.hh-er-bda-mode .kv62-status-note,
+.kv62-shell.hh-er-bda-mode .kv62-debrief-wrap,
+.kv62-shell.hh-er-bda-mode .kv62-clue-drawer {
+  background: #fffdf7 !important;
+  border-color: #64748b !important;
+  color: #0f172a !important;
+}
+
+.kv62-shell.hh-er-bda-mode .kv62-cryptex *,
+.kv62-shell.hh-er-bda-mode .kv62-rosetta-card *,
+.kv62-shell.hh-er-bda-mode .kv62-status-note {
+  color: #0f172a !important;
+}
+
+.kv62-shell.hh-er-bda-mode .kv62-drum-face {
+  background: #fef3c7 !important;
+  border-color: #b45309 !important;
+}
+
+.kv62-shell.hh-er-bda-mode .kv62-drum-btn {
+  background: #f5f0e1 !important;
+  border-color: #64748b !important;
+  color: #0f172a !important;
+}
+
 /* ── ADHD LINE FOCUS MODE ───────────────────────────────────────────────── */
 .kv62-shell.hh-er-line-focus .kv62-story,
 .kv62-shell.hh-er-line-focus .kv62-goal-box {
@@ -1767,4 +1853,88 @@
   border-left: 3px solid var(--kv-gold);
   padding: 6px 10px;
   border-radius: 6px;
+}
+
+/* ── ROOM ENTER TRANSITION & ACTIVE DOORWAY PUSH ────────────────────────── */
+@keyframes kv62RoomEnter {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.kv62-stage {
+  animation: kv62RoomEnter 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes kv62DoorProgress {
+  from { width: 100%; }
+  to { width: 0%; }
+}
+
+.kv62-door-push {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 13px 15px;
+  border-radius: 12px;
+  border: 1.5px solid #fde047;
+  background: linear-gradient(135deg, rgba(180, 83, 9, 0.34), rgba(15, 23, 42, 0.94));
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.42);
+}
+
+.kv62-door-push-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.kv62-door-push-kicker {
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fde047;
+}
+
+.kv62-door-push-line {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.44;
+  color: #fef3c7;
+  font-style: italic;
+}
+
+.kv62-door-bar {
+  width: 100%;
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+}
+
+.kv62-door-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #facc15, #34d399);
+  border-radius: 999px;
+  animation: kv62DoorProgress 3.2s linear forwards;
+}
+
+.kv62-door-bar-fill.is-paused {
+  animation: none !important;
+  width: 100%;
+}
+
+.kv62-shell.hh-er-bda-mode .kv62-door-push {
+  background: #fef3c7 !important;
+  border-color: #b45309 !important;
+}
+
+.kv62-shell.hh-er-bda-mode .kv62-door-push-kicker,
+.kv62-shell.hh-er-bda-mode .kv62-door-push-line {
+  color: #451a03 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kv62-stage, .kv62-door-bar-fill { animation: none !important; }
 }

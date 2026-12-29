@@ -2285,3 +2285,397 @@
   border-color: #b91c1c !important;
   color: #7f1d1d !important;
 }
+
+/* Stage 3 Vindolanda kit header, Must Farm find log, & soil-mode active states */
+.ks2lab-kit-case-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 0 2px;
+}
+.ks2lab-kit-case-head strong {
+  font-family: Georgia, serif;
+  font-size: 0.78rem;
+  color: #f5e3b3;
+  letter-spacing: 0.04em;
+}
+.ks2lab-kit-case-status {
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: #fde68a;
+}
+.ks2lab-kit-case-status.is-ok {
+  color: #86efac;
+}
+
+.ks2lab-find-log {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 10px 0;
+}
+.ks2lab-find-log-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background: rgba(15, 23, 42, 0.55);
+  font-size: 0.82rem;
+}
+.ks2lab-find-log-row strong {
+  color: #cbd5e1;
+}
+.ks2lab-find-log-row small {
+  color: #94a3b8;
+  white-space: nowrap;
+}
+.ks2lab-find-log-row.is-dug {
+  border-color: rgba(52, 211, 153, 0.48);
+  background: rgba(6, 78, 59, 0.28);
+}
+.ks2lab-find-log-row.is-dug strong {
+  color: #d1fae5;
+}
+.ks2lab-find-log-row.is-dug small {
+  color: #a7f3d0;
+}
+.ks2lab-find-log-row.is-selected {
+  border-color: #facc15;
+}
+
+.ks2lab-bucket-btn.is-soil-active-wet {
+  border-color: #4ade80;
+  background: #14532d;
+}
+.ks2lab-bucket-btn.is-soil-active-dry {
+  border-color: #f87171;
+  background: #451a1a;
+}
+
+/* Easy Read (.hh-er-bda-mode) high-contrast (>=7:1) overrides */
+.ks2lab-shell.hh-er-bda-mode .ks2lab-kit-case-head strong {
+  color: #0f172a !important;
+}
+.ks2lab-shell.hh-er-bda-mode .ks2lab-kit-case-status {
+  color: #78350f !important;
+}
+.ks2lab-shell.hh-er-bda-mode .ks2lab-kit-case-status.is-ok {
+  color: #14532d !important;
+}
+.ks2lab-shell.hh-er-bda-mode .ks2lab-find-log-row {
+  background: #fdfbf4 !important;
+  border-color: #64748b !important;
+}
+.ks2lab-shell.hh-er-bda-mode .ks2lab-find-log-row strong,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-find-log-row small {
+  color: #0f172a !important;
+}
+.ks2lab-shell.hh-er-bda-mode .ks2lab-find-log-row.is-dug {
+  background: #dcfce7 !important;
+  border-color: #15803d !important;
+}
+.ks2lab-shell.hh-er-bda-mode .ks2lab-find-log-row.is-dug strong,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-find-log-row.is-dug small {
+  color: #14532d !important;
+}
+.ks2lab-shell.hh-er-bda-mode .ks2lab-find-log-row.is-selected {
+  border-color: #b45309 !important;
+  box-shadow: 0 0 0 2px #f59e0b;
+}
+.ks2lab-shell.hh-er-bda-mode .ks2lab-bucket-btn.is-soil-active-wet {
+  background: #dcfce7 !important;
+  border-color: #15803d !important;
+  color: #14532d !important;
+  box-shadow: 0 0 0 2px #15803d;
+}
+.ks2lab-shell.hh-er-bda-mode .ks2lab-bucket-btn.is-soil-active-dry {
+  background: #fee2e2 !important;
+  border-color: #b91c1c !important;
+  color: #7f1d1d !important;
+  box-shadow: 0 0 0 2px #b91c1c;
+}
+
+/* =========================================================================
+   PHASE-2 TACTILE: STRATIGRAPHY STACKER, BIRCH LETTER STRIPS & SUPPLY CRATE
+   ========================================================================= */
+.ks2lab-strata-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.ks2lab-strata-slot {
+  display: flex;
+  align-items: stretch;
+  gap: 5px;
+  border: 1.5px dashed #64748b;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.85);
+  padding: 2px;
+}
+
+.ks2lab-strata-slot.is-active {
+  border-style: solid;
+  border-color: #fbbf24;
+  background: rgba(245, 158, 11, 0.16);
+}
+
+.ks2lab-strata-slot.is-filled {
+  border-style: solid;
+  border-color: #38bdf8;
+  background: rgba(14, 116, 144, 0.22);
+}
+
+.ks2lab-strata-slot.is-locked {
+  border-style: solid;
+  border-color: #22c55e;
+  background: rgba(22, 163, 74, 0.18);
+}
+
+.ks2lab-strata-slot-btn {
+  appearance: none;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 48px;
+  border: none;
+  background: transparent;
+  color: #f1f5f9;
+  text-align: left;
+  padding: 6px 9px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.78rem;
+  line-height: 1.28;
+  overflow-wrap: anywhere;
+}
+
+.ks2lab-strata-slot-btn small {
+  font-size: 0.65rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #fde68a;
+}
+
+.ks2lab-birch-slot.is-filled,
+.ks2lab-birch-slot.is-active {
+  border-color: #d97706;
+  background: rgba(120, 53, 15, 0.26);
+}
+
+.ks2lab-birch-mean {
+  font-size: 0.72rem;
+  color: #cbd5e1;
+}
+
+.ks2lab-move-col {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 0 0 auto;
+  justify-content: center;
+  padding-right: 3px;
+}
+
+.ks2lab-move-btn {
+  appearance: none;
+  min-width: 30px;
+  min-height: 24px;
+  border-radius: 6px;
+  border: 1px solid #64748b;
+  background: #1e293b;
+  color: #f8fafc;
+  font-size: 0.68rem;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.ks2lab-move-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.ks2lab-strata-tray {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.ks2lab-strata-chip {
+  appearance: none;
+  width: 100%;
+  min-height: 44px;
+  padding: 6px 9px;
+  border-radius: 8px;
+  border: 1.5px solid #475569;
+  background: #1e293b;
+  color: #f8fafc;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  line-height: 1.26;
+  overflow-wrap: anywhere;
+}
+
+.ks2lab-strata-chip.is-used {
+  opacity: 0.5;
+  border-style: dashed;
+}
+
+.ks2lab-crate-slots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.ks2lab-crate-slot {
+  min-height: 44px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1.5px dashed #64748b;
+  background: rgba(15, 23, 42, 0.85);
+  color: #cbd5e1;
+  font-size: 0.75rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+
+.ks2lab-crate-slot.is-filled {
+  border-style: solid;
+  border-color: #fbbf24;
+  background: rgba(245, 158, 11, 0.18);
+  color: #fef3c7;
+}
+
+.ks2lab-crate-slot.is-sealed {
+  border-style: solid;
+  border-color: #22c55e;
+  background: rgba(22, 163, 74, 0.18);
+  color: #dcfce7;
+}
+
+/* Easy Read (BDA 2023) high-contrast (>=7:1) overrides */
+.ks2lab-shell.hh-er-bda-mode .ks2lab-strata-slot,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-strata-chip,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-crate-slot,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-move-btn {
+  background: #fffdf7 !important;
+  border-color: #64748b !important;
+  color: #0f172a !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-strata-slot-btn,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-strata-slot-btn small,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-birch-mean {
+  color: #0f172a !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-strata-slot.is-active,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-crate-slot.is-filled {
+  background: #fef3c7 !important;
+  border-color: #b45309 !important;
+  color: #78350f !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-strata-slot.is-locked,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-crate-slot.is-sealed {
+  background: #dcfce7 !important;
+  border-color: #15803d !important;
+  color: #14532d !important;
+}
+
+@media (max-width: 640px) {
+  .ks2lab-strata-tray,
+  .ks2lab-crate-slots {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* TTS-ER-02: Opt-in In-Stage Historian Audio Guide Controls */
+.ks2lab-guide-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 30px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1.5px solid #92400e;
+  background: #fef3c7;
+  color: #451a03;
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.ks2lab-guide-btn:hover {
+  background: #fde68a;
+  border-color: #78350f;
+}
+
+.ks2lab-guide-btn.is-playing {
+  background: #7c2d12;
+  border-color: #451a03;
+  color: #fffbeb;
+}
+
+.ks2lab-guide-script {
+  margin-top: 6px;
+  font-size: 0.79rem;
+  color: #1c1917;
+}
+
+.ks2lab-guide-script summary {
+  cursor: pointer;
+  font-weight: 800;
+  color: #78350f;
+  width: fit-content;
+}
+
+.ks2lab-guide-script p {
+  margin: 4px 0 0;
+  padding: 6px 9px;
+  border-radius: 7px;
+  background: rgba(254, 243, 199, 0.72);
+  border-left: 3px solid #92400e;
+  color: #1e293b;
+  line-height: 1.42;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-guide-btn {
+  background: #fef3c7 !important;
+  border-color: #92400e !important;
+  color: #451a03 !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-guide-btn.is-playing {
+  background: #78350f !important;
+  border-color: #451a03 !important;
+  color: #fffbeb !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-guide-script summary {
+  color: #78350f !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-guide-script p {
+  background: #fffdf7 !important;
+  color: #1e293b !important;
+  border-left-color: #92400e !important;
+}

@@ -32,7 +32,7 @@ export const CHARTER_AUTH_SLIPS = [
   {
     id: 'slip_anachronism',
     isFake: true,
-    icon: '🖨️',
+    icon: '📜',
     badge: 'Writ Clause B • Record Method',
     ks3Body: () =>
       `Royal inspectors handed out <strong>printed paper survey books</strong> guarded by <strong>Tudor musketeers</strong>. Every village manor got a factory-printed receipt stamp in London.`,
@@ -76,6 +76,7 @@ export function renderCharterAuthDeskHTML({
         <div>
           <div class="dst-escape-kicker">📜 ESCAPE LOCK #1 • 1086 ROYAL CHARTER AUTHENTICATION DESK</div>
           <div class="dst-escape-sub">
+            <span style="display:inline-block;margin-right:6px;padding:1px 6px;border-radius:4px;background:rgba(180,83,9,0.28);border:1px solid rgba(251,191,36,0.45);font-size:0.7rem;font-weight:700;color:#fde68a;">Classroom Forgery Exercise • Composite Voices</span>
             ${
               solved
                 ? '✅ Forged anachronism removed! Now tap 2 coastal places on the Solent Map to unlock Room 2.'
@@ -126,7 +127,7 @@ export function renderCharterAuthDeskHTML({
               ${
                 isSolvedHit
                   ? `<div class="dst-slip-feedback is-ok">✅ ${slip.fakeNote}</div>`
-                  : isWrong
+                  : isWrong && !cooldownLocked
                     ? `<div class="dst-slip-feedback is-warn">💡 ${slip.genuineNote}</div>`
                     : ''
               }
@@ -168,8 +169,8 @@ export function renderFarehamArchivalVaultLeftHTML({
     ? '/images/medieval_england/tres_riches_heures_ox_plough_f3v.jpg'
     : '/images/medieval_england/luttrell_psalter_watermill_detail_f181r.jpg';
   const heroBadge = isServi
-    ? 'Très Riches Heures (Musée Condé MS 65, f. 3v) • Medieval Ox-Plough'
-    : 'Luttrell Psalter (BL Add MS 42130, f. 181r) • Medieval Watermill & Millrace';
+    ? 'Très Riches Heures (c. 1412–16 • Later Medieval Illumination) • Ox-Plough'
+    : 'Luttrell Psalter (c. 1330s • BL Add MS 42130, f. 181r) • Medieval Watermill';
   const heroCap = isServi
     ? 'Heavy medieval ploughs needed eight oxen to slice wet Hampshire clay—worked from dawn till dusk by Fareham’s 10 enslaved servi.'
     : '14th-century English manuscript showing a lord’s watermill and wicker eel-traps. Peasants were banned from grinding grain at home.';
@@ -201,7 +202,7 @@ export function renderFarehamArchivalVaultLeftHTML({
             })}
           </div>
           <div class="dst-slip-body">
-            The ${renderGlossaryTermHTML('reeve', 'Local estate manager who ran daily village farm work and answered tax inspectors.')} swore there were only 2 mills. Yet Bishop Walkelin’s tally shows <strong>5 watermills</strong> earning 41 shillings a year!
+            The ${renderGlossaryTermHTML('reeve', 'Local estate manager who ran daily village farm work and answered tax inspectors.')} swore there were only two mills. Yet Bishop Walkelin’s tally shows 5 watermills earning 41 shillings a year!
           </div>
           <button type="button" class="dst-slip-log-btn ${foundAssets.has('mills') ? 'is-found' : ''}" data-b1-spot="mills">
             ${foundAssets.has('mills') ? '✓ Logged Slip A' : '📌 Log Slip A'}
@@ -212,13 +213,13 @@ export function renderFarehamArchivalVaultLeftHTML({
           <div class="dst-slip-card-head">
             <span class="dst-slip-title">🐷 Slip B: Oak-Wood Tax</span>
             ${renderSourceReadAloudButtonHTML({
-              text: 'Domesday Folio 40r records Fareham’s woodland as yielding 13 pigs in pannage rent for acorn grazing.',
+              text: 'Domesday Folio 40v records Fareham’s woodland as yielding 13 pigs in pannage rent for acorn grazing.',
               audioUrl: '/audio/labs/domesday/beat1_pigs_spot.mp3',
               label: 'Listen',
             })}
           </div>
           <div class="dst-slip-body">
-            Domesday Folio 40r records Fareham’s woodland as yielding <strong>13 pigs</strong> in ${renderGlossaryTermHTML('pannage', 'The rent paid in pigs for letting herds graze on acorns and beech mast in a lord’s forest.')} rent for acorn grazing!
+            Domesday Folio 40v (Hampshire 2,15) records Fareham’s woodland as yielding 13 pigs in ${renderGlossaryTermHTML('pannage', 'The rent paid in pigs for letting herds graze on acorns and beech mast in a lord’s forest.')} rent for acorn grazing!
           </div>
           <button type="button" class="dst-slip-log-btn ${foundAssets.has('pigs') ? 'is-found' : ''}" data-b1-spot="pigs">
             ${foundAssets.has('pigs') ? '✓ Logged Slip B' : '📌 Log Slip B'}
@@ -235,7 +236,7 @@ export function renderFarehamArchivalVaultLeftHTML({
             })}
           </div>
           <div class="dst-slip-body">
-            Alongside 1 stone church and 41 meadow acres, Fareham lists <strong>10 enslaved ${renderGlossaryTermHTML('servi', 'Enslaved men and women in 1086 England who owned no land, received no wages, and were listed beside livestock.')}</strong> right beside the plough-oxen.
+            Alongside 1 stone church and 41 meadow acres, Fareham lists 10 enslaved ${renderGlossaryTermHTML('servi', 'Enslaved men and women in 1086 England who owned no land, received no wages, and were listed beside livestock.')} right beside the plough-oxen.
           </div>
           <button type="button" class="dst-slip-log-btn ${foundAssets.has('church_meadow') ? 'is-found' : ''}" data-b1-spot="church_meadow">
             ${foundAssets.has('church_meadow') ? '✓ Logged Slip C' : '📌 Log Slip C'}
@@ -247,7 +248,7 @@ export function renderFarehamArchivalVaultLeftHTML({
             <span class="dst-slip-title">📜 Slip D: Unrecorded Cottagers</span>
           </div>
           <div class="dst-slip-body">
-            Landless cottagers with no oxen or plough-shares were omitted from Folio 40r—log this note to see who Domesday left out.
+            Landless cottagers with no oxen or plough-shares were omitted from Folio 40v—log this note to see who Domesday left out.
           </div>
           <button type="button" class="dst-slip-log-btn ${bennetFound ? 'is-found' : ''}" data-b1-spot="bennet">
             ${bennetFound ? '✓ Logged Note #2' : '📜 Log Field Note #2'}

@@ -230,8 +230,8 @@ export function renderRationEvidenceDeskHTML({
   return renderSingleMuseumFrameHTML({
     deskKey: 'beat3',
     activeIdx: activePlateIdx,
-    statusPill: `${rationBasket.size}/4 Rations Stamped`,
-    statusTone: rationBasket.size >= 4 ? 'green' : 'amber',
+    statusPill: `${rationBasket.size}/5 Parcels Sorted`,
+    statusTone: rationBasket.size >= 5 ? 'green' : 'amber',
     plates: [
       {
         tabIcon: '⚖️',
@@ -240,7 +240,7 @@ export function renderRationEvidenceDeskHTML({
         alt: '1941 Imperial War Museums photograph of a British shopper and grocer beside brass balance scales and tins of Bird’s Egg Substitute Powder',
         badge: 'IWM Archive (1941) • Ration Counter & Egg Powder',
         caption:
-          `<strong>Fair Shares (Jan 1940 – July 1954):</strong> Britain imported <strong>over 70%</strong> of its food by ship. Every ${renderGlossaryTermHTML('ration book', 'A small paper booklet of coupons that gave each person a fair weekly share of scarce food.')} allowed <strong>1 egg</strong>, <strong>2 oz (~57g) butter</strong>, <strong>4 oz (~113g) bacon</strong>, and <strong>8 oz (~227g) sugar</strong> per adult each week.`,
+          `<strong>Fair Shares (Jan 1940 – July 1954):</strong> Britain imported <strong>over half to two-thirds</strong> of its food by ship. Every ${renderGlossaryTermHTML('ration book', 'A small paper booklet of coupons that gave each person a fair weekly share of scarce food.')} allowed <strong>1 egg</strong>, <strong>2 oz (~57g) butter</strong>, <strong>4 oz (~113g) bacon</strong>, and <strong>8 oz (~227g) sugar</strong> per adult each week.`,
       },
       {
         tabIcon: '🥕',

@@ -35,7 +35,11 @@ import {
   renderDiagnosticCooldownHTML,
   renderAutomatedSelfDebriefHTML,
   bindAutomatedSelfDebrief,
+  parseEscapePreviewParams,
+  createDoorwayPushController,
+  renderDoorwayPushBannerHTML,
 } from './escape_room_brand.js';
+import { createEscapeRoomAmbience } from './escape_room_ambience.js';
 import { ElizabethEscapeAudio } from './elizabeth_escape_audio.js';
 import { saveArcadePersonalBest } from '../arcade/arcade_audio.js';
 
@@ -90,7 +94,7 @@ const PROLOGUE_SLIDES = [
     credit: 'TWO QUEENS • ONE CROWN',
     heading: 'Mary, Queen of Scots',
     narration:
-      'In Scotland ruled her cousin: Mary Stuart—granddaughter of Henry VII, devoutly Catholic, and next in line to the English throne. Driven from Scotland by Protestant lords, she was locked on an island fortress.',
+      'In Scotland ruled her cousin: Mary Stuart—great-granddaughter of Henry VII, devoutly Catholic, and next in line to the English throne. Driven from Scotland by Protestant lords, she was locked on an island fortress.',
     frames: [
       {
         atSec: 0,
@@ -178,7 +182,7 @@ const FINALE_MONTAGE_SCENES = [
         pillLabel: '3. Royal Death Warrant',
         img: '/images/eee/kt1/src_a_l2_elizabeth_great_seal_parchment.jpg',
         alt: 'Great Seal of Queen Elizabeth I on royal parchment',
-        caption: '🏛️ 1 February 1587 • Under the 1584 Bond of Association, Elizabeth I reluctantly signed Mary’s death warrant.',
+        caption: '🏛️ 1 February 1587 • Under the 1585 Act for the Preservation of the Queen’s Safety (building on the 1584 Bond of Association), Elizabeth I reluctantly signed Mary’s death warrant.',
       },
     ],
   },
@@ -246,8 +250,8 @@ const ROOM1_SOURCES = [
   {
     loupeId: 'r1-aerial',
     imgSrc: '/images/eee/kt1/banner_l4_lochleven_castle_panorama.jpg',
-    imgAlt: 'Aerial view of Lochleven Castle standing on a wooded island in Loch Leven',
-    caption: 'Source A • Lochleven Island (Kinross-shire)',
+    imgAlt: 'Modern aerial photograph of Lochleven Castle standing on a wooded island in Scotland',
+    caption: 'Source A • Modern Photograph • Lochleven Castle, Scotland (showing the island setting)',
     showCompass: true,
     zones: [
       {
@@ -274,8 +278,8 @@ const ROOM1_SOURCES = [
   {
     loupeId: 'r1-painting',
     imgSrc: '/images/eee/kt1/mary_escaping_lochleven_shirreff.jpg',
-    imgAlt: 'Painting of Mary, Queen of Scots guided onto a boat plank by a young page in tartan',
-    caption: 'Source B • Escape from Lochleven (2 May 1568)',
+    imgAlt: '19th-century romantic painting of Mary, Queen of Scots guided onto a boat plank by a young page in tartan',
+    caption: 'Source B • 19th-Century Romantic Painting (Later Interpretation — not a 1568 eyewitness drawing)',
     showCompass: false,
     zones: [
       {
@@ -327,8 +331,8 @@ const ROOM2_SOURCES = [
         radiusPct: 20,
         customHit: (_px, py) => py >= 86,
         sourceHeader: 'TUDOR LATIN → ENGLISH',
-        englishTranslation: '📜 Latin Decoded: "PIUS V ... MDLXX" → English Year: 1570 (Papal Bull excommunicating Elizabeth)',
-        chipLabel: '📜 Latin Decoded: "PIUS V ... MDLXX" → English Year: 1570 (Papal Bull excommunicating Elizabeth)',
+        englishTranslation: '📜 Portrait Dates: "MDLXVI" (1566 election) to "MDLXXII" (1572 death) — Pope Pius V issued his 1570 Papal Bull during this reign!',
+        chipLabel: '📜 Portrait Dates: "MDLXVI" (1566) to "MDLXXII" (1572) — the 1570 Papal Bull fell inside his reign',
       },
       {
         id: 'r2_papal_keys',
@@ -344,8 +348,8 @@ const ROOM2_SOURCES = [
   {
     loupeId: 'r2-norfolk',
     imgSrc: '/images/upgraded/gcse-med-eee/eee_thomas_howard_norfolk_eworth.jpg',
-    imgAlt: 'Hans Eworth portrait of Thomas Howard, 4th Duke of Norfolk holding a folded cipher dispatch',
-    caption: 'Source B • Duke of Norfolk (Hans Eworth)',
+    imgAlt: 'Hans Eworth 1563 portrait of Thomas Howard, 4th Duke of Norfolk holding folded leather gloves',
+    caption: 'Source B • Duke of Norfolk (Hans Eworth, 1563 Portrait)',
     showCompass: false,
     zones: [
       {
@@ -353,18 +357,18 @@ const ROOM2_SOURCES = [
         x: 88,
         y: 21,
         radiusPct: 15,
-        sourceHeader: 'HERALDIC SHIELD → ENGLISH',
-        englishTranslation: '🛡️ Three Gold Lions: Catholic Duke of Norfolk — plotted to marry Mary',
-        chipLabel: '🛡️ Three Gold Lions: Catholic Duke of Norfolk — plotted to marry Mary',
+        sourceHeader: 'HERALDIC SHIELD → CONTEXT',
+        englishTranslation: '🛡️ Howard Arms: Protestant Duke of Norfolk — England’s senior peer, later tempted into a Catholic marriage plot (Ridolfi, 1571)',
+        chipLabel: '🛡️ Howard Arms: Protestant Duke of Norfolk — later drew into Ridolfi’s 1571 marriage plot',
       },
       {
         id: 'r2_norfolk_letter',
         x: 85,
         y: 90,
         radiusPct: 16,
-        sourceHeader: 'SECRET DISPATCH → ENGLISH',
-        englishTranslation: '✉️ Italian Cipher: Banker Ridolfi’s Spanish invasion plot — sent 1 year AFTER the Pope’s Bull',
-        chipLabel: '✉️ Italian Cipher: Banker Ridolfi’s Spanish invasion plot — sent 1 year AFTER the Pope’s Bull',
+        sourceHeader: 'CLASSROOM ARCHIVE NOTE (1563 PORTRAIT)',
+        englishTranslation: '✉️ Note: He holds folded leather gloves in this 1563 portrait. Eight years later (1571), Roberto Ridolfi’s Spanish invasion plot implicated him after the 1570 Papal Bull.',
+        chipLabel: '✉️ 1563 Gloves (Portrait Note): Ridolfi’s Spanish plot followed in 1571, 1 year after the 1570 Bull',
       },
     ],
   },
@@ -381,14 +385,14 @@ const ROOM2_CAUSAL_EVENTS = [
   {
     id: 'earls',
     title: 'Revolt of the Northern Earls',
-    sub: 'Earls of Northumberland and Westmorland marched to restore Catholicism and free Mary.',
+    sub: 'Earls of Northumberland and Westmorland marched to restore Catholicism and free Mary — before Rome officially excommunicated Elizabeth.',
     correctYear: '1569',
     correctRole: 'early_rising',
   },
   {
     id: 'bull',
     title: 'Pope Pius V’s Papal Bull (Regnans in Excelsis)',
-    sub: 'Stamped with the Latin date MDLXX on the portrait border.',
+    sub: 'Excommunicated Elizabeth during Pius V’s 1566–1572 papacy (MDLXVI–MDLXXII on the portrait border) — deduce its exact year from the sequence.',
     correctYear: '1570',
     correctRole: 'catalyst',
   },
@@ -423,18 +427,18 @@ const ROOM3_SOURCES = [
         x: 67,
         y: 82,
         radiusPct: 16,
-        sourceHeader: 'TUDOR LATIN MAP → ENGLISH',
-        englishTranslation: '📜 Latin: "SUSSEXIA" → Sussex South Coast (nearest harbour route to LONDON)',
-        chipLabel: '📜 Latin: "SUSSEXIA" → Sussex South Coast (nearest harbour route to LONDON)',
+        sourceHeader: 'TUDOR ATLAS KEY → ENGLISH',
+        englishTranslation: '📜 County Key: Sussex South Coast (closest harbour route across the Channel to LONDON)',
+        chipLabel: '📜 County Key: Sussex South Coast (closest harbour route to LONDON)',
       },
       {
         id: 'r3_yorkshire',
         x: 53,
         y: 38,
         radiusPct: 16,
-        sourceHeader: 'TUDOR LATIN MAP → ENGLISH',
-        englishTranslation: '📜 Latin: "EBORACUM" → Yorkshire (300 miles north of France)',
-        chipLabel: '📜 Latin: "EBORACUM" → Yorkshire (300 miles north of France)',
+        sourceHeader: 'TUDOR ATLAS KEY → ENGLISH',
+        englishTranslation: '📜 County Key: Yorkshire (approx. 300 miles north of France)',
+        chipLabel: '📜 County Key: Yorkshire (approx. 300 miles north of France)',
       },
     ],
   },
@@ -479,9 +483,9 @@ const ROOM4_SOURCES = [
         radiusPct: 18,
         customHit: (px, py) => px >= 6 && px <= 55 && py >= 48 && py <= 62,
         unlocksNulls: true,
-        sourceHeader: 'TUDOR CURSIVE → ENGLISH',
-        englishTranslation: '🪶 Tudor Cursive Transcribed: "Nullos: † and ¤" → Symbols † and ¤ are FAKE blank traps! Cross them out!',
-        chipLabel: '🪶 Tudor Cursive Transcribed: "Nullos: † and ¤" → Symbols † and ¤ are FAKE blank traps! Cross them out!',
+        sourceHeader: 'TUDOR CURSIVE → CLASSROOM-ADAPTED NULLOS',
+        englishTranslation: '🪶 Classroom-Adapted Symbols: "Nullos: † and ¤" (standing in for Babington’s original Elizabethan null marks) — FAKE blank traps! Cross them out!',
+        chipLabel: '🪶 Classroom-Adapted Nullos: † and ¤ represent real Elizabethan dummy marks — cross them out!',
       },
       {
         id: 'r4_phelippes',
@@ -502,8 +506,8 @@ const ROOM4_SOURCES = [
         customHit: (px, py) => py >= 84 && px >= 12 && px <= 78,
         unlocksNulls: false,
         sourceHeader: 'BOTTOM SIGNATURE → ENGLISH',
-        englishTranslation: '🪶 Signed Confession: "Anthonie Babington — August 1586" (arrested AFTER Mary replied in writing)',
-        chipLabel: '🪶 Signed Confession: "Anthonie Babington — August 1586" (arrested AFTER Mary replied in writing)',
+        englishTranslation: '🪶 Signed Confession: "Anthonie Babington — primo Sept: 1586" (1 September 1586, after Mary replied in writing)',
+        chipLabel: '🪶 Signed Confession: "Anthonie Babington — primo Sept: 1586" (1 Sept 1586)',
       },
     ],
   },
@@ -549,9 +553,9 @@ const ROOM_HINTS = {
   },
   room2: {
     tier1:
-      'Check the gold Latin inscription along the bottom of Pope Pius V’s portrait (MDLXX) before reading Norfolk’s secret dispatch.',
+      'Check Pope Pius V’s papacy dates on his portrait border (MDLXVI = 1566 to MDLXXII = 1572) before reading the 1569 Northern Earls and 1571 Ridolfi notes.',
     tier2:
-      'MDLXX = 1570 (the Papal Bull, which served as the turning-point catalyst). The Northern Earls rebelled 1 year earlier without Papal support; Ridolfi plotted 1 year later with Spain.',
+      'The 1570 Papal Bull fell inside Pius V’s reign (1566–1572). The Northern Earls rebelled 1 year earlier without Papal support; Ridolfi plotted 1 year later with Spain.',
     tier3:
       'Causal chain: 1569 Northern Earls (Early rising) → 1570 Papal Bull (Turning-point catalyst) → 1571 Ridolfi Plot (Foreign invasion plot).',
   },
@@ -559,7 +563,7 @@ const ROOM_HINTS = {
     tier1:
       'On Saxton’s 1579 map, check the Latin label bottom-right ("GALLIAE PARS" = France) and compare it with Room 2’s 1570 Papal Bull.',
     tier2:
-      'Sussex ("SUSSEXIA") is the closest south coast harbour to France and London. Next, reject the slip that falsely claims the Pope cancelled his 1570 Bull.',
+      'Sussex is the closest south coast harbour to France and London. Next, reject the slip that falsely claims the Pope cancelled his 1570 Bull.',
     tier3:
       'Verified pair: Sussex South Coast (facing France) + burn Slip C (the forged claim that the Pope withdrew the 1570 Papal Bull).',
   },
@@ -567,9 +571,9 @@ const ROOM_HINTS = {
     tier1:
       'Step 1: Inspect the middle "Nullos" line on the SP 12/193 cipher sheet to unmask fake trap symbols. Step 2 (audit): Remember that a biased government archive still reveals crucial evidence.',
     tier2:
-      'Cross out † and ¤ in the barrel strip, then tap the 6 remaining symbols in the Cipher Key: ⚔ (S), ✦ (I), ☩ (X), ♛ (M), ❖ (E), ☾ (N). For the audit, pair written proof under the 1584 Bond with provenance utility.',
+      'Example: cross out one dummy symbol (†), then match the first two real symbols in the Cipher Key: ⚔ (S) and ✦ (I). Repeat for the rest! For the audit, link written proof under the 1585 Act (following the 1584 Bond) with what the file reveals about surveillance.',
     tier3:
-      'Cipher = S-I-X-M-E-N. Audit = Written proof triggered the 1584 Bond of Association + SP 12/193 is highly useful for showing Walsingham’s surveillance methods and legal case.',
+      'Cipher = S-I-X-M-E-N. Audit = Written proof triggered the 1585 Act for the Preservation of the Queen’s Safety (after the 1584 Bond) + SP 12/193 is highly useful for showing Walsingham’s surveillance methods and legal case.',
   },
 };
 
@@ -582,25 +586,25 @@ function getRoomExtractHTML(roomStep, stageMode) {
 
   if (roomStep === 'room1') {
     return isGcse
-      ? `<p><strong>1568 Witness Dossier (Kinross-shire &amp; York):</strong> Forced to ${g('abdicate', 'formally give up the Scottish crown')} in 1567 while a Protestant ${g('regent', 'a noble appointed to govern while a monarch is too young or absent')} ruled Scotland, Mary Stuart was held on Lochleven island. Inspect the two sources to trace her escape—which led straight to English captivity and the 1568 York Inquiry into the Silver Casket Letters.</p>`
-      : `<p><strong>1568 Witness Dossier:</strong> In 1567, rebel Scottish lords forced Mary to ${g('abdicate', 'give up her throne')} and named a ${g('regent', 'a ruler acting in place of a young king')} to govern Scotland. Locked on Lochleven island, Mary escaped into England—only to be held while Scottish lords presented the Silver Casket Letters at York.</p>`;
+      ? `<p><strong>1568 Witness Dossier (Kinross-shire &amp; York):</strong> Forced to ${g('abdicate', 'formally give up the Scottish crown')} in 1567 while a Protestant ${g('regent', 'a noble appointed to govern while a monarch is too young or absent')} ruled Scotland, Mary Stuart was held on Lochleven island. Inspect the two sources to trace her escape—which led straight to English captivity and the 1568 York Inquiry into the Silver Casket Letters (accusing Mary over ${g('Lord Darnley', 'Mary’s second husband, murdered in Edinburgh in 1567')}).</p>`
+      : `<p><strong>1568 Witness Dossier:</strong> In 1567, rebel Scottish lords forced Mary to ${g('abdicate', 'give up her throne')} and named a ${g('regent', 'a ruler acting in place of a young king')} to govern Scotland. Locked on Lochleven island, Mary escaped into England—only to be held while Scottish lords accused her over ${g('Lord Darnley', 'Mary’s second husband, killed in 1567')} using the Silver Casket Letters.</p>`;
   }
 
   if (roomStep === 'room2') {
     return isGcse
-      ? `<p><strong>Privy Council Plot Dossier (1569–1571):</strong> Three Catholic threats alarmed Elizabeth’s council: Ridolfi’s coded scheme with Norfolk and Spain, the northern earls’ revolt, and Pope Pius V’s ${g('Papal Bull', 'an official public decree issued by the Pope')} to ${g('excommunicate', 'expel someone from the Catholic Church')} her. Use the portrait date and dispatch notes to place each event in the right year and match its role.</p>`
-      : `<p><strong>Catholic Plot Summary (1569–1571):</strong> Three Catholic threats worried Elizabeth’s council: Ridolfi’s secret plan with Norfolk and Spain, the northern earls’ revolt, and Pope Pius V’s ${g('Papal Bull', 'an official order from the Pope')} to ${g('excommunicate', 'cut someone off from the Catholic Church')} her. Check the portrait date and dispatch notes to match each event’s year and role.</p>`;
+      ? `<p><strong>${g('Privy Council', 'the monarch’s top inner group of trusted ministers and advisers')} Plot Dossier (1569–1571):</strong> Three Catholic threats alarmed Elizabeth’s council: Ridolfi’s coded scheme with Norfolk and Spain, the northern earls’ rising (which erupted <em>before</em> the Pope’s Bull arrived), and Pope Pius V’s ${g('Papal Bull', 'an official public decree issued by the Pope')} to ${g('excommunicate', 'expel someone from the Catholic Church')} her as a ${g('heretic', 'someone whose religious beliefs challenged the Church’s official teachings')}. Use the portrait dates and dispatch notes to match each year and role.</p>`
+      : `<p><strong>Catholic Plot Summary (1569–1571):</strong> Three threats worried Elizabeth’s ${g('Privy Council', 'the queen’s close team of advisers')}: Ridolfi’s secret plan with Norfolk and Spain, the northern earls’ revolt (which began <em>before</em> the Pope sent his order), and Pope Pius V’s ${g('Papal Bull', 'an official order from the Pope')} to ${g('excommunicate', 'cut someone off from the Catholic Church')} her. Check the portrait dates and notes to match each year and role.</p>`;
   }
 
   if (roomStep === 'room3') {
     return isGcse
-      ? `<p><strong>1583–1585 Privy Council Intercept:</strong> Following Francis Throckmorton’s arrest, investigators seized harbour lists for a French Guise landing funded by Spain. With the earlier Papal decree still shaping Catholic loyalty, Parliament backed the 1584 ${g('Bond of Association', 'a sworn pledge stating anyone who plotted—or would benefit from a plot—against Elizabeth could be executed')} with the 1585 ${g('Act for the Preservation of the Queen’s Safety', 'the statute making Mary legally liable for execution if any Catholic plot aimed to benefit her')} against ${g('treason', 'the crime of betraying one’s monarch or plotting their overthrow')}. Cross-check Saxton’s 1579 map to verify the target coast and spot the planted forgery.</p>`
-      : `<p><strong>1583–1585 Council File:</strong> Walsingham’s spies arrested Francis Throckmorton and found harbour plans for a French Catholic army funded by Spain. Parliament feared ${g('treason', 'plotting to overthrow or harm the monarch')} and passed the 1584 ${g('Bond of Association', 'a strict pledge allowing Mary to be executed if any plot threatened Elizabeth')} followed by a 1585 safety law. Use Saxton’s 1579 map to locate the landing coast and spot the fake slip.</p>`;
+      ? `<p><strong>1583–1585 Privy Council Intercept:</strong> Following Francis Throckmorton’s arrest, investigators seized harbour lists for a French Guise landing funded by Spain. With the earlier Papal decree still shaping Catholic loyalty, councillors signed the voluntary October 1584 ${g('Bond of Association', 'an extra-legal Privy Council pledge stating anyone plotting—or benefiting from a plot—against Elizabeth could be executed')} and Parliament passed the March 1585 ${g('Act for the Preservation of the Queen’s Safety', 'the Act of Parliament requiring proof of personal consent before executing a claimant')} against ${g('treason', 'the crime of betraying one’s monarch or plotting their overthrow')}. Cross-check Saxton’s 1579 map to verify the target coast and spot the planted forgery.</p>`
+      : `<p><strong>1583–1585 Council File:</strong> Walsingham’s spies arrested Francis Throckmorton and found harbour plans for a French Catholic army funded by Spain. Fearing ${g('treason', 'plotting to overthrow or harm the monarch')}, councillors signed the 1584 ${g('Bond of Association', 'a sworn pledge against Catholic plots')} and Parliament passed the 1585 safety Act. Use Saxton’s 1579 map to locate the landing coast and spot the fake slip.</p>`;
   }
 
   return isGcse
-    ? `<p><strong>July 1586 Archival Record (SP 12/193):</strong> Anthony Babington proposed murdering Elizabeth to rescue Mary. Courier Gilbert Gifford secretly passed every beer-barrel letter to Thomas Phelippes, who stripped out meaningless ${g('Nullos', 'dummy cipher symbols added to confuse codebreakers')} so Walsingham could await Mary’s written reply—securing proof of ${g('treason', 'the crime of plotting to overthrow or kill the monarch')} under the 1584 Bond of Association and 1585 Act for the Preservation of the Queen’s Safety.</p>`
-    : `<p><strong>July 1586 Codebreaking File (SP 12/193):</strong> Anthony Babington wrote to Mary in secret code inside beer barrels, unaware courier Gilbert Gifford worked for Walsingham. Codebreaker Thomas Phelippes removed fake ${g('Nullos', 'blank trap symbols hidden in a code to trick spies')} so Walsingham could prove ${g('treason', 'plotting against the monarch')} from Mary’s written reply.</p>`;
+    ? `<p><strong>July 1586 Archival Record (SP 12/193):</strong> Anthony Babington proposed murdering Elizabeth to rescue Mary. Under Walsingham’s ${g('surveillance', 'secret watching and reading of private letters by spies')}, courier Gilbert Gifford passed every beer-barrel letter to Thomas Phelippes, who stripped out meaningless ${g('Nullos', 'dummy cipher symbols added to confuse codebreakers')} so Walsingham could await Mary’s written consent—securing legal proof of ${g('treason', 'the crime of plotting to overthrow or kill the monarch')} under the 1585 Act for the Preservation of the Queen’s Safety.</p>`
+    : `<p><strong>July 1586 Codebreaking File (SP 12/193):</strong> Anthony Babington wrote to Mary in secret code inside beer barrels, unaware Walsingham’s spies were using secret ${g('surveillance', 'watching and opening letters')}. Codebreaker Thomas Phelippes removed fake ${g('Nullos', 'blank trap symbols hidden in a code to trick spies')} so Walsingham could prove ${g('treason', 'plotting against the monarch')} from Mary’s written reply.</p>`;
 }
 
 const STATE_STORAGE_KEY = 'hh_er_elizabeth_mary_v4_state';
@@ -647,16 +651,47 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
   const initialStageMode =
     ctx.stageMode === 'ks3' || ctx.unitId === 'monarchy_religion_power' ? 'ks3' : 'gcse';
 
+  const { previewAll, requestedRoom } = parseEscapePreviewParams({
+    cover: 'cover',
+    prologue: 'prologue',
+    '1': 'room1', room1: 'room1',
+    '2': 'room2', room2: 'room2',
+    '3': 'room3', room3: 'room3',
+    '4': 'room4', room4: 'room4',
+    '5': 'room5', room5: 'room5',
+    debrief: 'room5',
+  });
+
+  const SCENE_BY_STEP = {
+    cover: 'tudor_lochleven',
+    prologue: 'tudor_lochleven',
+    room1: 'tudor_lochleven',
+    room2: 'tudor_council',
+    room3: 'tudor_channel',
+    room4: 'tudor_cellar',
+    room5: 'tudor_finale',
+  };
+
+  const DOORWAY_PULL = {
+    room1: { next: 'room2', line: 'Stepping from Lochleven’s dark water into the Privy Council chamber (1569–1571)…' },
+    room2: { next: 'room3', line: 'Norfolk’s cipher sealed — opening Saxton’s 1579 Channel map (1583–1584)…' },
+    room3: { next: 'room4', line: 'The Bond of Association passes — descending to Chartley’s beer-barrel drop (1586)…' },
+    room4: { next: 'room5', line: 'All four evidence files verified — stepping into Fotheringhay’s Great Hall…' },
+  };
+
   const audio = new ElizabethEscapeAudio(
     () => !unmounted && Boolean(stageEl.isConnected) && (!shellEl || shellEl.isConnected),
   );
+  const ambience = createEscapeRoomAmbience();
 
   const state = {
     step: 'cover',
     stageMode: initialStageMode,
     isFullscreen: Boolean(ctx.autoFullscreen),
     muted: false,
+    autoPushPaused: false,
     score: 0,
+    xpAwarded: false,
     prologueIdx: 0,
     montageFrameIdx: 0,
     gateToast: '',
@@ -750,6 +785,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
       step: state.step,
       stageMode: state.stageMode,
       score: state.score,
+      xpAwarded: state.xpAwarded,
       timeUpNotice: state.timeUpNotice,
       foundZones: [...state.foundZones],
       r1Bolts: state.r1Bolts,
@@ -781,6 +817,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
     if (saved.step && STEPS.some((s) => s.id === saved.step)) state.step = saved.step;
     if (saved.stageMode === 'ks3' || saved.stageMode === 'gcse') state.stageMode = saved.stageMode;
     if (Number.isFinite(saved.score)) state.score = saved.score;
+    state.xpAwarded = Boolean(saved.xpAwarded);
     state.timeUpNotice = Boolean(saved.timeUpNotice);
     if (Array.isArray(saved.foundZones)) state.foundZones = new Set(saved.foundZones);
     if (Array.isArray(saved.r1Bolts) && saved.r1Bolts.length === 3) state.r1Bolts = saved.r1Bolts;
@@ -982,7 +1019,57 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
     return n;
   }
 
+  function canAutoPush() {
+    return (
+      !unmounted &&
+      !previewAll &&
+      !state.autoPushPaused &&
+      !shellEl?.classList.contains('hh-er-bda-mode')
+    );
+  }
+
+  const doorPush = createDoorwayPushController({
+    durationMs: 3200,
+    canAutoPush,
+    onAdvance: (nextStep) => {
+      if (!unmounted) goToStep(nextStep);
+    },
+  });
+
+  function triggerElzDoorPush(roomId) {
+    const info = DOORWAY_PULL[roomId];
+    if (!info) return;
+    ambience.playSfx('door_rumble');
+    doorPush.trigger(info.next, info.line);
+  }
+
+  function renderElzDoorPushHTML(roomId) {
+    const info = DOORWAY_PULL[roomId];
+    if (!info) return '';
+    const ps = doorPush.getState();
+    const active = ps.active && ps.targetStep === info.next;
+    return renderDoorwayPushBannerHTML({
+      active,
+      line: info.line,
+      continueLabel: 'Enter Now →',
+      continueClass: 'elz-next-btn',
+      continueAttrs: `data-elz-step="${info.next}"`,
+      stayAttrs: 'data-hh-cancel-push="1"',
+    });
+  }
+
+  if (requestedRoom) {
+    state.step = requestedRoom;
+  } else if (previewAll && state.step === 'cover') {
+    state.step = 'room1';
+  }
+  if (/^room[1-4]$/.test(state.step)) {
+    softTimer.start();
+    hintCtrl.enterStage(state.step);
+  }
+
   function isStepUnlocked(stepId) {
+    if (previewAll) return true;
     if (stepId === 'cover' || stepId === 'prologue' || stepId === 'room1') return true;
     if (stepId === 'room2') return state.r1Solved;
     if (stepId === 'room3') return state.r2Solved;
@@ -1008,7 +1095,12 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
 
   function addScore(pts) {
     state.score += pts;
-    saveArcadePersonalBest('monarchy_religion_power', 'elizabeth_mary_escape', 'all', state.score);
+    const allDone = state.r1Solved && state.r2Solved && state.r3Solved && state.r4Solved;
+    if (allDone && !state.xpAwarded) {
+      state.xpAwarded = true;
+      const targetUnit = ctx.unitId || (state.stageMode === 'ks3' ? 'monarchy_religion_power' : 'eee');
+      saveArcadePersonalBest(targetUnit, 'elizabeth_mary_escape', 'all', state.score);
+    }
   }
 
   function applyGuidedBypass(stageId) {
@@ -1119,27 +1211,53 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
     const lastFrameSec = slide.frames[slide.frames.length - 1]?.atSec || 0;
     const minSceneMs = (lastFrameSec + 2.4) * 1000;
 
+    ambience.setDucked(true);
     audio.playVoice(slide.voClip, () => {
+      ambience.setDucked(false);
       if (unmounted || state.step !== 'prologue' || state.prologueIdx !== idx) return;
-      if (idx < PROLOGUE_SLIDES.length - 1) {
-        const now = typeof performance !== 'undefined' ? performance.now() : Date.now();
-        const waitMoreMs = Math.max(0, minSceneMs - (now - sceneStartedAt));
-        prologueAdvanceTimer = setTimeout(() => {
-          prologueAdvanceTimer = null;
-          if (unmounted || state.step !== 'prologue' || state.prologueIdx !== idx) return;
+      if (!canAutoPush()) return;
+      const now = typeof performance !== 'undefined' ? performance.now() : Date.now();
+      const waitMoreMs = idx < PROLOGUE_SLIDES.length - 1 ? Math.max(0, minSceneMs - (now - sceneStartedAt)) : 1400;
+      prologueAdvanceTimer = setTimeout(() => {
+        prologueAdvanceTimer = null;
+        if (unmounted || state.step !== 'prologue' || state.prologueIdx !== idx || !canAutoPush()) return;
+        if (idx < PROLOGUE_SLIDES.length - 1) {
           state.prologueIdx = idx + 1;
           state.montageFrameIdx = 0;
           render();
           startMontageClock(0);
           playPrologueSceneVoice(state.prologueIdx);
-        }, waitMoreMs);
-      }
+        } else {
+          goToStep('room1');
+        }
+      }, waitMoreMs);
     });
   }
 
   function playFinaleBeatVoice(beatIdx) {
     const clip = FINALE_MONTAGE_SCENES[beatIdx]?.voClip;
-    if (clip) audio.playVoice(clip);
+    if (!clip) return;
+    ambience.setDucked(true);
+    audio.playVoice(clip, () => {
+      ambience.setDucked(false);
+      if (unmounted || state.step !== 'room5' || state.r5Beat !== beatIdx || !canAutoPush()) return;
+      if (beatIdx >= 3) return;
+      prologueAdvanceTimer = setTimeout(() => {
+        prologueAdvanceTimer = null;
+        if (unmounted || state.step !== 'room5' || state.r5Beat !== beatIdx || !canAutoPush()) return;
+        state.r5Beat = Math.min(3, beatIdx + 1);
+        state.montageFrameIdx = 0;
+        render();
+        if (state.r5Beat <= 2) {
+          startMontageClock(0);
+          playFinaleBeatVoice(state.r5Beat);
+        } else {
+          audio.stopMusic();
+          ambience.setScene(null);
+          stopMontageTimer();
+        }
+      }, 1400);
+    });
   }
 
   function goToStep(nextStep) {
@@ -1150,15 +1268,18 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
       return;
     }
 
+    doorPush.clear();
     state.gateToast = '';
     state.shimmerRoom = '';
     cooldown.reset();
     clearAuxiliaryTimers();
     stopMontageTimer();
     audio.stopVoice();
+    ambience.setDucked(false);
     stopEscapeReadAloud();
     state.step = nextStep;
     state.montageFrameIdx = 0;
+    ambience.setScene(SCENE_BY_STEP[nextStep] ?? null);
 
     if (nextStep === 'prologue') {
       softTimer.pause();
@@ -1766,6 +1887,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
               : ''
           }
           <button type="button" class="elz-ctrl-btn" id="elz-mute-btn">${state.muted ? '🔇 Muted' : '🔊 Audio'}</button>
+          <button type="button" class="elz-ctrl-btn" id="elz-topbar-restart-btn" title="Restart investigation">↺ Restart</button>
           ${ctx.onCloseModal ? `<button type="button" class="elz-ctrl-btn" id="elz-fs-btn">${fsCls ? '⤢ Exit' : '⛶ Full'}</button>` : ''}
           ${ctx.onCloseModal ? `<button type="button" class="elz-ctrl-btn" id="elz-close-btn">✕ Close</button>` : ''}
         </div>
@@ -1980,9 +2102,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
                 <div class="elz-story-box" style="border-left-color:#34d399;">
                   <strong>📂 Exhibit I Unlocked — 1568 Silver Casket Letters Custody Trap:</strong> Expecting Elizabeth’s help in England, Mary was instead placed under guard. At the <strong>York Inquiry (Oct 1568)</strong>, Scottish lords produced the <strong>Silver Casket Letters</strong> accusing Mary of plotting Darnley’s murder—giving Elizabeth a justification to keep her prisoner without trial.
                 </div>
-                <button type="button" class="elz-next-btn" data-elz-step="room2">
-                  Open File 2: Northern Earls, Papal Bull &amp; Ridolfi (1569–1571) →
-                </button>
+                ${renderElzDoorPushHTML('room1')}
               `
               }
 
@@ -2024,7 +2144,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
 
               ${renderTaskDirectiveBannerHTML({
                 whatToDo:
-                  'Decode the Latin year MDLXX on Pope Pius V’s portrait and read Norfolk’s dispatch, then match EACH event to BOTH its exact year and its causal role.',
+                  'Check Pope Pius V’s papacy dates (MDLXVI–MDLXXII: 1566–1572) and read the Northern Earls & Ridolfi notes, then match EACH event to BOTH its exact year and its causal role.',
                 solved: state.r2Solved,
               })}
 
@@ -2091,9 +2211,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
                 <div class="elz-story-box" style="border-left-color:#34d399;">
                   <strong>📂 Exhibit II Unlocked:</strong> After seizing Ridolfi’s 1571 Spanish invasion cipher, Parliament demanded executions. Elizabeth signed the Duke of Norfolk’s death warrant (1572)—yet still refused to execute an anointed cousin queen.
                 </div>
-                <button type="button" class="elz-next-btn" data-elz-step="room3">
-                  Open File 3: Throckmorton &amp; Saxton’s 1579 Map (1583–1584) →
-                </button>
+                ${renderElzDoorPushHTML('room2')}
               `
                   : ''
               }
@@ -2201,9 +2319,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
                 <div class="elz-story-box" style="border-left-color:#34d399;">
                   <strong>📂 Exhibit III Unlocked — The 1584 Bond of Association:</strong> Alarmed by Throckmorton’s Sussex harbour lists and Spanish Ambassador Mendoza’s funding, Parliament passed a decisive legal trap: <strong>Mary could now be executed if ANY plot threatened Elizabeth’s life.</strong>
                 </div>
-                <button type="button" class="elz-next-btn" data-elz-step="room4">
-                  Open File 4: The Babington Cipher &amp; Provenance Audit (July 1586) →
-                </button>
+                ${renderElzDoorPushHTML('room3')}
               `
               }
 
@@ -2327,34 +2443,34 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
                     </div>
                     <div style="display:flex;flex-direction:column;gap:6px;">
                       <button type="button" class="elz-option-btn ${state.r4WaitAnswer === 'foreign_fleet' ? 'is-selected-choice' : ''}" data-r4-wait="foreign_fleet">
-                        <span>⛵</span>
-                        <span>He hoped to wait until a Spanish invasion fleet landed in England so Parliament could accuse Mary of leading a foreign attack.</span>
+                        <span>${state.r4WaitAnswer === 'foreign_fleet' ? '✓' : '⛵'}</span>
+                        <span>He waited for a Spanish invasion fleet to land. Then Parliament could accuse Mary of leading a foreign attack.</span>
                       </button>
                       <button type="button" class="elz-option-btn ${state.r4WaitAnswer === 'written_proof' ? 'is-selected-choice' : ''}" data-r4-wait="written_proof">
-                        <span>⚖️</span>
-                        <span>He needed written proof that Mary approved the murder plot to trigger the 1584 Bond of Association and legally justify her trial.</span>
+                        <span>${state.r4WaitAnswer === 'written_proof' ? '✓' : '⚖️'}</span>
+                        <span>He needed written proof that Mary backed the murder plot. That satisfied the 1585 Act for the Preservation of the Queen’s Safety (backed by the 1584 Bond of Association).</span>
                       </button>
                       <button type="button" class="elz-option-btn ${state.r4WaitAnswer === 'secret_key' ? 'is-selected-choice' : ''}" data-r4-wait="secret_key">
-                        <span>🗝️</span>
-                        <span>He delayed arresting the plotters because Mary’s cipher remained unread until Babington surrendered the missing key during questioning.</span>
+                        <span>${state.r4WaitAnswer === 'secret_key' ? '✓' : '🗝️'}</span>
+                        <span>He paused the arrests because Mary’s cipher could not be read yet. He hoped Babington would hand over the missing key in prison.</span>
                       </button>
                     </div>
 
                     <div class="elz-section-label" style="margin-top:6px;">
-                      2. Source Utility Audit (${state.stageMode === 'gcse' ? 'GCSE AO3' : 'Evaluating Evidence'}): Walsingham’s team compiled SP 12/193 to prosecute Mary. Is this archive still useful to a historian?
+                      2. ${state.stageMode === 'gcse' ? 'Source Utility Audit (GCSE AO3)' : 'How Useful Is This Evidence?'}: Walsingham’s team compiled SP 12/193 to prosecute Mary. Is this archive still useful to a historian?
                     </div>
                     <div style="display:flex;flex-direction:column;gap:6px;">
                       <button type="button" class="elz-option-btn ${state.r4UtilityAnswer === 'biased_useless' ? 'is-selected-choice' : ''}" data-r4-utility="biased_useless">
-                        <span>🚫</span>
-                        <span>Limited value — because Walsingham directed the spy network against Mary, the prosecution file reflects government bias and tells historians little reliable about 1586.</span>
+                        <span>${state.r4UtilityAnswer === 'biased_useless' ? '✓' : '🚫'}</span>
+                        <span>Limited value. Walsingham ran the spy ring against Mary, so this file shows bias and reveals little about 1586.</span>
                       </button>
                       <button type="button" class="elz-option-btn ${state.r4UtilityAnswer === 'objective_proof' ? 'is-selected-choice' : ''}" data-r4-utility="objective_proof">
-                        <span>📜</span>
-                        <span>Completely objective — because SP 12/193 is preserved as an original state manuscript with Babington’s signature, historians can accept every note inside it as neutral fact.</span>
+                        <span>${state.r4UtilityAnswer === 'objective_proof' ? '✓' : '📜'}</span>
+                        <span>Completely fair. SP 12/193 is a real state manuscript with Babington’s signature, so every note in it is neutral fact.</span>
                       </button>
                       <button type="button" class="elz-option-btn ${state.r4UtilityAnswer === 'useful_provenance' ? 'is-selected-choice' : ''}" data-r4-utility="useful_provenance">
-                        <span>🔎</span>
-                        <span>Highly useful — despite its prosecution purpose, its provenance reveals the surveillance methods and legal proof Elizabeth’s council needed to bring a rival queen to trial.</span>
+                        <span>${state.r4UtilityAnswer === 'useful_provenance' ? '✓' : '🔎'}</span>
+                        <span>${state.stageMode === 'gcse' ? 'Very useful. It was built to prosecute Mary, so its provenance reveals how spies watched letters and what proof the council needed.' : 'Very useful. It was made to prosecute Mary, so it shows how Walsingham’s spies watched letters and what proof the council needed.'}</span>
                       </button>
                     </div>
 
@@ -2372,9 +2488,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
                   <div style="background:rgba(6,78,59,0.55);border:1.5px solid #34d399;border-radius:10px;padding:10px 12px;font-size:0.84rem;color:#d1fae5;font-weight:700;line-height:1.45;">
                     📂 All four evidence files are verified. Mary’s coded 17 July reply inside the Chartley beer barrel gave Walsingham the legal proof needed under the 1584 Bond of Association.
                   </div>
-                  <button type="button" class="elz-next-btn is-trap-latch" data-elz-step="room5">
-                    🎬 VIEW FOTHERINGHAY FINALE &amp; FILE HISTORIAN’S REPORT →
-                  </button>
+                  ${renderElzDoorPushHTML('room4')}
                 `
                 }
               `
@@ -2499,7 +2613,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
         stageLabel: 'File 2 • Catholic Plots (1569–71)',
         aoTag: 'AO2 Causation',
         substantive:
-          'The 1569 Northern Earls failed without Papal backing; Pope Pius V’s 1570 Papal Bull (MDLXX) acted as a catalyst for the 1571 Ridolfi Spanish plot.',
+          'The 1569 Northern Earls failed without Papal backing; Pope Pius V’s 1570 Papal Bull (issued during his 1566–1572 papacy) acted as a catalyst for the 1571 Ridolfi Spanish plot.',
         disciplinary:
           'Separating an early domestic rising from a turning-point catalyst and a foreign invasion conspiracy.',
       },
@@ -2583,7 +2697,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
           revisionCard: {
             facts: [
               '1568: Mary escaped Lochleven Castle (2 May) and was held in England after the York Silver Casket Letters inquiry.',
-              '1569–1571: Northern Earls (1569) → Pope Pius V’s Papal Bull MDLXX (1570) → Ridolfi & Norfolk Plot (1571).',
+              '1569–1571: Northern Earls (1569) → Pope Pius V’s Papal Bull (1570, inside his 1566–72 reign) → Ridolfi & Norfolk Plot (1571).',
               '1583–1585: Throckmorton Plot targeted Sussex from France; Parliament backed the 1584 Bond of Association with the 1585 Act for the Preservation of the Queen’s Safety.',
               '1586–1587: Babington cipher (SIXMEN) decoded by Thomas Phelippes; Mary tried in Oct 1586 and executed at Fotheringhay (8 Feb 1587).',
             ],
@@ -2808,15 +2922,22 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
 
       const stepBtn = e.target.closest('[data-elz-step]');
       if (stepBtn) {
+        ambience.unlock();
         goToStep(stepBtn.getAttribute('data-elz-step'));
         return;
       }
 
-      if (e.target.closest('#elz-reset-replay-btn')) {
+      if (e.target.closest('#elz-reset-replay-btn') || e.target.closest('#elz-topbar-restart-btn')) {
+        doorPush.clear();
         state.timeUpNotice = false;
+        state.gateToast = '';
+        state.prologueIdx = 0;
+        state.autoPushPaused = false;
+        state.xpAwarded = false;
         state.r1Bolts = ['', '', ''];
         state.r1Solved = false;
         state.r1Feedback = '';
+        state.r1FeedbackType = '';
         state.r2Causal = {
           earls: { year: '', role: '' },
           bull: { year: '', role: '' },
@@ -2824,10 +2945,12 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
         };
         state.r2Solved = false;
         state.r2Feedback = '';
+        state.r2FeedbackType = '';
         state.r3CoastAnswer = null;
         state.r3PickedSlip = null;
         state.r3Solved = false;
         state.r3Feedback = '';
+        state.r3FeedbackType = '';
         state.r4NullsRevealed = false;
         state.r4CrossedIndices.clear();
         state.r4Inputs = ['', '', '', '', '', ''];
@@ -2836,6 +2959,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
         state.r4UtilityAnswer = null;
         state.r4Solved = false;
         state.r4Feedback = '';
+        state.r4FeedbackType = '';
         state.r5Beat = 0;
         state.r5TrapSlammed = false;
         state.debriefResponse = '';
@@ -2846,6 +2970,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
         state.foundZones.clear();
         hintCtrl.reset();
         cooldown.reset();
+        softTimer.pause();
         softTimer.reset();
         goToStep('cover');
         clearPersistedRoomState();
@@ -2853,11 +2978,13 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
       }
 
       if (e.target.closest('#elz-start-cinema-btn')) {
+        ambience.unlock();
         goToStep('prologue');
         return;
       }
 
       if (e.target.closest('#elz-skip-to-r1-btn')) {
+        ambience.unlock();
         goToStep('room1');
         return;
       }
@@ -2898,16 +3025,35 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
         state.step = 'room5';
         state.r5Beat = Number(r5Dot.getAttribute('data-r5-dot')) || 0;
         state.montageFrameIdx = 0;
+        ambience.setScene(state.r5Beat <= 2 ? SCENE_BY_STEP.room5 : null);
         render();
-        startMontageClock(0);
-        playFinaleBeatVoice(state.r5Beat);
+        if (state.r5Beat <= 2) {
+          startMontageClock(0);
+          playFinaleBeatVoice(state.r5Beat);
+        } else {
+          softTimer.pause();
+          audio.stopMusic();
+          stopMontageTimer();
+        }
         return;
       }
 
       if (e.target.closest('#elz-mute-btn')) {
         state.muted = !state.muted;
         audio.setMuted(state.muted);
-        if (state.muted) stopEscapeReadAloud();
+        ambience.setMuted(state.muted);
+        if (state.muted) {
+          stopEscapeReadAloud();
+          ambience.setDucked(false);
+        } else {
+          ambience.setScene(SCENE_BY_STEP[state.step] ?? null);
+        }
+        render();
+        return;
+      }
+
+      if (e.target.closest('[data-hh-cancel-push]')) {
+        doorPush.cancel();
         render();
         return;
       }
@@ -2953,6 +3099,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
           hintCtrl.markSolved('room1');
           addScore(25);
           audio.unlockChime();
+          triggerElzDoorPush('room1');
           state.r1Feedback = '';
           state.r1FeedbackType = 'ok';
           persistState();
@@ -2977,6 +3124,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
           if (yr) state.r2Causal[evId].year = yr;
           if (rl) state.r2Causal[evId].role = rl;
           audio.lockClick();
+          persistState();
           render();
         }
         return;
@@ -2988,11 +3136,9 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
           (ev) => state.r2Causal[ev.id]?.year && state.r2Causal[ev.id]?.role,
         );
         if (!allPicked) {
-          recordDiagnosticMistake(
-            'room2',
-            'Incomplete 1569–1571 causal chain selections',
-            'Select both a verified year and a causal role for all three events before checking the chain.',
-          );
+          audio.lockClick();
+          state.r2Feedback = 'Select both a verified year and a causal role for all three events before checking the chain.';
+          state.r2FeedbackType = 'err';
           render();
           return;
         }
@@ -3007,6 +3153,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
           hintCtrl.markSolved('room2');
           addScore(25);
           audio.unlockChime();
+          triggerElzDoorPush('room2');
           state.r2Feedback = '';
           state.r2FeedbackType = 'ok';
           persistState();
@@ -3014,7 +3161,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
           recordDiagnosticMistake(
             'room2',
             'Confusing the sequence or causal role of the 1569 Earls, 1570 Papal Bull, and 1571 Ridolfi Plot',
-            'Inspect Pope Pius V’s gold Latin date (MDLXX = 1570). Ask which rising happened 1 year earlier without Rome’s backing, and which plot 1 year later brought in Spain.',
+            'Inspect Pope Pius V’s papacy dates (MDLXVI–MDLXXII = 1566–1572). Ask which rising began 1 year BEFORE the 1570 Bull, and which plot 1 year AFTER brought in Spain.',
           );
         }
         render();
@@ -3026,6 +3173,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
       if (coastBtn && !state.r3Solved) {
         state.r3CoastAnswer = coastBtn.getAttribute('data-r3-coast');
         audio.lockClick();
+        persistState();
         render();
         return;
       }
@@ -3034,6 +3182,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
       if (r3SlipBtn && !state.r3Solved) {
         state.r3PickedSlip = r3SlipBtn.getAttribute('data-r3-slip');
         audio.lockClick();
+        persistState();
         render();
         return;
       }
@@ -3041,11 +3190,9 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
       if (e.target.closest('#elz-r3-test-btn') && !state.r3Solved) {
         if (cooldown.isCoolingDown()) return;
         if (!state.r3CoastAnswer || !state.r3PickedSlip) {
-          recordDiagnosticMistake(
-            'room3',
-            'Incomplete map coast and forgery check',
-            'Select both a Channel landing coast and the 1 planted forgery slip before verifying File 3.',
-          );
+          audio.lockClick();
+          state.r3Feedback = 'Select both a Channel landing coast and the 1 planted forgery slip before verifying File 3.';
+          state.r3FeedbackType = 'err';
           render();
           return;
         }
@@ -3055,6 +3202,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
           hintCtrl.markSolved('room3');
           addScore(25);
           audio.unlockChime();
+          triggerElzDoorPush('room3');
           state.r3Feedback = '';
           state.r3FeedbackType = 'ok';
           persistState();
@@ -3103,6 +3251,8 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
           state.r4FeedbackType = 'ok';
         } else {
           if (cooldown.isCoolingDown()) return;
+          state.r4Feedback = '✗ That glyph represents a real letter! Check the Nullos line on SP 12/193 — only † and ¤ are fake traps.';
+          state.r4FeedbackType = 'err';
           recordDiagnosticMistake(
             'room4',
             'Distinguishing real cipher glyphs from Nullos trap symbols',
@@ -3116,9 +3266,8 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
       const lockedKeyBtn = e.target.closest('[data-r4-key-locked]');
       if (lockedKeyBtn && !state.r4CipherUnlocked) {
         audio.lockClick();
-        cooldown.trigger(
-          'Inspect the middle "Nullos" line on the 1586 Cipher Sheet (or open the Keyboard Source Notes) first to unlock the cipher key.',
-        );
+        state.r4Feedback = 'Inspect the middle "Nullos" line on the 1586 Cipher Sheet (or open Keyboard Source Notes) first to unlock the cipher key.';
+        state.r4FeedbackType = 'err';
         render();
         return;
       }
@@ -3130,6 +3279,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
         if (emptyIdx !== -1 && ch) {
           state.r4Inputs[emptyIdx] = ch;
           audio.lockClick();
+          persistState();
           render();
         }
         return;
@@ -3141,6 +3291,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
         if (slotIdx >= 0 && slotIdx < 6 && state.r4Inputs[slotIdx]) {
           state.r4Inputs[slotIdx] = '';
           audio.lockClick();
+          persistState();
           render();
         }
         return;
@@ -3149,6 +3300,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
       if (e.target.closest('#elz-r4-clear-slots')) {
         state.r4Inputs = ['', '', '', '', '', ''];
         audio.lockClick();
+        persistState();
         render();
         return;
       }
@@ -3157,7 +3309,16 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
         if (cooldown.isCoolingDown()) return;
         if (!state.r4NullsRevealed) {
           audio.lockClick();
-          cooldown.trigger('Inspect the middle "Nullos" line on the 1586 Cipher Sheet first to unmask the 2 fake trap symbols.');
+          state.r4Feedback = 'Inspect the middle "Nullos" line on the 1586 Cipher Sheet first to unmask the 2 fake trap symbols.';
+          state.r4FeedbackType = 'err';
+          render();
+          return;
+        }
+        const bothNullsCrossed = [1, 5].every((i) => state.r4CrossedIndices.has(i));
+        if (!bothNullsCrossed) {
+          audio.lockClick();
+          state.r4Feedback = 'Cross out BOTH fake trap symbols († and ¤) on the beer-barrel strip before decoding!';
+          state.r4FeedbackType = 'err';
           render();
           return;
         }
@@ -3165,8 +3326,6 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
         const ok = CIPHER_TARGET.every((ch, i) => entered[i] === ch);
         if (ok) {
           state.r4CipherUnlocked = true;
-          state.r4CrossedIndices.add(1);
-          state.r4CrossedIndices.add(5);
           cooldown.reset();
           audio.unlockChime();
           state.r4Feedback = '';
@@ -3176,7 +3335,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
           recordDiagnosticMistake(
             'room4',
             'Decoding the 6 real symbols after removing Nullos',
-            'Cross out † and ¤, then match the 6 remaining symbols in order (#1 → #6): ⚔ · ✦ · ☩ · ♛ · ❖ · ☾.',
+            'Match the 6 remaining symbols in order (#1 → #6): ⚔ · ✦ · ☩ · ♛ · ❖ · ☾.',
           );
         }
         render();
@@ -3187,6 +3346,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
       if (r4WaitBtn && state.r4CipherUnlocked && !state.r4Solved) {
         state.r4WaitAnswer = r4WaitBtn.getAttribute('data-r4-wait');
         audio.lockClick();
+        persistState();
         render();
         return;
       }
@@ -3195,6 +3355,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
       if (r4UtilBtn && state.r4CipherUnlocked && !state.r4Solved) {
         state.r4UtilityAnswer = r4UtilBtn.getAttribute('data-r4-utility');
         audio.lockClick();
+        persistState();
         render();
         return;
       }
@@ -3202,11 +3363,9 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
       if (e.target.closest('#elz-r4-audit-btn') && state.r4CipherUnlocked && !state.r4Solved) {
         if (cooldown.isCoolingDown()) return;
         if (!state.r4WaitAnswer || !state.r4UtilityAnswer) {
-          recordDiagnosticMistake(
-            'room4',
-            'Incomplete legal mechanism and source utility audit',
-            'Select an answer for both Question 1 (Legal Mechanism) and Question 2 (Source Utility Audit) before submitting.',
-          );
+          audio.lockClick();
+          state.r4Feedback = 'Select an answer for both Question 1 (Legal Mechanism) and Question 2 (Source Utility Audit) before submitting.';
+          state.r4FeedbackType = 'err';
           render();
           return;
         }
@@ -3216,6 +3375,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
           hintCtrl.markSolved('room4');
           addScore(25);
           audio.unlockChime();
+          triggerElzDoorPush('room4');
           state.r4Feedback = '';
           state.r4FeedbackType = 'ok';
           persistState();
@@ -3245,7 +3405,9 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
           startMontageClock(0);
           playFinaleBeatVoice(state.r5Beat);
         } else {
+          softTimer.pause();
           audio.stopMusic();
+          ambience.setScene(null);
           stopMontageTimer();
         }
         return;
@@ -3272,10 +3434,12 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
   function teardown() {
     if (unmounted) return;
     unmounted = true;
+    doorPush.destroy();
     clearAuxiliaryTimers();
     stopMontageTimer();
     softTimer.destroy();
     cooldown.destroy();
+    ambience.destroy();
     stopEscapeReadAloud();
     if (disconnectObserver) {
       disconnectObserver.disconnect();
@@ -3287,6 +3451,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
     audio.destroy();
   }
 
+  ambience.setScene(SCENE_BY_STEP[state.step] ?? null);
   render();
 
   return teardown;

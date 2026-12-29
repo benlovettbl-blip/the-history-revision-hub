@@ -547,7 +547,7 @@ export class Ww2HomeFrontAudioDirector {
       }
       src.connect(filt);
       filt.connect(g);
-      g.connect(this.masterGain);
+      g.connect(this.musicBus || this.masterGain);
       src.start();
       this.ambienceSrc = src;
       this.ambienceGain = g;

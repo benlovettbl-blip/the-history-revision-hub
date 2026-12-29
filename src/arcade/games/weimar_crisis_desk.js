@@ -32,7 +32,11 @@ import {
   renderThreeTierHintPanelHTML,
   renderAutomatedSelfDebriefHTML,
   bindAutomatedSelfDebrief,
+  parseEscapePreviewParams,
+  createDoorwayPushController,
+  renderDoorwayPushBannerHTML,
 } from '../../interactive_labs/escape_room_brand.js';
+import { createEscapeRoomAmbience } from '../../interactive_labs/escape_room_ambience.js';
 
 const STORAGE_KEY = 'hh_er_weimar_v4_state';
 const VERIFICATION_PHRASE = 'ARTICLE 48 AND DEPRESSION HOLLOWED WEIMAR DEMOCRACY';
@@ -188,7 +192,7 @@ const CRISIS_DOSSIERS = [
     caseRecordSummary:
       'Von Seeckt refused to shoot Freikorps rebels; Berlin workers stopped the coup in four days.',
     briefHTML: () =>
-      `BERLIN TELEGRAM: Wolfgang Kapp and General von Lüttwitz lead 5,000 armed ${g('freikorps')} troops into Berlin. They oppose Versailles army cuts of 100,000 men. General von Seeckt of the ${g('reichswehr')} tells President Ebert: “Reichswehr does not fire upon Reichswehr.”`,
+      `ARCHIVE SUMMARY • CLASSROOM BRIEFING (not an original telegram): Wolfgang Kapp and General von Lüttwitz lead 5,000 armed ${g('freikorps')} troops into Berlin. They oppose Versailles army cuts of 100,000 men. General von Seeckt of the ${g('reichswehr')} tells President Ebert: “Reichswehr does not fire upon Reichswehr.”`,
     art48NoteHTML: () =>
       `If Ebert tried using ${g('article48')} alone, decrees mean nothing without loyal soldiers to enforce them. Weimar needed mass civilian backing in Berlin while also showing how fragile its constitution remained.`,
     policyPrompt: 'Step 2A — Which policy response ended the Kapp Putsch?',
@@ -239,11 +243,11 @@ const CRISIS_DOSSIERS = [
       'Comparing 1919 Spartacists with 1920 Kapp reveals asymmetric army loyalty rather than equal rule of law.',
     hints: {
       tier1:
-        'Read the quoted words from General von Seeckt. Ask whether an army that will not fire can clear the streets by force.',
+        'Read General von Seeckt’s telegram. If regular troops refuse to shoot, ask which Berlin city services workers could shut off instead.',
       tier2:
-        'Parallel clue: in 1919 soldiers fought left-wing workers. In 1920 the rebels were right-wing ex-soldiers, so a non-military city shutdown was used instead.',
+        'Flip ONLY the civilian shutdown switches (leave army gunfire and surrender OFF). Then match the structural weakness in Step 2B.',
       tier3:
-        'Step 2A is the Berlin General Strike (shutting off power, water, gas, and trams). Step 2B is disloyal army leadership refusing to defend Weimar from the Right.',
+        'Toggle ON Power Stations, Water Works, and Trams & Rail (leave Army & Surrender OFF). Step 2B is disloyal army leadership refusing to defend Weimar.',
     },
   },
   {
@@ -273,7 +277,7 @@ const CRISIS_DOSSIERS = [
     caseRecordSummary:
       'Stresemann halted passive resistance and issued the Rentenmark, later followed by the Reichsmark (1924).',
     briefHTML: () =>
-      `FINANCE BRIEF: In January 1923, 60,000 French and Belgian troops entered the Ruhr after missed coal payments. Chancellor Cuno backed ${g('passiveResistance')} and printed extra notes. ${g('hyperinflation')} followed. Gustav Stresemann took office in August 1923.`,
+      `ARCHIVE SUMMARY • CLASSROOM BRIEFING: In January 1923, 60,000 French and Belgian troops entered the Ruhr after missed coal payments. Chancellor Cuno backed ${g('passiveResistance')} and printed extra notes. ${g('hyperinflation')} followed. Gustav Stresemann took office in August 1923.`,
     art48NoteHTML: () =>
       `Stresemann did use ${g('article48')} powers in late 1923 to speed economic decrees through crisis deadlock. It stabilised prices quickly, yet reinforced the habit of bypassing parliament under pressure.`,
     policyPrompt: 'Step 2A — Which package stabilised Germany’s currency in 1923–1924?',
@@ -324,11 +328,11 @@ const CRISIS_DOSSIERS = [
       'Distinguish immediate stabilisation (new currency worked) from long-term consequence (damaged middle-class faith in democracy).',
     hints: {
       tier1:
-        'Look at how much paper buys one loaf. Ask whether adding even more paper notes solves lost trust.',
+        'Look at how much paper buys one loaf. Ask which step came FIRST in September 1923 before any new currency could work.',
       tier2:
-        'Remember Versailles capped Germany’s army at 100,000 with no tanks or air force. That rules out invading France and leaves economic reform.',
+        'Ignore printing more notes or attacking France (Versailles capped Germany’s army at 100,000). Order Sept 1923 → Nov 1923 → 1924.',
       tier3:
-        'Step 2A is ending passive resistance and introducing the Rentenmark (1923) and Reichsmark (1924). Step 2B is Versailles limits and lost middle-class savings.',
+        'Place in order: End Passive Resistance (Sept 1923) → Launch Limited Rentenmark (Nov 1923) → Introduce Permanent Reichsmark (1924). Step 2B is Versailles limits and lost middle-class savings.',
     },
   },
   {
@@ -336,20 +340,20 @@ const CRISIS_DOSSIERS = [
     year: '8–9 NOV 1923',
     shortTab: '3. Munich 1923',
     title: 'File 3: Munich Beer Hall Putsch & Trial',
-    breadPrice: '1.00 Rentenmark',
-    breadAlert: false,
+    breadPrice: '~100–200bn Marks',
+    breadAlert: true,
     unemployed: '1.2m',
     plateImg: '/images/upgraded/gcse-p3/weimar_l06_banner_munich_nsdap_march_nov1923.jpg',
-    plateAlt: 'Uniformed SA stormtroopers marching in Munich on 4 November 1923 days before the Beer Hall Putsch',
+    plateAlt: 'Bavarian and Imperial officers reviewing marching SA stormtroopers in Munich on 4 November 1923 (Münchner Trauertag)',
     plateCaption:
-      'Archival Plate • SA march through Munich (4 November 1923), four days before the Beer Hall Putsch.',
+      'Archival Plate • Bavarian/Imperial officers reviewing marching SA stormtroopers in Munich (4 Nov 1923, Münchner Trauertag), five days before the Putsch was crushed.',
     clueX: 22,
     clueY: 55,
     clueBtnLabel: 'Zoom Bavarian Officers (2.4×)',
     clueVisual:
-      'Senior Bavarian state officers stand watching separately on the left pavement, apart from the marching SA column.',
+      'Bavarian/Imperial officers review and salute marching SA stormtroopers on 4 Nov 1923 — showing how right-wing sympathy initially sheltered the Nazis before police crushed the Putsch on 9 Nov.',
     clueInsightHTML: () =>
-      `Once released, Bavarian leaders stayed loyal and police halted the march. Yet friendly conservative judges turned Hitler’s treason trial into publicity.`,
+      `Right-wing sympathy sheltered the Nazis before 8–9 November, yet once released, Bavarian leaders stayed loyal and police halted the march. Friendly conservative judges then turned Hitler’s treason trial into publicity.`,
     taskWhat:
       'Step 1: Zoom the Bavarian officers watching from the pavement (2.4×). Step 2: Select BOTH the real outcome AND the structural weakness this crisis exposed.',
     taskWhyHTML: () =>
@@ -358,7 +362,7 @@ const CRISIS_DOSSIERS = [
     caseRecordSummary:
       'Judge Neithardt gave Hitler a five-year sentence (nine months served), prompting a shift to legal elections.',
     briefHTML: () =>
-      `BAVARIA REPORT: Hitler, General Ludendorff, and 600 SA men seized the Bürgerbräukeller on 8 November 1923. They pressed state leaders Kahr, Lossow, and Seisser to back a march on Berlin. Armed police broke up the march the next day.`,
+      `ARCHIVE SUMMARY • CLASSROOM BRIEFING: Hitler, General Ludendorff, and 600 SA men seized the Bürgerbräukeller on 8 November 1923. They pressed state leaders Kahr, Lossow, and Seisser to back a march on Berlin. Armed police broke up the march the next day. At his 1924 treason trial, sympathetic Judge Georg Neithardt sentenced Hitler to 5 years (serving ~9 months in Landsberg, where he wrote Mein Kampf), prompting the 1926 Bamberg shift to legal elections.`,
     art48NoteHTML: () =>
       `President Ebert had placed Bavaria under emergency ${g('article48')} powers after the coup attempt. Police stopped the violence, yet Weimar courts stayed outside democratic control.`,
     policyPrompt: 'Step 2A — What actually happened after police broke up the march?',
@@ -409,11 +413,11 @@ const CRISIS_DOSSIERS = [
       'Short-term failure and long-term turning point can exist together in the same event.',
     hints: {
       tier1:
-        'Look at the Bavarian officers standing apart on the left. That tells you whether the army actually joined the SA column.',
+        'Check each claim against the 8–9 November record. Look at the Bavarian officers standing apart on the left of the 4 Nov photo.',
       tier2:
-        'Treason normally carried life imprisonment. Ask why Hitler walked free in December 1924 after speaking freely for 24 days in court.',
+        'Three of the four trial statements are historically true; one falsely claims the German army joined Hitler’s march on Berlin.',
       tier3:
-        'Step 2A is the light sentence leading to Mein Kampf and legal elections (Bamberg 1926). Step 2B is right-wing judicial bias treating treason leniently.',
+        'Stamp Claims 1, 3, and 4 as Verified and Claim 2 (Lossow & army joining) as Myth. Step 2B is right-wing judicial bias treating treason leniently.',
     },
   },
   {
@@ -425,28 +429,28 @@ const CRISIS_DOSSIERS = [
     breadAlert: false,
     unemployed: '1.3m',
     plateImg: '/images/upgraded/gcse-p3/weimar_l03_banner_locarno_treaties_1925.jpg',
-    plateAlt: 'Foreign Minister Gustav Stresemann standing centrally with European delegates at Locarno, October 1925',
+    plateAlt: 'German delegation including Chancellor Hans Luther and Foreign Minister Gustav Stresemann at Hotel Esplanade, Locarno, October 1925',
     plateCaption:
-      'Archival Plate • Gustav Stresemann meets European statesmen as an equal at Locarno (October 1925).',
+      'Archival Plate • German delegation (Chancellor Hans Luther & Foreign Minister Gustav Stresemann) at Hotel Esplanade, Locarno (October 1925).',
     clueX: 62,
     clueY: 46,
-    clueBtnLabel: 'Zoom Stresemann at Locarno (2.4×)',
+    clueBtnLabel: 'Zoom German Delegation (2.4×)',
     clueVisual:
-      'Stresemann (centre-right) stands beside Allied ministers on equal terms—no longer isolated as in 1919.',
+      'Stresemann and Chancellor Hans Luther arrive as part of the German delegation at Locarno’s Hotel Esplanade — signalling renewed international diplomacy.',
     clueInsightHTML: () =>
       `Diplomacy rebuilt respect through the ${g('dawesPlan')}, Locarno, and Geneva. Yet Stresemann warned growth rested on short-term US bank loans.`,
     taskWhat:
-      'Step 1: Zoom Stresemann among the Allied leaders (2.4×). Step 2: Select BOTH his real 1924–29 agreements AND the hidden weakness underneath.',
+      'Step 1: Zoom the German delegation at Locarno (2.4×). Step 2: Select BOTH his real 1924–29 agreements AND the hidden weakness underneath.',
     taskWhyHTML: () =>
       `Between 1924 and 1929, deals such as the ${g('dawesPlan')}, ${g('locarno')}, and ${g('youngPlan')} eased ${g('reparations')}, though short-lived ${g('coalition')} cabinets persisted.`,
     caseRecordTitle: '1924–29 Dawes Plan Loan Dependency',
     caseRecordSummary:
       'US loans and peace treaties cut extremist votes to 2.6%, yet left Germany exposed to Wall Street.',
     briefHTML: () =>
-      `FOREIGN OFFICE NOTE: ${g('reparations')} are now easier to pay, and Germany has gained international respect. Nazi support stands at 2.6% in May 1928. Yet Stresemann warns colleagues that Germany is “dancing on a volcano.”`,
+      `ARCHIVE SUMMARY • CLASSROOM BRIEFING: ${g('reparations')} are now easier to pay, and Germany has gained international respect. Nazi support stands at 2.6% in May 1928. Yet Stresemann warns colleagues that Germany is “dancing on a volcano.”`,
     art48NoteHTML: () =>
       `During these calmer years, parties relied less on ${g('article48')} than in 1923. Still, ${g('pr')} produced six fragile ${g('coalition')} cabinets between 1924 and 1929.`,
-    policyPrompt: 'Step 2A — Which set of agreements belongs to Stresemann (1924–1929)?',
+    policyPrompt: 'Step 2A — Sort each 1924–29 clue into Surface Recovery or Hidden Volcano Weakness:',
     policyOptions: [
       {
         label: 'Rejecting the Locarno border talks and refusing all foreign investment.',
@@ -494,11 +498,11 @@ const CRISIS_DOSSIERS = [
       'Spot the difference between surface calm (treaties, low Nazi vote) and structural fragility (short-term foreign debt).',
     hints: {
       tier1:
-        'Read the caption date (1925). Is Stresemann isolating Germany or negotiating calmly beside Allied leaders?',
+        'Sort each slip into what looked calm on the surface (diplomacy, low extremist votes) versus what could erupt underneath (debt, fragile coalitions).',
       tier2:
-        'Compare the five real Stresemann agreements from 1924 to 1929 rather than 1923 emergency money or rejecting border talks.',
+        'Two slips describe hidden danger inside the “volcano”: short-term US bank loans and frequent weak coalition governments.',
       tier3:
-        'Step 2A is Dawes, Locarno, League, Kellogg-Briand, and Young Plan. Step 2B is fragile dependence on short-term US loans recallable at short notice.',
+        'Surface Success: Locarno/League, 2.6% Nazi vote, Young Plan. Volcano Danger: Dawes short-term US loans and six fragile coalitions. Step 2B is reliance on short-term US loans.',
     },
   },
   {
@@ -526,15 +530,15 @@ const CRISIS_DOSSIERS = [
       `Economic collapse after October 1929 reshaped German politics, straining the ${g('coalition')} system and bringing ${g('article48')} into frequent use.`,
     caseRecordTitle: 'Jan 1933 Backstairs Deal & Article 48',
     caseRecordSummary:
-      'Depression, 66 presidential Article 48 decrees by 1932, and Von Papen’s Schröder Villa talks persuaded Hindenburg to appoint Hitler.',
+      'Depression, 60+ presidential Article 48 decrees across Brüning, Papen & Schleicher in 1932, and Von Papen’s Schröder Villa talks persuaded Hindenburg to oust Schleicher and appoint Hitler.',
     briefHTML: () =>
-      `FINAL DOSSIER: After the October 1929 Wall Street Crash, US loans dried up and six million Germans lost jobs. Chancellor Brüning passed 66 presidential ${g('article48')} decrees by 1932. Nazis peaked at 230 seats (July 1932), then fell to 196 seats (November 1932).`,
+      `ARCHIVE SUMMARY • CLASSROOM BRIEFING: After the October 1929 Wall Street Crash, US loans dried up and six million Germans lost jobs. In 1932 President Hindenburg signed 60+ ${g('article48')} decrees across Chancellors Brüning (dismissed May 1932), Papen, and Schleicher. Nazis peaked at 230 seats (July 1932), then fell to 196 seats (November 1932).`,
     art48NoteHTML: () =>
       `By 1932, ${g('article48')} had stopped being an emergency tool. Brüning, Papen, and Schleicher used presidential decrees to bypass parliament, normalising undemocratic rule before January 1933.`,
     policyPrompt: 'Step 2A — How did Hitler actually become Chancellor on 30 January 1933?',
     policyOptions: [
       {
-        label: 'Papen, Schleicher, and elites struck a backstairs deal (Schröder Villa) to persuade Hindenburg.',
+        label: 'Von Papen and right-wing elites struck a backstairs deal (Schröder Villa, 4 Jan 1933) to oust Chancellor Schleicher and persuade Hindenburg to appoint Hitler.',
         correct: true,
       },
       {
@@ -579,14 +583,113 @@ const CRISIS_DOSSIERS = [
       'Avoid single-cause answers: mass Depression crisis, weak coalitions, Article 48, and elite miscalculation operated together.',
     hints: {
       tier1:
-        'Compare the July 1932 (230 seats) and November 1932 (196 seats) numbers. Did Hitler actually win an election majority?',
+        'Tap NSDAP (196) on the Nov 1932 Reichstag seat bar. Compare 196 seats to the 293 needed for a majority!',
       tier2:
-        'Remember Hitler changed tactics after 1924 to enter power legally. Look at the aristocratic politicians in the photograph behind closed doors.',
+        'Even SPD + Centre/BVP only reached 211 seats—short of 293. That deadlock helped conservative elites cut a private deal behind closed doors.',
       tier3:
-        'Step 2A is the backstairs deal at Schröder’s villa persuading Hindenburg. Step 2B is mass Depression, weak coalitions, and Article 48 sidelining parliament.',
+        'Select any party on the seat bar, stamp Backstairs Deal (Papen / Schröder Villa / Hindenburg) in Step 2A, and choose Depression, weak coalitions & Article 48 in Step 2B.',
     },
   },
 ];
+
+/* ── PHASE-2 TACTILE CHANCELLERY DESK INSTRUMENTS (ZERO DISGUISED MCQs) ──── */
+const KAPP_SWITCHES = [
+  { id: 'power', label: 'Cut Berlin Power Stations', icon: '⚡', sub: 'Berlin Electricity', correct: true },
+  { id: 'army', label: 'Order Reichswehr to Open Fire', icon: '⚔️', sub: 'Regular Military', correct: false },
+  { id: 'water', label: 'Shut Off Water Works', icon: '💧', sub: 'City Mains', correct: true },
+  { id: 'surrender', label: 'Hand Berlin to Wolfgang Kapp', icon: '🏳️', sub: 'Chancellery Office', correct: false },
+  { id: 'trams', label: 'Halt Trams, Gas & Rail', icon: '🚋', sub: 'Public Transport', correct: true },
+];
+
+const RUHR_SLOT_LABELS = ['Sept 1923 • Halt Crisis', 'Nov 1923 • Stabilise Fast', '1924 • Long-Term Money'];
+const RUHR_TOKENS = [
+  { id: 'print', label: 'Print 100-Billion-Mark Notes' },
+  { id: 'rentenmark', label: 'Launch Limited Rentenmark' },
+  { id: 'army', label: 'Send 100,000-Man Army to Ruhr' },
+  { id: 'end_strike', label: 'End Passive Resistance' },
+  { id: 'reichsmark', label: 'Introduce Permanent Reichsmark' },
+];
+const RUHR_TARGET = ['end_strike', 'rentenmark', 'reichsmark'];
+
+const MUNICH_CLAIMS = [
+  { id: 'c1', text: 'Armed Bavarian police broke up the Nazi march on 9 November 1923.', answer: 'verified' },
+  { id: 'c2', text: 'General Lossow and the German army joined Hitler’s march on Berlin.', answer: 'myth' },
+  { id: 'c3', text: 'Sympathetic Judge Neithardt jailed Hitler for ~9 months, letting him write Mein Kampf.', answer: 'verified' },
+  { id: 'c4', text: 'After Bamberg (1926), the Nazis switched from coups to winning votes legally.', answer: 'verified' },
+];
+
+const VOLCANO_SLIPS = [
+  { id: 't1', text: 'Locarno Treaties (1925) & League of Nations seat (1926)', answer: 'surface' },
+  { id: 't2', text: 'Dawes Plan (1924) short-term US loans recallable fast', answer: 'volcano' },
+  { id: 't3', text: 'Nazi share falls to 2.6% in the May 1928 election', answer: 'surface' },
+  { id: 't4', text: 'Six fragile coalition cabinets under Proportional Representation', answer: 'volcano' },
+  { id: 't5', text: 'Young Plan (1929) cuts reparations from £6.6bn to £2bn', answer: 'surface' },
+];
+
+const REICHSTAG_TOTAL = 584;
+const REICHSTAG_MAJORITY = 293;
+const REICHSTAG_PARTIES = [
+  { id: 'nsdap', name: 'NSDAP (Nazis)', seats: 196, color: '#b45309' },
+  { id: 'spd', name: 'SPD (Social Dem.)', seats: 121, color: '#dc2626' },
+  { id: 'kpd', name: 'KPD (Communists)', seats: 100, color: '#7f1d1d' },
+  { id: 'centre', name: 'Centre / BVP', seats: 90, color: '#2563eb' },
+  { id: 'dnvp', name: 'DNVP (Nationalists)', seats: 52, color: '#475569' },
+  { id: 'other', name: 'Other Parties', seats: 25, color: '#64748b' },
+];
+
+function evaluateTactileStep2A(d, sel = {}) {
+  if (!d) return { ready: false, correct: false };
+  if (d.id === 'kapp_1920') {
+    const sw = sel.switches || {};
+    const anyOn = KAPP_SWITCHES.some((s) => Boolean(sw[s.id]));
+    const correct = KAPP_SWITCHES.every((s) => Boolean(sw[s.id]) === s.correct);
+    return { ready: anyOn, correct };
+  }
+  if (d.id === 'ruhr_1923') {
+    const slots = Array.isArray(sel.slots) ? sel.slots : ['', '', ''];
+    const ready = slots.length === 3 && slots.every(Boolean);
+    const correct = ready && RUHR_TARGET.every((id, i) => slots[i] === id);
+    return { ready, correct };
+  }
+  if (d.id === 'munich_1923') {
+    const st = sel.stamps || {};
+    const ready = MUNICH_CLAIMS.every((c) => st[c.id] === 'verified' || st[c.id] === 'myth');
+    const correct = ready && MUNICH_CLAIMS.every((c) => st[c.id] === c.answer);
+    return { ready, correct };
+  }
+  if (d.id === 'golden_1924') {
+    const v = sel.volcano || {};
+    const ready = VOLCANO_SLIPS.every((s) => v[s.id] === 'surface' || v[s.id] === 'volcano');
+    const correct = ready && VOLCANO_SLIPS.every((s) => v[s.id] === s.answer);
+    return { ready, correct };
+  }
+  if (d.id === 'intrigue_1933') {
+    const coal = Array.isArray(sel.coalition) ? sel.coalition : [];
+    const ready = coal.length > 0 && Number.isInteger(sel.policyIdx);
+    const correct = ready && Boolean(d.policyOptions[sel.policyIdx]?.correct);
+    return { ready, correct };
+  }
+  return { ready: Number.isInteger(sel.policyIdx), correct: Boolean(d.policyOptions[sel.policyIdx]?.correct) };
+}
+
+function buildWinningTactileState(d) {
+  if (d.id === 'kapp_1920') {
+    return { switches: { power: true, water: true, trams: true, army: false, surrender: false } };
+  }
+  if (d.id === 'ruhr_1923') {
+    return { slots: [...RUHR_TARGET], activeSlot: 0 };
+  }
+  if (d.id === 'munich_1923') {
+    return { stamps: { c1: 'verified', c2: 'myth', c3: 'verified', c4: 'verified' } };
+  }
+  if (d.id === 'golden_1924') {
+    return { volcano: { t1: 'surface', t2: 'volcano', t3: 'surface', t4: 'volcano', t5: 'surface' } };
+  }
+  if (d.id === 'intrigue_1933') {
+    return { coalition: ['nsdap'], policyIdx: d.policyOptions.findIndex((o) => o.correct) };
+  }
+  return { policyIdx: d.policyOptions.findIndex((o) => o.correct) };
+}
 
 function loadPersistedState() {
   try {
@@ -890,6 +993,53 @@ function ensureWeimarStyles() {
       font-size: 0.7rem;
       font-weight: 700;
       white-space: nowrap;
+    }
+    .wcd-status-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .wcd-guide-btn {
+      appearance: none;
+      min-height: 40px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1.5px solid #fbbf24;
+      background: rgba(180, 83, 9, 0.32);
+      color: #fef3c7;
+      font-weight: 800;
+      font-size: 0.78rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+    .wcd-guide-btn.is-playing {
+      background: #b45309;
+      border-color: #fde047;
+      color: #fffbeb;
+    }
+    .wcd-guide-script {
+      margin-top: 6px;
+      padding: 7px 11px;
+      border-radius: 8px;
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      background: rgba(15, 23, 42, 0.72);
+      font-size: 0.8rem;
+      color: #e2e8f0;
+    }
+    .wcd-guide-script summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: #fde68a;
+      width: fit-content;
+    }
+    .wcd-guide-script p {
+      margin: 5px 0 0;
+      line-height: 1.45;
+      color: #f1f5f9;
     }
     .wcd-art48-toggle {
       appearance: none;
@@ -1268,6 +1418,27 @@ function ensureWeimarStyles() {
       text-align: left !important;
     }
     .wcd-shell.hh-er-bda-mode .wcd-trail-node,
+    .wcd-shell.hh-er-bda-mode .wcd-guide-btn {
+      background: #fef3c7 !important;
+      border-color: #92400e !important;
+      color: #451a03 !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-guide-btn.is-playing {
+      background: #78350f !important;
+      border-color: #451a03 !important;
+      color: #fffbeb !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-guide-script {
+      background: #fffdf7 !important;
+      border-color: #94a3b8 !important;
+      color: #0f172a !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-guide-script summary {
+      color: #78350f !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-guide-script p {
+      color: #1e293b !important;
+    }
     .wcd-shell.hh-er-bda-mode .wcd-status-strip,
     .wcd-shell.hh-er-bda-mode .wcd-dossier-card,
     .wcd-shell.hh-er-bda-mode .wcd-part-box,
@@ -1381,6 +1552,332 @@ function ensureWeimarStyles() {
       opacity: 1 !important;
     }
 
+    /* Phase-2 Tactile Chancellery Desk Instruments */
+    .wcd-tactile-board {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 6px;
+    }
+    .wcd-tactile-badge {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid rgba(245, 158, 11, 0.42);
+      border-radius: 6px;
+      padding: 3px 8px;
+      align-self: flex-start;
+    }
+    .wcd-switch-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 7px;
+    }
+    .wcd-switch-btn {
+      appearance: none;
+      width: 100%;
+      min-height: 48px;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1.5px solid #475569;
+      background: #0f172a;
+      color: #e2e8f0;
+      cursor: pointer;
+      font-size: 0.8rem;
+      line-height: 1.3;
+      overflow-wrap: anywhere;
+    }
+    .wcd-switch-btn.is-on {
+      border-color: #f59e0b;
+      background: rgba(245, 158, 11, 0.2);
+      color: #fef3c7;
+    }
+    .wcd-switch-btn.is-locked-ok {
+      border-color: #22c55e;
+      background: rgba(34, 197, 94, 0.16);
+      color: #dcfce7;
+    }
+    .wcd-switch-pill {
+      flex: 0 0 auto;
+      font-size: 0.68rem;
+      font-weight: 900;
+      padding: 2px 7px;
+      border-radius: 999px;
+      border: 1px solid #64748b;
+      background: #1e293b;
+      color: #cbd5e1;
+      white-space: nowrap;
+    }
+    .wcd-switch-btn.is-on .wcd-switch-pill {
+      background: #f59e0b;
+      border-color: #fbbf24;
+      color: #0f172a;
+    }
+    .wcd-slot-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 7px;
+    }
+    .wcd-ruhr-slot {
+      appearance: none;
+      width: 100%;
+      min-height: 68px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 3px;
+      padding: 8px 9px;
+      border-radius: 10px;
+      border: 1.5px dashed #64748b;
+      background: #0b1120;
+      color: #e2e8f0;
+      text-align: left;
+      cursor: pointer;
+      font-size: 0.78rem;
+      line-height: 1.28;
+      overflow-wrap: anywhere;
+    }
+    .wcd-ruhr-slot.is-active {
+      border-style: solid;
+      border-color: #fbbf24;
+      background: rgba(245, 158, 11, 0.14);
+    }
+    .wcd-ruhr-slot.is-filled {
+      border-style: solid;
+      border-color: #38bdf8;
+      background: rgba(56, 189, 248, 0.12);
+    }
+    .wcd-ruhr-slot.is-locked-ok {
+      border-style: solid;
+      border-color: #22c55e;
+      background: rgba(34, 197, 94, 0.14);
+      color: #dcfce7;
+    }
+    .wcd-ruhr-slot small {
+      font-size: 0.65rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: #fde68a;
+      letter-spacing: 0.04em;
+    }
+    .wcd-token-tray {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .wcd-token-chip {
+      appearance: none;
+      min-height: 44px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1.5px solid #475569;
+      background: #1e293b;
+      color: #f8fafc;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: left;
+      overflow-wrap: anywhere;
+    }
+    .wcd-token-chip.is-used {
+      opacity: 0.45;
+      border-style: dashed;
+    }
+    .wcd-stamp-row,
+    .wcd-volcano-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 8px 10px;
+      border-radius: 9px;
+      border: 1px solid #334155;
+      background: #0f172a;
+      color: #f1f5f9;
+      font-size: 0.79rem;
+      line-height: 1.32;
+    }
+    .wcd-stamp-row > span,
+    .wcd-volcano-row > span {
+      flex: 1 1 200px;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    .wcd-stamp-btns {
+      display: flex;
+      gap: 5px;
+      flex: 0 0 auto;
+    }
+    .wcd-mini-toggle {
+      appearance: none;
+      min-height: 40px;
+      padding: 5px 9px;
+      border-radius: 7px;
+      border: 1.5px solid #475569;
+      background: #1e293b;
+      color: #e2e8f0;
+      font-size: 0.72rem;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .wcd-mini-toggle.is-picked-ok {
+      border-color: #22c55e;
+      background: rgba(34, 197, 94, 0.22);
+      color: #dcfce7;
+    }
+    .wcd-mini-toggle.is-picked-warn {
+      border-color: #f59e0b;
+      background: rgba(245, 158, 11, 0.24);
+      color: #fef3c7;
+    }
+    .wcd-seat-bar-wrap {
+      padding: 9px 10px;
+      border-radius: 10px;
+      border: 1px solid #334155;
+      background: #0b1120;
+    }
+    .wcd-seat-bar-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: #f8fafc;
+      margin-bottom: 6px;
+    }
+    .wcd-seat-track {
+      position: relative;
+      height: 22px;
+      border-radius: 999px;
+      background: #1e293b;
+      border: 1px solid #475569;
+      overflow: hidden;
+      display: flex;
+    }
+    .wcd-seat-seg {
+      height: 100%;
+      transition: width 0.2s ease;
+    }
+    .wcd-seat-majority-line {
+      position: absolute;
+      left: 50.17%;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: #f8fafc;
+      pointer-events: none;
+    }
+    .wcd-seat-note {
+      margin: 6px 0 0;
+      font-size: 0.74rem;
+      color: #cbd5e1;
+      line-height: 1.35;
+    }
+    .wcd-party-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+    }
+    .wcd-party-btn {
+      appearance: none;
+      width: 100%;
+      min-height: 44px;
+      padding: 6px 8px;
+      border-radius: 8px;
+      border: 1.5px solid #475569;
+      background: #0f172a;
+      color: #f1f5f9;
+      font-size: 0.73rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2px;
+      text-align: left;
+      overflow-wrap: anywhere;
+    }
+    .wcd-party-btn.is-active {
+      border-color: #fbbf24;
+      background: rgba(245, 158, 11, 0.2);
+      color: #fef3c7;
+    }
+    .wcd-party-btn small {
+      font-size: 0.68rem;
+      opacity: 0.9;
+    }
+
+    /* Easy Read (BDA 2023) high-contrast overrides for Phase-2 tactile boards */
+    .wcd-shell.hh-er-bda-mode .wcd-tactile-badge {
+      background: #fef3c7 !important;
+      color: #78350f !important;
+      border-color: #b45309 !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-switch-btn,
+    .wcd-shell.hh-er-bda-mode .wcd-ruhr-slot,
+    .wcd-shell.hh-er-bda-mode .wcd-token-chip,
+    .wcd-shell.hh-er-bda-mode .wcd-stamp-row,
+    .wcd-shell.hh-er-bda-mode .wcd-volcano-row,
+    .wcd-shell.hh-er-bda-mode .wcd-mini-toggle,
+    .wcd-shell.hh-er-bda-mode .wcd-seat-bar-wrap,
+    .wcd-shell.hh-er-bda-mode .wcd-party-btn {
+      background: #fffdf7 !important;
+      color: #0f172a !important;
+      border-color: #64748b !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-ruhr-slot small,
+    .wcd-shell.hh-er-bda-mode .wcd-seat-note,
+    .wcd-shell.hh-er-bda-mode .wcd-seat-bar-head,
+    .wcd-shell.hh-er-bda-mode .wcd-party-btn small {
+      color: #1e293b !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-switch-btn.is-on,
+    .wcd-shell.hh-er-bda-mode .wcd-ruhr-slot.is-active,
+    .wcd-shell.hh-er-bda-mode .wcd-mini-toggle.is-picked-warn,
+    .wcd-shell.hh-er-bda-mode .wcd-party-btn.is-active {
+      background: #fef3c7 !important;
+      color: #78350f !important;
+      border-color: #b45309 !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-switch-btn.is-locked-ok,
+    .wcd-shell.hh-er-bda-mode .wcd-ruhr-slot.is-locked-ok,
+    .wcd-shell.hh-er-bda-mode .wcd-mini-toggle.is-picked-ok {
+      background: #ecfdf5 !important;
+      color: #065f46 !important;
+      border-color: #047857 !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-switch-pill {
+      background: #e2e8f0 !important;
+      color: #0f172a !important;
+      border-color: #475569 !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-switch-btn.is-on .wcd-switch-pill {
+      background: #b45309 !important;
+      color: #fdfbf4 !important;
+      border-color: #78350f !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-seat-majority-line {
+      background: #0f172a !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-seat-track {
+      background: #e2e8f0 !important;
+      border-color: #475569 !important;
+    }
+
     /* Responsive: crisp single-row mobile tabs & compact header <= 150px at 390px */
     @media (max-width: 896px) {
       .wcd-cover-stage,
@@ -1389,6 +1886,13 @@ function ensureWeimarStyles() {
         padding: 12px;
       }
       .wcd-trail-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .wcd-switch-grid,
+      .wcd-slot-row {
+        grid-template-columns: 1fr;
+      }
+      .wcd-party-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
@@ -1590,6 +2094,19 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
       ? { unitId: 'aqa_germany', unitLabel: 'AQA GCSE Germany', quizLabel: 'Play Unit Quiz' }
       : { unitId: 'weimar_nazi_germany', unitLabel: 'GCSE Weimar & Nazi Germany', quizLabel: 'Play Unit Quiz' };
 
+  const { previewAll, requestedRoom } = parseEscapePreviewParams({
+    cover: 'cover',
+    prologue: 'prologue',
+    '1': 'desk:0', room1: 'desk:0',
+    '2': 'desk:1', room2: 'desk:1',
+    '3': 'desk:2', room3: 'desk:2',
+    '4': 'desk:3', room4: 'desk:3',
+    '5': 'desk:4', room5: 'desk:4',
+    epilogue: 'epilogue',
+    summary: 'summary',
+    debrief: 'summary',
+  });
+
   const persisted = loadPersistedState();
 
   let mode = persisted?.mode || 'cover'; // 'cover' | 'prologue' | 'desk' | 'epilogue' | 'summary'
@@ -1597,6 +2114,17 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
   let idx = Number.isInteger(persisted?.idx)
     ? Math.max(0, Math.min(CRISIS_DOSSIERS.length - 1, persisted.idx))
     : 0;
+  if (requestedRoom) {
+    if (requestedRoom.startsWith('desk:')) {
+      mode = 'desk';
+      idx = Number(requestedRoom.split(':')[1]) || 0;
+    } else {
+      mode = requestedRoom;
+    }
+  } else if (previewAll && mode === 'cover') {
+    mode = 'desk';
+  }
+  let autoPushPaused = false;
   let xpAwarded = Boolean(persisted?.xpAwarded);
   let timedOut = Boolean(persisted?.timedOut);
   let isFullscreen = false;
@@ -1622,7 +2150,173 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
   let lastWaitShown = -1;
 
   const cinemaVoice = createEscapeCinemaVoicePlayer();
+  const ambience = createEscapeRoomAmbience();
   const periodMusic = new PeriodChamberMusic('weimar_1918', () => !destroyed && Boolean(shellEl?.isConnected));
+  const FILE_AUDIO_GUIDES = {
+    kapp_1920: {
+      clip: 'weimar_file_1',
+      script:
+        'Berlin, March nineteen twenty. Armed Freikorps veterans march through the Brandenburg Gate while the regular army refuses to fire on fellow soldiers. President Ebert’s cabinet flees the capital. Inspect the photograph with your loupe, then decide how the Republic can paralyse the coup.',
+    },
+    ruhr_1923: {
+      clip: 'weimar_file_2',
+      script:
+        'Nineteen twenty-three: the year of crisis. French and Belgian troops occupy the industrial Ruhr, striking workers are paid with freshly printed banknotes, and savings evaporate overnight. Examine the archive photograph closely, then reconstruct the three-step sequence that rescued the currency.',
+    },
+    munich_1923: {
+      clip: 'weimar_file_3',
+      script:
+        'Munich, November nineteen twenty-three. Adolf Hitler’s beer-hall putsch collapses under Bavarian police fire in minutes—yet the courtroom trial hands him national headlines and a remarkably light sentence. Audit each claim on your desk as Verified History or Putsch Myth.',
+    },
+    golden_1924: {
+      clip: 'weimar_file_4',
+      script:
+        'Nineteen twenty-four to twenty-nine: Berlin’s cabarets glitter and Stresemann wins international respect at Locarno and Geneva. Yet Stresemann himself warns that Germany is dancing on a volcano. Sort each policy card into Surface Recovery or Hidden Volcano Danger.',
+    },
+    intrigue_1933: {
+      clip: 'weimar_file_5',
+      script:
+        'Winter, nineteen thirty-two to thirty-three. Six million Germans are out of work, democracy is paralysed by Article forty-eight decrees, and no party holds a Reichstag majority. Model the November nineteen thirty-two seats, inspect the intrigue, and stamp the fatal appointment.',
+    },
+  };
+
+  let activeGuideId = '';
+  let cinemaAdvanceTimer = null;
+
+  function updateWeimarGuideBtn() {
+    if (!shellEl) return;
+    shellEl.querySelectorAll('[data-wcd-guide]').forEach((btn) => {
+      const did = btn.getAttribute('data-wcd-guide');
+      const playing = activeGuideId === did && !audioMuted;
+      btn.classList.toggle('is-playing', playing);
+      btn.setAttribute('aria-pressed', String(playing));
+      btn.textContent = playing ? '⏹ Stop File Briefing' : '🎧 Listen to File Briefing';
+    });
+  }
+
+  function stopFileGuide() {
+    activeGuideId = '';
+    cinemaVoice.stop();
+    periodMusic.setDucked(false);
+    ambience.setDucked(false);
+    updateWeimarGuideBtn();
+  }
+
+  function toggleFileGuide(dossierId) {
+    const g = FILE_AUDIO_GUIDES[dossierId];
+    if (!g) return;
+    if (activeGuideId === dossierId && !audioMuted) {
+      stopFileGuide();
+      return;
+    }
+    if (audioMuted) {
+      audioMuted = false;
+      cinemaVoice.setMuted(false);
+      periodMusic.setMuted(false);
+      ambience.setMuted(false);
+      ambience.unlock();
+      ambience.setScene(resolveWeimarAmbience());
+    }
+    clearCinemaTimer();
+    activeGuideId = dossierId;
+    wakeWeimarAudio();
+    ambience.unlock();
+    periodMusic.setDucked(true);
+    ambience.setDucked(true);
+    updateWeimarGuideBtn();
+    cinemaVoice.play(g.clip, {
+      onEnded: () => {
+        if (activeGuideId === dossierId) {
+          activeGuideId = '';
+          periodMusic.setDucked(false);
+          ambience.setDucked(false);
+          updateWeimarGuideBtn();
+        }
+      },
+      onError: () => {
+        if (activeGuideId === dossierId) {
+          activeGuideId = '';
+          periodMusic.setDucked(false);
+          ambience.setDucked(false);
+          updateWeimarGuideBtn();
+        }
+      },
+    });
+  }
+
+  function resolveWeimarAmbience() {
+    if (mode === 'summary') return null;
+    if (mode === 'epilogue') return 'weimar_finale';
+    if (mode === 'cover' || mode === 'prologue') return 'weimar_1919';
+    const dId = CRISIS_DOSSIERS[idx]?.id;
+    if (dId === 'ruhr_1923' || dId === 'munich_1923') return 'weimar_1923';
+    if (dId === 'golden_1924') return 'weimar_1926';
+    if (dId === 'intrigue_1933') return 'weimar_1929';
+    return 'weimar_1919';
+  }
+
+  function clearCinemaTimer() {
+    if (cinemaAdvanceTimer) {
+      clearTimeout(cinemaAdvanceTimer);
+      cinemaAdvanceTimer = null;
+    }
+  }
+
+  function canAutoPush() {
+    return (
+      !destroyed &&
+      !previewAll &&
+      !autoPushPaused &&
+      !shellEl?.classList.contains('hh-er-bda-mode')
+    );
+  }
+
+  function advanceToNextDossierOrEpilogue() {
+    cinemaVoice.stop();
+    periodMusic.setDucked(false);
+    ambience.setDucked(false);
+    cooldown.reset();
+    stepReminder = '';
+    article48PanelOpen = false;
+    if (idx + 1 < CRISIS_DOSSIERS.length) {
+      idx++;
+      lastWaitShown = -1;
+      hintCtrl.enterStage(CRISIS_DOSSIERS[idx].id, CRISIS_DOSSIERS[idx].shortTab);
+      ambience.setScene(resolveWeimarAmbience());
+      persistState();
+      render();
+    } else {
+      startCinema('epilogue');
+    }
+  }
+
+  const doorPush = createDoorwayPushController({
+    durationMs: 3200,
+    canAutoPush,
+    onAdvance: () => {
+      if (!destroyed && mode === 'desk') advanceToNextDossierOrEpilogue();
+    },
+  });
+
+  function renderWcdDoorPushHTML() {
+    const nextLabel =
+      idx + 1 < CRISIS_DOSSIERS.length
+        ? `Open File ${idx + 2} (${CRISIS_DOSSIERS[idx + 1].year})`
+        : 'Watch 1933 Archive Conclusion';
+    const line =
+      idx + 1 < CRISIS_DOSSIERS.length
+        ? `Filing dossier ${idx + 1} — opening the ${CRISIS_DOSSIERS[idx + 1].year} Chancellery telegram…`
+        : 'All five crisis files verified — stepping into the 1933 archive conclusion…';
+    const ps = doorPush.getState();
+    return renderDoorwayPushBannerHTML({
+      active: Boolean(ps.active),
+      line,
+      continueLabel: nextLabel,
+      continueId: 'wcd-next-btn',
+      continueClass: 'wcd-next-btn',
+      stayAttrs: 'data-hh-cancel-push="1"',
+    });
+  }
 
   const hintStagesCfg = {};
   CRISIS_DOSSIERS.forEach((c) => {
@@ -1705,7 +2399,10 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
       render();
     },
   });
-  softTimer.start();
+  let hasSessionAwardedXp = Boolean(persisted?.xpAwarded);
+  if (mode === 'desk') {
+    softTimer.start();
+  }
 
   const cooldown = createDiagnosticCooldown({
     cooldownSeconds: 6,
@@ -1732,13 +2429,16 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
     const d = CRISIS_DOSSIERS[idx];
     const isSolved = Boolean(answeredMap[d.id]);
     if (isSolved) return;
-    shellEl.querySelectorAll('.wcd-opt-btn').forEach((btn) => {
-      btn.disabled = disabled;
-    });
+    shellEl
+      .querySelectorAll('.wcd-opt-btn, .wcd-switch-btn, .wcd-ruhr-slot, .wcd-token-chip, .wcd-mini-toggle, .wcd-party-btn')
+      .forEach((btn) => {
+        btn.disabled = disabled;
+      });
     const submitBtn = shellEl.querySelector('#wcd-submit-btn');
     if (submitBtn) {
       const sel = selections[d.id] || {};
-      const ready = Number.isInteger(sel.policyIdx) && Number.isInteger(sel.factorIdx);
+      const tactile = evaluateTactileStep2A(d, sel);
+      const ready = tactile.ready && Number.isInteger(sel.factorIdx);
       submitBtn.disabled = disabled || !ready;
     }
   }
@@ -1763,8 +2463,37 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
 
   function playWeimarClip(clipId) {
     if (audioMuted) return;
+    clearCinemaTimer();
     periodMusic.setDucked(true);
-    cinemaVoice.play(clipId, () => periodMusic.setDucked(false));
+    ambience.setDucked(true);
+    cinemaVoice.play(clipId, () => {
+      periodMusic.setDucked(false);
+      ambience.setDucked(false);
+      if (!canAutoPush() || (mode !== 'prologue' && mode !== 'epilogue')) return;
+      cinemaAdvanceTimer = setTimeout(() => {
+        cinemaAdvanceTimer = null;
+        if (!canAutoPush()) return;
+        const isEnd = mode === 'epilogue';
+        const arr = isEnd ? WEIMAR_EPILOGUE : WEIMAR_PROLOGUE;
+        if (cinemaIdx < arr.length - 1) {
+          cinemaIdx += 1;
+          persistState();
+          render();
+          playWeimarClip(`${isEnd ? 'weimar_end' : 'weimar_pro'}_${cinemaIdx + 1}`);
+        } else if (isEnd) {
+          mode = 'summary';
+          ambience.setScene(null);
+          persistState();
+          render();
+        } else {
+          mode = 'desk';
+          hintCtrl.enterStage(CRISIS_DOSSIERS[idx].id, CRISIS_DOSSIERS[idx].shortTab);
+          ambience.setScene(resolveWeimarAmbience());
+          persistState();
+          render();
+        }
+      }, 1400);
+    });
   }
 
   function playSfx(fn) {
@@ -1795,11 +2524,16 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
   }
 
   function startCinema(targetMode) {
+    doorPush.clear();
+    clearCinemaTimer();
+    activeGuideId = '';
     cinemaVoice.stop();
     cooldown.reset();
     wakeWeimarAudio();
+    ambience.unlock();
     mode = targetMode;
     cinemaIdx = 0;
+    ambience.setScene(resolveWeimarAmbience());
     const clipPrefix = targetMode === 'epilogue' ? 'weimar_end' : 'weimar_pro';
     persistState();
     render();
@@ -1807,17 +2541,17 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
   }
 
   function resetAndReplay() {
+    doorPush.clear();
+    clearCinemaTimer();
     wakeWeimarAudio();
-    cinemaVoice.stop();
-    periodMusic.setDucked(false);
+    stopFileGuide();
     cooldown.reset();
     hintCtrl.reset();
     softTimer.reset();
-    softTimer.start();
+    softTimer.pause();
     clearPersistedState();
 
     idx = 0;
-    xpAwarded = false;
     timedOut = false;
     article48PanelOpen = false;
     stepReminder = '';
@@ -1829,6 +2563,7 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
     Object.keys(answeredMap).forEach((k) => delete answeredMap[k]);
     debriefState = { savedResponse: '', selectedChoice: '', submitted: false, selfChecks: [false, false] };
     mode = 'cover';
+    ambience.setScene(resolveWeimarAmbience());
     render();
     clearPersistedState();
   }
@@ -1839,8 +2574,10 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
     wakeWeimarAudio();
 
     const loupeId = `wcd-loupe-${d.id}`;
+    const clueFound = inspectedLoupes.has(loupeId);
     const sel = selections[d.id] || {};
-    if (!Number.isInteger(sel.policyIdx) || !Number.isInteger(sel.factorIdx)) return;
+    const tactile = evaluateTactileStep2A(d, sel);
+    if (!tactile.ready || !Number.isInteger(sel.factorIdx)) return;
 
     if (!inspectedLoupes.has(loupeId)) {
       stepReminder =
@@ -1850,9 +2587,8 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
     }
     stepReminder = '';
 
-    const policyOpt = d.policyOptions[sel.policyIdx];
     const factorOpt = d.factorOptions[sel.factorIdx];
-    const bothRight = Boolean(policyOpt?.correct && factorOpt?.correct);
+    const bothRight = Boolean(tactile.correct && factorOpt?.correct);
     const qId = generateQuestionId(unitId, d.year, d.title);
     const correctPolicy = d.policyOptions.find((o) => o.correct);
     const correctFactor = d.factorOptions.find((o) => o.correct);
@@ -1863,6 +2599,13 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
       hintCtrl.markSolved(d.id);
       cooldown.reset();
       playSfx(() => arcadeAudio.correct());
+      ambience.playSfx('door_rumble');
+      doorPush.trigger(
+        idx + 1 < CRISIS_DOSSIERS.length ? `desk:${idx + 1}` : 'epilogue',
+        idx + 1 < CRISIS_DOSSIERS.length
+          ? `Filing dossier ${idx + 1} — opening the ${CRISIS_DOSSIERS[idx + 1].year} Chancellery telegram…`
+          : 'All five crisis files verified — stepping into the 1933 archive conclusion…',
+      );
       recordQuestionResult(
         qId,
         true,
@@ -1882,10 +2625,10 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
 
     let feedback = d.wrongBothMsg;
     let misconceptionTag = `${d.shortTab}: re-check both the response and underlying structural weakness.`;
-    if (!policyOpt?.correct && factorOpt?.correct) {
+    if (!tactile.correct && factorOpt?.correct) {
       feedback = d.wrongPolicyMsg;
-      misconceptionTag = `${d.shortTab}: policy response did not match the evidence in the telegram.`;
-    } else if (policyOpt?.correct && !factorOpt?.correct) {
+      misconceptionTag = `${d.shortTab}: desk board setup did not match the evidence in the telegram.`;
+    } else if (tactile.correct && !factorOpt?.correct) {
       feedback = d.wrongFactorMsg;
       misconceptionTag = `${d.shortTab}: linked the wrong time period or structural weakness.`;
     }
@@ -1916,7 +2659,7 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
     const pIdx = d.policyOptions.findIndex((o) => o.correct);
     const fIdx = d.factorOptions.findIndex((o) => o.correct);
     inspectedLoupes.add(`wcd-loupe-${d.id}`);
-    selections[d.id] = { policyIdx: pIdx, factorIdx: fIdx };
+    selections[d.id] = { ...buildWinningTactileState(d), policyIdx: pIdx, factorIdx: fIdx };
     answeredMap[d.id] = { policyIdx: pIdx, factorIdx: fIdx, guided: true };
     solvedDossiers.add(d.id);
     stepReminder = '';
@@ -2141,6 +2884,171 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
     `;
   }
 
+  function renderTactileStep2AHTML(d, sel, solved, cooling) {
+    const dis = solved || cooling ? 'disabled' : '';
+    if (d.id === 'kapp_1920') {
+      const sw = sel.switches || {};
+      return `
+        <div class="wcd-tactile-board">
+          <span class="wcd-tactile-badge">⚡ Berlin Emergency Switchboard • Toggle Actions ON / OFF</span>
+          <div class="wcd-switch-grid">
+            ${KAPP_SWITCHES.map((s) => {
+              const on = Boolean(sw[s.id]);
+              const okCls = solved ? (s.correct ? 'is-locked-ok' : '') : on ? 'is-on' : '';
+              const pill = solved ? (s.correct ? '✓ ON' : 'OFF') : on ? '● ON' : 'OFF';
+              return `
+                <button type="button" class="wcd-switch-btn ${okCls}" data-wcd-switch="${s.id}" aria-pressed="${on}" ${dis}>
+                  <span><strong>${s.icon} ${s.label}</strong><br><small style="opacity:0.8;">${s.sub}</small></span>
+                  <span class="wcd-switch-pill">${pill}</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+    if (d.id === 'ruhr_1923') {
+      const slots = Array.isArray(sel.slots) && sel.slots.length === 3 ? sel.slots : ['', '', ''];
+      const activeSlot = Number.isInteger(sel.activeSlot) ? sel.activeSlot : 0;
+      const usedSet = new Set(slots.filter(Boolean));
+      const labelOf = (id) => RUHR_TOKENS.find((t) => t.id === id)?.label || '';
+      return `
+        <div class="wcd-tactile-board">
+          <span class="wcd-tactile-badge">🏦 1923–24 Economic Rescue Timeline • Place 3 Steps in Order</span>
+          <div class="wcd-slot-row">
+            ${RUHR_SLOT_LABELS.map((lbl, sIdx) => {
+              const val = slots[sIdx];
+              const cls = solved ? 'is-locked-ok' : val ? 'is-filled' : sIdx === activeSlot ? 'is-active' : '';
+              return `
+                <button type="button" class="wcd-ruhr-slot ${cls}" data-wcd-ruhr-slot="${sIdx}" ${dis}>
+                  <small>${lbl}</small>
+                  <span>${val ? `${solved ? '✓ ' : ''}${labelOf(val)}` : sIdx === activeSlot ? 'Tap a step below…' : '(Empty slot)'}</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+          <div class="wcd-token-tray" role="group" aria-label="1923–24 Economic Rescue Options">
+            ${RUHR_TOKENS.map((t) => {
+              const used = usedSet.has(t.id);
+              return `<button type="button" class="wcd-token-chip ${used ? 'is-used' : ''}" data-wcd-ruhr-tok="${t.id}" ${dis}>${used ? '● ' : '+ '}${t.label}</button>`;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+    if (d.id === 'munich_1923') {
+      const st = sel.stamps || {};
+      return `
+        <div class="wcd-tactile-board">
+          <span class="wcd-tactile-badge">⚖️ Bavarian Courtroom Audit • Stamp All 4 Claims</span>
+          ${MUNICH_CLAIMS.map((c, cIdx) => {
+            const val = st[c.id] || '';
+            return `
+              <div class="wcd-stamp-row">
+                <span><strong>${cIdx + 1}.</strong> ${c.text}</span>
+                <div class="wcd-stamp-btns">
+                  <button type="button" class="wcd-mini-toggle ${val === 'verified' ? (solved ? 'is-picked-ok' : 'is-picked-warn') : ''}" data-wcd-stamp="${c.id}:verified" aria-pressed="${val === 'verified'}" ${dis}>${val === 'verified' ? '✓ ' : ''}Verified</button>
+                  <button type="button" class="wcd-mini-toggle ${val === 'myth' ? (solved ? 'is-picked-ok' : 'is-picked-warn') : ''}" data-wcd-stamp="${c.id}:myth" aria-pressed="${val === 'myth'}" ${dis}>${val === 'myth' ? '✗ ' : ''}Myth</button>
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+    if (d.id === 'golden_1924') {
+      const v = sel.volcano || {};
+      return `
+        <div class="wcd-tactile-board">
+          <span class="wcd-tactile-badge">🌋 “Dancing on a Volcano” Sorter • Sort All 5 Evidence Slips</span>
+          ${VOLCANO_SLIPS.map((s) => {
+            const val = v[s.id] || '';
+            return `
+              <div class="wcd-volcano-row">
+                <span>${s.text}</span>
+                <div class="wcd-stamp-btns">
+                  <button type="button" class="wcd-mini-toggle ${val === 'surface' ? 'is-picked-ok' : ''}" data-wcd-volcano="${s.id}:surface" aria-pressed="${val === 'surface'}" ${dis}>${val === 'surface' ? '✓ ' : ''}Surface</button>
+                  <button type="button" class="wcd-mini-toggle ${val === 'volcano' ? 'is-picked-warn' : ''}" data-wcd-volcano="${s.id}:volcano" aria-pressed="${val === 'volcano'}" ${dis}>${val === 'volcano' ? '● ' : ''}Volcano</button>
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+    if (d.id === 'intrigue_1933') {
+      const coal = new Set(Array.isArray(sel.coalition) ? sel.coalition : []);
+      const totalSelected = REICHSTAG_PARTIES.reduce((acc, p) => (coal.has(p.id) ? acc + p.seats : acc), 0);
+      const hasMaj = totalSelected >= REICHSTAG_MAJORITY;
+      const pct = ((totalSelected / REICHSTAG_TOTAL) * 100).toFixed(1);
+      const note =
+        totalSelected === 0
+          ? 'Tap one or more parties below to test whether any single party or democratic alliance could reach 293 seats.'
+          : hasMaj
+            ? `${totalSelected} / 584 seats (${pct}%): crosses the 293 majority line.`
+            : `${totalSelected} / 584 seats (${pct}%): SHORT of 293 — Parliament is deadlocked without cross-party deals.`;
+      return `
+        <div class="wcd-tactile-board">
+          <span class="wcd-tactile-badge">CLASSROOM SEAT MODEL • REAL NOV 1932 REICHSTAG (584 SEATS • 293 FOR MAJORITY)</span>
+          <div class="wcd-seat-bar-wrap">
+            <div class="wcd-seat-bar-head">
+              <span>Selected Seats: ${totalSelected} / ${REICHSTAG_TOTAL}</span>
+              <span style="color:${totalSelected === 0 ? '#fde68a' : hasMaj ? '#86efac' : '#fca5a5'};">${hasMaj ? '✓ Majority (≥293)' : 'Need 293 for Majority'}</span>
+            </div>
+            <div class="wcd-seat-track" aria-hidden="true">
+              ${REICHSTAG_PARTIES.filter((p) => coal.has(p.id))
+                .map(
+                  (p) =>
+                    `<div class="wcd-seat-seg" style="width:${((p.seats / REICHSTAG_TOTAL) * 100).toFixed(2)}%;background:${p.color};" title="${p.name}: ${p.seats}"></div>`,
+                )
+                .join('')}
+              <div class="wcd-seat-majority-line" title="293 seats majority line"></div>
+            </div>
+            <p class="wcd-seat-note">${note}</p>
+          </div>
+          <div class="wcd-party-grid">
+            ${REICHSTAG_PARTIES.map((p) => {
+              const act = coal.has(p.id);
+              return `
+                <button type="button" class="wcd-party-btn ${act ? 'is-active' : ''}" data-wcd-party="${p.id}" aria-pressed="${act}" ${dis}>
+                  <span>${act ? '✓ ' : ''}${p.name}</span>
+                  <small>${p.seats} seats</small>
+                </button>
+              `;
+            }).join('')}
+          </div>
+          <p class="wcd-part-label" style="margin:6px 0 2px;">Now stamp how Hitler actually became Chancellor (30 Jan 1933):</p>
+          <div class="wcd-opt-list">
+            ${d.policyOptions
+              .map((opt, oIdx) => {
+                const cls = solved
+                  ? opt.correct
+                    ? 'is-correct'
+                    : answeredMap[d.id]?.policyIdx === oIdx
+                      ? 'is-wrong'
+                      : ''
+                  : sel.policyIdx === oIdx
+                    ? 'is-selected'
+                    : '';
+                return `
+                  <button type="button"
+                          class="wcd-opt-btn ${cls}"
+                          data-wcd-policy="${oIdx}"
+                          aria-pressed="${sel.policyIdx === oIdx}"
+                          ${dis}>
+                    <span class="wcd-opt-key">${String.fromCharCode(65 + oIdx)}</span>
+                    <span>${opt.label}</span>
+                  </button>
+                `;
+              })
+              .join('')}
+          </div>
+        </div>
+      `;
+    }
+    return '';
+  }
+
   function renderDeskBodyHTML() {
     const d = CRISIS_DOSSIERS[idx];
     const loupeId = `wcd-loupe-${d.id}`;
@@ -2148,7 +3056,8 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
     const solved = Boolean(answeredMap[d.id]);
     const sel = selections[d.id] || {};
     const cooling = cooldown.isCoolingDown();
-    const readyToSubmit = Number.isInteger(sel.policyIdx) && Number.isInteger(sel.factorIdx);
+    const tactile = evaluateTactileStep2A(d, sel);
+    const readyToSubmit = tactile.ready && Number.isInteger(sel.factorIdx);
 
     const caseItems = CRISIS_DOSSIERS.map((item, itemIdx) => ({
       collected: solvedDossiers.has(item.id),
@@ -2174,11 +3083,28 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
             <span>Art. 48 notes read (Optional): <strong>${article48Log.size}</strong></span>
             <span class="wcd-music-pill"><i class="fa-solid fa-music" aria-hidden="true"></i> ${periodMusic.getTrackLabel()}</span>
           </div>
-          <button type="button" id="wcd-art48-btn" class="wcd-art48-toggle ${article48PanelOpen ? 'is-active' : ''}">
-            <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
-            <span>Article 48 Trade-Off Note</span>
-          </button>
+          <div class="wcd-status-actions">
+            ${
+              FILE_AUDIO_GUIDES[d.id]
+                ? `<button type="button" class="wcd-guide-btn ${activeGuideId === d.id && !audioMuted ? 'is-playing' : ''}" data-wcd-guide="${d.id}" aria-pressed="${activeGuideId === d.id && !audioMuted}">
+                     ${activeGuideId === d.id && !audioMuted ? '⏹ Stop File Briefing' : '🎧 Listen to File Briefing'}
+                   </button>`
+                : ''
+            }
+            <button type="button" id="wcd-art48-btn" class="wcd-art48-toggle ${article48PanelOpen ? 'is-active' : ''}">
+              <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+              <span>Article 48 Trade-Off Note</span>
+            </button>
+          </div>
         </div>
+        ${
+          FILE_AUDIO_GUIDES[d.id]
+            ? `<details class="wcd-guide-script">
+                 <summary>Read historian briefing script</summary>
+                 <p>${FILE_AUDIO_GUIDES[d.id].script}</p>
+               </details>`
+            : ''
+        }
 
         ${
           article48PanelOpen
@@ -2205,31 +3131,7 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
 
             <div class="wcd-part-box">
               <p class="wcd-part-label">${d.policyPrompt}</p>
-              <div class="wcd-opt-list">
-                ${d.policyOptions
-                  .map((opt, oIdx) => {
-                    const cls = solved
-                      ? opt.correct
-                        ? 'is-correct'
-                        : answeredMap[d.id]?.policyIdx === oIdx
-                          ? 'is-wrong'
-                          : ''
-                      : sel.policyIdx === oIdx
-                        ? 'is-selected'
-                        : '';
-                    return `
-                      <button type="button"
-                              class="wcd-opt-btn ${cls}"
-                              data-wcd-policy="${oIdx}"
-                              aria-pressed="${sel.policyIdx === oIdx}"
-                              ${solved || cooling ? 'disabled' : ''}>
-                        <span class="wcd-opt-key">${String.fromCharCode(65 + oIdx)}</span>
-                        <span>${opt.label}</span>
-                      </button>
-                    `;
-                  })
-                  .join('')}
-              </div>
+              ${renderTactileStep2AHTML(d, sel, solved, cooling)}
             </div>
 
             <div class="wcd-part-box">
@@ -2298,14 +3200,7 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
                 <strong style="display:block;margin-bottom:4px;">${d.verdictHeadline}</strong>
                 <p style="margin:0 0 8px 0;">${d.verdictText}</p>
                 <p style="margin:0;font-size:0.84rem;"><strong>Key Historical Takeaway:</strong> ${d.examNote}</p>
-                <button type="button" class="wcd-next-btn" id="wcd-next-btn">
-                  <span>${
-                    idx + 1 < CRISIS_DOSSIERS.length
-                      ? `Open File ${idx + 2} (${CRISIS_DOSSIERS[idx + 1].year})`
-                      : 'Watch 1933 Archive Conclusion'
-                  }</span>
-                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                </button>
+                ${renderWcdDoorPushHTML()}
               </div>
             `
                 : ''
@@ -2321,11 +3216,14 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
   }
 
   function renderSummaryBodyHTML() {
-    wakeWeimarAudio();
-    if (!xpAwarded && solvedDossiers.size > 0) {
-      xpAwarded = true;
-      window.hhAwardXp?.({ amount: 30, source: 'weimar_desk', unitId });
-      persistState();
+    if (solvedDossiers.size >= CRISIS_DOSSIERS.length) {
+      softTimer.pause();
+      if (!xpAwarded && !hasSessionAwardedXp) {
+        xpAwarded = true;
+        hasSessionAwardedXp = true;
+        window.hhAwardXp?.({ amount: 30, source: 'weimar_desk', unitId });
+        persistState();
+      }
     }
 
     const isKs3 = activeStageMode === 'ks3';
@@ -2393,7 +3291,7 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
         disciplinaryRule:
           'Weigh immediate triggers alongside deeper structural weaknesses instead of picking one single cause.',
       },
-      verificationPhrase: VERIFICATION_PHRASE,
+      verificationPhrase: solvedDossiers.size >= CRISIS_DOSSIERS.length ? VERIFICATION_PHRASE : '',
       verificationSlotLabel: VERIFICATION_SLOT_LABEL,
       unitBridge,
       savedResponse: debriefState.savedResponse,
@@ -2462,7 +3360,7 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
         '- Nov 1923 Munich Putsch: Judge Neithardt jailed Hitler ~9 months; Mein Kampf and Bamberg (1926) shifted tactics.',
         '- 1924–29 Recovery: Dawes, Locarno, League (1926), Kellogg-Briand (1928), Young (1929) relied on short-term US loans.',
         '- 30 Jan 1933: Wall Street Crash (~6m jobless), 66 presidential Article 48 decrees by 1932, and Schröder Villa deal brought Hitler in legally.',
-        `Verification Phrase: ${VERIFICATION_PHRASE}`,
+        `Verification Phrase: ${solvedDossiers.size >= CRISIS_DOSSIERS.length ? VERIFICATION_PHRASE : '(Complete all 5 dossiers to unlock)'}`,
       ];
       if (debriefState.selectedChoice || debriefState.savedResponse) {
         lines.push(`My Takeaway: ${[debriefState.selectedChoice, debriefState.savedResponse].filter(Boolean).join(' — ')}`);
@@ -2549,7 +3447,20 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
       audioMuted = !audioMuted;
       cinemaVoice.setMuted(audioMuted);
       periodMusic.setMuted(audioMuted);
-      if (audioMuted) periodMusic.setDucked(false);
+      ambience.setMuted(audioMuted);
+      if (audioMuted) {
+        activeGuideId = '';
+        periodMusic.setDucked(false);
+        ambience.setDucked(false);
+      } else {
+        ambience.unlock();
+        ambience.setScene(resolveWeimarAmbience());
+      }
+      render();
+    });
+
+    shellEl.querySelector('[data-hh-cancel-push]')?.addEventListener('click', () => {
+      doorPush.cancel();
       render();
     });
 
@@ -2557,8 +3468,12 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
 
     shellEl.querySelectorAll('[data-wcd-mode]').forEach((btn) => {
       btn.addEventListener('click', () => {
+        doorPush.clear();
+        clearCinemaTimer();
+        activeGuideId = '';
         cinemaVoice.stop();
         periodMusic.setDucked(false);
+        ambience.setDucked(false);
         cooldown.reset();
         stepReminder = '';
         mode = btn.getAttribute('data-wcd-mode') || 'desk';
@@ -2567,6 +3482,8 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
         }
         persistState();
         wakeWeimarAudio();
+        ambience.unlock();
+        ambience.setScene(resolveWeimarAmbience());
         render();
       });
     });
@@ -2577,21 +3494,28 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
 
     shellEl.querySelectorAll('[data-wcd-dossier]').forEach((btn) => {
       btn.addEventListener('click', () => {
+        const nextIdx = parseInt(btn.getAttribute('data-wcd-dossier'), 10);
+        if (Number.isNaN(nextIdx)) return;
+        if (mode === 'desk' && nextIdx === idx) return;
+        doorPush.clear();
+        clearCinemaTimer();
+        activeGuideId = '';
         cinemaVoice.stop();
         periodMusic.setDucked(false);
+        ambience.setDucked(false);
         cooldown.reset();
-        const nextIdx = parseInt(btn.getAttribute('data-wcd-dossier'), 10);
-        if (!Number.isNaN(nextIdx)) {
-          idx = nextIdx;
-          stepReminder = '';
-          article48PanelOpen = false;
-          lastWaitShown = -1;
-          mode = 'desk';
-          hintCtrl.enterStage(CRISIS_DOSSIERS[idx].id, CRISIS_DOSSIERS[idx].shortTab);
-          persistState();
-          wakeWeimarAudio();
-          render();
-        }
+        idx = nextIdx;
+        stepReminder = '';
+        article48PanelOpen = false;
+        lastWaitShown = -1;
+        mode = 'desk';
+        softTimer.start();
+        hintCtrl.enterStage(CRISIS_DOSSIERS[idx].id, CRISIS_DOSSIERS[idx].shortTab);
+        persistState();
+        wakeWeimarAudio();
+        ambience.unlock();
+        ambience.setScene(resolveWeimarAmbience());
+        render();
       });
     });
 
@@ -2620,11 +3544,17 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
     });
 
     shellEl.querySelector('#wcd-open-summary-btn')?.addEventListener('click', () => {
+      activeGuideId = '';
       cinemaVoice.stop();
       periodMusic.setDucked(false);
+      ambience.setDucked(false);
       mode = 'summary';
       persistState();
       render();
+    });
+
+    shellEl.querySelectorAll('[data-wcd-guide]').forEach((btn) => {
+      btn.addEventListener('click', () => toggleFileGuide(btn.getAttribute('data-wcd-guide')));
     });
 
     shellEl.querySelector('#wcd-art48-btn')?.addEventListener('click', () => {
@@ -2646,6 +3576,103 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
       });
     });
 
+    shellEl.querySelectorAll('[data-wcd-switch]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const d = CRISIS_DOSSIERS[idx];
+        if (!d || answeredMap[d.id] || cooldown.isCoolingDown()) return;
+        const key = btn.getAttribute('data-wcd-switch');
+        const prev = selections[d.id] || {};
+        const sw = { ...(prev.switches || {}) };
+        sw[key] = !sw[key];
+        selections[d.id] = { ...prev, switches: sw };
+        playSfx(() => arcadeAudio.click?.());
+        persistState();
+        render();
+      });
+    });
+
+    shellEl.querySelectorAll('[data-wcd-ruhr-slot]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const d = CRISIS_DOSSIERS[idx];
+        if (!d || answeredMap[d.id] || cooldown.isCoolingDown()) return;
+        const sIdx = parseInt(btn.getAttribute('data-wcd-ruhr-slot'), 10);
+        if (Number.isNaN(sIdx)) return;
+        const prev = selections[d.id] || {};
+        const slots = Array.isArray(prev.slots) && prev.slots.length === 3 ? [...prev.slots] : ['', '', ''];
+        if (slots[sIdx]) slots[sIdx] = '';
+        selections[d.id] = { ...prev, slots, activeSlot: sIdx };
+        persistState();
+        render();
+      });
+    });
+
+    shellEl.querySelectorAll('[data-wcd-ruhr-tok]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const d = CRISIS_DOSSIERS[idx];
+        if (!d || answeredMap[d.id] || cooldown.isCoolingDown()) return;
+        const tok = btn.getAttribute('data-wcd-ruhr-tok');
+        const prev = selections[d.id] || {};
+        const slots = Array.isArray(prev.slots) && prev.slots.length === 3 ? [...prev.slots] : ['', '', ''];
+        let activeSlot = Number.isInteger(prev.activeSlot) ? prev.activeSlot : 0;
+        const existingIdx = slots.indexOf(tok);
+        if (existingIdx >= 0) slots[existingIdx] = '';
+        slots[activeSlot] = tok;
+        const nextEmpty = slots.findIndex((x) => !x);
+        activeSlot = nextEmpty >= 0 ? nextEmpty : activeSlot;
+        selections[d.id] = { ...prev, slots, activeSlot };
+        playSfx(() => arcadeAudio.click?.());
+        persistState();
+        render();
+      });
+    });
+
+    shellEl.querySelectorAll('[data-wcd-stamp]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const d = CRISIS_DOSSIERS[idx];
+        if (!d || answeredMap[d.id] || cooldown.isCoolingDown()) return;
+        const [cid, val] = (btn.getAttribute('data-wcd-stamp') || '').split(':');
+        if (!cid || !val) return;
+        const prev = selections[d.id] || {};
+        const stamps = { ...(prev.stamps || {}), [cid]: val };
+        selections[d.id] = { ...prev, stamps };
+        playSfx(() => arcadeAudio.click?.());
+        persistState();
+        render();
+      });
+    });
+
+    shellEl.querySelectorAll('[data-wcd-volcano]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const d = CRISIS_DOSSIERS[idx];
+        if (!d || answeredMap[d.id] || cooldown.isCoolingDown()) return;
+        const [sid, val] = (btn.getAttribute('data-wcd-volcano') || '').split(':');
+        if (!sid || !val) return;
+        const prev = selections[d.id] || {};
+        const volcano = { ...(prev.volcano || {}), [sid]: val };
+        selections[d.id] = { ...prev, volcano };
+        playSfx(() => arcadeAudio.click?.());
+        persistState();
+        render();
+      });
+    });
+
+    shellEl.querySelectorAll('[data-wcd-party]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const d = CRISIS_DOSSIERS[idx];
+        if (!d || answeredMap[d.id] || cooldown.isCoolingDown()) return;
+        const pid = btn.getAttribute('data-wcd-party');
+        if (!pid) return;
+        const prev = selections[d.id] || {};
+        const nextSet = new Set(Array.isArray(prev.coalition) ? prev.coalition : []);
+        if (nextSet.has(pid)) nextSet.delete(pid);
+        else nextSet.add(pid);
+        selections[d.id] = { ...prev, coalition: [...nextSet] };
+        playSfx(() => arcadeAudio.click?.());
+        persistState();
+        render();
+      });
+    });
+
     shellEl.querySelectorAll('[data-wcd-factor]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const d = CRISIS_DOSSIERS[idx];
@@ -2660,21 +3687,10 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
     shellEl.querySelector('#wcd-submit-btn')?.addEventListener('click', submitDecision);
 
     shellEl.querySelector('#wcd-next-btn')?.addEventListener('click', () => {
-      cinemaVoice.stop();
-      periodMusic.setDucked(false);
-      cooldown.reset();
-      stepReminder = '';
-      article48PanelOpen = false;
+      doorPush.clear();
       wakeWeimarAudio();
-      if (idx + 1 < CRISIS_DOSSIERS.length) {
-        idx++;
-        lastWaitShown = -1;
-        hintCtrl.enterStage(CRISIS_DOSSIERS[idx].id, CRISIS_DOSSIERS[idx].shortTab);
-        persistState();
-        render();
-      } else {
-        startCinema('epilogue');
-      }
+      ambience.unlock();
+      advanceToNextDossierOrEpilogue();
     });
 
     shellEl.querySelector('#wcd-replay-btn')?.addEventListener('click', resetAndReplay);
@@ -2684,12 +3700,16 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
   function teardown() {
     if (destroyed) return;
     destroyed = true;
+    doorPush.destroy();
+    clearCinemaTimer();
+    activeGuideId = '';
     if (disconnectObserver) {
       disconnectObserver.disconnect();
       disconnectObserver = null;
     }
     softTimer.destroy();
     cooldown.destroy();
+    ambience.destroy();
     cinemaVoice.destroy();
     periodMusic.destroy();
     if (typeof document !== 'undefined') {
@@ -2710,6 +3730,7 @@ export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
   if (mode === 'desk') {
     hintCtrl.enterStage(CRISIS_DOSSIERS[idx].id, CRISIS_DOSSIERS[idx].shortTab);
   }
+  ambience.setScene(resolveWeimarAmbience());
   render();
 
   return teardown;

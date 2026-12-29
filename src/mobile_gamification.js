@@ -256,9 +256,10 @@ function ensureGamificationStyles() {
     #hh-xp-toast {
       position: fixed;
       top: auto;
-      bottom: max(18px, env(safe-area-inset-bottom, 0px));
+      bottom: max(76px, calc(env(safe-area-inset-bottom, 0px) + 68px));
       right: 18px;
       left: auto;
+      pointer-events: none;
       transform: translateY(10px) scale(0.96);
       z-index: 10075;
       background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);

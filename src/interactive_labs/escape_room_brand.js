@@ -372,11 +372,20 @@ if (typeof window !== 'undefined') {
 export function createEscapeCinemaVoicePlayer(initialHostEl = null) {
   let activeEl = null;
   let lastClipId = '';
+  let lastOnEnded = null;
   let muted = false;
   let boundHostEl = initialHostEl || null;
   let autoDetectedHostEl = null;
 
+  const emitVoiceState = (playing) => {
+    if (typeof window === 'undefined') return;
+    try {
+      window.dispatchEvent(new CustomEvent('hh-escape-voice-state', { detail: { playing: Boolean(playing) } }));
+    } catch (_) {}
+  };
+
   const stop = () => {
+    const hadActive = Boolean(activeEl);
     if (activeEl) {
       try {
         activeEl.onended = null;
@@ -388,6 +397,7 @@ export function createEscapeCinemaVoicePlayer(initialHostEl = null) {
       activeEl = null;
     }
     autoDetectedHostEl = null;
+    if (hadActive) emitVoiceState(false);
   };
 
   const entry = {
@@ -404,7 +414,7 @@ export function createEscapeCinemaVoicePlayer(initialHostEl = null) {
     boundHostEl = el || null;
   };
 
-  const play = (clipId, onEnded = null) => {
+  const play = (clipId, onEndedOrOpts = null) => {
     // Stop all other cinema voice players so clips never overlap across views/instances
     activeCinemaVoicePlayers.forEach((other) => {
       if (other !== entry) {
@@ -415,7 +425,15 @@ export function createEscapeCinemaVoicePlayer(initialHostEl = null) {
     });
     stop();
     if (!clipId) return;
+    const endCb =
+      typeof onEndedOrOpts === 'function'
+        ? onEndedOrOpts
+        : typeof onEndedOrOpts?.onEnded === 'function'
+          ? onEndedOrOpts.onEnded
+          : null;
+    const errCb = typeof onEndedOrOpts?.onError === 'function' ? onEndedOrOpts.onError : null;
     lastClipId = clipId;
+    lastOnEnded = onEndedOrOpts;
     if (muted || typeof Audio === 'undefined') return;
     if (boundHostEl && !boundHostEl.isConnected) return;
 
@@ -428,21 +446,32 @@ export function createEscapeCinemaVoicePlayer(initialHostEl = null) {
     el.onended = () => {
       if (activeEl === el) {
         activeEl = null;
-        if (typeof onEnded === 'function') onEnded();
+        emitVoiceState(false);
+        if (endCb) endCb();
       }
     };
     el.onerror = () => {
-      if (activeEl === el) activeEl = null;
+      if (activeEl === el) {
+        activeEl = null;
+        emitVoiceState(false);
+        if (errCb) errCb();
+        else if (endCb) endCb();
+      }
     };
     activeEl = el;
     ensureCinemaDisconnectWatcher();
+    emitVoiceState(true);
     el.play().catch(() => {
-      if (activeEl === el) activeEl = null;
+      if (activeEl === el) {
+        activeEl = null;
+        emitVoiceState(false);
+        if (errCb) errCb();
+      }
     });
   };
 
   const replay = () => {
-    if (lastClipId) play(lastClipId);
+    if (lastClipId) play(lastClipId, lastOnEnded);
   };
 
   const setMuted = (flag) => {
@@ -489,6 +518,7 @@ let activeReadAloudAudio = null;
 let activeReadAloudBtn = null;
 
 export function stopEscapeReadAloud() {
+  const hadActive = Boolean(activeReadAloudAudio);
   if (activeReadAloudAudio) {
     try {
       activeReadAloudAudio.onended = null;
@@ -508,6 +538,11 @@ export function stopEscapeReadAloud() {
     activeReadAloudBtn.classList.remove('is-speaking');
     activeReadAloudBtn.setAttribute('aria-pressed', 'false');
     activeReadAloudBtn = null;
+  }
+  if (hadActive && typeof window !== 'undefined') {
+    try {
+      window.dispatchEvent(new CustomEvent('hh-escape-voice-state', { detail: { playing: false } }));
+    } catch (_) {}
   }
 }
 
@@ -534,6 +569,9 @@ export function speakEscapeSourceText(_text = '', { audioUrl = '', btnEl = null 
     if (activeReadAloudAudio === audio) stopEscapeReadAloud();
   };
   activeReadAloudAudio = audio;
+  try {
+    window.dispatchEvent(new CustomEvent('hh-escape-voice-state', { detail: { playing: true } }));
+  } catch (_) {}
   audio.play().catch(() => {
     if (activeReadAloudAudio === audio) stopEscapeReadAloud();
   });
@@ -568,14 +606,16 @@ export function renderGlossaryTermHTML(term, definition) {
 }
 
 export function renderEscapeA11yToolbarHTML({
-  bdaMode = false,
-  lineFocus = false,
-  timerHidden = false,
+  bdaMode = undefined,
+  lineFocus = undefined,
+  timerHidden = undefined,
   showTimerToggle = true,
 } = {}) {
-  const bdaActive = Boolean(bdaMode);
-  const focusActive = Boolean(lineFocus);
-  const timerActive = Boolean(timerHidden);
+  const bdaActive = bdaMode === undefined ? readStorageFlag(A11Y_STORAGE_KEYS.bda, false) : Boolean(bdaMode);
+  const focusActive =
+    lineFocus === undefined ? readStorageFlag(A11Y_STORAGE_KEYS.lineFocus, false) : Boolean(lineFocus);
+  const timerActive =
+    timerHidden === undefined ? readStorageFlag(A11Y_STORAGE_KEYS.hideTimer, false) : Boolean(timerHidden);
   return `
     <div class="hh-er-a11y-bar" role="toolbar" aria-label="Reading and Focus Options">
       <button type="button"
@@ -612,7 +652,7 @@ export function renderEscapeA11yToolbarHTML({
 
 export function bindEscapeA11yDelegation(
   rootEl,
-  { onToggleBda = null, onToggleLineFocus = null, onToggleTimer = null } = {},
+  { onToggleBda = null, onToggleLineFocus = null, onToggleTimer = null, onToggleExtraTime = null } = {},
 ) {
   if (!rootEl) return;
 
@@ -678,6 +718,14 @@ export function bindEscapeA11yDelegation(
       return;
     }
 
+    const extraBtn = e.target.closest('[data-hh-timer-extra]');
+    if (extraBtn) {
+      if (typeof onToggleExtraTime === 'function') {
+        onToggleExtraTime();
+      }
+      return;
+    }
+
     const glossaryBtn = e.target.closest('[data-hh-glossary]');
     if (glossaryBtn) {
       const wrap = glossaryBtn.closest('.hh-er-glossary-wrap');
@@ -738,8 +786,9 @@ export function createSoftPacingTimer({
 } = {}) {
   const targetSec = Math.max(60, Math.round((Number(targetMinutes) || 20) * 60));
   let elapsedSec = 0;
-  let hidden = Boolean(startHidden || readStorageFlag(A11Y_STORAGE_KEYS.hideTimer, false));
-  let hasExtraTime = Boolean(extraTime || hidden);
+  const storedHideTimer = readStorageFlag(A11Y_STORAGE_KEYS.hideTimer, false);
+  let hidden = Boolean(startHidden || storedHideTimer);
+  let hasExtraTime = Boolean(extraTime || storedHideTimer);
   let targetReachedFired = false;
   let intervalId = null;
 
@@ -959,7 +1008,9 @@ export function createThreeTierHintController({
     rec.completed = true;
     rec.completionMode =
       rec.revealedTier === 0
-        ? 'independent'
+        ? rec.wrongAttempts > 0
+          ? 'self_corrected'
+          : 'independent'
         : rec.revealedTier === 1
           ? 'nudge'
           : rec.revealedTier === 2
@@ -972,25 +1023,46 @@ export function createThreeTierHintController({
 
   const getTelemetrySummary = () => {
     const stageList = Object.values(store).map((rec) => computeStageState(rec.stageId));
-    const independentCount = stageList.filter((s) => s.completed && s.completionMode === 'independent').length;
-    const nudgeCount = stageList.filter((s) => s.completed && s.completionMode === 'nudge').length;
+    const firstTryStages = stageList
+      .filter((s) => s.completed && s.completionMode === 'independent')
+      .map((s) => s.label);
+    const selfCorrectedStages = stageList
+      .filter((s) => s.completed && s.completionMode === 'self_corrected')
+      .map((s) => s.label);
+    const nudgeStages = stageList
+      .filter((s) => s.completed && s.completionMode === 'nudge')
+      .map((s) => s.label);
+    const independentCount = firstTryStages.length;
+    const selfCorrectedCount = selfCorrectedStages.length;
+    const nudgeCount = nudgeStages.length;
     const modelledCount = stageList.filter((s) => s.completed && s.completionMode === 'modelled').length;
     const guidedCount = stageList.filter((s) => s.completed && s.completionMode === 'guided').length;
     const scaffoldedCount = nudgeCount + modelledCount + guidedCount;
-    const strengths = stageList
-      .filter((s) => s.completed && (s.completionMode === 'independent' || s.completionMode === 'nudge'))
-      .map((s) => s.label);
-    const allMisconceptions = stageList.flatMap((s) => s.misconceptions || []);
+    const strengths = [...firstTryStages, ...selfCorrectedStages, ...nudgeStages];
+    const misconceptions = stageList
+      .filter((s) => Array.isArray(s.misconceptions) && s.misconceptions.length > 0)
+      .map((s) => {
+        const msg = String(s.misconceptions[0] || '').trim();
+        const label = String(s.label || s.stageId || '').trim();
+        if (!label) return msg;
+        return msg.toLowerCase().startsWith(label.toLowerCase()) ? msg : `${label}: ${msg}`;
+      })
+      .filter(Boolean);
     return {
       stages: stageList,
       totalStages: stageList.length,
       independentCount,
+      selfCorrectedCount,
       nudgeCount,
       modelledCount,
       guidedCount,
       scaffoldedCount,
+      firstTryStages,
+      selfCorrectedStages,
+      nudgeStages,
       strengths,
-      topMisconception: allMisconceptions[0] || '',
+      misconceptions,
+      topMisconception: misconceptions[0] || '',
     };
   };
 
@@ -1184,6 +1256,7 @@ export function renderDiagnosticCooldownHTML({
    ========================================================================== */
 const COMPLETION_LABELS = {
   independent: { text: 'Solved Independently', cls: 'is-independent' },
+  self_corrected: { text: 'Self-Corrected (No Hints)', cls: 'is-self-corrected' },
   nudge: { text: 'Archivist Nudge', cls: 'is-nudge' },
   modelled: { text: 'Worked Example', cls: 'is-modelled' },
   guided: { text: 'Guided Walkthrough', cls: 'is-guided' },
@@ -1210,17 +1283,39 @@ export function renderAutomatedSelfDebriefHTML({
   const stageRows = Array.isArray(telemetry.stages) ? telemetry.stages : [];
   const completedRows = stageRows.filter((s) => s.completed);
   const allComplete = stageRows.length > 0 && completedRows.length === stageRows.length;
+  const firstTryStages = Array.isArray(telemetry.firstTryStages)
+    ? telemetry.firstTryStages
+    : stageRows.filter((s) => s.completed && s.completionMode === 'independent').map((s) => s.label || s.stageId);
+  const selfCorrectedStages = Array.isArray(telemetry.selfCorrectedStages)
+    ? telemetry.selfCorrectedStages
+    : stageRows.filter((s) => s.completed && s.completionMode === 'self_corrected').map((s) => s.label || s.stageId);
+  const nudgeStages = Array.isArray(telemetry.nudgeStages)
+    ? telemetry.nudgeStages
+    : stageRows.filter((s) => s.completed && s.completionMode === 'nudge').map((s) => s.label || s.stageId);
+  const strengthParts = [];
+  if (firstTryStages.length > 0) strengthParts.push(`Solved first-try on: ${firstTryStages.join(', ')}.`);
+  if (selfCorrectedStages.length > 0) strengthParts.push(`Self-corrected from evidence on: ${selfCorrectedStages.join(', ')}.`);
+  if (nudgeStages.length > 0) strengthParts.push(`Cracked with a light nudge on: ${nudgeStages.join(', ')}.`);
   const strengthsText =
-    Array.isArray(telemetry.strengths) && telemetry.strengths.length > 0
-      ? `Strong independent/scaffolded reasoning on: ${telemetry.strengths.join(', ')}.`
-      : allComplete
-        ? 'Completed the full historical investigation and reviewed every evidence file.'
-        : completedRows.length > 0
-          ? `Progress saved on ${completedRows.length} of ${stageRows.length} stages — finish the remaining locks to earn your full report.`
-          : 'No locks completed yet — return to any stage above to investigate and unlock it.';
-  const misconceptionText = telemetry.topMisconception
-    ? `Check again: ${telemetry.topMisconception}`
-    : 'No repeated misconception flags recorded across your investigation.';
+    strengthParts.length > 0
+      ? strengthParts.join(' ')
+      : Array.isArray(telemetry.strengths) && telemetry.strengths.length > 0
+        ? `Strong independent/scaffolded reasoning on: ${telemetry.strengths.join(', ')}.`
+        : allComplete
+          ? 'Completed the full historical investigation and reviewed every evidence file.'
+          : completedRows.length > 0
+            ? `Progress saved on ${completedRows.length} of ${stageRows.length} stages — finish the remaining locks to earn your full report.`
+            : 'No locks completed yet — return to any stage above to investigate and unlock it.';
+  const misconceptionItems =
+    Array.isArray(telemetry.misconceptions) && telemetry.misconceptions.length > 0
+      ? telemetry.misconceptions
+      : telemetry.topMisconception
+        ? [telemetry.topMisconception]
+        : [];
+  const misconceptionText =
+    misconceptionItems.length > 0
+      ? `Points to double-check (${misconceptionItems.length}): ${misconceptionItems.slice(0, 3).join(' • ')}`
+      : 'Zero misconception flags recorded — every lock cracked cleanly on the evidence.';
 
   const masteryStripHTML = stageRows.length
     ? `
@@ -1574,4 +1669,103 @@ export function bindAutomatedSelfDebrief(
       onToggleSelfCheck(idx, Boolean(chk.checked));
     }
   });
+}
+
+/* ==========================================================================
+   8. SHARED ?preview=1 / ?room= PARSER & ACTIVE DOORWAY PUSH CONTROLLER
+   ========================================================================== */
+export function parseEscapePreviewParams(roomMap = {}) {
+  try {
+    const qs =
+      typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : new URLSearchParams();
+    const rawFlag = (qs.get('preview') || qs.get('unlock') || '').toLowerCase();
+    const previewAll = ['1', 'true', 'all'].includes(rawFlag);
+    const rawRoom = (qs.get('room') || '').toLowerCase().trim();
+    const requestedRoom = rawRoom && Object.prototype.hasOwnProperty.call(roomMap, rawRoom) ? roomMap[rawRoom] : '';
+    return { previewAll, requestedRoom };
+  } catch (_) {
+    return { previewAll: false, requestedRoom: '' };
+  }
+}
+
+export function createDoorwayPushController({
+  durationMs = 3200,
+  canAutoPush = () => true,
+  onAdvance = () => {},
+} = {}) {
+  let timer = null;
+  let state = { active: false, targetStep: '', line: '' };
+
+  const clear = () => {
+    if (timer) {
+      clearTimeout(timer);
+      timer = null;
+    }
+    state = { active: false, targetStep: '', line: '' };
+  };
+
+  const cancel = () => {
+    if (timer) {
+      clearTimeout(timer);
+      timer = null;
+    }
+    state = { ...state, active: false };
+  };
+
+  const trigger = (targetStep, line = '') => {
+    clear();
+    if (!targetStep) return;
+    const shouldAuto = Boolean(canAutoPush());
+    state = { active: shouldAuto, targetStep, line };
+    if (shouldAuto) {
+      timer = setTimeout(() => {
+        timer = null;
+        if (!canAutoPush()) {
+          state = { ...state, active: false };
+          return;
+        }
+        const next = state.targetStep;
+        state = { active: false, targetStep: '', line: '' };
+        onAdvance(next);
+      }, durationMs);
+    }
+  };
+
+  const getState = () => ({ ...state });
+  const destroy = () => clear();
+
+  return { trigger, cancel, clear, getState, destroy };
+}
+
+export function renderDoorwayPushBannerHTML({
+  active = false,
+  kickerActive = 'Door Opening • Moving Deeper…',
+  kickerPaused = 'Path Unsealed',
+  line = '',
+  continueLabel = 'Enter Now →',
+  continueId = '',
+  continueClass = '',
+  continueAttrs = '',
+  stayLabel = 'Stay & Inspect',
+  stayAttrs = 'data-hh-cancel-push="1"',
+} = {}) {
+  const idAttr = continueId ? `id="${escapeHtml(continueId)}"` : '';
+  const btnCls = ['hh-er-door-btn is-primary', continueClass].filter(Boolean).join(' ');
+  return `
+    <div class="hh-er-door-push" role="status" aria-live="polite">
+      <div class="hh-er-door-push-head">
+        <span class="hh-er-door-push-kicker">${escapeHtml(active ? kickerActive : kickerPaused)}</span>
+        <div class="hh-er-door-actions">
+          ${
+            active
+              ? `<button type="button" class="hh-er-door-btn" ${stayAttrs}>${escapeHtml(stayLabel)}</button>`
+              : ''
+          }
+          <button type="button" class="${btnCls}" ${idAttr} ${continueAttrs}>${escapeHtml(continueLabel)}</button>
+        </div>
+      </div>
+      ${line ? `<p class="hh-er-door-push-line">${escapeHtml(line)}</p>` : ''}
+      <div class="hh-er-door-bar"><div class="hh-er-door-bar-fill ${active ? '' : 'is-paused'}"></div></div>
+    </div>
+  `;
 }

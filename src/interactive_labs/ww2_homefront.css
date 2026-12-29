@@ -2146,3 +2146,315 @@
     padding: 10px 12px;
   }
 }
+
+/* =========================================================================
+   PHASE-2 TACTILE BOARDS: ARP BLACKOUT MATCHER & 1941 GROCER'S COUPON TRAY
+   ========================================================================= */
+.ww2-tool-tray {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.ww2-tool-chip {
+  appearance: none;
+  width: 100%;
+  min-height: 44px;
+  padding: 7px 9px;
+  border-radius: 9px;
+  border: 1.5px solid #475569;
+  background: #0f172a;
+  color: #f1f5f9;
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  line-height: 1.26;
+  overflow-wrap: anywhere;
+}
+
+.ww2-tool-chip.is-selected {
+  border-color: #fbbf24;
+  background: rgba(245, 158, 11, 0.24);
+  color: #fef3c7;
+}
+
+.ww2-tool-chip.is-used {
+  opacity: 0.48;
+  border-color: #16a34a;
+  border-style: dashed;
+  cursor: default;
+}
+
+.ww2-hazard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.ww2-hazard-slot {
+  appearance: none;
+  width: 100%;
+  min-height: 62px;
+  padding: 8px 9px;
+  border-radius: 10px;
+  border: 1.5px dashed #f59e0b;
+  background: rgba(15, 23, 42, 0.92);
+  color: #f8fafc;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow-wrap: anywhere;
+}
+
+.ww2-hazard-slot.is-selected {
+  border-style: solid;
+  border-color: #38bdf8;
+  background: rgba(56, 189, 248, 0.16);
+}
+
+.ww2-hazard-slot.is-sealed {
+  border-style: solid;
+  border-color: #22c55e;
+  background: rgba(22, 163, 74, 0.18);
+  color: #dcfce7;
+  cursor: default;
+}
+
+.ww2-hazard-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 5px;
+  flex-wrap: wrap;
+  font-size: 0.78rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.ww2-hazard-badge {
+  font-size: 0.63rem;
+  font-weight: 900;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.22);
+  color: #fde68a;
+  white-space: nowrap;
+}
+
+.ww2-hazard-slot.is-sealed .ww2-hazard-badge {
+  background: rgba(34, 197, 94, 0.25);
+  color: #bbf7d0;
+}
+
+.ww2-hazard-slot small {
+  font-size: 0.7rem;
+  color: #cbd5e1;
+  line-height: 1.28;
+}
+
+.ww2-board-note {
+  margin-top: 7px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  line-height: 1.34;
+}
+
+.ww2-board-note.is-ok {
+  background: rgba(22, 163, 74, 0.18);
+  border: 1px solid #22c55e;
+  color: #dcfce7;
+}
+
+.ww2-board-note.is-hint {
+  background: rgba(245, 158, 11, 0.18);
+  border: 1px solid #f59e0b;
+  color: #fef3c7;
+}
+
+.ww2-parcel-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 8px;
+}
+
+.ww2-parcel-chip {
+  appearance: none;
+  min-height: 36px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1.5px solid #475569;
+  background: #0f172a;
+  color: #e2e8f0;
+  font-size: 0.71rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ww2-parcel-chip.is-active {
+  border-color: #fbbf24;
+  background: rgba(245, 158, 11, 0.24);
+  color: #fef3c7;
+}
+
+.ww2-parcel-chip.is-done {
+  border-color: #22c55e;
+  background: rgba(22, 163, 74, 0.18);
+  color: #bbf7d0;
+  cursor: default;
+}
+
+.ww2-counter-card {
+  border: 1.5px solid #f59e0b;
+  border-radius: 10px;
+  padding: 10px;
+  background: rgba(15, 23, 42, 0.92);
+}
+
+.ww2-counter-parcel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.ww2-counter-icon {
+  font-size: 1.8rem;
+  flex: 0 0 auto;
+}
+
+.ww2-counter-parcel strong {
+  display: block;
+  font-size: 0.88rem;
+  color: #fef3c7;
+}
+
+.ww2-counter-parcel p {
+  margin: 2px 0 0;
+  font-size: 0.76rem;
+  color: #cbd5e1;
+  line-height: 1.32;
+}
+
+.ww2-ration-tray-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.ww2-tray-btn {
+  appearance: none;
+  width: 100%;
+  min-height: 50px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  border: 1.5px solid #475569;
+  background: #1e293b;
+  color: #f8fafc;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+  line-height: 1.25;
+}
+
+.ww2-tray-btn.is-coupon {
+  border-color: #f59e0b;
+  background: rgba(245, 158, 11, 0.18);
+  color: #fef3c7;
+}
+
+.ww2-tray-btn.is-free {
+  border-color: #22c55e;
+  background: rgba(22, 163, 74, 0.18);
+  color: #dcfce7;
+}
+
+.ww2-tray-btn small {
+  font-size: 0.67rem;
+  font-weight: 700;
+  opacity: 0.9;
+}
+
+/* Easy Read (BDA 2023) high-contrast overrides for Phase-2 WW2 tactile boards */
+.ww2-shell.hh-er-bda-mode .ww2-tool-chip,
+.ww2-shell.hh-er-bda-mode .ww2-hazard-slot,
+.ww2-shell.hh-er-bda-mode .ww2-parcel-chip,
+.ww2-shell.hh-er-bda-mode .ww2-counter-card,
+.ww2-shell.hh-er-bda-mode .ww2-tray-btn {
+  background: #fffdf7 !important;
+  color: #0f172a !important;
+  border-color: #64748b !important;
+}
+
+.ww2-shell.hh-er-bda-mode .ww2-tool-chip.is-selected,
+.ww2-shell.hh-er-bda-mode .ww2-parcel-chip.is-active,
+.ww2-shell.hh-er-bda-mode .ww2-tray-btn.is-coupon,
+.ww2-shell.hh-er-bda-mode .ww2-board-note.is-hint {
+  background: #fef3c7 !important;
+  color: #78350f !important;
+  border-color: #b45309 !important;
+}
+
+.ww2-shell.hh-er-bda-mode .ww2-hazard-slot.is-sealed,
+.ww2-shell.hh-er-bda-mode .ww2-parcel-chip.is-done,
+.ww2-shell.hh-er-bda-mode .ww2-tray-btn.is-free,
+.ww2-shell.hh-er-bda-mode .ww2-board-note.is-ok {
+  background: #ecfdf5 !important;
+  color: #065f46 !important;
+  border-color: #047857 !important;
+}
+
+.ww2-shell.hh-er-bda-mode .ww2-hazard-badge {
+  background: #fef3c7 !important;
+  color: #78350f !important;
+}
+
+.ww2-shell.hh-er-bda-mode .ww2-hazard-slot.is-sealed .ww2-hazard-badge {
+  background: #d1fae5 !important;
+  color: #065f46 !important;
+}
+
+.ww2-shell.hh-er-bda-mode .ww2-hazard-slot small,
+.ww2-shell.hh-er-bda-mode .ww2-counter-parcel strong,
+.ww2-shell.hh-er-bda-mode .ww2-counter-parcel p {
+  color: #0f172a !important;
+}
+
+.ww2-composite-badge {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(180, 83, 9, 0.28);
+  border: 1px solid rgba(251, 191, 36, 0.45);
+  font-size: 0.66rem;
+  font-weight: 700;
+  color: #fde68a;
+  vertical-align: middle;
+}
+
+.ww2-shell.hh-er-bda-mode .ww2-composite-badge {
+  background: #fef3c7 !important;
+  border-color: #92400e !important;
+  color: #451a03 !important;
+}
+
+@media (max-width: 640px) {
+  .ww2-tool-tray,
+  .ww2-hazard-grid,
+  .ww2-ration-tray-row {
+    grid-template-columns: 1fr;
+  }
+}

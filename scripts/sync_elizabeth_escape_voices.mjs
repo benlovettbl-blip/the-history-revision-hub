@@ -28,7 +28,7 @@ const CLIPS = [
     id: 'prologue_2',
     voiceKey: 'female_historian',
     style: 'poignant, cinematic British narrator evoking tragic royalty and intrigue',
-    text: "To the north rules her cousin: Mary, Queen of Scots—granddaughter of Henry the Seventh, devoutly Catholic, and next in line to the English throne. Driven from Scotland by Protestant lords, she is locked away on an island fortress.",
+    text: "To the north rules her cousin: Mary, Queen of Scots—great-granddaughter of Henry the Seventh, devoutly Catholic, and next in line to the English throne. Driven from Scotland by Protestant lords, she is locked away on an island fortress.",
   },
   {
     id: 'prologue_3',

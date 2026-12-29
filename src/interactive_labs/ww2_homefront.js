@@ -48,7 +48,11 @@ import {
   renderThreeTierHintPanelHTML,
   renderAutomatedSelfDebriefHTML,
   bindAutomatedSelfDebrief,
+  parseEscapePreviewParams,
+  createDoorwayPushController,
+  renderDoorwayPushBannerHTML,
 } from './escape_room_brand.js';
+import { createEscapeRoomAmbience } from './escape_room_ambience.js';
 
 const SESSION_SAVE_KEY = 'hh_ww2_homefront_session_v2';
 
@@ -162,7 +166,7 @@ const WW2_EPILOGUE_SLIDES = [
     heading: 'The Secret Kept Until the 1970s',
     img: '/units/ks2_ww2/assets/bombe_bletchley_park.jpg',
     alt: 'Electromechanical Bombe codebreaking machine operated at Bletchley Park',
-    caption: 'Bletchley Park Archive • Codebreakers kept their Official Secrets Act vow for three decades after 1945',
+    caption: 'The National Museum of Computing, Bletchley Park • Modern working Bombe reconstruction (original machines operated here 1940–45)',
     narration:
       'When Bletchley Park’s Wrens and codebreakers went home in 1945, they never breathed a word to their families for thirty years. You have mastered every lock of The Home Front Escape!',
   },
@@ -179,6 +183,96 @@ const WEATHER_CRIB_CLUES = [
   { rotor: 1, initial: 'B', rest: 'altic Sea fog' },
   { rotor: 2, initial: 'R', rest: 'ain at dawn' },
   { rotor: 3, initial: 'K', rest: 'iel harbour clear' },
+];
+
+const BLITZ_HAZARDS = [
+  {
+    id: 'blackout',
+    icon: '🪟',
+    title: 'Glowing Parlor Window',
+    alertLabel: '⚠ LIGHT LEAK',
+    doneLabel: '✓ BLACKOUT SEALED',
+    doneNote: 'Heavy black curtains stopped night bombers using street light to aim.',
+  },
+  {
+    id: 'tape',
+    icon: '💥',
+    title: 'Exposed Front Window Glass',
+    alertLabel: '⚠ SHATTER RISK',
+    doneLabel: '✓ BLAST-TAPED',
+    doneNote: 'Gummed paper strips reduced flying shattered glass splinters.',
+  },
+  {
+    id: 'stirrup',
+    icon: '🔥',
+    title: 'Roof Incendiary Spark',
+    alertLabel: '⚠ FIRE SPARK',
+    doneLabel: '✓ SPARK DOUSED',
+    doneNote: 'Fire-watchers pumped water onto incendiary sparks before fires spread.',
+  },
+  {
+    id: 'anderson',
+    icon: '🕳️',
+    title: 'Open Back-Garden Trench',
+    alertLabel: '⚠ NO BLAST COVER',
+    doneLabel: '✓ SHELTER BOLTED',
+    doneNote: 'Curved steel buried under 15 inches of garden soil absorbed shockwaves.',
+  },
+];
+
+const BLITZ_TOOLS = [
+  { id: 'tape', icon: '🩹', label: 'Crisscross Gummed Tape' },
+  { id: 'anderson', icon: '🛡️', label: 'Corrugated-Steel Anderson Sheets' },
+  { id: 'blackout', icon: '🖤', label: 'Heavy Blackout Curtain' },
+  { id: 'stirrup', icon: '🧯', label: 'Red Stirrup-Pump & Sand' },
+];
+
+const RATION_COUNTER_PARCELS = [
+  {
+    id: 'egg',
+    icon: '🥚',
+    name: 'Fresh Shell Egg (1 / week)',
+    clue: 'Scarce weekly protein controlled in your buff ration book.',
+    tray: 'coupon',
+    voice: 'beat3_egg_butter',
+    fact: 'Just 1 fresh shell egg per person a week! In 1941 families used British egg substitute powder; US dried egg arrived from June 1942.',
+  },
+  {
+    id: 'woolton_veg',
+    icon: '🥕',
+    name: 'Carrots & Potatoes (Garden Plot)',
+    clue: 'Grown at home across parks, lawns, and school playing fields.',
+    tray: 'free',
+    voice: 'beat3_woolton_pie',
+    fact: 'Home-grown carrots and potatoes were NEVER rationed—families dug up gardens to grow their own!',
+  },
+  {
+    id: 'butter_bacon',
+    icon: '🧈',
+    name: 'Butter (2 oz) & Bacon (4 oz)',
+    clue: 'Heavily imported by Atlantic merchant ships dodging U-boats.',
+    tray: 'coupon',
+    voice: 'beat3_egg_butter',
+    fact: '2 oz (~57g) butter and 4 oz (~113g) bacon per adult each week kept scarce imports shared fairly.',
+  },
+  {
+    id: 'cabbage_pie',
+    icon: '🥬',
+    name: 'Woolton Pie Root Veg',
+    clue: 'Cabbage, turnip, and cauliflower baked in a wartime pastry lid.',
+    tray: 'free',
+    voice: 'beat3_woolton_pie',
+    fact: 'Zero coupons needed! Woolton Pie used unrationed British root vegetables to save meat and imported grain.',
+  },
+  {
+    id: 'sugar_tea',
+    icon: '🍬',
+    name: 'Sugar (8 oz) & Tea (2 oz)',
+    clue: 'Shipped long distances from overseas across wartime sea lanes.',
+    tray: 'coupon',
+    voice: 'beat3_sugar_tea',
+    fact: '8 oz (~227g) sugar and 2 oz tea per week had to be weighed carefully on the grocer’s brass scales.',
+  },
 ];
 
 const WW2_HINT_CONFIG = {
@@ -203,27 +297,27 @@ const WW2_HINT_CONFIG = {
   beat2: {
     label: 'Lock 2 • Blitz Shelters',
     tier1:
-      'Complete all four night-safety checks in Step 1. For Step 2, switch to Source B on the left.',
+      'Tap an ARP tool first, then tap the matching night hazard (or drag a tool onto a hazard!). Switch to Source B for Step 2.',
     tier2:
-      'Homes with gardens used steel Anderson shelters outside. Flats with no garden used indoor steel Morrison table shelters.',
+      'Blackout curtain seals the glowing window; gummed tape protects glass; stirrup-pump douses sparks; steel sheets cover the trench. Flats used indoor Morrison shelters.',
     tier3:
       'After Black Saturday (7 September 1940), over 2 million Anderson shelters, Morrison cages, and Tube stations saved lives. Click below to unlock Lock 2.',
   },
   beat3: {
     label: 'Lock 3 • Ration Vault',
     tier1:
-      'Stamp all four food shares in Step 1. Read the weekly adult limits shown on Source A.',
+      'Sort all 5 food parcels into Coupon Required (imported/scarce) or Zero-Coupon Basket (home-grown Dig for Victory).',
     tier2:
-      'Home-grown vegetables needed zero coupons. Set the dials to 1 egg, 2 oz butter, 4 oz bacon, and 8 oz sugar.',
+      'Carrots, potatoes, and Woolton Pie root veg were grown at home (zero coupons). Check Source A on the left for the four weekly adult ration weights (eggs, butter, bacon, sugar)!',
     tier3:
-      'Britain imported over 70% of its food by ship, so ration books lasted from 1940 to 1954. Click below to unlock the Ration Vault.',
+      'Britain imported over half to two-thirds of its food by ship, so ration books lasted from 1940 to 1954. Set 1-2-4-8 or click below to unlock the Ration Vault.',
   },
   beat4: {
     label: 'Lock 4 • Enigma Rotors',
     tier1:
       'Read the 6:00 AM Weather-Crib Clue Card above the brass rotors. Focus on each bold first letter.',
     tier2:
-      'Baltic starts with B, Rain starts with R, and Kiel starts with K. Spin Rotors 1, 2, and 3 to match.',
+      'Match the first letter of each daily weather word on the Clue Card (1st, 2nd, 3rd) onto Rotors 1, 2, and 3.',
     tier3:
       'Polish codebreakers and Alan Turing helped Hut 8 crack Enigma, and staff kept silent for ~30 years. Click below to unlock Lock 4.',
   },
@@ -269,8 +363,44 @@ function hitZoneHTML({ id = '', key = '', dataAttr = '', x, y, w = 14, h = 22, f
 export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
   if (!stageEl) return () => {};
 
+  const { previewAll, requestedRoom } = parseEscapePreviewParams({
+    cover: 'cover',
+    prologue: 'prologue',
+    '0': 'beat0', '1': 'beat0', beat0: 'beat0',
+    '2': 'beat1', beat1: 'beat1',
+    '3': 'beat2', beat2: 'beat2',
+    '4': 'beat3', beat3: 'beat3',
+    '5': 'beat4', beat4: 'beat4',
+    '6': 'beat5', beat5: 'beat5',
+    debrief: 'beat5',
+    epilogue: 'epilogue',
+  });
+
+  const SCENE_BY_STEP = {
+    cover: 'station_1939',
+    prologue: 'station_1939',
+    beat0: 'station_1939',
+    beat1: 'station_1939',
+    beat2: 'blitz_shelter',
+    beat3: 'ration_shop',
+    beat4: 'bletchley_hut',
+    beat5: 've_finale',
+    epilogue: 've_finale',
+  };
+
+  const DOORWAY_PULL = {
+    beat0: { next: 'beat1', line: 'All aboard Platform Four — pulling out toward Meadowbrook Farm…' },
+    beat1: { next: 'beat2', line: 'Air-raid sirens sound in the distance — entering the 1940 Blitz Shelter…' },
+    beat2: { next: 'beat3', line: 'All clear sounded — stepping into the 1941 village ration shop…' },
+    beat3: { next: 'beat4', line: 'Ration Vault open — travelling under Official Secrets Act to Bletchley Park Hut 8…' },
+    beat4: { next: 'beat5', line: 'Ultra alert sent! Stepping forward to VE Day — 8 May 1945…' },
+  };
+
   const audio = new Ww2HomeFrontAudioDirector();
+  const ambience = createEscapeRoomAmbience();
   const cinemaVoice = createEscapeCinemaVoicePlayer();
+  let cinemaAdvanceTimer = null;
+  const lastCompleteMap = {};
   const persistence = createSessionPersistence(SESSION_SAVE_KEY);
   const instanceSvgUid = `uk${Math.random().toString(36).slice(2, 7)}`;
 
@@ -286,7 +416,8 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
   const scrollLock = createScrollLockManager(() => shellEl);
 
   const state = {
-    step: ctx.startAtBeat0 ? 'beat0' : 'cover',
+    step: requestedRoom || (previewAll ? 'beat0' : ctx.startAtBeat0 ? 'beat0' : 'cover'),
+    autoPushPaused: false,
     isFullscreen: Boolean(ctx.autoFullscreen),
     bdaMode: false,
     lineFocus: false,
@@ -322,13 +453,18 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     kinderQ1: null, // 'refugee' | 'holiday'
     kinderQ2: null, // 'phoney' | 'stayed6'
 
-    // Beat 2: 1940 Blitz Night & Anderson Shelter Cutaway
+    // Beat 2: 1940 Blitz Night & Anderson Shelter Cutaway (Tactile Tool-to-Hazard Board)
     blitzChecks: new Set(), // 'blackout' | 'tape' | 'stirrup' | 'anderson'
+    selectedBlitzTool: '',
+    selectedBlitzHazard: '',
+    blitzBoardNote: '',
     blackoutShut: false,
     morrisonAnswer: null, // 'morrison' | 'tent'
 
-    // Beat 3: 1941 Village Grocer & Ration Counter + 4-Dial Weekly Ration Weight Lock (1-2-4-8)
-    rationBasket: new Set(), // 'egg' | 'butter_bacon' | 'sugar_tea' | 'woolton_veg'
+    // Beat 3: 1941 Village Grocer & Coupon Tray + 4-Dial Weekly Ration Weight Lock (1-2-4-8)
+    rationBasket: new Set(), // 'egg' | 'woolton_veg' | 'butter_bacon' | 'cabbage_pie' | 'sugar_tea'
+    activeRationId: 'egg',
+    rationTrayNote: '',
     rationExtrasFound: new Set(),
     unrationedQuiz: null, // 'veg' | 'bacon'
     rationDials: [3, 6, 8, 2], // Target: [1 Egg, 2oz Butter, 4oz Bacon, 8oz Sugar]
@@ -410,7 +546,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
   const pacingTimer = createSoftPacingTimer({
     targetMinutes: 18,
     mode: 'countup',
-    startHidden: true,
+    startHidden: false,
     onTick: (snap) => {
       if (unmounted || !shellEl) return;
       const clockSlot = shellEl.querySelector('#ww2-clock-slot');
@@ -430,7 +566,10 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
   const diagCooldown = createDiagnosticCooldown({
     cooldownSeconds: 5,
     onTick: () => updateCooldownSlotsOnly(),
-    onReady: () => updateCooldownSlotsOnly(),
+    onReady: () => {
+      updateCooldownSlotsOnly();
+      if (!unmounted && state.step === 'beat3') updateLab(false);
+    },
   });
 
   const hintCtrl = createThreeTierHintController({
@@ -439,9 +578,88 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     onUpdate: () => updateHintSlotOnly(),
   });
 
+  function canAutoPush() {
+    return (
+      !unmounted &&
+      !previewAll &&
+      !state.autoPushPaused &&
+      !shellEl?.classList.contains('hh-er-bda-mode')
+    );
+  }
+
+  function clearCinemaTimer() {
+    if (cinemaAdvanceTimer) {
+      clearTimeout(cinemaAdvanceTimer);
+      cinemaAdvanceTimer = null;
+    }
+  }
+
+  const doorPush = createDoorwayPushController({
+    durationMs: 3200,
+    canAutoPush,
+    onAdvance: (nextStep) => {
+      if (!unmounted) setStep(nextStep);
+    },
+  });
+
+  function renderWw2DoorPushHTML(beatId) {
+    const info = DOORWAY_PULL[beatId];
+    if (!info) return '';
+    const ps = doorPush.getState();
+    const active = ps.active && ps.targetStep === info.next;
+    return renderDoorwayPushBannerHTML({
+      active,
+      line: info.line,
+      continueLabel: 'Enter Now →',
+      continueClass: 'ww2-next-btn',
+      continueAttrs: `data-step-jump="${info.next}"`,
+      stayAttrs: 'data-hh-cancel-push="1"',
+    });
+  }
+
+  function playWw2CinemaClip(kind, idx) {
+    const prefix = kind === 'epilogue' ? 'ww2_end' : 'ww2_pro';
+    const maxLen = kind === 'epilogue' ? WW2_EPILOGUE_SLIDES.length : WW2_PROLOGUE_SLIDES.length;
+    clearCinemaTimer();
+    audio.setCinemaDuck(true);
+    ambience.setDucked(true);
+    cinemaVoice.play(`${prefix}_${idx + 1}`, () => {
+      audio.setCinemaDuck(false);
+      ambience.setDucked(false);
+      if (!canAutoPush() || state.step !== kind) return;
+      cinemaAdvanceTimer = setTimeout(() => {
+        cinemaAdvanceTimer = null;
+        if (!canAutoPush() || state.step !== kind) return;
+        if (kind === 'prologue') {
+          if (state.prologueIdx < maxLen - 1) {
+            state.prologueIdx += 1;
+            updateLab(false);
+            playWw2CinemaClip('prologue', state.prologueIdx);
+          } else {
+            setStep('beat0');
+          }
+        } else if (kind === 'epilogue') {
+          if (state.epilogueIdx < maxLen - 1) {
+            state.epilogueIdx += 1;
+            updateLab(false);
+            playWw2CinemaClip('epilogue', state.epilogueIdx);
+          } else {
+            setStep('beat5');
+          }
+        }
+      }, 1400);
+    });
+  }
+
   function syncHintCompletion(stepId) {
     if (WW2_HINT_CONFIG[stepId] && isStepTrulyComplete(stepId)) {
+      const wasDone = Boolean(lastCompleteMap[stepId]);
+      lastCompleteMap[stepId] = true;
       hintCtrl.markSolved(stepId);
+      if (!wasDone && state.step === stepId && DOORWAY_PULL[stepId]) {
+        ambience.playSfx('door_rumble');
+        doorPush.trigger(DOORWAY_PULL[stepId].next, DOORWAY_PULL[stepId].line);
+      }
     }
   }
 
@@ -496,8 +714,8 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
 
   function renderWw2BrandBarHTML() {
     return renderEscapeBrandBarHTML({
-      eraTag: 'KS2 • BRITAIN 1939–1945',
-      seriesLabel: 'KS2 Escape Room',
+      eraTag: 'KS2–KS3 • BRITAIN 1939–1945',
+      seriesLabel: 'Official Escape Room',
       locksCracked: countWw2LocksCracked(),
       totalLocks: 4,
       timerHTML: `<span id="ww2-clock-slot">${renderClockSlotInnerHTML()}</span>`,
@@ -516,7 +734,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     if (stepId === 'beat1') return state.kinderQ1 === 'refugee' && state.kinderQ2 === 'phoney';
     if (stepId === 'beat2') return state.blitzChecks.size >= 4 && state.morrisonAnswer === 'morrison';
     if (stepId === 'beat3')
-      return state.rationBasket.size >= 4 && state.unrationedQuiz === 'veg' && state.rationVaultUnlocked;
+      return state.rationBasket.size >= RATION_COUNTER_PARCELS.length && state.rationVaultUnlocked;
     if (stepId === 'beat4') return state.solvedCipherIds.size >= data.bletchleyClues.length;
     if (stepId === 'beat5') {
       const allFactsCorrect = data.factChecks.every((fc) => state.factAnswers[fc.id] === fc.isTrue);
@@ -591,7 +809,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
   function hydrateSession() {
     const saved = persistence.load();
     if (!saved || typeof saved !== 'object') return;
-    if (STEPS.some((s) => s.id === saved.step)) state.step = saved.step;
+    if (STEPS.some((s) => s.id === saved.step) && !requestedRoom) state.step = saved.step;
     if (typeof saved.score === 'number') state.score = saved.score;
     state.xpAwarded = Boolean(saved.xpAwarded);
     if (Array.isArray(saved.coverSpotsFound)) state.coverSpotsFound = new Set(saved.coverSpotsFound);
@@ -664,7 +882,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     state.avatarKey = 'grocer';
     state.speakerName = 'Mrs Wilkins • Village Grocer (1941)';
     state.speechText =
-      'Morning, my dears! Stamp all 4 weekly food shares on the right, answer the Dig for Victory check, then check Source A to dial the 1941 Ration Vault!';
+      'Morning, my dears! Sort all 5 food parcels across my counter (coupon vs. zero-coupon), then check Source A to dial the weekly adult limits for Lock #3!';
     state.lastVoClipId = 'beat3_grocer_welcome';
   } else if (state.step === 'beat4') {
     state.avatarKey = 'wren';
@@ -718,6 +936,9 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     if (voClipId) {
       state.lastVoClipId = voClipId;
       audio.playVoice(voClipId);
+    } else {
+      audio.stopVoice();
+      state.lastVoClipId = '';
     }
   }
 
@@ -741,42 +962,41 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
   }
 
   function setStep(nextStep) {
+    doorPush.clear();
+    clearCinemaTimer();
     state.step = nextStep;
     state.resetArmed = false;
     diagCooldown.reset();
+    ambience.setScene(SCENE_BY_STEP[nextStep] ?? null);
     if (WW2_HINT_CONFIG[nextStep]) {
       hintCtrl.enterStage(nextStep);
+      lastCompleteMap[nextStep] = isStepTrulyComplete(nextStep);
     }
     syncPacingTimerForStep(nextStep);
 
     if (nextStep === 'prologue') {
       audio.stopVoice();
-      audio.setCinemaDuck(true);
       syncMusicMode();
       saveSession();
       preloadNextStage(nextStep);
       updateLab(true);
-      cinemaVoice.play(`ww2_pro_${state.prologueIdx + 1}`, () => {
-        audio.setCinemaDuck(false);
-      });
+      playWw2CinemaClip('prologue', state.prologueIdx);
       return;
     }
 
     if (nextStep === 'epilogue') {
       audio.stopVoice();
-      audio.setCinemaDuck(true);
       syncMusicMode();
       saveSession();
       preloadNextStage(nextStep);
       updateLab(true);
-      cinemaVoice.play(`ww2_end_${state.epilogueIdx + 1}`, () => {
-        audio.setCinemaDuck(false);
-      });
+      playWw2CinemaClip('epilogue', state.epilogueIdx);
       return;
     }
 
     cinemaVoice.stop();
     audio.setCinemaDuck(false);
+    ambience.setDucked(false);
 
     if (nextStep === 'cover') {
       say(
@@ -812,7 +1032,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       say(
         'grocer',
         'Mrs Wilkins • Village Grocer (1941)',
-        'Morning, my dears! Stamp all 4 weekly food shares on the right, answer the Dig for Victory check, then check Source A to dial the 1941 Ration Vault!',
+        'Morning, my dears! Sort all 5 food parcels across my counter (coupon vs. zero-coupon), then check Source A to dial the weekly adult limits for Lock #3!',
         'beat3_grocer_welcome',
       );
     } else if (nextStep === 'beat4') {
@@ -842,6 +1062,11 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
   }
 
   function resetAdventure() {
+    doorPush.clear();
+    clearCinemaTimer();
+    Object.keys(lastCompleteMap).forEach((k) => {
+      delete lastCompleteMap[k];
+    });
     cinemaVoice.stop();
     audio.setCinemaDuck(false);
     persistence.clear();
@@ -865,9 +1090,14 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     state.kinderQ1 = null;
     state.kinderQ2 = null;
     state.blitzChecks.clear();
+    state.selectedBlitzTool = '';
+    state.selectedBlitzHazard = '';
+    state.blitzBoardNote = '';
     state.blackoutShut = false;
     state.morrisonAnswer = null;
     state.rationBasket.clear();
+    state.activeRationId = RATION_COUNTER_PARCELS[0].id;
+    state.rationTrayNote = '';
     state.rationExtrasFound.clear();
     state.unrationedQuiz = null;
     state.rationDials = [3, 6, 8, 2];
@@ -931,13 +1161,12 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         <p class="sub">Awarded for completing <em>The Suitcase on Platform Four</em> &amp; verifying primary records in the Imperial War Museums Archive</p>
         <div><span class="line"></span><div style="font-size:12px;color:#475569;">Historian’s Name</div></div>
         <div class="pillars">
-          <span class="pill">✓ 1939 Evacuation Suitcase</span>
-          <span class="pill">✓ All-UK Pied Piper Atlas</span>
-          <span class="pill">✓ Kindertransport Empathy</span>
-          <span class="pill">✓ 1940 Blitz &amp; Shelters</span>
-          <span class="pill">✓ 1941 Fair-Shares Rationing</span>
-          <span class="pill">✓ Bletchley Park Enigma Crib</span>
-          <span class="pill">✓ IWM Archive Verified (${state.score} pts)</span>
+          <span class="pill">${isStepTrulyComplete('beat0') ? '✓' : '○'} 1939 Evacuation Suitcase &amp; Atlas</span>
+          <span class="pill">${isStepTrulyComplete('beat1') ? '✓' : '○'} Kindertransport Empathy</span>
+          <span class="pill">${isStepTrulyComplete('beat2') ? '✓' : '○'} 1940 Blitz &amp; Shelters</span>
+          <span class="pill">${isStepTrulyComplete('beat3') ? '✓' : '○'} 1941 Fair-Shares Rationing</span>
+          <span class="pill">${isStepTrulyComplete('beat4') ? '✓' : '○'} Bletchley Park Enigma Crib</span>
+          <span class="pill">${state.iwmBounty1 === '1.5m' && state.iwmBounty2 === '1954' ? '✓' : '○'} IWM Archive Verified (${state.score} pts)</span>
         </div>
         <div style="font-size:13px;color:#475569;">Completed on ${dateStr}</div>
         <div class="no-print" style="margin-top:20px;">
@@ -1037,7 +1266,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       <div class="ww2-avatar-medallion" style="background:${av.bg};border:2px solid ${av.border};display:flex;align-items:center;justify-content:center;font-size:1.3rem;line-height:1;" aria-hidden="true">${av.icon}</div>
       <div style="flex:1;min-width:0;">
         <div class="ww2-speech-speaker">
-          <span>${state.speakerName}</span>
+          <span>${state.speakerName} <span class="ww2-composite-badge">Composite Wartime Voice</span></span>
           <span style="display:inline-flex;align-items:center;gap:6px;">
             ${
               state.lastVoClipId
@@ -1326,9 +1555,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
 
         ${
           lock1Solved
-            ? `<button type="button" class="ww2-next-btn" data-step-jump="beat1" style="margin-top:11px;">
-                 🔓 Lock #1 Unlocked — Enter Stage 2: Country Billet <i class="fa-solid fa-arrow-right"></i>
-               </button>`
+            ? renderWw2DoorPushHTML('beat0')
             : routesDone && !officialDone
               ? `<button type="button" class="ww2-next-btn" data-b0-switch="pack" style="margin-top:11px;">
                    🧳 Return to Step 1: Pack 1939 Suitcase (${state.packedItems.size}/4) <i class="fa-solid fa-arrow-left"></i>
@@ -1388,54 +1615,87 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
 
         ${
           bothDone
-            ? `<button type="button" class="ww2-next-btn" data-step-jump="beat2">
-                 🌙 Continue to Stage 3: 1940 Blitz Shelter (Lock #2) <i class="fa-solid fa-arrow-right"></i>
-               </button>`
+            ? renderWw2DoorPushHTML('beat1')
             : `<div class="ww2-lock-progress-foot">🔒 Answer ${2 - solvedCount} more question${2 - solvedCount === 1 ? '' : 's'} to unlock Stage 3.</div>`
         }
       </div>
     `;
   }
 
+  function applyBlitzMatch(toolId) {
+    const hazard = BLITZ_HAZARDS.find((h) => h.id === toolId);
+    if (!hazard) return;
+    const isNew = !state.blitzChecks.has(toolId);
+    state.blitzChecks.add(toolId);
+    state.selectedBlitzTool = '';
+    state.selectedBlitzHazard = '';
+    state.blitzBoardNote = `✓ ${hazard.doneLabel}: ${hazard.doneNote}`;
+    if (isNew) addPoints(10);
+
+    if (toolId === 'blackout') {
+      state.blackoutShut = true;
+      syncMusicMode();
+      audio.chimeSuccess();
+      activeFx?.burst(17, 50, 'green');
+      say(
+        'warden',
+        'ARP Warden Miller • Blackout Sealed!',
+        'Much better—look at the house window now, completely dark! Heavy curtains, car headlamp hoods, and dimmed streetlamps hid cities from bombers.',
+        'beat2_blackout_shut',
+      );
+    } else if (toolId === 'tape') {
+      audio.suitcaseClick();
+      activeFx?.burst(17, 30, 'gold');
+      say(
+        'warden',
+        'ARP Warden Miller • Blast-Taped Windows',
+        'Crisscross sticky paper tape won’t stop a direct hit, youngsters, yet it helps stop glass panes shattering into dangerous flying splinters!',
+        'beat2_window_tape',
+      );
+    } else if (toolId === 'stirrup') {
+      audio.suitcaseClick();
+      activeFx?.burst(18, 78, 'gold');
+      say(
+        'warden',
+        'ARP Warden Miller • Stirrup-Pump & Bucket',
+        'Every street kept a hand-pumped water bucket and sandbags ready so fire-watchers could douse small incendiary sparks fast!',
+        'beat2_stirrup_pump',
+      );
+    } else if (toolId === 'anderson') {
+      audio.chimeSuccess();
+      activeFx?.burst(76, 58, 'green');
+      say(
+        'mum',
+        'Mum • Inside the Anderson Shelter',
+        'Six curved corrugated-steel sheets bolted together under 15 inches of garden soil—damp in winter, yet strong enough to save thousands of lives!',
+        'beat2_anderson_cocoa',
+      );
+    }
+    if (state.blitzChecks.size >= 4 && state.morrisonAnswer !== 'morrison') {
+      state.deskPlateIdx.beat2 = 1;
+    }
+    syncHintCompletion('beat2');
+    saveSession();
+    updateLab(false);
+  }
+
   function renderBeat2RightHTML() {
-    const items = [
-      {
-        id: 'blackout',
-        title: 'Pull Heavy Blackout Curtains Shut',
-        doneNote: 'Sealed! Heavy black curtains stopped night bombers using street light to aim.',
-      },
-      {
-        id: 'tape',
-        title: 'Crisscross Sticky Tape on Window Glass',
-        doneNote: 'Checked! Gummed paper strips reduced flying shattered glass splinters.',
-      },
-      {
-        id: 'stirrup',
-        title: 'Ready Red Stirrup-Pump & Water Bucket',
-        doneNote: 'Ready! Fire-watchers pumped water onto incendiary sparks before fires spread.',
-      },
-      {
-        id: 'anderson',
-        title: 'Inspect Soil-Covered Garden Anderson Shelter',
-        doneNote: 'Strong! Curved steel buried under 15 inches of garden soil absorbed shockwaves.',
-      },
-    ];
     const step1Done = state.blitzChecks.size >= 4;
     const step2Done = state.morrisonAnswer === 'morrison';
     const allDone = step1Done && step2Done;
     const showStep1List = !step1Done || state.reviewStep1Open.beat2;
 
-    let kicker = `🎯 YOUR TASK • STEP 1 OF 2 (${state.blitzChecks.size}/4 CHECKS)`;
+    let kicker = `🎯 YOUR TASK • STEP 1 OF 2 (${state.blitzChecks.size}/4 HAZARDS SEALED)`;
     let whatToDo =
-      'Click all 4 Blitz night-safety checks below to seal the blackout and secure the garden shelter.';
+      'Pair each ARP safety tool to its matching night hazard (tap tool → tap hazard, or drag a tool onto a hazard!).';
     if (step1Done && !step2Done) {
       kicker = '🎯 YOUR TASK • STEP 2 OF 2 (HOME SHELTER CHOICE)';
       whatToDo =
-        'Step 1 complete! Check Source B (Home Shelter Choice) on the left, then answer Step 2 below to unlock Lock #2.';
+        'All 4 Blitz hazards sealed! Check Source B (Home Shelter Choice) on the left, then answer Step 2 below to unlock Lock #2.';
     } else if (allDone) {
       kicker = '✅ LOCK #2 UNLOCKED!';
       whatToDo =
-        'All 4 Blitz defences checked and indoor Morrison shelter verified! Click below to enter Stage 4: 1941 Ration Shop.';
+        'All 4 Blitz hazards sealed and indoor Morrison shelter verified! Click below to enter Stage 4: 1941 Ration Shop.';
     }
 
     return `
@@ -1453,14 +1713,14 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
             step1Done && !showStep1List
               ? `
               <div class="ww2-compact-step-done">
-                <span>✅ <strong>Step 1 Complete:</strong> Blackout curtain, window tape, stirrup-pump &amp; Anderson shelter checked (4/4).</span>
+                <span>✅ <strong>Step 1 Complete:</strong> Blackout curtain, window tape, stirrup-pump &amp; Anderson shelter matched (4/4).</span>
                 <button type="button" class="ww2-mini-link-btn" data-toggle-review="beat2">Review</button>
               </div>
             `
               : `
-              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:6px;flex-wrap:wrap;">
                 <span style="font-size:0.74rem;font-weight:900;color:#fde047;text-transform:uppercase;">
-                  🔦 Step 1 of 2: Complete All 4 Night-Safety Checks (${state.blitzChecks.size}/4)
+                  🔦 Step 1 of 2: ARP Warden Blackout &amp; Hazard Board (${state.blitzChecks.size}/4)
                 </span>
                 ${
                   step1Done
@@ -1468,23 +1728,49 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
                     : ''
                 }
               </div>
-              ${items
-                .map((it, idx) => {
-                  const done = state.blitzChecks.has(it.id);
+
+              <div class="ww2-tool-tray" role="group" aria-label="ARP Safety Tools">
+                ${BLITZ_TOOLS.map((t) => {
+                  const used = state.blitzChecks.has(t.id);
+                  const sel = state.selectedBlitzTool === t.id;
                   return `
-                    <button type="button" class="ww2-choice-btn ${done ? 'is-correct' : ''}" data-blitz-check="${it.id}">
-                      <span class="ww2-num-badge">${done ? '✓' : idx + 1}</span>
-                      <div style="flex:1;min-width:0;">
-                        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:800;font-size:0.83rem;">
-                          <span>${it.title}</span>
-                          <span class="ww2-action-tag">${done ? '✓ CHECKED' : 'CHECK'}</span>
-                        </div>
-                        ${done ? `<div style="font-size:0.74rem;opacity:0.92;margin-top:2px;">${it.doneNote}</div>` : ''}
-                      </div>
+                    <button type="button"
+                            class="ww2-tool-chip ${used ? 'is-used' : ''} ${sel ? 'is-selected' : ''}"
+                            data-blitz-tool="${t.id}"
+                            draggable="${used ? 'false' : 'true'}"
+                            aria-pressed="${sel}"
+                            ${used ? 'disabled' : ''}>
+                      <span>${used ? '✓' : sel ? '●' : t.displayIcon || t.icon}</span>
+                      <span>${t.label}</span>
                     </button>
                   `;
-                })
-                .join('')}
+                }).join('')}
+              </div>
+
+              <div class="ww2-hazard-grid" role="group" aria-label="1940 Blitz Hazards">
+                ${BLITZ_HAZARDS.map((h) => {
+                  const done = state.blitzChecks.has(h.id);
+                  const sel = state.selectedBlitzHazard === h.id;
+                  return `
+                    <button type="button"
+                            class="ww2-hazard-slot ${done ? 'is-sealed' : ''} ${sel ? 'is-selected' : ''}"
+                            data-blitz-hazard="${h.id}"
+                            aria-pressed="${sel}"
+                            ${done ? 'disabled' : ''}>
+                      <div class="ww2-hazard-head">
+                        <span>${h.icon} ${h.title}</span>
+                        <span class="ww2-hazard-badge">${done ? h.doneLabel : sel ? '● SELECTED' : h.alertLabel}</span>
+                      </div>
+                      <small>${done ? h.doneNote : state.selectedBlitzTool ? 'Tap here to deploy selected ARP tool' : 'Select matching tool above'}</small>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+              ${
+                state.blitzBoardNote
+                  ? `<div class="ww2-board-note ${state.blitzBoardNote.startsWith('✓') ? 'is-ok' : 'is-hint'}" role="status">${state.blitzBoardNote}</div>`
+                  : ''
+              }
             `
           }
         </div>
@@ -1505,52 +1791,43 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
 
         ${
           allDone
-            ? `<button type="button" class="ww2-next-btn" data-step-jump="beat3">
-                 🔓 Lock #2 Unlocked — Enter Stage 4: 1941 Ration Shop <i class="fa-solid fa-arrow-right"></i>
-               </button>`
-            : `<div class="ww2-lock-progress-foot">🔒 ${!step1Done ? `Tick ${4 - state.blitzChecks.size} more check${4 - state.blitzChecks.size === 1 ? '' : 's'} in Step 1` : 'Answer Step 2 above'} to unlock Lock #2!</div>`
+            ? renderWw2DoorPushHTML('beat2')
+            : `<div class="ww2-lock-progress-foot">🔒 ${!step1Done ? `Seal ${4 - state.blitzChecks.size} more hazard${4 - state.blitzChecks.size === 1 ? '' : 's'} in Step 1` : 'Answer Step 2 above'} to unlock Lock #2!</div>`
         }
       </div>
     `;
   }
 
   function renderBeat3RightHTML() {
-    const step1Done = state.rationBasket.size >= 4;
-    const step2Done = state.unrationedQuiz === 'veg';
-    const step3Done = state.rationVaultUnlocked;
-    const stageReady = step1Done && step2Done && step3Done;
+    const totalParcels = RATION_COUNTER_PARCELS.length;
+    const step1Done = state.rationBasket.size >= totalParcels;
+    const step2Done = state.rationVaultUnlocked;
+    const stageReady = step1Done && step2Done;
     const showStep1List = !step1Done || state.reviewStep1Open.beat3;
+    const activeParcel =
+      RATION_COUNTER_PARCELS.find((p) => p.id === state.activeRationId && !state.rationBasket.has(p.id)) ||
+      RATION_COUNTER_PARCELS.find((p) => !state.rationBasket.has(p.id)) ||
+      RATION_COUNTER_PARCELS[0];
 
-    let kicker = `🎯 YOUR TASK • STEP 1 OF 3 (${state.rationBasket.size}/4 STAMPED)`;
+    let kicker = `🎯 YOUR TASK • STEP 1 OF 2 (${state.rationBasket.size}/${totalParcels} PARCELS SORTED)`;
     let whatToDo =
-      'Click all 4 weekly food shares below to stamp your 1941 Ration Book and learn the official weights.';
+      'Sort all 5 food parcels across Mrs Wilkins’s counter: Imported/Scarce (snip coupon) vs. Home-Grown Dig for Victory (zero coupons).';
     if (step1Done && !step2Done) {
-      kicker = '🎯 YOUR TASK • STEP 2 OF 3 (UNRATIONED FOOD CHECK)';
+      kicker = '🎯 YOUR TASK • STEP 2 OF 2 (UNLOCK 1941 RATION VAULT)';
       whatToDo =
-        'Step 1 stamped! Check Source B (‘Dig for Victory’ Poster) on the left and answer why garden vegetables needed zero coupons.';
-    } else if (step1Done && step2Done && !step3Done) {
-      kicker = '🎯 YOUR TASK • STEP 3 OF 3 (UNLOCK 1941 RATION VAULT)';
-      whatToDo =
-        'Check Source A on the left to dial the 4 weekly adult ration limits, then press UNLOCK RATION VAULT!';
+        'All 5 parcels sorted! Read Source A on the left to dial the 4 weekly adult limits, then press UNLOCK RATION VAULT!';
     } else if (stageReady) {
       kicker = '✅ LOCK #3 UNLOCKED!';
       whatToDo =
-        '1941 Ration Book stamped and Vault Lock cracked! Click below to enter Bletchley Park.';
+        '1941 Grocer’s Counter cleared and Vault Lock cracked! Click below to enter Bletchley Park.';
     }
-
-    const weightPillMap = {
-      egg: 'Coupons needed',
-      butter_bacon: 'Coupons needed',
-      sugar_tea: 'Coupons needed',
-      woolton_veg: 'UNRATIONED (0 coupons)',
-    };
 
     return `
       <div class="ww2-card-panel">
         ${renderTaskDirectiveBannerHTML({
           kicker,
           whatToDo,
-          whyItMatters: `Britain imported over 70% of its food by ship, so every citizen used a ${renderGlossaryTermHTML('ration book', 'A small paper booklet of coupons that gave each person a fair weekly share of scarce food.')} from Jan 1940 to July 1954.`,
+          whyItMatters: `Britain imported over half to two-thirds of its food by ship, so every citizen used a ${renderGlossaryTermHTML('ration book', 'A small paper booklet of coupons that gave each person a fair weekly share of scarce food.')} from Jan 1940 to July 1954.`,
           solved: stageReady,
         })}
         <div class="ww2-cooldown-slot" id="ww2-cooldown-slot">${renderCooldownInnerHTML()}</div>
@@ -1560,14 +1837,14 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
             step1Done && !showStep1List
               ? `
               <div class="ww2-compact-step-done">
-                <span>✅ <strong>Step 1 Stamped:</strong> All 4 food shares logged! Check <strong>Source A</strong> for the weekly adult limits.</span>
+                <span>✅ <strong>Step 1 Complete:</strong> All 5 parcels sorted (3 Coupon-Rationed + 2 Zero-Coupon Home-Grown)! Check <strong>Source A</strong> for the adult weekly weights.</span>
                 <button type="button" class="ww2-mini-link-btn" data-toggle-review="beat3">Review</button>
               </div>
             `
               : `
-              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:6px;flex-wrap:wrap;">
                 <span style="font-size:0.74rem;font-weight:900;color:#fde047;text-transform:uppercase;">
-                  📔 Step 1 of 3: Stamp All 4 Weekly Food Shares (${state.rationBasket.size}/4)
+                  ⚖️ Step 1 of 2: 1941 Grocer’s Counter &amp; Coupon Tray (${state.rationBasket.size}/${totalParcels})
                 </span>
                 ${
                   step1Done
@@ -1575,56 +1852,60 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
                     : ''
                 }
               </div>
-              ${data.rationItems
-                .map((item, idx) => {
-                  const got = state.rationBasket.has(item.id);
+
+              <div class="ww2-parcel-strip" role="group" aria-label="Wartime Grocery Parcels">
+                ${RATION_COUNTER_PARCELS.map((p) => {
+                  const done = state.rationBasket.has(p.id);
+                  const cur = !done && activeParcel?.id === p.id;
                   return `
-                    <button type="button" class="ww2-choice-btn ${got ? 'is-correct' : ''}" data-ration-item="${item.id}">
-                      <span class="ww2-num-badge">${got ? '✓' : idx + 1}</span>
-                      <div style="flex:1;min-width:0;">
-                        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;font-weight:800;font-size:0.83rem;">
-                          <span>${item.name}</span>
-                          <span style="color:#fde047;font-size:0.73rem;white-space:nowrap;">${weightPillMap[item.id] || item.oz}</span>
-                        </div>
-                        ${got ? `<div style="font-size:0.74rem;opacity:0.94;margin-top:2px;">${item.fact}</div>` : ''}
-                      </div>
+                    <button type="button"
+                            class="ww2-parcel-chip ${done ? 'is-done' : cur ? 'is-active' : ''}"
+                            data-ration-pick="${p.id}"
+                            ${done ? 'disabled' : ''}>
+                      <span>${done ? '✓' : p.icon}</span>
+                      <span>${p.name.split('(')[0].trim()}</span>
                     </button>
                   `;
-                })
-                .join('')}
-            `
-          }
-        </div>
+                }).join('')}
+              </div>
 
-        <div style="margin-top:8px;padding-top:8px;border-top:1px solid #334155;">
-          ${
-            step2Done && step1Done
-              ? `
-              <div class="ww2-compact-step-done">
-                <span>✅ <strong>Step 2 Solved:</strong> Home-grown ‘Dig for Victory’ carrots &amp; potatoes needed ZERO coupons!</span>
-              </div>
-            `
-              : `
-              <div style="font-size:0.8rem;font-weight:800;color:#fef3c7;margin-bottom:5px;">
-                <span style="color:#fbbf24;">STEP 2 OF 3:</span> Why didn’t the grocer snip a coupon for carrots, potatoes &amp; Woolton Pie?
-              </div>
-              <button type="button" class="ww2-choice-btn ${step2Done ? 'is-correct' : ''}" data-ration-quiz="veg">
-                <span>🌱</span>
-                <span>Fresh home-grown vegetables were <strong>never rationed</strong>—families grew them in ‘Dig for Victory’ gardens!</span>
-              </button>
-              <button type="button" class="ww2-choice-btn ${state.unrationedQuiz === 'bacon' ? 'is-selected-wrong' : ''}" data-ration-quiz="bacon">
-                <span>🥔</span>
-                <span>Bread and potatoes were banned completely during the war.</span>
-              </button>
+              ${
+                !step1Done && activeParcel
+                  ? `
+                  <div class="ww2-counter-card">
+                    <div class="ww2-counter-parcel">
+                      <span class="ww2-counter-icon">${activeParcel.icon}</span>
+                      <div>
+                        <strong>${activeParcel.name}</strong>
+                        <p>${activeParcel.clue}</p>
+                      </div>
+                    </div>
+                    <div class="ww2-ration-tray-row">
+                      <button type="button" class="ww2-tray-btn is-coupon" data-ration-sort="coupon" ${diagCooldown.isCoolingDown() ? 'disabled' : ''}>
+                        ✂️ Snip Ration Coupon<br><small>Imported / Scarce</small>
+                      </button>
+                      <button type="button" class="ww2-tray-btn is-free" data-ration-sort="free" ${diagCooldown.isCoolingDown() ? 'disabled' : ''}>
+                        🌱 Zero-Coupon Basket<br><small>Home-Grown • Dig for Victory</small>
+                      </button>
+                    </div>
+                  </div>
+                `
+                  : ''
+              }
+              ${
+                state.rationTrayNote && !diagCooldown.isCoolingDown()
+                  ? `<div class="ww2-board-note ${state.rationTrayNote.startsWith('✓') ? 'is-ok' : 'is-hint'}" role="status">${state.rationTrayNote}</div>`
+                  : ''
+              }
             `
           }
         </div>
 
         <div class="hh-er-dial-vault" aria-label="1941 Weekly Ration Weight Combination Lock">
           <div class="hh-er-dial-vault-head">
-            <span class="hh-er-dial-title">🔐 STEP 3 OF 3 • LOCK #3: 1941 RATION VAULT</span>
-            <span style="font-size:0.72rem;font-weight:900;color:${step3Done ? '#86efac' : '#fde68a'};">
-              ${step3Done ? '🔓 UNLOCKED (1–2–4–8)!' : 'Check Source A for weekly adult limits'}
+            <span class="hh-er-dial-title">🔐 STEP 2 OF 2 • LOCK #3: 1941 RATION VAULT</span>
+            <span style="font-size:0.72rem;font-weight:900;color:${step2Done ? '#86efac' : '#fde68a'};">
+              ${step2Done ? '🔓 UNLOCKED (1–2–4–8)!' : 'Check Source A for weekly adult limits'}
             </span>
           </div>
           <div class="hh-er-dial-grid">
@@ -1638,11 +1919,11 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
                 const val = state.rationDials[d.idx];
                 const metricCue = d.unit === 'oz' ? ` (~${Math.round(val * 28.35)}g)` : '';
                 return `
-                  <div class="hh-er-dial-cell ${step3Done ? 'is-locked-right' : ''}">
+                  <div class="hh-er-dial-cell ${step2Done ? 'is-locked-right' : ''}">
                     <span class="hh-er-dial-label">${d.label}</span>
                     <div class="hh-er-dial-controls">
                       <button type="button" class="hh-er-dial-btn" data-ration-dial="${d.idx}" data-ration-dir="-1" aria-label="Decrease ${d.label}">−</button>
-                      <span class="hh-er-dial-readout">${val} ${d.unit}${metricCue}</span>
+                      <span class="hh-er-dial-readout"><span class="ww2-dial-val">${val}</span> ${d.unit}${metricCue}</span>
                       <button type="button" class="hh-er-dial-btn" data-ration-dial="${d.idx}" data-ration-dir="1" aria-label="Increase ${d.label}">+</button>
                     </div>
                   </div>
@@ -1651,21 +1932,15 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
               .join('')}
           </div>
           ${
-            !step3Done
-              ? `<button type="button" class="ww2-choice-btn" id="ww2-test-ration-vault-btn" style="justify-content:center;background:rgba(245,158,11,0.18);border-color:#fbbf24;color:#fef3c7;font-weight:900;margin-bottom:0;">
-                   🔑 UNLOCK 1941 RATION VAULT
+            !step2Done
+              ? `<button type="button" class="ww2-choice-btn" id="ww2-test-ration-vault-btn" ${step1Done && !diagCooldown.isCoolingDown() ? '' : 'disabled'} style="justify-content:center;background:rgba(245,158,11,0.18);border-color:#fbbf24;color:#fef3c7;font-weight:900;margin-bottom:0;${step1Done ? '' : 'opacity:0.55;'}">
+                   ${step1Done ? '🔑 UNLOCK 1941 RATION VAULT' : '🔒 Sort all 5 parcels in Step 1 first'}
                  </button>`
               : `<div style="font-size:0.76rem;font-weight:800;color:#86efac;">✅ Spot on! 1 egg, 2 oz butter, 4 oz bacon &amp; 8 oz sugar per adult per week kept Britain fed!</div>`
           }
         </div>
 
-        ${
-          stageReady
-            ? `<button type="button" class="ww2-next-btn" data-step-jump="beat4">
-                 🔓 Lock #3 Unlocked — Enter Stage 5: Bletchley Park Code <i class="fa-solid fa-arrow-right"></i>
-               </button>`
-            : ''
-        }
+        ${stageReady ? renderWw2DoorPushHTML('beat3') : ''}
       </div>
     `;
   }
@@ -1702,10 +1977,9 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         <div class="ww2-rotor-grid">
           ${state.rotors
             .map((letter, idx) => {
-              const ok = letter === TARGET_ROTORS[idx];
               return `
-                <div class="ww2-rotor-slot ${ok ? 'is-locked' : ''}">
-                  <div style="font-size:0.65rem;color:#cbd5e1;font-weight:800;">ROTOR ${idx + 1}</div>
+                <div class="ww2-rotor-slot ${areRotorsLocked() ? 'is-locked' : ''}">
+                  <div style="font-size:0.65rem;color:#cbd5e1;font-weight:800;">ROTOR ${idx + 1}${areRotorsLocked() ? ' ✓' : ''}</div>
                   <button type="button" class="ww2-rotor-step-btn" data-rotor-idx="${idx}" data-rotor-dir="1" aria-label="Spin Rotor ${idx + 1} Up">▲</button>
                   <div class="ww2-rotor-letter">${letter}</div>
                   <button type="button" class="ww2-rotor-step-btn" data-rotor-idx="${idx}" data-rotor-dir="-1" aria-label="Spin Rotor ${idx + 1} Down">▼</button>
@@ -1814,9 +2088,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           <p style="margin:0 0 10px;font-size:0.83rem;color:#dcfce7;line-height:1.42;">
             Brilliant work! Polish codebreakers and Alan Turing’s team helped crack Enigma. Around <strong>75% (7,500) of Bletchley Park’s 10,000 staff were women</strong>—and they kept silent for roughly 30 years until the 1970s.
           </p>
-          <button type="button" class="ww2-next-btn" data-step-jump="beat5">
-            🕊️ Enter Final Stage: VE Day 1945 &amp; Historian’s Report <i class="fa-solid fa-arrow-right"></i>
-          </button>
+          ${renderWw2DoorPushHTML('beat4')}
         `
         }
       </div>
@@ -1827,7 +2099,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     const phraseUnlocked = isVerificationPhraseUnlocked();
     const html = renderAutomatedSelfDebriefHTML({
       title: 'Home Front Historian’s Report (1939–1945)',
-      stageMode: 'ks3',
+      stageMode: 'ks2',
       telemetry: hintCtrl.getTelemetrySummary(),
       evidenceLocker: [
         {
@@ -1854,7 +2126,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         {
           stageLabel: '4. Rationing & Dig for Victory',
           substantive:
-            'Over 70% of Britain’s food came by ship. Ration books ran from Jan 1940 to July 1954 (1 egg, 2 oz butter, 4 oz bacon, 8 oz sugar).',
+            'Over half to two-thirds of Britain’s food came by ship. Ration books ran from Jan 1940 to July 1954 (1 egg, 2 oz butter, 4 oz bacon, 8 oz sugar).',
           disciplinary:
             'Real food rules and posters show how fair shares helped everyone eat.',
         },
@@ -1892,7 +2164,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           'Without this, families would have',
         ],
         modelAnswer:
-          'I chose rationing and Dig for Victory because over 70% of Britain’s food arrived by ship. Fair weekly shares and unrationed garden vegetables helped rich and poor families stay fed until rationing ended in July 1954.',
+          'I chose rationing and Dig for Victory because over half to two-thirds of Britain’s food arrived by ship. Fair weekly shares and unrationed garden vegetables helped rich and poor families stay fed until rationing ended in July 1954.',
         selfCheckPrompts: [
           'Did you pick one Home Front effort and explain the wartime problem it solved?',
           'Did you back up your choice with one real number, date, or shelter name?',
@@ -1964,8 +2236,8 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
             ? '🏅 JUNIOR HOME FRONT HISTORIAN MEDAL UNLOCKED!'
             : `🎯 FINAL STAGE TASK • ${totalFinalSolved} OF 5 ARCHIVE CHECKS SOLVED`,
           whatToDo: medalUnlocked
-            ? 'All 5 VE Day and Imperial War Museums checks solved! Complete your Historian’s Report above, print your Certificate, or watch the Voiced 1945 Ending.'
-            : 'Complete the 4-step Historian’s Report above, then finish Part 1 (TRUE or MYTH) and Part 2 (2 Imperial War Museums checks) below.',
+            ? 'All 5 VE Day and Imperial War Museums checks solved! Complete your Historian’s Report below, print your Certificate, or watch the Voiced 1945 Ending.'
+            : 'Finish Part 1 (TRUE or MYTH) and Part 2 (2 Imperial War Museums checks) below, then complete your 4-step Historian’s Report underneath.',
           whyItMatters:
             '8 May 1945 brought joy mixed with sorrow: families cheered peace in Europe while remembering over 380,000 British forces and 67,000 civilians killed.',
           solved: medalUnlocked,
@@ -2096,7 +2368,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         </div>
 
         ${
-          medalUnlocked || bountySolvedCount === 2
+          medalUnlocked
             ? `<div class="ww2-cert-card">
                  <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
                    <div style="font-size:0.94rem;font-weight:900;color:#fde047;">
@@ -2182,8 +2454,8 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
               </div>
             </div>
           </div>
-          <div id="ww2-debrief-slot" style="margin-bottom:14px;">${renderDebriefInnerHTML()}</div>
-          <div id="ww2-beat5-slot">${renderBeat5InnerHTML()}</div>
+          <div id="ww2-beat5-slot" style="margin-bottom:14px;">${renderBeat5InnerHTML()}</div>
+          <div id="ww2-debrief-slot">${renderDebriefInnerHTML()}</div>
         </div>
       `;
     }
@@ -2602,6 +2874,8 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
   const teardownLab = () => {
     if (unmounted) return;
     unmounted = true;
+    doorPush.destroy();
+    clearCinemaTimer();
     if (hostDisconnectObserver) {
       hostDisconnectObserver.disconnect();
       hostDisconnectObserver = null;
@@ -2614,6 +2888,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     }
     pacingTimer.destroy();
     diagCooldown.destroy();
+    ambience.destroy();
     scrollLock.dispose();
     fsController.dispose();
     destroyFx();
@@ -2636,6 +2911,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     (e) => {
       if (!e.target.closest('#ww2-mute-btn')) {
         audio.wake(resolveMusicModeForState());
+        ambience.unlock();
       }
     },
     { passive: true },
@@ -2650,6 +2926,40 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     const sel = e.target.closest('#ww2-mobile-step-select');
     if (sel && sel.value) {
       setStep(sel.value);
+    }
+  });
+
+  shellEl.addEventListener('dragstart', (e) => {
+    const toolEl = e.target.closest('[data-blitz-tool]');
+    if (!toolEl) return;
+    const tid = toolEl.getAttribute('data-blitz-tool');
+    if (tid && e.dataTransfer) {
+      e.dataTransfer.setData('text/plain', tid);
+      e.dataTransfer.effectAllowed = 'move';
+    }
+    state.selectedBlitzTool = tid || '';
+  });
+
+  shellEl.addEventListener('dragover', (e) => {
+    if (e.target.closest('[data-blitz-hazard]')) {
+      e.preventDefault();
+    }
+  });
+
+  shellEl.addEventListener('drop', (e) => {
+    const hazEl = e.target.closest('[data-blitz-hazard]');
+    if (!hazEl || !data) return;
+    e.preventDefault();
+    const hId = hazEl.getAttribute('data-blitz-hazard');
+    const tid = e.dataTransfer?.getData('text/plain') || state.selectedBlitzTool;
+    if (!hId || !tid || state.blitzChecks.has(hId)) return;
+    if (tid === hId) {
+      applyBlitzMatch(hId);
+    } else {
+      state.selectedBlitzTool = tid;
+      state.blitzBoardNote = 'Not a match for that hazard — check the ARP tool job and try another slot!';
+      audio.softWarn();
+      updateLab(false);
     }
   });
 
@@ -2710,16 +3020,14 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           'Blackout, window tape, stirrup-pump, Anderson shelter, and indoor Morrison shelter confirmed. Lock #2 is open.',
         );
       } else if (sId === 'beat3') {
-        ['egg', 'butter_bacon', 'sugar_tea', 'woolton_veg'].forEach((id) =>
-          state.rationBasket.add(id),
-        );
+        RATION_COUNTER_PARCELS.forEach((p) => state.rationBasket.add(p.id));
         state.unrationedQuiz = 'veg';
         state.rationDials = [1, 2, 4, 8];
         state.rationVaultUnlocked = true;
         say(
           'grocer',
           'Museum Archivist • Guided Unlock Complete',
-          'All four rations stamped and the 1–2–4–8 weekly adult shares confirmed. Lock #3 is open.',
+          'All five parcels sorted and the 1–2–4–8 weekly adult shares confirmed. Lock #3 is open.',
         );
       } else if (sId === 'beat4') {
         state.rotors = ['B', 'R', 'K'];
@@ -2777,6 +3085,12 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       return;
     }
 
+    if (e.target.closest('[data-hh-cancel-push]')) {
+      doorPush.cancel();
+      updateLab(false);
+      return;
+    }
+
     // 1. Step navigation
     const stepBtn = e.target.closest('[data-step-jump]');
     if (stepBtn) {
@@ -2789,8 +3103,9 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     }
 
     if (e.target.closest('#ww2-cinema-replay-vo')) {
-      audio.setCinemaDuck(true);
-      cinemaVoice.replay();
+      const kind = state.step === 'epilogue' ? 'epilogue' : 'prologue';
+      const idx = kind === 'epilogue' ? state.epilogueIdx : state.prologueIdx;
+      playWw2CinemaClip(kind, idx);
       return;
     }
 
@@ -2804,11 +3119,8 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       if (state.prologueIdx < WW2_PROLOGUE_SLIDES.length - 1) {
         state.prologueIdx += 1;
         audio.suitcaseClick();
-        audio.setCinemaDuck(true);
         updateLab(false);
-        cinemaVoice.play(`ww2_pro_${state.prologueIdx + 1}`, () => {
-          audio.setCinemaDuck(false);
-        });
+        playWw2CinemaClip('prologue', state.prologueIdx);
       }
       return;
     }
@@ -2816,11 +3128,8 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     const ww2ProDot = e.target.closest('[data-ww2-prologue-idx]');
     if (ww2ProDot) {
       state.prologueIdx = Number(ww2ProDot.getAttribute('data-ww2-prologue-idx')) || 0;
-      audio.setCinemaDuck(true);
       updateLab(false);
-      cinemaVoice.play(`ww2_pro_${state.prologueIdx + 1}`, () => {
-        audio.setCinemaDuck(false);
-      });
+      playWw2CinemaClip('prologue', state.prologueIdx);
       return;
     }
 
@@ -2834,11 +3143,8 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       if (state.epilogueIdx < WW2_EPILOGUE_SLIDES.length - 1) {
         state.epilogueIdx += 1;
         audio.chimeSuccess();
-        audio.setCinemaDuck(true);
         updateLab(false);
-        cinemaVoice.play(`ww2_end_${state.epilogueIdx + 1}`, () => {
-          audio.setCinemaDuck(false);
-        });
+        playWw2CinemaClip('epilogue', state.epilogueIdx);
       }
       return;
     }
@@ -2846,11 +3152,8 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     const ww2EpDot = e.target.closest('[data-ww2-epilogue-idx]');
     if (ww2EpDot) {
       state.epilogueIdx = Number(ww2EpDot.getAttribute('data-ww2-epilogue-idx')) || 0;
-      audio.setCinemaDuck(true);
       updateLab(false);
-      cinemaVoice.play(`ww2_end_${state.epilogueIdx + 1}`, () => {
-        audio.setCinemaDuck(false);
-      });
+      playWw2CinemaClip('epilogue', state.epilogueIdx);
       return;
     }
 
@@ -2865,6 +3168,9 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     if (e.target.closest('#ww2-mute-btn')) {
       const nowMuted = audio.toggleMute();
       cinemaVoice.setMuted(nowMuted);
+      ambience.setMuted(nowMuted);
+      if (nowMuted) ambience.setDucked(false);
+      else ambience.setScene(SCENE_BY_STEP[state.step] ?? null);
       updateLab(false);
       return;
     }
@@ -3055,7 +3361,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           say(
             'clara',
             'Clara • Suitcase Packed (4/4)!',
-            'All four official Ministry items packed! Now tap Part B: All-UK Evacuation Map to trace steam trains right across Britain!',
+            'All four official Ministry items packed! Now tap Step 2 of 2: UK Evacuation Map to trace steam trains right across Britain!',
             'beat0_suitcase_ready',
           );
         } else {
@@ -3148,6 +3454,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
 
     const kQ1 = e.target.closest('[data-kinder-q1]');
     if (kQ1) {
+      if (diagCooldown.isCoolingDown()) return;
       const v = kQ1.getAttribute('data-kinder-q1');
       if (v === 'refugee') {
         diagCooldown.reset();
@@ -3162,7 +3469,6 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         );
         syncHintCompletion('beat1');
       } else {
-        if (diagCooldown.isCoolingDown()) return;
         state.kinderQ1 = 'holiday';
         audio.softWarn();
         triggerGentleCooldown(
@@ -3183,6 +3489,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
 
     const kQ2 = e.target.closest('[data-kinder-q2]');
     if (kQ2) {
+      if (diagCooldown.isCoolingDown()) return;
       const v = kQ2.getAttribute('data-kinder-q2');
       if (v === 'phoney') {
         diagCooldown.reset();
@@ -3196,7 +3503,6 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         );
         syncHintCompletion('beat1');
       } else {
-        if (diagCooldown.isCoolingDown()) return;
         state.kinderQ2 = 'stayed6';
         audio.softWarn();
         triggerGentleCooldown(
@@ -3228,7 +3534,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     }
 
     if (e.target.closest('#ww2-test-ration-vault-btn')) {
-      if (diagCooldown.isCoolingDown()) return;
+      if (diagCooldown.isCoolingDown() || state.rationBasket.size < RATION_COUNTER_PARCELS.length) return;
       if (areRationDialsCorrect()) {
         diagCooldown.reset();
         state.rationVaultUnlocked = true;
@@ -3244,7 +3550,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         audio.buzzerWrong();
         triggerGentleCooldown(
           'beat3',
-          'Check Source A or your stamped Step 1 shares: Eggs (1), Butter (2 oz), Bacon (4 oz), and Sugar (8 oz).',
+          'Not quite! Check Source A on the left to match the four weekly adult food weights (Eggs, Butter, Bacon, Sugar).',
           'Match the four adult weekly ration weights on Source A.',
         );
         say(
@@ -3258,63 +3564,60 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       return;
     }
 
+    const blitzToolBtn = e.target.closest('[data-blitz-tool]');
+    if (blitzToolBtn) {
+      const tid = blitzToolBtn.getAttribute('data-blitz-tool');
+      if (!tid || state.blitzChecks.has(tid)) return;
+      if (state.selectedBlitzHazard) {
+        if (state.selectedBlitzHazard === tid) {
+          applyBlitzMatch(tid);
+        } else {
+          state.selectedBlitzTool = tid;
+          state.blitzBoardNote = 'That tool fits a different hazard — tap the matching hazard below!';
+          audio.softWarn();
+          updateLab(false);
+        }
+      } else {
+        state.selectedBlitzTool = state.selectedBlitzTool === tid ? '' : tid;
+        state.blitzBoardNote = '';
+        audio.suitcaseClick();
+        updateLab(false);
+      }
+      return;
+    }
+
+    const blitzHazardBtn = e.target.closest('[data-blitz-hazard]');
+    if (blitzHazardBtn) {
+      const hid = blitzHazardBtn.getAttribute('data-blitz-hazard');
+      if (!hid || state.blitzChecks.has(hid)) return;
+      if (state.selectedBlitzTool) {
+        if (state.selectedBlitzTool === hid) {
+          applyBlitzMatch(hid);
+        } else {
+          state.selectedBlitzHazard = hid;
+          state.blitzBoardNote = 'Not quite the right tool for that hazard — pick another ARP tool above!';
+          audio.softWarn();
+          updateLab(false);
+        }
+      } else {
+        state.selectedBlitzHazard = state.selectedBlitzHazard === hid ? '' : hid;
+        state.blitzBoardNote = '';
+        audio.suitcaseClick();
+        updateLab(false);
+      }
+      return;
+    }
+
     const blitzBtn = e.target.closest('[data-blitz-check]');
     if (blitzBtn) {
       const checkId = blitzBtn.getAttribute('data-blitz-check');
-      const isNew = !state.blitzChecks.has(checkId);
-      state.blitzChecks.add(checkId);
-      if (isNew) addPoints(10);
-
-      if (checkId === 'blackout') {
-        state.blackoutShut = true;
-        syncMusicMode();
-        audio.chimeSuccess();
-        activeFx?.burst(17, 50, 'green');
-        say(
-          'warden',
-          'ARP Warden Miller • Blackout Sealed!',
-          'Much better—look at the house window now, completely dark! Heavy curtains, car headlamp hoods, and dimmed streetlamps hid cities from bombers.',
-          'beat2_blackout_shut',
-        );
-      } else if (checkId === 'tape') {
-        audio.suitcaseClick();
-        activeFx?.burst(17, 30, 'gold');
-        say(
-          'warden',
-          'ARP Warden Miller • Blast-Taped Windows',
-          'Crisscross sticky paper tape won’t stop a direct hit, youngsters, yet it helps stop glass panes shattering into dangerous flying splinters!',
-          'beat2_window_tape',
-        );
-      } else if (checkId === 'stirrup') {
-        audio.suitcaseClick();
-        activeFx?.burst(18, 78, 'gold');
-        say(
-          'warden',
-          'ARP Warden Miller • Stirrup-Pump & Bucket',
-          'Every street kept a hand-pumped water bucket and sandbags ready so fire-watchers could douse small incendiary sparks fast!',
-          'beat2_stirrup_pump',
-        );
-      } else if (checkId === 'anderson') {
-        audio.chimeSuccess();
-        activeFx?.burst(76, 58, 'green');
-        say(
-          'mum',
-          'Mum • Inside the Anderson Shelter',
-          'Six curved corrugated-steel sheets bolted together under 15 inches of garden soil—damp in winter, yet strong enough to save thousands of lives!',
-          'beat2_anderson_cocoa',
-        );
-      }
-      if (state.blitzChecks.size >= 4 && state.morrisonAnswer !== 'morrison') {
-        state.deskPlateIdx.beat2 = 1;
-      }
-      syncHintCompletion('beat2');
-      saveSession();
-      updateLab(false);
+      if (checkId) applyBlitzMatch(checkId);
       return;
     }
 
     const morBtn = e.target.closest('[data-morrison-opt]');
     if (morBtn) {
+      if (diagCooldown.isCoolingDown()) return;
       const v = morBtn.getAttribute('data-morrison-opt');
       if (v === 'morrison') {
         diagCooldown.reset();
@@ -3328,7 +3631,6 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         );
         syncHintCompletion('beat2');
       } else {
-        if (diagCooldown.isCoolingDown()) return;
         state.morrisonAnswer = 'tent';
         audio.softWarn();
         triggerGentleCooldown(
@@ -3374,6 +3676,59 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       return;
     }
 
+    const ratPickBtn = e.target.closest('[data-ration-pick]');
+    if (ratPickBtn) {
+      const pid = ratPickBtn.getAttribute('data-ration-pick');
+      if (pid && !state.rationBasket.has(pid)) {
+        state.activeRationId = pid;
+        state.rationTrayNote = '';
+        audio.suitcaseClick();
+        updateLab(false);
+      }
+      return;
+    }
+
+    const ratSortBtn = e.target.closest('[data-ration-sort]');
+    if (ratSortBtn) {
+      if (diagCooldown.isCoolingDown()) return;
+      const tray = ratSortBtn.getAttribute('data-ration-sort');
+      const parcel =
+        RATION_COUNTER_PARCELS.find((p) => p.id === state.activeRationId && !state.rationBasket.has(p.id)) ||
+        RATION_COUNTER_PARCELS.find((p) => !state.rationBasket.has(p.id));
+      if (!parcel) return;
+      if (tray === parcel.tray) {
+        diagCooldown.reset();
+        state.rationBasket.add(parcel.id);
+        addPoints(10);
+        state.rationTrayNote = `✓ ${parcel.fact}`;
+        audio.rationScaleClink();
+        activeFx?.burst(parcel.tray === 'free' ? 84 : 45, 76, 'green');
+        say(parcel.tray === 'free' ? 'clara' : 'grocer', `Sorted: ${parcel.name}`, parcel.fact, parcel.voice);
+        const nextParcel = RATION_COUNTER_PARCELS.find((p) => !state.rationBasket.has(p.id));
+        if (nextParcel) {
+          state.activeRationId = nextParcel.id;
+        } else {
+          state.unrationedQuiz = 'veg';
+          state.deskPlateIdx.beat3 = 0;
+        }
+        syncHintCompletion('beat3');
+      } else {
+        state.rationTrayNote =
+          parcel.tray === 'coupon'
+            ? `Try the Coupon tray! ${parcel.name} arrived in scarce ships and needed coupons.`
+            : `Try the Zero-Coupon Basket! ${parcel.name} was grown at home in Dig for Victory plots.`;
+        audio.softWarn();
+        triggerGentleCooldown(
+          'beat3',
+          state.rationTrayNote,
+          `Mis-sorted ${parcel.name} between coupon-rationed imports and home-grown veg.`,
+        );
+      }
+      saveSession();
+      updateLab(false);
+      return;
+    }
+
     const ratBtn = e.target.closest('[data-ration-item]');
     if (ratBtn) {
       const id = ratBtn.getAttribute('data-ration-item');
@@ -3403,6 +3758,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
 
     const ratQuiz = e.target.closest('[data-ration-quiz]');
     if (ratQuiz) {
+      if (diagCooldown.isCoolingDown()) return;
       const v = ratQuiz.getAttribute('data-ration-quiz');
       if (v === 'veg') {
         diagCooldown.reset();
@@ -3417,7 +3773,6 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         );
         syncHintCompletion('beat3');
       } else {
-        if (diagCooldown.isCoolingDown()) return;
         state.unrationedQuiz = 'bacon';
         audio.softWarn();
         triggerGentleCooldown(
@@ -3498,6 +3853,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
 
     const cipBtn = e.target.closest('[data-cipher-opt]');
     if (cipBtn) {
+      if (diagCooldown.isCoolingDown()) return;
       const optId = cipBtn.getAttribute('data-cipher-opt');
       const clue = data.bletchleyClues[state.cipherStepIdx];
       if (!clue) return;
@@ -3509,7 +3865,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         say(
           'wren',
           'Spin the 3 Brass Rotor Dials First!',
-          'Read the 6:00 AM Weather-Crib Clue Card above. Match each bold first letter on Rotors 1, 2, and 3 until all three glow green!',
+          'Read the 6:00 AM Weather-Crib Clue Card above. Match each bold first letter on Rotors 1, 2, and 3 to unlock the setting!',
         );
         updateLab(false);
         return;
@@ -3534,7 +3890,6 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         }
         syncHintCompletion('beat4');
       } else {
-        if (diagCooldown.isCoolingDown()) return;
         state.wrongCipherOpt = `${clue.id}:${optId}`;
         audio.softWarn();
         triggerGentleCooldown(
@@ -3552,11 +3907,11 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     // 8. Stage 6 (Beat 5): VE Day Truth Check & Live IWM Archive Quest
     const fcBtn = e.target.closest('[data-fc-id]');
     if (fcBtn) {
+      if (diagCooldown.isCoolingDown()) return;
       const fcId = fcBtn.getAttribute('data-fc-id');
       const val = fcBtn.getAttribute('data-fc-val') === 'true';
       const item = data.factChecks.find((x) => x.id === fcId);
       if (item) {
-        if (val !== item.isTrue && diagCooldown.isCoolingDown()) return;
         state.factAnswers[fcId] = val;
         if (val === item.isTrue) {
           diagCooldown.reset();
@@ -3583,6 +3938,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
 
     const b1Btn = e.target.closest('[data-bounty1]');
     if (b1Btn) {
+      if (diagCooldown.isCoolingDown()) return;
       const v = b1Btn.getAttribute('data-bounty1');
       if (v === '1.5m') {
         diagCooldown.reset();
@@ -3596,7 +3952,6 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           state.iwmBounty2 === '1954' ? 'beat5_iwm_quest' : null,
         );
       } else {
-        if (diagCooldown.isCoolingDown()) return;
         state.iwmBounty1 = '50k';
         audio.softWarn();
         triggerGentleCooldown(
@@ -3613,6 +3968,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
 
     const b2Btn = e.target.closest('[data-bounty2]');
     if (b2Btn) {
+      if (diagCooldown.isCoolingDown()) return;
       const v = b2Btn.getAttribute('data-bounty2');
       if (v === '1954') {
         diagCooldown.reset();
@@ -3626,7 +3982,6 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           'beat5_iwm_quest',
         );
       } else {
-        if (diagCooldown.isCoolingDown()) return;
         state.iwmBounty2 = '1945';
         audio.softWarn();
         triggerGentleCooldown(
@@ -3660,5 +4015,6 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       `;
     });
 
+  ambience.setScene(SCENE_BY_STEP[state.step] ?? null);
   return teardownLab;
 }

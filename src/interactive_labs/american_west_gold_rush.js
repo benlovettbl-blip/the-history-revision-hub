@@ -37,7 +37,11 @@ import {
   renderDiagnosticCooldownHTML,
   renderAutomatedSelfDebriefHTML,
   bindAutomatedSelfDebrief,
+  parseEscapePreviewParams,
+  createDoorwayPushController,
+  renderDoorwayPushBannerHTML,
 } from './escape_room_brand.js';
+import { createEscapeRoomAmbience } from './escape_room_ambience.js';
 import { FrontierMusicEngine } from './american_west_music.js';
 import { saveArcadePersonalBest } from '../arcade/arcade_audio.js';
 
@@ -283,15 +287,15 @@ const ACT_BRIEFINGS = {
   act4: {
     audioUrl: '/audio/labs/escape_cinema/aw_act_4.mp3',
     plainText:
-      'Four forces closed the frontier by 1890. Commercial hunters wiped out the buffalo between 1871 and 1883. The 1886–87 Big Die-Up and barbed wire ended open ranching. Forced assimilation at Carlisle School and the 1887 Dawes Act weakened tribal life before Wounded Knee on 29 December 1890.',
+      'Four forces closed the frontier by 1890: commercial hide hunting, winter blizzards and wire fencing, forced cultural assimilation and land allotment, and US military force. Examine each primary image below carefully to match all four press stamps.',
     renderHTML: () =>
-      `Four connected forces closed the frontier by 1890. Commercial hunters wiped out the buffalo (1871–83), while the <strong>Big Die-Up (1886–87)</strong> and barbed wire ended open ranching. Forced ${renderGlossaryTermHTML(
+      `Four connected forces closed the frontier by 1890. Inspect each historical image carefully to identify the exact turning point — including forced ${renderGlossaryTermHTML(
         'assimilation',
         'US policy aimed at erasing Indigenous languages, beliefs, and tribal councils so Native peoples lived like white Americans.',
-      )} via Carlisle School (1879) and the ${renderGlossaryTermHTML(
+      )} and the 1887 ${renderGlossaryTermHTML(
         'Dawes Act',
         'An 1887 law splitting shared tribal reservations into private 160-acre plots and selling surplus land to white settlers.',
-      )} attacked tribal life before Wounded Knee (29 Dec 1890).`,
+      )} — before choosing its press stamp.`,
   },
 };
 
@@ -301,7 +305,7 @@ const HINT_STAGES = {
     label: 'Act 1 • 1849 Overland Trail',
     tiers: {
       tier1: 'Check the Overland Trail Map and Donner Pass captions. Oxen need green spring grass, and your wooden axle snaps above 1,500 lb.',
-      tier2: 'Pack only the three essentials (400 + 600 + 300 = 1,300 lb). Choose Late April / May and the Main California Trail. At Fort Laramie, recall the September 1851 treaty.',
+      tier2: 'Compare the crate weights carefully against your 1,500 lb axle limit, and recall which treaty was signed on the Plains in September 1851.',
       tier3: 'Exact setup: Late April / May + Main California Trail + Oxen, Flour & Bacon, Picks & Pan. At Fort Laramie, choose the First Fort Laramie Treaty (September 1851), or click below to apply.',
     },
     guidedLabel: 'Apply Guided Solution & Unlock Act 2',
@@ -310,7 +314,7 @@ const HINT_STAGES = {
     label: 'Act 2 • 1862–74 Homestead & Wire',
     tiers: {
       tier1: 'Step 1: zoom into Homestead Certificate No. 1 for plot size, then check the top heading of Glidden’s Patent for the year. Step 2: match each prairie problem to its invention.',
-      tier2: 'The 1862 Homestead Act granted 160 acres (320 acres required the 1873 Timber Culture Act too). Glidden patented barbed wire in November 1874. Cut sod builds shelter where trees are scarce.',
+      tier2: 'Look at the acre count granted under the 1862 Homestead Act and check the month/year at the top of Joseph Glidden’s patent drawing.',
       tier3: 'Safe dials: 160 acres and 1874. Homestead: Sod Bricks → Hillside Shelter, Wind Pump → Prairie Wellhead, Barbed Wire → Wheat Field Edge. Click below to confirm.',
     },
     guidedLabel: 'Apply Guided Solution & Unlock Act 3',
@@ -327,9 +331,9 @@ const HINT_STAGES = {
   act4: {
     label: 'Act 4 • 1871–90 Closing the Frontier',
     tiers: {
-      tier1: 'Zoom into the background of each photograph before choosing a stamp. Look for stacked hides, unfenced cattle, matching school uniforms, and painted words on the snowy sign.',
-      tier2: 'Photo 1 (Dodge City, c. 1878) shows buffalo hides for eastern factories. Photo 2 shows open-range cattle ended by 1886–87 blizzards and wire. Photo 3 is Carlisle Boarding School; Photo 4 is Wounded Knee.',
-      tier3: 'Matches: Photo 1 → Buffalo Destroyed, Photo 2 → Fences & Big Die-Up, Photo 3 → Assimilation & Dawes, Photo 4 → US Military Force. Click below to print the 1890 edition.',
+      tier1: 'Zoom into the background of each historical image before choosing a stamp. Look for stacked hides, unfenced cattle, matching school uniforms, and painted words on the snowy sign.',
+      tier2: 'Distinguish what destroyed Plains livelihoods (hides and fencing/weather), what attacked Indigenous culture (boarding schools), and where military force was used in Dec 1890.',
+      tier3: 'Matches: Image 1 → Buffalo Destroyed, Image 2 → Fences & Big Die-Up, Image 3 → Assimilation & Dawes, Image 4 → US Military Force. Click below to print the 1890 edition.',
     },
     guidedLabel: 'Apply Guided Solution & Open Finale Debrief',
   },
@@ -387,11 +391,11 @@ const A4_PRESS_PLATES = [
   },
   {
     id: 'p_range',
-    stepLabel: 'PHOTOGRAPH 2 OF 4',
-    archiveLabel: 'Charles M. Russell Painting (1912)',
+    stepLabel: 'ARCHIVAL PAINTING 2 OF 4 (1912)',
+    archiveLabel: 'Charles M. Russell Oil Painting (1912)',
     img: `${IMG}l09_p2_russell_smoking_cattle_1912.jpg`,
-    alt: 'Charles M. Russell painting of cowboys herding cattle across open unfenced Plains country',
-    preCaption: '🏛️ Charles M. Russell (1912) • Inspect the cattle and unfenced grassland — what ended this way of ranching by 1887?',
+    alt: 'Charles M. Russell 1912 oil painting of cowboys herding cattle across open unfenced Plains country',
+    preCaption: '🏛️ Charles M. Russell Oil Painting (1912) • Inspect the cattle and unfenced grassland — what ended this way of ranching by 1887?',
     headline: 'Big Die-Up (1886–87) & Barbed Wire Close the Range',
     clue: 'Freezing blizzards in 1886–87 (“The Big Die-Up”) and Glidden’s 1874 barbed-wire fences ended unfenced open-range cattle drives.',
     correctStamp: 'range',
@@ -399,10 +403,10 @@ const A4_PRESS_PLATES = [
   {
     id: 'p_assim',
     stepLabel: 'PHOTOGRAPH 3 OF 4',
-    archiveLabel: 'Pennsylvania School Assembly (c. 1880s)',
+    archiveLabel: 'Pennsylvania School Assembly (c. 1900)',
     img: `${IMG}l12_p2_carlisle_indian_school.jpg`,
-    alt: 'Hundreds of Native American children in uniform with short hair assembled outside a boarding school',
-    preCaption: '🏛️ Archival Photograph (Pennsylvania) • Zoom in on the children’s haircuts and matching uniforms.',
+    alt: 'Hundreds of Native American children in uniform with short hair assembled outside Carlisle Industrial School, c. 1900',
+    preCaption: '🏛️ Archival Photograph (Carlisle, Pennsylvania, c. 1900) • Zoom in on the children’s haircuts and matching uniforms.',
     headline: 'Carlisle School & 1887 Dawes Act Attack Culture',
     clue: 'Carlisle Boarding School (from 1879) banned Native languages, while the 1887 Dawes Act split tribal reservations into private 160-acre plots.',
     correctStamp: 'assim',
@@ -537,12 +541,42 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
   let lastHintCanReveal = {};
   const timers = new Set();
 
+  const { previewAll, requestedRoom } = parseEscapePreviewParams({
+    cover: 'cover',
+    prologue: 'prologue',
+    '1': 'act1', act1: 'act1',
+    '2': 'act2', act2: 'act2',
+    '3': 'act3', act3: 'act3',
+    '4': 'act4', act4: 'act4',
+    finale: 'finale',
+    debrief: 'finale',
+  });
+
+  const SCENE_BY_STEP = {
+    cover: 'oregon_trail',
+    prologue: 'oregon_trail',
+    act1: 'oregon_trail',
+    act2: 'plains_homestead',
+    act3: 'black_hills',
+    act4: 'press_1890',
+    finale: 'west_finale',
+  };
+
+  const DOORWAY_PULL = {
+    act1: { next: 'act2', line: 'Rolling off the Oregon Trail onto the open Nebraska Plains (1869)…' },
+    act2: { next: 'act3', line: 'Homestead staked — riding north toward Pahá Sápa / the Black Hills (1876)…' },
+    act3: { next: 'act4', line: 'Entering the 1890 frontier newsroom as the printing press turns…' },
+    act4: { next: 'finale', line: 'Special Edition locked in — stepping into the 3-scene finale…' },
+  };
+
   const isHostAlive = () => !unmounted && container.isConnected && (!shellEl || shellEl.isConnected);
   const music = new FrontierMusicEngine(isHostAlive);
+  const ambience = createEscapeRoomAmbience();
   const voicePlayer = createEscapeCinemaVoicePlayer();
   let lastClipId = '';
 
   const state = defaultState();
+  state.autoPushPaused = false;
   state.isFullscreen = !embeddedInArcade && Boolean(ctx.autoFullscreen);
 
   // Restore saved session state safely (converting Sets cleanly)
@@ -733,34 +767,91 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
     music.setDucked(false);
   }
 
+  function canAutoPush() {
+    return (
+      !unmounted &&
+      !previewAll &&
+      !state.autoPushPaused &&
+      !shellEl?.classList.contains('hh-er-bda-mode')
+    );
+  }
+
+  const doorPush = createDoorwayPushController({
+    durationMs: 3200,
+    canAutoPush,
+    onAdvance: (nextStep) => {
+      if (!unmounted) goTo(nextStep);
+    },
+  });
+
+  function triggerAwfDoorPush(actId) {
+    const info = DOORWAY_PULL[actId];
+    if (!info) return;
+    ambience.playSfx('door_rumble');
+    doorPush.trigger(info.next, info.line);
+  }
+
+  function renderAwfDoorPushHTML(actId) {
+    const info = DOORWAY_PULL[actId];
+    if (!info) return '';
+    const ps = doorPush.getState();
+    const active = ps.active && ps.targetStep === info.next;
+    return renderDoorwayPushBannerHTML({
+      active,
+      line: info.line,
+      continueLabel: 'Enter Now →',
+      continueClass: 'awf-next-btn',
+      continueAttrs: `data-awf-step="${info.next}"`,
+      stayAttrs: 'data-hh-cancel-push="1"',
+    });
+  }
+
   function playVoice(clipId, onEnded = null) {
     stopEscapeReadAloud();
     stopVoice();
     if (!clipId || music.muted || unmounted) return;
     lastClipId = clipId;
     music.setDucked(true);
+    ambience.setDucked(true);
     voicePlayer.play(clipId, () => {
       music.setDucked(false);
+      ambience.setDucked(false);
       if (!unmounted && typeof onEnded === 'function') onEnded();
     });
   }
 
   function playPrologueClip(idx) {
     playVoice(`aw_pro_${idx + 1}`, () => {
-      if (state.step === 'prologue' && state.prologueIdx === idx && idx < PROLOGUE.length - 1) {
-        state.prologueIdx = idx + 1;
-        state.frameIdx = 0;
-        persistState();
-        render();
-        playPrologueClip(state.prologueIdx);
-      }
+      if (!canAutoPush() || state.step !== 'prologue' || state.prologueIdx !== idx) return;
+      after(1400, () => {
+        if (!canAutoPush() || state.step !== 'prologue' || state.prologueIdx !== idx) return;
+        if (idx < PROLOGUE.length - 1) {
+          state.prologueIdx = idx + 1;
+          state.frameIdx = 0;
+          persistState();
+          render();
+          playPrologueClip(state.prologueIdx);
+        } else {
+          goTo('act1');
+        }
+      });
     });
   }
 
   function playFinaleClip(idx) {
-    if (idx >= 0 && idx < FINALE.length) {
-      playVoice(`aw_end_${idx + 1}`);
-    }
+    if (idx < 0 || idx >= FINALE.length) return;
+    playVoice(`aw_end_${idx + 1}`, () => {
+      if (!canAutoPush() || state.step !== 'finale' || state.finaleBeat !== idx) return;
+      after(1400, () => {
+        if (!canAutoPush() || state.step !== 'finale' || state.finaleBeat !== idx) return;
+        state.finaleBeat = Math.min(FINALE.length, idx + 1);
+        state.frameIdx = 0;
+        persistState();
+        render();
+        if (state.finaleBeat < FINALE.length) playFinaleClip(state.finaleBeat);
+        else ambience.setScene(null);
+      });
+    });
   }
 
   function after(ms, fn) {
@@ -786,7 +877,14 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
   });
   const locksCracked = () => Object.values(solvedMap()).filter(Boolean).length;
 
+  if (requestedRoom) {
+    state.step = requestedRoom;
+  } else if (previewAll && state.step === 'cover') {
+    state.step = 'act1';
+  }
+
   function isUnlocked(step) {
+    if (previewAll) return true;
     if (['cover', 'prologue', 'act1'].includes(step)) return true;
     if (step === 'act2') return state.a1.solved;
     if (step === 'act3') return state.a2.solved;
@@ -916,13 +1014,20 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
       render();
       return;
     }
+    doorPush.clear();
     state.gateToast = '';
     clearTimers();
+    if (state.a1.stage === 'rolling') {
+      state.a1.stage = 1;
+      state.a1.journeyState = 'idle';
+    }
     cooldown.reset();
     stopVoice();
+    ambience.setDucked(false);
     stopEscapeReadAloud();
     state.step = step;
     state.frameIdx = 0;
+    ambience.setScene(SCENE_BY_STEP[step] ?? null);
 
     if (step === 'prologue') {
       softTimer.pause();
@@ -1366,14 +1471,14 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
         <div class="awf-solved-chip">
           ✅ <strong>Sutter’s Mill Reached!</strong> Key takeaway: 1849 migrants left in <strong>late April / May</strong> with <strong>oxen</strong>, avoided the <strong>1846 Donner Party</strong> shortcut, and later saw the <strong>First Fort Laramie Treaty (September 1851)</strong> separate from the 1868 treaty in Act 3.
         </div>
-        <button type="button" class="awf-next-btn" data-awf-step="act2">🚂 Board the Kansas Pacific → Act 2: 1869 Plains Homestead</button>
+        ${renderAwfDoorPushHTML('act1')}
       `;
     } else if (a.stage === 'laramie') {
       rightHTML = `
         ${trailMapBar}
         <div class="awf-dilemma-card">
-          <div class="awf-step-label">🪶 TRAIL EVENT AT FORT LARAMIE (LEG 2 OF 3)</div>
-          <p class="awf-help">As wagon traffic grew into the early 1850s across Lakota and Cheyenne hunting grounds, tensions rose. Which agreement offered yearly payments so emigrants could cross safely and the US could build forts?</p>
+          <div class="awf-step-label">🪶 FLASH-FORWARD DISPATCH • FIRST PLAINS PEACE COUNCIL (CONSEQUENCE OF THE 1849 TRAIL RUSH)</div>
+          <p class="awf-help">Roughly half of the 1849ers travelled overland (the rest sailed via Panama or Cape Horn). As heavy wagon traffic surged across Lakota and Cheyenne hunting grounds by 1851, which agreement offered yearly payments so emigrants could cross safely and the US could build forts?</p>
           <div class="awf-choice-group">
             <button type="button" class="awf-choice" data-a1-treaty="laramie" ${cooling ? 'disabled' : ''}>📜 <strong>First Fort Laramie Treaty (September 1851)</strong> — $50,000/yr annuities for safe wagon passage &amp; forts</button>
             <button type="button" class="awf-choice" data-a1-treaty="second" ${cooling ? 'disabled' : ''}>🪶 <strong>Second Fort Laramie Treaty (1868)</strong> — closed the Bozeman Trail after Red Cloud’s War</button>
@@ -1477,10 +1582,10 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
         img: `${IMG}l05_p3_windmill_sod_farm.jpg`,
         alt: 'Library of Congress archival photograph LC-USZ62-20366 of a Nebraska sod house with a wooden wind pump tower',
         unbuiltKicker: '2. ARID PLAINS SUBSOIL',
-        unbuiltAction: 'Select to Install Wind Pump',
+        unbuiltAction: 'Select Water Supply Zone',
         builtBadge: '✓ PLAINS WIND PUMP (1880s)',
         builtCaption: 'Self-governing mill drew deep groundwater',
-        aria: 'Water zone: install Plains Wind Pump using archival plate',
+        aria: 'Water supply zone: install Plains invention using archival plate',
       },
       {
         zone: 'fence',
@@ -1489,11 +1594,11 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
           ? `${IMG}l09_sD_barbed_wire_close_up.jpg`
           : `${IMG}l06_p1_texas_longhorn.jpg`,
         alt: z.fence
-          ? 'Close-up archival photograph of twisted steel barbed wire patented by Joseph Glidden in 1874'
+          ? 'Modern reference photograph of twisted steel barbed wire showing Joseph Glidden’s 1874 barb pattern'
           : 'Photograph of a Texas longhorn steer grazing on open prairie pasture',
         unbuiltKicker: '3. OPEN-RANGE CATTLE',
-        unbuiltAction: 'Select to Fence Crops',
-        builtBadge: '✓ 1874 GLIDDEN BARBED WIRE',
+        unbuiltAction: 'Select Crop Field Edge',
+        builtBadge: '✓ 1874 GLIDDEN BARBED WIRE (Modern Reference Photo)',
         builtCaption: 'Enclosed 160-acre crops from roaming herds',
         aria: 'Crop field zone: install 1874 Glidden barbed wire fence',
         alert: !z.fence,
@@ -1546,7 +1651,7 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
         <div class="awf-solved-chip">
           ✅ <strong>160-Acre Homestead Thriving!</strong> Alongside the <strong>1862 Pacific Railroad Act</strong>, the <strong>1862 Homestead Act</strong> granted <strong>160 acres</strong> and the <strong>1873 Timber Culture Act</strong> added 160 more for planting trees. Settlers used <strong>sod houses</strong>, <strong>wind pumps</strong>, and <strong>1874 barbed wire</strong>.
         </div>
-        <button type="button" class="awf-next-btn" data-awf-step="act3">🪶 Ride to the Black Hills → Act 3: Pahá Sápa (1876)</button>
+        ${renderAwfDoorPushHTML('act2')}
       `;
     } else if (a.stage === 1) {
       rightHTML = `
@@ -1608,7 +1713,7 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
               whatToDo:
                 a.stage === 1 && !a.solved
                   ? 'Zoom into Certificate No. 1 and Glidden’s Patent to read both exact numbers and unlock the safe.'
-                  : 'Pick an invention and click directly onto the hillside, dry soil, or wheat field.',
+                  : 'Pick an invention and click the matching Plains challenge card below (Timber-Scarce Prairie, Arid Subsoil, or Open-Range Cattle).',
               whyItMatters: '1862 Pacific Railroad & Homestead Acts, the 1873 Timber Culture Act, sod houses, wind pumps, and barbed wire.',
               solved: a.solved,
             })}
@@ -1637,7 +1742,7 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
         <div class="awf-solved-chip">
           ✅ <strong>Key Takeaway Locked In:</strong> <strong>Second Fort Laramie Treaty (1868)</strong> → <strong>1874 gold discovery</strong> → <strong>1875–76 refusal to sell Pahá Sápa</strong> → <strong>June 1876 Greasy Grass / Little Bighorn</strong> (recorded firsthand by Lakota chief <strong>Red Horse</strong> in 1881).
         </div>
-        <button type="button" class="awf-next-btn" data-awf-step="act4">🗞️ Enter the 1890 Newsroom → Act 4: The Printing Press</button>
+        ${renderAwfDoorPushHTML('act3')}
       `;
     } else if (a.stage === 1) {
       rightHTML = `
@@ -1664,7 +1769,7 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
             </button>`,
           ).join('')}
         </div>
-        <button type="button" class="awf-primary-cta ${cooling ? 'is-cooling' : ''}" id="awf-a3-tip" ${cooling ? 'disabled' : ''}>▶ PUSH THE FIRST DOMINO!</button>
+        <button type="button" class="awf-primary-cta ${cooling ? 'is-cooling' : ''}" id="awf-a3-tip" ${cooling || a.tipped ? 'disabled' : ''}>${a.tipped ? '✓ DOMINOES TOPPLED' : '▶ PUSH THE FIRST DOMINO!'}</button>
       `;
     } else {
       rightHTML = `
@@ -1810,7 +1915,7 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
         <div class="awf-solved-chip">
           ✅ <strong>1890 Special Edition Printed!</strong> All 4 forces locked in: <strong>Buffalo Slaughter (1871–83)</strong>, <strong>Big Die-Up (1886–87) &amp; Wire</strong>, <strong>Carlisle &amp; 1887 Dawes Act</strong>, and <strong>Wounded Knee (29 Dec 1890)</strong>.
         </div>
-        <button type="button" class="awf-next-btn" data-awf-step="finale">🎬 WATCH THE 3-SCENE FINALE &amp; SELF-DEBRIEF →</button>
+        ${renderAwfDoorPushHTML('act4')}
       `;
     } else {
       rightHTML = `
@@ -1862,7 +1967,7 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
             </div>
             ${renderTaskDirectiveBannerHTML({
               whatToDo: 'Inspect each photograph yourself and press the matching wooden stamp onto the 1890 front page.',
-              whyItMatters: 'Buffalo slaughter (1871–83), Big Die-Up & wire, Carlisle & 1887 Dawes Act, and Wounded Knee (29 Dec 1890).',
+              whyItMatters: 'Four linked forces — land enclosure, government assimilation, armed conflict, and buffalo destruction — dismantled Plains independence between 1871 and 1890.',
               solved: a.solved,
             })}
             ${rightHTML}
@@ -1958,7 +2063,7 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
         facts: DEBRIEF_FACTS,
         disciplinaryRule: DEBRIEF_RULE,
       },
-      verificationPhrase: VERDICT_PHRASE,
+      verificationPhrase: state.a4.solved ? VERDICT_PHRASE : '',
       verificationSlotLabel: 'OFFICIAL HISTORICAL VERDICT PHRASE',
       unitBridge: {
         unitId: UNIT_ID,
@@ -2030,6 +2135,7 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
         hintCtrl.markSolved('act1');
         addScore(25);
         music.wagonSuccess();
+        triggerAwfDoorPush('act1');
         persistState();
         render();
       });
@@ -2082,7 +2188,7 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
       recordDiagnosticMistake(
         'act1',
         'Forty-niner wagons needed oxen, five months of food, and digging tools.',
-        'You stalled on the Plains! Pack all three essentials only: Oxen Team, 5 Months Flour & Bacon, and Picks & Gold Pan.',
+        'You stalled on the Plains! Leave heavy luxuries behind and pack only draught animals, months of dry food, and digging tools.',
       );
       render();
       return;
@@ -2191,6 +2297,7 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
       addScore(20);
       state.feedback.act2 = null;
       music.chime();
+      triggerAwfDoorPush('act2');
     } else {
       state.feedback.act2 = { type: 'ok', msg: `✅ ${meta.solvedNote}` };
     }
@@ -2201,6 +2308,7 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
   function tipDominoes() {
     if (cooldown.isCoolingDown()) return;
     const a = state.a3;
+    if (a.tipped) return;
     if (a.slots.some((s) => !s)) {
       state.feedback.act3 = { type: 'err', msg: '▶ Stand 4 dominoes on the track first.' };
       music.click();
@@ -2255,6 +2363,7 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
         a.solved = true;
         hintCtrl.markSolved('act3');
         state.feedback.act3 = null;
+        triggerAwfDoorPush('act3');
       } else {
         state.feedback.act3 = {
           type: 'ok',
@@ -2275,6 +2384,7 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
         a.solved = true;
         hintCtrl.markSolved('act3');
         state.feedback.act3 = null;
+        triggerAwfDoorPush('act3');
       } else {
         state.feedback.act3 = {
           type: 'ok',
@@ -2322,32 +2432,38 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
     const a = state.a4;
     if (a.solved) return;
     const plate = A4_PRESS_PLATES[a.plateIdx];
-    if (!plate) return;
+    if (!plate || a.stamped[plate.id]) return;
     if (stampId !== plate.correctStamp) {
       recordDiagnosticMistake(
         'act4',
         `Mismatched ${plate.archiveLabel} with the wrong frontier-closing cause.`,
-        `Wrong stamp for ${plate.archiveLabel}. Use your 2.5× archival magnifier to examine what the photograph shows before stamping again.`,
+        `Wrong stamp for ${plate.archiveLabel}. Use your 2.5× archival magnifier to examine what the image shows before stamping again.`,
       );
       render();
       return;
     }
     cooldown.reset();
-    music.stampThud();
+    if (plate.id !== 'p_force') {
+      music.stampThud();
+    } else {
+      music.click();
+    }
     a.stamped[plate.id] = stampId;
     a.thudStamp = Date.now();
     addScore(15);
     const nextUnstamped = A4_PRESS_PLATES.findIndex((p) => !a.stamped[p.id]);
     if (nextUnstamped === -1) {
       a.solved = true;
+      softTimer.pause();
       hintCtrl.markSolved('act4');
       addScore(20);
       state.feedback.act4 = null;
+      triggerAwfDoorPush('act4');
       after(200, () => music.chime());
     } else {
       state.feedback.act4 = {
         type: 'ok',
-        msg: `🗞️ Printed “${plate.headline}” (${Object.keys(a.stamped).length}/4). Moving to Photo ${nextUnstamped + 1}…`,
+        msg: `🗞️ Logged “${plate.headline}” (${Object.keys(a.stamped).length}/4). Moving to Image ${nextUnstamped + 1}…`,
       };
       after(420, () => {
         if (!a.solved && a.stamped[plate.id]) {
@@ -2468,7 +2584,7 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
             `Key Historical Rule: ${DEBRIEF_RULE}`,
           ];
           if (state.debrief.savedResponse) lines.push(`My Takeaway: ${state.debrief.savedResponse}`);
-          lines.push(`Verdict Code: ${VERDICT_PHRASE}`);
+        if (state.a4.solved) lines.push(`Verdict Code: ${VERDICT_PHRASE}`);
           return lines.join('\n');
         },
         buildPrintableHTML: () => `<!DOCTYPE html>
@@ -2479,7 +2595,7 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
 <ul>${DEBRIEF_FACTS.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>
 <div class="rule"><strong>Key Historical Rule:</strong> ${esc(DEBRIEF_RULE)}</div>
 ${state.debrief.savedResponse ? `<div class="rule"><strong>Your Cold-Transfer Answer:</strong> ${esc(state.debrief.savedResponse)}</div>` : ''}
-<div class="verdict"><strong>Verification Phrase:</strong> “${esc(VERDICT_PHRASE)}”</div>
+${state.a4.solved ? `<div class="verdict"><strong>Verification Phrase:</strong> “${esc(VERDICT_PHRASE)}”</div>` : ''}
 <script>window.print();</script></body></html>`,
       });
       bindEvents();
@@ -2542,6 +2658,12 @@ ${state.debrief.savedResponse ? `<div class="rule"><strong>Your Cold-Transfer An
 
     shellEl.addEventListener('click', (e) => {
       const t = e.target;
+      ambience.unlock();
+      if (t.closest('[data-hh-cancel-push]')) {
+        doorPush.cancel();
+        render();
+        return;
+      }
       if (!t.closest('#awf-mute-btn')) {
         music.wake(STEP_MUSIC[state.step] || 'gold_fever');
       }
@@ -2591,9 +2713,13 @@ ${state.debrief.savedResponse ? `<div class="rule"><strong>Your Cold-Transfer An
         const nextMuted = !music.muted;
         music.setMuted(nextMuted);
         voicePlayer.setMuted(nextMuted);
+        ambience.setMuted(nextMuted);
         if (nextMuted) {
           music.setDucked(false);
+          ambience.setDucked(false);
           stopEscapeReadAloud();
+        } else {
+          ambience.setScene(SCENE_BY_STEP[state.step] ?? null);
         }
         render();
         return;
@@ -2767,14 +2893,14 @@ ${state.debrief.savedResponse ? `<div class="rule"><strong>Your Cold-Transfer An
           recordDiagnosticMistake(
             'act1',
             'Confusing the First Fort Laramie Treaty (Sept 1851) with the Second Fort Laramie Treaty (1868).',
-            'That was the SECOND Fort Laramie Treaty in 1868! In September 1851, the US negotiated the First Fort Laramie Treaty.',
+            'That treaty ended Red Cloud’s War later in 1868! Re-read the 1851 Fort Laramie flash-forward dispatch above.',
           );
           render();
         } else {
           recordDiagnosticMistake(
             'act1',
             'Confusing the 1851 First Fort Laramie Treaty with the 1887 Dawes Act.',
-            'The Dawes Act came in 1887! In September 1851, the US negotiated the First Fort Laramie Treaty.',
+            'That land-allotment law came much later in 1887! Re-read the 1851 agreement about safe wagon passage.',
           );
           render();
         }
@@ -2895,6 +3021,7 @@ ${state.debrief.savedResponse ? `<div class="rule"><strong>Your Cold-Transfer An
   function teardown() {
     if (unmounted) return;
     unmounted = true;
+    doorPush.destroy();
     stopMontage();
     if (hintTickTimer) {
       clearInterval(hintTickTimer);
@@ -2903,6 +3030,7 @@ ${state.debrief.savedResponse ? `<div class="rule"><strong>Your Cold-Transfer An
     clearTimers();
     cooldown.destroy();
     softTimer.destroy();
+    ambience.destroy();
     stopEscapeReadAloud();
     voicePlayer.destroy();
     music.destroy();
@@ -2918,6 +3046,7 @@ ${state.debrief.savedResponse ? `<div class="rule"><strong>Your Cold-Transfer An
     }
   }
 
+  ambience.setScene(SCENE_BY_STEP[state.step] ?? null);
   render();
   return teardown;
 }

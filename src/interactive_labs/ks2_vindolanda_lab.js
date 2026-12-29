@@ -35,7 +35,11 @@ import {
   renderAtmosphericCinemaHTML,
   createEscapeCinemaVoicePlayer,
   stopEscapeReadAloud,
+  parseEscapePreviewParams,
+  createDoorwayPushController,
+  renderDoorwayPushBannerHTML,
 } from './escape_room_brand.js';
+import { createEscapeRoomAmbience } from './escape_room_ambience.js';
 
 const SESSION_KEY = 'hh_ks2_vindolanda_lab_v1';
 const UNIT_ID = 'ks2_romans';
@@ -126,33 +130,33 @@ const VINDOLANDA_EPILOGUE = [
 const VINDOLANDA_HINTS = {
   stage1: {
     label: 'Stage 1: Frontier Fort',
-    tier1: 'Tap all 4 numbered places on the fort map (1 to 4). Then check what keeps grain dry and fires safe.',
-    tier2: 'Stone pillars let cool air flow under the wheat store. Hot bath fires belonged outside the fort walls.',
-    tier3: 'Pillars kept wheat dry, and outside baths lowered fire risk. Click Confirm to log the fort zones.',
+    tier1: 'Tap all 4 numbered fort zone buttons (1 to 4). Then check what keeps grain dry and fires safe.',
+    tier2: 'Cold-air dwarf walls let air flow under the wheat store. Hot bath fires belonged outside the fort walls.',
+    tier3: 'Dry grain inside and outside baths lowered fire risk. Click "Guide Me Through This Stage" to log the fort zones.',
   },
   stage2: {
     label: 'Stage 2: Birthday Tablet',
-    tier1: 'Click each ink section (1 to 3) on the wooden tablet. Spot words like Septembres, natalem, and soror.',
-    tier2: 'Natalem means birthday, and soror means sister. Claudia took the pen herself for the farewell lines!',
-    tier3: 'Tablet 291 invites Sulpicia Lepidina to a birthday on 11 September. Click Confirm to finish decoding.',
+    tier1: 'Put the 4 birch-wood strips in letter order: Greeting → Date → Joyful message → Farewell.',
+    tier2: 'Start with who the letter is TO (Lepidina), then 11 September (natalem), then greetings to Cerialis, and end with farewell (Vale).',
+    tier3: 'After locking the order, tap the warm personal farewell line (“Vale, soror...”) — Claudia wrote that corner in her own handwriting! Or click "Guide Me Through This Stage".',
   },
   stage3: {
     label: 'Stage 3: Soldier’s Kit',
-    tier1: 'Tap the 4 real winter items on the list. Then tap the bare-legged summer tunic to bust the myth.',
-    tier2: 'Northern hills were cold and wet! Tablet 346 lists wool socks, sandals, and underpants.',
-    tier3: 'Soldiers wore warm layers and ate wheat and pepper. Click Confirm to finish packing the parcel.',
+    tier1: 'Pack exactly 4 real northern winter supplies into the crate (leave the 2 decoys out!).',
+    tier2: 'Hint: Roman Britain in AD 100 was cold and far from the Americas — sweetcorn did not reach Europe until the 1500s.',
+    tier3: 'Pack Woollen Socks, Leather Sandals, Linen Underpants, and Wheat & Black Pepper. Or click "Guide Me Through This Stage".',
   },
   stage4: {
     label: 'Stage 4: Empire Voices',
     tier1: 'Look closely for place words and names like Hama, Mauretania, Palmyra, and Prefect Cerialis.',
     tier2: 'Batavians came from the Rhine. Hamians came from Syria, Moors from North Africa, and Regina from southern Britain.',
-    tier3: 'Troops and families from three continents guarded the Wall. Click Confirm to match the last profiles.',
+    tier3: 'Troops and families from three continents guarded the Wall. Click "Guide Me Through This Stage" to match the last profiles.',
   },
   stage5: {
     label: 'Stage 5: Dispatch',
     tier1: 'Match each question to a tablet or tombstone clue from Stages 1 to 4.',
     tier2: 'Wet mud stopped rot, Tablet 291 shows Claudia’s hand, Tablet 346 lists socks, and stones show three continents.',
-    tier3: 'Ready to file your Frontier Case Report! Click Confirm to verify the final dispatch.',
+    tier3: 'Ready to file your Frontier Case Report! Click "Guide Me Through This Stage" to verify the final dispatch.',
   },
 };
 
@@ -172,7 +176,7 @@ const FORT_ZONES = [
     id: 'granary',
     label: 'Granary on Stone Pillars',
     icon: '🌾',
-    speaker: 'Optio Marcus • Fort Quartermaster',
+    speaker: 'Optio Marcus • Composite Frontier Voice',
     quote:
       'Short stone pillars hold the wheat floor off the ground. That keeps grain dry and safe from mice!',
     detailTitle: 'Horreum (Raised Stone Granary)',
@@ -226,7 +230,7 @@ const TABLET_PASSAGES = [
   {
     id: 'p2',
     sectionLabel: 'Middle Lines • Warm Frontier Friendship',
-    latin: '“...ad nos iucundiorem mihi diem interventu tuo facturus si aderis. Cerialem tuum saluta...”',
+    latin: '“...ad nos iucundiorem mihi diem interventu tuo factura, si venies. Cerialem tuum saluta...”',
     correctId: 'friend',
     options: [
       {
@@ -259,9 +263,42 @@ const TABLET_PASSAGES = [
         correct: false,
       },
     ],
-    note: 'Claudia picked up the pen herself. It is the oldest Latin handwriting by a woman in the world!',
+    note: 'Claudia picked up the pen herself. It is the oldest surviving Latin handwriting by a woman in Britain!',
   },
 ];
+
+/* ── PHASE-2 TACTILE: SPLIT BIRCH-WOOD LETTER REASSEMBLY (TAB. VINDOL. 291) ─ */
+const TABLET_STRIPS = [
+  {
+    id: 'warm',
+    badge: 'Fragment',
+    latin: '“...factura, si venies. Cerialem tuum saluta...”',
+    meaning: '“You will make my day joyful — greet your Cerialis!”',
+    author: 'scribe',
+  },
+  {
+    id: 'greeting',
+    badge: 'Fragment',
+    latin: '“Cl. Severa Lepidinae suae salutem...”',
+    meaning: 'From Claudia Severa to her friend Sulpicia Lepidina.',
+    author: 'scribe',
+  },
+  {
+    id: 'hand',
+    badge: 'Fragment',
+    latin: '“Sperabo te, soror. Vale, soror, anima mea...”',
+    meaning: '“I expect you, sister. Farewell, dearest soul!”',
+    author: 'claudia',
+  },
+  {
+    id: 'date',
+    badge: 'Fragment',
+    latin: '“...III Idus Septembres, soror, ad diem sollemnem natalem meum...”',
+    meaning: 'Invites her to her birthday party on 11 September.',
+    author: 'scribe',
+  },
+];
+const TABLET_ORDER_TARGET = ['greeting', 'date', 'warm', 'hand'];
 
 const KIT_ITEMS = [
   {
@@ -273,12 +310,28 @@ const KIT_ITEMS = [
       'Real Vindolanda clue (Tab. Vindol. 346)! A parcel sent warm wool socks to beat chilly northern winds.',
   },
   {
+    id: 'myth_tunic',
+    name: 'Thin Summer Silk Tunic',
+    icon: '❄️',
+    authentic: false,
+    detail:
+      'Unsuitable for northern winter! Troops wore heavy wool cloaks, socks, and trousers in rain and frost.',
+  },
+  {
     id: 'sandals',
     name: 'Two Pairs of Sandals (Soleae)',
     icon: '🥾',
     authentic: true,
     detail:
-      'Listed on the same ink tablet! Hundreds of leather shoes, even tiny baby boots, survived in the wet ditch.',
+      'Listed on Tab. Vindol. 346! Hundreds of leather shoes, even tiny baby boots, survived in the wet ditch.',
+  },
+  {
+    id: 'myth_corn',
+    name: 'American Sweetcorn Cob',
+    icon: '🌽',
+    authentic: false,
+    detail:
+      'Wrong century! Sweetcorn grew in the Americas and did not reach Europe until after 1492 (the 1500s).',
   },
   {
     id: 'underpants',
@@ -294,15 +347,7 @@ const KIT_ITEMS = [
     icon: '🌾',
     authentic: true,
     detail:
-      'Tablets list wheat stores, Celtic beer, fish sauce, and even black pepper shipped all the way from India!',
-  },
-  {
-    id: 'myth_tunic',
-    name: 'Thin Summer Tunic with Bare Legs in Snow',
-    icon: '❄️',
-    authentic: false,
-    detail:
-      'Historical Myth Corrected — northern frontier troops wore wool cloaks, socks, and trousers in cold northern winters.',
+      'Tablets list wheat stores, Celtic beer, fish sauce, and black pepper traded all the way from India!',
   },
 ];
 
@@ -310,7 +355,7 @@ const FRONTIER_PROFILES = [
   {
     id: 'batavian',
     person: 'Ninth Cohort of Batavians (Vindolanda Garrison)',
-    clue: 'Auxiliary troops who guarded Vindolanda and wrote many ink tablets under Prefect Cerialis.',
+    clue: 'Auxiliary troops at Vindolanda. They wrote many ink tablets under Prefect Cerialis.',
     originId: 'europe',
     originLabel: 'Lower Rhine • Northern Europe (Modern Netherlands)',
     explain:
@@ -328,7 +373,7 @@ const FRONTIER_PROFILES = [
   {
     id: 'moors',
     person: 'Aurelian Moors and Young Victor',
-    clue: 'Unit stationed at Burgh-by-Sands on the Wall, plus freedman Victor honoured on an Arbeia stone.',
+    clue: 'This unit guarded Burgh-by-Sands. Nearby, a stone honours a freedman called Victor.',
     originId: 'africa',
     originLabel: 'Mauretania • North Africa',
     explain:
@@ -336,12 +381,12 @@ const FRONTIER_PROFILES = [
   },
   {
     id: 'regina',
-    person: 'Regina and Her Husband Barates (Vicus Town)',
-    clue: 'Honoured on a carved tombstone at Arbeia Fort in both Latin and Palmyrene script.',
+    person: 'Regina and Her Husband Barates (Vicus Town, c. AD 160–200)',
+    clue: 'Regina was a British Catuvellauni woman. Once enslaved, she was freed (a liberta) and married Barates from Palmyra in Syria.',
     originId: 'brit_syria',
     originLabel: 'Southern British Catuvellauni Tribe and Palmyra (Syria)',
     explain:
-      'Matched! British-born Regina married Barates from Palmyra in Syria and lived outside Arbeia Fort.',
+      'Matched! Freed British woman Regina married Barates from Palmyra in Syria and lived in the vicus outside Arbeia Fort (c. AD 160–200).',
   },
 ];
 
@@ -529,9 +574,71 @@ function normalizeMountOpts(opts = {}, legacyCtx = {}) {
 export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
   if (!container) return () => {};
 
+  const { previewAll, requestedRoom } = parseEscapePreviewParams({
+    cover: 'cover',
+    prologue: 'prologue',
+    '1': 'stage1', stage1: 'stage1',
+    '2': 'stage2', stage2: 'stage2',
+    '3': 'stage3', stage3: 'stage3',
+    '4': 'stage4', stage4: 'stage4',
+    '5': 'stage5', stage5: 'stage5',
+    debrief: 'stage5',
+    epilogue: 'epilogue',
+  });
+
+  const SCENE_BY_STEP = {
+    cover: 'hadrian_wind',
+    prologue: 'hadrian_wind',
+    stage1: 'hadrian_wind',
+    stage2: 'roman_scripts',
+    stage3: 'fort_hearth',
+    stage4: 'empire_wall',
+    stage5: 'vindolanda_finale',
+    epilogue: 'vindolanda_finale',
+  };
+
+  const DOORWAY_PULL = {
+    stage1: { next: 'stage2', line: 'Opening the wet clay ditch — unrolling Claudia Severa’s wooden letter…' },
+    stage2: { next: 'stage3', line: 'Letter decoded — stepping into the chilly winter supply hut…' },
+    stage3: { next: 'stage4', line: 'Kit packed — tracing soldiers & families across the Roman Empire…' },
+    stage4: { next: 'stage5', line: 'All voices mapped — opening your Frontier Case Report…' },
+  };
+
   const mountCfg = normalizeMountOpts(opts, legacyCtx);
   const sound = createSoundAndSpeechController();
+  const ambience = createEscapeRoomAmbience();
   const cinemaVoice = createEscapeCinemaVoicePlayer();
+  const STAGE_AUDIO_GUIDES = {
+    stage1: {
+      clip: 'vindolanda_stage_1',
+      script:
+        'Wind sweeps across northern Britain around A.D. one hundred—even before stone Hadrian’s Wall stood here. Inside timber-and-turf Vindolanda Fort, soldiers baked bread, bathed outside the walls, and dropped scraps into wet clay ditches. Inspect every building!',
+    },
+    stage2: {
+      clip: 'vindolanda_stage_2',
+      script:
+        'Hold your breath—this wafer-thin sliver of birch wood is almost two thousand years old! Two different Roman writers inked this birthday invitation from Claudia Severa to Sulpicia Lepidina. Piece the four strips together and spot Claudia’s own handwriting.',
+    },
+    stage3: {
+      clip: 'vindolanda_stage_3',
+      script:
+        'Winter rain is lashing the northern frontier, and the fort quartermaster needs a supply parcel packed. Look carefully at all six items on the bench—four belong in an A.D. one hundred northern fort, while two are clever decoys!',
+    },
+    stage4: {
+      clip: 'vindolanda_stage_4',
+      script:
+        'Roman Britain’s northern wall was never guarded by soldiers from Rome alone. Auxiliary regiments and their families travelled here from across Europe, the Middle East, and North Africa. Read each frontier clue and match every person to their homeland.',
+    },
+    stage5: {
+      clip: 'vindolanda_stage_5',
+      script:
+        'Outstanding detective work at Vindolanda! Wet, oxygen-free mud preserved everyday voices that stone monuments never record—from birthday greetings to families from three continents. Complete your final Frontier Dispatch to claim your certificate!',
+    },
+  };
+
+  let activeGuideStage = '';
+  let cinemaAdvanceTimer = null;
+  const lastCompleteMap = {};
   const persistence = createSessionPersistence(SESSION_KEY);
 
   let shellEl = null;
@@ -567,16 +674,29 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     fortZonesFound: new Set(),
     activeFortZone: 'principia',
     stage1Check: null,
+    s1Scored: false,
 
-    // Stage 2: Tab. Vindol. 291 decoder
+    // Stage 2: Split Birch-Wood Letter Reassembly + Autograph Detective (Tab. Vindol. 291)
     activePassageIdx: 0,
     decodedPassages: new Set(),
     wrongPassageChoice: '',
+    tabletSlots: ['', '', '', ''],
+    tabletActiveSlot: 0,
+    tabletOrderSolved: false,
+    tabletOrderScored: false,
+    tabletHandFound: false,
+    tabletFeedback: '',
+    tabletFeedbackWrong: false,
 
-    // Stage 3: Soldier's Frontier Kit Bag
+    // Stage 3: 4-Slot Wooden Supply Crate (4 Authentic + 2 Decoys)
     packedKit: new Set(),
     mythSpotted: false,
     selectedKitId: 'socks',
+    crateItems: new Set(),
+    crateSealed: false,
+    crateScored: false,
+    crateFeedback: '',
+    crateFeedbackWrong: false,
 
     // Stage 4: Empire Voices Matcher
     matchedProfiles: new Set(),
@@ -602,11 +722,22 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     if (Array.isArray(saved.fortZonesFound)) state.fortZonesFound = new Set(saved.fortZonesFound);
     if (typeof saved.activeFortZone === 'string') state.activeFortZone = saved.activeFortZone;
     if (saved.stage1Check) state.stage1Check = saved.stage1Check;
+    state.s1Scored = Boolean(saved.s1Scored);
     if (typeof saved.activePassageIdx === 'number') state.activePassageIdx = saved.activePassageIdx;
     if (Array.isArray(saved.decodedPassages)) state.decodedPassages = new Set(saved.decodedPassages);
+    if (Array.isArray(saved.tabletSlots) && saved.tabletSlots.length === 4) {
+      state.tabletSlots = [...saved.tabletSlots];
+    }
+    if (typeof saved.tabletActiveSlot === 'number') state.tabletActiveSlot = saved.tabletActiveSlot;
+    state.tabletOrderSolved = Boolean(saved.tabletOrderSolved);
+    state.tabletOrderScored = Boolean(saved.tabletOrderScored);
+    state.tabletHandFound = Boolean(saved.tabletHandFound);
     if (Array.isArray(saved.packedKit)) state.packedKit = new Set(saved.packedKit);
     state.mythSpotted = Boolean(saved.mythSpotted);
     if (typeof saved.selectedKitId === 'string') state.selectedKitId = saved.selectedKitId;
+    if (Array.isArray(saved.crateItems)) state.crateItems = new Set(saved.crateItems);
+    state.crateSealed = Boolean(saved.crateSealed);
+    state.crateScored = Boolean(saved.crateScored);
     if (Array.isArray(saved.matchedProfiles)) state.matchedProfiles = new Set(saved.matchedProfiles);
     if (saved.dispatchAnswers && typeof saved.dispatchAnswers === 'object') {
       state.dispatchAnswers = saved.dispatchAnswers;
@@ -634,11 +765,20 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       fortZonesFound: [...state.fortZonesFound],
       activeFortZone: state.activeFortZone,
       stage1Check: state.stage1Check,
+      s1Scored: state.s1Scored,
       activePassageIdx: state.activePassageIdx,
       decodedPassages: [...state.decodedPassages],
+      tabletSlots: state.tabletSlots,
+      tabletActiveSlot: state.tabletActiveSlot,
+      tabletOrderSolved: state.tabletOrderSolved,
+      tabletOrderScored: state.tabletOrderScored,
+      tabletHandFound: state.tabletHandFound,
       packedKit: [...state.packedKit],
       mythSpotted: state.mythSpotted,
       selectedKitId: state.selectedKitId,
+      crateItems: [...state.crateItems],
+      crateSealed: state.crateSealed,
+      crateScored: state.crateScored,
       matchedProfiles: [...state.matchedProfiles],
       dispatchAnswers: state.dispatchAnswers,
       dispatchCredited: [...state.dispatchCredited],
@@ -669,11 +809,68 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     saveArcadePersonalBest(UNIT_ID, LAB_ID, 'all', state.score);
   }
 
+  function updateGuideButtonsOnly() {
+    if (!shellEl) return;
+    shellEl.querySelectorAll('[data-stage-guide]').forEach((btn) => {
+      const sid = btn.getAttribute('data-stage-guide');
+      const playing = activeGuideStage === sid && !sound.muted;
+      btn.classList.toggle('is-playing', playing);
+      btn.setAttribute('aria-pressed', String(playing));
+      btn.textContent = playing ? '⏹ Stop Stage Guide' : '🎧 Listen to Stage Guide';
+    });
+  }
+
+  function stopStageGuide() {
+    activeGuideStage = '';
+    ambience.setDucked(false);
+    cinemaVoice.stop();
+    updateGuideButtonsOnly();
+  }
+
+  function toggleStageGuide(stageId) {
+    const g = STAGE_AUDIO_GUIDES[stageId];
+    if (!g) return;
+    if (activeGuideStage === stageId && !sound.muted) {
+      stopStageGuide();
+      return;
+    }
+    if (sound.muted) {
+      sound.toggleMute('');
+      cinemaVoice.setMuted(false);
+      ambience.setMuted(false);
+      ambience.unlock();
+      ambience.setScene(SCENE_BY_STEP[state.step] ?? null);
+    }
+    clearCinemaTimer();
+    activeGuideStage = stageId;
+    ambience.unlock();
+    ambience.setDucked(true);
+    updateGuideButtonsOnly();
+    cinemaVoice.play(g.clip, {
+      onEnded: () => {
+        if (activeGuideStage === stageId) {
+          activeGuideStage = '';
+          ambience.setDucked(false);
+          updateGuideButtonsOnly();
+        }
+      },
+      onError: () => {
+        if (activeGuideStage === stageId) {
+          activeGuideStage = '';
+          ambience.setDucked(false);
+          updateGuideButtonsOnly();
+        }
+      },
+    });
+  }
+
   function say(icon, speaker, quote, autoRead = false) {
     state.speakerIcon = icon;
     state.speakerName = speaker;
     state.speechText = quote;
     if (autoRead) {
+      activeGuideStage = '';
+      ambience.setDucked(false);
       cinemaVoice.stop();
       sound.speak(quote);
     }
@@ -681,8 +878,8 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
 
   function isStageComplete(stepId) {
     if (stepId === 'stage1') return state.fortZonesFound.size >= 4 && state.stage1Check === 'correct';
-    if (stepId === 'stage2') return state.decodedPassages.size >= TABLET_PASSAGES.length;
-    if (stepId === 'stage3') return state.packedKit.size >= 4 && state.mythSpotted;
+    if (stepId === 'stage2') return state.tabletOrderSolved && state.tabletHandFound;
+    if (stepId === 'stage3') return state.crateSealed;
     if (stepId === 'stage4') return state.matchedProfiles.size >= FRONTIER_PROFILES.length;
     if (stepId === 'stage5') {
       return DISPATCH_QUESTIONS.every((q) => {
@@ -702,8 +899,77 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     return getLocksCount() === 4 && isStageComplete('stage5');
   }
 
+  function canAutoPush() {
+    return (
+      !unmounted &&
+      !previewAll &&
+      !state.autoPushPaused &&
+      !shellEl?.classList.contains('hh-er-bda-mode')
+    );
+  }
+
+  function clearCinemaTimer() {
+    if (cinemaAdvanceTimer) {
+      clearTimeout(cinemaAdvanceTimer);
+      cinemaAdvanceTimer = null;
+    }
+  }
+
+  const doorPush = createDoorwayPushController({
+    durationMs: 3200,
+    canAutoPush,
+    onAdvance: (nextStep) => {
+      if (!unmounted) goToStep(nextStep);
+    },
+  });
+
+  function checkStageFreshUnlock(stageId) {
+    if (!DOORWAY_PULL[stageId]) return;
+    if (isStageComplete(stageId)) {
+      if (!lastCompleteMap[stageId] && state.step === stageId) {
+        lastCompleteMap[stageId] = true;
+        ambience.playSfx('door_rumble');
+        doorPush.trigger(DOORWAY_PULL[stageId].next, DOORWAY_PULL[stageId].line);
+      }
+    }
+  }
+
+  function playVinCinemaClip(kind, idx) {
+    const prefix = kind === 'epilogue' ? 'vindolanda_end' : 'vindolanda_pro';
+    const maxLen = kind === 'epilogue' ? VINDOLANDA_EPILOGUE.length : VINDOLANDA_PROLOGUE.length;
+    clearCinemaTimer();
+    ambience.setDucked(true);
+    cinemaVoice.play(`${prefix}_${idx + 1}`, () => {
+      ambience.setDucked(false);
+      if (!canAutoPush() || state.step !== kind) return;
+      cinemaAdvanceTimer = setTimeout(() => {
+        cinemaAdvanceTimer = null;
+        if (!canAutoPush() || state.step !== kind) return;
+        if (idx < maxLen - 1) {
+          state.cinemaIdx = idx + 1;
+          render(false);
+          playVinCinemaClip(kind, state.cinemaIdx);
+        } else {
+          goToStep(kind === 'prologue' ? 'stage1' : 'stage5');
+        }
+      }, 1400);
+    });
+  }
+
   function renderTaskCalloutHTML(stepId, instructionText, nextStepId, nextLabel) {
     if (isStageComplete(stepId)) {
+      if (nextStepId && DOORWAY_PULL[stepId]) {
+        const ps = doorPush.getState();
+        const active = ps.active && ps.targetStep === nextStepId;
+        return renderDoorwayPushBannerHTML({
+          active,
+          line: DOORWAY_PULL[stepId].line,
+          continueLabel: `${nextLabel} →`,
+          continueClass: 'ks2lab-unlock-btn',
+          continueAttrs: `data-step-go="${nextStepId}"`,
+          stayAttrs: 'data-hh-cancel-push="1"',
+        });
+      }
       return `
         <div class="ks2lab-unlock-ready">
           <span>✅ <strong>Stage Complete!</strong> You unlocked the next frontier investigation.</span>
@@ -755,14 +1021,26 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       say('🏛️', 'Dr Hannah Ross • Frontier Guide', 'We checked all four fort zones together. Raised pillars kept wheat dry!');
     } else if (stageId === 'stage2') {
       TABLET_PASSAGES.forEach((p) => state.decodedPassages.add(p.id));
+      state.tabletSlots = [...TABLET_ORDER_TARGET];
+      state.tabletOrderSolved = true;
+      state.tabletHandFound = true;
+      state.tabletFeedback = '✓ Birch-wood letter assembled and Claudia’s handwriting spotted!';
+      state.tabletFeedbackWrong = false;
       state.wrongPassageChoice = '';
-      say('💌', 'Dr Hannah Ross • Frontier Guide', 'Claudia Severa’s birthday tablet is decoded in full!');
+      say('💌', 'Dr Hannah Ross • Frontier Guide', 'Claudia Severa’s birthday tablet is assembled and decoded in full!');
     } else if (stageId === 'stage3') {
+      state.crateItems.clear();
       KIT_ITEMS.forEach((k) => {
-        if (k.authentic) state.packedKit.add(k.id);
+        if (k.authentic) {
+          state.packedKit.add(k.id);
+          state.crateItems.add(k.id);
+        }
       });
+      state.crateSealed = true;
       state.mythSpotted = true;
-      say('🧵', 'Dr Hannah Ross • Frontier Guide', 'Warm winter kit packed, and the unsuitable bare-legged summer myth has been corrected.');
+      state.crateFeedback = '✓ Crate sealed with all 4 genuine winter supplies from Tab. Vindol. 346!';
+      state.crateFeedbackWrong = false;
+      say('🧵', 'Dr Hannah Ross • Frontier Guide', 'Warm winter kit sealed — both unsuitable decoys left behind!');
     } else if (stageId === 'stage4') {
       FRONTIER_PROFILES.forEach((p) => state.matchedProfiles.add(p.id));
       state.profileFeedback = '✓ Matched together: Europe, Syria, North Africa, and Britain met along the Wall.';
@@ -787,7 +1065,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     const telemetry = hints.getTelemetrySummary();
     return {
       title: 'Vindolanda Frontier Case Report',
-      stageMode: 'ks3',
+      stageMode: 'ks2',
       telemetry,
       evidenceLocker: [
         {
@@ -855,14 +1133,18 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
 
   function goToStep(nextStep) {
     if (!STEPS.some((s) => s.id === nextStep)) return;
-    cinemaVoice.stop();
+    doorPush.clear();
+    clearCinemaTimer();
+    stopStageGuide();
     sound.stopSpeech();
     cooldown.reset();
     state.step = nextStep;
     state.resetArmed = false;
+    ambience.setScene(SCENE_BY_STEP[nextStep] ?? null);
 
     if (VINDOLANDA_HINTS[nextStep]) {
       hints.enterStage(nextStep, VINDOLANDA_HINTS[nextStep].label);
+      lastCompleteMap[nextStep] = isStageComplete(nextStep);
       if (isStageComplete(nextStep)) hints.markSolved(nextStep);
     }
 
@@ -870,7 +1152,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       const idx = state.cinemaIdx || 0;
       save();
       render(true);
-      cinemaVoice.play(`${nextStep === 'epilogue' ? 'vindolanda_end' : 'vindolanda_pro'}_${idx + 1}`);
+      playVinCinemaClip(nextStep, idx);
       return;
     }
 
@@ -898,7 +1180,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       say(
         '🧦',
         'Optio Marcus • Fort Quartermaster',
-        'Check all 5 items! Pack the 4 real winter supplies and spot the 1 unsuitable item.',
+        'Check all 6 items! Load the 4 real winter supplies into the crate and leave the 2 wrong decoys out.',
       );
     } else if (nextStep === 'stage4') {
       say(
@@ -920,7 +1202,9 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
   }
 
   function resetLab() {
-    cinemaVoice.stop();
+    doorPush.clear();
+    clearCinemaTimer();
+    stopStageGuide();
     sound.stopSpeech();
     cooldown.reset();
     hints.reset();
@@ -932,12 +1216,25 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     state.fortZonesFound.clear();
     state.activeFortZone = 'principia';
     state.stage1Check = null;
+    state.s1Scored = false;
     state.activePassageIdx = 0;
     state.decodedPassages.clear();
     state.wrongPassageChoice = '';
+    state.tabletSlots = ['', '', '', ''];
+    state.tabletActiveSlot = 0;
+    state.tabletOrderSolved = false;
+    state.tabletOrderScored = false;
+    state.tabletHandFound = false;
+    state.tabletFeedback = '';
+    state.tabletFeedbackWrong = false;
     state.packedKit.clear();
     state.mythSpotted = false;
     state.selectedKitId = 'socks';
+    state.crateItems.clear();
+    state.crateSealed = false;
+    state.crateScored = false;
+    state.crateFeedback = '';
+    state.crateFeedbackWrong = false;
     state.matchedProfiles.clear();
     state.profileFeedback = '';
     state.profileFeedbackWrong = false;
@@ -948,6 +1245,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     state.debriefChoice = '';
     state.debriefSubmitted = false;
     state.debriefSelfChecks = [false, false];
+    ambience.setScene(SCENE_BY_STEP.cover);
     say(
       '🪶',
       'Dr Hannah Ross • Frontier Guide',
@@ -1011,15 +1309,15 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       },
       granary: {
         src: ASSETS.pilae,
-        alt: 'Rows of raised Roman stone pilae pillars supporting a suspended floor at Chedworth Roman Villa',
-        cartouche: '2. RAISED STONE PILAE • DRY GRAIN FLOOR',
-        caption: 'Short stone pillars (pilae) lifted floors so air flowed underneath — keeping grain dry and mouse-free.',
+        alt: 'Rows of raised Roman stone hypocaust pilae pillars supporting a heated room floor at Chedworth Roman Villa',
+        cartouche: '2. HORREUM (GRANARY) • PHOTO: CHEDWORTH HYPOCAUST PILAE',
+        caption: 'Vindolanda granaries (horrea) used cold-air dwarf walls to keep grain dry. (Photo shows raised stone pilae from a heated room at Chedworth Roman Villa, where hot furnace air flowed under floors!)',
       },
       bathhouse: {
         src: ASSETS.baths,
-        alt: 'Steaming mineral pool surrounded by colonnaded arches at the Roman Baths, Aquae Sulis (Bath)',
-        cartouche: '3. ROMAN BATHHOUSE (THERMAE) • AQUAE SULIS',
-        caption: 'Built outside fort walls to reduce fire risk, baths offered warm pools, steam rooms, and friendship.',
+        alt: 'Steaming mineral pool surrounded by colonnaded arches at the Roman Baths, Aquae Sulis (Bath) — illustrative Roman Britain parallel',
+        cartouche: '3. ROMAN BATHHOUSE (THERMAE) • PARALLEL: AQUAE SULIS (BATH)',
+        caption: 'Frontier bathhouses were built outside fort walls to cut fire risk. (Photo shows the larger spa baths at Aquae Sulis / Bath as a Roman Britain parallel.)',
       },
       ditch: {
         src: ASSETS.tablet291,
@@ -1043,15 +1341,6 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
           <div class="ks2lab-photo-caption-bar">
             <span>${cur.caption}</span>
           </div>
-        </div>
-        <div class="ks2lab-station-strip" role="group" aria-label="Switch Roman fort evidence photo">
-          ${tabs
-            .map((t) => {
-              const found = state.fortZonesFound.has(t.id);
-              const isAct = active === t.id;
-              return `<button type="button" class="ks2lab-station-tab ${isAct ? 'is-active' : ''} ${found ? 'is-found' : ''}" data-fort-zone="${t.id}">${found ? '✓ ' : ''}${t.short}</button>`;
-            })
-            .join('')}
         </div>
       </div>
     `;
@@ -1094,32 +1383,32 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     ];
     return `
       <div class="ks2lab-kit-case" role="group" aria-label="Roman frontier curatorial evidence case displaying museum artefacts and Tab. Vindol. 346 accession tags">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding:0 2px;">
-          <strong style="font-family:Georgia,serif;font-size:0.78rem;color:#f5e3b3;letter-spacing:0.04em;">ROMAN FRONTIER CURATORIAL CASE • TAB. VINDOL. 346</strong>
-          <span style="font-size:0.7rem;font-weight:800;color:${state.mythSpotted ? '#86efac' : '#fde68a'};">${state.packedKit.size}/4 Packed${state.mythSpotted ? ' • ✓ Myth Checked' : ''}</span>
+        <div class="ks2lab-kit-case-head">
+          <strong>ROMAN FRONTIER CURATORIAL CASE • TAB. VINDOL. 346 (AD 97–407 PARALLELS)</strong>
+          <span class="ks2lab-kit-case-status ${state.mythSpotted ? 'is-ok' : ''}">${state.packedKit.size}/4 Packed${state.mythSpotted ? ' • ✓ Myth Checked' : ''}</span>
         </div>
         <div class="ks2lab-kit-banner-row">
           <div class="ks2lab-kit-plate">
-            <img src="${ASSETS.pepperPot}" alt="Roman silver pepper pot shaped like an empress from the Hoxne Hoard" class="archival-image" />
-            <span>Silver Pepper Pot</span>
+            <img src="${ASSETS.pepperPot}" alt="Roman silver pepper pot shaped like an empress from the Hoxne Hoard (c. AD 407)" class="archival-image" />
+            <span>${state.crateSealed ? 'Silver Pepper Pot (c. AD 407)' : 'Hoxne Spice Pot (c. AD 407)'}</span>
           </div>
           <div class="ks2lab-kit-plate">
             <img src="${ASSETS.enamelledCup}" alt="Enamelled Roman bronze cup naming forts along Hadrian's Wall" class="archival-image" />
-            <span>Wall Souvenir Cup</span>
+            <span>Wall Souvenir Cup (c. AD 130s)</span>
           </div>
           <div class="ks2lab-kit-plate">
-            <img src="${ASSETS.armour}" alt="Replica Roman iron strip armour (lorica segmentata) worn with warm tunics underneath" class="archival-image" />
-            <span>Iron Plate Armour</span>
+            <img src="${ASSETS.armour}" alt="Replica Roman legionary iron strip armour (lorica segmentata) — illustrative parallel alongside auxiliary soldiers" class="archival-image" />
+            <span>Legionary Armour (Parallel)</span>
           </div>
         </div>
         <div class="ks2lab-specimen-grid">
           ${cards
-            .map((c) => {
-              const packed = state.packedKit.has(c.id);
-              return `<button type="button" class="ks2lab-specimen-card ${packed ? 'is-packed' : ''}" data-kit-pick="${c.id}">
-                        <strong>${packed ? '✓ ' : ''}${c.name}</strong>
-                        <small>${c.sub}</small>
-                      </button>`;
+            .map((c, idx) => {
+              const packed = state.crateSealed && state.packedKit.has(c.id);
+              return `<div class="ks2lab-specimen-card ${packed ? 'is-packed' : ''}">
+                        <strong>${packed ? `✓ ${c.name}` : `Archive Record #${idx + 1}`}</strong>
+                        <small>${packed ? c.sub : 'Seal the winter crate to verify'}</small>
+                      </div>`;
             })
             .join('')}
         </div>
@@ -1130,6 +1419,10 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
   function renderEmpireFrontierSVG() {
     const { wallWest, wallEast, vindolanda, catuvellauni, batavia, syria, mauretania, rome } =
       VINDOLANDA_EMPIRE_GIS.points;
+    const hitBat = state.matchedProfiles.has('batavian');
+    const hitSyr = state.matchedProfiles.has('hamian');
+    const hitAfr = state.matchedProfiles.has('moors');
+    const hitReg = state.matchedProfiles.has('regina');
 
     return `
       <svg viewBox="0 0 640 400" class="ks2lab-svg-scene" role="img" aria-label="Natural Earth map of the Roman Empire connecting Hadrian's Wall in northern Britain with Batavia, Syria, Mauretania, and southern Britain">
@@ -1158,12 +1451,12 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
           <text x="342" y="302" text-anchor="middle" font-size="9.5" letter-spacing="1.6">MARE NOSTRUM</text>
         </g>
 
-        <!-- Provincial journey arcs converging on Vindolanda -->
+        <!-- Provincial journey arcs converging on Vindolanda (glow gold when matched!) -->
         <g fill="none" stroke-linecap="round" pointer-events="none">
-          <path d="M ${batavia[0]},${batavia[1]} Q 214,98 ${vindolanda[0]},${vindolanda[1]}" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="5 3" />
-          <path d="M ${syria[0]},${syria[1]} Q 396,196 ${vindolanda[0]},${vindolanda[1]}" stroke="#e89448" stroke-width="2.2" stroke-dasharray="6 4" />
-          <path d="M ${mauretania[0]},${mauretania[1]} Q 108,210 ${vindolanda[0]},${vindolanda[1]}" stroke="#5bc48a" stroke-width="2.2" stroke-dasharray="6 4" />
-          <path d="M ${catuvellauni[0]},${catuvellauni[1]} L ${vindolanda[0]},${vindolanda[1]}" stroke="#e8a1bd" stroke-width="1.8" stroke-dasharray="4 3" />
+          <path d="M ${batavia[0]},${batavia[1]} Q 214,98 ${vindolanda[0]},${vindolanda[1]}" stroke="${hitBat ? '#facc15' : '#38bdf8'}" stroke-width="${hitBat ? '3.4' : '2'}" stroke-dasharray="${hitBat ? 'none' : '5 3'}" />
+          <path d="M ${syria[0]},${syria[1]} Q 396,196 ${vindolanda[0]},${vindolanda[1]}" stroke="${hitSyr ? '#facc15' : '#e89448'}" stroke-width="${hitSyr ? '3.4' : '2'}" stroke-dasharray="${hitSyr ? 'none' : '6 4'}" />
+          <path d="M ${mauretania[0]},${mauretania[1]} Q 108,210 ${vindolanda[0]},${vindolanda[1]}" stroke="${hitAfr ? '#facc15' : '#5bc48a'}" stroke-width="${hitAfr ? '3.4' : '2'}" stroke-dasharray="${hitAfr ? 'none' : '6 4'}" />
+          <path d="M ${catuvellauni[0]},${catuvellauni[1]} L ${vindolanda[0]},${vindolanda[1]}" stroke="${hitReg ? '#facc15' : '#e8a1bd'}" stroke-width="${hitReg ? '3.4' : '1.8'}" stroke-dasharray="${hitReg ? 'none' : '4 3'}" />
         </g>
 
         <!-- Hadrian's Wall frontier line -->
@@ -1178,28 +1471,28 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
         <text x="${rome[0] + 7}" y="${rome[1] + 3}" fill="#3a2815" font-family="Georgia, serif" font-size="8" font-style="italic" font-weight="700">Roma</text>
 
         <!-- Projected frontier origin pins & dark-slate serif callout pills -->
-        <circle cx="${batavia[0]}" cy="${batavia[1]}" r="5.5" fill="#0284c7" stroke="#f5e3b3" stroke-width="1.5" />
+        <circle cx="${batavia[0]}" cy="${batavia[1]}" r="${hitBat ? '7.5' : '5.5'}" fill="${hitBat ? '#facc15' : '#0284c7'}" stroke="${hitBat ? '#1c1917' : '#f5e3b3'}" stroke-width="1.6" />
         <g transform="translate(${batavia[0] + 10}, ${batavia[1] - 9})" pointer-events="none">
-          <rect width="134" height="18" rx="3" fill="#121822" fill-opacity="0.92" stroke="#38bdf8" stroke-width="1" />
-          <text x="67" y="12" text-anchor="middle" fill="#e0f2fe" font-family="Georgia, serif" font-size="8.2" font-weight="700">Batavia (Lower Rhine)</text>
+          <rect width="142" height="18" rx="3" fill="${hitBat ? '#064e3b' : '#121822'}" fill-opacity="0.95" stroke="${hitBat ? '#facc15' : '#38bdf8'}" stroke-width="${hitBat ? '1.6' : '1'}" />
+          <text x="71" y="12" text-anchor="middle" fill="${hitBat ? '#fef08a' : '#e0f2fe'}" font-family="Georgia, serif" font-size="8.2" font-weight="700">${hitBat ? '✓ ' : ''}Batavia (Lower Rhine)</text>
         </g>
 
-        <circle cx="${catuvellauni[0]}" cy="${catuvellauni[1]}" r="5.2" fill="#be185d" stroke="#f5e3b3" stroke-width="1.4" />
+        <circle cx="${catuvellauni[0]}" cy="${catuvellauni[1]}" r="${hitReg ? '7.2' : '5.2'}" fill="${hitReg ? '#facc15' : '#be185d'}" stroke="${hitReg ? '#1c1917' : '#f5e3b3'}" stroke-width="1.6" />
         <g transform="translate(${catuvellauni[0] - 134}, ${catuvellauni[1] + 8})" pointer-events="none">
-          <rect width="144" height="18" rx="3" fill="#121822" fill-opacity="0.92" stroke="#e8a1bd" stroke-width="1" />
-          <text x="72" y="12" text-anchor="middle" fill="#fce7f3" font-family="Georgia, serif" font-size="8.1" font-weight="700">Catuvellauni (S. Britain)</text>
+          <rect width="152" height="18" rx="3" fill="${hitReg ? '#064e3b' : '#121822'}" fill-opacity="0.95" stroke="${hitReg ? '#facc15' : '#e8a1bd'}" stroke-width="${hitReg ? '1.6' : '1'}" />
+          <text x="76" y="12" text-anchor="middle" fill="${hitReg ? '#fef08a' : '#fce7f3'}" font-family="Georgia, serif" font-size="8.1" font-weight="700">${hitReg ? '✓ ' : ''}Catuvellauni (S. Britain)</text>
         </g>
 
-        <circle cx="${syria[0]}" cy="${syria[1]}" r="5.8" fill="#c2410c" stroke="#f5e3b3" stroke-width="1.5" />
+        <circle cx="${syria[0]}" cy="${syria[1]}" r="${hitSyr ? '7.5' : '5.8'}" fill="${hitSyr ? '#facc15' : '#c2410c'}" stroke="${hitSyr ? '#1c1917' : '#f5e3b3'}" stroke-width="1.6" />
         <g transform="translate(${syria[0] - 122}, ${syria[1] + 11})" pointer-events="none">
-          <rect width="150" height="18" rx="3" fill="#121822" fill-opacity="0.92" stroke="#e89448" stroke-width="1" />
-          <text x="75" y="12" text-anchor="middle" fill="#ffedd5" font-family="Georgia, serif" font-size="8.2" font-weight="700">Hama &amp; Palmyra (Syria)</text>
+          <rect width="156" height="18" rx="3" fill="${hitSyr ? '#064e3b' : '#121822'}" fill-opacity="0.95" stroke="${hitSyr ? '#facc15' : '#e89448'}" stroke-width="${hitSyr ? '1.6' : '1'}" />
+          <text x="78" y="12" text-anchor="middle" fill="${hitSyr ? '#fef08a' : '#ffedd5'}" font-family="Georgia, serif" font-size="8.2" font-weight="700">${hitSyr ? '✓ ' : ''}Hama &amp; Palmyra (Syria)</text>
         </g>
 
-        <circle cx="${mauretania[0]}" cy="${mauretania[1]}" r="5.8" fill="#15803d" stroke="#f5e3b3" stroke-width="1.5" />
+        <circle cx="${mauretania[0]}" cy="${mauretania[1]}" r="${hitAfr ? '7.5' : '5.8'}" fill="${hitAfr ? '#facc15' : '#15803d'}" stroke="${hitAfr ? '#1c1917' : '#f5e3b3'}" stroke-width="1.6" />
         <g transform="translate(${mauretania[0] - 62}, ${mauretania[1] + 11})" pointer-events="none">
-          <rect width="148" height="18" rx="3" fill="#121822" fill-opacity="0.92" stroke="#5bc48a" stroke-width="1" />
-          <text x="74" y="12" text-anchor="middle" fill="#dcfce7" font-family="Georgia, serif" font-size="8.2" font-weight="700">Mauretania (N. Africa)</text>
+          <rect width="154" height="18" rx="3" fill="${hitAfr ? '#064e3b' : '#121822'}" fill-opacity="0.95" stroke="${hitAfr ? '#facc15' : '#5bc48a'}" stroke-width="${hitAfr ? '1.6' : '1'}" />
+          <text x="77" y="12" text-anchor="middle" fill="${hitAfr ? '#fef08a' : '#dcfce7'}" font-family="Georgia, serif" font-size="8.2" font-weight="700">${hitAfr ? '✓ ' : ''}Mauretania (N. Africa)</text>
         </g>
 
         <!-- Cartouche & Compass Rose -->
@@ -1275,13 +1568,30 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
   }
 
   function renderSpeechBarHTML() {
+    const guide = STAGE_AUDIO_GUIDES[state.step] || null;
+    const isPlaying = Boolean(guide && activeGuideStage === state.step && !sound.muted);
     return `
       <div class="ks2lab-speaker-badge" aria-hidden="true">${state.speakerIcon}</div>
       <div class="ks2lab-speech-content">
         <div class="ks2lab-speech-meta">
           <span class="ks2lab-speaker-name">${state.speakerName}</span>
+          ${
+            guide
+              ? `<button type="button" class="ks2lab-guide-btn ${isPlaying ? 'is-playing' : ''}" data-stage-guide="${state.step}" aria-pressed="${isPlaying}">
+                   ${isPlaying ? '⏹ Stop Stage Guide' : '🎧 Listen to Stage Guide'}
+                 </button>`
+              : ''
+          }
         </div>
         <p class="ks2lab-speech-quote">“${state.speechText}”</p>
+        ${
+          guide
+            ? `<details class="ks2lab-guide-script">
+                 <summary>Read audio script</summary>
+                 <p>${guide.script}</p>
+               </details>`
+            : ''
+        }
       </div>
     `;
   }
@@ -1303,7 +1613,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
             <div>
               ${renderEscapeCoverSealHTML('HISTORYSTEP • KS2 ARCHAEOLOGY LAB')}
               <div class="ks2lab-kicker">🪶 KS2 ARCHAEOLOGY LAB • ROMAN BRITAIN (c. AD 100–122)</div>
-              <h2 class="ks2lab-hero-title">Ink on the Frontier: The Vindolanda Postbag Lab</h2>
+              <h2 class="ks2lab-hero-title">Ink on the Frontier: Vindolanda Roman Postbag Lab</h2>
               <p class="ks2lab-hero-sub">
                 Explore Vindolanda Fort (c. AD 100), where wet ${renderGlossaryTermHTML('oxygen-free', 'With no air inside, so tiny germs cannot rot wood or leather.')} mud saved thin ink letters. Meet families from across the Roman Empire!
               </p>
@@ -1440,10 +1750,10 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
               <p class="ks2lab-quiz-q">Why did engineers raise the granary on pillars AND put the bathhouse outside the walls?</p>
               <div class="ks2lab-opt-stack">
                 <button type="button" class="ks2lab-opt-btn ${state.stage1Check === 'correct' ? 'is-correct' : ''}" data-s1-check="correct">
-                  Pillars kept wheat dry and mouse-free, while outside baths lowered fire risk.
+                  ${state.stage1Check === 'correct' ? '✓ ' : ''}Pillars kept wheat dry and mouse-free, while outside baths lowered fire risk.
                 </button>
                 <button type="button" class="ks2lab-opt-btn ${state.stage1Check === 'wrong' ? 'is-wrong' : ''}" data-s1-check="wrong">
-                  Roman laws banned soldiers from eating wheat bread or washing in Britain.
+                  ${state.stage1Check === 'wrong' ? '✗ ' : ''}Roman laws banned soldiers from eating wheat bread or washing in Britain.
                 </button>
               </div>
             </div>
@@ -1455,8 +1765,10 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     }
 
     if (state.step === 'stage2') {
-      const passage = TABLET_PASSAGES[state.activePassageIdx] || TABLET_PASSAGES[0];
-      const isSolved = state.decodedPassages.has(passage.id);
+      const usedSet = new Set(state.tabletSlots.filter(Boolean));
+      const allPlaced = state.tabletSlots.every(Boolean);
+      const getStrip = (id) => TABLET_STRIPS.find((s) => s.id === id);
+      const slotLabels = ['Line 1 • Greeting', 'Line 2 • Birthday Date', 'Line 3 • Warm Message', 'Line 4 • Personal Farewell'];
 
       return `
         <div class="ks2lab-workspace">
@@ -1476,46 +1788,83 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
           <div class="ks2lab-panel-col">
             ${renderTaskCalloutHTML(
               'stage2',
-              'Select each of the 3 ink passages on Claudia Severa’s wooden tablet and choose its matching translation to unlock Stage 3.',
+              state.tabletOrderSolved
+                ? 'Part B: Tap the ONE birch strip written in Claudia Severa’s OWN handwriting to finish Stage 2!'
+                : 'Part A: Piece the 4 torn birch-wood strips of Tab. Vindol. 291 into reading order, then check the order!',
               'stage3',
               'Next: Soldier’s Kit',
             )}
             <div class="ks2lab-card">
-              <span class="ks2lab-card-kicker">Stage 2 of 5 • Wooden Leaf-Tablet Decoder (${state.decodedPassages.size}/3 Passages)</span>
-              <h3 class="ks2lab-card-title">Decode Claudia Severa’s Birthday Invitation</h3>
-              <div class="ks2lab-sim-steps">
-                ${TABLET_PASSAGES.map((p, idx) => {
-                  const solved = state.decodedPassages.has(p.id);
-                  const active = state.activePassageIdx === idx;
-                  return `
-                    <button type="button" class="ks2lab-sim-btn ${active ? 'is-active' : ''} ${solved ? 'is-done' : ''}" data-pick-passage="${idx}">
-                      <span>${idx + 1}. ${p.sectionLabel}</span>
-                      <span>${solved ? '✓ Decoded' : 'Read'}</span>
-                    </button>
-                  `;
-                }).join('')}
-              </div>
+              <span class="ks2lab-card-kicker">CLASSROOM STRIP RECONSTRUCTION OF TAB. VINDOL. 291 (c. AD 100)</span>
+              <h3 class="ks2lab-card-title">Rebuild Claudia Severa’s Birthday Letter</h3>
+              <p class="ks2lab-card-prose">
+                Tap a strip from the tray (or drag it) into the highlighted wooden line. Use <strong>▲ / ▼</strong> to swap order!
+              </p>
 
-              <div class="ks2lab-detail-box">
-                <h4 class="ks2lab-detail-title">${passage.sectionLabel}</h4>
-                <p class="ks2lab-detail-text" style="font-style:italic;color:#fde68a;">${passage.latin}</p>
-              </div>
-
-              <div class="ks2lab-opt-stack">
-                ${passage.options
-                  .map((o) => {
-                    const cls =
-                      isSolved && o.correct
-                        ? 'is-correct'
-                        : state.wrongPassageChoice === `${passage.id}:${o.id}`
-                          ? 'is-wrong'
-                          : '';
-                    return `<button type="button" class="ks2lab-opt-btn ${cls}" data-decode-opt="${o.id}">${o.label}</button>`;
+              <div class="ks2lab-strata-stack" role="group" aria-label="Four birch-wood letter lines">
+                ${slotLabels
+                  .map((lbl, sIdx) => {
+                    const id = state.tabletSlots[sIdx];
+                    const strip = getStrip(id);
+                    const isAct = !state.tabletOrderSolved && state.tabletActiveSlot === sIdx;
+                    const cls = state.tabletOrderSolved ? 'is-locked' : id ? 'is-filled' : isAct ? 'is-active' : '';
+                    return `
+                      <div class="ks2lab-strata-slot ks2lab-birch-slot ${cls}" data-strip-slot="${sIdx}">
+                        <button type="button" class="ks2lab-strata-slot-btn" data-strip-slot="${sIdx}" ${state.tabletOrderSolved ? 'disabled' : ''}>
+                          <small>${lbl}</small>
+                          ${
+                            strip
+                              ? `<span>${state.tabletOrderSolved ? '✓ ' : ''}<em>${strip.latin}</em></span>
+                                 <span class="ks2lab-birch-mean">${strip.meaning}</span>`
+                              : `<span>${isAct ? 'Tap a birch strip below…' : '(Empty line)'}</span>`
+                          }
+                        </button>
+                        ${
+                          !state.tabletOrderSolved && id
+                            ? `<div class="ks2lab-move-col">
+                                 <button type="button" class="ks2lab-move-btn" data-strip-move="${sIdx}:-1" ${sIdx === 0 ? 'disabled' : ''} aria-label="Move strip earlier">▲</button>
+                                 <button type="button" class="ks2lab-move-btn" data-strip-move="${sIdx}:1" ${sIdx === 3 ? 'disabled' : ''} aria-label="Move strip later">▼</button>
+                               </div>`
+                            : ''
+                        }
+                      </div>
+                    `;
                   })
                   .join('')}
               </div>
 
-              ${isSolved ? `<p class="ks2lab-quiz-feedback">✓ ${passage.note}</p>` : ''}
+              ${
+                !state.tabletOrderSolved
+                  ? `
+                  <div class="ks2lab-strata-tray" role="group" aria-label="Scrambled birch-wood letter strips">
+                    ${TABLET_STRIPS.map((s) => {
+                      const used = usedSet.has(s.id);
+                      return `<button type="button" class="ks2lab-strata-chip ks2lab-birch-chip ${used ? 'is-used' : ''}" data-strip-pick="${s.id}" draggable="true">${used ? '● ' : '+ '}${s.meaning}</button>`;
+                    }).join('')}
+                  </div>
+                  <button type="button" class="ks2lab-cta-primary" id="vin-check-tablet-btn" style="margin-top:9px;" ${allPlaced ? '' : 'disabled'}>
+                    Check Birch Letter Order
+                  </button>
+                `
+                  : `
+                  <div class="ks2lab-detail-box" style="margin-top:10px;border-left-color:${state.tabletHandFound ? '#22c55e' : '#fbbf24'};">
+                    <h4 class="ks2lab-detail-title">Part B • Handwriting Detective</h4>
+                    <p class="ks2lab-detail-text">A professional scribe wrote most of this invitation — tap the <strong>ONE strip</strong> written in <strong>Claudia Severa’s own handwriting</strong>:</p>
+                    <div class="ks2lab-opt-stack" style="margin-top:7px;">
+                      ${TABLET_ORDER_TARGET.map((id, lineIdx) => {
+                        const s = getStrip(id);
+                        const isRight = state.tabletHandFound && s.author === 'claudia';
+                        return `<button type="button" class="ks2lab-opt-btn ${isRight ? 'is-correct' : ''}" data-hand-pick="${s.id}" ${state.tabletHandFound ? 'disabled' : ''}>${isRight ? '✓ ' : ''}<strong>Line ${lineIdx + 1}:</strong> ${s.meaning}</button>`;
+                      }).join('')}
+                    </div>
+                  </div>
+                `
+              }
+              ${
+                state.tabletFeedback && !cooldown.isCoolingDown()
+                  ? `<p class="ks2lab-quiz-feedback" style="border-left:3px solid ${state.tabletFeedbackWrong ? '#ef4444' : '#22c55e'};">${state.tabletFeedback}</p>`
+                  : ''
+              }
             </div>
             <div id="ks2-vin-cooldown-slot"></div>
             <div id="ks2-vin-hint-slot">${renderHintSlotHTML('stage2')}</div>
@@ -1526,6 +1875,8 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
 
     if (state.step === 'stage3') {
       const selItem = KIT_ITEMS.find((k) => k.id === state.selectedKitId) || KIT_ITEMS[0];
+      const crateSize = state.crateItems.size;
+      const itemById = (id) => KIT_ITEMS.find((k) => k.id === id);
 
       return `
         <div class="ks2lab-workspace">
@@ -1536,8 +1887,16 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
                 <img src="${ASSETS.pepperPot}" alt="Roman silver gilt Empress pepper pot from the Hoxne Hoard illustrating luxury spice trade into Roman Britain" class="archival-image" />
               </div>
               <div>
-                <div class="ks2lab-plate-kicker">Roman Luxury Trade • Imported Black Pepper</div>
-                <p class="ks2lab-plate-caption">Alongside warm woollen socks, Vindolanda tablets record an officer buying pepper shipped across the Empire—like the spices held in this Roman silver pepper pot!</p>
+                <div class="ks2lab-plate-kicker">${
+                  state.crateSealed
+                    ? 'Roman Luxury Trade • Imported Black Pepper'
+                    : 'Roman Empire Trade • Hoxne Silver Container (c. AD 407)'
+                }</div>
+                <p class="ks2lab-plate-caption">${
+                  state.crateSealed
+                    ? 'Alongside warm woollen socks, Vindolanda tablets record an officer buying pepper shipped across the Empire—like the spices held in this Roman silver pepper pot!'
+                    : 'Roman frontier forts stayed linked to long-distance Empire trade routes—carrying rare dried spices, grain, and winter supplies all the way to northern Britain.'
+                }</p>
               </div>
             </div>
           </div>
@@ -1545,41 +1904,59 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
           <div class="ks2lab-panel-col">
             ${renderTaskCalloutHTML(
               'stage3',
-              'Test all 5 kit items on the list: pack the 4 real winter supplies and spot the 1 item that did not fit cold northern weather.',
+              'Load exactly 4 genuine winter supplies into the wooden crate (leave BOTH decoys out!), then press Seal & Dispatch Winter Crate.',
               'stage4',
               'Next: Empire Voices',
             )}
             <div class="ks2lab-card">
-              <span class="ks2lab-card-kicker">Stage 3 of 5 • Quartermaster’s Kit (${state.packedKit.size}/4 Packed + ${state.mythSpotted ? '1/1' : '0/1'} Check)</span>
+              <span class="ks2lab-card-kicker">Stage 3 of 5 • 4-Slot Supply Crate (${state.crateSealed ? 'SEALED ✓' : `${crateSize}/4 Packed`})</span>
               <h3 class="ks2lab-card-title">Pack a Chilly Frontier Soldier’s Parcel</h3>
               <p class="ks2lab-card-prose">
-                Check all five items below. Four were real Vindolanda winter supplies, while one does not fit cold northern winters!
+                Tap any of the 6 items below to add or remove it from the <strong>4-slot crate</strong>. Two items are wrong for AD 100 northern Britain!
               </p>
+
+              <div class="ks2lab-crate-slots" aria-label="4-slot winter supply crate">
+                ${[0, 1, 2, 3]
+                  .map((i) => {
+                    const id = [...state.crateItems][i];
+                    const it = id ? itemById(id) : null;
+                    return `<div class="ks2lab-crate-slot ${state.crateSealed ? 'is-sealed' : it ? 'is-filled' : ''}">${it ? `${state.crateSealed ? '✓ ' : ''}${it.icon} ${it.name.split('(')[0].trim()}` : `Slot ${i + 1} (Empty)`}</div>`;
+                  })
+                  .join('')}
+              </div>
 
               <div class="ks2lab-sim-steps">
                 ${KIT_ITEMS.map((item) => {
-                  const isDone = item.authentic ? state.packedKit.has(item.id) : state.mythSpotted;
-                  const cls = isDone ? (item.authentic ? 'is-done' : 'is-wrong') : '';
+                  const inCrate = state.crateItems.has(item.id);
+                  const cls = state.crateSealed ? (item.authentic ? 'is-done' : '') : inCrate ? 'is-active' : '';
                   return `
-                    <button type="button" class="ks2lab-sim-btn ${cls}" data-kit-pick="${item.id}">
+                    <button type="button" class="ks2lab-sim-btn ${cls}" data-kit-pick="${item.id}" ${state.crateSealed ? 'disabled' : ''}>
                       <span>${item.icon} ${item.name}</span>
-                      <span>${
-                        isDone
-                          ? item.authentic
-                            ? '✓ Packed'
-                            : '✓ Unsuitable Kit Spotted'
-                          : 'Inspect'
-                      }</span>
+                      <span>${state.crateSealed ? (item.authentic ? '✓ Sealed' : '✗ Left Out') : inCrate ? '● In Crate' : '+ Add'}</span>
                     </button>
                   `;
                 }).join('')}
               </div>
 
-              <div class="ks2lab-detail-box">
+              ${
+                !state.crateSealed
+                  ? `<button type="button" class="ks2lab-cta-primary" id="vin-seal-crate-btn" style="margin-top:9px;" ${crateSize === 4 ? '' : 'disabled'}>
+                       Seal &amp; Dispatch Winter Crate (${crateSize}/4)
+                     </button>`
+                  : `<p class="ks2lab-quiz-feedback" style="border-left:3px solid #22c55e;">✓ ${state.crateFeedback || 'Winter parcel sealed! Socks, sandals, underpants, and pepper are ready for Hadrian’s Wall.'}</p>`
+              }
+              ${
+                state.crateFeedback && !state.crateSealed && !cooldown.isCoolingDown()
+                  ? `<p class="ks2lab-quiz-feedback" style="border-left:3px solid #ef4444;">${state.crateFeedback}</p>`
+                  : ''
+              }
+
+              <div class="ks2lab-detail-box" style="margin-top:8px;">
                 <h4 class="ks2lab-detail-title">${selItem.icon} ${selItem.name}</h4>
                 <p class="ks2lab-detail-text">${selItem.detail}</p>
               </div>
             </div>
+            <div id="ks2-vin-cooldown-slot"></div>
             <div id="ks2-vin-hint-slot">${renderHintSlotHTML('stage3')}</div>
           </div>
         </div>
@@ -1602,7 +1979,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
               </div>
               <div>
                 <div class="ks2lab-plate-kicker">Arbeia Tombstone • Regina and Barates</div>
-                <p class="ks2lab-plate-caption">Carved at Arbeia (South Shields) with both Latin letters and Palmyrene script from Syria: Barates of Palmyra mourning his British Catuvellauni wife Regina.</p>
+                <p class="ks2lab-plate-caption">Carved at Arbeia (South Shields) in both Latin and Syrian script. Barates of Palmyra made it for his British Catuvellauni wife, Regina.</p>
               </div>
             </div>
           </div>
@@ -1618,7 +1995,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
               <span class="ks2lab-card-kicker">Stage 4 of 5 • Diverse Frontier Matcher (${state.matchedProfiles.size}/${FRONTIER_PROFILES.length} Matched)</span>
               <h3 class="ks2lab-card-title">Who Lived Beside Hadrian’s Wall?</h3>
               <p class="ks2lab-card-prose">
-                Non-citizen ${renderGlossaryTermHTML('auxiliary', 'Soldiers from across the Roman Empire who guarded the borders.')} troops formed each fort’s ${renderGlossaryTermHTML('garrison', 'The group of soldiers who live in and guard a fort.')}. Families also lived in busy ${renderGlossaryTermHTML('vicus', 'A town of families and shops just outside a Roman fort gate.')} towns!
+                Soldiers from across the Roman Empire (${renderGlossaryTermHTML('auxiliary', 'Soldiers from across the Roman Empire who guarded the borders.')} troops) made up each fort’s ${renderGlossaryTermHTML('garrison', 'The group of soldiers who live in and guard a fort.')}. Families also lived right outside the gate in busy ${renderGlossaryTermHTML('vicus', 'A town of families and shops just outside a Roman fort gate.')} towns!
               </p>
 
               ${
@@ -1764,18 +2141,22 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     const curDone = state.step === 'cover' || isStageComplete(state.step);
 
     let statusMsg = '<strong>Cover</strong> • Ready to open the Vindolanda postbag';
-    if (state.step === 'stage1') {
+    if (state.step === 'prologue') {
+      statusMsg = '<strong>Opening Story</strong> • Hadrian’s Wall Frontier, c. AD 100';
+    } else if (state.step === 'epilogue') {
+      statusMsg = '<strong>Final Reveal</strong> • Voices saved beneath the northern mud';
+    } else if (state.step === 'stage1') {
       statusMsg = curDone
         ? '<strong>✓ Stage 1 Complete!</strong> Fort layout verified'
         : `<strong>Stage 1 of 5</strong> • Inspect ${state.fortZonesFound.size}/4 fort zones + Quick Check`;
     } else if (state.step === 'stage2') {
       statusMsg = curDone
-        ? '<strong>✓ Stage 2 Complete!</strong> Tablet 291 decoded'
-        : `<strong>Stage 2 of 5</strong> • Decoded ${state.decodedPassages.size}/3 ink passages`;
+        ? '<strong>✓ Stage 2 Complete!</strong> Tablet 291 assembled'
+        : `<strong>Stage 2 of 5</strong> • Order ${state.tabletOrderSolved ? '✓' : 'open'} • Handwriting ${state.tabletHandFound ? '✓' : 'open'}`;
     } else if (state.step === 'stage3') {
       statusMsg = curDone
-        ? '<strong>✓ Stage 3 Complete!</strong> Winter kit packed & myth busted'
-        : `<strong>Stage 3 of 5</strong> • Packed ${state.packedKit.size}/4 supplies + ${state.mythSpotted ? '1/1' : '0/1'} winter check`;
+        ? '<strong>✓ Stage 3 Complete!</strong> Winter crate sealed'
+        : `<strong>Stage 3 of 5</strong> • Crate ${state.crateItems.size}/4 items`;
     } else if (state.step === 'stage4') {
       statusMsg = curDone
         ? '<strong>✓ Stage 4 Complete!</strong> Empire voices matched'
@@ -1797,7 +2178,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       <div class="ks2lab-nav-status">${statusMsg}</div>
       ${
         next
-          ? `<button type="button" class="ks2lab-nav-btn ${curDone ? 'is-primary' : ''}" data-step-go="${next.id}">
+          ? `<button type="button" class="ks2lab-nav-btn ${curDone ? 'is-primary' : ''}" data-step-go="${state.step === 'cover' ? 'stage1' : next.id}">
                ${state.step === 'cover' ? 'Start Stage 1 →' : 'Next Stage →'}
              </button>`
           : `<button type="button" class="ks2lab-nav-btn ${canPrintCert ? 'is-primary' : ''}" data-action="${canPrintCert ? 'print-cert' : ''}" ${!canPrintCert ? 'disabled' : ''}>
@@ -1904,7 +2285,42 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     }
   });
 
+  shellEl.addEventListener('dragstart', (e) => {
+    const chip = e.target.closest('[data-strip-pick]');
+    if (chip && e.dataTransfer) {
+      e.dataTransfer.setData('text/plain', chip.getAttribute('data-strip-pick') || '');
+      e.dataTransfer.effectAllowed = 'move';
+    }
+  });
+
+  shellEl.addEventListener('dragover', (e) => {
+    if (e.target.closest('[data-strip-slot]')) e.preventDefault();
+  });
+
+  shellEl.addEventListener('drop', (e) => {
+    const slotEl = e.target.closest('[data-strip-slot]');
+    if (!slotEl || state.tabletOrderSolved) return;
+    e.preventDefault();
+    const id = e.dataTransfer?.getData('text/plain');
+    const sIdx = Number(slotEl.getAttribute('data-strip-slot'));
+    if (!TABLET_STRIPS.some((s) => s.id === id) || Number.isNaN(sIdx)) return;
+    const prevIdx = state.tabletSlots.indexOf(id);
+    if (prevIdx >= 0) state.tabletSlots[prevIdx] = '';
+    state.tabletSlots[sIdx] = id;
+    const nextEmpty = state.tabletSlots.findIndex((x) => !x);
+    if (nextEmpty >= 0) state.tabletActiveSlot = nextEmpty;
+    sound.quill();
+    save();
+    render(false);
+  });
+
   shellEl.addEventListener('click', (e) => {
+    ambience.unlock();
+    if (e.target.closest('[data-hh-cancel-push]')) {
+      doorPush.cancel();
+      render(false);
+      return;
+    }
     const cStart = e.target.closest('[data-cinema-start]');
     if (cStart) {
       const mode = cStart.getAttribute('data-cinema-start');
@@ -1920,7 +2336,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       state.cinemaIdx = Math.min(arr.length - 1, (state.cinemaIdx || 0) + 1);
       sound.click();
       render(false);
-      cinemaVoice.play(`${mode === 'epilogue' ? 'vindolanda_end' : 'vindolanda_pro'}_${state.cinemaIdx + 1}`);
+      playVinCinemaClip(mode === 'epilogue' ? 'epilogue' : 'prologue', state.cinemaIdx);
       return;
     }
 
@@ -1928,12 +2344,18 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     if (cDot) {
       state.cinemaIdx = Number(cDot.getAttribute('data-cinema-dot')) || 0;
       render(false);
-      cinemaVoice.play(`${state.step === 'epilogue' ? 'vindolanda_end' : 'vindolanda_pro'}_${state.cinemaIdx + 1}`);
+      playVinCinemaClip(state.step === 'epilogue' ? 'epilogue' : 'prologue', state.cinemaIdx);
       return;
     }
 
     if (e.target.closest('[data-cinema-replay]')) {
       cinemaVoice.replay();
+      return;
+    }
+
+    const guideBtn = e.target.closest('[data-stage-guide]');
+    if (guideBtn) {
+      toggleStageGuide(guideBtn.getAttribute('data-stage-guide'));
       return;
     }
 
@@ -1971,6 +2393,11 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
         const isStage = !['cover', 'prologue', 'epilogue'].includes(state.step);
         const nowMuted = sound.toggleMute(isStage ? state.speechText : '');
         cinemaVoice.setMuted(nowMuted);
+        ambience.setMuted(nowMuted);
+        if (nowMuted) {
+          activeGuideStage = '';
+          ambience.setDucked(false);
+        } else ambience.setScene(SCENE_BY_STEP[state.step] ?? null);
         render(false);
       } else if (act === 'reset-lab') {
         if (!state.resetArmed) {
@@ -2014,7 +2441,10 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
         state.fortZonesFound.add(z.id);
         addScore(10);
       }
-      if (isStageComplete('stage1')) hints.markSolved('stage1');
+      if (isStageComplete('stage1')) {
+        hints.markSolved('stage1');
+        checkStageFreshUnlock('stage1');
+      }
       sound.click();
       say(z.icon, z.speaker, z.quote, !sound.muted);
       save();
@@ -2027,14 +2457,20 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       if (cooldown.isCoolingDown()) return;
       const v = s1Btn.getAttribute('data-s1-check');
       if (v === 'correct') {
-        if (state.stage1Check !== 'correct') addScore(15);
+        if (!state.s1Scored) {
+          state.s1Scored = true;
+          addScore(15);
+        }
         state.stage1Check = 'correct';
         cooldown.reset();
-        if (isStageComplete('stage1')) hints.markSolved('stage1');
+        if (isStageComplete('stage1')) {
+          hints.markSolved('stage1');
+          checkStageFreshUnlock('stage1');
+        }
         sound.success();
         say(
           '🌾',
-          'Optio Marcus • Fort Quartermaster',
+          'Optio Marcus • Composite Frontier Voice',
           'Spot-on! Dry grain inside the fort and hot baths outside kept everyone safe.',
           !sound.muted,
         );
@@ -2055,7 +2491,172 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       return;
     }
 
-    // Stage 2: Tablet 291 Decoder
+    // Stage 2: Split Birch-Wood Letter Controls (instant experimentation)
+    const stripMoveBtn = e.target.closest('[data-strip-move]');
+    if (stripMoveBtn && !state.tabletOrderSolved) {
+      const [idxStr, dirStr] = (stripMoveBtn.getAttribute('data-strip-move') || '').split(':');
+      const sIdx = Number(idxStr);
+      const nextIdx = sIdx + Number(dirStr);
+      if (sIdx >= 0 && sIdx < 4 && nextIdx >= 0 && nextIdx < 4) {
+        const tmp = state.tabletSlots[nextIdx];
+        state.tabletSlots[nextIdx] = state.tabletSlots[sIdx];
+        state.tabletSlots[sIdx] = tmp;
+        state.tabletActiveSlot = nextIdx;
+        sound.quill();
+        save();
+        render(false);
+      }
+      return;
+    }
+
+    const stripSlotBtn = e.target.closest('[data-strip-slot]');
+    if (stripSlotBtn && !state.tabletOrderSolved) {
+      const sIdx = Number(stripSlotBtn.getAttribute('data-strip-slot'));
+      if (!Number.isNaN(sIdx)) {
+        if (state.tabletSlots[sIdx] && state.tabletActiveSlot === sIdx) {
+          state.tabletSlots[sIdx] = '';
+        }
+        state.tabletActiveSlot = sIdx;
+        sound.quill();
+        save();
+        render(false);
+      }
+      return;
+    }
+
+    const stripPickBtn = e.target.closest('[data-strip-pick]');
+    if (stripPickBtn && !state.tabletOrderSolved) {
+      const sid = stripPickBtn.getAttribute('data-strip-pick');
+      if (!TABLET_STRIPS.some((s) => s.id === sid)) return;
+      const existing = state.tabletSlots.indexOf(sid);
+      if (existing >= 0) state.tabletSlots[existing] = '';
+      state.tabletSlots[state.tabletActiveSlot] = sid;
+      state.tabletFeedback = '';
+      const nextEmpty = state.tabletSlots.findIndex((x) => !x);
+      if (nextEmpty >= 0) state.tabletActiveSlot = nextEmpty;
+      sound.quill();
+      save();
+      render(false);
+      return;
+    }
+
+    if (e.target.closest('#vin-check-tablet-btn')) {
+      if (cooldown.isCoolingDown() || state.tabletOrderSolved) return;
+      if (!state.tabletSlots.every(Boolean)) return;
+      const exact = TABLET_ORDER_TARGET.every((id, i) => state.tabletSlots[i] === id);
+      if (exact) {
+        state.tabletOrderSolved = true;
+        TABLET_PASSAGES.forEach((p) => state.decodedPassages.add(p.id));
+        state.tabletFeedback = '✓ Birch-wood letter assembled! Now complete Part B below.';
+        state.tabletFeedbackWrong = false;
+        if (!state.tabletOrderScored) {
+          state.tabletOrderScored = true;
+          addScore(20);
+        }
+        cooldown.reset();
+        sound.success();
+        say('💌', 'Claudia Severa • Order Verified!', 'Now find the ONE strip written in my own handwriting!', !sound.muted);
+      } else {
+        state.tabletFeedback = 'Start with who the letter is TO, then the 11 September birthday date, then greetings to Cerialis, and finish with Claudia’s farewell!';
+        state.tabletFeedbackWrong = true;
+        hints.recordWrongAttempt('stage2', 'Order: Greeting → 11 September Birthday → Cerialis → Farewell.');
+        cooldown.trigger(state.tabletFeedback);
+        sound.warn();
+      }
+      save();
+      render(false);
+      return;
+    }
+
+    const handBtn = e.target.closest('[data-hand-pick]');
+    if (handBtn && state.tabletOrderSolved && !state.tabletHandFound) {
+      if (cooldown.isCoolingDown()) return;
+      const hid = handBtn.getAttribute('data-hand-pick');
+      if (hid === 'hand') {
+        state.tabletHandFound = true;
+        state.tabletFeedback = '✓ Yes! That farewell holds the oldest surviving Latin handwriting by a woman in Britain!';
+        state.tabletFeedbackWrong = false;
+        addScore(15);
+        cooldown.reset();
+        sound.success();
+        if (isStageComplete('stage2')) {
+          hints.markSolved('stage2');
+          checkStageFreshUnlock('stage2');
+        }
+        say('💌', 'Claudia Severa • Own Hand!', 'I picked up the pen myself to write my farewell!', !sound.muted);
+      } else {
+        state.tabletFeedback = 'A professional scribe wrote that line — look for the warm personal farewell at the very end!';
+        state.tabletFeedbackWrong = true;
+        hints.recordWrongAttempt('stage2', 'Claudia wrote the personal farewell in her own hand at the bottom right.');
+        cooldown.trigger(state.tabletFeedback);
+        sound.warn();
+      }
+      save();
+      render(false);
+      return;
+    }
+
+    // Stage 3: 4-Slot Wooden Supply Crate (instant toggle + seal verification)
+    const kitEl = e.target.closest('[data-kit-pick]');
+    if (kitEl && !state.crateSealed) {
+      const kId = kitEl.getAttribute('data-kit-pick');
+      const item = KIT_ITEMS.find((k) => k.id === kId);
+      if (!item) return;
+      state.selectedKitId = item.id;
+      if (state.crateItems.has(kId)) {
+        state.crateItems.delete(kId);
+        state.crateFeedback = '';
+        sound.click();
+      } else if (state.crateItems.size < 4) {
+        state.crateItems.add(kId);
+        state.crateFeedback = '';
+        sound.click();
+      } else {
+        state.crateFeedback = 'Crate holds 4 items — tap an item inside to remove it first!';
+        state.crateFeedbackWrong = true;
+        sound.warn();
+      }
+      save();
+      render(false);
+      return;
+    }
+
+    if (e.target.closest('#vin-seal-crate-btn')) {
+      if (cooldown.isCoolingDown() || state.crateSealed || state.crateItems.size !== 4) return;
+      const wrongInside = [...state.crateItems]
+        .map((id) => KIT_ITEMS.find((k) => k.id === id))
+        .filter((it) => it && !it.authentic);
+      if (wrongInside.length === 0) {
+        state.crateSealed = true;
+        state.crateItems.forEach((id) => state.packedKit.add(id));
+        state.mythSpotted = true;
+        if (!state.crateScored) {
+          state.crateScored = true;
+          addScore(25);
+        }
+        state.crateFeedback = 'Crate sealed! Socks, sandals, underpants, and pepper match Tab. Vindol. 346 & frontier trade!';
+        state.crateFeedbackWrong = false;
+        cooldown.reset();
+        sound.success();
+        if (isStageComplete('stage3')) {
+          hints.markSolved('stage3');
+          checkStageFreshUnlock('stage3');
+        }
+        say('🧵', 'Optio Marcus • Parcel Sealed!', 'Warm layers and black pepper ready for Hadrian’s Wall!', !sound.muted);
+      } else {
+        const names = wrongInside.map((w) => w.name).join(' and ');
+        state.crateFeedback = `Unpack ${names} — unsuitable for AD 100 northern Britain! Swap in the real winter supply.`;
+        state.crateFeedbackWrong = true;
+        hints.recordWrongAttempt('stage3', `Decoy packed in crate: ${names}`);
+        cooldown.trigger(state.crateFeedback);
+        sound.warn();
+      }
+      save();
+      render(false);
+      return;
+    }
+
+    // Stage 2: Tablet 291 Decoder (legacy fallback)
     const pickPassEl = e.target.closest('[data-pick-passage]');
     if (pickPassEl) {
       const idx = Number(pickPassEl.getAttribute('data-pick-passage'));
@@ -2089,13 +2690,14 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
           state.decodedPassages.add(passage.id);
           addScore(15);
         }
-        if (isStageComplete('stage2')) hints.markSolved('stage2');
+        if (isStageComplete('stage2')) {
+          hints.markSolved('stage2');
+          checkStageFreshUnlock('stage2');
+        }
         sound.success();
         say('💌', 'Claudia Severa • Decoded!', passage.note, !sound.muted);
-        if (state.activePassageIdx < TABLET_PASSAGES.length - 1) {
-          const nextUnsolved = TABLET_PASSAGES.findIndex((p) => !state.decodedPassages.has(p.id));
-          if (nextUnsolved !== -1) state.activePassageIdx = nextUnsolved;
-        }
+        const nextUnsolved = TABLET_PASSAGES.findIndex((p) => !state.decodedPassages.has(p.id));
+        if (nextUnsolved !== -1) state.activePassageIdx = nextUnsolved;
       } else {
         state.wrongPassageChoice = `${passage.id}:${optId}`;
         hints.recordWrongAttempt('stage2', 'Check Latin words like Septembres, natalem (birthday), and soror (sister).');
@@ -2108,34 +2710,6 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
           !sound.muted,
         );
       }
-      save();
-      render(false);
-      return;
-    }
-
-    // Stage 3: Soldier's Frontier Kit
-    const kitEl = e.target.closest('[data-kit-pick]');
-    if (kitEl) {
-      const kId = kitEl.getAttribute('data-kit-pick');
-      const item = KIT_ITEMS.find((k) => k.id === kId);
-      if (!item) return;
-      state.selectedKitId = item.id;
-      if (item.authentic) {
-        if (!state.packedKit.has(item.id)) {
-          state.packedKit.add(item.id);
-          addScore(10);
-        }
-        sound.success();
-        say(item.icon, `Packed • ${item.name}`, item.detail, !sound.muted);
-      } else {
-        if (!state.mythSpotted) {
-          state.mythSpotted = true;
-          addScore(15);
-        }
-        sound.warn();
-        say('🥶', 'Myth Busted • Chilly Frontier!', item.detail, !sound.muted);
-      }
-      if (isStageComplete('stage3')) hints.markSolved('stage3');
       save();
       render(false);
       return;
@@ -2154,7 +2728,10 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
         state.profileFeedbackWrong = false;
         cooldown.reset();
         addScore(14);
-        if (isStageComplete('stage4')) hints.markSolved('stage4');
+        if (isStageComplete('stage4')) {
+          hints.markSolved('stage4');
+          checkStageFreshUnlock('stage4');
+        }
         sound.success();
         say('🌍', curProfile.person, curProfile.explain, !sound.muted);
       } else {
@@ -2210,6 +2787,9 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
   function teardown() {
     if (unmounted) return;
     unmounted = true;
+    doorPush.destroy();
+    clearCinemaTimer();
+    activeGuideStage = '';
     if (disconnectObserver) {
       disconnectObserver.disconnect();
       disconnectObserver = null;
@@ -2217,6 +2797,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     if (resetArmTimer) clearTimeout(resetArmTimer);
     if (hintTickTimer) clearInterval(hintTickTimer);
     cooldown.destroy();
+    ambience.destroy();
     stopEscapeReadAloud();
     if (!mountCfg.embeddedInArcade && state.isFullscreen) fsSync.exitFs();
     scrollLock.dispose();
@@ -2240,7 +2821,14 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     if (st.nextTier) updateHintSlot();
   }, 1000);
 
-  if (VINDOLANDA_HINTS[state.step]) hints.enterStage(state.step, VINDOLANDA_HINTS[state.step].label);
+  if (requestedRoom) state.step = requestedRoom;
+  else if (previewAll && state.step === 'cover') state.step = 'stage1';
+  cinemaVoice.bindHost(shellEl);
+  ambience.setScene(SCENE_BY_STEP[state.step] ?? null);
+  if (VINDOLANDA_HINTS[state.step]) {
+    hints.enterStage(state.step, VINDOLANDA_HINTS[state.step].label);
+    lastCompleteMap[state.step] = isStageComplete(state.step);
+  }
   preloadStageAssets(state.step);
   render(false);
 

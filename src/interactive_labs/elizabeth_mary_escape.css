@@ -1783,3 +1783,12 @@
   opacity: 1 !important;
   cursor: not-allowed;
 }
+
+.elz-shell.hh-er-bda-mode .elz-finale-card,
+.elz-shell.hh-er-bda-mode .elz-finale-wrap,
+.elz-shell.hh-er-bda-mode .elz-a11y-clues-details,
+.elz-shell.hh-er-bda-mode .elz-debrief-wrap {
+  background: #fffdf7 !important;
+  color: #0f172a !important;
+  border-color: #64748b !important;
+}

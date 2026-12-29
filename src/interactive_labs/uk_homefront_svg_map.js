@@ -241,7 +241,7 @@ export function renderUkHomeFrontMapSVG({
       <g transform="translate(14, 14)" pointer-events="none" filter="url(#${shadowId})">
         <rect width="236" height="114" rx="10" fill="rgba(15,23,42,0.93)" stroke="#f59e0b" stroke-width="1.5"/>
         <rect x="0" y="0" width="236" height="24" rx="10" fill="rgba(180,83,9,0.38)"/>
-        <text x="12" y="16" font-family="Inter, sans-serif" font-size="9.5" font-weight="900" fill="#fde047" letter-spacing="0.5">1939 EVACUATION ATLAS • BRITAIN</text>
+        <text x="12" y="16" font-family="Inter, sans-serif" font-size="9.5" font-weight="900" fill="#fde047" letter-spacing="0.5">UK EVACUATION ATLAS (1939–1941)</text>
         <circle cx="20" cy="40" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
         <text x="33" y="43.5" font-family="Inter, sans-serif" font-size="9.8" font-weight="700" fill="#f8fafc">Industrial / Port Target City (Tap!)</text>
         <ellipse cx="20" cy="61" rx="8" ry="5.5" fill="rgba(34,197,94,0.32)" stroke="#4ade80" stroke-width="1.5" stroke-dasharray="3 2"/>

@@ -767,6 +767,11 @@ export class DomesdayAudioDirector {
     }
   }
 
+  setCinemaDuck(flag) {
+    this.isDucked = Boolean(flag);
+    this.syncGains();
+  }
+
   stopVoice() {
     if (this.activeVoAudio) {
       try {
@@ -808,26 +813,6 @@ export class DomesdayAudioDirector {
       gain.connect(this.sfxBus);
       osc.start(now + d);
       osc.stop(now + d + 0.14);
-    });
-  }
-
-  seagullSquawk() {
-    const ctx = this.ensureContext();
-    if (!ctx || this.muted) return;
-    const now = ctx.currentTime;
-    [0, 0.18].forEach((d) => {
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = 'sawtooth';
-      osc.frequency.setValueAtTime(1320, now + d);
-      osc.frequency.linearRampToValueAtTime(1760, now + d + 0.04);
-      osc.frequency.exponentialRampToValueAtTime(780, now + d + 0.15);
-      gain.gain.setValueAtTime(0.14, now + d);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + d + 0.16);
-      osc.connect(gain);
-      gain.connect(this.sfxBus);
-      osc.start(now + d);
-      osc.stop(now + d + 0.17);
     });
   }
 

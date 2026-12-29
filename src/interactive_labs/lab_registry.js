@@ -10,6 +10,7 @@ const LAB_CATALOG = {
   'medieval_england:lesson_2:3': {
     labId: 'domesday_stubitone',
     unitId: 'medieval_england',
+    stageMode: 'ks3',
     lessonIndex: 1,
     launcherIcon: 'fa-key',
     launcherLabel: '1086 Domesday Escape Room',
@@ -77,7 +78,7 @@ const LAB_CATALOG = {
     subtitle:
       'Step inside a Bronze Age roundhouse on oak stilts, test why waterlogged river mud froze wooden bowls and porridge in time, excavate six real trench finds including Britain’s oldest complete wheel, and sort overseas trade clues!',
     coverImg: '/units/ks2_stone_to_iron_age/assets/must_farm_stilt_village_dig.jpg',
-    badges: ['KS2 Ages 9–11', 'Cutaway Scenes', 'Easy Read & Hints', 'Real Must Farm Finds'],
+    badges: ['KS2 Ages 7–11', 'Cutaway Scenes', 'Easy Read & Hints', 'Real Must Farm Finds'],
     loadMount: () => import('./ks2_must_farm_lab.js').then((m) => m.mountKs2MustFarmLab),
   },
   'ks2_romans:lesson_4:2': {
@@ -92,7 +93,7 @@ const LAB_CATALOG = {
     subtitle:
       'Inspect a northern Roman frontier fort, decode Claudia Severa’s real birch-wood birthday invitation, pack a chilly soldier’s parcel of woollen socks and sandals, and meet families from Syria, North Africa, and Europe!',
     coverImg: '/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg',
-    badges: ['KS2 Ages 9–11', 'Frontier Scenes', 'Easy Read & Hints', 'Real Tab. Vindol. 291'],
+    badges: ['KS2 Ages 7–11', 'Frontier Scenes', 'Easy Read & Hints', 'Real Tab. Vindol. 291'],
     loadMount: () => import('./ks2_vindolanda_lab.js').then((m) => m.mountKs2VindolandaLab),
   },
   'ks2_ancient_egypt:lesson_6:1': {
@@ -107,7 +108,7 @@ const LAB_CATALOG = {
     subtitle:
       'Uncover sixteen buried limestone steps with Hussein Abdel Rassoul and Howard Carter, pan a flickering candle across the dark Antechamber, conserve fragile 3,300-year-old treasures, and peel back four golden shrines!',
     coverImg: '/units/ks2_ancient_egypt/assets/tutankhamun_painted_chariot_chest.jpg',
-    badges: ['KS2 Ages 9–11', 'Candle Peephole', 'Easy Read & Hints', 'Ten-Year Conservation'],
+    badges: ['KS2 Ages 7–11', 'Candle Peephole', 'Easy Read & Hints', 'Ten-Year Conservation'],
     loadMount: () => import('./ks2_tutankhamun_lab.js').then((m) => m.mountKs2TutankhamunLab),
   },
 };
