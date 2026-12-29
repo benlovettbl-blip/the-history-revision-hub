@@ -2165,14 +2165,8 @@ window.selfQuizSyncRatingButtons = function (statusMsg = '', statusColor = '#4f4
       statusEl.textContent = 'Flip the card first to check your answer before rating';
       statusEl.style.color = '#4f46e5';
     } else {
-      const xpStat = window.hhGetFlashcardXpStatus?.();
-      if (xpStat?.dailyCapped) {
-        statusEl.textContent = `Flashcard XP cap reached (${xpStat.cap}/${xpStat.cap} today) — try Quick Quiz for more XP!`;
-        statusEl.style.color = '#b45309';
-      } else {
-        statusEl.textContent = 'Rate your recall honestly below';
-        statusEl.style.color = '#059669';
-      }
+      statusEl.textContent = 'Rate your recall honestly below';
+      statusEl.style.color = '#059669';
     }
   }
 };
@@ -2323,14 +2317,11 @@ window.selfQuizMarkMastered = function () {
       minFlushCards: 3,
     });
     if (res?.reason === 'too_fast') {
-      nextStatusMsg = 'Take a moment to read & check each answer for XP to count';
+      nextStatusMsg = 'Take a moment to read & check each answer carefully';
       nextStatusColor = '#d97706';
     } else if (res?.batchAwarded) {
-      nextStatusMsg = `+${res.awardedPts} XP earned for genuine flashcard recall!`;
+      nextStatusMsg = 'Great recall — progress saved!';
       nextStatusColor = '#059669';
-    } else if (res?.dailyCapped) {
-      nextStatusMsg = `Flashcard XP cap reached (${res.dailyCap}/${res.dailyCap} today) — switch to Quick Quiz for more XP!`;
-      nextStatusColor = '#b45309';
     }
   }
   window.selfQuizNextCard(nextStatusMsg, nextStatusColor);

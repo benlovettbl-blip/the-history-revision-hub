@@ -21,6 +21,7 @@ import {
   getUnitRelicCollection,
   isMuseumExcludedUnit,
 } from './data/unit_relics.js';
+import { isLessonDone, getManualDoneMap } from './engine/lesson_progress.js';
 
 const STORAGE_PINNED_UNITS = 'hh_pinned_units';
 const STORAGE_LAST_LESSON = 'hh_last_lesson';
@@ -1735,17 +1736,14 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
           }
         } catch (e) {}
 
-        const qsMap = quickStoryAll && typeof quickStoryAll === 'object' ? quickStoryAll[uId] || {} : {};
+        const manualMap = getManualDoneMap();
         let doneCount = 0;
         if (lessonCount > 0) {
           lessonsArr.forEach((l) => {
             if (!l || !l.id) return;
-            let isDone = false;
-            try {
-              if (localStorage.getItem(`history_quiz_${l.id}`)) isDone = true;
-            } catch (_) {}
-            if (!isDone && qsMap && qsMap[l.id]?.watched) isDone = true;
-            if (isDone) doneCount++;
+            if (isLessonDone(uId, l.id, { qsAll: quickStoryAll, manualMap })) {
+              doneCount++;
+            }
           });
         }
 

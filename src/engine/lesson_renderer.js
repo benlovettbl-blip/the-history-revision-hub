@@ -40,6 +40,7 @@ import {
 } from './video_utils.js';
 import { isStaffModeActive, canAccessUnitPdfs, UNIT_RESOURCES_CATALOG } from '../data/unit_resources_catalog.js';
 import { renderConsolidateStationHTML, initConsolidateStation } from './lesson_consolidate_station.js';
+import { getLessonCompletionInfo, toggleLessonManualDone } from './lesson_progress.js';
 import {
   renderKs2WorkbookStationPlaceholder,
   hydrateKs2WorkbookStation,
@@ -9383,13 +9384,68 @@ export function renderLesson(lesson) {
   // Previous / Next Lesson Navigation — Upgraded Finish Card
   if (currentIndex !== -1) {
     const totalLessons = allUnitLessons.length;
-    let isCurrentDone = false;
-    try {
-      if (typeof window !== 'undefined' && localStorage.getItem(`history_quiz_${lesson.id}`)) {
-        isCurrentDone = true;
-      }
-    } catch (_) {}
+    const compInfo = getLessonCompletionInfo(unitId, lesson.id);
     const isLastLesson = currentIndex >= totalLessons - 1;
+    const escUnitAttr = String(unitId || '').replace(/"/g, '&quot;');
+    const escUnitJs = String(unitId || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+    const escLessonAttr = String(lesson.id || '').replace(/"/g, '&quot;');
+    const escLessonJs = String(lesson.id || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+    const hasQuickCheckQuiz = Boolean(!isKs1 && Array.isArray(lesson.quiz) && lesson.quiz.length > 0);
+
+    if (typeof window !== 'undefined' && !window.__hhFinishCardHelpersBound) {
+      window.__hhFinishCardHelpersBound = true;
+      window.hhJumpToLessonQuickCheck = function (lId) {
+        const st = window.consolidateStations?.[lId];
+        if (st && !(st.isOpen && st.mode === 'quiz') && typeof window.switchConsolidateTab === 'function') {
+          window.switchConsolidateTab(lId, 'quiz');
+        }
+        const el = document.getElementById(`consolidate-station-${lId}`);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      };
+      window.hhToggleLessonManualDone = function (uId, lId) {
+        toggleLessonManualDone(uId, lId);
+      };
+      window.hhRefreshLessonFinishCard = function () {
+        const card = document.querySelector('.hh-lesson-finish-card');
+        if (!card) return;
+        const uId = card.getAttribute('data-unit-id') || '';
+        const lId = card.getAttribute('data-lesson-id') || '';
+        const cardKs2 = card.getAttribute('data-is-ks2') === '1';
+        const hasQuiz = card.getAttribute('data-has-quiz') === '1';
+        const info = getLessonCompletionInfo(uId, lId);
+        const statusEl = card.querySelector('#hh-lfc-status');
+        if (statusEl) {
+          statusEl.className = `hh-lfc-status${info.done ? ' is-done' : ''}`;
+          statusEl.innerHTML = info.done
+            ? `<i class="fa-solid fa-circle-check" aria-hidden="true"></i> ${info.label}`
+            : 'Not ticked off yet';
+        }
+        const rowEl = card.querySelector('.hh-lfc-complete-row');
+        if (rowEl) {
+          if (info.autoDone) {
+            rowEl.style.display = 'none';
+            rowEl.innerHTML = '';
+          } else {
+            const uJs = uId.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+            const lJs = lId.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+            rowEl.style.display = 'flex';
+            rowEl.innerHTML = `
+              ${
+                hasQuiz
+                  ? `<button type="button" class="hh-lfc-tool-btn hh-lfc-quickcheck-btn" onclick="window.hhJumpToLessonQuickCheck && window.hhJumpToLessonQuickCheck('${lJs}')"><i class="fa-solid fa-bolt" aria-hidden="true"></i> <span>Try Quick Check</span></button>`
+                  : ''
+              }
+              <button type="button" class="hh-lfc-tool-btn hh-lfc-manual-btn${info.viaManual ? ' is-done' : ''}" aria-pressed="${info.viaManual ? 'true' : 'false'}" onclick="window.hhToggleLessonManualDone && window.hhToggleLessonManualDone('${uJs}', '${lJs}')"><i class="${info.viaManual ? 'fa-solid' : 'fa-regular'} fa-circle-check" aria-hidden="true"></i> <span>${info.viaManual ? 'Marked Done (Undo)' : cardKs2 ? 'Mark Story Done' : 'Mark Lesson Done'}</span></button>
+            `;
+          }
+        }
+      };
+      window.addEventListener('hh-lesson-progress-updated', () => {
+        window.hhRefreshLessonFinishCard?.();
+      });
+    }
 
     if (isTrip) {
       html += `<div style="display: flex; justify-content: space-between; margin-top: 40px; padding-top: 20px; border-top: 2px solid #e2e8f0; margin-bottom: 40px;">`;
@@ -9439,18 +9495,30 @@ export function renderLesson(lesson) {
             ? `<button type="button" class="btn-pedagogy-primary hh-lfc-next-btn is-complete" onclick="if(window.switchView){ window.switchView('mock-exams', '${unitId}'); }"><i class="fa-solid fa-circle-check"></i> <span>Course Complete &mdash; Start Exam Practice</span> <i class="fa-solid fa-arrow-right"></i></button>`
             : `<button type="button" class="btn-pedagogy-primary hh-lfc-next-btn is-complete" onclick="if(window.switchView){ window.switchView('interactive', '${unitId}'); }"><i class="fa-solid fa-circle-check"></i> <span>Unit Complete &mdash; Take Unit Quiz</span> <i class="fa-solid fa-arrow-right"></i></button>`;
 
+      const completeRowHtml = compInfo.autoDone
+        ? `<div class="hh-lfc-complete-row" style="display: none;"></div>`
+        : `<div class="hh-lfc-complete-row">
+            ${
+              hasQuickCheckQuiz
+                ? `<button type="button" class="hh-lfc-tool-btn hh-lfc-quickcheck-btn" onclick="window.hhJumpToLessonQuickCheck && window.hhJumpToLessonQuickCheck('${escLessonJs}')"><i class="fa-solid fa-bolt" aria-hidden="true"></i> <span>Try Quick Check</span></button>`
+                : ''
+            }
+            <button type="button" class="hh-lfc-tool-btn hh-lfc-manual-btn${compInfo.viaManual ? ' is-done' : ''}" aria-pressed="${compInfo.viaManual ? 'true' : 'false'}" onclick="window.hhToggleLessonManualDone && window.hhToggleLessonManualDone('${escUnitJs}', '${escLessonJs}')"><i class="${compInfo.viaManual ? 'fa-solid' : 'fa-regular'} fa-circle-check" aria-hidden="true"></i> <span>${compInfo.viaManual ? 'Marked Done (Undo)' : isKs2 ? 'Mark Story Done' : 'Mark Lesson Done'}</span></button>
+          </div>`;
+
       html += `
-        <section class="hh-lesson-finish-card no-print" aria-label="End of lesson">
+        <section class="hh-lesson-finish-card no-print" aria-label="End of lesson" data-unit-id="${escUnitAttr}" data-lesson-id="${escLessonAttr}" data-is-ks2="${isKs2 ? '1' : '0'}" data-has-quiz="${hasQuickCheckQuiz ? '1' : '0'}">
           <div class="hh-lfc-meta">
             <span class="hh-lfc-step">Lesson ${currentIndex + 1} of ${totalLessons}</span>
-            <span class="hh-lfc-status${isCurrentDone ? ' is-done' : ''}">
+            <span class="hh-lfc-status${compInfo.done ? ' is-done' : ''}" id="hh-lfc-status" role="status" aria-live="polite">
               ${
-                isCurrentDone
-                  ? '<i class="fa-solid fa-circle-check"></i> Quick Check Done'
-                  : 'Next: try the Quick Check above or move on'
+                compInfo.done
+                  ? `<i class="fa-solid fa-circle-check" aria-hidden="true"></i> ${compInfo.label}`
+                  : 'Not ticked off yet'
               }
             </span>
           </div>
+          ${completeRowHtml}
           <div class="hh-lfc-actions">
             ${leftBtnHtml}
             ${rightBtnHtml}

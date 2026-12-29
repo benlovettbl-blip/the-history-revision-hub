@@ -543,7 +543,7 @@ function renderTryItDrawerHTML(q, ui) {
       <div class="met-try-header">
         <div class="met-try-heading-row">
           <span class="met-try-heading">${escapeHtml(cfg.heading)}</span>
-          <span class="met-xp-pill ${earned ? 'is-earned' : ''}">${earned ? '✓ +25 XP Earned' : '+25 XP'}</span>
+          <span class="met-xp-pill ${earned ? 'is-earned' : ''}">${earned ? '✓ Practised' : 'Self-Check'}</span>
         </div>
 
         <div class="met-try-controls">
@@ -656,7 +656,7 @@ function renderCapDrawerHTML(q, ui) {
     <div class="met-cap-drawer" role="region" aria-label="Spot the Examiner Cap">
       <div class="met-drill-prompt">
         <span>Read this lower-band attempt &amp; spot what caps its mark:</span>
-        <span class="met-xp-pill ${earned ? 'is-earned' : ''}">${earned ? '✓ +25 XP Earned' : '+25 XP'}</span>
+        <span class="met-xp-pill ${earned ? 'is-earned' : ''}">${earned ? '✓ Diagnosed' : 'Examiner Check'}</span>
       </div>
 
       <div class="met-student-script">

@@ -11,6 +11,7 @@ import { getAssetUrl, resolveAudioUrl } from './engine/assets.js';
 import { tryConfigureIosPlaybackSession } from './engine/ios_audio_unlock.js';
 import { getNormalizedExamQuestions, hasLessonExamPractice } from './engine/exam_practice_adapter.js';
 import { resolveBoardStructureGuide } from './engine/stage5_board_configs.js';
+import { notifyLessonProgressUpdated } from './engine/lesson_progress.js';
 
 let manifestCache = (typeof window !== 'undefined' && window.__INFOGRAPHICS_MANIFEST__) || null;
 let manifestLoadPromise = null;
@@ -107,6 +108,9 @@ function saveQuickStoryProgress(unitId, lessonId, patch = {}) {
     localStorage.setItem(key, JSON.stringify(store));
     if (typeof window !== 'undefined') {
       window.dispatchEvent(new CustomEvent('hh-quick-story-progress-updated', { detail: { unitId, lessonId } }));
+      if (next.watched) {
+        notifyLessonProgressUpdated(unitId, lessonId);
+      }
     }
   } catch (_) {}
 }

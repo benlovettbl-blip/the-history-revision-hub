@@ -15,6 +15,7 @@ import {
 } from './engine/museum_archive.js';
 import { isMuseumExcludedUnit } from './data/unit_relics.js';
 import { loadRawTrapStore, saveRawTrapStore } from './engine/confidence_calibration.js';
+import { getManualDoneMap, setManualDoneMap } from './engine/lesson_progress.js';
 
 const STORAGE_KEY_GAMIFICATION = 'hh_gamification_v1';
 const STORAGE_KEY_LEGACY_STREAK = 'hh_revision_streak_v1';
@@ -667,21 +668,9 @@ function showXpFloatingToast({ amount, streak, rankUpTitle = '' }) {
     document.body.classList.contains('ks2-mode') ||
     document.body.classList.contains('ks2-mode-active') ||
     /ks2|home-front|must-farm|vindolanda|tutankhamun/i.test(window.location.pathname || '');
-  const displayRankTitle = isKs2Surface
-    ? String(rankUpTitle || '')
-        .replace(/\bSpec Master\b/gi, 'Master Historian')
-        .replace(/\bGrade 9 Scholar\b/gi, 'Chief Archivist')
-    : rankUpTitle;
-  const rankBadgeHtml = displayRankTitle
-    ? `<span class="hh-xp-sep">&middot;</span><span style="color:#34d399;">Rank Up: ${escapeHtml(displayRankTitle)}!</span>`
-    : '';
-
-  toast.innerHTML = `
-    <span class="hh-xp-amt">+${Math.max(1, Number(amount) || 0)} XP</span>
-    <span class="hh-xp-sep">&middot;</span>
-    <span class="hh-xp-strk">\uD83D\uDD25 ${Math.max(1, Number(streak) || 1)}d Streak</span>
-    ${rankBadgeHtml}
-  `;
+  toast.innerHTML = isKs2Surface
+    ? `<span class="hh-xp-amt">\u2713 Progress Saved</span>`
+    : `<span class="hh-xp-amt">\u2713 Saved</span><span class="hh-xp-sep">&middot;</span><span class="hh-xp-strk">\uD83D\uDD25 ${Math.max(1, Number(streak) || 1)}d Streak</span>`;
 
   requestAnimationFrame(() => {
     toast.classList.add('is-visible');
@@ -852,7 +841,7 @@ async function shareRevisionSummaryPayload(encodedPayload, btnEl) {
   try {
     const parsed = JSON.parse(decodeURIComponent(encodedPayload));
     const pct = parsed.total > 0 ? Math.round((parsed.score / parsed.total) * 100) : 100;
-    shareText = `${parsed.title}: ${parsed.score}/${parsed.total} (${pct}%) \u00B7 +${parsed.xpEarned} XP \u00B7 \uD83D\uDD25 ${parsed.streak}d Streak (${parsed.rank}) [Check #${parsed.badge}]`;
+    shareText = `${parsed.title}: ${parsed.score}/${parsed.total} (${pct}%) \u00B7 \uD83D\uDD25 ${parsed.streak}d Streak [Check #${parsed.badge}]`;
   } catch (e) {}
 
   const fullCopy = `${shareText}\n${LIVE_HUB_URL}`;
@@ -1063,6 +1052,7 @@ function buildBackupCodeString() {
     l: lastLesson && typeof lastLesson === 'object' ? lastLesson : null,
     m: loadUnitMuseumState(),
     t: loadRawTrapStore(),
+    d: getManualDoneMap(),
   };
 
   return `${BACKUP_PREFIX}${encodeBase64UrlUtf8(JSON.stringify(payload))}`;
@@ -1157,6 +1147,16 @@ function restoreFromBackupCodeString(rawCode) {
 
     if (Array.isArray(parsed.t)) {
       saveRawTrapStore(parsed.t);
+    }
+
+    if (parsed.d && typeof parsed.d === 'object' && !Array.isArray(parsed.d)) {
+      const mergedDone = { ...getManualDoneMap() };
+      for (const [k, v] of Object.entries(parsed.d)) {
+        if (v && /^[a-z0-9_:-]{3,100}$/i.test(k)) {
+          mergedDone[k] = 1;
+        }
+      }
+      setManualDoneMap(mergedDone);
     }
   }
 

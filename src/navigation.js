@@ -61,6 +61,7 @@ import {
   resolveResearchLabPathname,
   SITE_ORIGIN,
 } from './data/seo_routes.js';
+import { isLessonDone, getManualDoneMap } from './engine/lesson_progress.js';
 import {
   initMobileAppShell,
   syncMobileBottomNavActiveState,
@@ -3319,11 +3320,18 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     const lessonsList = unitData.lessons || unitData.subtopics || [];
     if (topTree && lessonsList.length > 0) {
       topTree.innerHTML = '';
+      let qsAll = {};
+      try {
+        qsAll = JSON.parse(localStorage.getItem('hh_quick_story_progress_v1') || '{}') || {};
+      } catch (_) {}
+      const manualMap = getManualDoneMap();
       const hasLessonZero = (lessonsList[0] && (lessonsList[0].id === 'lesson_0' || (lessonsList[0].title && lessonsList[0].title.includes('KT 1.0'))));
       lessonsList.forEach((sub, idx) => {
         const item = document.createElement('div');
         item.className = 'sidebar-lesson-item';
         item.setAttribute('data-lesson-index', idx);
+        item.setAttribute('data-lesson-id', sub.id || '');
+        item.setAttribute('data-unit-id', unitId || '');
         const rawTitle = sub.title || (hasLessonZero && idx === 0 ? 'Intro Lesson' : `Lesson ${hasLessonZero ? idx : idx + 1}`);
         let cleanTitle = rawTitle.replace(/^(?:Enquiry|Lesson)\s*\d+:\s*/i, '').trim();
         if (isKs1UnitNav) {
@@ -3340,8 +3348,14 @@ function updateSidebarForUnit(unitId, unitData = {}) {
           } catch (_) {}
         }
         const badgeText = hasLessonZero ? (idx === 0 ? '0' : idx) : (idx + 1);
+        item.setAttribute('data-badge-num', String(badgeText));
+        const done = isLessonDone(unitId, sub.id, { qsAll, manualMap });
+        if (done) {
+          item.classList.add('is-done');
+          item.setAttribute('aria-label', `${cleanTitle} (Completed)`);
+        }
         item.innerHTML = `
-          <span class="sidebar-lesson-badge">${badgeText}</span>
+          <span class="sidebar-lesson-badge">${done ? '<i class="fa-solid fa-check" aria-hidden="true"></i>' : badgeText}</span>
           <span class="sidebar-lesson-title-text" title="${cleanTitle.replace(/"/g, '&quot;')}">${cleanTitle}</span>
         `;
         item.addEventListener('click', (e) => {
@@ -4039,4 +4053,41 @@ if (typeof window !== 'undefined') {
       game: gameId,
     });
   };
+  window.syncSidebarLessonCompletion = function (targetUnitId) {
+    const items = document.querySelectorAll('#sidebar-lessons-tree .sidebar-lesson-item');
+    if (!items || items.length === 0) return;
+    let qsAll = {};
+    try {
+      qsAll = JSON.parse(localStorage.getItem('hh_quick_story_progress_v1') || '{}') || {};
+    } catch (_) {}
+    const manualMap = getManualDoneMap();
+    items.forEach((el) => {
+      const uId = el.getAttribute('data-unit-id') || targetUnitId || '';
+      const lId = el.getAttribute('data-lesson-id') || '';
+      if (!lId) return;
+      if (targetUnitId && uId && uId !== targetUnitId) return;
+      const done = isLessonDone(uId, lId, { qsAll, manualMap });
+      el.classList.toggle('is-done', done);
+      const badgeEl = el.querySelector('.sidebar-lesson-badge');
+      if (badgeEl) {
+        const numText = el.getAttribute('data-badge-num') || '';
+        badgeEl.innerHTML = done ? '<i class="fa-solid fa-check" aria-hidden="true"></i>' : numText;
+      }
+      const titleEl = el.querySelector('.sidebar-lesson-title-text');
+      const titleText = titleEl?.getAttribute('title') || titleEl?.textContent?.trim() || '';
+      if (done && titleText) {
+        el.setAttribute('aria-label', `${titleText} (Completed)`);
+      } else {
+        el.removeAttribute('aria-label');
+      }
+    });
+  };
+  if (typeof window !== 'undefined' && !window.__hhSidebarCompletionListenerBound) {
+    window.__hhSidebarCompletionListenerBound = true;
+    const syncHandler = (evt) => {
+      window.syncSidebarLessonCompletion?.(evt?.detail?.unitId || '');
+    };
+    window.addEventListener('hh-lesson-progress-updated', syncHandler);
+    window.addEventListener('hh-quick-story-progress-updated', syncHandler);
+  }
 }

@@ -15,6 +15,7 @@ import {
   isUnitSourceToursLoaded,
   preloadUnitSourceTours,
 } from './source_tour_engine.js';
+import { getLessonCompletionInfo, getManualDoneMap } from './lesson_progress.js';
 
 function isUnitPinnedLocal(unitId) {
   try {
@@ -276,7 +277,7 @@ function renderUnitStartHereStrip(data, unitId) {
     );
 
   let savedResumeIdx = null;
-  let qsMap = {};
+  let qsAll = {};
   if (typeof window !== 'undefined') {
     try {
       const raw = localStorage.getItem(`hh_last_lesson_${idStr}`);
@@ -286,22 +287,16 @@ function renderUnitStartHereStrip(data, unitId) {
           savedResumeIdx = parsed;
         }
       }
-      const qsAll = JSON.parse(localStorage.getItem('hh_quick_story_progress_v1') || '{}');
-      qsMap = qsAll[idStr] || {};
+      qsAll = JSON.parse(localStorage.getItem('hh_quick_story_progress_v1') || '{}') || {};
     } catch (_) {}
   }
 
   let doneCount = 0;
   let firstUndoneIdx = 0;
   let foundUndone = false;
+  const manualMap = getManualDoneMap();
   lessons.forEach((l, idx) => {
-    let done = false;
-    if (typeof window !== 'undefined') {
-      try {
-        if (localStorage.getItem(`history_quiz_${l.id}`)) done = true;
-      } catch (_) {}
-    }
-    if (qsMap[l.id]?.watched) done = true;
+    const done = getLessonCompletionInfo(idStr, l.id, { qsAll, manualMap }).done;
     if (done) {
       doneCount++;
     } else if (!foundUndone) {
@@ -330,13 +325,12 @@ function renderUnitStartHereStrip(data, unitId) {
           <span>${allDone ? 'Course Complete' : eyebrowLabel}</span>
           <span class="hh-uss-progress-pill${allDone ? ' is-done' : ''}">${allDone ? '✓ ' : ''}${doneCount} / ${lessons.length} done</span>
         </div>
+        <progress class="hh-uss-progress-bar${allDone ? ' is-done' : ''}" value="${doneCount}" max="${lessons.length}" aria-label="Course progress: ${doneCount} of ${lessons.length} lessons completed"></progress>
         <div class="hh-uss-sub">
           ${
             allDone
               ? `You’ve worked through every lesson. Focus on ${isGcse ? 'exam practice or 10-Min Revision.' : 'quizzes and flashcards to lock it in.'}`
-              : isGcse
-                ? '1. Read or listen to a lesson → 2. Quick Check → 3. Practise exam questions.'
-                : '1. Read or listen to a lesson → 2. Try the Quick Check → 3. Move to the next.'
+              : 'Complete a Quick Check, Gap Fill, or 2-Min Story — or mark done at the end of a lesson.'
           }
         </div>
       </div>

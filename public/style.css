@@ -254,6 +254,20 @@
   color: #ffffff;
 }
 
+[data-theme='desert'] .app-sidebar .sidebar-lesson-item.is-done .sidebar-lesson-badge,
+[data-theme='coral'] .app-sidebar .sidebar-lesson-item.is-done .sidebar-lesson-badge {
+  background: #dcfce7;
+  color: #15803d;
+  border: 1px solid #86efac;
+}
+
+[data-theme='desert'] .app-sidebar .sidebar-lesson-item.active.is-done .sidebar-lesson-badge,
+[data-theme='coral'] .app-sidebar .sidebar-lesson-item.active.is-done .sidebar-lesson-badge {
+  background: #15803d;
+  color: #ffffff;
+  border-color: #15803d;
+}
+
 [data-theme='desert'] .app-sidebar .active-unit-tree-item,
 [data-theme='coral'] .app-sidebar .active-unit-tree-item {
   background: rgba(15, 23, 42, 0.12) !important;
@@ -598,6 +612,18 @@ body {
 .sidebar-lesson-item.active .sidebar-lesson-badge {
   background: #3b82f6;
   color: #ffffff;
+}
+
+.sidebar-lesson-item.is-done .sidebar-lesson-badge {
+  background: rgba(16, 185, 129, 0.22);
+  color: #34d399;
+  border: 1px solid rgba(52, 211, 153, 0.45);
+}
+
+.sidebar-lesson-item.active.is-done .sidebar-lesson-badge {
+  background: #10b981;
+  color: #ffffff;
+  border-color: #10b981;
 }
 
 .sidebar-lesson-title-text {
@@ -26780,6 +26806,42 @@ h1, h2, h3, .section-title, .unit-home-hero-title, .lesson-hero h2 {
   border-color: #86efac;
 }
 
+.hh-uss-progress-bar {
+  appearance: none;
+  border: 0 solid;
+  overflow: clip;
+  display: block;
+  inline-size: 100%;
+  max-inline-size: 380px;
+  block-size: 7px;
+  margin-top: 4px;
+  border-radius: 999px;
+  background: #dbeafe;
+}
+
+.hh-uss-progress-bar::-webkit-progress-bar {
+  background: transparent;
+}
+
+.hh-uss-progress-bar::-webkit-progress-value {
+  background: linear-gradient(90deg, #2563eb 0%, #3b82f6 100%);
+  border-radius: 999px;
+  transition: inline-size 0.3s ease;
+}
+
+.hh-uss-progress-bar::-moz-progress-bar {
+  background: linear-gradient(90deg, #2563eb 0%, #3b82f6 100%);
+  border-radius: 999px;
+}
+
+.hh-uss-progress-bar.is-done::-webkit-progress-value {
+  background: linear-gradient(90deg, #16a34a 0%, #10b981 100%);
+}
+
+.hh-uss-progress-bar.is-done::-moz-progress-bar {
+  background: linear-gradient(90deg, #16a34a 0%, #10b981 100%);
+}
+
 .hh-uss-sub {
   font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
   font-size: 0.98rem;
@@ -26906,6 +26968,70 @@ h1, h2, h3, .section-title, .unit-home-hero-title, .lesson-hero h2 {
   background: #dcfce7;
   color: #166534;
   border-color: #86efac;
+}
+
+.hh-lfc-complete-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.hh-lfc-tool-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-block-size: 36px;
+  padding: 6px 13px;
+  border-radius: 8px;
+  font-family: var(--font-body, 'Inter', sans-serif);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.hh-lfc-tool-btn:focus-visible {
+  outline: 2.5px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.hh-lfc-quickcheck-btn {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1.5px solid #93c5fd;
+}
+
+.hh-lfc-quickcheck-btn:hover {
+  background: #dbeafe;
+  border-color: #60a5fa;
+}
+
+.hh-lfc-manual-btn {
+  background: #ffffff;
+  color: #334155;
+  border: 1.5px solid #cbd5e1;
+}
+
+.hh-lfc-manual-btn:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+  color: #0f172a;
+}
+
+.hh-lfc-manual-btn.is-done {
+  background: #dcfce7;
+  color: #166534;
+  border-color: #86efac;
+}
+
+.hh-lfc-manual-btn.is-done:hover {
+  background: #bbf7d0;
+  border-color: #4ade80;
 }
 
 .hh-lfc-actions {
@@ -27040,6 +27166,11 @@ h1, h2, h3, .section-title, .unit-home-hero-title, .lesson-hero h2 {
     flex-direction: column-reverse;
     align-items: stretch;
   }
+  .hh-lfc-complete-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .hh-lfc-tool-btn,
   .hh-lfc-next-btn,
   .hh-lfc-actions .btn-secondary {
     width: 100%;
@@ -27099,6 +27230,37 @@ body.dark-mode .hh-lfc-status {
 :root[data-theme='space'] .hh-uss-link,
 body.dark-mode .hh-uss-link {
   color: #cbd5e1;
+}
+
+:root[data-theme='space'] .hh-uss-progress-bar,
+body.dark-mode .hh-uss-progress-bar {
+  background: #334155;
+}
+
+:root[data-theme='space'] .hh-lfc-complete-row,
+body.dark-mode .hh-lfc-complete-row {
+  border-bottom-color: #334155;
+}
+
+:root[data-theme='space'] .hh-lfc-quickcheck-btn,
+body.dark-mode .hh-lfc-quickcheck-btn {
+  background: rgba(37, 99, 235, 0.2);
+  color: #93c5fd;
+  border-color: rgba(96, 165, 250, 0.45);
+}
+
+:root[data-theme='space'] .hh-lfc-manual-btn,
+body.dark-mode .hh-lfc-manual-btn {
+  background: #1e293b;
+  color: #e2e8f0;
+  border-color: #475569;
+}
+
+:root[data-theme='space'] .hh-lfc-manual-btn.is-done,
+body.dark-mode .hh-lfc-manual-btn.is-done {
+  background: rgba(16, 185, 129, 0.2);
+  color: #6ee7b7;
+  border-color: rgba(52, 211, 153, 0.45);
 }
 
 /* Unit Home "The Big Story" Book-Blurb Card (KS3 & GCSE/IGCSE) */
@@ -27570,6 +27732,26 @@ body:is(.ks1-mode-active, .ks2-mode-active)
   .sidebar-lesson-badge {
   background: #c2410c;
   color: #ffffff;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-lesson-item.is-done
+  .sidebar-lesson-badge {
+  background: #dcfce7;
+  color: #15803d;
+  border: 1px solid #86efac;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-lesson-item.active.is-done
+  .sidebar-lesson-badge {
+  background: #15803d;
+  color: #ffffff;
+  border-color: #15803d;
 }
 
 :root:not([data-theme='space'])

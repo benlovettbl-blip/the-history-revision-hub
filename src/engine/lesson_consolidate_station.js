@@ -25,6 +25,7 @@ import {
   renderCalibrationFeedbackHTML,
   renderCalibrationMirrorHTML,
 } from './confidence_calibration.js';
+import { notifyLessonProgressUpdated } from './lesson_progress.js';
 
 window.consolidateStations = window.consolidateStations || {};
 
@@ -643,6 +644,7 @@ function renderQuickQuizDrawer(lessonId) {
         'history_quiz_' + state.lessonId,
         JSON.stringify({ score: state.score, total, pct, date: Date.now() }),
       );
+      notifyLessonProgressUpdated(state.unitId, state.lessonId);
     } catch (e) {}
     if (!state._xpAwarded && total >= 1 && typeof window !== 'undefined') {
       state._xpAwarded = true;
@@ -1118,6 +1120,7 @@ window.checkStationCloze = function (lessonId) {
     if (state.arena?.soundEnabled) playArenaSound('ding');
     try {
       localStorage.setItem('history_cloze_' + lessonId, '1');
+      notifyLessonProgressUpdated(state.unitId, lessonId);
     } catch (e) {}
     if (!c._xpAwarded && typeof window !== 'undefined') {
       c._xpAwarded = true;

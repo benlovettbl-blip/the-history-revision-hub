@@ -1,6 +1,7 @@
 import { getAssetUrl } from './engine/assets.js'; // refreshed
 import { renderSidebarVideoBadgeHTML } from './engine/video_utils.js';
 import { getIconicLessonVisuals } from './data/iconic_lesson_visuals.js';
+import { isLessonDone, getManualDoneMap } from './engine/lesson_progress.js';
 
 export function getLessonEnquiryQuestion(lesson) {
   if (!lesson) return '';
@@ -234,7 +235,8 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
   }
   const __allLessonsRef = Array.isArray(unitData?.lessons) ? unitData.lessons : [];
   let __resumeLessonIdx = null;
-  let __qsUnitMap = {};
+  let __qsAll = {};
+  const __manualMap = getManualDoneMap();
   if (typeof window !== 'undefined' && currentUnitId) {
     try {
       const rawLast = localStorage.getItem(`hh_last_lesson_${currentUnitId}`);
@@ -244,19 +246,12 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           __resumeLessonIdx = parsed;
         }
       }
-      const qsAll = JSON.parse(localStorage.getItem('hh_quick_story_progress_v1') || '{}');
-      __qsUnitMap = qsAll[currentUnitId] || {};
+      __qsAll = JSON.parse(localStorage.getItem('hh_quick_story_progress_v1') || '{}') || {};
     } catch (_) {}
   }
   const __isLessonDone = (l) => {
     if (!l || !l.id) return false;
-    if (__qsUnitMap[l.id]?.watched) return true;
-    if (typeof window !== 'undefined') {
-      try {
-        return Boolean(localStorage.getItem(`history_quiz_${l.id}`));
-      } catch (_) {}
-    }
-    return false;
+    return isLessonDone(currentUnitId, l.id, { qsAll: __qsAll, manualMap: __manualMap });
   };
   const __anyLessonDone = __allLessonsRef.some((l) => __isLessonDone(l));
   const __targetStartIdx = __resumeLessonIdx !== null ? __resumeLessonIdx : 0;

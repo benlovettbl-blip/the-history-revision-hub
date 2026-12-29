@@ -4,6 +4,7 @@ import { getAssetUrl, resolvePdfUrl } from './assets.js';
 import { WORKBOOK_PAGE_MAP, getWorkbookPageAnchor } from './workbook_page_map.js';
 import { resolveCanonicalPdfUrl, isStaffModeActive, canAccessUnitPdfs } from '../data/unit_resources_catalog.js';
 import { getNormalizedExamQuestions, hasLessonExamPractice } from './exam_practice_adapter.js';
+import { notifyLessonProgressUpdated } from './lesson_progress.js';
 
 window.WORKBOOK_PAGE_MAP = WORKBOOK_PAGE_MAP;
 window.getWorkbookPageAnchor = getWorkbookPageAnchor;
@@ -2054,6 +2055,7 @@ window.finishQuizModal = function () {
         date: Date.now(),
       }),
     );
+    notifyLessonProgressUpdated(appStore?.state?.selectedUnitId || window.currentUnitId || '', lessonId);
   } catch (e) {}
 
   const statusBadge = document.getElementById('quiz-status-badge-' + lessonId);

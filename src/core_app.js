@@ -20,6 +20,7 @@ import { renderCoverSourcesHTML } from './cover_sources.js';
 import { renderKeyTopicLessonsHTML } from './lesson_cards.js';
 import { resolveAudioUrl } from './engine/assets.js';
 import { getNormalizedExamQuestions, hasLessonExamPractice } from './engine/exam_practice_adapter.js';
+import { notifyLessonProgressUpdated } from './engine/lesson_progress.js';
 
 window.examTimers = {};
 
@@ -2204,6 +2205,7 @@ window.finishQuizModal = function () {
         date: Date.now(),
       }),
     );
+    notifyLessonProgressUpdated(appStore?.state?.selectedUnitId || window.currentUnitId || '', lessonId);
   } catch (e) {}
 
   const statusBadge = document.getElementById('quiz-status-badge-' + lessonId);

@@ -3554,7 +3554,7 @@ function renderDashboardAndShelvesHTML(analysis) {
           <span class="mrs-greenpen-wc" id="mrs-greenpen-wc">${gpWordCount} word${gpWordCount === 1 ? '' : 's'}</span>
           <button type="button" class="mrs-btn ${greenPenFix.completed ? 'mrs-btn-emerald' : 'mrs-btn-primary'}" id="mrs-greenpen-done-btn">
             <i class="fa-solid ${greenPenFix.completed ? 'fa-circle-check' : 'fa-check'}"></i>
-            ${greenPenFix.completed ? 'Green-Pen Fix Completed ✓' : 'Mark Green-Pen Fix Done (+25 XP)'}
+            ${greenPenFix.completed ? 'Green-Pen Fix Completed ✓' : 'Mark Green-Pen Fix Done'}
           </button>
         </div>
       </div>`
@@ -4918,7 +4918,7 @@ function bindStudioEvents(root) {
             unitId: primaryOpt?.unitId || 'gcse',
           });
         } catch (_) {}
-        showToast(root, 'Green-Pen Fix completed! +25 Study XP awarded.');
+        showToast(root, 'Green-Pen Fix completed and saved!');
       }
       saveState();
       const gpEl = root.querySelector('#mrs-greenpen-mount');

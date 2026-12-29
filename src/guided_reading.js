@@ -1430,7 +1430,7 @@ function buildReadingXpActionRowHtml(unitId, lessonIndex, statusOverride = null)
     return `
       <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
         <span style="font-size:0.82rem;font-weight:700;color:#065f46;">
-          ✅ Story Complete &middot; +25 Local XP saved on this device
+          ✅ Story Complete &middot; Saved on this device
         </span>
       </div>
     `;
@@ -1439,7 +1439,7 @@ function buildReadingXpActionRowHtml(unitId, lessonIndex, statusOverride = null)
   return `
     <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
       <button type="button" class="lc-bank-xp-btn" data-action="bank-now" style="background:#059669;color:#ffffff;border:1px solid #047857;padding:8px 14px;border-radius:8px;font-size:0.82rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;box-shadow:0 2px 6px rgba(5,150,105,0.22);">
-        ✓ Mark Story Complete (+25 Local XP)
+        ✓ Mark Story Complete
       </button>
     </div>
   `;

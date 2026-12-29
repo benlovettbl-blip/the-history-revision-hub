@@ -10,6 +10,7 @@ import {
   renderShareableReceiptHTML,
 } from './mobile_gamification.js';
 import { recordRetrievalXp, recordFlashcardCardMastery } from './engine/study_xp_tracker.js';
+import { notifyLessonProgressUpdated } from './engine/lesson_progress.js';
 import './mobile_quiz_arena.css';
 import './engine/confidence_calibration.css';
 import { state } from './state.js';
@@ -952,7 +953,7 @@ function renderMcqStage(rootEl) {
         hasCloze
           ? `<div style="max-width:540px;margin:10px auto 0 auto;">
               <button type="button" class="hh-mqa-btn-secondary" id="hh-mqa-try-cloze-cta" style="width:100%;">
-                \uD83E\uDDE9 Try Topic Gap Fill (+25 XP)
+                \uD83E\uDDE9 Try Topic Gap Fill
               </button>
             </div>`
           : ''
@@ -1431,7 +1432,7 @@ function renderClozeStage(rootEl) {
                 <span>Next Lesson Gap Fill \u2192</span>
               </button>`
             : `<button type="button" class="hh-mqa-btn-primary" id="hh-mqa-cloze-check" ${filledCount < totalSlots || cloze.completed ? 'disabled' : ''}>
-                <span>${cloze.completed ? '\u2713 All Correct (+25 XP)' : 'Check Answers \u2713'}</span>
+                <span>${cloze.completed ? '\u2713 All Correct' : 'Check Answers \u2713'}</span>
               </button>`
         }
       </div>
@@ -1530,9 +1531,10 @@ function renderClozeStage(rootEl) {
       cloze.completed = true;
       cloze.previouslyMastered = true;
       cloze.statusTone = 'success';
-      cloze.statusMsg = '100% Spot On! Every key term locked into place (+25 XP).';
+      cloze.statusMsg = '100% Spot On! Every key term locked into place.';
       try {
         localStorage.setItem(`history_cloze_${cloze.lessonId}`, '1');
+        notifyLessonProgressUpdated(arenaSession.unitId, cloze.lessonId);
       } catch (e) {}
       if (!cloze.xpAwarded) {
         cloze.xpAwarded = 25;
@@ -1715,7 +1717,7 @@ function renderFlashcardsStage(rootEl) {
     }
     fc.nudgeMsg =
       xpRes?.reason === 'too_fast'
-        ? 'Read & check each card carefully for XP to count'
+        ? 'Take a moment to read & check each card carefully.'
         : '';
     fc.queue.shift();
     fc.gotItCount += 1;

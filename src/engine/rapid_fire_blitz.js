@@ -739,7 +739,7 @@ function renderPersonalBestsSectionHTML(allowBackBtn = false) {
                 <span style="font-weight:900;">#${idx + 1}</span>
                 <span style="font-weight:700;color:#ffffff;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(r.subtitle || 'Solo Blitz')}</span>
                 <span class="rfb-lb-col-combo" style="color:#fde68a;font-weight:800;">🔥 ${Number(r.maxCombo) || 0}x</span>
-                <span style="text-align:right;font-weight:900;color:#ffffff;">${Number(r.accuracy) || 0}% &middot; +${Number(r.xpEarned) || 0} XP</span>
+                <span style="text-align:right;font-weight:900;color:#ffffff;">${Number(r.accuracy) || 0}% accuracy</span>
               </div>
             `,
           )
@@ -765,7 +765,7 @@ function renderPersonalBestsSectionHTML(allowBackBtn = false) {
       <div class="rfb-summary-stats-grid" style="margin-bottom:10px;">
         <div class="rfb-stat-tile"><strong>${pb.bestAccuracy}%</strong><span>Best Accuracy</span></div>
         <div class="rfb-stat-tile"><strong>🔥 ${pb.bestCombo}x</strong><span>Best Combo</span></div>
-        <div class="rfb-stat-tile"><strong>${pb.bestXp} XP</strong><span>Top Round XP</span></div>
+        <div class="rfb-stat-tile"><strong>${stats.totalCardsMastered}</strong><span>Cards Mastered</span></div>
         <div class="rfb-stat-tile"><strong>${pb.totalRuns}</strong><span>Completed Runs</span></div>
       </div>
       <div class="rfb-lb-table">
@@ -872,8 +872,8 @@ function renderEndSummaryHTML() {
           <span>Best Combo</span>
         </div>
         <div class="rfb-stat-tile">
-          <strong>+${blitzState.xpEarned} XP</strong>
-          <span>Blitz XP</span>
+          <strong>${blitzState.firstTryCorrect}/${totalCards}</strong>
+          <span>1st-Try Hits</span>
         </div>
         <div class="rfb-stat-tile">
           <strong>${mastered}/${totalCards}</strong>
@@ -934,7 +934,7 @@ function renderActiveCardHTML() {
   if (blitzState.typeModeEnabled && card.canTypeRecall && !ansState) {
     interactionHtml = `
       <form class="rfb-type-form" onsubmit="event.preventDefault(); window.rfbSubmitTypedAnswer();">
-        <input id="rfb-typed-input" class="rfb-type-input" type="text" autocomplete="off" placeholder="Type the exact historical answer (+25% Bonus XP)…" required />
+        <input id="rfb-typed-input" class="rfb-type-input" type="text" autocomplete="off" placeholder="Type the exact historical answer…" required />
         <button type="submit" class="rfb-type-submit">Check &rarr;</button>
       </form>
     `;
@@ -965,7 +965,7 @@ function renderActiveCardHTML() {
     if (ansState.isCorrect) {
       feedbackHtml = `
         <div class="rfb-feedback-box correct">
-          <strong>✅ Spot on! +${ansState.xpGained} XP ${ansState.bonusTyped ? '(Typed Recall Bonus!)' : ''}</strong>
+          <strong>✅ Spot on! ${ansState.bonusTyped ? '(Typed Recall!)' : ''}</strong>
           ${card.explanationText ? `<div style="margin-top:4px;opacity:0.92;">${escapeHtml(card.explanationText)}</div>` : ''}
         </div>
       `;
@@ -1003,7 +1003,7 @@ function renderActiveCardHTML() {
         <span class="rfb-combo-pill ${blitzState.combo >= 3 ? 'hot' : ''}">
           🔥 ${blitzState.combo} ${mult > 1 ? `(${mult}x)` : ''}
         </span>
-        <span class="rfb-xp-pill">+${blitzState.xpEarned} XP</span>
+        <span class="rfb-xp-pill">✓ ${blitzState.firstTryCorrect} 1st-try</span>
       </div>
     </div>
 
@@ -1020,7 +1020,7 @@ function renderActiveCardHTML() {
         ${
           card.canTypeRecall && !ansState
             ? `<button type="button" class="rfb-input-mode-btn ${blitzState.typeModeEnabled ? 'active' : ''}" onclick="window.rfbToggleTypeMode();">
-                ⌨️ ${blitzState.typeModeEnabled ? 'Word Choices' : 'Type It (+25% XP)'}
+                ⌨️ ${blitzState.typeModeEnabled ? 'Word Choices' : 'Type It'}
               </button>`
             : ''
         }
