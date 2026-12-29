@@ -632,6 +632,110 @@ const CAROUSELS = [
       },
     ],
   },
+  {
+    id: 'carousel_05_praise_postcards_free',
+    caption: `Swap plastic stickers for real museum praise postcards — 100% free for UK History teachers! 🏛️✉️\n\nHistoryStep Praise Postcards Studio gives you 256 genuine Public Domain & CC0 museum artworks ready to print on standard A4 card:\n• Series I (16 universal museum cards) + 30 KS2, KS3 & GCSE curriculum packs (Medicine, Weimar, Elizabeth, Ancient Egypt, Romans, Benin, WW2 & more)\n• Pure B&W backs with 6 tick-box praise habits, curator’s historical note & an evergreen HistoryStep QR code linking families to free revision\n• Postal (Royal Mail compliant) OR Hand-Delivery backs — print A4 Landscape, Flip Short Edge\n• Zero logins, zero tracking, zero student data (everything stays in your browser)\n• 100% Verified Museum Archives • Zero AI Art\n\nOpen the free Praise Postcards Studio: https://historystep.co.uk/postcards\nMatching GCSE Revision & Blurt Books on Amazon UK: https://www.amazon.co.uk/dp/B0HXX81V6V\n\n#UKHistory #HistoryTeacher #GCSEHistory #KS3History #KS2History #HistoryStep`,
+    slides: [
+      {
+        eyebrow: 'FREE FOR UK HISTORY TEACHERS • 256 MUSEUM CARDS',
+        titleLines: ['Swap Plastic Stickers for', 'Real Museum Praise Postcards'],
+        titleSize: 48,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(ROOT, 'temp_backups/postcards_wave3_preview/series1/series1_s1_front.png'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#faf6ee',
+        },
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          '256 free classroom praise postcards built from genuine museum plates — Series I (16 universal cards) plus 30 KS2, KS3 & GCSE curriculum packs.',
+          47,
+        ),
+        showTrustPill: true,
+      },
+      {
+        eyebrow: '30 KS2, KS3 & GCSE CURRICULUM PACKS',
+        titleLines: ['Match the Postcard to', 'the Exact Topic You Teach'],
+        titleSize: 50,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(ROOT, 'temp_backups/postcards_preview_v3/units/edexcel_medicine_s1_front.png'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#faf6ee',
+        },
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          'Medicine Through Time, Weimar Germany, Elizabeth I, Ancient Egypt, Romans, Norman England, Benin, WW2 & 22 more — 8 curated plates per unit.',
+          47,
+        ),
+      },
+      {
+        eyebrow: 'CRISP B&W BACKS • EVERGREEN REVISION QR',
+        titleLines: ['6 Praise Habits, Museum Note', '& Free Family Revision QR'],
+        titleSize: 47,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(ROOT, 'temp_backups/postcards_wave3_preview/series1/series1_s1_back.png'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#ffffff',
+          crop: { x: 0.505, y: 0.0, w: 0.495, h: 0.495 },
+        },
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          'Every postcard back carries 6 tick-box historian habits, a short curator’s note, and an evergreen QR code linking home to free HistoryStep audio & quizzes.',
+          47,
+        ),
+      },
+      {
+        eyebrow: 'ZERO LOGINS • ZERO TRACKING • ZERO STUDENT PII',
+        titleLines: ['Print in 60 Seconds —', 'Zero Data Leaves Your Device'],
+        titleSize: 48,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(ROOT, 'temp_backups/postcards_preview_v3/ui/postcards_ui_fronts.png'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#faf6ee',
+        },
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          'Download ready-to-print A4 duplex PDFs (Flip Short Edge) or mix any 4 plates in your browser. Switch between Royal Mail & Hand-Delivery backs in one click.',
+          47,
+        ),
+      },
+      {
+        eyebrow: 'FREE FOREVER • NO ACCOUNT NEEDED',
+        titleLines: ['256 Free Museum Postcards', 'Ready for Next Term'],
+        titleSize: 49,
+        titleStartY: 136,
+        imagePanel: {
+          path: path.join(ROOT, 'public/images/postcards/scutari_ward_loc_1856.jpg'),
+          x: 64,
+          y: 282,
+          w: 952,
+          h: 550,
+          frameColor: '#faf6ee',
+        },
+        bodyStartY: 888,
+        bodyLines: wrapLines(
+          'Explore all 30 curriculum packs & Series I free at historystep.co.uk/postcards. Matching GCSE Revision & Blurt paperbacks rolling out on Amazon UK.',
+          47,
+        ),
+        ctaPill: 'Free Studio: historystep.co.uk/postcards',
+      },
+    ],
+  },
 ];
 
 async function main() {
@@ -641,7 +745,13 @@ async function main() {
     fs.rmSync(legacyDir, { recursive: true, force: true });
     console.log('🧹 Removed superseded carousel_01_real_booklets_not_ai_slop');
   }
-  for (const carousel of CAROUSELS) {
+  const onlyArg = process.argv.find((a) => a.startsWith('--only='));
+  const onlyId = onlyArg ? onlyArg.slice(7).trim() : '';
+  const targetCarousels = onlyId ? CAROUSELS.filter((c) => c.id === onlyId) : CAROUSELS;
+  if (onlyId && !targetCarousels.length) {
+    throw new Error(`No carousel found matching --only=${onlyId}`);
+  }
+  for (const carousel of targetCarousels) {
     const dir = path.join(OUT_ROOT, carousel.id);
     fs.mkdirSync(dir, { recursive: true });
     const total = carousel.slides.length;

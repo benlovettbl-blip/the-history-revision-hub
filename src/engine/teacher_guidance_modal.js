@@ -18,6 +18,7 @@ import { normalizeLessonExamPractice } from './exam_practice_adapter.js';
 import { openKs2TeacherGuidanceModal } from './ks2_guidance.js';
 import { resolvePdfUrl } from './assets.js';
 import { isExerciseBookMode } from './school_config.js';
+import { isVerifiedPdf } from '../verified_pdf_manifest.js';
 
 const GCSE_UNIT_IDS = new Set([
   'cme_new',
@@ -553,6 +554,35 @@ function renderPrintableLinksBarHTML(unitId) {
           <i class="fa-solid fa-file-pdf" style="color: #fbbf24;"></i> SOW Pack (PDF)
         </a>
       </div>
+    </div>
+  `;
+}
+
+function renderPostcardsTeacherHookHTML(unitId) {
+  const canonicalId = unitId === 'gcse_middle_east_1945_1995' ? 'cme_new' : String(unitId || '').trim();
+  const hasUnitPack = Boolean(canonicalId) && isVerifiedPdf(`/pdfs/postcards/${canonicalId}_praise_postcards.pdf`);
+  const href = hasUnitPack
+    ? `/postcards.html?pack=${encodeURIComponent(canonicalId)}`
+    : '/postcards.html';
+  const btnLabel = hasUnitPack
+    ? 'Open 8-Card Unit Postcards'
+    : 'Open Universal Museum Postcards (16)';
+  const subtext = hasUnitPack
+    ? '8 free Public Domain / CC0 museum plates for this unit with evergreen HistoryStep QR codes (zero logins or student PII).'
+    : '16 free Series I Public Domain / CC0 museum plates with evergreen HistoryStep QR codes (zero logins or student PII).';
+
+  return `
+    <div style="background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-top: 12px;">
+      <div style="display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 240px;">
+        <span style="font-size: 0.82rem; font-weight: 800; color: #92400e; display: inline-flex; align-items: center; gap: 7px;">
+          <i class="fa-solid fa-award" style="color: #d97706;"></i>
+          Free Classroom Praise Postcards
+        </span>
+        <span style="font-size: 0.78rem; color: #78350f; line-height: 1.4;">${escHtml(subtext)}</span>
+      </div>
+      <a href="${escHtml(href)}" target="_blank" rel="noopener" style="background: #b45309; color: #ffffff; border: 1px solid #92400e; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;">
+        <i class="fa-solid fa-arrow-up-right-from-square"></i> ${escHtml(btnLabel)}
+      </a>
     </div>
   `;
 }
@@ -1288,6 +1318,7 @@ export async function openUnifiedTeacherGuidance(lessonId, lessonIndex, unitId, 
 
           ${renderDeliveryPlanCardsHTML(tn.delivery_plan, isThematicLesson, isExerciseBookMode(canonicalId))}
           ${renderPrintableLinksBarHTML(canonicalId)}
+          ${renderPostcardsTeacherHookHTML(canonicalId)}
         </div>
 
         <!-- TAB 2: SUBJECT KNOWLEDGE PRIMER -->

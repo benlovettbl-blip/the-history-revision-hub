@@ -12,6 +12,7 @@
 
 import { resolvePdfUrl } from './assets.js';
 import { canAccessUnitPdfs } from '../data/unit_resources_catalog.js';
+import { isVerifiedPdf } from '../verified_pdf_manifest.js';
 import {
   KS2_STONE_AGE_WORKSHEETS_MAP,
   KS2_STONE_AGE_TEACHER_GUIDANCE,
@@ -1206,6 +1207,17 @@ export function openKs2TeacherGuidanceModal(lessonId, lessonIndex) {
   const guide = activeGuideMap[targetId] || activeGuideMap.lesson_1;
   let liveLesson = resolveLiveKs2Lesson(sheet, cfg.unitId);
 
+  const hasUnitPostcards = isVerifiedPdf(`/pdfs/postcards/${cfg.unitId}_praise_postcards.pdf`);
+  const postcardsStudioUrl = hasUnitPostcards
+    ? `/postcards.html?pack=${encodeURIComponent(cfg.unitId)}`
+    : '/postcards.html';
+  const postcardsBtnLabel = hasUnitPostcards
+    ? 'Open 8-Card Unit Postcards'
+    : 'Open Universal Museum Postcards (16)';
+  const postcardsCopy = hasUnitPostcards
+    ? '8 free Public Domain / CC0 museum plates for this KS2 topic with evergreen HistoryStep QR codes (zero student data).'
+    : '16 free Series I museum praise postcards with evergreen HistoryStep QR codes (zero student data).';
+
   const safeguardingBannerHtml = guide.safeguardingNote
     ? `
       <div style="background: #fffbeb; border: 1.5px solid #fcd34d; border-left: 5px solid #d97706; border-radius: 8px; padding: 14px 18px; margin-bottom: 20px; display: flex; align-items: flex-start; gap: 12px;">
@@ -1359,6 +1371,19 @@ export function openKs2TeacherGuidanceModal(lessonId, lessonIndex) {
                 <i class="fa-solid fa-table-list"></i> ${cfg.sowLabel}
               </a>
             </div>
+          </div>
+
+          <div style="background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-top: 12px;">
+            <div style="display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 240px;">
+              <span style="font-size: 0.82rem; font-weight: 800; color: #92400e; display: inline-flex; align-items: center; gap: 7px;">
+                <i class="fa-solid fa-award" style="color: #d97706;"></i>
+                Free Classroom Praise Postcards
+              </span>
+              <span style="font-size: 0.78rem; color: #78350f; line-height: 1.4;">${postcardsCopy}</span>
+            </div>
+            <a href="${postcardsStudioUrl}" target="_blank" rel="noopener" style="background: #b45309; color: #ffffff; border: 1px solid #92400e; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> ${postcardsBtnLabel}
+            </a>
           </div>
 
         </div>

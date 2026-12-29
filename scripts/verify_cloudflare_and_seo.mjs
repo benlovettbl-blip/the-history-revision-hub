@@ -101,6 +101,12 @@ if (!fs.existsSync(path.join(distDir, 'privacy.html'))) {
 if (!fs.existsSync(path.join(distDir, 'terms.html'))) {
   seoErrors.push('Missing legal page: dist/terms.html');
 }
+if (!fs.existsSync(path.join(distDir, 'postcards.html'))) {
+  seoErrors.push('Missing Praise Postcards page: dist/postcards.html');
+}
+if (!sitemap.includes(`<loc>${SITE_ORIGIN}/postcards</loc>`)) {
+  seoErrors.push(`Missing from dist/sitemap.xml: ${SITE_ORIGIN}/postcards`);
+}
 // Verify /schools/ and /international/ remain mothballed (zero-risk pupil site firewall)
 const schoolsPath = path.join(distDir, SCHOOLS_SEO_PAGE.slug, 'index.html');
 const schoolsCanonical = `${SITE_ORIGIN}/${SCHOOLS_SEO_PAGE.slug}/`;
