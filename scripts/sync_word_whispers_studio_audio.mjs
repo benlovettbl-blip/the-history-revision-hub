@@ -37,6 +37,28 @@ const LC_DIR = path.join(ROOT, 'data', 'literary_companions');
 const OUT_BASE_DIR = path.join(ROOT, 'public', 'audio', 'reading', 'whispers');
 const HASH_PATH = path.join(OUT_BASE_DIR, 'audio_hashes.json');
 const MANIFEST_PATH = path.join(ROOT, 'public', 'data', 'word_whispers_audio_manifest.json');
+const R2_MANIFEST_PATH = path.join(ROOT, 'data', 'r2_audio_sync_manifest.json');
+
+function loadR2AudioSet() {
+  const keys = new Set();
+  if (!fs.existsSync(R2_MANIFEST_PATH)) return keys;
+  try {
+    const parsed = JSON.parse(fs.readFileSync(R2_MANIFEST_PATH, 'utf8'));
+    const map = parsed?.files || parsed || {};
+    for (const k of Object.keys(map)) {
+      keys.add(String(k).replace(/^\/+/, ''));
+    }
+  } catch (_) {}
+  return keys;
+}
+
+function isClipAvailable(entry, r2Set) {
+  if (fs.existsSync(entry.outMp3Path) && fs.statSync(entry.outMp3Path).size >= 1500) {
+    return true;
+  }
+  const r2Key = String(entry.relPath || '').replace(/^\/+/, '');
+  return r2Set.has(r2Key);
+}
 
 const ENGINE = 'gemini-3.8-flash-tts';
 const CHUNK_SIZE = 32;
@@ -469,13 +491,14 @@ async function main() {
 
   const allEntries = collectAllWordWhispers(filterUnit);
   const hashes = loadHashManifest();
+  const r2Set = loadR2AudioSet();
 
   const pendingByVoice = new Map();
   let skipped = 0;
 
   for (const e of allEntries) {
     const prev = hashes.clips[e.compositeKey];
-    const exists = fs.existsSync(e.outMp3Path) && fs.statSync(e.outMp3Path).size >= 1500;
+    const exists = isClipAvailable(e, r2Set);
     if (!force && exists && prev && prev.hash === e.contentHash) {
       skipped++;
       continue;
@@ -551,7 +574,7 @@ async function main() {
   let readyCount = 0;
 
   for (const e of fullEntries) {
-    if (fs.existsSync(e.outMp3Path) && fs.statSync(e.outMp3Path).size >= 1500) {
+    if (isClipAvailable(e, r2Set)) {
       clipsMap[e.compositeKey] = e.relPath;
       if (!byTermMap[e.normKey]) byTermMap[e.normKey] = e.relPath;
       readyCount++;

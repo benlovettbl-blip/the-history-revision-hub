@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-29T01:52:59.713Z",
+  "updatedAt": "2026-12-29T17:47:11.962Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -1936,11 +1936,11 @@
       "uploadedAt": "2026-11-30T09:23:30.806Z"
     },
     "audio/labs/elizabeth_mary_escape/prologue_2.mp3": {
-      "sha256": "8b8a3a95ba1ec538e094223ee5498cce01cb749960c736dd1537001443b48a22",
-      "md5": "d10a5fc8ad8e49a54c067046436928a8",
-      "bytes": 116300,
-      "mtimeMs": 1795880157496,
-      "uploadedAt": "2026-11-30T09:23:30.810Z"
+      "sha256": "abaead3833e34cacf37612d77b1c3d8b8deab31d8c9cd0108e258600574647a1",
+      "md5": "6955e40db32244d4e916c6ae187610a6",
+      "bytes": 119037,
+      "mtimeMs": 1798542587995,
+      "uploadedAt": "2026-12-29T11:10:00.232Z"
     },
     "audio/labs/elizabeth_mary_escape/room1_entry.mp3": {
       "sha256": "791b5a6fa7a9c13a79d1f4d0aa137b0cb3eee7b755d3965ef56e77db6b06c44e",
@@ -2125,18 +2125,18 @@
       "uploadedAt": "2026-11-30T09:23:31.008Z"
     },
     "audio/labs/escape_cinema/kv62_end_2.mp3": {
-      "sha256": "f7e4e990ae4abe7bcf3abfc60d0932f9a09929abade0d228e9e25d563bc44b25",
-      "md5": "e474346ed2d52bab344d75b9bf2a6aff",
-      "bytes": 98444,
-      "mtimeMs": 1795880157519,
-      "uploadedAt": "2026-11-30T09:23:31.011Z"
+      "sha256": "6980510eaa1f6ae82ffae03c54833b0e44a84f7ca474ae144c54c1ffc7d01fd3",
+      "md5": "0923f2336f83ddaa74463d9746704016",
+      "bytes": 98877,
+      "mtimeMs": 1798542568836,
+      "uploadedAt": "2026-12-29T11:10:00.243Z"
     },
     "audio/labs/escape_cinema/kv62_pro_1.mp3": {
-      "sha256": "0934787386401f6b43f50cbedd7a4659a46a40581d57b6974a77a379228212e2",
-      "md5": "06c30a960c2bed114ef07282c530877b",
-      "bytes": 117452,
-      "mtimeMs": 1795880157519,
-      "uploadedAt": "2026-11-30T09:23:31.016Z"
+      "sha256": "18068e0869e1cd6cd52a46472711a374dceb79b9e134b251f66bd7a0898d5038",
+      "md5": "c50f76b6b5a098c2e9a030e8561fe1b3",
+      "bytes": 159069,
+      "mtimeMs": 1798542560419,
+      "uploadedAt": "2026-12-29T11:10:00.258Z"
     },
     "audio/labs/escape_cinema/mustfarm_pro_1.mp3": {
       "sha256": "758f855d34e2fad661ff37fff3c88c6740010b81ec6a43df3e899411c4bf546e",
@@ -2153,11 +2153,11 @@
       "uploadedAt": "2026-11-30T09:23:31.034Z"
     },
     "audio/labs/escape_cinema/kv62_pro_2.mp3": {
-      "sha256": "aa1659d272f41c499b0c7d7931ad293e406022106d5deb7cb61619e86d09b35e",
-      "md5": "4f22573d306ef6e595b1da2acf9deca6",
-      "bytes": 128396,
-      "mtimeMs": 1795880157519,
-      "uploadedAt": "2026-11-30T09:23:31.045Z"
+      "sha256": "fdd614ecea505cf7df8f98354a8780845ef57f1ce635ff5cfd33d77ba3be1baa",
+      "md5": "4c7cb7ce49c81dc8b8e94affb8168ca8",
+      "bytes": 165117,
+      "mtimeMs": 1798542560068,
+      "uploadedAt": "2026-12-29T11:10:00.225Z"
     },
     "audio/labs/escape_cinema/quacks_end_1.mp3": {
       "sha256": "de6979fd200aafcf59f8725e84c4c0ba3fbe4bd25a8758dd2c8d0ea51ef7cb55",
@@ -285758,11 +285758,11 @@
       "uploadedAt": "2026-12-29T01:13:47.082Z"
     },
     "audio/labs/escape_cinema/quacks_voice_a.mp3": {
-      "sha256": "e4c06606ee83c447ae99cdfd49f60f1b86bd61cb6a9dfa15cca6e2daa33a5734",
-      "md5": "9489a52cb133b402a0c5c66334051d05",
-      "bytes": 137757,
-      "mtimeMs": 1798506721096,
-      "uploadedAt": "2026-12-29T01:13:47.083Z"
+      "sha256": "c28d62276cc1f6e6aac216425fea53b8e84088e6097a5b2e1cd3212f02e465c7",
+      "md5": "5caa08ea248964b9c542a80b748a9db7",
+      "bytes": 126813,
+      "mtimeMs": 1798542581519,
+      "uploadedAt": "2026-12-29T11:10:00.251Z"
     },
     "audio/labs/escape_cinema/kv62_room_6.mp3": {
       "sha256": "f435b08d3eb930d4d66b0e9a733f5cc8319e21cfc2facf6080d6678fd7afd773",
@@ -285786,11 +285786,11 @@
       "uploadedAt": "2026-12-29T01:13:47.107Z"
     },
     "audio/labs/escape_cinema/quacks_room_2.mp3": {
-      "sha256": "aaefb628ab7942791184321f16c415176fca12423f22a3ec8ff012bfea4cab3d",
-      "md5": "44aa14221fb8482f31b72345b81a30dc",
-      "bytes": 171885,
-      "mtimeMs": 1798506692316,
-      "uploadedAt": "2026-12-29T01:13:47.109Z"
+      "sha256": "bfe442918c0bed32da3a9fad0eb7eabdddb08167e15337a8e147708700c71755",
+      "md5": "f7758c9095baf8a6e2c98343dec3264c",
+      "bytes": 174477,
+      "mtimeMs": 1798542571430,
+      "uploadedAt": "2026-12-29T11:10:00.249Z"
     },
     "audio/labs/escape_cinema/kv62_room_3.mp3": {
       "sha256": "96e61bc47759c6a87a88d8f1dee0e9d1bf0b84db465d3fb54b7f578a07deda68",
@@ -285800,11 +285800,11 @@
       "uploadedAt": "2026-12-29T01:13:47.109Z"
     },
     "audio/labs/escape_cinema/quacks_voice_b.mp3": {
-      "sha256": "a9221bbe3295eb1317c2e0df90847ab80dd43a1bd65aae33b8a20252343bf673",
-      "md5": "f04681bd7228b21324b4fa273cdb541e",
-      "bytes": 183981,
-      "mtimeMs": 1798506722331,
-      "uploadedAt": "2026-12-29T01:13:47.120Z"
+      "sha256": "6edbe51ab30c38e01944677620ee40b22fa9e7cdb6cb27faaadcec28f24ab168",
+      "md5": "a8021099e4745cdeb648f2702cd0b694",
+      "bytes": 165837,
+      "mtimeMs": 1798542582088,
+      "uploadedAt": "2026-12-29T11:10:00.225Z"
     },
     "audio/labs/escape_cinema/quacks_room_6.mp3": {
       "sha256": "c6b2f5c178ba94f1a3a012ece91bad6fbc9bb2ce9069e1ca42871f8d19560d89",
@@ -285840,6 +285840,1308 @@
       "bytes": 160365,
       "mtimeMs": 1798506713346,
       "uploadedAt": "2026-12-29T01:13:47.204Z"
+    },
+    "audio/source_tours/mc_kt1_wb_src_c_note.mp3": {
+      "sha256": "6b39bc42cb563f9618a5b7929c46aa33466aa0610fd9054b1713282bc1011f9c",
+      "md5": "9172a6d975a88f4df9f207fc7e783a59",
+      "bytes": 181965,
+      "mtimeMs": 1798563518079,
+      "uploadedAt": "2026-12-29T17:01:36.706Z"
+    },
+    "audio/source_tours/rsu_kt4_wb_src_b.mp3": {
+      "sha256": "39715fcb099179fb2f67f7da5ecf4c8640f4f58f374507b8e20363af012be8d2",
+      "md5": "ba493817cc96a23a53bc6907be01cb3d",
+      "bytes": 273405,
+      "mtimeMs": 1798563511685,
+      "uploadedAt": "2026-12-29T17:01:36.735Z"
+    },
+    "audio/source_tours/rsu_kt1_wb_src_b.mp3": {
+      "sha256": "6db89e82cb19ea31152abc48a92c0cb1f0b245df88369724b31d44443e095568",
+      "md5": "10513d4ddb20df176e0fded9c36ee809",
+      "bytes": 231645,
+      "mtimeMs": 1798563505410,
+      "uploadedAt": "2026-12-29T17:01:36.742Z"
+    },
+    "audio/source_tours/mc_kt3_wb_src_c_note.mp3": {
+      "sha256": "a01f03bc7a9d40322b99632c8dae3868b56d48bead3ba531cbdf0a1e26ca0b4c",
+      "md5": "0543cc1c78719bcbc2768c185d78c2d8",
+      "bytes": 185997,
+      "mtimeMs": 1798563518589,
+      "uploadedAt": "2026-12-29T17:01:36.783Z"
+    },
+    "audio/source_tours/rsu_kt3_wb_src_c_note.mp3": {
+      "sha256": "6b87f501b376d9a6350359b333587156ea67f29e5d93b7f73677c2169ca37ab8",
+      "md5": "a6693a2eca463ed4864f1e5172f22a38",
+      "bytes": 198813,
+      "mtimeMs": 1798563504837,
+      "uploadedAt": "2026-12-29T17:01:36.788Z"
+    },
+    "audio/source_tours/mc_kt1_wb_src_b.mp3": {
+      "sha256": "4b4b9e3ca9588945a840ff066100d9988a22f459a898e295f61da09971fef137",
+      "md5": "3bb5b3887f20833da522da56e54fe98f",
+      "bytes": 254397,
+      "mtimeMs": 1798563519423,
+      "uploadedAt": "2026-12-29T17:01:36.791Z"
+    },
+    "audio/source_tours/rsu_kt1_wb_src_c_note.mp3": {
+      "sha256": "2e7602cd7be28cff572ae838e6ced4a3aa14d3b75c76aea2d2da98efdbb7cb39",
+      "md5": "894ae1b084fe3b590bdeabfca0d8e8ee",
+      "bytes": 207885,
+      "mtimeMs": 1798563505105,
+      "uploadedAt": "2026-12-29T17:01:36.794Z"
+    },
+    "audio/source_tours/mc_kt2_wb_src_c_note.mp3": {
+      "sha256": "d9eb9278a245a17c280a63cf8f2a2ac0939bfb98832188e1abe0e2b9647a791e",
+      "md5": "80c7edfd9903fdc4b0305a0735802bcf",
+      "bytes": 218541,
+      "mtimeMs": 1798563518921,
+      "uploadedAt": "2026-12-29T17:01:36.805Z"
+    },
+    "audio/source_tours/rsu_kt2_wb_src_b.mp3": {
+      "sha256": "8c2da3b97a0d6aab484ca8a13d7cf3a8b4673672ebf4639736d6162a1ccedc14",
+      "md5": "1385ff820ade0b72852e718b73ded26f",
+      "bytes": 258861,
+      "mtimeMs": 1798563505914,
+      "uploadedAt": "2026-12-29T17:01:36.817Z"
+    },
+    "audio/source_tours/rsu_kt3_wb_src_b.mp3": {
+      "sha256": "e178725ae66cbe8f863305af82a6fa4052d34a726bad22173e2973c3be5ea8cc",
+      "md5": "692c7195b3f6076aa3ba63699168ce46",
+      "bytes": 293565,
+      "mtimeMs": 1798563506278,
+      "uploadedAt": "2026-12-29T17:01:36.824Z"
+    },
+    "audio/source_tours/mc_kt4_wb_src_b.mp3": {
+      "sha256": "277f91913776ba687b8c004e692a67c06adee663f36de8135a82bc9531cafd94",
+      "md5": "d98d0c6844012e98fbc76eadbc9bdd98",
+      "bytes": 284061,
+      "mtimeMs": 1798563527356,
+      "uploadedAt": "2026-12-29T17:01:36.828Z"
+    },
+    "audio/source_tours/mc_kt3_wb_src_b.mp3": {
+      "sha256": "47a031485efc0cb21a202fe2afc97260570540ddd74e7904cc748ed52e98e2e1",
+      "md5": "0546d56738e95ceacc7fc1fe3a2891b0",
+      "bytes": 288093,
+      "mtimeMs": 1798563520934,
+      "uploadedAt": "2026-12-29T17:01:36.829Z"
+    },
+    "audio/source_tours/mc_kt2_wb_src_b.mp3": {
+      "sha256": "c4df54d922a5e70da2bf8061fb8076e7a1a506f44b651dc770ff683c66a20aa1",
+      "md5": "187ea3ef8ba246cc61856c359a7b2915",
+      "bytes": 256845,
+      "mtimeMs": 1798563519939,
+      "uploadedAt": "2026-12-29T17:01:36.831Z"
+    },
+    "audio/source_tours/rsu_kt4_wb_src_c_note.mp3": {
+      "sha256": "89abf359bfb2287021b89e3e5c92ceff074be01fdc05acaaecb638977907ee17",
+      "md5": "456dcdbc8d0203be33d0b65b4ba8d0da",
+      "bytes": 182973,
+      "mtimeMs": 1798563508920,
+      "uploadedAt": "2026-12-29T17:01:36.865Z"
+    },
+    "audio/source_tours/rsu_kt2_wb_src_c_note.mp3": {
+      "sha256": "6a031f04ad3600468765db2143fad8222081431df41c95cd2e63d95dec30a392",
+      "md5": "896cd2ae57c0146c48d6c15862c89259",
+      "bytes": 175917,
+      "mtimeMs": 1798563504352,
+      "uploadedAt": "2026-12-29T17:01:36.878Z"
+    },
+    "audio/source_tours/usa_kt1_wb_src_c_note.mp3": {
+      "sha256": "6464516815d795825c847ea75a8df869d8c516067cb57ac6a4f4e1a2597a4f9e",
+      "md5": "b51be8a14d07d7dec8458aecf0968ece",
+      "bytes": 201549,
+      "mtimeMs": 1798563534194,
+      "uploadedAt": "2026-12-29T17:01:36.913Z"
+    },
+    "audio/source_tours/usa_kt1_wb_src_b_note.mp3": {
+      "sha256": "ae10aa80216aa412955f686abb7b105439352415c94ef5b973705d1d6b48bc06",
+      "md5": "4ef5781f663974703684ec6c14c96030",
+      "bytes": 184557,
+      "mtimeMs": 1798563533404,
+      "uploadedAt": "2026-12-29T17:01:36.932Z"
+    },
+    "audio/source_tours/usa_kt2_wb_src_b_note.mp3": {
+      "sha256": "89f2082092fc692cad47cfe7328f1635b714ecf2ae9416e205870aa6d5f91ce6",
+      "md5": "910a9450c77f16987df92ff80c015d29",
+      "bytes": 203997,
+      "mtimeMs": 1798563534719,
+      "uploadedAt": "2026-12-29T17:01:36.933Z"
+    },
+    "audio/source_tours/usa_kt2_wb_src_c_note.mp3": {
+      "sha256": "60df000e326585e7c96a82ad8978fc3bf17f09440f368b1522d2986cafd1a2dc",
+      "md5": "03c48a508863cdc638645e78515fb548",
+      "bytes": 224157,
+      "mtimeMs": 1798563536034,
+      "uploadedAt": "2026-12-29T17:01:36.944Z"
+    },
+    "audio/source_tours/usa_kt3_wb_src_c_note.mp3": {
+      "sha256": "3d01b2589371094eb1fa837da70181658e32ee713e7600c530f933d39eeeae1c",
+      "md5": "6b1436cbf940c9db8fa258f96d12ae44",
+      "bytes": 192045,
+      "mtimeMs": 1798563535119,
+      "uploadedAt": "2026-12-29T17:01:36.960Z"
+    },
+    "audio/source_tours/usa_kt3_wb_src_b_note.mp3": {
+      "sha256": "76bc69f1c1ae31822769204ffd47db3b9ee7151f12b6f7e4b253ea8f1f8ce6e6",
+      "md5": "712e946243e1422597c95b9dedaff8b0",
+      "bytes": 189021,
+      "mtimeMs": 1798563535505,
+      "uploadedAt": "2026-12-29T17:01:36.970Z"
+    },
+    "audio/source_tours/usa_kt4_wb_src_c_note.mp3": {
+      "sha256": "84b8ddfd425b7ad8a9910a817e1c89169db5008c68eb2384261f403903535129",
+      "md5": "77fcf856bf6879a946f294cc05e22abf",
+      "bytes": 179517,
+      "mtimeMs": 1798563538845,
+      "uploadedAt": "2026-12-29T17:01:37.005Z"
+    },
+    "audio/source_tours/usa_kt4_wb_src_b_note.mp3": {
+      "sha256": "4ac342fab11296c85491782bfbd48de2c01afccd21c0b10e5ec0147fffca72f1",
+      "md5": "159c5fe9b20ab008def97726d1b69f47",
+      "bytes": 186717,
+      "mtimeMs": 1798563538134,
+      "uploadedAt": "2026-12-29T17:01:37.020Z"
+    },
+    "audio/source_tours/mc_kt4_wb_src_c_note.mp3": {
+      "sha256": "161469dab8a1684dd352e920d189ea2e79ca6eb0f8109777c5e415aac81de377",
+      "md5": "503e434d3e62953a39059cb8cca7eadc",
+      "bytes": 189885,
+      "mtimeMs": 1798563522940,
+      "uploadedAt": "2026-12-29T17:01:37.038Z"
+    },
+    "audio/labs/escape_cinema/mustfarm_stage_4.mp3": {
+      "sha256": "40c33e94c2dc22509fd1af76fd6d4fb71f778d2bfe8083a222aa052edf8d3232",
+      "md5": "79fcecdc6515e9e3c981283d0b660d31",
+      "bytes": 91821,
+      "mtimeMs": 1798565585980,
+      "uploadedAt": "2026-12-29T17:34:19.957Z"
+    },
+    "audio/labs/escape_cinema/mustfarm_stage_1.mp3": {
+      "sha256": "795170d258faa0522c47d7595810b7017899d40a5ecf208b7fba996d0e648b01",
+      "md5": "94094fc2146e244e59936c516ae43e8d",
+      "bytes": 113421,
+      "mtimeMs": 1798565536062,
+      "uploadedAt": "2026-12-29T17:34:19.958Z"
+    },
+    "audio/labs/escape_cinema/vindolanda_stage_4.mp3": {
+      "sha256": "11680a444fad1153f04c0c715ac271eca5f88708d7910b38ce2d930436b9a156",
+      "md5": "0412f15249d0d3f849a72c08d4240da1",
+      "bytes": 109821,
+      "mtimeMs": 1798565615529,
+      "uploadedAt": "2026-12-29T17:34:19.959Z"
+    },
+    "audio/labs/escape_cinema/mustfarm_stage_2.mp3": {
+      "sha256": "afad38677b90eb8b7f28fbad13c7e3b6eb8a3fe8ae2c0b0885f33023a0134efd",
+      "md5": "1cb3067b15a441d01f6827a224ff8b0b",
+      "bytes": 130989,
+      "mtimeMs": 1798565536340,
+      "uploadedAt": "2026-12-29T17:34:19.968Z"
+    },
+    "audio/labs/escape_cinema/mustfarm_stage_3.mp3": {
+      "sha256": "377d39a4f8641be977d5d1c8e72c20186ca63bc0609637e3f51b5bff41143477",
+      "md5": "2a2da6dd44d03478b37ebf5cdbba56be",
+      "bytes": 101757,
+      "mtimeMs": 1798565586529,
+      "uploadedAt": "2026-12-29T17:34:19.970Z"
+    },
+    "audio/labs/escape_cinema/vindolanda_stage_3.mp3": {
+      "sha256": "3b685f4713910b1823355c0cd42778ac6add645781900e7c081f701f00c399c5",
+      "md5": "9d6a26a3fc61718b8bba12e264e925ed",
+      "bytes": 84765,
+      "mtimeMs": 1798565604543,
+      "uploadedAt": "2026-12-29T17:34:19.973Z"
+    },
+    "audio/labs/escape_cinema/vindolanda_stage_2.mp3": {
+      "sha256": "5fb9f883f3727839f84a358cd63e3bb5008ca51f9aeafa56072a2adf80faccdb",
+      "md5": "993124816611865864ebf0ea08000bc6",
+      "bytes": 133005,
+      "mtimeMs": 1798565606731,
+      "uploadedAt": "2026-12-29T17:34:19.981Z"
+    },
+    "audio/labs/escape_cinema/mustfarm_stage_5.mp3": {
+      "sha256": "da3ae0b8b646c83aa18fb3016d20ca1f148d6d3bc15143cdefbec922024b637b",
+      "md5": "147ee29197b3f8d6caa9d7a876ea298a",
+      "bytes": 98877,
+      "mtimeMs": 1798565595087,
+      "uploadedAt": "2026-12-29T17:34:19.982Z"
+    },
+    "audio/labs/escape_cinema/weimar_file_4.mp3": {
+      "sha256": "597cde08501b5b3b7d3860dac39abdec3be9bc721fc85621563fbde772f40941",
+      "md5": "f84c8e08a022894288cb26a94b82768b",
+      "bytes": 131133,
+      "mtimeMs": 1798565635978,
+      "uploadedAt": "2026-12-29T17:34:19.989Z"
+    },
+    "audio/labs/escape_cinema/weimar_file_2.mp3": {
+      "sha256": "7e7be6c4713c32332b78f5dd8567a12584bb2666adbe2cae08ab3c1521ac5d80",
+      "md5": "4794e4b479482a3db7dee7345155db82",
+      "bytes": 139917,
+      "mtimeMs": 1798565626332,
+      "uploadedAt": "2026-12-29T17:34:20.005Z"
+    },
+    "audio/labs/escape_cinema/weimar_file_3.mp3": {
+      "sha256": "71d2f690553eba3c73ee3ffa74acbd470f51e92962ae237a7965e04f987ee44d",
+      "md5": "403fc35e91fdf9e8cc3d7729397112c4",
+      "bytes": 124509,
+      "mtimeMs": 1798565635610,
+      "uploadedAt": "2026-12-29T17:34:20.006Z"
+    },
+    "audio/labs/escape_cinema/weimar_file_5.mp3": {
+      "sha256": "a4637efa516404ff82618d70566a4e7c37f63a0a830bd6b9ba586f98123d4533",
+      "md5": "def23f6c523542685c5951826e812068",
+      "bytes": 129693,
+      "mtimeMs": 1798565645647,
+      "uploadedAt": "2026-12-29T17:34:20.008Z"
+    },
+    "audio/labs/escape_cinema/vindolanda_stage_5.mp3": {
+      "sha256": "cf9a96f224581465829eeff490ac4f619894f58909d89c8b4d7d38a6e119e381",
+      "md5": "9f5348a467115fef5ace129965ee928a",
+      "bytes": 123645,
+      "mtimeMs": 1798565616247,
+      "uploadedAt": "2026-12-29T17:34:20.021Z"
+    },
+    "audio/labs/escape_cinema/weimar_file_1.mp3": {
+      "sha256": "84943731ef155d46a58c6049b44520a91fcff0554b1c1a83bc034894ad7bb74f",
+      "md5": "dd039b2d0fe6fb73c1a60c5ae87b2508",
+      "bytes": 117453,
+      "mtimeMs": 1798565625668,
+      "uploadedAt": "2026-12-29T17:34:20.039Z"
+    },
+    "audio/labs/escape_cinema/vindolanda_stage_1.mp3": {
+      "sha256": "5fac71ccd432902dd0c348a50a684078f6f2a5c22a7b9346986625360b7f35d6",
+      "md5": "f9736d91d162cc5193c66a7dc5b9d05a",
+      "bytes": 140205,
+      "mtimeMs": 1798565596591,
+      "uploadedAt": "2026-12-29T17:34:20.066Z"
+    },
+    "audio/reading/whispers/female_historian/bias.mp3": {
+      "sha256": "36beb29c7e87e26d5e0ce7149e4a8cb9e928da8b9cf8c43469cebd1fe53310b4",
+      "md5": "318470e72c88be335b2af6cc33def56d",
+      "bytes": 5853,
+      "mtimeMs": 1798566388641,
+      "uploadedAt": "2026-12-29T17:47:10.473Z"
+    },
+    "audio/reading/whispers/female_historian/courier.mp3": {
+      "sha256": "c717a851dfcdffa3d52eacf62800e315a93ac29cd4f45089757c7581ecee5bd4",
+      "md5": "a1afb982be7de8a7d3cf72a4cd2b2a45",
+      "bytes": 5421,
+      "mtimeMs": 1798566364581,
+      "uploadedAt": "2026-12-29T17:47:10.476Z"
+    },
+    "audio/reading/whispers/female_historian/consent.mp3": {
+      "sha256": "d312939bad06eac328780bbf2b9d1a95a2568b938abf57fd5cdcb5076ff0ba2d",
+      "md5": "a08344c2952522670a4d3b039bea63c2",
+      "bytes": 6717,
+      "mtimeMs": 1798566390583,
+      "uploadedAt": "2026-12-29T17:47:10.479Z"
+    },
+    "audio/reading/whispers/female_historian/creepie_stool.mp3": {
+      "sha256": "7d6e34080f99d5f29350e95abe30f21290b130fd9c161db3fcd7381cca36c29b",
+      "md5": "21b99f81d56853ba78df752b5332547b",
+      "bytes": 9021,
+      "mtimeMs": 1798566389866,
+      "uploadedAt": "2026-12-29T17:47:10.497Z"
+    },
+    "audio/reading/whispers/female_historian/anguish.mp3": {
+      "sha256": "451b21733d282dc8c574a5843a509d511dc3a6af5fb90320488f8cf965388dad",
+      "md5": "a24ec2979536af17829d2d296585a91a",
+      "bytes": 7149,
+      "mtimeMs": 1798566364732,
+      "uploadedAt": "2026-12-29T17:47:10.500Z"
+    },
+    "audio/reading/whispers/female_historian/conscience.mp3": {
+      "sha256": "bf994dbc5ebe3ebf816d03790a1662fc20b8074f4ea44e5064c67b98f7a0b494",
+      "md5": "ec9e20a103c960d3d06caffc9387d02a",
+      "bytes": 9165,
+      "mtimeMs": 1798566364113,
+      "uploadedAt": "2026-12-29T17:47:10.503Z"
+    },
+    "audio/reading/whispers/female_historian/envoys.mp3": {
+      "sha256": "0bca8e84356d406a28e05d28b22e57ac2df862878a827bf9b3c6fa56a3e80dae",
+      "md5": "8469b47de5cff0cca7e26a52366809e4",
+      "bytes": 7005,
+      "mtimeMs": 1798566365318,
+      "uploadedAt": "2026-12-29T17:47:10.508Z"
+    },
+    "audio/reading/whispers/female_historian/encomium.mp3": {
+      "sha256": "094c899aef26228a6db043ac283faaf0f2e8cc7011301574e1ff77db27d7492d",
+      "md5": "21ad99177af5475ba1b3438f76da374f",
+      "bytes": 8013,
+      "mtimeMs": 1798566388303,
+      "uploadedAt": "2026-12-29T17:47:10.510Z"
+    },
+    "audio/reading/whispers/female_historian/covenant.mp3": {
+      "sha256": "4b4024e3ff284848c4ef54fc5acf43e6a0e03097f4bcb9df00dbc7ed80a0fd82",
+      "md5": "b5e375ecd7cb2eac8ed36521a5e18976",
+      "bytes": 8013,
+      "mtimeMs": 1798566390070,
+      "uploadedAt": "2026-12-29T17:47:10.512Z"
+    },
+    "audio/reading/whispers/female_historian/bound.mp3": {
+      "sha256": "0a32a0773d68f4ea5fb87ee5aa2036e7738a188a44680af2a2aed02fad504f5e",
+      "md5": "72f8c4d5119c724aba88b7c674696dd3",
+      "bytes": 5277,
+      "mtimeMs": 1798566391416,
+      "uploadedAt": "2026-12-29T17:47:10.516Z"
+    },
+    "audio/reading/whispers/female_historian/bishops.mp3": {
+      "sha256": "384263f1fef590bf09230f5539bc9abc8547c603785e7f8bd3e1c8eb11ca851b",
+      "md5": "2aff49542993aee47a0cc8e58699f655",
+      "bytes": 6141,
+      "mtimeMs": 1798566387544,
+      "uploadedAt": "2026-12-29T17:47:10.520Z"
+    },
+    "audio/reading/whispers/female_historian/chronicle.mp3": {
+      "sha256": "23fd98ab27440e6e8d9e615b1a4cfb7e58ae3eb92fcf8b6830b639de0f337a6e",
+      "md5": "69aa1ebc608401b32a66a81b46b0c5d9",
+      "bytes": 6141,
+      "mtimeMs": 1798566388138,
+      "uploadedAt": "2026-12-29T17:47:10.525Z"
+    },
+    "audio/reading/whispers/female_historian/cellar.mp3": {
+      "sha256": "26b2f7be0bab635e075f0c8cfa3d367c316a9083514b3f0ae085e0f2f024b705",
+      "md5": "86cb6873fb4efbbf9748744520f11d99",
+      "bytes": 5565,
+      "mtimeMs": 1798566388799,
+      "uploadedAt": "2026-12-29T17:47:10.530Z"
+    },
+    "audio/reading/whispers/female_historian/estate.mp3": {
+      "sha256": "3d945e32b4ad806a60760d953009ce4d4a2d0ecfc8a0a9c428ee2ee87a5ce990",
+      "md5": "cdbfafaac4122cbff57fff7d6a3fb934",
+      "bytes": 8013,
+      "mtimeMs": 1798566390908,
+      "uploadedAt": "2026-12-29T17:47:10.532Z"
+    },
+    "audio/reading/whispers/female_historian/dormitories.mp3": {
+      "sha256": "c3d95ec8fb5c12503218ccb65e3412993c6bdad5189df92d12432284cd99ddfe",
+      "md5": "e0ecd52d5d26105a6d8446c278c3ad2b",
+      "bytes": 7581,
+      "mtimeMs": 1798566367795,
+      "uploadedAt": "2026-12-29T17:47:10.539Z"
+    },
+    "audio/reading/whispers/female_historian/dean.mp3": {
+      "sha256": "84933417fb5384130b1c73b54fbe377d405b0731dc5eda8cbf521234fa4efe1f",
+      "md5": "8ded571a09dc451bdb03683fb1ab017e",
+      "bytes": 4989,
+      "mtimeMs": 1798566390277,
+      "uploadedAt": "2026-12-29T17:47:10.555Z"
+    },
+    "audio/reading/whispers/female_historian/fortitude.mp3": {
+      "sha256": "319affa0eb2f6f27bd59b0e45f9d9d1947d0cead87db343b8da26073279a0c28",
+      "md5": "91d3bed4ecb5ec32b3f274f3af3ae658",
+      "bytes": 7437,
+      "mtimeMs": 1798566392253,
+      "uploadedAt": "2026-12-29T17:47:10.627Z"
+    },
+    "audio/reading/whispers/female_historian/flanders.mp3": {
+      "sha256": "5c9799114e54e1b0bc09e3ce5940edf2f249b542aeffb88455da2b4c8fe4da7a",
+      "md5": "69f6453cca6ec50f2942ca33e1528e42",
+      "bytes": 7581,
+      "mtimeMs": 1798566388477,
+      "uploadedAt": "2026-12-29T17:47:10.630Z"
+    },
+    "audio/reading/whispers/female_historian/gulag.mp3": {
+      "sha256": "57e091460094f8bc84a2941519b71a55aa105c17c249411d6ccb2d2d508471f3",
+      "md5": "881be766e91d6b9f021d3176c54e18b6",
+      "bytes": 5853,
+      "mtimeMs": 1798566366563,
+      "uploadedAt": "2026-12-29T17:47:10.640Z"
+    },
+    "audio/reading/whispers/female_historian/faggots.mp3": {
+      "sha256": "b847315f95d07530833a9461a862e0ab85f01d2db527499d95693f5541bd3beb",
+      "md5": "95e311286318526f28023f02882ad250",
+      "bytes": 6573,
+      "mtimeMs": 1798566389103,
+      "uploadedAt": "2026-12-29T17:47:10.649Z"
+    },
+    "audio/reading/whispers/female_historian/exeter_book.mp3": {
+      "sha256": "572279ce5e19806c991ea14e200548a88860bd480a7ba321db38669511ebbfee",
+      "md5": "d685963bcd6c36bf832be86f55f1cd5e",
+      "bytes": 7437,
+      "mtimeMs": 1798566386648,
+      "uploadedAt": "2026-12-29T17:47:10.654Z"
+    },
+    "audio/reading/whispers/female_historian/humber.mp3": {
+      "sha256": "886da4d4411027f7591233efecf07586613ed6fc33fffe1bedda435b62aed16a",
+      "md5": "7d049daf8b85abecbe6620d94bc380b3",
+      "bytes": 5421,
+      "mtimeMs": 1798566387092,
+      "uploadedAt": "2026-12-29T17:47:10.655Z"
+    },
+    "audio/reading/whispers/female_historian/interpretation.mp3": {
+      "sha256": "e490f7d18a1fbd35d2e3880153ccdb52ee98ae843727aeba17cf9a1a260f2bf4",
+      "md5": "25499909a6deb8894a58878ebb70cedc",
+      "bytes": 9309,
+      "mtimeMs": 1798566387822,
+      "uploadedAt": "2026-12-29T17:47:10.668Z"
+    },
+    "audio/reading/whispers/female_historian/khipu.mp3": {
+      "sha256": "6270d7c676a94d1c1330930b4b98a27734642fc61a1cff2a55baa85d88c00e04",
+      "md5": "00d7b6df39317ba68bb39f1b3c7d1dc7",
+      "bytes": 5853,
+      "mtimeMs": 1798566365788,
+      "uploadedAt": "2026-12-29T17:47:10.671Z"
+    },
+    "audio/reading/whispers/female_historian/flatterer.mp3": {
+      "sha256": "e32663713d65e8ca784e2d0f8b0ae8492e1760706812ebbafff5f71b9105e0c3",
+      "md5": "f0ea6f247f617b616a413a448e4de232",
+      "bytes": 6861,
+      "mtimeMs": 1798566387683,
+      "uploadedAt": "2026-12-29T17:47:10.672Z"
+    },
+    "audio/reading/whispers/female_historian/kerosene.mp3": {
+      "sha256": "0d012ff2bcf50bd3a2c57f11721b6e3f2c8dbe672c23da8794e41bad385eae5d",
+      "md5": "1ba305437219fb182fda4816bc747e2b",
+      "bytes": 6861,
+      "mtimeMs": 1798566367976,
+      "uploadedAt": "2026-12-29T17:47:10.677Z"
+    },
+    "audio/reading/whispers/female_historian/halter.mp3": {
+      "sha256": "ef1866ffb9e824ba4d8dd8f22002ca2dceff21b482827c0142477b5b1b03187b",
+      "md5": "d24f7c37e97e1eb967cd3e6eac936155",
+      "bytes": 5133,
+      "mtimeMs": 1798566365481,
+      "uploadedAt": "2026-12-29T17:47:10.680Z"
+    },
+    "audio/reading/whispers/female_historian/mita.mp3": {
+      "sha256": "dc6ed19aad99a029853c8efb3852bdb3709c26ed9e9640dd4de544b8f4d65174",
+      "md5": "796a2dd97e4fc27827e6cdf43083c108",
+      "bytes": 6141,
+      "mtimeMs": 1798566366113,
+      "uploadedAt": "2026-12-29T17:47:10.689Z"
+    },
+    "audio/reading/whispers/female_historian/moth.mp3": {
+      "sha256": "db46ead429fc62e837b09a5c268c299e08191ec7ba98106df3b3cce5cecc125a",
+      "md5": "83d3107f03d67da109da2ece61ba3652",
+      "bytes": 6573,
+      "mtimeMs": 1798566386796,
+      "uploadedAt": "2026-12-29T17:47:10.717Z"
+    },
+    "audio/reading/whispers/female_historian/lantern.mp3": {
+      "sha256": "0e4a3a88c2e44bac0f1f6a4d981d3d929a401a42b7738b753fcb1025cadd9fdf",
+      "md5": "cf9b9da85def7da64395f44499c7351a",
+      "bytes": 6429,
+      "mtimeMs": 1798566389504,
+      "uploadedAt": "2026-12-29T17:47:10.720Z"
+    },
+    "audio/reading/whispers/female_historian/kirk.mp3": {
+      "sha256": "9cb07874b44f0d4de6bc509e0affc8a72faa13eb448f36f7c3ee3ae1459108ac",
+      "md5": "4b05437f96bb4bceb843ab0fd33300cd",
+      "bytes": 5997,
+      "mtimeMs": 1798566389681,
+      "uploadedAt": "2026-12-29T17:47:10.748Z"
+    },
+    "audio/reading/whispers/female_historian/imbrued.mp3": {
+      "sha256": "2c115a617beac0ad99bb710abdfb3b1c96308aed73cbe7752b1a97eb5b86be08",
+      "md5": "98eb0e681da74e9352dfb60b0ae8626c",
+      "bytes": 7149,
+      "mtimeMs": 1798566364268,
+      "uploadedAt": "2026-12-29T17:47:10.759Z"
+    },
+    "audio/reading/whispers/female_historian/plague.mp3": {
+      "sha256": "00d6d7ee081a514b80974941b5a0dfe8c6c12d456ee3a6acc23491fa19735e31",
+      "md5": "f2d5ef5abf108d9e9566b0da651d3966",
+      "bytes": 5421,
+      "mtimeMs": 1798566364913,
+      "uploadedAt": "2026-12-29T17:47:10.775Z"
+    },
+    "audio/reading/whispers/female_historian/parcel.mp3": {
+      "sha256": "d2eea2d6e32af91ec4396813435805dd81bd5a94fe3d1bd0e35ca9f432e2dc9f",
+      "md5": "9b2e7b71c0e3dbe6a89988084f2dbc69",
+      "bytes": 5709,
+      "mtimeMs": 1798566366415,
+      "uploadedAt": "2026-12-29T17:47:10.793Z"
+    },
+    "audio/reading/whispers/female_historian/north_sea_empire.mp3": {
+      "sha256": "fb368d1943446d7566f32878eb0f7d44e2c55813df73547ca6249556205b283f",
+      "md5": "14d49c32c9941385efd34ba3c0b111f3",
+      "bytes": 12333,
+      "mtimeMs": 1798566387976,
+      "uploadedAt": "2026-12-29T17:47:10.806Z"
+    },
+    "audio/reading/whispers/female_historian/quechua.mp3": {
+      "sha256": "eb5957f98e863a286de4717a65d94b50f59e553f68a339b7a26a0c367b56bc90",
+      "md5": "a85b9ec98b2356caa286b02f1a56357d",
+      "bytes": 5709,
+      "mtimeMs": 1798566366273,
+      "uploadedAt": "2026-12-29T17:47:10.809Z"
+    },
+    "audio/reading/whispers/female_historian/primers.mp3": {
+      "sha256": "ce517dbc23805e11484f7513bfb4e078e96d90af3eb7baec9074e6bd94aac2cd",
+      "md5": "8b870e7c9d16ee791682548536c8b616",
+      "bytes": 8157,
+      "mtimeMs": 1798566367435,
+      "uploadedAt": "2026-12-29T17:47:10.810Z"
+    },
+    "audio/reading/whispers/female_historian/riddle.mp3": {
+      "sha256": "848f6bd34037f1fc693b08d852aee42516100041ae39e8aeb31d94bef9b4e52c",
+      "md5": "6a37ffd67a271934dbd3c92aafa827fc",
+      "bytes": 4989,
+      "mtimeMs": 1798566386935,
+      "uploadedAt": "2026-12-29T17:47:10.814Z"
+    },
+    "audio/reading/whispers/female_historian/qilin.mp3": {
+      "sha256": "c9c5054cb41111fc539c5abedbbb624265595774b85dfc8e034dcdf12f004058",
+      "md5": "0724fcd7fc7338f8ae9a39a705b5ed17",
+      "bytes": 6429,
+      "mtimeMs": 1798566365133,
+      "uploadedAt": "2026-12-29T17:47:10.823Z"
+    },
+    "audio/reading/whispers/female_historian/shorthand.mp3": {
+      "sha256": "a1747df23eed312ecc6842dc0ac07e48ea2ad16b9efc76f64d3347b0ae933fda",
+      "md5": "a0d41fb9b54a8ff5a34facdf1353a702",
+      "bytes": 7437,
+      "mtimeMs": 1798566391180,
+      "uploadedAt": "2026-12-29T17:47:10.825Z"
+    },
+    "audio/reading/whispers/female_historian/pointer.mp3": {
+      "sha256": "61ff8ca6df13e589f6a1d21cf55067ec58524c207550adba12dd987bfdf07db1",
+      "md5": "220f0310ddb5715f3e31d5b60a682e5a",
+      "bytes": 5133,
+      "mtimeMs": 1798566387231,
+      "uploadedAt": "2026-12-29T17:47:10.838Z"
+    },
+    "audio/reading/whispers/female_historian/slogans.mp3": {
+      "sha256": "9ed77c5f20e56b918a115b7999f72a146af43f88faf7e0b432f50cf42b2d2f38",
+      "md5": "e953ce8f9cf95fa2771c4443bb139549",
+      "bytes": 8733,
+      "mtimeMs": 1798566368358,
+      "uploadedAt": "2026-12-29T17:47:10.851Z"
+    },
+    "audio/reading/whispers/female_historian/silk.mp3": {
+      "sha256": "bd034e8b4139cb21a9cb13877f02e0bfa0177459777a06930ddd88a897fb872e",
+      "md5": "cad8b29830396449d8720dd9d3151cfe",
+      "bytes": 5709,
+      "mtimeMs": 1798566365635,
+      "uploadedAt": "2026-12-29T17:47:10.865Z"
+    },
+    "audio/reading/whispers/female_historian/sulis_minerva.mp3": {
+      "sha256": "56538b0b717a99b5f596dbe3fd2a664c66ae8eba61445eeddc1f351cb7271d3f",
+      "md5": "65697e1701fbb6c0779736087fa58e24",
+      "bytes": 12909,
+      "mtimeMs": 1798566386509,
+      "uploadedAt": "2026-12-29T17:47:10.886Z"
+    },
+    "audio/reading/whispers/female_historian/simplified.mp3": {
+      "sha256": "4f235f771bba4ae17e5da02228d555e892d570bbad0a2c1aaad51e888fe11fd5",
+      "md5": "45c78876778cd1034463e0da414afda6",
+      "bytes": 8589,
+      "mtimeMs": 1798566367267,
+      "uploadedAt": "2026-12-29T17:47:10.919Z"
+    },
+    "audio/reading/whispers/female_historian/treason.mp3": {
+      "sha256": "04b14e944a0d7582d3aae743fc8fcf146ffc330179dcf1ad4268efb52cf483e4",
+      "md5": "62122d4001fe47fd831b7e8c0decfeeb",
+      "bytes": 5997,
+      "mtimeMs": 1798566389324,
+      "uploadedAt": "2026-12-29T17:47:10.923Z"
+    },
+    "audio/reading/whispers/female_historian/topkapi.mp3": {
+      "sha256": "6198177c18e701fb8d2968a9b860f8885d8348af2e341fefa277e5a5351bedee",
+      "md5": "a6633a987a37a8760e8adbcd513c58a9",
+      "bytes": 7149,
+      "mtimeMs": 1798566364414,
+      "uploadedAt": "2026-12-29T17:47:10.930Z"
+    },
+    "audio/reading/whispers/female_historian/vicar.mp3": {
+      "sha256": "93e77f6e6f162bdb1a9b08a0b6d4f0bb558c993f597798b06f4f8c303691e0dd",
+      "md5": "03007d344f2da02d6ab38c5fa0321f6c",
+      "bytes": 4989,
+      "mtimeMs": 1798566391818,
+      "uploadedAt": "2026-12-29T17:47:10.940Z"
+    },
+    "audio/reading/whispers/female_historian/translate.mp3": {
+      "sha256": "1a88e7e436b354088820195b0f3517b0679c4d93c4cb9e4ee4f43a0669ab700b",
+      "md5": "10810df98ebc6086b350ed2207614b1f",
+      "bytes": 7293,
+      "mtimeMs": 1798566387391,
+      "uploadedAt": "2026-12-29T17:47:10.942Z"
+    },
+    "audio/reading/whispers/female_historian/trophies.mp3": {
+      "sha256": "9bf0189722baf3d0ff3a9391aab39c5dfd4272ddadda7f5a98f679f6d5d74b1d",
+      "md5": "f633dfd0ea8c36404b879866cf197f34",
+      "bytes": 7005,
+      "mtimeMs": 1798566392425,
+      "uploadedAt": "2026-12-29T17:47:10.947Z"
+    },
+    "audio/reading/whispers/female_historian/verses.mp3": {
+      "sha256": "ecf2eb1924b638c7ca0757ffb0cefe837881613fd8a662298064a39deb5b3c68",
+      "md5": "fd197e7a5de080494847ee2ef63abe75",
+      "bytes": 6717,
+      "mtimeMs": 1798566366998,
+      "uploadedAt": "2026-12-29T17:47:10.961Z"
+    },
+    "audio/reading/whispers/female_historian/posture.mp3": {
+      "sha256": "362a6262f95bda5673a3b4865f1a40b504894356131618da595f8bcf41095bd9",
+      "md5": "410e405c51351df815d992353e732ea6",
+      "bytes": 5565,
+      "mtimeMs": 1798566392068,
+      "uploadedAt": "2026-12-29T17:47:10.966Z"
+    },
+    "audio/reading/whispers/female_historian/tawantinsuyu.mp3": {
+      "sha256": "94b35e04f983c089804d613be54af840fbad9ca7a804c878938501375d7c90cd",
+      "md5": "0d4c834fd01c7b6e70763dc649e5dc9e",
+      "bytes": 9453,
+      "mtimeMs": 1798566365954,
+      "uploadedAt": "2026-12-29T17:47:10.987Z"
+    },
+    "audio/reading/whispers/female_historian/vaccinations.mp3": {
+      "sha256": "3a74ec31a262aa96abde984892a46644fd5716ec9958cf31039c54de39e1da6d",
+      "md5": "ae78fa08b02f6f0fdd4504bd5a39970e",
+      "bytes": 10029,
+      "mtimeMs": 1798566367623,
+      "uploadedAt": "2026-12-29T17:47:10.991Z"
+    },
+    "audio/reading/whispers/male_historian/abolition.mp3": {
+      "sha256": "50d89872ec63ce489f5ffd6053dc5669cccb32522693142face179369d79b668",
+      "md5": "fbdb15ea9e4a9f991fabc671504f851a",
+      "bytes": 7149,
+      "mtimeMs": 1798566370214,
+      "uploadedAt": "2026-12-29T17:47:11.005Z"
+    },
+    "audio/reading/whispers/male_historian/ambergris.mp3": {
+      "sha256": "720d8f17ad9a932334e9472ab228d7abb43935ac1c4c0fef143965d8f55941c1",
+      "md5": "e7a8561f72d4598e8ca7abeed8bfbdfa",
+      "bytes": 7581,
+      "mtimeMs": 1798566378222,
+      "uploadedAt": "2026-12-29T17:47:11.019Z"
+    },
+    "audio/reading/whispers/female_historian/weary.mp3": {
+      "sha256": "2690ba3f73f09c8f4dd04cab7aa4ffece40cc7ccc404631cb000a31a45037cc3",
+      "md5": "918d1be463fc56a784a39c3c3fca04b6",
+      "bytes": 7149,
+      "mtimeMs": 1798566391592,
+      "uploadedAt": "2026-12-29T17:47:11.033Z"
+    },
+    "audio/reading/whispers/female_historian/whispers.mp3": {
+      "sha256": "6bbe5a9c41e39cc3c4e9b64c80c681f926a5b7f56edf1fb5c7f0cdfeb9c0e291",
+      "md5": "229ed7d577a60149674058e44a16cf75",
+      "bytes": 5997,
+      "mtimeMs": 1798566366764,
+      "uploadedAt": "2026-12-29T17:47:11.035Z"
+    },
+    "audio/reading/whispers/male_historian/arbeia.mp3": {
+      "sha256": "498eaa37d30c00fe259364cb124a072d97928e3471e1aedde4cd949d60a78851",
+      "md5": "c5c47cdd8391d581bd2d7f5180906532",
+      "bytes": 6285,
+      "mtimeMs": 1798566384421,
+      "uploadedAt": "2026-12-29T17:47:11.060Z"
+    },
+    "audio/reading/whispers/male_historian/appliance.mp3": {
+      "sha256": "87c4c4a09586f3068b5d37dfdbadd5ac5949a67c4975e3fc02b93d653de542b6",
+      "md5": "697aa3a4eae00815f6a3aef077d4b48d",
+      "bytes": 8733,
+      "mtimeMs": 1798566393739,
+      "uploadedAt": "2026-12-29T17:47:11.072Z"
+    },
+    "audio/reading/whispers/male_historian/ballot.mp3": {
+      "sha256": "150c143f93f80b9d9f1b08ebf137383e72ddb6e7cb65d4e7721f5c3e4af5f679",
+      "md5": "b8c90d7fcd82e6242b1cc9a0a9f4d9ca",
+      "bytes": 5997,
+      "mtimeMs": 1798566370433,
+      "uploadedAt": "2026-12-29T17:47:11.075Z"
+    },
+    "audio/reading/whispers/male_historian/aramaic.mp3": {
+      "sha256": "1f5a83eff7b9c6dd4fe02f62510c3fcd3459a0d99f23aeadff85b47302e69bad",
+      "md5": "de80b12793c34645435d0dda3acb399b",
+      "bytes": 7581,
+      "mtimeMs": 1798566384885,
+      "uploadedAt": "2026-12-29T17:47:11.087Z"
+    },
+    "audio/reading/whispers/male_historian/chancery.mp3": {
+      "sha256": "9c0825d6f639bfdd319c6ef100bb2c0e9008f0c5ed2654328f5c3d2af25adafb",
+      "md5": "169177b7aa00d036934fca5a3e14e9db",
+      "bytes": 7005,
+      "mtimeMs": 1798566383153,
+      "uploadedAt": "2026-12-29T17:47:11.092Z"
+    },
+    "audio/reading/whispers/male_historian/census.mp3": {
+      "sha256": "109f7cb4a646b06cc906bbfbdc5ba6d8dc58ca0a2afe8079853c50d12322894f",
+      "md5": "efa15eda72234df451dd3cdd5377f009",
+      "bytes": 6717,
+      "mtimeMs": 1798566393104,
+      "uploadedAt": "2026-12-29T17:47:11.096Z"
+    },
+    "audio/reading/whispers/male_historian/apprentice.mp3": {
+      "sha256": "451ee60b946e75645836fe97d7010a436d688a995000f09b90df9886babd4ecf",
+      "md5": "e910f3875157a5abcaeee2dfb30db077",
+      "bytes": 7437,
+      "mtimeMs": 1798566385486,
+      "uploadedAt": "2026-12-29T17:47:11.113Z"
+    },
+    "audio/reading/whispers/male_historian/churchwarden.mp3": {
+      "sha256": "aff297c877687069607daf62a40e15d5af89f3fcd8ef7190e8692e42d179f831",
+      "md5": "1b53462efa235e752c922caca89ccd13",
+      "bytes": 7149,
+      "mtimeMs": 1798566380373,
+      "uploadedAt": "2026-12-29T17:47:11.118Z"
+    },
+    "audio/reading/whispers/male_historian/contradiction.mp3": {
+      "sha256": "db2b748c07c41c6076d81f82870819541338d298549fd8b802ae40dde11399e3",
+      "md5": "7eef16f069b3d3aa24a7430450cbb55c",
+      "bytes": 7869,
+      "mtimeMs": 1798566372579,
+      "uploadedAt": "2026-12-29T17:47:11.128Z"
+    },
+    "audio/reading/whispers/male_historian/catuvellauni.mp3": {
+      "sha256": "a184b4bdf8f90ec5e0ac94ef2e337ea04317c085f15381e9bba6ed0c332eb123",
+      "md5": "30f3d0262cac286e5afc27ff2b1de9ad",
+      "bytes": 9453,
+      "mtimeMs": 1798566384746,
+      "uploadedAt": "2026-12-29T17:47:11.129Z"
+    },
+    "audio/reading/whispers/male_historian/consultation.mp3": {
+      "sha256": "c7700685f2a3a58035301c9ff83fdab5d8bc21c613d05852a5f285a8ed8c8921",
+      "md5": "31c388fd2443a00fc944ef6e3750e3b7",
+      "bytes": 8877,
+      "mtimeMs": 1798566395239,
+      "uploadedAt": "2026-12-29T17:47:11.141Z"
+    },
+    "audio/reading/whispers/male_historian/comrades.mp3": {
+      "sha256": "fab8318038b9e5678f476d98f3b909004cd9aee465cc7a706097c4042f8c7721",
+      "md5": "06acdf0920b642845e53552db635a298",
+      "bytes": 6861,
+      "mtimeMs": 1798566398106,
+      "uploadedAt": "2026-12-29T17:47:11.156Z"
+    },
+    "audio/reading/whispers/male_historian/decency.mp3": {
+      "sha256": "1f98a933ea2e28751265f8c6142d41d5c7eebdf45d83fb46552f2b6810857ded",
+      "md5": "b3315e061e40fd32d187d28eb8100239",
+      "bytes": 8733,
+      "mtimeMs": 1798566397368,
+      "uploadedAt": "2026-12-29T17:47:11.180Z"
+    },
+    "audio/reading/whispers/male_historian/cross_check.mp3": {
+      "sha256": "3d5a223139cd9e3b5bc95e7107a78d22edb3dca935a1b2b24bc8eb15eb0c5b5a",
+      "md5": "0a2ce79036e5f97d67a8ae51fd12b30e",
+      "bytes": 7437,
+      "mtimeMs": 1798566394306,
+      "uploadedAt": "2026-12-29T17:47:11.184Z"
+    },
+    "audio/reading/whispers/male_historian/fixed_stars.mp3": {
+      "sha256": "982ffdde1f6f72fca0787e56aa1d84fbc504583dcddf8f50d42a961499386d84",
+      "md5": "113edae70061c07e5fc2682f88e88c9a",
+      "bytes": 11181,
+      "mtimeMs": 1798566377094,
+      "uploadedAt": "2026-12-29T17:47:11.199Z"
+    },
+    "audio/reading/whispers/male_historian/designated.mp3": {
+      "sha256": "2fe1c5dbb4b2e8bf3c218d4d7a1d5385c1437c402ff6211c3d73f5a1f90f0570",
+      "md5": "17b946eeaa6fb5b8ab06f86d16998010",
+      "bytes": 7725,
+      "mtimeMs": 1798566379360,
+      "uploadedAt": "2026-12-29T17:47:11.214Z"
+    },
+    "audio/reading/whispers/male_historian/half_timer.mp3": {
+      "sha256": "a3083414b5fde326fc4644dbfcfadfc89cb0158e28cac546b5b1d10dedf018ab",
+      "md5": "2b9f33199e6b2f130caf0f8021fdc263",
+      "bytes": 8013,
+      "mtimeMs": 1798566379566,
+      "uploadedAt": "2026-12-29T17:47:11.215Z"
+    },
+    "audio/reading/whispers/male_historian/handbills.mp3": {
+      "sha256": "feb43dd0cfa571de367c9b1042df3d05f50eac78e6880d8d080a6968f273848b",
+      "md5": "e419b3bf5385b246893e41a3c6629624",
+      "bytes": 8157,
+      "mtimeMs": 1798566397924,
+      "uploadedAt": "2026-12-29T17:47:11.229Z"
+    },
+    "audio/reading/whispers/male_historian/herald.mp3": {
+      "sha256": "0d161aaf0f48a6ec16851c3306dc7dd0d8730746bf833fc9c5b5d8740683ffaa",
+      "md5": "a80cbe7c4f385140c92311c38231d063",
+      "bytes": 6429,
+      "mtimeMs": 1798566383375,
+      "uploadedAt": "2026-12-29T17:47:11.249Z"
+    },
+    "audio/reading/whispers/male_historian/flanders.mp3": {
+      "sha256": "7a5fd4c036cd13ddd9684ccf0b205ff1d5f625cede717c58224d26836b2565af",
+      "md5": "60d465bf7a00e5b1f580733af79a065c",
+      "bytes": 7293,
+      "mtimeMs": 1798566385051,
+      "uploadedAt": "2026-12-29T17:47:11.251Z"
+    },
+    "audio/reading/whispers/male_historian/howdah.mp3": {
+      "sha256": "dc5300d7f348382e7ee9fc86037b630482bf1b54551af2c085d51a8ff40a4649",
+      "md5": "c63c1fc00299fbbb374349836d30c2ce",
+      "bytes": 6429,
+      "mtimeMs": 1798566375005,
+      "uploadedAt": "2026-12-29T17:47:11.264Z"
+    },
+    "audio/reading/whispers/male_historian/frieze.mp3": {
+      "sha256": "6b0370c0132ba89dd33c286ee05bf1833cca212788616532448c86a06ed874e4",
+      "md5": "c122b2fcb42811fd1b147c03a775f777",
+      "bytes": 6861,
+      "mtimeMs": 1798566381610,
+      "uploadedAt": "2026-12-29T17:47:11.267Z"
+    },
+    "audio/reading/whispers/male_historian/ditchers.mp3": {
+      "sha256": "bec261811368472e614f98c9c80ce6b4f63bff806b607bcb968edefb53d874f8",
+      "md5": "fc2963706aa80d2b6f6e1bbd58662a34",
+      "bytes": 6861,
+      "mtimeMs": 1798566393534,
+      "uploadedAt": "2026-12-29T17:47:11.286Z"
+    },
+    "audio/reading/whispers/male_historian/lamentable.mp3": {
+      "sha256": "d2a12d0bdc83c7320581b899cc63a6441af87644c38e84acb51182f02e8938ee",
+      "md5": "3a355dbf7ab19d49330a78d559c3953b",
+      "bytes": 6861,
+      "mtimeMs": 1798566373820,
+      "uploadedAt": "2026-12-29T17:47:11.299Z"
+    },
+    "audio/reading/whispers/male_historian/jute.mp3": {
+      "sha256": "842aa5e4af0127ca23d1781d1f9dc3f7c5fbb266f6d4a243486385f4e7455e26",
+      "md5": "743e8b88a474d17aa7b0c0a49e16c9bc",
+      "bytes": 5709,
+      "mtimeMs": 1798566392701,
+      "uploadedAt": "2026-12-29T17:47:11.312Z"
+    },
+    "audio/reading/whispers/male_historian/logbook.mp3": {
+      "sha256": "6c57e7989d12e7ae6397c3e35143998da218acacb8232f501868f53f61394bef",
+      "md5": "a3f15c6fb6e65adfebe43250e5642367",
+      "bytes": 6861,
+      "mtimeMs": 1798566392900,
+      "uploadedAt": "2026-12-29T17:47:11.322Z"
+    },
+    "audio/reading/whispers/male_historian/free_heart.mp3": {
+      "sha256": "81e25e34e8ab8ad1aabed767b643b286389cff4db613bdc560373cad52826412",
+      "md5": "f1556d7a445f081e4e305b1d4d063fcc",
+      "bytes": 7581,
+      "mtimeMs": 1798566382370,
+      "uploadedAt": "2026-12-29T17:47:11.323Z"
+    },
+    "audio/reading/whispers/male_historian/heterogeneous.mp3": {
+      "sha256": "b3d3c8f3c71ace86b933552d9a8b29f9151b4d3c12a46dfe2d9e045dd8af9e9f",
+      "md5": "392579f87b2dc6758dd9d88b76a5bcfe",
+      "bytes": 11325,
+      "mtimeMs": 1798566371609,
+      "uploadedAt": "2026-12-29T17:47:11.338Z"
+    },
+    "audio/reading/whispers/male_historian/livery.mp3": {
+      "sha256": "057dbeea1af9fb63418c0474eeced76e49b85a51fbcc25c6ecc0094c02b87162",
+      "md5": "62be221a4edd4dc0fc4fd8ec034fdc28",
+      "bytes": 6141,
+      "mtimeMs": 1798566386298,
+      "uploadedAt": "2026-12-29T17:47:11.350Z"
+    },
+    "audio/reading/whispers/male_historian/jupiter.mp3": {
+      "sha256": "c7d4384b1327150cafeceadefe3c47eba16fc179462a9c59b432bab88fa9904a",
+      "md5": "5009969fd994e0e4290622d4d6c984b7",
+      "bytes": 5997,
+      "mtimeMs": 1798566377374,
+      "uploadedAt": "2026-12-29T17:47:11.378Z"
+    },
+    "audio/reading/whispers/male_historian/maritime.mp3": {
+      "sha256": "555872bd28856a67b78d308f5eda34b8d1f5763d235fb9fe3992b4f3fdcc9be1",
+      "md5": "91e6f57b95f8b4e3427cc0782d86cd74",
+      "bytes": 7725,
+      "mtimeMs": 1798566394466,
+      "uploadedAt": "2026-12-29T17:47:11.392Z"
+    },
+    "audio/reading/whispers/male_historian/marsh.mp3": {
+      "sha256": "2decd01f48bf6e7e8163e71d7335a5a803ade0e01717251135a4316ea8f621d8",
+      "md5": "a9c510c2fa2aa69382f69c4cfd867874",
+      "bytes": 6429,
+      "mtimeMs": 1798566384236,
+      "uploadedAt": "2026-12-29T17:47:11.402Z"
+    },
+    "audio/reading/whispers/male_historian/loth.mp3": {
+      "sha256": "7975297bc8fa136b36bb93448cf3ecd1b07582fc236c4cf2517146ea063ce2e7",
+      "md5": "e452fe4d635a2704a7fbb3a4cd362926",
+      "bytes": 6141,
+      "mtimeMs": 1798566374341,
+      "uploadedAt": "2026-12-29T17:47:11.424Z"
+    },
+    "audio/reading/whispers/male_historian/matchlock.mp3": {
+      "sha256": "08143af9b3beb11c1e2bfe2b355e473198a78bea10a75aec39abd8d2ba46bc92",
+      "md5": "a089ebe82e7662d2f746d1a4dfdda8fd",
+      "bytes": 7581,
+      "mtimeMs": 1798566375278,
+      "uploadedAt": "2026-12-29T17:47:11.430Z"
+    },
+    "audio/reading/whispers/male_historian/nuremberg_trials_1945_1946.mp3": {
+      "sha256": "bf829d2c7fb75cdd3bec8ba5eafca970f744fab832a40a706db6c9cf91e32720",
+      "md5": "cfe87e8389e01fefae56e7d83b129424",
+      "bytes": 12765,
+      "mtimeMs": 1798566395548,
+      "uploadedAt": "2026-12-29T17:47:11.431Z"
+    },
+    "audio/reading/whispers/male_historian/neutral.mp3": {
+      "sha256": "63ce29907d1128662a0728a4e3f1ecd945f098a605b7e04393e8cc8c944efbe9",
+      "md5": "aa941d1fd3ad6d87997b0952b1d7e0ff",
+      "bytes": 5709,
+      "mtimeMs": 1798566393300,
+      "uploadedAt": "2026-12-29T17:47:11.435Z"
+    },
+    "audio/reading/whispers/male_historian/lighters.mp3": {
+      "sha256": "8ec37b777d6d1dad57754adeac6457553d81425e8c324cf8d675b6553c955775",
+      "md5": "ca7afa3ff220436550b68ad15bca1fa4",
+      "bytes": 7005,
+      "mtimeMs": 1798566373437,
+      "uploadedAt": "2026-12-29T17:47:11.440Z"
+    },
+    "audio/reading/whispers/male_historian/mexique_bay.mp3": {
+      "sha256": "4a3b6914344ae49507382fc7ab36a468f8ef5344b1903aaba5b327024f49b096",
+      "md5": "1f991013fdc3565fc8caef3bf80ad882",
+      "bytes": 9597,
+      "mtimeMs": 1798566378466,
+      "uploadedAt": "2026-12-29T17:47:11.454Z"
+    },
+    "audio/reading/whispers/male_historian/oral_history.mp3": {
+      "sha256": "786e8a35b7b897f0b9671453a04824deba612c34e00697bb907da2c39d5a9f66",
+      "md5": "b11d43f0b7049c89f615c7e079a8379f",
+      "bytes": 9885,
+      "mtimeMs": 1798566393927,
+      "uploadedAt": "2026-12-29T17:47:11.461Z"
+    },
+    "audio/reading/whispers/male_historian/palmyra.mp3": {
+      "sha256": "593172d464b7c85d0a30a9d617d2e1284939717ab52c28849ddf0521aaa646cf",
+      "md5": "f8e8c1d4af0c1516cd51604b3de9e0f0",
+      "bytes": 7293,
+      "mtimeMs": 1798566384583,
+      "uploadedAt": "2026-12-29T17:47:11.466Z"
+    },
+    "audio/reading/whispers/male_historian/north_wind.mp3": {
+      "sha256": "ec52e9525fab24ebf2d4489d7a6b14355c539ac2a4359ab8a412f2e52df96a54",
+      "md5": "34630a08e1ed3a09641fbaf624b2d930",
+      "bytes": 8157,
+      "mtimeMs": 1798566396900,
+      "uploadedAt": "2026-12-29T17:47:11.468Z"
+    },
+    "audio/reading/whispers/male_historian/palimpsest.mp3": {
+      "sha256": "23fdff7019a6a1ca0e5a564cd32bb3c92cb10bc1a942e46383b3fc8b23186725",
+      "md5": "87329d794190a2e215a3267d40b08a7c",
+      "bytes": 7725,
+      "mtimeMs": 1798566378904,
+      "uploadedAt": "2026-12-29T17:47:11.470Z"
+    },
+    "audio/reading/whispers/male_historian/mint.mp3": {
+      "sha256": "8dc6eee6de16d4a1acb697946138258707b7777a590dc39ed3cd7f6b673294b3",
+      "md5": "d1478c1f5a0a7322fe42e7f7a2a17c10",
+      "bytes": 5277,
+      "mtimeMs": 1798566375790,
+      "uploadedAt": "2026-12-29T17:47:11.472Z"
+    },
+    "audio/reading/whispers/male_historian/orleans.mp3": {
+      "sha256": "6a4553e1fb6ba876641b574ccebeb6e5ac7cd2f3d1b3b7fdb40fe1f16d95313f",
+      "md5": "acc06fd632576b88820a418bc11cb414",
+      "bytes": 6861,
+      "mtimeMs": 1798566382874,
+      "uploadedAt": "2026-12-29T17:47:11.477Z"
+    },
+    "audio/reading/whispers/male_historian/pamphlet.mp3": {
+      "sha256": "c38b0bc5e93bbd398bad5a2ca831e6ff4787bfae736df88a4f8ab0cbd6b7afde",
+      "md5": "593364bdbffaf8400a6dedb9c8e9e9a3",
+      "bytes": 5997,
+      "mtimeMs": 1798566372996,
+      "uploadedAt": "2026-12-29T17:47:11.539Z"
+    },
+    "audio/reading/whispers/male_historian/ormus.mp3": {
+      "sha256": "c51e11ffdc842f8a6048a6b71a32be9f4948a7a0bbc33cb265db3952e321eba5",
+      "md5": "fde7d0bbc7bc972bbd99bf07e1d2b270",
+      "bytes": 5421,
+      "mtimeMs": 1798566377881,
+      "uploadedAt": "2026-12-29T17:47:11.540Z"
+    },
+    "audio/reading/whispers/male_historian/parmesan.mp3": {
+      "sha256": "be91c77940987eed1a4c967b69dd89ccd8076ac675641b0d61cad866ce09309f",
+      "md5": "9ab808313a22356ccc3b7f8558cd21c9",
+      "bytes": 8013,
+      "mtimeMs": 1798566374716,
+      "uploadedAt": "2026-12-29T17:47:11.544Z"
+    },
+    "audio/reading/whispers/male_historian/petticoat_lane.mp3": {
+      "sha256": "4cdf8cf712ad3d0264b50394bb391b8ecde1574b525a179421ee7466088193a8",
+      "md5": "e168917894009592abe080b91fc6c8a3",
+      "bytes": 8445,
+      "mtimeMs": 1798566371014,
+      "uploadedAt": "2026-12-29T17:47:11.546Z"
+    },
+    "audio/reading/whispers/male_historian/poleaxe.mp3": {
+      "sha256": "5d88eb69c591580fec99704adbdefa55b65c6c3ca72c37e7db0ad319f335710d",
+      "md5": "1d6095ee6e0342208d2ebfaa9612caab",
+      "bytes": 6717,
+      "mtimeMs": 1798566381420,
+      "uploadedAt": "2026-12-29T17:47:11.554Z"
+    },
+    "audio/reading/whispers/male_historian/plinth.mp3": {
+      "sha256": "ea65a352800a78d3ad09060e20a18acf7be97e8cff201c6c86173c203464bec4",
+      "md5": "7a1cb85196f263a9377f6ab5184dd761",
+      "bytes": 5853,
+      "mtimeMs": 1798566394633,
+      "uploadedAt": "2026-12-29T17:47:11.562Z"
+    },
+    "audio/reading/whispers/male_historian/pamphlets.mp3": {
+      "sha256": "e4420e0ac728ffb89369c50eae849b6eb24f7ceec0bf91c95db3d3293c29ba40",
+      "md5": "a99c7ddbf08aba45fda4ee83d71d2e7a",
+      "bytes": 7149,
+      "mtimeMs": 1798566397570,
+      "uploadedAt": "2026-12-29T17:47:11.572Z"
+    },
+    "audio/reading/whispers/male_historian/representatives.mp3": {
+      "sha256": "12271a56f977f086eb273523760f5d5a25eedd4962d32dd95fc6008ba4fc3800",
+      "md5": "1f40ea7e42d35375ff0e3b76d4140e47",
+      "bytes": 9165,
+      "mtimeMs": 1798566396031,
+      "uploadedAt": "2026-12-29T17:47:11.584Z"
+    },
+    "audio/reading/whispers/male_historian/pomgranates.mp3": {
+      "sha256": "1d498ea31be0fd7893d056992d937361c56bb0769f3e20e13678622523f8f1d8",
+      "md5": "4564cdf7dc5c8c17c53b502dd9f5f8ee",
+      "bytes": 7437,
+      "mtimeMs": 1798566378665,
+      "uploadedAt": "2026-12-29T17:47:11.585Z"
+    },
+    "audio/reading/whispers/male_historian/portrait.mp3": {
+      "sha256": "7e0c3d3f59b256ce54f92c5367dbad37d5b484b6c97e18575e914538f6d103a2",
+      "md5": "7ae5cacde46da65be30e766f4eb32db0",
+      "bytes": 6141,
+      "mtimeMs": 1798566396468,
+      "uploadedAt": "2026-12-29T17:47:11.606Z"
+    },
+    "audio/reading/whispers/male_historian/petition.mp3": {
+      "sha256": "260518166d04b23f49638dd650bb5c9d97b083fa479e952f07e89b06b6da2272",
+      "md5": "82ebc7feafdc549f67eb6fe5969566d4",
+      "bytes": 6141,
+      "mtimeMs": 1798566385815,
+      "uploadedAt": "2026-12-29T17:47:11.610Z"
+    },
+    "audio/reading/whispers/male_historian/public_memory.mp3": {
+      "sha256": "90b432bb1ebd516073ff16fd6a0f0caa5fbd91a9ad2b8e8c04551f6c8ae75e75",
+      "md5": "9acdc249ab478b7bcec16e196932fd9e",
+      "bytes": 10173,
+      "mtimeMs": 1798566394833,
+      "uploadedAt": "2026-12-29T17:47:11.617Z"
+    },
+    "audio/reading/whispers/male_historian/raw_wool.mp3": {
+      "sha256": "2bc0702160d9d7453f284117d2b9e8bec1ab8ac5e5b0ae6d36aa8a6e843332a8",
+      "md5": "cbe3a5511b6ca65f0c90dd4562e2d605",
+      "bytes": 8301,
+      "mtimeMs": 1798566385669,
+      "uploadedAt": "2026-12-29T17:47:11.628Z"
+    },
+    "audio/reading/whispers/male_historian/quarrels.mp3": {
+      "sha256": "fbd7fd10f2f7127882568b38ee77f168ae015cdb7b3a4d94ca164b38b07d7328",
+      "md5": "4fdda9b5dba7cbf79983d74cfabb33e2",
+      "bytes": 7437,
+      "mtimeMs": 1798566381236,
+      "uploadedAt": "2026-12-29T17:47:11.637Z"
+    },
+    "audio/reading/whispers/male_historian/rupees.mp3": {
+      "sha256": "46175b660a02e837ad50e579ebddb5fa942d9bd236f71b9a09f54e5c3c4a9226",
+      "md5": "3e7b30a9295fa4796e360e4bb5317e07",
+      "bytes": 7581,
+      "mtimeMs": 1798566375502,
+      "uploadedAt": "2026-12-29T17:47:11.681Z"
+    },
+    "audio/reading/whispers/male_historian/round_shot.mp3": {
+      "sha256": "4629f6483bded934b4c0ca81838d61146f271bc93864e3672c0cab5a8ab12008",
+      "md5": "054f6af50412d1cd8542450c8e9808ca",
+      "bytes": 7581,
+      "mtimeMs": 1798566383538,
+      "uploadedAt": "2026-12-29T17:47:11.683Z"
+    },
+    "audio/reading/whispers/male_historian/rood_screen.mp3": {
+      "sha256": "73b84a2897ad780683d1f829742b051ea68174c7f09149232c1a37528b73fd49",
+      "md5": "e37e412d84458593233fe010eeaed295",
+      "bytes": 9021,
+      "mtimeMs": 1798566380535,
+      "uploadedAt": "2026-12-29T17:47:11.696Z"
+    },
+    "audio/reading/whispers/male_historian/scholar.mp3": {
+      "sha256": "1c14ac2f10abc662d90d9ca70d2ff735676f97653099c6997f78c323a9c5e08f",
+      "md5": "d69dfc52095a397574f89fcad2444d91",
+      "bytes": 8157,
+      "mtimeMs": 1798566371262,
+      "uploadedAt": "2026-12-29T17:47:11.703Z"
+    },
+    "audio/reading/whispers/male_historian/silver_gilt.mp3": {
+      "sha256": "ab830abbba68f50512fbc988f37462cb7000686fa0b4a1569f6dfa149a59e2aa",
+      "md5": "ef8928b5ec37c76c895a4090cf2b2094",
+      "bytes": 8877,
+      "mtimeMs": 1798566383758,
+      "uploadedAt": "2026-12-29T17:47:11.711Z"
+    },
+    "audio/reading/whispers/male_historian/retain_and_explain.mp3": {
+      "sha256": "715e194bd1f94a2add76137ba30e70b21df156ecb2dc2562dce361abd6622273",
+      "md5": "80b1917a70c3dfcaff8809a57c04e79f",
+      "bytes": 14493,
+      "mtimeMs": 1798566395023,
+      "uploadedAt": "2026-12-29T17:47:11.714Z"
+    },
+    "audio/reading/whispers/male_historian/royal_seal.mp3": {
+      "sha256": "496eda9f06748bbf89f7088ad1d7bfea4c5cb213539a5e89f0b9845c390f2ded",
+      "md5": "54cbf6a9673482ac60c78425f95741ab",
+      "bytes": 12189,
+      "mtimeMs": 1798566385225,
+      "uploadedAt": "2026-12-29T17:47:11.720Z"
+    },
+    "audio/reading/whispers/male_historian/sire.mp3": {
+      "sha256": "d3f9871bdbcde1730b1e9dd780e84f8d06bc3e36156790d49b3e9ffc5f0031dd",
+      "md5": "c776ae3276e03d30282e6c5be8de2229",
+      "bytes": 5565,
+      "mtimeMs": 1798566395788,
+      "uploadedAt": "2026-12-29T17:47:11.739Z"
+    },
+    "audio/reading/whispers/male_historian/shafts.mp3": {
+      "sha256": "38c6ab148df3310fefc325cb5bc37260c1cf2776f3d4e8993a68071f80ab9cb9",
+      "md5": "24429084c0f52fb64ff01cb9a48ed803",
+      "bytes": 7581,
+      "mtimeMs": 1798566397185,
+      "uploadedAt": "2026-12-29T17:47:11.742Z"
+    },
+    "audio/reading/whispers/male_historian/shilling.mp3": {
+      "sha256": "9a0e7cffd5b9afc1ac4cf4772028fb7a56457fb32b33a355f93b6c7c37427e25",
+      "md5": "b8c42ba3a875a39c9132b1cd62d17880",
+      "bytes": 6285,
+      "mtimeMs": 1798566380764,
+      "uploadedAt": "2026-12-29T17:47:11.755Z"
+    },
+    "audio/reading/whispers/male_historian/satire.mp3": {
+      "sha256": "0c87b30175eb145ee30477cbdf46b8e225f5954c74717e416d2eb4f992a17b10",
+      "md5": "1c2e9b8257fbe479840867fa1dfbffcf",
+      "bytes": 6573,
+      "mtimeMs": 1798566371450,
+      "uploadedAt": "2026-12-29T17:47:11.759Z"
+    },
+    "audio/reading/whispers/male_historian/solace.mp3": {
+      "sha256": "8f2ed349c90e8b4bfa0235ff3498ba112a021dff0f76363ee387bc625482d71b",
+      "md5": "adfc6d238d3208823f08163ede6a8e64",
+      "bytes": 6285,
+      "mtimeMs": 1798566381788,
+      "uploadedAt": "2026-12-29T17:47:11.772Z"
+    },
+    "audio/reading/whispers/male_historian/sixteen_pence.mp3": {
+      "sha256": "42ce05db98cba2b564e285554fc7e80d0621375f0737e96d1de24bf24da34fce",
+      "md5": "6a964fb9d0468ff4b6e873c53dbbf892",
+      "bytes": 11181,
+      "mtimeMs": 1798566385986,
+      "uploadedAt": "2026-12-29T17:47:11.777Z"
+    },
+    "audio/reading/whispers/male_historian/slum_clearance.mp3": {
+      "sha256": "1f99c63ed95d5647cd2627b469652c7cd9597d29bdeb7091a9810e0afca06bab",
+      "md5": "361af8ac2f3ba27a50ea1be29b0b59e0",
+      "bytes": 11469,
+      "mtimeMs": 1798566394128,
+      "uploadedAt": "2026-12-29T17:47:11.778Z"
+    },
+    "audio/reading/whispers/male_historian/spyglass.mp3": {
+      "sha256": "72f6b7d91ab22084f7f872ce8f16b049342b8af42f05880d2d0f6e16d56fa4af",
+      "md5": "fd19e73738168cf7bf22dc93c40c1065",
+      "bytes": 8157,
+      "mtimeMs": 1798566376098,
+      "uploadedAt": "2026-12-29T17:47:11.810Z"
+    },
+    "audio/reading/whispers/male_historian/survey.mp3": {
+      "sha256": "557aed2ab8a9c19131a42c9426c2b5ed9dea40512d7fb1e0d6d6347e654b0a6d",
+      "md5": "b53de7395f756d1ebc661d4656824d77",
+      "bytes": 6861,
+      "mtimeMs": 1798566384048,
+      "uploadedAt": "2026-12-29T17:47:11.828Z"
+    },
+    "audio/reading/whispers/male_historian/tithe_map.mp3": {
+      "sha256": "fdb32048a41ec22e630b9496c493438c6719e5ddfcc7a5452613bedd6dd18d0a",
+      "md5": "37539c7477cf5db70e78162d1fd571f1",
+      "bytes": 8301,
+      "mtimeMs": 1798566379122,
+      "uploadedAt": "2026-12-29T17:47:11.829Z"
+    },
+    "audio/reading/whispers/male_historian/rickshaw.mp3": {
+      "sha256": "662ff0f4a72ffab71a1034c09c4c18e0389627d0851ef035ea2b1dbc5f43aadd",
+      "md5": "f2c9bdca6783da480fc40ef53420af40",
+      "bytes": 7293,
+      "mtimeMs": 1798566396667,
+      "uploadedAt": "2026-12-29T17:47:11.835Z"
+    },
+    "audio/reading/whispers/male_historian/thirlage.mp3": {
+      "sha256": "a924bbd2db0a6e19c77a5524966ceedaffab808c161ec7f09395d6b185070643",
+      "md5": "135338dff7f0a8cf1323169857737b46",
+      "bytes": 8301,
+      "mtimeMs": 1798566381974,
+      "uploadedAt": "2026-12-29T17:47:11.842Z"
+    },
+    "audio/reading/whispers/male_historian/subscriber.mp3": {
+      "sha256": "e440c4af83202201df0d04274136b157c482cf7d1e9269d6ffb27f59d1568f3a",
+      "md5": "a69bffcb512a17558cdee8469285229f",
+      "bytes": 7869,
+      "mtimeMs": 1798566370082,
+      "uploadedAt": "2026-12-29T17:47:11.858Z"
+    },
+    "audio/reading/whispers/male_historian/the_maid.mp3": {
+      "sha256": "3e0bf8f1233ef5e888018383be301488acc114a79b68c153ea6bf90751a642dd",
+      "md5": "5f27ac2fb3a745f6dd6fda3ae09c8027",
+      "bytes": 7149,
+      "mtimeMs": 1798566382583,
+      "uploadedAt": "2026-12-29T17:47:11.858Z"
+    },
+    "audio/reading/whispers/male_historian/tenement.mp3": {
+      "sha256": "f457d7a4227e29bb31b305ad1b71662cf6c86fc0c0aea70a3dd126d295a81bc3",
+      "md5": "ae8c51422ce3fcc79692ed888cc6de49",
+      "bytes": 5421,
+      "mtimeMs": 1798566370649,
+      "uploadedAt": "2026-12-29T17:47:11.862Z"
+    },
+    "audio/reading/whispers/male_historian/tournament_roll.mp3": {
+      "sha256": "474b1f20c6210f65f6f1e4960379273291a5050444fc9eb003a129683849deeb",
+      "md5": "a623fb3203ec72fd98f235c09a77f31a",
+      "bytes": 9741,
+      "mtimeMs": 1798566386148,
+      "uploadedAt": "2026-12-29T17:47:11.866Z"
+    },
+    "audio/reading/whispers/male_historian/unarmed.mp3": {
+      "sha256": "0c0f28ea382418b6536c5ce492c352a01140e3126938a633d46e1cdfc0339a40",
+      "md5": "1379380f1f52604be843ec4510bbc52d",
+      "bytes": 7869,
+      "mtimeMs": 1798566396217,
+      "uploadedAt": "2026-12-29T17:47:11.884Z"
+    },
+    "audio/reading/whispers/male_historian/venice.mp3": {
+      "sha256": "e4c3468d822f28aafb210faf729727b99b7dcbb718fdaaa88ac226bc0322b61c",
+      "md5": "8cd6a6d5fdf1b66bf5a6d7fde7b771df",
+      "bytes": 5997,
+      "mtimeMs": 1798566377678,
+      "uploadedAt": "2026-12-29T17:47:11.890Z"
+    },
+    "audio/reading/whispers/male_historian/tramcars.mp3": {
+      "sha256": "2d83a510fad7dfd6e4a5e6aa689ef5330d717e4d191278490c06ddda6d5de550",
+      "md5": "c406b64d92017e90f0528fb5bbbc60cf",
+      "bytes": 8301,
+      "mtimeMs": 1798566397750,
+      "uploadedAt": "2026-12-29T17:47:11.920Z"
+    },
+    "audio/reading/whispers/male_historian/wretch.mp3": {
+      "sha256": "ecac7c97873f3a3bf98daa8bffa3e814e1eb191bd76844e608126fd39c35ef19",
+      "md5": "cc19413de202f79fc9fa570acec18873",
+      "bytes": 7149,
+      "mtimeMs": 1798566382158,
+      "uploadedAt": "2026-12-29T17:47:11.928Z"
+    },
+    "audio/reading/whispers/male_historian/yiddish.mp3": {
+      "sha256": "5cfca9f8466259f8fd1c3d56dcc55d323a912a789ba0dc682146ffd9c04479b2",
+      "md5": "26fd499aa50b96b6aa9e2d5a705703fb",
+      "bytes": 6861,
+      "mtimeMs": 1798566370848,
+      "uploadedAt": "2026-12-29T17:47:11.933Z"
+    },
+    "audio/reading/whispers/male_historian/whitsun.mp3": {
+      "sha256": "02096b43ca65261a462351e66f305216dc58c4f74c0e5418e6357891f366475b",
+      "md5": "67d1842574b3d71e8248096b866b9ffe",
+      "bytes": 5853,
+      "mtimeMs": 1798566380158,
+      "uploadedAt": "2026-12-29T17:47:11.933Z"
+    },
+    "audio/reading/whispers/male_historian/windlass.mp3": {
+      "sha256": "f213c7c6520e321ceb9f28e513d01ac5a28058796a9ad9d4aadf628101d6f4cc",
+      "md5": "41902bd7bb9dd3d1fb7df2ec0734fbfe",
+      "bytes": 6861,
+      "mtimeMs": 1798566380974,
+      "uploadedAt": "2026-12-29T17:47:11.955Z"
+    },
+    "audio/reading/whispers/male_historian/westminster.mp3": {
+      "sha256": "c9fea5c5112760accd8c9a2e4d22b684af92ea85cc9d27041d2ef7c545c38616",
+      "md5": "9989e3fcb44ccfe66c11b9f8bc322223",
+      "bytes": 7437,
+      "mtimeMs": 1798566369925,
+      "uploadedAt": "2026-12-29T17:47:11.962Z"
     }
   }
 }

@@ -5537,6 +5537,1182 @@
       "durSec": 3.2,
       "mode": "batch",
       "updatedAt": "2026-12-21T00:55:34.469Z"
+    },
+    "female_historian::conscience": {
+      "hash": "c6b1d406b154a991b5dc",
+      "relPath": "/audio/reading/whispers/female_historian/conscience.mp3",
+      "bytes": 9165,
+      "durSec": 1.44,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:04.176Z"
+    },
+    "female_historian::imbrued": {
+      "hash": "92e0d22d3614ea147d13",
+      "relPath": "/audio/reading/whispers/female_historian/imbrued.mp3",
+      "bytes": 7149,
+      "durSec": 1.1,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:04.334Z"
+    },
+    "female_historian::topkapi": {
+      "hash": "a8330393a629a469d4c5",
+      "relPath": "/audio/reading/whispers/female_historian/topkapi.mp3",
+      "bytes": 7149,
+      "durSec": 1.12,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:04.490Z"
+    },
+    "female_historian::courier": {
+      "hash": "e37bc16f53b308932fd2",
+      "relPath": "/audio/reading/whispers/female_historian/courier.mp3",
+      "bytes": 5421,
+      "durSec": 0.82,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:04.652Z"
+    },
+    "female_historian::anguish": {
+      "hash": "44d1931dda022b8108d6",
+      "relPath": "/audio/reading/whispers/female_historian/anguish.mp3",
+      "bytes": 7149,
+      "durSec": 1.1,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:04.800Z"
+    },
+    "female_historian::plague": {
+      "hash": "a43519ced003e9b63269",
+      "relPath": "/audio/reading/whispers/female_historian/plague.mp3",
+      "bytes": 5421,
+      "durSec": 0.83,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:05.024Z"
+    },
+    "female_historian::qilin": {
+      "hash": "024b670aa912ac003e48",
+      "relPath": "/audio/reading/whispers/female_historian/qilin.mp3",
+      "bytes": 6429,
+      "durSec": 0.98,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:05.233Z"
+    },
+    "female_historian::envoys": {
+      "hash": "7eac48790045dfd37911",
+      "relPath": "/audio/reading/whispers/female_historian/envoys.mp3",
+      "bytes": 7005,
+      "durSec": 1.09,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:05.393Z"
+    },
+    "female_historian::halter": {
+      "hash": "b0ccf95e6ea2b8bceb31",
+      "relPath": "/audio/reading/whispers/female_historian/halter.mp3",
+      "bytes": 5133,
+      "durSec": 0.78,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:05.557Z"
+    },
+    "female_historian::silk": {
+      "hash": "adf2c03b858272305ad4",
+      "relPath": "/audio/reading/whispers/female_historian/silk.mp3",
+      "bytes": 5709,
+      "durSec": 0.88,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:05.705Z"
+    },
+    "female_historian::khipu": {
+      "hash": "5cf27dfb86c9cb27508d",
+      "relPath": "/audio/reading/whispers/female_historian/khipu.mp3",
+      "bytes": 5853,
+      "durSec": 0.89,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:05.868Z"
+    },
+    "female_historian::tawantinsuyu": {
+      "hash": "874e4bcb0273c5fd0e64",
+      "relPath": "/audio/reading/whispers/female_historian/tawantinsuyu.mp3",
+      "bytes": 9453,
+      "durSec": 1.5,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:06.029Z"
+    },
+    "female_historian::mita": {
+      "hash": "9adfc536599fb1bd127f",
+      "relPath": "/audio/reading/whispers/female_historian/mita.mp3",
+      "bytes": 6141,
+      "durSec": 0.95,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:06.183Z"
+    },
+    "female_historian::quechua": {
+      "hash": "d4c6e6355ea8dba7da05",
+      "relPath": "/audio/reading/whispers/female_historian/quechua.mp3",
+      "bytes": 5709,
+      "durSec": 0.86,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:06.347Z"
+    },
+    "female_historian::parcel": {
+      "hash": "c44cd124474ece894863",
+      "relPath": "/audio/reading/whispers/female_historian/parcel.mp3",
+      "bytes": 5709,
+      "durSec": 0.87,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:06.485Z"
+    },
+    "female_historian::gulag": {
+      "hash": "2712510e77167eaf60f0",
+      "relPath": "/audio/reading/whispers/female_historian/gulag.mp3",
+      "bytes": 5853,
+      "durSec": 0.89,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:06.650Z"
+    },
+    "female_historian::whispers": {
+      "hash": "969ce24e79c1fe040d8d",
+      "relPath": "/audio/reading/whispers/female_historian/whispers.mp3",
+      "bytes": 5997,
+      "durSec": 0.92,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:06.891Z"
+    },
+    "female_historian::verses": {
+      "hash": "574e9fe8e9926d32ee8f",
+      "relPath": "/audio/reading/whispers/female_historian/verses.mp3",
+      "bytes": 6717,
+      "durSec": 1.04,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:07.156Z"
+    },
+    "female_historian::simplified": {
+      "hash": "9941086a86d71567af25",
+      "relPath": "/audio/reading/whispers/female_historian/simplified.mp3",
+      "bytes": 8589,
+      "durSec": 1.36,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:07.355Z"
+    },
+    "female_historian::primers": {
+      "hash": "6765660f3d8e9f8553d9",
+      "relPath": "/audio/reading/whispers/female_historian/primers.mp3",
+      "bytes": 8157,
+      "durSec": 1.28,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:07.505Z"
+    },
+    "female_historian::vaccinations": {
+      "hash": "a8a1451a5762de7f8939",
+      "relPath": "/audio/reading/whispers/female_historian/vaccinations.mp3",
+      "bytes": 10029,
+      "durSec": 1.59,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:07.722Z"
+    },
+    "female_historian::dormitories": {
+      "hash": "868eb5bbdfe2ff295ea4",
+      "relPath": "/audio/reading/whispers/female_historian/dormitories.mp3",
+      "bytes": 7581,
+      "durSec": 1.18,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:07.870Z"
+    },
+    "female_historian::kerosene": {
+      "hash": "5b75cc3994126f814e03",
+      "relPath": "/audio/reading/whispers/female_historian/kerosene.mp3",
+      "bytes": 6861,
+      "durSec": 1.06,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:08.193Z"
+    },
+    "female_historian::slogans": {
+      "hash": "2281e9469ce26d8eabb2",
+      "relPath": "/audio/reading/whispers/female_historian/slogans.mp3",
+      "bytes": 8733,
+      "durSec": 1.38,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:08.468Z"
+    },
+    "male_historian::westminster": {
+      "hash": "3f97d0b80b3a9760c357",
+      "relPath": "/audio/reading/whispers/male_historian/westminster.mp3",
+      "bytes": 7437,
+      "durSec": 1.15,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:09.999Z"
+    },
+    "male_historian::subscriber": {
+      "hash": "c400750265fb0ef12c34",
+      "relPath": "/audio/reading/whispers/male_historian/subscriber.mp3",
+      "bytes": 7869,
+      "durSec": 1.23,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:10.148Z"
+    },
+    "male_historian::abolition": {
+      "hash": "8ad2c07dfd8dc3211af3",
+      "relPath": "/audio/reading/whispers/male_historian/abolition.mp3",
+      "bytes": 7149,
+      "durSec": 1.1,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:10.300Z"
+    },
+    "male_historian::ballot": {
+      "hash": "241a436ae357b0219de5",
+      "relPath": "/audio/reading/whispers/male_historian/ballot.mp3",
+      "bytes": 5997,
+      "durSec": 0.91,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:10.530Z"
+    },
+    "male_historian::tenement": {
+      "hash": "f66f1f00d53a2598fd83",
+      "relPath": "/audio/reading/whispers/male_historian/tenement.mp3",
+      "bytes": 5421,
+      "durSec": 0.82,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:10.750Z"
+    },
+    "male_historian::yiddish": {
+      "hash": "7577cd7f48ecdcbf65af",
+      "relPath": "/audio/reading/whispers/male_historian/yiddish.mp3",
+      "bytes": 6861,
+      "durSec": 1.07,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:10.928Z"
+    },
+    "male_historian::petticoat lane": {
+      "hash": "d87f39c319e94e38d191",
+      "relPath": "/audio/reading/whispers/male_historian/petticoat_lane.mp3",
+      "bytes": 8445,
+      "durSec": 1.33,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:11.112Z"
+    },
+    "male_historian::scholar": {
+      "hash": "30ff21a9d0568e8c7399",
+      "relPath": "/audio/reading/whispers/male_historian/scholar.mp3",
+      "bytes": 8157,
+      "durSec": 1.28,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:11.364Z"
+    },
+    "male_historian::satire": {
+      "hash": "14296b77e1e4131c3a58",
+      "relPath": "/audio/reading/whispers/male_historian/satire.mp3",
+      "bytes": 6573,
+      "durSec": 1.03,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:11.528Z"
+    },
+    "male_historian::heterogeneous": {
+      "hash": "10da7c9bc9a27ab58dfb",
+      "relPath": "/audio/reading/whispers/male_historian/heterogeneous.mp3",
+      "bytes": 11325,
+      "durSec": 1.8,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:11.783Z"
+    },
+    "male_historian::contradiction": {
+      "hash": "97c0970a3efc8fb442cd",
+      "relPath": "/audio/reading/whispers/male_historian/contradiction.mp3",
+      "bytes": 7869,
+      "durSec": 1.22,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:12.821Z"
+    },
+    "male_historian::pamphlet": {
+      "hash": "ac2f32881e69bbdd2a26",
+      "relPath": "/audio/reading/whispers/male_historian/pamphlet.mp3",
+      "bytes": 5997,
+      "durSec": 0.93,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:13.167Z"
+    },
+    "male_historian::lighters": {
+      "hash": "a23e00e87bb8cf96140b",
+      "relPath": "/audio/reading/whispers/male_historian/lighters.mp3",
+      "bytes": 7005,
+      "durSec": 1.08,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:13.578Z"
+    },
+    "male_historian::lamentable": {
+      "hash": "260f50fe77d1ffe0221d",
+      "relPath": "/audio/reading/whispers/male_historian/lamentable.mp3",
+      "bytes": 6861,
+      "durSec": 1.05,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:13.986Z"
+    },
+    "male_historian::loth": {
+      "hash": "cd165f9a5b9e06cf9104",
+      "relPath": "/audio/reading/whispers/male_historian/loth.mp3",
+      "bytes": 6141,
+      "durSec": 0.94,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:14.513Z"
+    },
+    "male_historian::parmesan": {
+      "hash": "175d6ce4dd735d3d1a7d",
+      "relPath": "/audio/reading/whispers/male_historian/parmesan.mp3",
+      "bytes": 8013,
+      "durSec": 1.25,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:14.872Z"
+    },
+    "male_historian::howdah": {
+      "hash": "1ee274688d9d20e44de9",
+      "relPath": "/audio/reading/whispers/male_historian/howdah.mp3",
+      "bytes": 6429,
+      "durSec": 0.99,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:15.157Z"
+    },
+    "male_historian::matchlock": {
+      "hash": "3c618af674d9343ee53f",
+      "relPath": "/audio/reading/whispers/male_historian/matchlock.mp3",
+      "bytes": 7581,
+      "durSec": 1.18,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:15.387Z"
+    },
+    "male_historian::rupees": {
+      "hash": "7c490824cefb5247ddc9",
+      "relPath": "/audio/reading/whispers/male_historian/rupees.mp3",
+      "bytes": 7581,
+      "durSec": 1.18,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:15.629Z"
+    },
+    "male_historian::mint": {
+      "hash": "5bce2282d079e8b9c1e0",
+      "relPath": "/audio/reading/whispers/male_historian/mint.mp3",
+      "bytes": 5277,
+      "durSec": 0.79,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:15.963Z"
+    },
+    "male_historian::spyglass": {
+      "hash": "7b716a2f4064b83665dd",
+      "relPath": "/audio/reading/whispers/male_historian/spyglass.mp3",
+      "bytes": 8157,
+      "durSec": 1.27,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:16.198Z"
+    },
+    "male_historian::fixed stars": {
+      "hash": "080c7eac5c28f3a7311e",
+      "relPath": "/audio/reading/whispers/male_historian/fixed_stars.mp3",
+      "bytes": 11181,
+      "durSec": 1.79,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:17.197Z"
+    },
+    "male_historian::jupiter": {
+      "hash": "e9136e79ba441b352f0e",
+      "relPath": "/audio/reading/whispers/male_historian/jupiter.mp3",
+      "bytes": 5997,
+      "durSec": 0.92,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:17.507Z"
+    },
+    "male_historian::venice": {
+      "hash": "fe4bd3861b2ee8769169",
+      "relPath": "/audio/reading/whispers/male_historian/venice.mp3",
+      "bytes": 5997,
+      "durSec": 0.93,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:17.770Z"
+    },
+    "male_historian::ormus": {
+      "hash": "8edd6eb13786838d1a09",
+      "relPath": "/audio/reading/whispers/male_historian/ormus.mp3",
+      "bytes": 5421,
+      "durSec": 0.82,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:18.084Z"
+    },
+    "male_historian::ambergris": {
+      "hash": "6979445d894ffa6a189b",
+      "relPath": "/audio/reading/whispers/male_historian/ambergris.mp3",
+      "bytes": 7581,
+      "durSec": 1.19,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:18.335Z"
+    },
+    "male_historian::mexique bay": {
+      "hash": "bf8def4fd786d2fce5dc",
+      "relPath": "/audio/reading/whispers/male_historian/mexique_bay.mp3",
+      "bytes": 9597,
+      "durSec": 1.53,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:18.553Z"
+    },
+    "male_historian::pomgranates": {
+      "hash": "dd8d351c645549b11520",
+      "relPath": "/audio/reading/whispers/male_historian/pomgranates.mp3",
+      "bytes": 7437,
+      "durSec": 1.16,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:18.777Z"
+    },
+    "male_historian::palimpsest": {
+      "hash": "579d486f613a17b2195c",
+      "relPath": "/audio/reading/whispers/male_historian/palimpsest.mp3",
+      "bytes": 7725,
+      "durSec": 1.21,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:19.020Z"
+    },
+    "male_historian::tithe map": {
+      "hash": "3d4b1bfbd1358c7cc3e2",
+      "relPath": "/audio/reading/whispers/male_historian/tithe_map.mp3",
+      "bytes": 8301,
+      "durSec": 1.31,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:19.236Z"
+    },
+    "male_historian::designated": {
+      "hash": "3a63ccbd93b9866b3652",
+      "relPath": "/audio/reading/whispers/male_historian/designated.mp3",
+      "bytes": 7725,
+      "durSec": 1.21,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:19.462Z"
+    },
+    "male_historian::half-timer": {
+      "hash": "b057a08db0f191bb0469",
+      "relPath": "/audio/reading/whispers/male_historian/half_timer.mp3",
+      "bytes": 8013,
+      "durSec": 1.25,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:19.640Z"
+    },
+    "male_historian::whitsun": {
+      "hash": "bf170d7875fc24789fa1",
+      "relPath": "/audio/reading/whispers/male_historian/whitsun.mp3",
+      "bytes": 5853,
+      "durSec": 0.89,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:20.261Z"
+    },
+    "male_historian::churchwarden": {
+      "hash": "c362ab657ae1f7951a68",
+      "relPath": "/audio/reading/whispers/male_historian/churchwarden.mp3",
+      "bytes": 7149,
+      "durSec": 1.1,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:20.447Z"
+    },
+    "male_historian::rood screen": {
+      "hash": "82e1119032cc0a583c92",
+      "relPath": "/audio/reading/whispers/male_historian/rood_screen.mp3",
+      "bytes": 9021,
+      "durSec": 1.42,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:20.654Z"
+    },
+    "male_historian::shilling": {
+      "hash": "e7f2637bbcff9a4b6211",
+      "relPath": "/audio/reading/whispers/male_historian/shilling.mp3",
+      "bytes": 6285,
+      "durSec": 0.97,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:20.854Z"
+    },
+    "male_historian::windlass": {
+      "hash": "8198448db644506c275c",
+      "relPath": "/audio/reading/whispers/male_historian/windlass.mp3",
+      "bytes": 6861,
+      "durSec": 1.06,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:21.060Z"
+    },
+    "male_historian::quarrels": {
+      "hash": "dcaef59c43bceacf95fa",
+      "relPath": "/audio/reading/whispers/male_historian/quarrels.mp3",
+      "bytes": 7437,
+      "durSec": 1.17,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:21.331Z"
+    },
+    "male_historian::poleaxe": {
+      "hash": "f7d3174793d58f510c22",
+      "relPath": "/audio/reading/whispers/male_historian/poleaxe.mp3",
+      "bytes": 6717,
+      "durSec": 1.05,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:21.511Z"
+    },
+    "male_historian::frieze": {
+      "hash": "88032616f5ab96e8a8e3",
+      "relPath": "/audio/reading/whispers/male_historian/frieze.mp3",
+      "bytes": 6861,
+      "durSec": 1.07,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:21.690Z"
+    },
+    "male_historian::solace": {
+      "hash": "4ffc05929928bf8eb95f",
+      "relPath": "/audio/reading/whispers/male_historian/solace.mp3",
+      "bytes": 6285,
+      "durSec": 0.96,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:21.873Z"
+    },
+    "male_historian::thirlage": {
+      "hash": "3560b357a9c052f8773b",
+      "relPath": "/audio/reading/whispers/male_historian/thirlage.mp3",
+      "bytes": 8301,
+      "durSec": 1.3,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:22.056Z"
+    },
+    "male_historian::wretch": {
+      "hash": "50cbd044d89655807405",
+      "relPath": "/audio/reading/whispers/male_historian/wretch.mp3",
+      "bytes": 7149,
+      "durSec": 1.12,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:22.254Z"
+    },
+    "male_historian::free heart": {
+      "hash": "daa12228c953d4380b51",
+      "relPath": "/audio/reading/whispers/male_historian/free_heart.mp3",
+      "bytes": 7581,
+      "durSec": 1.18,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:22.471Z"
+    },
+    "male_historian::the maid": {
+      "hash": "eebe752220b1a9dd7f2f",
+      "relPath": "/audio/reading/whispers/male_historian/the_maid.mp3",
+      "bytes": 7149,
+      "durSec": 1.11,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:22.680Z"
+    },
+    "male_historian::orléans": {
+      "hash": "1fe07e685ddae68062de",
+      "relPath": "/audio/reading/whispers/male_historian/orleans.mp3",
+      "bytes": 6861,
+      "durSec": 1.06,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:22.992Z"
+    },
+    "male_historian::chancery": {
+      "hash": "259f847cc03f511d770a",
+      "relPath": "/audio/reading/whispers/male_historian/chancery.mp3",
+      "bytes": 7005,
+      "durSec": 1.09,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:23.262Z"
+    },
+    "male_historian::herald": {
+      "hash": "169f508e6b087fc52852",
+      "relPath": "/audio/reading/whispers/male_historian/herald.mp3",
+      "bytes": 6429,
+      "durSec": 0.99,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:23.453Z"
+    },
+    "male_historian::round shot": {
+      "hash": "59535e05515a0ae173e4",
+      "relPath": "/audio/reading/whispers/male_historian/round_shot.mp3",
+      "bytes": 7581,
+      "durSec": 1.19,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:23.607Z"
+    },
+    "male_historian::silver-gilt": {
+      "hash": "5c4314a72ef3aae1104c",
+      "relPath": "/audio/reading/whispers/male_historian/silver_gilt.mp3",
+      "bytes": 8877,
+      "durSec": 1.4,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:23.868Z"
+    },
+    "male_historian::survey": {
+      "hash": "ea06fd8cf05153706559",
+      "relPath": "/audio/reading/whispers/male_historian/survey.mp3",
+      "bytes": 6861,
+      "durSec": 1.07,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:24.134Z"
+    },
+    "male_historian::marsh": {
+      "hash": "ce73a53fa02a3c7fdba8",
+      "relPath": "/audio/reading/whispers/male_historian/marsh.mp3",
+      "bytes": 6429,
+      "durSec": 1,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:24.330Z"
+    },
+    "male_historian::arbeia": {
+      "hash": "6bb13370af4dbbb07dd1",
+      "relPath": "/audio/reading/whispers/male_historian/arbeia.mp3",
+      "bytes": 6285,
+      "durSec": 0.98,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:24.500Z"
+    },
+    "male_historian::palmyra": {
+      "hash": "e42a8611548bf38ddcd0",
+      "relPath": "/audio/reading/whispers/male_historian/palmyra.mp3",
+      "bytes": 7293,
+      "durSec": 1.14,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:24.666Z"
+    },
+    "male_historian::catuvellauni": {
+      "hash": "ea327d4f35ca460fcbfa",
+      "relPath": "/audio/reading/whispers/male_historian/catuvellauni.mp3",
+      "bytes": 9453,
+      "durSec": 1.49,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:24.811Z"
+    },
+    "male_historian::aramaic": {
+      "hash": "bbe1b14af236ad529af2",
+      "relPath": "/audio/reading/whispers/male_historian/aramaic.mp3",
+      "bytes": 7581,
+      "durSec": 1.19,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:24.969Z"
+    },
+    "male_historian::flanders": {
+      "hash": "dc6d8f39b0bd1c1be384",
+      "relPath": "/audio/reading/whispers/male_historian/flanders.mp3",
+      "bytes": 7293,
+      "durSec": 1.13,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:25.124Z"
+    },
+    "male_historian::royal seal": {
+      "hash": "2759079acecd1a9c8322",
+      "relPath": "/audio/reading/whispers/male_historian/royal_seal.mp3",
+      "bytes": 12189,
+      "durSec": 1.96,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:25.376Z"
+    },
+    "male_historian::apprentice": {
+      "hash": "29fe1c2a0016be0ec18b",
+      "relPath": "/audio/reading/whispers/male_historian/apprentice.mp3",
+      "bytes": 7437,
+      "durSec": 1.15,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:25.586Z"
+    },
+    "male_historian::raw wool": {
+      "hash": "db4475ac9c9beba3bb95",
+      "relPath": "/audio/reading/whispers/male_historian/raw_wool.mp3",
+      "bytes": 8301,
+      "durSec": 1.31,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:25.746Z"
+    },
+    "male_historian::petition": {
+      "hash": "1dc23dbc29f95ec4fc2b",
+      "relPath": "/audio/reading/whispers/male_historian/petition.mp3",
+      "bytes": 6141,
+      "durSec": 0.95,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:25.883Z"
+    },
+    "male_historian::sixteen pence": {
+      "hash": "86d34adb7eed8bc4c481",
+      "relPath": "/audio/reading/whispers/male_historian/sixteen_pence.mp3",
+      "bytes": 11181,
+      "durSec": 1.78,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:26.062Z"
+    },
+    "male_historian::tournament roll": {
+      "hash": "a435a10adcde1b837a1e",
+      "relPath": "/audio/reading/whispers/male_historian/tournament_roll.mp3",
+      "bytes": 9741,
+      "durSec": 1.54,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:26.215Z"
+    },
+    "male_historian::livery": {
+      "hash": "8fc40ed68da822476a3f",
+      "relPath": "/audio/reading/whispers/male_historian/livery.mp3",
+      "bytes": 6141,
+      "durSec": 0.94,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:26.386Z"
+    },
+    "female_historian::sulis minerva": {
+      "hash": "5a9478cf5c37f2bfca38",
+      "relPath": "/audio/reading/whispers/female_historian/sulis_minerva.mp3",
+      "bytes": 12909,
+      "durSec": 2.07,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:26.575Z"
+    },
+    "female_historian::exeter book": {
+      "hash": "4ccf6ba12f04ca82769e",
+      "relPath": "/audio/reading/whispers/female_historian/exeter_book.mp3",
+      "bytes": 7437,
+      "durSec": 1.17,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:26.722Z"
+    },
+    "female_historian::moth": {
+      "hash": "c8a52a5e0dd0924a1903",
+      "relPath": "/audio/reading/whispers/female_historian/moth.mp3",
+      "bytes": 6573,
+      "durSec": 1.01,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:26.862Z"
+    },
+    "female_historian::riddle": {
+      "hash": "d2098e173a384fbdb3fe",
+      "relPath": "/audio/reading/whispers/female_historian/riddle.mp3",
+      "bytes": 4989,
+      "durSec": 0.75,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:27.011Z"
+    },
+    "female_historian::humber": {
+      "hash": "d55c0ea88348657dae63",
+      "relPath": "/audio/reading/whispers/female_historian/humber.mp3",
+      "bytes": 5421,
+      "durSec": 0.82,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:27.163Z"
+    },
+    "female_historian::pointer": {
+      "hash": "c228f7377b6543524c7e",
+      "relPath": "/audio/reading/whispers/female_historian/pointer.mp3",
+      "bytes": 5133,
+      "durSec": 0.77,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:27.299Z"
+    },
+    "female_historian::translate": {
+      "hash": "3e6a31db3ba0b1109144",
+      "relPath": "/audio/reading/whispers/female_historian/translate.mp3",
+      "bytes": 7293,
+      "durSec": 1.14,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:27.465Z"
+    },
+    "female_historian::bishops": {
+      "hash": "d55faec4fc05d4b8ca8a",
+      "relPath": "/audio/reading/whispers/female_historian/bishops.mp3",
+      "bytes": 6141,
+      "durSec": 0.94,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:27.614Z"
+    },
+    "female_historian::flatterer": {
+      "hash": "f6ece61a8e426227dd1e",
+      "relPath": "/audio/reading/whispers/female_historian/flatterer.mp3",
+      "bytes": 6861,
+      "durSec": 1.06,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:27.751Z"
+    },
+    "female_historian::interpretation": {
+      "hash": "15d41795da8c6bf007c2",
+      "relPath": "/audio/reading/whispers/female_historian/interpretation.mp3",
+      "bytes": 9309,
+      "durSec": 1.46,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:27.888Z"
+    },
+    "female_historian::north sea empire": {
+      "hash": "7e87c631acc4d361aa79",
+      "relPath": "/audio/reading/whispers/female_historian/north_sea_empire.mp3",
+      "bytes": 12333,
+      "durSec": 1.97,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:28.052Z"
+    },
+    "female_historian::chronicle": {
+      "hash": "216e633fba6ca65fbc6a",
+      "relPath": "/audio/reading/whispers/female_historian/chronicle.mp3",
+      "bytes": 6141,
+      "durSec": 0.94,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:28.211Z"
+    },
+    "female_historian::encomium": {
+      "hash": "c21da9dacabfd4c4e05c",
+      "relPath": "/audio/reading/whispers/female_historian/encomium.mp3",
+      "bytes": 8013,
+      "durSec": 1.25,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:28.381Z"
+    },
+    "female_historian::flanders": {
+      "hash": "cbb39686e356541bf5b8",
+      "relPath": "/audio/reading/whispers/female_historian/flanders.mp3",
+      "bytes": 7581,
+      "durSec": 1.18,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:28.561Z"
+    },
+    "female_historian::bias": {
+      "hash": "1ed64fc5db91a00f0b36",
+      "relPath": "/audio/reading/whispers/female_historian/bias.mp3",
+      "bytes": 5853,
+      "durSec": 0.9,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:28.719Z"
+    },
+    "female_historian::cellar": {
+      "hash": "294f75b45a945e26ea89",
+      "relPath": "/audio/reading/whispers/female_historian/cellar.mp3",
+      "bytes": 5565,
+      "durSec": 0.85,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:28.917Z"
+    },
+    "female_historian::faggots": {
+      "hash": "f55a50632862e722ff8f",
+      "relPath": "/audio/reading/whispers/female_historian/faggots.mp3",
+      "bytes": 6573,
+      "durSec": 1.02,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:29.229Z"
+    },
+    "female_historian::treason": {
+      "hash": "5a89d6654cc9dc12cbdc",
+      "relPath": "/audio/reading/whispers/female_historian/treason.mp3",
+      "bytes": 5997,
+      "durSec": 0.93,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:29.409Z"
+    },
+    "female_historian::lantern": {
+      "hash": "a4e2cc266537070d02a1",
+      "relPath": "/audio/reading/whispers/female_historian/lantern.mp3",
+      "bytes": 6429,
+      "durSec": 0.99,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:29.582Z"
+    },
+    "female_historian::kirk": {
+      "hash": "2c5ef5cd30f8fc5dea1c",
+      "relPath": "/audio/reading/whispers/female_historian/kirk.mp3",
+      "bytes": 5997,
+      "durSec": 0.91,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:29.762Z"
+    },
+    "female_historian::creepie-stool": {
+      "hash": "b35ced6a41bf0076b867",
+      "relPath": "/audio/reading/whispers/female_historian/creepie_stool.mp3",
+      "bytes": 9021,
+      "durSec": 1.42,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:29.952Z"
+    },
+    "female_historian::covenant": {
+      "hash": "dc47b0d41ef7c98f7e83",
+      "relPath": "/audio/reading/whispers/female_historian/covenant.mp3",
+      "bytes": 8013,
+      "durSec": 1.26,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:30.155Z"
+    },
+    "female_historian::dean": {
+      "hash": "506b5de4307edadc6e30",
+      "relPath": "/audio/reading/whispers/female_historian/dean.mp3",
+      "bytes": 4989,
+      "durSec": 0.76,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:30.385Z"
+    },
+    "female_historian::consent": {
+      "hash": "b45f3792fb55c65a8e33",
+      "relPath": "/audio/reading/whispers/female_historian/consent.mp3",
+      "bytes": 6717,
+      "durSec": 1.03,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:30.776Z"
+    },
+    "female_historian::estate": {
+      "hash": "870a199d54d22524f643",
+      "relPath": "/audio/reading/whispers/female_historian/estate.mp3",
+      "bytes": 8013,
+      "durSec": 1.25,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:31.034Z"
+    },
+    "female_historian::shorthand": {
+      "hash": "4a4c2c9fcd6e4fa2404d",
+      "relPath": "/audio/reading/whispers/female_historian/shorthand.mp3",
+      "bytes": 7437,
+      "durSec": 1.17,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:31.309Z"
+    },
+    "female_historian::bound": {
+      "hash": "6ed7efa6fffe3bb9df72",
+      "relPath": "/audio/reading/whispers/female_historian/bound.mp3",
+      "bytes": 5277,
+      "durSec": 0.79,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:31.499Z"
+    },
+    "female_historian::weary": {
+      "hash": "7680e4ed9807eed598ae",
+      "relPath": "/audio/reading/whispers/female_historian/weary.mp3",
+      "bytes": 7149,
+      "durSec": 1.1,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:31.689Z"
+    },
+    "female_historian::vicar": {
+      "hash": "d33a0f3ec5137333a5f5",
+      "relPath": "/audio/reading/whispers/female_historian/vicar.mp3",
+      "bytes": 4989,
+      "durSec": 0.76,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:31.954Z"
+    },
+    "female_historian::posture": {
+      "hash": "293ef7d7c040ac4ccf6f",
+      "relPath": "/audio/reading/whispers/female_historian/posture.mp3",
+      "bytes": 5565,
+      "durSec": 0.85,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:32.157Z"
+    },
+    "female_historian::fortitude": {
+      "hash": "4d741c24d45291965ebd",
+      "relPath": "/audio/reading/whispers/female_historian/fortitude.mp3",
+      "bytes": 7437,
+      "durSec": 1.16,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:32.337Z"
+    },
+    "female_historian::trophies": {
+      "hash": "877c3145543d703ad241",
+      "relPath": "/audio/reading/whispers/female_historian/trophies.mp3",
+      "bytes": 7005,
+      "durSec": 1.08,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:32.505Z"
+    },
+    "male_historian::jute": {
+      "hash": "91517ad6a8297a940180",
+      "relPath": "/audio/reading/whispers/male_historian/jute.mp3",
+      "bytes": 5709,
+      "durSec": 0.88,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:32.802Z"
+    },
+    "male_historian::logbook": {
+      "hash": "701ad532e36ed6949233",
+      "relPath": "/audio/reading/whispers/male_historian/logbook.mp3",
+      "bytes": 6861,
+      "durSec": 1.07,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:32.982Z"
+    },
+    "male_historian::census": {
+      "hash": "67d0594ad57195d5d615",
+      "relPath": "/audio/reading/whispers/male_historian/census.mp3",
+      "bytes": 6717,
+      "durSec": 1.03,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:33.198Z"
+    },
+    "male_historian::neutral": {
+      "hash": "6c4b92e8bf34072432cc",
+      "relPath": "/audio/reading/whispers/male_historian/neutral.mp3",
+      "bytes": 5709,
+      "durSec": 0.88,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:33.389Z"
+    },
+    "male_historian::ditchers": {
+      "hash": "10c9b28f257c29eb4134",
+      "relPath": "/audio/reading/whispers/male_historian/ditchers.mp3",
+      "bytes": 6861,
+      "durSec": 1.06,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:33.636Z"
+    },
+    "male_historian::appliance": {
+      "hash": "191347e3ea749b9d123e",
+      "relPath": "/audio/reading/whispers/male_historian/appliance.mp3",
+      "bytes": 8733,
+      "durSec": 1.38,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:33.823Z"
+    },
+    "male_historian::oral history": {
+      "hash": "6add96d0cb2f9fb000c9",
+      "relPath": "/audio/reading/whispers/male_historian/oral_history.mp3",
+      "bytes": 9885,
+      "durSec": 1.56,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:34.019Z"
+    },
+    "male_historian::slum clearance": {
+      "hash": "48ba7e373bf365fc3ddc",
+      "relPath": "/audio/reading/whispers/male_historian/slum_clearance.mp3",
+      "bytes": 11469,
+      "durSec": 1.82,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:34.212Z"
+    },
+    "male_historian::cross-check": {
+      "hash": "8a1d2721053a856016e6",
+      "relPath": "/audio/reading/whispers/male_historian/cross_check.mp3",
+      "bytes": 7437,
+      "durSec": 1.16,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:34.387Z"
+    },
+    "male_historian::maritime": {
+      "hash": "d06049815e4039ed5cd8",
+      "relPath": "/audio/reading/whispers/male_historian/maritime.mp3",
+      "bytes": 7725,
+      "durSec": 1.2,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:34.536Z"
+    },
+    "male_historian::plinth": {
+      "hash": "c07c43535987e7dfb4c5",
+      "relPath": "/audio/reading/whispers/male_historian/plinth.mp3",
+      "bytes": 5853,
+      "durSec": 0.9,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:34.719Z"
+    },
+    "male_historian::public memory": {
+      "hash": "bad64530e0b81f11783d",
+      "relPath": "/audio/reading/whispers/male_historian/public_memory.mp3",
+      "bytes": 10173,
+      "durSec": 1.61,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:34.921Z"
+    },
+    "male_historian::retain and explain": {
+      "hash": "2493e36e1d3415a96ce7",
+      "relPath": "/audio/reading/whispers/male_historian/retain_and_explain.mp3",
+      "bytes": 14493,
+      "durSec": 2.34,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:35.119Z"
+    },
+    "male_historian::consultation": {
+      "hash": "4fb147b1e7206ac392b6",
+      "relPath": "/audio/reading/whispers/male_historian/consultation.mp3",
+      "bytes": 8877,
+      "durSec": 1.41,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:35.336Z"
+    },
+    "male_historian::nuremberg trials (1945–1946)": {
+      "hash": "48cf67737b74f1c7ec43",
+      "relPath": "/audio/reading/whispers/male_historian/nuremberg_trials_1945_1946.mp3",
+      "bytes": 12765,
+      "durSec": 2.05,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:35.678Z"
+    },
+    "male_historian::sire": {
+      "hash": "00dc6724dd8002fde035",
+      "relPath": "/audio/reading/whispers/male_historian/sire.mp3",
+      "bytes": 5565,
+      "durSec": 0.85,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:35.900Z"
+    },
+    "male_historian::representatives": {
+      "hash": "92635c20a462428d50d7",
+      "relPath": "/audio/reading/whispers/male_historian/representatives.mp3",
+      "bytes": 9165,
+      "durSec": 1.44,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:36.111Z"
+    },
+    "male_historian::unarmed": {
+      "hash": "e362f3d760eb323fc25e",
+      "relPath": "/audio/reading/whispers/male_historian/unarmed.mp3",
+      "bytes": 7869,
+      "durSec": 1.23,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:36.314Z"
+    },
+    "male_historian::portrait": {
+      "hash": "cfe5784be85b519e7eb8",
+      "relPath": "/audio/reading/whispers/male_historian/portrait.mp3",
+      "bytes": 6141,
+      "durSec": 0.95,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:36.568Z"
+    },
+    "male_historian::rickshaw": {
+      "hash": "709422e0ef0969de33ce",
+      "relPath": "/audio/reading/whispers/male_historian/rickshaw.mp3",
+      "bytes": 7293,
+      "durSec": 1.13,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:36.751Z"
+    },
+    "male_historian::north wind": {
+      "hash": "2242110fc7e70828c57e",
+      "relPath": "/audio/reading/whispers/male_historian/north_wind.mp3",
+      "bytes": 8157,
+      "durSec": 1.29,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:37.048Z"
+    },
+    "male_historian::shafts": {
+      "hash": "a48b688944cb50c370f0",
+      "relPath": "/audio/reading/whispers/male_historian/shafts.mp3",
+      "bytes": 7581,
+      "durSec": 1.19,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:37.275Z"
+    },
+    "male_historian::decency": {
+      "hash": "16114b850550ea3c0980",
+      "relPath": "/audio/reading/whispers/male_historian/decency.mp3",
+      "bytes": 8733,
+      "durSec": 1.38,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:37.460Z"
+    },
+    "male_historian::pamphlets": {
+      "hash": "f696c95cf659c3dbf77e",
+      "relPath": "/audio/reading/whispers/male_historian/pamphlets.mp3",
+      "bytes": 7149,
+      "durSec": 1.11,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:37.650Z"
+    },
+    "male_historian::tramcars": {
+      "hash": "bc4948b68c663b6d2787",
+      "relPath": "/audio/reading/whispers/male_historian/tramcars.mp3",
+      "bytes": 8301,
+      "durSec": 1.31,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:37.827Z"
+    },
+    "male_historian::handbills": {
+      "hash": "cd81df765b42d514dc51",
+      "relPath": "/audio/reading/whispers/male_historian/handbills.mp3",
+      "bytes": 8157,
+      "durSec": 1.28,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:38.005Z"
+    },
+    "male_historian::comrades": {
+      "hash": "b32734f9d26db7db4557",
+      "relPath": "/audio/reading/whispers/male_historian/comrades.mp3",
+      "bytes": 6861,
+      "durSec": 1.06,
+      "mode": "batch",
+      "updatedAt": "2026-12-29T17:46:38.188Z"
     }
   }
 }
