@@ -309,16 +309,123 @@
       })();
     </script>
     <script>
-      // Emergency Curtain Failsafe: Guarantee curtain never permanently locks the viewport
+      // Self-healing boot recovery helper (clears poisoned SW/Cache Storage after deploys)
+      window.__hhTriggerBootRecovery = function (reason, opts) {
+        if (typeof navigator !== 'undefined' && navigator.onLine === false) return false;
+        if (window.__hhRecoveryInFlight) return true;
+        var force = Boolean(opts && opts.force === true);
+        if (!force) {
+          try {
+            var now = Date.now();
+            var lastTs = Number(sessionStorage.getItem('hh_boot_recovery_ts') || 0);
+            var count = Number(sessionStorage.getItem('hh_boot_recovery_count') || 0);
+            if (!lastTs || now - lastTs > 60000) {
+              count = 0;
+            }
+            if (count >= 2) {
+              return false;
+            }
+            sessionStorage.setItem('hh_boot_recovery_ts', String(now));
+            sessionStorage.setItem('hh_boot_recovery_count', String(count + 1));
+          } catch (e) {}
+        }
+        window.__hhRecoveryInFlight = true;
+        console.warn('[PWA Recovery] Triggering cache-cleared reload (' + (reason || 'unknown') + ')');
+        var navigateFresh = function () {
+          try {
+            var nextUrl = new URL(window.location.href);
+            nextUrl.searchParams.set('_r', String(Date.now()));
+            window.location.replace(nextUrl.toString());
+          } catch (e) {
+            window.location.reload();
+          }
+        };
+        var tasks = [];
+        try {
+          if (typeof caches !== 'undefined' && caches.keys) {
+            tasks.push(
+              caches
+                .keys()
+                .then(function (keys) {
+                  return Promise.all(
+                    keys.map(function (k) {
+                      return caches.delete(k);
+                    }),
+                  );
+                })
+                .catch(function () {}),
+            );
+          }
+        } catch (e) {}
+        try {
+          if ('serviceWorker' in navigator && navigator.serviceWorker.getRegistrations) {
+            tasks.push(
+              navigator.serviceWorker
+                .getRegistrations()
+                .then(function (regs) {
+                  return Promise.all(
+                    regs.map(function (r) {
+                      return r.unregister();
+                    }),
+                  );
+                })
+                .catch(function () {}),
+            );
+          }
+        } catch (e) {}
+        var timeoutPromise = new Promise(function (resolve) {
+          setTimeout(resolve, 1500);
+        });
+        Promise.race([Promise.all(tasks), timeoutPromise]).then(navigateFresh, navigateFresh);
+        return true;
+      };
+
+      window.__hhShowBootFallbackUI = function () {
+        var c = document.getElementById('page-curtain');
+        if (c) {
+          c.classList.add('hidden');
+          c.style.display = 'none';
+        }
+        if (window.__hhMainAppBooted) return;
+        if (document.getElementById('hh-boot-fallback-card')) return;
+        var main = document.getElementById('main-content');
+        if (!main) return;
+        var card = document.createElement('div');
+        card.id = 'hh-boot-fallback-card';
+        card.setAttribute('role', 'alert');
+        card.style.cssText =
+          'max-width:460px;margin:64px auto;padding:28px 24px;border-radius:14px;background:var(--bg-card,#ffffff);color:var(--text-main,#0f172a);border:1px solid var(--border-glass,#cbd5e1);box-shadow:0 12px 32px rgba(15,23,42,0.12);text-align:center;font-family:Inter,system-ui,-apple-system,sans-serif;';
+        card.innerHTML =
+          '<h1 style="margin:0 0 10px 0;font-size:1.25rem;font-weight:800;">HistoryStep was just updated</h1>' +
+          '<p style="margin:0 0 18px 0;font-size:0.95rem;line-height:1.55;color:var(--text-muted,#475569);">Your browser held an older cached version. Click below to load the latest update.</p>' +
+          '<button type="button" id="hh-boot-fallback-retry" style="display:inline-flex;align-items:center;justify-content:center;padding:10px 20px;border:none;border-radius:8px;background:#1d4ed8;color:#ffffff;font-size:0.95rem;font-weight:700;cursor:pointer;">Refresh Page</button>';
+        main.appendChild(card);
+        var btn = document.getElementById('hh-boot-fallback-retry');
+        if (btn) {
+          btn.addEventListener('click', function () {
+            window.__hhTriggerBootRecovery('manual-retry', { force: true });
+          });
+        }
+      };
+
+      // Emergency Curtain Failsafe: Recover automatically or show retry card if boot never ran
       setTimeout(function () {
         var c = document.getElementById('page-curtain');
         if (c && !c.classList.contains('hidden')) {
+          if (!window.__hhMainAppBooted) {
+            var triggered =
+              window.__hhTriggerBootRecovery && window.__hhTriggerBootRecovery('boot-timeout');
+            if (!triggered && window.__hhShowBootFallbackUI) {
+              window.__hhShowBootFallbackUI();
+            }
+            return;
+          }
           c.classList.add('hidden');
           setTimeout(function () {
             c.style.display = 'none';
           }, 400);
         }
-      }, 3500);
+      }, 4000);
     </script>
 
     <!-- Coloured Reading Overlay Acetate Screen for Visual Stress / Dyslexia -->
@@ -1214,39 +1321,36 @@
 
     <script>
       // Emergency Vite Module Recovery: If a stale tab or cached HTML tries to import
-      // a purged Vite chunk, auto-update the service worker and refresh cleanly.
+      // a purged Vite chunk, purge stale caches/SW and refresh cleanly with bounded retries.
       window.addEventListener('vite:preloadError', function (event) {
         if (typeof navigator !== 'undefined' && navigator.onLine === false) {
           if (event && event.preventDefault) event.preventDefault();
           return;
         }
-        console.warn('[PWA Recovery] Vite chunk load error detected. Reloading...');
-        window.location.reload();
+        if (event && event.preventDefault) event.preventDefault();
+        if (window.__hhTriggerBootRecovery) {
+          var ok = window.__hhTriggerBootRecovery('vite-preload');
+          if (!ok && window.__hhShowBootFallbackUI) {
+            window.__hhShowBootFallbackUI();
+          }
+        } else {
+          window.location.reload();
+        }
       });
       window.addEventListener(
         'error',
         function (e) {
-          if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
           if (e.target && e.target.tagName === 'SCRIPT' && e.target.type === 'module') {
             console.warn('[PWA Recovery] Module script failed to load:', e.target.src);
-            if (!sessionStorage.getItem('pwa_module_recovery_triggered')) {
-              sessionStorage.setItem('pwa_module_recovery_triggered', '1');
-              if ('serviceWorker' in navigator) {
-                navigator.serviceWorker
-                  .getRegistrations()
-                  .then(function (regs) {
-                    return Promise.all(
-                      regs.map(function (r) {
-                        return r.update();
-                      }),
-                    );
-                  })
-                  .then(function () {
-                    window.location.reload();
-                  });
-              } else {
-                window.location.reload();
-              }
+            if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+              if (window.__hhShowBootFallbackUI) window.__hhShowBootFallbackUI();
+              return;
+            }
+            var ok =
+              window.__hhTriggerBootRecovery &&
+              window.__hhTriggerBootRecovery('module-script-error');
+            if (!ok && window.__hhShowBootFallbackUI) {
+              window.__hhShowBootFallbackUI();
             }
           }
         },

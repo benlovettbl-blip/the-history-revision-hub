@@ -10,6 +10,29 @@ const CORE_ASSETS = [
   '/data/database_index.json',
 ];
 
+function isHtmlContentType(res) {
+  return Boolean(
+    res && (res.headers.get('content-type') || '').toLowerCase().includes('text/html'),
+  );
+}
+
+function expectsNonHtmlAsset(pathname) {
+  return /\.(?:m?js|css|json|webp|png|jpe?g|gif|svg|ico|woff2?|ttf|otf|map)$/i.test(
+    String(pathname || ''),
+  );
+}
+
+function makeRetiredAsset404() {
+  return new Response('Asset retired after deployment', {
+    status: 404,
+    statusText: 'Not Found',
+    headers: {
+      'Content-Type': 'text/plain; charset=utf-8',
+      'Cache-Control': 'no-store',
+    },
+  });
+}
+
 // Install Event: Precache core assets with resilient per-item handling
 self.addEventListener('install', (event) => {
   console.log('[Service Worker] Installing version:', CACHE_NAME);
@@ -20,9 +43,19 @@ self.addEventListener('install', (event) => {
       console.log('[Service Worker] Precaching core shell assets...');
       return Promise.allSettled(
         CORE_ASSETS.map((asset) =>
-          cache.add(asset).catch((err) => {
-            console.warn(`[Service Worker] Failed to precache ${asset}:`, err.message);
-          }),
+          fetch(new Request(asset, { cache: 'no-cache' }))
+            .then((res) => {
+              if (!res || !res.ok) {
+                throw new Error(`HTTP ${res ? res.status : 'error'}`);
+              }
+              if (expectsNonHtmlAsset(asset) && isHtmlContentType(res)) {
+                throw new Error('Unexpected text/html response for non-HTML core asset');
+              }
+              return cache.put(asset, res);
+            })
+            .catch((err) => {
+              console.warn(`[Service Worker] Failed to precache ${asset}:`, err.message);
+            }),
         ),
       );
     }),
@@ -160,7 +193,11 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(event.request)
         .then((networkResponse) => {
-          if (networkResponse && networkResponse.status === 200) {
+          if (
+            networkResponse &&
+            networkResponse.status === 200 &&
+            isHtmlContentType(networkResponse)
+          ) {
             const responseToCache = networkResponse.clone();
             caches.open(DYNAMIC_CACHE).then((cache) => {
               cache.put(event.request, responseToCache.clone());
@@ -191,7 +228,11 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(event.request)
         .then((networkResponse) => {
-          if (networkResponse && networkResponse.status === 200) {
+          if (
+            networkResponse &&
+            networkResponse.status === 200 &&
+            !isHtmlContentType(networkResponse)
+          ) {
             const cloneForReq = networkResponse.clone();
             const cloneForDb = url.pathname.includes('database.json')
               ? networkResponse.clone()
@@ -224,6 +265,9 @@ self.addEventListener('fetch', (event) => {
       fetch(event.request)
         .then((networkResponse) => {
           if (networkResponse && networkResponse.status === 200) {
+            if (isHtmlContentType(networkResponse)) {
+              return makeRetiredAsset404();
+            }
             const responseToCache = networkResponse.clone();
             caches.open(DYNAMIC_CACHE).then((cache) => {
               cache.put(event.request, responseToCache);
@@ -243,23 +287,30 @@ self.addEventListener('fetch', (event) => {
   }
 
   // 3. Cache-First for Vite hashed assets (/assets/*):
-  // Hashed files are immutable. Check cache first; if missing, fetch from network and store in dynamic cache.
+  // Hashed files are immutable. Check cache first; reject poisoned text/html SPA fallbacks
+  // and convert Cloudflare Pages 200 OK text/html fallbacks on retired chunks into uncacheable 404s.
   if (url.pathname.startsWith('/assets/')) {
     event.respondWith(
-      caches.match(event.request).then((cachedResponse) => {
+      caches.match(event.request).then(async (cachedResponse) => {
         if (cachedResponse) {
-          return cachedResponse;
+          if (expectsNonHtmlAsset(url.pathname) && isHtmlContentType(cachedResponse)) {
+            const cache = await caches.open(DYNAMIC_CACHE);
+            await cache.delete(event.request);
+          } else {
+            return cachedResponse;
+          }
         }
         return fetch(event.request).then((networkResponse) => {
-          if (
-            networkResponse &&
-            networkResponse.status === 200 &&
-            (networkResponse.type === 'basic' || networkResponse.type === 'cors')
-          ) {
-            const responseToCache = networkResponse.clone();
-            caches.open(DYNAMIC_CACHE).then((cache) => {
-              cache.put(event.request, responseToCache);
-            });
+          if (networkResponse && networkResponse.status === 200) {
+            if (expectsNonHtmlAsset(url.pathname) && isHtmlContentType(networkResponse)) {
+              return makeRetiredAsset404();
+            }
+            if (networkResponse.type === 'basic' || networkResponse.type === 'cors') {
+              const responseToCache = networkResponse.clone();
+              caches.open(DYNAMIC_CACHE).then((cache) => {
+                cache.put(event.request, responseToCache);
+              });
+            }
           }
           return networkResponse;
         });
@@ -270,39 +321,46 @@ self.addEventListener('fetch', (event) => {
 
   // 4. Stale-While-Revalidate for images, fonts, and static assets
   event.respondWith(
-    caches.match(event.request, { ignoreSearch: true }).then((cachedResponse) => {
+    caches.match(event.request, { ignoreSearch: true }).then(async (cachedResponse) => {
       if (cachedResponse) {
-        fetch(event.request)
-          .then((networkResponse) => {
-            if (
-              networkResponse &&
-              networkResponse.status === 200 &&
-              (networkResponse.type === 'basic' || networkResponse.type === 'cors')
-            ) {
-              const responseToCache = networkResponse.clone();
-              caches.open(DYNAMIC_CACHE).then((cache) => {
-                cache.put(event.request, responseToCache);
-              });
-            }
-          })
-          .catch(() => {
-            // Offline: quiet catch since cached response was served
-          });
-        return cachedResponse;
+        if (expectsNonHtmlAsset(url.pathname) && isHtmlContentType(cachedResponse)) {
+          const cache = await caches.open(DYNAMIC_CACHE);
+          await cache.delete(event.request, { ignoreSearch: true });
+        } else {
+          fetch(event.request)
+            .then((networkResponse) => {
+              if (
+                networkResponse &&
+                networkResponse.status === 200 &&
+                !(expectsNonHtmlAsset(url.pathname) && isHtmlContentType(networkResponse)) &&
+                (networkResponse.type === 'basic' || networkResponse.type === 'cors')
+              ) {
+                const responseToCache = networkResponse.clone();
+                caches.open(DYNAMIC_CACHE).then((cache) => {
+                  cache.put(event.request, responseToCache);
+                });
+              }
+            })
+            .catch(() => {
+              // Offline: quiet catch since cached response was served
+            });
+          return cachedResponse;
+        }
       }
 
       // Not in cache: fetch from network and store
       return fetch(event.request)
         .then((networkResponse) => {
-          if (
-            networkResponse &&
-            networkResponse.status === 200 &&
-            (networkResponse.type === 'basic' || networkResponse.type === 'cors')
-          ) {
-            const responseToCache = networkResponse.clone();
-            caches.open(DYNAMIC_CACHE).then((cache) => {
-              cache.put(event.request, responseToCache);
-            });
+          if (networkResponse && networkResponse.status === 200) {
+            if (expectsNonHtmlAsset(url.pathname) && isHtmlContentType(networkResponse)) {
+              return makeRetiredAsset404();
+            }
+            if (networkResponse.type === 'basic' || networkResponse.type === 'cors') {
+              const responseToCache = networkResponse.clone();
+              caches.open(DYNAMIC_CACHE).then((cache) => {
+                cache.put(event.request, responseToCache);
+              });
+            }
           }
           return networkResponse;
         })
@@ -310,7 +368,9 @@ self.addEventListener('fetch', (event) => {
           console.warn('[Service Worker] Offline fetch intercepted:', event.request.url);
 
           const fallback = await caches.match(event.request, { ignoreSearch: true });
-          if (fallback) return fallback;
+          if (fallback && !(expectsNonHtmlAsset(url.pathname) && isHtmlContentType(fallback))) {
+            return fallback;
+          }
 
           throw error;
         });

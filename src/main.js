@@ -158,6 +158,11 @@ if (typeof window !== 'undefined') {
         event.preventDefault?.();
         return;
       }
+      if (typeof window.__hhTriggerBootRecovery === 'function') {
+        event.preventDefault?.();
+        window.__hhTriggerBootRecovery('vite-preload');
+        return;
+      }
       const lastReload = Number(sessionStorage.getItem('hh_preload_reload_ts') || 0);
       if (Date.now() - lastReload > 15000) {
         event.preventDefault?.();
@@ -509,10 +514,11 @@ function stripLegacyPupilSeedParams() {
   try {
     if (typeof window === 'undefined' || !window.history || !window.history.replaceState) return;
     const params = new URLSearchParams(window.location.search);
-    if (params.has('s') || params.has('access')) {
+    if (params.has('s') || params.has('access') || params.has('_r')) {
       const cleanUrl = new URL(window.location.href);
       cleanUrl.searchParams.delete('s');
       cleanUrl.searchParams.delete('access');
+      cleanUrl.searchParams.delete('_r');
       window.history.replaceState(window.history.state || {}, '', cleanUrl);
     }
   } catch (e) {}
@@ -1696,6 +1702,15 @@ const bootHistoryHubApp = async () => {
     if (curtain) {
       curtain.classList.add('hidden');
     }
+    const fallbackCard = document.getElementById('hh-boot-fallback-card');
+    if (fallbackCard) {
+      fallbackCard.remove();
+    }
+    try {
+      sessionStorage.removeItem('pwa_module_recovery_triggered');
+      sessionStorage.removeItem('hh_boot_recovery_count');
+      sessionStorage.removeItem('hh_boot_recovery_ts');
+    } catch (_) {}
 
     // Pre-warm full search corpus only on desktop hover/focus (never download 60 MB / 200 MB RAM on mobile phones)
     const headerSearchEl = document.getElementById('header-search-bar');
@@ -1788,8 +1803,20 @@ const bootHistoryHubApp = async () => {
   });
 };
 
+const runBoot = () => {
+  bootHistoryHubApp().catch((err) => {
+    console.error('[HistoryStep Boot Error]', err);
+    if (typeof window !== 'undefined') {
+      window.__hhMainAppBooted = false;
+      if (typeof window.__hhShowBootFallbackUI === 'function') {
+        window.__hhShowBootFallbackUI();
+      }
+    }
+  });
+};
+
 if (document.readyState === 'loading') {
-  window.addEventListener('DOMContentLoaded', bootHistoryHubApp, { once: true });
+  window.addEventListener('DOMContentLoaded', runBoot, { once: true });
 } else {
-  bootHistoryHubApp();
+  runBoot();
 }
