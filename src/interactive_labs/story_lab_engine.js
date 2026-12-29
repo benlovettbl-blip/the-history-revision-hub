@@ -203,6 +203,7 @@ export function bindNativeFullscreenSync({ getShellEl, onExternalExit }) {
 
   return {
     requestFs() {
+      if (typeof window !== 'undefined' && window.innerWidth <= 932) return;
       const el = getShellEl();
       if (el?.requestFullscreen) {
         el.requestFullscreen()

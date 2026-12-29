@@ -3179,6 +3179,13 @@ export async function renderDigitalReaderView(param, targetContainer = null, opt
         #digital-reader-root:-webkit-full-screen {
           height: 100vh !important;
           max-height: 100vh !important;
+          height: 100dvh !important;
+          max-height: 100dvh !important;
+        }
+        @media (max-width: 932px) {
+          #reader-btn-fullscreen {
+            display: none !important;
+          }
         }
         @keyframes readerSpin {
           to { transform: rotate(360deg); }
@@ -3398,10 +3405,13 @@ function attachReaderEvents(options = {}) {
   if (btnFullscreen) {
     btnFullscreen.onclick = () => {
       const root = document.getElementById('digital-reader-root');
+      const isMobileViewport = typeof window !== 'undefined' && window.innerWidth <= 932;
       if (!document.fullscreenElement) {
-        if (root && root.requestFullscreen) root.requestFullscreen();
-      } else {
-        if (document.exitFullscreen) document.exitFullscreen();
+        if (!isMobileViewport && root && root.requestFullscreen) {
+          root.requestFullscreen().catch(() => {});
+        }
+      } else if (document.exitFullscreen) {
+        document.exitFullscreen().catch(() => {});
       }
     };
   }

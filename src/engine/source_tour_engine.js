@@ -2264,12 +2264,14 @@ export function openSourceTour(tourId) {
       : `${u}${u.includes('?') ? '&' : '?'}v=${encodeURIComponent(String(ver))}`;
   const audioUrl = withAudioVersion(getAssetUrl(tour.audio), voiceVer);
   const scoreAudioUrl = hasScore ? withAudioVersion(getAssetUrl(tour.scoreAudio), scoreVer) : '';
-  const canFullscreen = Boolean(
-    document.fullscreenEnabled ||
-      document.webkitFullscreenEnabled ||
-      HTMLElement.prototype.requestFullscreen ||
-      HTMLElement.prototype.webkitRequestFullscreen,
-  );
+  const canFullscreen =
+    (typeof window === 'undefined' || window.innerWidth > 932) &&
+    Boolean(
+      document.fullscreenEnabled ||
+        document.webkitFullscreenEnabled ||
+        HTMLElement.prototype.requestFullscreen ||
+        HTMLElement.prototype.webkitRequestFullscreen,
+    );
 
   let musicEnabled = false;
   if (hasScore && !solemn) {
@@ -3173,6 +3175,7 @@ export function openSourceTour(tourId) {
       }
       return;
     }
+    if (typeof window !== 'undefined' && window.innerWidth <= 932) return;
     const target = dialogEl || document.documentElement;
     if (target?.requestFullscreen) {
       target.requestFullscreen().catch(() => {

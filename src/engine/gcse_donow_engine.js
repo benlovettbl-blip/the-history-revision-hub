@@ -2862,9 +2862,10 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
         btn.style.color = '#ffffff';
       }
 
-      // Try native browser fullscreen if supported
+      // Try native browser fullscreen if supported (desktop/projector only)
       try {
-        if (!document.fullscreenElement) {
+        const isMobileViewport = typeof window !== 'undefined' && window.innerWidth <= 932;
+        if (!isMobileViewport && !document.fullscreenElement) {
           if (panel.requestFullscreen) {
             panel.requestFullscreen().catch(() => {});
           } else if (panel.webkitRequestFullscreen) {

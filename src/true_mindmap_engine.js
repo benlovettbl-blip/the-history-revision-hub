@@ -2229,7 +2229,8 @@ function toggleTrueFullscreen(forceVal = null) {
   studioState.isFullscreen = next;
 
   if (typeof document !== 'undefined') {
-    if (next && document.documentElement.requestFullscreen && !document.fullscreenElement) {
+    const isMobileViewport = typeof window !== 'undefined' && window.innerWidth <= 932;
+    if (next && !isMobileViewport && document.documentElement.requestFullscreen && !document.fullscreenElement) {
       document.documentElement.requestFullscreen().catch(() => {});
     } else if (!next && document.fullscreenElement && document.exitFullscreen) {
       document.exitFullscreen().catch(() => {});

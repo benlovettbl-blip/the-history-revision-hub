@@ -122,6 +122,46 @@
         justify-content: space-between;
         transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
       }
+      .slide-viewport:fullscreen,
+      .slide-viewport:-webkit-full-screen,
+      .slide-viewport.is-css-fullscreen {
+        width: 100dvw;
+        height: 100dvh;
+        max-width: none;
+        max-height: none;
+        border-radius: 0;
+        border: 0;
+        overflow-y: auto;
+      }
+      .slide-viewport.is-css-fullscreen {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        transition: none;
+      }
+      .fs-exit-btn {
+        display: none;
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        z-index: 40;
+        min-height: 40px;
+        padding: 6px 14px;
+        border-radius: 8px;
+        border: 1px solid rgba(255, 255, 255, 0.28);
+        background: rgba(15, 23, 42, 0.88);
+        color: #ffffff;
+        font-size: 13px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .slide-viewport:fullscreen .fs-exit-btn,
+      .slide-viewport:-webkit-full-screen .fs-exit-btn,
+      .slide-viewport.is-css-fullscreen .fs-exit-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
 
       .slide-panel {
         display: none;
@@ -457,6 +497,7 @@
     <!-- SLIDE STAGE -->
     <div class="stage-container">
       <div class="slide-viewport" id="slideViewport">
+        <button type="button" class="fs-exit-btn" onclick="toggleFullscreen()" aria-label="Exit fullscreen">&times; Exit</button>
         <!-- SLIDE 1 -->
         <div class="slide-panel active" id="slide-1">
           <div class="title-hero">
@@ -880,10 +921,19 @@
 
       function toggleFullscreen() {
         const el = document.getElementById('slideViewport');
-        if (!document.fullscreenElement) {
-          el.requestFullscreen().catch((err) => alert('Fullscreen error: ' + err.message));
+        if (!el) return;
+        const isMobileViewport = window.innerWidth <= 932;
+        if (document.fullscreenElement) {
+          document.exitFullscreen?.().catch(() => {});
+          el.classList.remove('is-css-fullscreen');
+        } else if (el.classList.contains('is-css-fullscreen')) {
+          el.classList.remove('is-css-fullscreen');
+        } else if (isMobileViewport || !el.requestFullscreen) {
+          el.classList.add('is-css-fullscreen');
         } else {
-          document.exitFullscreen();
+          el.requestFullscreen().catch(() => {
+            el.classList.add('is-css-fullscreen');
+          });
         }
       }
 
@@ -894,6 +944,8 @@
           prevSlide();
         } else if (e.key === 'f' || e.key === 'F') {
           toggleFullscreen();
+        } else if (e.key === 'Escape') {
+          document.getElementById('slideViewport')?.classList.remove('is-css-fullscreen');
         }
       });
 

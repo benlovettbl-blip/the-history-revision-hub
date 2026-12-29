@@ -751,7 +751,9 @@ export async function renderArcadeView(options = {}) {
     const activeDisplayMeta = activeGameDef ? getArcadeGameMeta(activeGameDef, isKs2Context) : null;
     const shortGameTitle = activeDisplayMeta ? activeDisplayMeta.title.split(':')[0] : 'Games Hub';
     const canFullscreen =
-      typeof document !== 'undefined' && Boolean(document.fullscreenEnabled || document.webkitFullscreenEnabled);
+      (typeof window === 'undefined' || window.innerWidth > 932) &&
+      typeof document !== 'undefined' &&
+      Boolean(document.fullscreenEnabled || document.webkitFullscreenEnabled);
     const isFullscreenNow =
       typeof document !== 'undefined' && Boolean(document.fullscreenElement || document.webkitFullscreenElement);
 
@@ -1065,6 +1067,7 @@ export async function renderArcadeView(options = {}) {
       if (isFs) {
         exitBrowserFullscreenIfActive();
       } else {
+        if (typeof window !== 'undefined' && window.innerWidth <= 932) return;
         const root = document.documentElement;
         if (root.requestFullscreen) root.requestFullscreen().catch(() => {});
         else if (root.webkitRequestFullscreen) root.webkitRequestFullscreen();
