@@ -1,0 +1,642 @@
+{
+  "unitId": "cie_russia",
+  "schemaVersion": "v1-card-backs-1to1",
+  "lessons": {
+    "lesson_1": [
+      [
+        {
+          "title": "Nicholas II ruled alone",
+          "detail": "In 1905, **Tsar Nicholas II** ruled Russia through divine right without an elected parliament, refusing to share power with **ministers or voters**.",
+          "link": "Refusing reform trapped an updating society under outdated personal rule."
+        },
+        {
+          "title": "Okhrana & censorship",
+          "detail": "The **Okhrana secret police**, loyal Cossacks, and strict newspaper censorship silenced critics through arrest, brutal prison terms, and **exile to Siberia**.",
+          "link": "Harsh policing hid anger briefly while pushing determined opponents underground."
+        },
+        {
+          "title": "Vast empire, weak rail",
+          "detail": "Frozen tundra, wide steppes, dirt roads, and **weak railway lines** made ruling millions across one-sixth of the earth **slow and difficult**.",
+          "link": "Poor transport slowed armies and worsened shortages during every national crisis."
+        }
+      ],
+      [
+        {
+          "title": "Four-fifths peasants",
+          "detail": "About **four-fifths of Russians** were peasants inside mir communes, still paying heavy **redemption taxes** for scattered strips of poor farmland.",
+          "link": "Hunger and growing debt sparked barn burnings and local land seizures."
+        },
+        {
+          "title": "11-hour factory shifts",
+          "detail": "Inside giant plants like **Putilov metalworks**, workers laboured eleven hours daily for low wages and slept inside damp, **overcrowded city barracks**.",
+          "link": "Banned unions and shared misery helped revolutionary leaflets spread quickly."
+        },
+        {
+          "title": "Ethnic minority anger",
+          "detail": "Over half the empire were **ethnic minorities** facing forced Russification in schools. Jewish communities suffered harsh laws and violent **state-tolerated pogroms**.",
+          "link": "Cruel discrimination turned millions of non-Russians firmly against Tsarist rule."
+        }
+      ],
+      [
+        {
+          "title": "Liberals sought vote",
+          "detail": "Middle-class **Liberals**, including future Kadets and Octobrists, pressed peacefully for civil liberties, honest ministers, and an **elected national parliament** without revolution.",
+          "link": "Ignoring moderate reformers drove frustrated citizens toward bolder radical parties."
+        },
+        {
+          "title": "SRs backed peasants",
+          "detail": "The **Social Revolutionaries** demanded landlords' estates go directly to peasants. Radical wings also carried out **political assassinations** against hated ministers.",
+          "link": "Rural backing gave SRs huge support across Russia's impoverished countryside."
+        },
+        {
+          "title": "Bolsheviks vs Mensheviks",
+          "detail": "In 1903, Marxists split in two: **Mensheviks** built a broad mass party while Lenin's **Bolsheviks** kept tight, secretive professional revolutionaries.",
+          "link": "Tight discipline later helped Bolsheviks act swiftly when crisis struck."
+        }
+      ]
+    ],
+    "lesson_2": [
+      [
+        {
+          "title": "Russo-Japanese defeat",
+          "detail": "In 1904–05, modern Japan crushed Russia's army and sank its **Baltic fleet at Tsushima**, exposing **incompetent Tsarist leadership** and driving food prices higher.",
+          "link": "Humiliating military defeat destroyed respect for the Tsar's government abroad."
+        },
+        {
+          "title": "Bloody Sunday (1905)",
+          "detail": "On 22 January 1905, **Father Gapon** led peaceful workers carrying icons to the Winter Palace. Soldiers opened fire, **killing over a hundred**.",
+          "link": "Shootings shattered popular faith in Nicholas as a kindly Little Father."
+        },
+        {
+          "title": "Potemkin & Oct strike",
+          "detail": "In June 1905, **battleship Potemkin** sailors mutinied, before October's crippling **general strike** froze railways, telegraphs, banks, and major factories nationwide.",
+          "link": "Paralysing the entire empire forced Nicholas to offer urgent concessions."
+        }
+      ],
+      [
+        {
+          "title": "October Manifesto (1905)",
+          "detail": "Advised by **Sergei Witte**, Nicholas signed the October Manifesto promising free speech, trade unions, and an elected **State Duma parliament**.",
+          "link": "Moderate Liberals accepted these pledges and broke away from angry workers."
+        },
+        {
+          "title": "Fundamental Laws (1906)",
+          "detail": "Once troops returned from Japan, Nicholas issued the **1906 Fundamental Laws**, reclaiming supreme autocratic power, army command, and the right to **dissolve Dumas**.",
+          "link": "Clawed-back powers proved royal promises had never created real democracy."
+        },
+        {
+          "title": "Four limited Dumas",
+          "detail": "Nicholas shut the **first two Dumas** quickly for demanding land reform. Rigged voting let wealthy nobles control the **Third and Fourth Dumas**.",
+          "link": "Limited parliaments passed modest reforms without ever checking royal authority."
+        }
+      ],
+      [
+        {
+          "title": "1,100+ hanged by courts",
+          "detail": "Prime Minister **Pyotr Stolypin** used swift field courts to hang over **1,100 suspects**, earning the hangman's noose the nickname Stolypin's necktie.",
+          "link": "Fear crushed open revolt briefly while deepening quiet hatred across towns."
+        },
+        {
+          "title": "Stolypin land reforms",
+          "detail": "Stolypin allowed peasants to leave village communes and buy **private farmland**, hoping richer **kulak farmers** would become loyal defenders of Tsarism.",
+          "link": "Most villagers remained too poor before Stolypin was murdered in 1911."
+        },
+        {
+          "title": "Lena Goldfields (1912)",
+          "detail": "In April 1912, troops fired on striking Siberian miners at **Lena Goldfields**, killing over **two hundred protesters** and sparking fierce city outrage.",
+          "link": "Strikes surged past two million lost days right before war erupted."
+        }
+      ]
+    ],
+    "lesson_3": [
+      [
+        {
+          "title": "Shell & boot shortages",
+          "detail": "After crushing defeats at **Tannenberg**, 1915 left Russian armies facing severe **shell and boot shortages**, forcing unarmed troops to scavenge rifles.",
+          "link": "Terrible equipment destroyed morale among millions of poorly trained peasant recruits."
+        },
+        {
+          "title": "Transport breakdown",
+          "detail": "Military trains monopolised weak railways while farm horses vanished to the front. **Grain rotted at stations** while big cities ran **dangerously short**.",
+          "link": "Broken transport turned rural harvests into deadly urban bread queues."
+        },
+        {
+          "title": "Inflation & food queues",
+          "detail": "Heavy money printing unleashed **fierce inflation**, turning ordinary bread loaves into luxuries. Freezing workers queued for hours outside **empty Petrograd bakeries**.",
+          "link": "Daily cold and hunger turned desperate crowds sharply against the crown."
+        }
+      ],
+      [
+        {
+          "title": "Tsar taking command",
+          "detail": "In August 1915, **Nicholas II** personally took command of Russia's armies at the front, tying his own name to **every retreat and loss**.",
+          "link": "Leaving Petrograd left no buffer between the Tsar and public blame."
+        },
+        {
+          "title": "German-born Alexandra",
+          "detail": "Left governing the capital, **German-born Tsarina Alexandra** faced wild rumours of treason. Citizens despised her clumsy choices and **constant minister sackings**.",
+          "link": "Suspicion against the royal household destroyed respect even among loyal nobles."
+        },
+        {
+          "title": "Rasputin's influence",
+          "detail": "Siberian healer **Grigori Rasputin** calmed the heir's haemophilia, winning huge influence over Alexandra. Disgusted nobles **murdered him** in December 1916.",
+          "link": "Scandals surrounding Rasputin poisoned the Romanov reputation beyond any repair."
+        }
+      ],
+      [
+        {
+          "title": "Women's Day strikes",
+          "detail": "On 8 March 1917, textile workers walked out on **International Women's Day** demanding bread. Within two days, **200,000 strikers** flooded Petrograd.",
+          "link": "Bread marches quickly turned into open demands to overthrow the Tsar."
+        },
+        {
+          "title": "Garrison mutiny (1917)",
+          "detail": "On 12 March, peasant recruits inside the **Volynsky regiment** refused orders to shoot protesters. Mutiny swept barracks, arming workers and **burning police stations**.",
+          "link": "Losing loyal soldiers left Nicholas completely defenceless inside his own capital."
+        },
+        {
+          "title": "Nicholas II abdicated",
+          "detail": "Rebels halted his train at **Pskov** while top generals urged retreat. On **15 March 1917**, Nicholas abdicated, ending three centuries of Romanovs.",
+          "link": "Isolated by everyone, Tsarist autocracy collapsed without one loyal battle."
+        }
+      ]
+    ],
+    "lesson_4": [
+      [
+        {
+          "title": "Provisional Government",
+          "detail": "Former Duma politicians formed the unelected **Provisional Government** to run Russia until elections. Freeing prisoners and press ironically helped **bold critics organise**.",
+          "link": "Lacking democratic backing weakened ministers whenever serious street crises erupted."
+        },
+        {
+          "title": "Soviet & Order No. 1",
+          "detail": "The elected **Petrograd Soviet** controlled railways, post, and supplies. Its famous **Order No. 1** told troops to obey ministers only with Soviet approval.",
+          "link": "Stripping army command left the Provisional Government powerless in reality."
+        },
+        {
+          "title": "War & land delays",
+          "detail": "Honouring Allied loans kept Russia fighting **Kerensky's failed June offensive**, while delaying land reform pushed angry peasants to **seize noble estates** anyway.",
+          "link": "Stubborn delays turned both soldiers and villagers firmly against ministers."
+        }
+      ],
+      [
+        {
+          "title": "Lenin's April Theses",
+          "detail": "Arriving in April 1917 aboard a **sealed German train**, Vladimir Lenin issued his radical **April Theses**, demanding an immediate second revolution.",
+          "link": "Refusing compromise sharply separated Bolsheviks from cautious moderate socialist rivals."
+        },
+        {
+          "title": "Peace, Bread, Land",
+          "detail": "Lenin boiled urgent needs into **three memorable words**: Peace for troops, Bread for cities, and Land for peasants, printed daily inside **Pravda**.",
+          "link": "Plain, bold promises won rapid support across hungry barracks and factories."
+        },
+        {
+          "title": "All Power to Soviets",
+          "detail": "Rejecting cooperation with ministers, Lenin demanded **All Power** to the **Soviets** immediately, targeting the councils where workers and soldiers already trusted delegates.",
+          "link": "Direct slogans positioned Bolsheviks as the obvious alternative when ministers failed."
+        }
+      ],
+      [
+        {
+          "title": "July Days setback",
+          "detail": "After chaotic **July Days** armed protests failed, Kerensky shut Pravda, arrested Trotsky, and drove **Lenin disguised into Finland**, briefly crippling the Bolsheviks.",
+          "link": "By mid-summer, Bolshevik leaders looked beaten and close to collapse."
+        },
+        {
+          "title": "Kornilov Affair (Aug)",
+          "detail": "In August 1917, **General Kornilov** marched toward Petrograd to crush Soviets. Panicking, Kerensky freed jailed Bolsheviks and handed **rifles to factory workers**.",
+          "link": "Asking rivals for rescue ruined Kerensky and made Bolsheviks look heroic."
+        },
+        {
+          "title": "Bolshevik Red Guards",
+          "detail": "Bolshevik **Red Guards** and rail workers halted Kornilov without battle. By September, **Bolshevik majorities** won control of both Petrograd and Moscow Soviets.",
+          "link": "Armed workers and Soviet majorities made an autumn coup achievable."
+        }
+      ]
+    ],
+    "lesson_5": [
+      [
+        {
+          "title": "Trotsky led the MRC",
+          "detail": "While Lenin pushed urgency, **Leon Trotsky** carefully planned every move as head of the **Military Revolutionary Committee**, commanding disciplined Red Guard squads.",
+          "link": "Thorough coordination turned a risky minority coup into swift success."
+        },
+        {
+          "title": "Petrograd seized (Nov)",
+          "detail": "Overnight on **6–7 November 1917**, Red Guards quietly captured Petrograd's bridges, rail stations, telegraph offices, and **State Bank** with minimal fighting.",
+          "link": "Controlling key chokepoints paralysed resistance before ministers even noticed."
+        },
+        {
+          "title": "Winter Palace stormed",
+          "detail": "After the **cruiser Aurora** fired a blank shell, Red Guards entered the weakly guarded **Winter Palace**, finding Kerensky had already fled safely.",
+          "link": "Low casualties let Bolsheviks announce power triumphantly to Soviet delegates."
+        }
+      ],
+      [
+        {
+          "title": "Sovnarkom cabinet ruled",
+          "detail": "Lenin formed a Bolshevik cabinet called **Sovnarkom**, governing directly by decree without waiting for elections while **banning rival newspapers** swiftly.",
+          "link": "Ruling by decree bypassed parliamentary opposition from the very first week."
+        },
+        {
+          "title": "Land & peace decrees",
+          "detail": "Early decrees legalised **peasant land seizures**, called for an immediate ceasefire, granted an **eight-hour workday**, and promised workers real factory control.",
+          "link": "Delivering urgent promises secured vital patience during the chaotic transition."
+        },
+        {
+          "title": "Cheka terror began",
+          "detail": "In December 1917, **Felix Dzerzhinsky** launched the **Cheka secret police** to hunt suspected enemies, pairing fear directly alongside hopeful early decrees.",
+          "link": "Secret police intimidation became permanent machinery inside the new state."
+        }
+      ],
+      [
+        {
+          "title": "Assembly closed (1918)",
+          "detail": "Free elections gave SRs **370 seats** against just **175 for Bolsheviks**. On 18 January 1918, armed sailors locked the Constituent Assembly shut.",
+          "link": "Crushing elected deputies proved Lenin valued dictatorship over popular votes."
+        },
+        {
+          "title": "Brest-Litovsk Treaty",
+          "detail": "On **3 March 1918**, Lenin forced Russia to sign **Brest-Litovsk**, surrendering one-third of its people and over half of its industry.",
+          "link": "Harsh losses ended foreign war while angering nationalists and Allied powers."
+        },
+        {
+          "title": "Capital moved to Moscow",
+          "detail": "With German troops dangerously close to Petrograd, Lenin relocated government inland inside **Moscow's walled Kremlin** during March 1918 as **White armies gathered**.",
+          "link": "Retreating inland helped secure Russia's central heartland ahead of civil war."
+        }
+      ]
+    ],
+    "lesson_6": [
+      [
+        {
+          "title": "Whites, Greens, Allies",
+          "detail": "White generals **Kolchak, Denikin, and Yudenich**, peasant Greens, and **Allied troops** attacked separately from distant borders without unified aims or coordination.",
+          "link": "Bitter divisions let Bolshevik posters brand Whites as foreign puppets."
+        },
+        {
+          "title": "5m Red Army (Trotsky)",
+          "detail": "Travelling by armoured train, **Trotsky** forged a **five-million-strong Red Army**, hiring ex-Tsarist officers under commissars with hostages guarding loyalty.",
+          "link": "Central railways and iron discipline repeatedly beat scattered enemy forces."
+        },
+        {
+          "title": "Cheka Red Terror",
+          "detail": "After an August 1918 attack wounded Lenin, the **Cheka** shot tens of thousands without trial. Ex-Tsar Nicholas II died at **Ekaterinburg** earlier.",
+          "link": "Brutal terror crushed internal spying and eliminated rival monarchist rallying points."
+        }
+      ],
+      [
+        {
+          "title": "Grain requisitioning",
+          "detail": "Under **War Communism**, the state banned private trade and sent armed squads into villages seizing **surplus peasant grain** to feed Red armies.",
+          "link": "Stealing harvests drove desperate farmers to slash planting areas drastically."
+        },
+        {
+          "title": "5m Volga famine (1921)",
+          "detail": "Less planting combined with severe drought sparked the **1921 Volga famine**, killing roughly **five million people** and fuelling fierce Tambov revolts.",
+          "link": "Widespread starvation revealed War Communism could never sustain peaceful recovery."
+        },
+        {
+          "title": "Kronstadt mutiny (1921)",
+          "detail": "In March 1921, once-loyal **Kronstadt sailors** demanded free Soviets and fairer peasant rights. Trotsky attacked across **frozen sea ice** near Finland.",
+          "link": "Rebellion by trusted allies shocked Lenin into reversing harsh economic policies."
+        }
+      ],
+      [
+        {
+          "title": "New Economic Policy",
+          "detail": "At the March 1921 congress, Lenin launched the **NEP**, ending grain seizures for a fixed tax while keeping **heavy industry state-owned**.",
+          "link": "Modest farming profits quickly brought food back onto empty city shelves."
+        },
+        {
+          "title": "Nepmen & recovery",
+          "detail": "Private traders called **Nepmen** reopened small shops and lively street markets, sparking **partial economic recovery** even as strict bans outlawed party factions.",
+          "link": "Compromise revived trade while preserving total Communist monopoly over politics."
+        },
+        {
+          "title": "USSR created (1922)",
+          "detail": "In December 1922, Bolshevik republics united into the **USSR**, creating one federal state just over a year before **Lenin died in 1924**.",
+          "link": "Lenin's death quickly opened a ruthless contest for supreme Soviet power."
+        }
+      ]
+    ],
+    "lesson_7": [
+      [
+        {
+          "title": "Lenin's Testament hid",
+          "detail": "Before dying, Lenin's private **Testament** warned comrades to sack Stalin, yet it criticised **Trotsky and other rivals** too, so leaders hid it.",
+          "link": "Mutual jealousy saved Stalin's career at the most dangerous moment."
+        },
+        {
+          "title": "Funeral trick (1924)",
+          "detail": "Stalin posed as chief mourner swearing loyalty to Lenin, while **Trotsky missed the funeral**—reportedly misled on its date—looking **cold and arrogant**.",
+          "link": "Clever staging handed Stalin vital public sympathy over his flashy rival."
+        },
+        {
+          "title": "General Secretary role",
+          "detail": "Mocked as a dull clerk, **Stalin** used his 1922 **General Secretary** post to hire, promote, and expel party officials across every republic.",
+          "link": "Flooding congresses with loyal newcomers guaranteed Stalin won crucial votes."
+        }
+      ],
+      [
+        {
+          "title": "Socialism in One Country",
+          "detail": "Stalin argued the USSR could build a **strong, self-sufficient nation** inside its own borders without waiting for **foreign communist revolutions** abroad.",
+          "link": "Confident domestic focus stirred patriotic pride among ordinary party delegates."
+        },
+        {
+          "title": "Permanent Revolution",
+          "detail": "Trotsky insisted Soviet survival required **Permanent Revolution** spreading rapidly across wealthy industrial Europe, warning **isolation** would crush Russia's backward economy.",
+          "link": "Many feared Trotsky's ambitious idea meant endless risky foreign warfare."
+        },
+        {
+          "title": "Patriotic weary appeal",
+          "detail": "After world war, civil war, and famine, **exhausted citizens** craved safety and peace at home, preferring Stalin's **practical promise** over foreign crusades.",
+          "link": "Reading the public mood helped Stalin isolate smarter ideological opponents."
+        }
+      ],
+      [
+        {
+          "title": "Used Zinoviev & Kamenev",
+          "detail": "First Stalin teamed with **Zinoviev and Kamenev** to dismiss Trotsky as War Commissar in 1925, then flipped sides to **expel them** in 1927.",
+          "link": "Using Lenin's 1921 faction ban made crushing rivals look loyal."
+        },
+        {
+          "title": "Flipped to stop Bukharin",
+          "detail": "After backing the NEP with **Nikolai Bukharin**, Stalin suddenly reversed course in 1928, demanding rapid industry and branding Bukharin a **traitor**.",
+          "link": "Switching positions left Right leaders outnumbered inside party voting halls."
+        },
+        {
+          "title": "Politburo dominated",
+          "detail": "In 1929, Stalin removed Bukharin from **Pravda and the Politburo** while **exiling Trotsky abroad**, standing completely unchallenged by December 1929.",
+          "link": "Systematic manoeuvring placed the entire Soviet state inside Stalin's grip."
+        }
+      ]
+    ],
+    "lesson_8": [
+      [
+        {
+          "title": "Kirov killed (1934)",
+          "detail": "On 1 December 1934, a gunman murdered popular Leningrad chief **Sergei Kirov**. Stalin instantly passed emergency laws for **secret trials and executions**.",
+          "link": "Whether Stalin planned it or not, Kirov's death ignited nationwide purges."
+        },
+        {
+          "title": "Show Trials (1936–38)",
+          "detail": "Three public **Moscow Show Trials** forced top veterans to confess fake plots of spying and sabotage after **sleepless beatings** and family threats.",
+          "link": "Staged guilt fooled foreign reporters and terrified millions watching from home."
+        },
+        {
+          "title": "Old Bolsheviks removed",
+          "detail": "Executing **Zinoviev, Kamenev, and Bukharin** wiped out the Old Bolsheviks who remembered Lenin's party, replacing peers with **timid, unquestioning Stalin loyalists**.",
+          "link": "Clearing old comrades erased anyone able to challenge Stalin's rewritten past."
+        }
+      ],
+      [
+        {
+          "title": "35,000 officers purged",
+          "detail": "In 1937–38, Stalin shot **Marshal Tukhachevsky**, three of five Marshals, most admirals, and purged roughly **35,000 Red Army officers** fearing coups.",
+          "link": "Gutting skilled commanders left Soviet forces badly weakened before Nazi invasion."
+        },
+        {
+          "title": "Yezhov & NKVD quotas",
+          "detail": "Ruthless chief **Nikolai Yezhov** enforced regional NKVD arrest quotas. Torture forced victims to betray neighbours, poisoning **families, schools, and workplaces** alike.",
+          "link": "Fear of the midnight knock destroyed trust throughout ordinary Soviet society."
+        },
+        {
+          "title": "700,000+ shot (1937–38)",
+          "detail": "Mass executions shot over **700,000 citizens** during 1937–38 alone before Stalin scapegoated Yezhov, installing **Lavrentiy Beria** and executing Yezhov himself.",
+          "link": "Sacrificing his own enforcer hid Stalin's personal signature on execution lists."
+        }
+      ],
+      [
+        {
+          "title": "Gulag camp network",
+          "detail": "Millions sentenced to ten or twenty years vanished inside the **Gulag system**, a vast network of **forced-labour camps** run by secret police.",
+          "link": "Silent disappearance terrorised surviving relatives into total outward political obedience."
+        },
+        {
+          "title": "Siberia & far north",
+          "detail": "Sprawling across freezing **Siberia and Kolyma** in the Arctic north, barbed-wire camps trapped prisoners far from cities inside **unforgiving sub-zero wilderness**.",
+          "link": "Extreme remoteness hid massive innocent suffering cleanly from ordinary townspeople."
+        },
+        {
+          "title": "Starvation & slave work",
+          "detail": "With crude picks and tiny rations, inmates dug **gold, coal, and canals**. Frostbite, disease, and cruel guards turned terms into **slow deaths**.",
+          "link": "Expendable slave labour fed Stalin's brutal push for rapid heavy industry."
+        }
+      ]
+    ],
+    "lesson_9": [
+      [
+        {
+          "title": "Cult of personality",
+          "detail": "Stalin's **cult of personality** hailed him as Father of Nations across banners, statues, and **Stalingrad**, demanding timed applause nobody dared stop.",
+          "link": "Daily worship transformed a cautious dictator into a godlike national hero."
+        },
+        {
+          "title": "Erased photos & history",
+          "detail": "Censors practised systematic **rewriting of history**, airbrushing disgraced rivals like **Yezhov and Trotsky** out of photographs while inventing Stalin beside Lenin.",
+          "link": "Erasing rivals helped Stalin claim unbroken wisdom from 1917 onward."
+        },
+        {
+          "title": "Socialist Realism art",
+          "detail": "Banning modern art, **Glavlit** enforced cheerful **Socialist Realism** showing smiling workers and happy peasants guided by Stalin, silencing nervous writers and composers.",
+          "link": "Uniform optimistic images hid harsh queues and terror behind bright paint."
+        }
+      ],
+      [
+        {
+          "title": "Strict schools & exams",
+          "detail": "Stalin restored strict uniforms, exams, and Stalinist textbooks. **Literacy surged past 80%**, teaching loyalty to the party **above family ties**.",
+          "link": "Rising literacy spread state newspapers and party slogans even more widely."
+        },
+        {
+          "title": "Pioneers & Komsomol",
+          "detail": "Children joined red-scarfed **Young Pioneers** for camps and patriotic songs, then entered **Komsomol**, where volunteering unlocked prized university and party jobs.",
+          "link": "Youth clubs rewarded obedient teenagers while shaping loyal future Soviet officials."
+        },
+        {
+          "title": "Orthodox Church attacked",
+          "detail": "Godless militants closed churches, shot priests, and dynamited Moscow's **grand Christ Cathedral**. Yet **over half declared belief** in the 1937 census.",
+          "link": "Private faith quietly survived despite ferocious campaigns to wipe out religion."
+        }
+      ],
+      [
+        {
+          "title": "1936 Constitution",
+          "detail": "Unveiled in December 1936, the **Soviet Constitution** proudly guaranteed work, healthcare, education, and equal rights across **all republics** and sexes.",
+          "link": "Glossy promises served mainly to impress nervous Western democracies facing Hitler."
+        },
+        {
+          "title": "Promised free speech",
+          "detail": "Written clauses pledged **free speech, press, religion**, and secret ballots—right as Great Purge terror reached its peak and **NKVD arrests multiplied**.",
+          "link": "Citizens claiming constitutional rights risked instant arrest for anti-Soviet agitation."
+        },
+        {
+          "title": "One-party dictatorship",
+          "detail": "Only **Communist Party candidates** could stand for election, turning secret ballots into **one-name rubber stamps** backing a ruthless one-party dictatorship.",
+          "link": "Democratic language disguised total personal power rather than limiting Stalin."
+        }
+      ]
+    ],
+    "lesson_10": [
+      [
+        {
+          "title": "1927–28 grain crises",
+          "detail": "Peasants refused to sell grain at low state prices when shops lacked tools and clothes, triggering **sharp 1927–28 grain crises** that alarmed Moscow.",
+          "link": "Falling deliveries convinced Stalin market farming threatened industrial plans."
+        },
+        {
+          "title": "Feed industrial cities",
+          "detail": "Stalin feared hungry factory towns would stall his **Five-Year Plans**. Collective farms promised reliable **state grain collections** and freed spare rural labour.",
+          "link": "Securing cheap bread kept millions of new urban workers building industry."
+        },
+        {
+          "title": "Export grain for tools",
+          "detail": "Selling **surplus grain abroad** earned hard cash to buy vital **foreign factory machinery** and steel, funding rapid industrialisation without western loans.",
+          "link": "Prioritising foreign machines drove ruthless exports even when crops ran short."
+        }
+      ],
+      [
+        {
+          "title": "Dekulakisation terror",
+          "detail": "From December 1929, OGPU police enforced **dekulakisation**, seizing homes even from owners of **two cows** and deporting families to barren Siberia.",
+          "link": "Purging skilled farmers destroyed practical farming experience across Russia's villages."
+        },
+        {
+          "title": "Kolkhoz collective farms",
+          "detail": "Huge **kolkhoz farms** stripped peasants of private land and horses, paying tiny workday shares only after Moscow took quotas and **tractor fees**.",
+          "link": "Zero real ownership killed rural motivation to grow strong harvests."
+        },
+        {
+          "title": "Cattle & horses halved",
+          "detail": "Furious peasants launched **bab'i bunty protests** and slaughtered animals rather than surrender them. By 1933, Soviet **cattle and horses halved**.",
+          "link": "Losing vital plough horses crippled Soviet farming output for ten years."
+        }
+      ],
+      [
+        {
+          "title": "Ukraine Holodomor",
+          "detail": "Refusing to lower grain quotas, Stalin sealed Ukraine's borders while squads seized **seed grain**. Ukrainians remember this man-made **Holodomor** tragedy bitterly.",
+          "link": "Trap borders stopped starving families from reaching bread in nearby cities."
+        },
+        {
+          "title": "Kazakhstan lost a third",
+          "detail": "Destructive collectivisation swept nomadic herders across **Kazakhstan**, wiping out **over a third** of its people alongside devastation across southern Russia.",
+          "link": "Catastrophic hunger destroyed traditional ways of life across entire Soviet republics."
+        },
+        {
+          "title": "4m to 7m starved",
+          "detail": "During **1932–33**, roughly **four to seven million** died while exports continued. Over 95 per cent of farmland lay collectivised by 1939.",
+          "link": "Stalin won total farm control directly at the cost of mass death."
+        }
+      ]
+    ],
+    "lesson_11": [
+      [
+        {
+          "title": "Gosplan set quotas",
+          "detail": "Central planners at **Gosplan** set staggering five-year targets for every mine and factory, forcing **heavy industry** ahead of shoes or coats.",
+          "link": "Strict top-down command shifted national resources rapidly toward raw production."
+        },
+        {
+          "title": "1st, 2nd & 3rd Plans",
+          "detail": "The **1928–32 plan** built heavy base, 1933–37 added railways and tractors, and **1938–41** switched urgently toward tanks and modern aircraft.",
+          "link": "Escalating war fears refocused Soviet factories before Nazi invasion hit."
+        },
+        {
+          "title": "Coal, steel & oil boom",
+          "detail": "Quotas prioritised **coal, iron, and steel** plus oil and electricity so Russia could catch capitalist rivals in ten years without **foreign suppliers**.",
+          "link": "Building self-sufficient fuel and metal unlocked dramatic defence strength later."
+        }
+      ],
+      [
+        {
+          "title": "Magnitogorsk steel city",
+          "detail": "Built on frozen steppe east of the **Urals**, **Magnitogorsk** grew rapidly with foreign engineers into a giant steelworks feeding tank factories safely.",
+          "link": "Distant eastern factories survived when Nazi armies overran western Russia."
+        },
+        {
+          "title": "Dnieproges & Belomor",
+          "detail": "The huge **Dnieproges dam** lit Ukraine, yet Gulag inmates dug the shallow **Belomor Canal** in twenty months, leaving 12,000–25,000 dead.",
+          "link": "Showpiece power dams contrasted starkly with wasteful, deadly forced-labour canals."
+        },
+        {
+          "title": "Stakhanovite heroes",
+          "detail": "Propaganda celebrated miner **Alexei Stakhanov**, claiming **102 tonnes of coal** in one 1935 shift. Stakhanovites earned medals, bonuses, and bigger apartments.",
+          "link": "Record quotas pushed exhausting speed-ups that angered tired ordinary coworkers."
+        }
+      ],
+      [
+        {
+          "title": "Coal 35m to 166m t",
+          "detail": "From 1928 to 1940, **coal rose sharply** from 35 to 166 million tonnes, steel topped 18 million, oil tripled, and **electricity grew tenfold**.",
+          "link": "Even allowing for inflated figures, heavy output transformed Soviet power rapidly."
+        },
+        {
+          "title": "1941 T-34 survival",
+          "detail": "Remote Ural plants and hydro power let Russia mass-produce rugged **T-34 tanks and aircraft**, stopping **Germany's 1941 invasion** from succeeding.",
+          "link": "Cruel 1930s industrial sacrifice gave the Red Army survival strength."
+        },
+        {
+          "title": "Waste & shoddy goods",
+          "detail": "Fearing arrest as wreckers, bosses bribed suppliers and chased **raw numbers over quality**, churning out **broken tractors, fragile steel**, and leaky shoes.",
+          "link": "Everyday shortages and fatal accidents exposed the steep human cost."
+        }
+      ]
+    ],
+    "lesson_12": [
+      [
+        {
+          "title": "Rationing & poor flats",
+          "detail": "City newcomers crowded **shared kommunalka flats** with one kitchen per floor, while strict **food rationing** dragged on painfully until 1935.",
+          "link": "Rapid factory building left basic family housing far behind booming towns."
+        },
+        {
+          "title": "Passports began (1932)",
+          "detail": "December 1932's **internal passports** stopped workers switching jobs, while peasants received none. By 1940, **twenty minutes late** risked pay cuts or prison.",
+          "link": "Strict rules trapped workers like serfs and silenced independent trade unions."
+        },
+        {
+          "title": "Moscow Metro pride",
+          "detail": "Opening in 1935, the glittering **marble Moscow Metro** dazzled riders as palaces for the people alongside **free clinics** and cheap canteens.",
+          "link": "Striking collective achievements stirred real pride despite tight everyday hardships."
+        }
+      ],
+      [
+        {
+          "title": "Women in heavy industry",
+          "detail": "By 1939, women formed **over two-fifths** of factory workers, driving tractors and qualifying as engineers and doctors—careers unthinkable **under the Tsar**.",
+          "link": "Rapid industrialisation opened major new professions to millions of Soviet women."
+        },
+        {
+          "title": "Childcare & unequal pay",
+          "detail": "State **childcare and maternity care** plus equal education expanded opportunities dramatically, yet **unequal pay persisted** and men kept almost every top post.",
+          "link": "Real social progress still fell well short of full workplace equality."
+        },
+        {
+          "title": "Great Retreat (1936)",
+          "detail": "Alarmed by low births, Stalin's **Great Retreat** outlawed **abortion in 1936**, made divorce costly, and rewarded motherhood beside exhausting factory double shifts.",
+          "link": "Traditional family pressures returned heavily atop women's full industrial workloads."
+        }
+      ],
+      [
+        {
+          "title": "Russification (1938)",
+          "detail": "From 1938, **Russian became compulsory** inside every Soviet school, while **Cyrillic script** replaced Latin or Arabic alphabets across non-Russian republics nationwide.",
+          "link": "Reversing early Bolshevik policy echoed Tsarist control over minority cultures."
+        },
+        {
+          "title": "Minority repression",
+          "detail": "Local **poets, teachers, and leaders** celebrating national heritage faced swift purges, arrests, and execution as Moscow crushed **independent regional identities**.",
+          "link": "Silencing respected cultural voices discouraged borderlands from resisting central rule."
+        },
+        {
+          "title": "172,000 Koreans moved",
+          "detail": "In 1937, NKVD trains deported roughly **172,000 Soviet Koreans** from the Far East onto barren **Kazakhstan and Uzbekistan steppes** without warning.",
+          "link": "Mass borderland exile foreshadowed even larger wartime deportations after 1941."
+        }
+      ]
+    ]
+  }
+}

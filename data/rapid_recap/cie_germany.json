@@ -1,0 +1,1511 @@
+{
+  "schemaVersion": "v3-rapid-map-2pass",
+  "unitId": "cie_germany",
+  "unitTitle": "Germany, 1918–45",
+  "boards": [
+    "Cambridge IGCSE 0470/0977 Depth B"
+  ],
+  "designNotes": "Board-neutral Book-First v2 2-pass 1-Min Recaps (Facts -> Box-by-Box Verdict) covering all 12 lessons of Germany, 1918–45 (KT 1.1 to KT 4.3). Pure British English, zero exam-board names, mark tariffs, or meta tags inside spoken or printed strings.",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "lessonId": "lesson_1",
+      "kt": "KT 1.1",
+      "title": "Defeat in 1918, German Revolution & Weimar Constitution",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "Why Was Weimar Weak From Birth?",
+      "hookSpoken": "Why was the Weimar Republic weak from birth?",
+      "nodes": [
+        {
+          "tag": "DEFEAT & MUTINY",
+          "headline": "War Collapse & Revolution",
+          "chips": [
+            "British naval blockade",
+            "Kiel Mutiny (Oct 1918)",
+            "Kaiser Wilhelm II fled"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, wartime defeat and the British naval blockade caused mass hunger, triggering the Kiel Mutiny in October 1918 before Kaiser Wilhelm II's abdication.",
+          "judgementLine": "Ended empire abruptly without steady handover",
+          "judgementSpoken": "Most decisively, point one, sudden collapse and defeat branded the young republic weak before governing began.",
+          "boost": [
+            "2m dead, 4m wounded",
+            "Armistice (11 Nov 1918)",
+            "Scheidemann's balcony call"
+          ],
+          "boostDetails": [
+            {
+              "title": "Human Cost of the First World War",
+              "detail": "By 1918, nearly two million German soldiers were dead and four million wounded. Meanwhile, the British naval blockade cut off food, fuel, and raw materials.",
+              "link": "Hunger and grief turned exhausted civilians sharply against the Kaiser's wartime rule."
+            },
+            {
+              "title": "The Armistice (11 November 1918)",
+              "detail": "On 11 November 1918, Friedrich Ebert's envoy signed the Armistice inside a railway carriage in Compiègne Forest. Allied troops had not yet invaded German soil.",
+              "link": "Stopping the fighting saved lives, yet left many citizens shocked by sudden surrender."
+            },
+            {
+              "title": "Proclamation of the Republic",
+              "detail": "After the Kaiser abdicated on 9 November 1918, Philipp Scheidemann proclaimed a German republic from the Reichstag balcony before cheering Berlin crowds.",
+              "link": "Democracy arrived during panic rather than through calm, united national agreement."
+            }
+          ]
+        },
+        {
+          "tag": "TRAITOR MYTH",
+          "headline": "Ebert & Stab-in-the-Back",
+          "chips": [
+            "Ebert led new republic",
+            "11 Nov 1918 Armistice",
+            "Stab-in-the-back myth"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, Friedrich Ebert led the new republic, signing the 11 November 1918 Armistice, allowing nationalists to spread the stab-in-the-back myth, or Dolchstoßlegende, against democracy.",
+          "judgementLine": "Poisoned public trust from the very start",
+          "judgementSpoken": "On point two, the stab-in-the-back myth poisoned public trust and tarred democratic leaders as traitors.",
+          "boost": [
+            "Dolchstoßlegende lie",
+            "Called November Criminals",
+            "Generals shifted blame"
+          ],
+          "boostDetails": [
+            {
+              "title": "The Dolchstoßlegende Myth",
+              "detail": "Senior generals claimed the German army had never been beaten on the battlefield. They blamed civilian leaders, socialists, and Jews for betraying undefeated troops.",
+              "link": "This dishonest story hid real military defeat and undermined faith in Weimar."
+            },
+            {
+              "title": "The 'November Criminals'",
+              "detail": "Right-wing nationalists bitterly branded Friedrich Ebert and other republican politicians the 'November Criminals' for agreeing to the Armistice ceasefire.",
+              "link": "The insult followed Weimar leaders throughout the 1920s and weakened election support."
+            },
+            {
+              "title": "Generals Escaped Responsibility",
+              "detail": "In October 1918, army commanders admitted the war was lost. Yet letting civilian politicians sign peace let military elites protect their own reputations.",
+              "link": "Anti-democratic generals kept prestige while elected ministers absorbed public fury."
+            }
+          ]
+        },
+        {
+          "tag": "WEIMAR RULES",
+          "headline": "Constitution & Coalitions",
+          "chips": [
+            "President & Article 48",
+            "Proportional votes",
+            "Fragile coalitions"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, the Weimar Constitution gave the President Article 48 powers, while proportional representation votes inside the Reichstag built twenty fragile coalition governments.",
+          "judgementLine": "Split parliament during every major crisis",
+          "judgementSpoken": "On point three, proportional representation and Article 48 left coalitions divided whenever a crisis arrived.",
+          "boost": [
+            "Men & women over 20 vote",
+            "20 cabinets in 14 years",
+            "Emergency decree rule"
+          ],
+          "boostDetails": [
+            {
+              "title": "Votes for All Over 20",
+              "detail": "The new Weimar Constitution gave every man and woman over 20 the vote, including pioneer Marie Juchacz. It also protected free speech, religion, and trade unions.",
+              "link": "Fairer rights made Weimar modern, yet could not guarantee loyal voters."
+            },
+            {
+              "title": "Twenty Cabinets in Fourteen Years",
+              "detail": "Proportional representation matched Reichstag seats to national vote share. Small extremist parties entered parliament, so rival coalition partners kept splitting over taxes and welfare.",
+              "link": "Constant cabinet collapses made democracy look chaotic and unable to solve crises."
+            },
+            {
+              "title": "Article 48 Safety Net",
+              "detail": "Citizens elected a powerful President every seven years who appointed the Chancellor. Article 48 let the President suspend rights and govern by decree in emergencies.",
+              "link": "Designed to protect order, this loophole later helped leaders bypass elected deputies."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 0,
+        "headline": "Defeat Tainted Weimar First",
+        "sub": "Flawed rules struggled — sudden defeat broke trust",
+        "introSpoken": "Verdict: Defeat tainted Weimar first. Let's weigh all three.",
+        "counter": "Proportional representation and Article 48 would still have caused weak coalition governments even after an easier peace."
+      }
+    },
+    {
+      "id": "lesson_2",
+      "lessonId": "lesson_2",
+      "kt": "KT 1.2",
+      "title": "Versailles, Uprisings, Ruhr Crisis & Hyperinflation (1919–1923)",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "Why Did Crisis Rock Weimar by 1923?",
+      "hookSpoken": "Why did severe crisis rock the Weimar Republic by 1923?",
+      "nodes": [
+        {
+          "tag": "VERSAILLES",
+          "headline": "Harsh Treaty Terms",
+          "chips": [
+            "Diktat & war guilt",
+            "£6.6bn reparations bill",
+            "13% territorial losses"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Germany hated the Treaty of Versailles as a Diktat with war guilt, a 6.6 billion pound reparations bill, and 13 per cent territorial losses.",
+          "judgementLine": "Created lasting anger against elected leaders",
+          "judgementSpoken": "On point one, Versailles created bitter humiliation that nationalists blamed on Weimar ministers.",
+          "boost": [
+            "Clause 231 war guilt",
+            "Army cut to 100,000",
+            "Rhineland demilitarised"
+          ],
+          "boostDetails": [
+            {
+              "title": "Clause 231 War Guilt",
+              "detail": "Signed without German negotiators present, the Treaty of Versailles included Clause 231. It forced Germany to accept sole war guilt for starting the conflict.",
+              "link": "Nationalists rejected this label as an unfair Diktat justifying crippling financial demands."
+            },
+            {
+              "title": "100,000-Man Volunteer Army",
+              "detail": "Military terms shrank the German army to 100,000 volunteers. Germany was forbidden tanks, submarines, and military aircraft, leaving proud veterans furious.",
+              "link": "Redundant officers quickly joined hostile groups eager to overturn the republic."
+            },
+            {
+              "title": "Territorial Losses & Rhineland",
+              "detail": "Versailles took Alsace-Lorraine, the Polish Corridor, and every overseas colony. The Rhineland stayed demilitarised, removing German troops from its own western border.",
+              "link": "Losing land and resources deepened resentment and shrank vital industrial tax income."
+            }
+          ]
+        },
+        {
+          "tag": "UPRISINGS",
+          "headline": "Left & Right-Wing Threats",
+          "chips": [
+            "Spartacists & Freikorps",
+            "Kapp Putsch (1920)",
+            "Political murders"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, communist Spartacists battled the Freikorps in 1919, Wolfgang Kapp led the 1920 Kapp Putsch, and nationalist political assassinations murdered Erzberger and Rathenau.",
+          "judgementLine": "Exposed army disloyalty and weak authority",
+          "judgementSpoken": "On point two, armed revolts proved neither extremists nor army generals truly backed democracy.",
+          "boost": [
+            "Liebknecht & Luxemburg",
+            "Berlin general strike",
+            "Erzberger & Rathenau"
+          ],
+          "boostDetails": [
+            {
+              "title": "Spartacist Uprising (January 1919)",
+              "detail": "Communists Karl Liebknecht and Rosa Luxemburg tried to spark a Soviet-style revolution in Berlin. Ebert hired right-wing Freikorps ex-soldiers, who brutally killed both leaders.",
+              "link": "Crushing the left made Ebert dangerously dependent on anti-democratic armed fighters."
+            },
+            {
+              "title": "Kapp Putsch & General Strike",
+              "detail": "In March 1920, Wolfgang Kapp led Freikorps units into Berlin after Versailles ordered cuts. Regular troops refused to fire, so a workers' general strike stopped Kapp.",
+              "link": "Ordinary workers saved Weimar in four days, proving army loyalty was weak."
+            },
+            {
+              "title": "Targeted Political Assassinations",
+              "detail": "Nationalist gunmen killed Armistice signer Matthias Erzberger and Foreign Minister Walther Rathenau in 1922. Friendly right-wing judges handed killers far softer punishments than leftists.",
+              "link": "Lenient courts showed deep elite hostility toward the democratic Weimar state."
+            }
+          ]
+        },
+        {
+          "tag": "1923 RUHR CRISIS",
+          "headline": "Occupation & Hyperinflation",
+          "chips": [
+            "Ruhr occupied (Jan 1923)",
+            "Passive resistance paid",
+            "200bn-mark bread loaf"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, in January 1923, France occupied the Ruhr; Weimar paid passive resistance by printing banknotes, driving a bread loaf to 200 billion marks in hyperinflation.",
+          "judgementLine": "Wiped out savings and pushed society to collapse",
+          "judgementSpoken": "Most decisively, point three, hyperinflation wiped out middle-class savings and drove ordinary families to despair.",
+          "boost": [
+            "60,000 invading troops",
+            "Savings wiped out (1923)",
+            "Industrialists cleared debt"
+          ],
+          "boostDetails": [
+            {
+              "title": "Occupation of the Ruhr (1923)",
+              "detail": "After Germany missed coal and timber reparations deliveries, 60,000 French and Belgian troops seized the Ruhr in January 1923. They took over factories and mines.",
+              "link": "Halting Germany's richest industrial valley starved the treasury of vital output."
+            },
+            {
+              "title": "Middle-Class Savings Destroyed",
+              "detail": "Printing paper money with no gold backing triggered runaway hyperinflation. A bread loaf rose from 250 marks in January to 200 billion marks by November 1923.",
+              "link": "Pensioners and careful savers lost everything, breeding lasting hatred of Weimar."
+            },
+            {
+              "title": "Debtors Gained From Collapse",
+              "detail": "While families queued twice daily for wages before prices doubled, big industrialists paid off huge loans using worthless banknotes. Wealth shifted unfairly overnight.",
+              "link": "Economic chaos left Germany hungry, divided, and vulnerable to extreme political movements."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 2,
+        "headline": "Hyperinflation Broke Ordinary Trust",
+        "sub": "Treaty & revolts angered — 1923 ruined savings",
+        "introSpoken": "Verdict: Hyperinflation broke ordinary trust. Let's weigh all three.",
+        "counter": "The Treaty of Versailles triggered the reparations default that pulled French and Belgian soldiers into the Ruhr first."
+      }
+    },
+    {
+      "id": "lesson_3",
+      "lessonId": "lesson_3",
+      "kt": "KT 1.3",
+      "title": "Stresemann’s Recovery, Foreign Policy & Weimar Culture (1923–1929)",
+      "lens": "change_continuity",
+      "lensLabel": "RECOVERY VS CONTINUITY",
+      "hookQuestion": "How Real Was Weimar's Recovery, 1923–29?",
+      "hookSpoken": "How real was Weimar's recovery between 1923 and 1929?",
+      "nodes": [
+        {
+          "tag": "ECONOMIC RECOVERY",
+          "headline": "Currency & US Plans",
+          "chips": [
+            "Rentenmark (Nov 1923)",
+            "Dawes Plan (1924)",
+            "Young Plan (1929)"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Gustav Stresemann launched the Rentenmark in November 1923, secured US loans under the 1924 Dawes Plan, and cut reparations via the 1929 Young Plan.",
+          "judgementLine": "Restored stability swiftly after 1923 chaos",
+          "judgementSpoken": "On point one, Stresemann's new currency and American plans pulled Germany quickly back from ruin.",
+          "boost": [
+            "Backed by land assets",
+            "800m gold marks loaned",
+            "Payments cut 20 per cent"
+          ],
+          "boostDetails": [
+            {
+              "title": "The Rentenmark Ends Chaos",
+              "detail": "In August 1923, Stresemann ended passive resistance and resumed reparations. In November, he introduced the Rentenmark, backed by land and industrial assets rather than presses.",
+              "link": "Backing money with real value halted hyperinflation and restored daily shop prices."
+            },
+            {
+              "title": "Dawes Plan (1924) & Ruhr Exit",
+              "detail": "Agreed with American banker Charles Dawes, the 1924 plan lowered annual payments and unlocked 800 million gold marks in US loans. Troops soon left the Ruhr.",
+              "link": "Foreign credit restarted factories and raised jobs across German cities quickly."
+            },
+            {
+              "title": "Young Plan (1929)",
+              "detail": "The 1929 Young Plan cut total reparations by 20 per cent and stretched payments until 1988. Stresemann also won early Allied withdrawal from the Rhineland.",
+              "link": "Lighter terms eased economic pressure, though nationalists still attacked continued payments."
+            }
+          ]
+        },
+        {
+          "tag": "FOREIGN POLICY",
+          "headline": "Pacts & Respect Abroad",
+          "chips": [
+            "Locarno Pact (1925)",
+            "League of Nations (1926)",
+            "Kellogg-Briand (1928)"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, Stresemann signed the 1925 Locarno Pact, won League of Nations membership in 1926, and joined the 1928 Kellogg-Briand Pact, rebuilding trust abroad.",
+          "judgementLine": "Ended outcast status across European diplomacy",
+          "judgementSpoken": "On point two, calm treaties ended Germany's isolation and won genuine respect across Europe.",
+          "boost": [
+            "Western borders accepted",
+            "Permanent Council seat",
+            "62 nations renounced war"
+          ],
+          "boostDetails": [
+            {
+              "title": "The Locarno Pact (1925)",
+              "detail": "Germany voluntarily accepted its western borders with France and Belgium under the 1925 Locarno Pact. Earlier treaties had forced borders without German agreement.",
+              "link": "Willingly accepting western frontiers reassured France and opened fresh diplomatic talks."
+            },
+            {
+              "title": "League of Nations Membership",
+              "detail": "In 1926, Germany joined the League of Nations and received a permanent Council seat. Leaders across Europe treated Berlin as an equal partner again.",
+              "link": "Equal status boosted moderate voters while weakening nationalist claims of national humiliation."
+            },
+            {
+              "title": "Kellogg-Briand Pact (1928)",
+              "detail": "In 1928, sixty-two nations signed the Kellogg-Briand Pact, promising not to use war to settle disputes. No punishments backed the pledge, however.",
+              "link": "Goodwill ran high, yet peaceful promises gave weak protection against future aggression."
+            }
+          ]
+        },
+        {
+          "tag": "LIMITS & CULTURE",
+          "headline": "Culture & Hidden Cracks",
+          "chips": [
+            "Bauhaus, film & cabaret",
+            "Short-term US loans",
+            "Farmers & 6 coalitions"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, Golden Twenties Weimar culture sparked Bauhaus, film, cinema, cabaret, and nightlife, yet short-term foreign US loans, struggling farmers, and six coalitions left underlying weaknesses.",
+          "judgementLine": "Built recovery on fragile borrowed US loans",
+          "judgementSpoken": "Most decisively, point three, heavy reliance on short-term American loans kept recovery dangerously fragile.",
+          "boost": [
+            "Gropius, Lang & Dietrich",
+            "Dancing on a volcano",
+            "Hindenburg elected (1925)"
+          ],
+          "boostDetails": [
+            {
+              "title": "Golden Twenties Weimar Culture",
+              "detail": "Walter Gropius led Bauhaus architecture, Fritz Lang filmed Metropolis, and Marlene Dietrich thrilled Berlin cinema audiences. Jazz nightlife shocked traditional rural Germans.",
+              "link": "Creative freedom flourished in cities yet widened cultural anger among conservative voters."
+            },
+            {
+              "title": "Stresemann's 'Volcano' Warning",
+              "detail": "Booming factories and public housing depended on short-term American bank loans. Stresemann warned shortly before dying in October 1929 that Germany was 'dancing on a volcano'.",
+              "link": "If Wall Street suddenly recalled cash, Weimar businesses would collapse almost overnight."
+            },
+            {
+              "title": "Six Coalitions & Hindenburg",
+              "detail": "Six coalition governments changed between 1924 and 1929, even as Nazis polled just 2.6 per cent in 1928. Voters elected monarchist Field Marshal Hindenburg President in 1925.",
+              "link": "Underlying political divisions meant stability survived only while borrowed money kept flowing."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • CONTINUITY",
+        "winningNodeIndex": 2,
+        "headline": "Recovery Rested On Fragile Loans",
+        "sub": "Real calm abroad — borrowed cash underneath",
+        "introSpoken": "Verdict: Recovery rested on fragile loans. Let's weigh all three.",
+        "counter": "Cutting reparations and winning League of Nations respect delivered genuine progress compared with 1923 chaos."
+      }
+    },
+    {
+      "id": "lesson_4",
+      "lessonId": "lesson_4",
+      "kt": "KT 2.1",
+      "title": "Early Nazi Party, Munich Putsch & Lean Years (1919–1929)",
+      "lens": "causation",
+      "lensLabel": "3 STAGES + VERDICT",
+      "hookQuestion": "Why Did the Early Nazi Party Stay Small?",
+      "hookSpoken": "Why did the early Nazi Party stay small during the 1920s?",
+      "nodes": [
+        {
+          "tag": "DAP TO NSDAP",
+          "headline": "Hitler & 25 Points",
+          "chips": [
+            "DAP became NSDAP",
+            "Adolf Hitler led (1921)",
+            "25-Point Programme"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Adolf Hitler led the German Workers' Party from 1921, as the DAP became the NSDAP with the 1920 25-Point Programme mixing nationalism and promises.",
+          "judgementLine": "Built bold voice but stayed regional",
+          "judgementSpoken": "On point one, Hitler gave the party punchy slogans, yet appeal remained mostly Bavarian.",
+          "boost": [
+            "Anton Drexler's tiny DAP",
+            "Scrapping Versailles",
+            "SA formed in 1921"
+          ],
+          "boostDetails": [
+            {
+              "title": "Spying on the DAP (1919)",
+              "detail": "In 1919, army spy Adolf Hitler visited Anton Drexler's tiny German Workers' Party in Munich. Impressed by its anger, he joined and soon took over.",
+              "link": "Hitler's fiery speeches quickly transformed a small pub club into the noisy NSDAP."
+            },
+            {
+              "title": "The 25-Point Programme (1920)",
+              "detail": "Published in February 1920, the programme demanded scrapping Versailles and expanding German territory. It also promised pension protection and curbs on big department stores.",
+              "link": "Blending nationalist fury with populist promises attracted angry veterans, shopkeepers, and workers."
+            },
+            {
+              "title": "The SA Brownshirts (1921)",
+              "detail": "In 1921, Hitler organised the SA street fighters under Johann Ulrich Klintzsch. Uniformed ex-soldiers guarded rallies, disrupted communist meetings, and pushed membership toward 55,000 by 1923.",
+              "link": "Street discipline projected strength during chaos, yet also scared moderate middle-class voters."
+            }
+          ]
+        },
+        {
+          "tag": "MUNICH PUTSCH",
+          "headline": "Failed Coup & Mein Kampf",
+          "chips": [
+            "Munich Putsch (Nov 1923)",
+            "Lenient treason trial",
+            "Wrote Mein Kampf"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, after the November 1923 Munich Putsch, friendly judges ran a lenient treason trial, where Hitler wrote Mein Kampf inside prison before switching tactics.",
+          "judgementLine": "Failed coup reshaped strategy for later victory",
+          "judgementSpoken": "On point two, the failed putsch forced Hitler to abandon coups and target legal votes.",
+          "boost": [
+            "16 Nazis & 4 police died",
+            "Served 9 months inside",
+            "Legal path to power"
+          ],
+          "boostDetails": [
+            {
+              "title": "Gunfire at the Feldherrnhalle",
+              "detail": "On 8 November 1923, Hitler and Ludendorff pressured Bavarian leaders Kahr and Lossow at gunpoint. Next morning, armed police fired, killing sixteen Nazis and four officers.",
+              "link": "Easy defeat proved armed street coups could not overthrow the Weimar state."
+            },
+            {
+              "title": "Landsberg Fortress Sentence",
+              "detail": "Friendly right-wing judges let Hitler make patriotic speeches during his February 1924 treason trial. Sentenced to five years, he served barely nine comfortable months.",
+              "link": "National headlines turned an obscure Bavarian agitator into a famous political figure."
+            },
+            {
+              "title": "Ideas Inside Mein Kampf",
+              "detail": "Dictating Mein Kampf in Landsberg, Hitler attacked Jews and democracy while urging expansion eastwards for living space. He resolved to win power legally through elections.",
+              "link": "Switching tactics prepared the Nazis to exploit ballots instead of risky violence."
+            }
+          ]
+        },
+        {
+          "tag": "LEAN YEARS",
+          "headline": "Organisation Without Voters",
+          "chips": [
+            "Bamberg Conference, 1926",
+            "SS bodyguard (1925)",
+            "2.6% vote in 1928"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, during lean-year reorganisation, Hitler formed the SS bodyguard in 1925 and won the 1926 Bamberg Conference, yet prosperity left a 2.6 per cent 1928 vote.",
+          "judgementLine": "Good times starved extremism of desperate voters",
+          "judgementSpoken": "Most decisively, point three, Stresemann's prosperity left the reorganised Nazis stuck at tiny support.",
+          "boost": [
+            "Gaue & 100,000 members",
+            "Bamberg & loyal SS (1925)",
+            "Only 12 Reichstag seats"
+          ],
+          "boostDetails": [
+            {
+              "title": "Party Reorganisation & Gaue",
+              "detail": "Between 1924 and 1928, Hitler set up regional offices called Gaue across Germany, adding youth and women's sections. Membership climbed steadily past 100,000.",
+              "link": "Nationwide machinery stood ready to campaign fast whenever economic trouble returned."
+            },
+            {
+              "title": "Bamberg & Loyal SS (1925–26)",
+              "detail": "Hitler created the black-shirted SS in 1925 as his personal guard. At the 1926 Bamberg Conference, he silenced northern socialist rivals to lock total control.",
+              "link": "Clear authority prevented party splits and bound local branches directly to Hitler."
+            },
+            {
+              "title": "May 1928 Election Setback",
+              "detail": "Despite polished organisation, Stresemann's stable jobs and foreign pacts kept voters moderate. In May 1928, the Nazis won only 2.6 per cent and twelve seats.",
+              "link": "Radical slogans struggled while ordinary Germans enjoyed wages and improving daily life."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 2,
+        "headline": "Prosperity Starved Nazi Support",
+        "sub": "Organisation was ready — jobs blocked votes",
+        "introSpoken": "Verdict: Prosperity starved Nazi support. Let's weigh all three.",
+        "counter": "Reorganisation at Bamberg and Mein Kampf's legal strategy meant Nazis were primed to surge once depression struck."
+      }
+    },
+    {
+      "id": "lesson_5",
+      "lessonId": "lesson_5",
+      "kt": "KT 2.2",
+      "title": "Great Depression, Propaganda & Rise to Chancellor (1929–1933)",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "Why Was Hitler Appointed Chancellor?",
+      "hookSpoken": "Why was Adolf Hitler appointed Chancellor in January 1933?",
+      "nodes": [
+        {
+          "tag": "DEPRESSION",
+          "headline": "Crash & Six Million Jobless",
+          "chips": [
+            "Wall Street Crash (1929)",
+            "US loans recalled",
+            "6 million unemployed"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, the 1929 Wall Street Crash triggered the recall of American loans, leaving 6 million unemployed by 1932 and causing the rapid collapse of coalitions.",
+          "judgementLine": "Turned desperate voters sharply toward extremes",
+          "judgementSpoken": "Most decisively, point one, mass unemployment shattered faith in Weimar and opened the floodgates.",
+          "boost": [
+            "US loans recalled (1929)",
+            "1931 mass bank run",
+            "Grand Coalition fell"
+          ],
+          "boostDetails": [
+            {
+              "title": "Wall Street Recall of Loans",
+              "detail": "After the October 1929 Wall Street Crash, desperate US banks immediately demanded repayment of loans propping up German industry. Factories cut output and closed rapidly.",
+              "link": "Foreign credit dependency instantly dragged Germany's fragile economy into severe depression."
+            },
+            {
+              "title": "1931 Bank Run & Joblessness",
+              "detail": "Major German banks failed during a 1931 panic, wiping out savings again. By 1932, six million workers queued hopelessly outside state labour exchanges.",
+              "link": "Desperate families lost patience with traditional parties and listened to drastic promises."
+            },
+            {
+              "title": "Grand Coalition Collapses (1930)",
+              "detail": "In March 1930, Weimar's Grand Coalition broke apart arguing over cuts to unemployment pay. Voters abandoned democratic moderates for Nazis and communists.",
+              "link": "Parliamentary deadlock forced Germany toward emergency presidential rule and rising extremism."
+            }
+          ]
+        },
+        {
+          "tag": "PROPAGANDA & SA",
+          "headline": "Goebbels & Red Fear",
+          "chips": [
+            "Goebbels' propaganda",
+            "SA brawls & red fear",
+            "230 Nazi seats (1932)"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, Joseph Goebbels ran Nazi propaganda, Hitler's oratory soared, and SA violence, brawls, and red fear of communism lifted Nazis to 230 seats in July 1932.",
+          "judgementLine": "Won largest party yet lacked majority",
+          "judgementSpoken": "On point two, Goebbels and fear of communism won huge votes without securing overall power.",
+          "boost": [
+            "Hitler flew 5 rallies daily",
+            "400,000 SA street fighters",
+            "100 KPD seats (Nov 1932)"
+          ],
+          "boostDetails": [
+            {
+              "title": "Tailored Propaganda & Oratory",
+              "detail": "Joseph Goebbels targeted promises at every group: work for the jobless and farms for peasants. In 1932, Hitler flew nationwide holding five dramatic rallies daily.",
+              "link": "Modern campaigning made Hitler look energetic while Weimar politicians seemed tired."
+            },
+            {
+              "title": "SA Violence & 400,000 Fighters",
+              "detail": "Free uniforms and soup kitchens swelled the SA to 400,000 young men by 1932. Bloody street fights with communists killed nearly one hundred in July alone.",
+              "link": "Paradoxically, Nazi street chaos made voters crave Hitler as a tough restorer of order."
+            },
+            {
+              "title": "Rising Fear of Communism",
+              "detail": "As communist KPD support reached 100 seats in November 1932, wealthy elites feared a Soviet-style revolution. Businessmen funded Hitler to crush left-wing unions.",
+              "link": "Wealthy backing kept Nazi campaigns running while rival parties ran short of money."
+            }
+          ]
+        },
+        {
+          "tag": "INTRIGUE",
+          "headline": "Weak Chancellors & Deals",
+          "chips": [
+            "3 failed Chancellors",
+            "Backstairs intrigue",
+            "Hindenburg named Hitler"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, after three failed Chancellors, Brüning, von Papen, and von Schleicher stalled, secret backstairs intrigue led Hindenburg to name Hitler's January 1933 appointment.",
+          "judgementLine": "Handed power legally despite falling votes",
+          "judgementSpoken": "On point three, backstairs intrigue handed Hitler the top job even after Nazi votes fell.",
+          "boost": [
+            "Hunger Chancellor (1930–32)",
+            "Votes dropped to 196",
+            "30 January 1933 cabinet"
+          ],
+          "boostDetails": [
+            {
+              "title": "Stalled Article 48 Chancellors",
+              "detail": "President Hindenburg bypassed parliament using Article 48. Heinrich Brüning cut wages as the 'Hunger Chancellor', then Franz von Papen and Kurt von Schleicher lost Reichstag allies.",
+              "link": "Three failing cabinets convinced elites that Weimar needed a popular leader inside government."
+            },
+            {
+              "title": "November 1932 Vote Dip",
+              "detail": "Nazi Reichstag seats actually fell from 230 in July to 196 in November 1932. Party funds ran dangerously low, making a direct coup look unlikely.",
+              "link": "Electoral strength alone did not deliver office; elite political blunders rescued Hitler."
+            },
+            {
+              "title": "Papen's 'Corner' Gamble",
+              "detail": "Vengeful Franz von Papen struck a secret deal with Hitler, industrialists, and Hindenburg's son Oskar. With just three Nazis in cabinet, Papen boasted he could control Hitler.",
+              "link": "On 30 January 1933, Hindenburg legally appointed Hitler Chancellor, fatally underestimating him."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 0,
+        "headline": "Depression Unlocked Elite Mistakes",
+        "sub": "Crash built crowds — Papen handed over keys",
+        "introSpoken": "Verdict: Depression unlocked elite mistakes. Let's weigh all three.",
+        "counter": "Without von Papen's backstairs intrigue in January 1933, Hitler might never have become Chancellor after losing 34 seats."
+      }
+    },
+    {
+      "id": "lesson_6",
+      "lessonId": "lesson_6",
+      "kt": "KT 2.3",
+      "title": "Consolidation of Dictatorship (1933–1934)",
+      "lens": "causation",
+      "lensLabel": "3 STAGES + VERDICT",
+      "hookQuestion": "How Did Hitler Become Absolute Dictator?",
+      "hookSpoken": "How did Hitler become absolute dictator by August 1934?",
+      "nodes": [
+        {
+          "tag": "FIRE & LAWS",
+          "headline": "Emergency & Enabling Act",
+          "chips": [
+            "Reichstag Fire (1933)",
+            "March 1933 election",
+            "Enabling Act (444–94)"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Hitler exploited the Reichstag Fire for an emergency decree, pushed the March 1933 election to 43.9 per cent, and forced the Enabling Act through 444 to 94.",
+          "judgementLine": "Gave legal power to bypass parliament",
+          "judgementSpoken": "Most decisively, point one, the Enabling Act let Hitler rewrite Germany's laws without parliament.",
+          "boost": [
+            "4,000 communists jailed",
+            "43.9% vote share (1933)",
+            "Kroll Opera intimidation"
+          ],
+          "boostDetails": [
+            {
+              "title": "Reichstag Fire Emergency Decree",
+              "detail": "On 27 February 1933, police arrested Dutch communist Marinus van der Lubbe inside the burning Reichstag. Next day, Hindenburg suspended free speech, press rights, and fair trials.",
+              "link": "Emergency powers let police jail 4,000 communists ahead of crucial national voting."
+            },
+            {
+              "title": "March 1933 Election Result",
+              "detail": "Despite heavy SA intimidation and banned opposition rallies, the Nazis won 43.9 per cent in March 1933. Hitler still needed nationalist allies to change laws.",
+              "link": "Falling short of an outright majority pushed Hitler to remove parliament completely."
+            },
+            {
+              "title": "Enabling Act (23 March 1933)",
+              "detail": "Inside Berlin's Kroll Opera House, chanting SA men surrounded deputies. Communists were banned, Catholic Centre backed Hitler, and only ninety-four Social Democrats voted no.",
+              "link": "Passing 444 to 94 let Hitler make laws alone for four full years."
+            }
+          ]
+        },
+        {
+          "tag": "GLEICHSCHALTUNG",
+          "headline": "Banning Unions & Parties",
+          "chips": [
+            "Trade unions banned",
+            "One-party law (Jul 1933)",
+            "Local parliaments ended"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, Gleichschaltung banned trade unions and political parties under a July 1933 one-party law, and ended local parliaments across Germany under Nazi governors.",
+          "judgementLine": "Ending local parliaments removed every check",
+          "judgementSpoken": "On point two, Gleichschaltung wiped out unions, parties, and state parliaments across Germany.",
+          "boost": [
+            "German Labour Front",
+            "Sole legal party (Dachau)",
+            "Bavaria & Prussia merged"
+          ],
+          "boostDetails": [
+            {
+              "title": "Crushing Independent Trade Unions",
+              "detail": "In May 1933, SA units raided union offices and arrested leaders. Hitler replaced free unions with the Nazi-run German Labour Front, banning strikes completely.",
+              "link": "Removing unions stopped workers from staging mass strikes against Nazi rule."
+            },
+            {
+              "title": "One-Party State (July 1933)",
+              "detail": "Hitler outlawed communists and socialists before pressuring remaining parties to dissolve. A July 1933 law made the NSDAP Germany's sole legal political party.",
+              "link": "Early rivals vanished into Dachau camp, leaving voters with zero lawful choice."
+            },
+            {
+              "title": "Abolishing State Parliaments",
+              "detail": "By early 1934, local parliaments across Bavaria and Prussia were closed down. Hitler appointed loyal Nazi governors to enforce Berlin's orders directly across every region.",
+              "link": "Regional independence ended, centralising complete authority inside Hitler's Berlin government."
+            }
+          ]
+        },
+        {
+          "tag": "ARMY & FÜHRER",
+          "headline": "Purge & Personal Oath",
+          "chips": [
+            "Night of Long Knives",
+            "Hindenburg died (1934)",
+            "Army oath as Führer"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, the 1934 Night of the Long Knives against Ernst Röhm purged the SA, before Hindenburg died and soldiers swore an army oath as Führer.",
+          "judgementLine": "Sealed total loyalty of army and SS",
+          "judgementSpoken": "On point three, purging the SA and Hindenburg's death bound every soldier directly to Hitler.",
+          "boost": [
+            "3m SA alarmed generals",
+            "200–400 murdered (30 Jun)",
+            "90% backed merged office"
+          ],
+          "boostDetails": [
+            {
+              "title": "Ernst Röhm's 3-Million-Man SA",
+              "detail": "By 1934, Ernst Röhm commanded nearly three million Brownshirts seeking a 'second revolution' against wealth. Alarmed generals feared the SA would swallow the 100,000-man army.",
+              "link": "Generals warned Hitler they would remove him unless he tamed unruly street fighters."
+            },
+            {
+              "title": "Night of the Long Knives (1934)",
+              "detail": "On 30 June 1934, Himmler's SS arrested and shot Röhm, ex-Chancellor von Schleicher, and rival Gregor Strasser. Between 200 and 400 died in Hitler's purge.",
+              "link": "Crushing Röhm pleased army generals and lifted Himmler's SS into supreme terror power."
+            },
+            {
+              "title": "Death of Hindenburg & Oath",
+              "detail": "When President Hindenburg died on 2 August 1934, Hitler merged both top jobs as Führer. A tight plebiscite claimed 90 per cent approval as troops swore obedience.",
+              "link": "Swearing directly to Hitler removed Germany's last legal check against total dictatorship."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 0,
+        "headline": "Enabling Act Unlocked Total Rule",
+        "sub": "Laws broke democracy — purge sealed army",
+        "introSpoken": "Verdict: Enabling Act unlocked total rule. Let's weigh all three.",
+        "counter": "Until Hindenburg died and soldiers swore the Führer oath in August 1934, the army could still legally remove Hitler."
+      }
+    },
+    {
+      "id": "lesson_7",
+      "lessonId": "lesson_7",
+      "kt": "KT 3.1",
+      "title": "The Police State, Courts & Churches",
+      "lens": "causation",
+      "lensLabel": "3 PILLARS + VERDICT",
+      "hookQuestion": "How Did Terror Control Ordinary Germans?",
+      "hookSpoken": "How did Nazi terror and control silence ordinary Germans?",
+      "nodes": [
+        {
+          "tag": "SS & GESTAPO",
+          "headline": "Fear & Street Watchers",
+          "chips": [
+            "Himmler & 250k SS",
+            "Gestapo secret police",
+            "Wardens & informers"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Heinrich Himmler led 250,000 SS officers, working beside the tiny Gestapo secret police, while street block wardens and ordinary informers bred constant public fear.",
+          "judgementLine": "Turned neighbours into eyes for the state",
+          "judgementSpoken": "Most decisively, point one, informers made ordinary citizens police themselves through quiet fear.",
+          "boost": [
+            "250,000 SS officers",
+            "30,000 Gestapo officers",
+            "Swastika flag checks"
+          ],
+          "boostDetails": [
+            {
+              "title": "The SS State Within a State",
+              "detail": "After 1934, Heinrich Himmler grew the SS from a small guard into 250,000 officers by 1939. Operating outside normal law, they ran police and camps.",
+              "link": "Absolute loyalty to Hitler placed SS commanders far beyond courts or elected checks."
+            },
+            {
+              "title": "Tiny Gestapo, Huge Reputation",
+              "detail": "Reinhard Heydrich ran the plain-clothes Gestapo with barely 30,000 officers for nearly 70 million Germans. They tapped telephones, read mail, and jailed critics without trial.",
+              "link": "Rumours of hidden agents made the Gestapo feel far bigger than its real numbers."
+            },
+            {
+              "title": "Block Wardens & Informers",
+              "detail": "Nazi block wardens checked whether families flew flags and donated to drives. Ordinary informers denounced neighbours over private jokes to settle grudges or prove loyalty.",
+              "link": "Constant fear of betrayal pushed Germans into silence and everyday self-censorship."
+            }
+          ]
+        },
+        {
+          "tag": "CAMPS & LAW",
+          "headline": "Dachau & Rigged Courts",
+          "chips": [
+            "Dachau & brutal camps",
+            "People's Court rigged",
+            "Judge Roland Freisler"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, brutal concentration camps such as Dachau crushed critics, while Judge Roland Freisler's rigged People's Court handed out thousands of death sentences without appeal.",
+          "judgementLine": "Removed any chance of fair legal defence",
+          "judgementSpoken": "On point two, brutal camps and rigged courts destroyed every hope of fair justice.",
+          "boost": [
+            "Death's Head camp guards",
+            "Nazi League of Judges",
+            "No appeal from verdicts"
+          ],
+          "boostDetails": [
+            {
+              "title": "Early Camps Like Dachau",
+              "detail": "SS Death's Head units ran concentration camps including Dachau, Buchenwald, and Sachsenhausen. Communists, unionists, and critics endured forced labour, starvation, and beatings.",
+              "link": "Terrifying whispers about cruel camps discouraged hesitant citizens from speaking openly."
+            },
+            {
+              "title": "Judges Swore Oath to Hitler",
+              "detail": "German judges joined the Nazi League and swore loyalty to Hitler instead of neutral law. Courts interpreted treason broadly to punish quiet political grumbling.",
+              "link": "Removing independent judges meant arrests turned smoothly into harsh prison terms."
+            },
+            {
+              "title": "Roland Freisler's People's Court",
+              "detail": "Set up for treason trials, the People's Court was later led by screaming zealot Roland Freisler. Spectacle trials handed down thousands of death sentences without appeal.",
+              "link": "Public humiliation inside courtrooms warned others that opposition meant swift execution."
+            }
+          ]
+        },
+        {
+          "tag": "CHURCHES",
+          "headline": "Concordat & Pastors",
+          "chips": [
+            "Concordat (July 1933)",
+            "Nazi Reich Church",
+            "Confessional Church"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, Hitler signed the July 1933 Concordat with the Catholic Church, backed the Nazi Reich Church, and jailed Martin Niemöller's brave Confessional Church.",
+          "judgementLine": "Limited church power without silencing all faith",
+          "judgementSpoken": "On point three, Hitler curbed the churches, though brave believers still refused full silence.",
+          "boost": [
+            "Pope Pius XI Concordat",
+            "Ludwig Müller's church",
+            "Niemöller jailed 8 years"
+          ],
+          "boostDetails": [
+            {
+              "title": "July 1933 Catholic Concordat",
+              "detail": "Pope Pius XI promised bishops would stay out of politics, while Hitler promised to protect Catholic schools. Soon Nazis shut youth clubs and seized church papers.",
+              "link": "In 1937, the Pope's protest letter 'With Burning Anxiety' proved conflict never ended."
+            },
+            {
+              "title": "Müller's Reich Church",
+              "detail": "Hitler tried to unite Protestants under Ludwig Müller's Reich Church. Enthusiastic 'German Christians' hung swastikas near altars and dropped the Old Testament from services.",
+              "link": "Mixing Christianity with racism shocked devout pastors who cherished traditional scripture."
+            },
+            {
+              "title": "Martin Niemöller & Resistance",
+              "detail": "Pastor Martin Niemöller formed the breakaway Confessional Church to defend Christian teaching. Arrested in 1937, he endured eight years inside Sachsenhausen and Dachau camps.",
+              "link": "Imprisoning respected church leaders proved even private conscience faced harsh police control."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 0,
+        "headline": "Informers Made Terror Feel Everywhere",
+        "sub": "Courts punished — suspicious neighbours silenced",
+        "introSpoken": "Verdict: Informers made terror feel everywhere. Let's weigh all three.",
+        "counter": "Without Dachau concentration camps and Roland Freisler's People's Court backing them up, informers would hold far less threat."
+      }
+    },
+    {
+      "id": "lesson_8",
+      "lessonId": "lesson_8",
+      "kt": "KT 3.2",
+      "title": "Propaganda, Censorship & Persecution of Jews and Minorities",
+      "lens": "causation",
+      "lensLabel": "3 STAGES + VERDICT",
+      "hookQuestion": "How Did Persuasion Lead to Mass Murder?",
+      "hookSpoken": "How did Nazi propaganda escalate into persecution and mass murder?",
+      "nodes": [
+        {
+          "tag": "PROPAGANDA",
+          "headline": "Goebbels & Censorship",
+          "chips": [
+            "Propaganda Ministry",
+            "Rallies, radio & press",
+            "Book burnings (May 1933)"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Joseph Goebbels led the Ministry of Enlightenment and Propaganda, controlling rallies, radio, press, and May 1933 book burnings to steer everyday beliefs.",
+          "judgementLine": "Shaped hostility and normalised regime lies",
+          "judgementSpoken": "On point one, daily propaganda steadily poisoned minds and prepared citizens to accept persecution.",
+          "boost": [
+            "Reich Chamber of Culture",
+            "Triumph of the Will",
+            "70% owned state radios"
+          ],
+          "boostDetails": [
+            {
+              "title": "Reich Chamber of Culture",
+              "detail": "Set up in 1933 under Goebbels, the Chamber controlled art, music, theatre, and books. On 10 May 1933, students burned Jewish, socialist, and anti-war books publicly.",
+              "link": "Strict censorship erased rival ideas before citizens could question regime slogans."
+            },
+            {
+              "title": "Rallies & Riefenstahl's Films",
+              "detail": "Albert Speer lit dramatic Nuremberg rallies while Leni Riefenstahl filmed 'Triumph of the Will'. Choreographed crowds projected unity, strength, and devotion around Adolf Hitler.",
+              "link": "Spectacle built pride and loyalty while masking harsh terror happening out of sight."
+            },
+            {
+              "title": "Cheap Radios in 70% of Homes",
+              "detail": "Subsidised People's Receivers put state broadcasts inside 70 per cent of German homes by 1939. Diarist Victor Klemperer noted language slowly poisoned neighbourly life.",
+              "link": "Hearing regime messages daily turned cruel antisemitic lies into familiar background noise."
+            }
+          ]
+        },
+        {
+          "tag": "PERSECUTION",
+          "headline": "Laws & Violent Escalation",
+          "chips": [
+            "1933 Jewish shop boycott",
+            "Nuremberg Laws (1935)",
+            "Kristallnacht (Nov 1938)"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, escalation of antisemitism grew from the 1933 Jewish shop boycott to the 1935 Nuremberg Laws and violent Kristallnacht attacks in November 1938.",
+          "judgementLine": "Turned legal exclusion into nationwide terror",
+          "judgementSpoken": "Most decisively, point two, each law and attack steadily pushed exclusion toward deadly violence.",
+          "boost": [
+            "1 April 1933 boycott",
+            "No citizenship or marriage",
+            "1,000 synagogues burned"
+          ],
+          "boostDetails": [
+            {
+              "title": "1933 Boycott & Job Bans",
+              "detail": "On 1 April 1933, SA pickets stood outside Jewish-owned shops intimidating shoppers. New laws soon barred Jewish doctors, lawyers, teachers, and civil servants from working.",
+              "link": "Economic pressure pushed families into poverty long before physical attacks peaked."
+            },
+            {
+              "title": "Nuremberg Laws (September 1935)",
+              "detail": "Two harsh statutes stripped Jews of citizenship, voting rights, and legal protection. The Blood and Honour law also banned marriage between Jewish and non-Jewish Germans.",
+              "link": "Overnight, lifelong neighbours were declared legal outsiders inside their own homeland."
+            },
+            {
+              "title": "Kristallnacht (November 1938)",
+              "detail": "On 9–10 November 1938, stormtroopers burned 1,000 synagogues and smashed 7,500 shops. Nearly 100 died, and 30,000 Jewish men entered camps.",
+              "link": "Fining Jews one billion marks spurred desperate rescues like the 10,000-child Kindertransport."
+            }
+          ]
+        },
+        {
+          "tag": "MASS MURDER",
+          "headline": "Minorities & Holocaust",
+          "chips": [
+            "Roma, homosexuals jailed",
+            "T4 disabled killings",
+            "Final Solution (Shoah)"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, persecution jailed Roma and homosexuals, T4 killings murdered disabled people, and the Holocaust Final Solution, or Shoah, murdered 6 million European Jews.",
+          "judgementLine": "Reached industrial murder once war began",
+          "judgementSpoken": "On point three, wartime conquest unleashed systematic murder against Jews, Roma, and disabled victims.",
+          "boost": [
+            "50,000 homosexual men",
+            "70,000 killed in T4",
+            "Wannsee Conference (1942)"
+          ],
+          "boostDetails": [
+            {
+              "title": "Roma & Homosexual Persecution",
+              "detail": "Nazi racial myths targeted Sinti and Roma families, stripping rights and sending hundreds of thousands to death. Around 50,000 homosexual men were convicted under harsher laws.",
+              "link": "Anyone placed outside Hitler's 'pure' community faced arrest, camp labour, or murder."
+            },
+            {
+              "title": "Forced Sterilisation & T4",
+              "detail": "From 1933, disabled people suffered forced sterilisation. After 1939, the secret T4 programme murdered over 70,000 disabled children and adults before protests slowed clinics.",
+              "link": "Clinic gas chambers provided methods later expanded inside eastern extermination camps."
+            },
+            {
+              "title": "Ghettos, Wannsee & Camps",
+              "detail": "War trapped millions in overcrowded ghettos like Warsaw while SS killing squads shot civilians. At Wannsee in January 1942, officials coordinated Auschwitz-Birkenau, Treblinka, and Sobibor.",
+              "link": "By May 1945, six million Jews and millions more were systematically murdered."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 1,
+        "headline": "Step-By-Step Laws Enabled Terror",
+        "sub": "Radio shaped views — laws escalated violence",
+        "introSpoken": "Verdict: Step-by-step laws enabled terror. Let's weigh all three.",
+        "counter": "Without Goebbels' relentless propaganda reshaping everyday attitudes from 1933, harsh racial laws might have met far louder protest."
+      }
+    },
+    {
+      "id": "lesson_9",
+      "lessonId": "lesson_9",
+      "kt": "KT 3.3",
+      "title": "Opposition, Non-Conformity & Resistance (1933–1945)",
+      "lens": "causation",
+      "lensLabel": "3 GROUPS + VERDICT",
+      "hookQuestion": "Why Did Resistance Fail to Topple Hitler?",
+      "hookSpoken": "Why did German resistance fail to topple Hitler?",
+      "nodes": [
+        {
+          "tag": "YOUTH REBELS",
+          "headline": "Passive Non-Conformity",
+          "chips": [
+            "Edelweiss Pirates",
+            "Swing Youth & jazz",
+            "Passive non-conformity"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, working-class Edelweiss Pirates and jazz-loving Swing Youth relied mostly on passive non-conformity, frustrating authorities without building enough power to remove Hitler's regime.",
+          "judgementLine": "Broke lockstep yet stayed small and local",
+          "judgementSpoken": "On point one, youth groups annoyed officials yet lacked weapons or plans to overthrow rule.",
+          "boost": [
+            "Teen leaders hanged (1944)",
+            "Louis Armstrong banned",
+            "Neuer Vorwärts smuggled"
+          ],
+          "boostDetails": [
+            {
+              "title": "Edelweiss Pirates in Wartime",
+              "detail": "Working-class teens wore checked shirts, sang mocking songs, and fought Hitler Youth patrols. In Cologne, some sheltered army deserters and stole food rations.",
+              "link": "Gestapo hangmen executed teenage leaders publicly in 1944 to frighten other youths."
+            },
+            {
+              "title": "Middle-Class Swing Youth",
+              "detail": "Wealthier teens danced in secret clubs to American jazz like Louis Armstrong and wore British styles. Nazis banned swing culture as dangerous and 'un-German'.",
+              "link": "Defiance focused on personal freedom rather than organising an armed political rebellion."
+            },
+            {
+              "title": "Limits of Non-Conformity",
+              "detail": "Quiet grumbling, jokes, and skipping rallies remained widespread, while exiles smuggled Prague's Neuer Vorwärts paper inside. Yet fear blocked citizens from uniting openly.",
+              "link": "Scattered small acts proved loyalty was incomplete without threatening Hitler's grip."
+            }
+          ]
+        },
+        {
+          "tag": "MORAL & STUDENTS",
+          "headline": "Sermons & White Rose",
+          "chips": [
+            "Bishop Galen (1941)",
+            "Dietrich Bonhoeffer",
+            "Scholl & White Rose"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, moral resistance from Bishop Galen in 1941 and Pastor Dietrich Bonhoeffer joined Sophie Scholl and the White Rose, yet arrests silenced protest.",
+          "judgementLine": "Saved lives and conscience — couldn't stop war",
+          "judgementSpoken": "On point two, brave sermons and leaflets moved hearts, though swift executions crushed student networks.",
+          "boost": [
+            "Galen slowed T4 murders",
+            "Hanged at Flossenbürg",
+            "6 Munich leaflets (1942–43)"
+          ],
+          "boostDetails": [
+            {
+              "title": "Bishop Galen's 1941 Sermons",
+              "detail": "In August 1941, Catholic Bishop Galen of Münster preached against secret T4 murders of disabled Germans. Because Catholics admired him, Hitler avoided arresting him wartime.",
+              "link": "Public outrage forced an official halt, though some clinic killings continued secretly."
+            },
+            {
+              "title": "Dietrich Bonhoeffer's Plot",
+              "detail": "Protestant pastor Dietrich Bonhoeffer ran an underground seminary before joining intelligence plotters against Hitler. Arrested in 1943, Nazis hanged him at Flossenbürg in April 1945.",
+              "link": "His bravery showed moral resistance could reach deep into anti-Hitler conspiracies."
+            },
+            {
+              "title": "Sophie Scholl & White Rose",
+              "detail": "Shocked by eastern atrocities and Stalingrad, Hans and Sophie Scholl printed six Munich leaflets. Spotted on 18 February 1943, Freisler's court guillotined them days later.",
+              "link": "Swift execution deterred wider student strikes even as admiration survived underground."
+            }
+          ]
+        },
+        {
+          "tag": "MILITARY PLOTS",
+          "headline": "Kreisau & Bomb Plot",
+          "chips": [
+            "Kreisau Circle plans",
+            "Stauffenberg's briefcase",
+            "July 1944 Bomb Plot"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, the Kreisau Circle made plans before Claus von Stauffenberg placed a briefcase bomb in the July 1944 Bomb Plot inside Hitler's headquarters.",
+          "judgementLine": "Came closest to removing Hitler from inside",
+          "judgementSpoken": "Most decisively, point three, army plotters held real power, yet oak wood saved Hitler.",
+          "boost": [
+            "Moltke & Red Orchestra",
+            "Operation Valkyrie (20 Jul)",
+            "5,000 executed in revenge"
+          ],
+          "boostDetails": [
+            {
+              "title": "Kreisau Circle & Red Orchestra",
+              "detail": "Diplomats and churchmen under Helmuth James von Moltke planned a peaceful democratic Germany. Left-wing civil servants in the Red Orchestra also spied and printed leaflets.",
+              "link": "Intellectual plans alone could not remove Hitler without army command backing."
+            },
+            {
+              "title": "Claus von Stauffenberg's Bomb",
+              "detail": "On 20 July 1944, Colonel Stauffenberg placed a briefcase bomb under Hitler's map table at Wolf's Lair. A heavy oak table leg deflected the blast.",
+              "link": "Pure chance left Hitler bruised but alive, wrecking Operation Valkyrie in hours."
+            },
+            {
+              "title": "5,000 Executed After Failure",
+              "detail": "Once Hitler spoke alive on radio, the coup collapsed immediately. Stauffenberg was shot that night, and SS revenge executed around 5,000 suspected German opponents.",
+              "link": "Brutal reprisals destroyed remaining internal resistance until Allied armies arrived in 1945."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 2,
+        "headline": "Terror & Luck Saved Hitler",
+        "sub": "Youth & faith protested — bomb plot missed",
+        "introSpoken": "Verdict: Terror and luck saved Hitler. Let's weigh all three.",
+        "counter": "Bishop Galen's 1941 sermons proved unified public protest could still force Hitler to back down over T4."
+      }
+    },
+    {
+      "id": "lesson_10",
+      "lessonId": "lesson_10",
+      "kt": "KT 4.1",
+      "title": "Youth, Hitler Youth & Nazi Education",
+      "lens": "change_continuity",
+      "lensLabel": "CONTROL VS LIMITS",
+      "hookQuestion": "How Fully Did Nazis Control German Youth?",
+      "hookSpoken": "How fully did the Nazis control German youth?",
+      "nodes": [
+        {
+          "tag": "HJ & BDM",
+          "headline": "Camps, Drills & 1939 Law",
+          "chips": [
+            "Hitler Youth (HJ)",
+            "Girls' BDM training",
+            "1939 compulsion (8m)"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, the Hitler Youth and girls' BDM, League of German Maidens, mixed training and indoctrination, before 1939 compulsion forced 8 million youngsters into uniforms.",
+          "judgementLine": "Shaped spare time tightly from age ten",
+          "judgementSpoken": "Most decisively, point one, compulsory youth groups filled free time with constant Nazi training.",
+          "boost": [
+            "Baldur von Schirach led",
+            "Cooking, nursing & fitness",
+            "Fines for absent parents"
+          ],
+          "boostDetails": [
+            {
+              "title": "Boys' Military Drills in HJ",
+              "detail": "Under Baldur von Schirach, rival church clubs closed down. Boys aged fourteen to eighteen enjoyed camping and hiking alongside marching, map reading, and rifle practice.",
+              "link": "Adventure hid serious preparation designed to raise loyal, toughened future soldiers."
+            },
+            {
+              "title": "League of German Maidens (BDM)",
+              "detail": "Girls joined the BDM for gymnastics and athletics alongside cooking, sewing, and childcare. Training aimed to prepare fit mothers for large 'Aryan' families.",
+              "link": "Classless uniforms created pride while locking gender roles inside strict Nazi ideology."
+            },
+            {
+              "title": "March 1939 Compulsion Law",
+              "detail": "As boring drills reduced voluntary excitement, March 1939 compulsion ordered every eligible child to join or parents faced fines and arrest. Membership reached eight million.",
+              "link": "Needing legal threats proved genuine teen enthusiasm was fading before war began."
+            }
+          ]
+        },
+        {
+          "tag": "CURRICULUM",
+          "headline": "Lessons Bent To Ideology",
+          "chips": [
+            "Eugenics & Nazi history",
+            "War-themed mathematics",
+            "15% physical fitness"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, school curriculum control taught eugenics, biased Nazi history, war-themed mathematics, and 15 per cent physical fitness to shape loyal, obedient future soldiers.",
+          "judgementLine": "Replaced open enquiry with racial propaganda",
+          "judgementSpoken": "On point two, rewritten lessons trained children to obey Nazi racial ideas without question.",
+          "boost": [
+            "Anti-Versailles history",
+            "Welfare-cost word sums",
+            "15% timetable for fitness"
+          ],
+          "boostDetails": [
+            {
+              "title": "Eugenics & Biased History",
+              "detail": "Biology taught false eugenics and racial ranking against Jews and disabled people. Nazi history glorified Hitler while telling pupils to despise Versailles and Weimar.",
+              "link": "Repeating biased lessons daily normalised hatred for children raised inside Nazi schools."
+            },
+            {
+              "title": "Maths Built Around Warfare",
+              "detail": "Mathematics word problems asked children to calculate bomber speeds or the cost of caring for disabled citizens. Even arithmetic served war and racial ideas.",
+              "link": "Normal school subjects quietly reinforced militarism and cruel views about human worth."
+            },
+            {
+              "title": "Physical Fitness Hit 15%",
+              "detail": "Timetables raised physical fitness to 15 per cent of school hours because Hitler valued tough bodies above academic books. University entry standards fell steadily.",
+              "link": "Strong soldiers mattered more to the regime than independent thinkers or scholars."
+            }
+          ]
+        },
+        {
+          "tag": "LIMITS",
+          "headline": "Teachers & Quiet Doubt",
+          "chips": [
+            "97% Teachers' League",
+            "Adolf Hitler Schools",
+            "Enthusiasm vs resentment"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, 97 per cent joined the Teachers' League and elite Adolf Hitler Schools trained officers, yet growing resentment showed real tensions between enthusiasm and resentment.",
+          "judgementLine": "Deeply influenced many — never won every mind",
+          "judgementSpoken": "On point three, teachers complied outwardly, yet truancy and parent grumbles showed clear limits.",
+          "boost": [
+            "Pupils reported salutes",
+            "Napolas boarding elites",
+            "Parent church grumbles"
+          ],
+          "boostDetails": [
+            {
+              "title": "Teachers' League (97% by 1937)",
+              "detail": "Jewish and critical teachers were sacked in 1933. By 1937, 97 per cent joined the Nazi Teachers' League while pupils reported missed 'Heil Hitler' salutes.",
+              "link": "Many joined out of job fear rather than passionate belief in Nazi ideas."
+            },
+            {
+              "title": "Adolf Hitler Schools & Napolas",
+              "detail": "Elite boarding academies chose pupils by racial purity, loyalty, and sport rather than exam results. Graduates moved directly into fanatical SS and party posts.",
+              "link": "Special schools secured dedicated future leaders even where ordinary classrooms resisted quietly."
+            },
+            {
+              "title": "Enthusiasm vs Resentment",
+              "detail": "Wartime teens fought fiercely in Berlin's ruins, yet tired parents resented lost family time, homework, and church. Truancy, Pirates, and Swing Youth defied lockstep.",
+              "link": "Control was wide and deep, though never completely erasing private family doubt."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • BIGGEST SHIFT",
+        "winningNodeIndex": 0,
+        "headline": "Youth Groups Gripped Free Time",
+        "sub": "Schools taught obedience — resentment lingered",
+        "introSpoken": "Verdict: Youth groups gripped free time. Let's weigh all three.",
+        "counter": "Compulsion in March 1939 and underground groups like Edelweiss Pirates prove many older teenagers deeply resented regimentation."
+      }
+    },
+    {
+      "id": "lesson_11",
+      "lessonId": "lesson_11",
+      "kt": "KT 4.2",
+      "title": "Women, Workers & Living Standards (1933–1939)",
+      "lens": "change_continuity",
+      "lensLabel": "GAINS VS LIMITS",
+      "hookQuestion": "Did Life Improve Under Nazi Rule, 1933–39?",
+      "hookSpoken": "Did everyday life really improve under Nazi rule from 1933 to 1939?",
+      "nodes": [
+        {
+          "tag": "WOMEN",
+          "headline": "Three Ks & Policy U-Turn",
+          "chips": [
+            "Kinder, Küche, Kirche",
+            "Marriage loans & Cross",
+            "1937 labour shortages"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, propaganda pressed women into Kinder, Küche, Kirche using marriage loans and the Mother's Cross, yet severe 1937 labour shortages pushed them back into factories.",
+          "judgementLine": "Traded career freedom for war-economy needs",
+          "judgementSpoken": "On point one, women lost professional careers before war demands dragged them back to work.",
+          "boost": [
+            "Female doctors sacked",
+            "SS Lebensborn homes",
+            "Lower pay than men"
+          ],
+          "boostDetails": [
+            {
+              "title": "Kinder, Küche, Kirche Ideal",
+              "detail": "Propaganda limited women to Children, Kitchen, and Church. Female doctors, lawyers, and civil servants lost posts to make room for men and lift birth rates.",
+              "link": "Educated women saw hard-won career freedoms stripped away during the mid-1930s."
+            },
+            {
+              "title": "Marriage Loans & Mother's Cross",
+              "detail": "Interest-free marriage loans dropped by a quarter per child born. Mothers received bronze, silver, or gold crosses, backed by SS Lebensborn maternity homes.",
+              "link": "Rewards praised large families yet kept women economically tied to husbands."
+            },
+            {
+              "title": "1937–39 Factory U-Turn",
+              "detail": "Rapid rearmament soon drained male labour on farms and inside arms plants. Between 1937 and 1939, Nazis urged women back for lower wages than men.",
+              "link": "Working full shifts while raising large families left mothers doubly burdened."
+            }
+          ]
+        },
+        {
+          "tag": "JOBS & TRICKS",
+          "headline": "Autobahns & Hidden Data",
+          "chips": [
+            "RAD & autobahns built",
+            "Conscription & arms",
+            "Invisible unemployment"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, RAD camps, newly built autobahns, conscription, and arms rearmament cut jobless figures, yet invisible unemployment hid sacked Jews, women, and prisoners.",
+          "judgementLine": "Created real jobs mixed with rigged numbers",
+          "judgementSpoken": "On point two, arms jobs cut queues fast, yet clever statistics hid excluded workers.",
+          "boost": [
+            "3,500 km of autobahns",
+            "Schacht's Mefo bills",
+            "Jews & women omitted"
+          ],
+          "boostDetails": [
+            {
+              "title": "RAD & 3,500 km of Autobahns",
+              "detail": "Men aged eighteen to twenty-five served six months inside RAD labour camps digging ditches. Public works also built 3,500 km of autobahns, hospitals, and schools.",
+              "link": "Visible building projects boosted pride even though RAD pay stayed painfully low."
+            },
+            {
+              "title": "Conscription & Rearmament",
+              "detail": "Hjalmar Schacht used secret Mefo bills and his 1934 New Plan to fund arms. From 1935, military conscription removed over one million young men from queues.",
+              "link": "War preparation—not lasting peace trade—drove Germany's fastest drop in unemployment."
+            },
+            {
+              "title": "Invisible Unemployment Tricks",
+              "detail": "Official counts left out sacked Jews, married women, part-time workers, unpaid RAD conscripts, and Dachau prisoners. Reported figures looked cleaner than daily reality.",
+              "link": "Real work expanded strongly, though far less miraculously than Goebbels claimed."
+            }
+          ]
+        },
+        {
+          "tag": "WORKERS & PAY",
+          "headline": "German Labour Front & Pay",
+          "chips": [
+            "DAF & zero strikes",
+            "KdF & Beauty of Labour",
+            "Prices rose 20 per cent"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, the DAF meant zero strikes while KdF and Beauty of Labour gave perks, yet wages versus prices squeezed workers as food rose 20 per cent.",
+          "judgementLine": "Strength Through Joy masked lost union rights",
+          "judgementSpoken": "Most decisively, point three, workers kept steadier paychecks yet lost strikes and buying power.",
+          "boost": [
+            "Hours rose 43 to 47",
+            "Zero Volkswagens built",
+            "Göring's Four-Year Plan"
+          ],
+          "boostDetails": [
+            {
+              "title": "Robert Ley's Labour Front",
+              "detail": "Replacing banned unions in 1933, Robert Ley's DAF controlled workers completely. Strikes stayed illegal, job moves needed permission, and weekly hours rose from 43 to 47.",
+              "link": "Steady work returned, yet employees lost every peaceful way to demand fairer pay."
+            },
+            {
+              "title": "KdF Perks & Unpaid Upgrades",
+              "detail": "Strength Through Joy sold cheap concerts and cruises, yet zero savers received promised Volkswagens before war. Beauty of Labour improved washrooms using unpaid after-hours shifts.",
+              "link": "Reward schemes softened discipline without restoring lost union bargaining strength."
+            },
+            {
+              "title": "Guns Before Butter (1936–39)",
+              "detail": "Hermann Göring's 1936 Four-Year Plan restricted food imports for autarky and weapons. Food prices climbed 20 per cent while butter, coffee, and pork turned scarce.",
+              "link": "Real weekly earnings barely beat 1928, bringing quiet relief rather than true wealth."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • BIGGEST SHIFT",
+        "winningNodeIndex": 2,
+        "headline": "Steady Work Beat 1932 — Costs Rose",
+        "sub": "Jobs brought relief — rights & prices squeezed",
+        "introSpoken": "Verdict: Steady work beat 1932, yet costs rose. Let's weigh all three.",
+        "counter": "Compared with six million unemployed queuing for soup in 1932, steel and arms workers genuinely valued steady paychecks."
+      }
+    },
+    {
+      "id": "lesson_12",
+      "lessonId": "lesson_12",
+      "kt": "KT 4.3",
+      "title": "Impact of the Second World War (1939–1945)",
+      "lens": "causation",
+      "lensLabel": "3 IMPACTS + VERDICT",
+      "hookQuestion": "How Did Total War Break the Home Front?",
+      "hookSpoken": "How did total war shatter the German home front between 1939 and 1945?",
+      "nodes": [
+        {
+          "tag": "DAILY STRAIN",
+          "headline": "Rations, Black Market & Trips",
+          "chips": [
+            "Rationing & shortages",
+            "Illegal black market",
+            "Mass child evacuations"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, rationing, worsening shortages, an illegal black market, and mass child evacuations steadily eroded shifting wartime civilian morale after early Nazi victories faded.",
+          "judgementLine": "Turned early optimism into tired daily anxiety",
+          "judgementSpoken": "On point one, hunger and split families steadily drained civilian morale throughout the war.",
+          "boost": [
+            "Bread, meat & soap cards",
+            "Coffee & butter traded",
+            "City-country friction"
+          ],
+          "boostDetails": [
+            {
+              "title": "September 1939 Rationing",
+              "detail": "Days before war began, strict ration cards limited bread, meat, soap, and clothing. Early victories cheered towns, yet harsh winters soon emptied grocery shelves.",
+              "link": "Daily shortages turned war into a grinding burden inside ordinary kitchens."
+            },
+            {
+              "title": "Illegal Black Market Growth",
+              "detail": "As official rations shrank, desperate shoppers traded valuables on illegal black markets for coffee, butter, and warm coats. Harsh penalties failed to stop bartering.",
+              "link": "Open law-breaking showed public trust in Nazi fairness was steadily unravelling."
+            },
+            {
+              "title": "Evacuations & Host Tension",
+              "detail": "Authorities evacuated city children into rural villages to escape growing air raids. Overstretched country hosts often clashed with anxious, homesick city mothers and pupils.",
+              "link": "Separated families deepened loneliness and eroded Hitler's promised sense of unity."
+            }
+          ]
+        },
+        {
+          "tag": "TOTAL WAR",
+          "headline": "Speer & Forced Labour",
+          "chips": [
+            "Speer's Total War (1943)",
+            "Women in war factories",
+            "7m forced foreign labour"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, in 1943 Albert Speer led Total War mobilisation, ordering women into war factories beside over 7 million enslaved forced foreign labour captives.",
+          "judgementLine": "Lifted arms output while exhausting civilians",
+          "judgementSpoken": "On point two, Speer boosted weapons production, yet 60-hour weeks broke exhausted factory workers.",
+          "boost": [
+            "Stalingrad & Total War",
+            "60-hour factory weeks",
+            "Enslaved Eastern workers"
+          ],
+          "boostDetails": [
+            {
+              "title": "Stalingrad & Total War (1943)",
+              "detail": "After catastrophic Stalingrad defeat in January 1943, Goebbels urged Total War. Albert Speer shut cafés, theatres, and luxury shops to funnel fuel into arms.",
+              "link": "Tripling weapons output by mid-1944 still could not match huge Allied resources."
+            },
+            {
+              "title": "Women Registered (Aged 17–45)",
+              "detail": "With millions of men dead or fighting, Hitler registered women aged 17 to 45 for munitions plants in 1943. Working weeks stretched to 60 exhausting hours.",
+              "link": "Mothers juggling night raids, queues, and shifts faced overwhelming daily strain."
+            },
+            {
+              "title": "Seven Million Forced Workers",
+              "detail": "By 1944, over seven million enslaved civilians from Poland, France, and the Soviet Union worked German factories. They endured starvation and SS brutality.",
+              "link": "Germany's war economy depended deeply on extreme cruelty against conquered peoples."
+            }
+          ]
+        },
+        {
+          "tag": "BOMBING & 1945",
+          "headline": "Firestorms & Final Ruin",
+          "chips": [
+            "Hamburg & Dresden raids",
+            "Over 500k raid deaths",
+            "Collapse in May 1945"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, Allied area bombing raids hit Hamburg and Dresden, causing over 500,000 raid deaths before final defeat and collapse in May 1945.",
+          "judgementLine": "Destroyed cities and shattered Nazi authority",
+          "judgementSpoken": "Most decisively, point three, nightly bombing and invasion turned fear into total physical ruin.",
+          "boost": [
+            "40k Hamburg, 25k Dresden",
+            "Half a million killed",
+            "Volkssturm & 30 April"
+          ],
+          "boostDetails": [
+            {
+              "title": "Hamburg (1943) & Dresden (1945)",
+              "detail": "British and US air forces waged relentless area bombing from 1942. July 1943 Hamburg firestorms killed roughly 40,000; February 1945 Dresden raids killed around 25,000.",
+              "link": "Leaders who promised safety failed visibly as burning skies destroyed historic cities."
+            },
+            {
+              "title": "Half a Million Civilians Killed",
+              "detail": "Over half a million German civilians died in air raids and millions lost homes. Families slept nightly inside damp cellars without clean water or electricity.",
+              "link": "Constant terror turned anxious hope into numb exhaustion and quiet rage."
+            },
+            {
+              "title": "Volkssturm & May 1945 Surrender",
+              "detail": "Old men and boys joined the doomed Volkssturm as SS squads hanged deserters. Hitler killed himself on 30 April 1945; surrender ended war on 8 May.",
+              "link": "Liberated camps exposed the full horror of the Holocaust to the watching world."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 2,
+        "headline": "Bombing & Invasion Ended Resistance",
+        "sub": "Shortages strained — firestorms broke cities",
+        "introSpoken": "Verdict: Bombing and invasion ended resistance. Let's weigh all three.",
+        "counter": "Stalingrad and Allied area bombing exhausted civilians, yet SS hangings kept Germany fighting until Berlin fell in ruin."
+      }
+    }
+  ]
+}

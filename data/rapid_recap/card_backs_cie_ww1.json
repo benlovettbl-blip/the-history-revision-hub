@@ -1,0 +1,642 @@
+{
+  "unitId": "cie_ww1",
+  "schemaVersion": "v1-card-backs-1to1",
+  "lessons": {
+    "lesson_1": [
+      [
+        {
+          "title": "Six-week knockout",
+          "detail": "Fearing a **two-front war**, Germany gambled on crossing neutral **Belgium** to defeat France in six weeks before fighting Russia.",
+          "link": "Any delay broke Germany's timetable and risked fighting both armies simultaneously."
+        },
+        {
+          "title": "Belgian resistance",
+          "detail": "Heavy siege guns smashed **Liège forts**, yet brave Belgian soldiers blew bridges and stalled German supply wagons heading towards **Paris**.",
+          "link": "Slowed supplies robbed Germany's invasion wing of vital early attacking momentum."
+        },
+        {
+          "title": "BEF fought at Mons",
+          "detail": "Invading Belgium triggered Britain's treaty pledge, sending the **BEF** across the Channel. Rapid rifle fire at **Mons** stunned advancing Germans.",
+          "link": "British resistance delayed Germany further and widened Europe's conflict dramatically."
+        }
+      ],
+      [
+        {
+          "title": "10-day Russian advance",
+          "detail": "Germany expected six slow weeks, yet **Russian rapid mobilisation** sent two armies into **East Prussia** within just ten days.",
+          "link": "Early eastern panic shattered the central timing assumption behind Schlieffen's plan."
+        },
+        {
+          "title": "Moltke moved 100,000",
+          "detail": "Alarmed by burning estates, **Helmuth von Moltke** pulled **100,000 veteran soldiers** from the western attack and sent them eastwards.",
+          "link": "Transferring elite troops fatally reduced strength facing French defenders outside Paris."
+        },
+        {
+          "title": "Weakened Paris wing",
+          "detail": "Marching fast through **August heat** outran food wagons, leaving two exhausted German armies split across an open gap near **Paris**.",
+          "link": "Thin reserves exposed Germany's flank right before Allied counter-attacks struck."
+        }
+      ],
+      [
+        {
+          "title": "Battle of the Marne",
+          "detail": "In **September 1914**, Allied troops counter-attacked Germany's open gap. **Paris taxis** rushed French reserves forward, halting advance thirty miles away.",
+          "link": "Victory at the Marne destroyed Germany's last hope of quick conquest."
+        },
+        {
+          "title": "Retreat to the Aisne",
+          "detail": "Halted Germans pulled back onto **Aisne river ridges**, digging deep trenches with **barbed wire** overlooking attacking British and French forces.",
+          "link": "High ground and rifles proved defenders could stop open infantry charges."
+        },
+        {
+          "title": "Race to the Sea",
+          "detail": "Both sides marched north seeking **Channel ports** until bloody **Ypres clashes** ended movement from Switzerland to the North Sea.",
+          "link": "No open flanks remained, locking armies into years of trench stalemate."
+        }
+      ]
+    ],
+    "lesson_2": [
+      [
+        {
+          "title": "Zig-zag trench system",
+          "detail": "Armies dug **zig-zag trenches** in front, support, and reserve lines linked by **communication ditches** so single blasts stopped sweeping crews.",
+          "link": "Layered ditches let defenders move fresh reserves safely into attacked sectors."
+        },
+        {
+          "title": "No-man's-land wire",
+          "detail": "Between trenches stretched **no-man's-land**, packed with flooded craters, shattered trees, and thick coils of **rusted barbed wire** slowing runners.",
+          "link": "Crossing broken wire forced attackers to linger exposed beneath enemy fire."
+        },
+        {
+          "title": "Mud, rats & trench foot",
+          "detail": "Four-day front rotations meant thick **clay mud**, scavenging rats, fever-carrying lice, and freezing water causing swollen, blackened **trench foot**.",
+          "link": "Wretched living conditions exhausted frontline soldiers well before offensive orders arrived."
+        }
+      ],
+      [
+        {
+          "title": "500 bullets per minute",
+          "detail": "Water-cooled **machine guns** fired roughly **500 bullets per minute**, scything advancing infantry lines faster than runners crossed open ground.",
+          "link": "Rapid concentrated firepower gave entrenched defenders an overwhelming battlefield advantage."
+        },
+        {
+          "title": "Thick barbed wire",
+          "detail": "Defenders layered **barbed wire** across frontlines before firing posts. Partial shelling tangled coils further instead of clearing **safe infantry gaps**.",
+          "link": "Caught soldiers became easy stationary targets inside deadly machine-gun arcs."
+        },
+        {
+          "title": "Heavy artillery craters",
+          "detail": "Exploding **heavy shells** caused most wartime deaths yet churned ground into **muddy craters**, warning enemies exactly where attacks came.",
+          "link": "Long bombardments destroyed surprise and slowed infantry advancing behind shellfire."
+        }
+      ],
+      [
+        {
+          "title": "Poison gas at Ypres",
+          "detail": "In **April 1915**, Germany released chlorine gas at **Ypres**, burning eyes and lungs. Mustard and phosgene gases followed quickly.",
+          "link": "Shifting winds and gas masks soon reduced poison gas's battlefield shock."
+        },
+        {
+          "title": "Early tanks broke down",
+          "detail": "Britain debuted **armoured tanks** on the Somme in **1916**, yet early machines sank in mud, overheated, and broke down constantly.",
+          "link": "Mechanical faults prevented tanks from turning trench raids into sweeping breakthroughs."
+        },
+        {
+          "title": "Flamethrowers & aircraft",
+          "detail": "**Flamethrowers** fired short-range oil jets while fragile **biplanes** spotted artillery targets, yet neither carried enough power for decisive attacks.",
+          "link": "Without coordinated 1918 teamwork, early weapons delivered only limited local gains."
+        }
+      ]
+    ],
+    "lesson_3": [
+      [
+        {
+          "title": "Falkenhayn's attrition",
+          "detail": "In **February 1916**, German commander **Erich von Falkenhayn** struck Verdun's forts, aiming to trap France and bleed its armies white.",
+          "link": "Replacing capture with killing turned Verdun into an exhausting survival contest."
+        },
+        {
+          "title": "Sacred Way defence",
+          "detail": "French General **Pétain** defended the **Sacred Way** supply road constantly, moving fresh divisions, ammunition, and lorries into bombarded forts.",
+          "link": "Determined French logistics denied Germany the swift collapse planners predicted."
+        },
+        {
+          "title": "700,000+ casualties",
+          "detail": "Ten months of brutal shelling left over **700,000 combined casualties** across **France and Germany** for barely any lasting territorial shift.",
+          "link": "Verdun drained German manpower nearly as severely as battered French divisions."
+        }
+      ],
+      [
+        {
+          "title": "57,470 British Day 1",
+          "detail": "On **1 July 1916**, British troops suffered **57,470 casualties**, including 19,240 dead, walking into unbroken wire after failed shellfire.",
+          "link": "Britain's deadliest morning proved outdated frontal marches failed against deep dugouts."
+        },
+        {
+          "title": "Creeping barrage tactic",
+          "detail": "Allied gunners adapted using the **creeping barrage**, rolling shells slowly ahead of infantry to keep **German defenders pinned underground**.",
+          "link": "Improved coordination raised survival rates slightly despite brutal grinding battlefield costs."
+        },
+        {
+          "title": "First tanks (Sept 1916)",
+          "detail": "In **September 1916**, Britain deployed the war's **first armoured tanks** at the Somme, flattening wire despite frequent engine breakdowns.",
+          "link": "Early machines frightened enemies yet could not expand seven-mile Somme gains."
+        }
+      ],
+      [
+        {
+          "title": "Third Ypres (1917)",
+          "detail": "Sir Douglas Haig launched **Third Ypres** in **July 1917** aiming to reach Belgian U-boat ports along the North Sea coast.",
+          "link": "Chasing distant coastal ports committed huge armies to low flooded ground."
+        },
+        {
+          "title": "Flooded shell craters",
+          "detail": "Heavy shells smashed **underground drainage pipes** before record autumn rain filled craters, trapping **men, horses, and guns** in mud.",
+          "link": "Treacherous swamp conditions stalled advances along narrow exposed wooden duckboards."
+        },
+        {
+          "title": "500,000+ casualties",
+          "detail": "Canadian troops captured **Passchendaele ridge** in **November 1917**, winning five miles after over half a million casualties combined.",
+          "link": "Exhaustion deepened despair while reminding armies how brutally attrition drained reserves."
+        }
+      ]
+    ],
+    "lesson_4": [
+      [
+        {
+          "title": "Tannenberg (Aug 1914)",
+          "detail": "Across **August 1914**, German generals **Hindenburg and Ludendorff** intercepted uncoded Russian radios and encircled invading armies at Tannenberg.",
+          "link": "Total encirclement destroyed confidence inside Russia's command right after mobilisation."
+        },
+        {
+          "title": "Masurian Lakes defeat",
+          "detail": "Days later at **Masurian Lakes**, advancing German troops drove Russia's remaining northern force back out of **East Prussia** rapidly.",
+          "link": "Back-to-back defeats ended Tsarist dreams of marching swiftly towards Berlin."
+        },
+        {
+          "title": "90,000 captured early",
+          "detail": "At **Tannenberg alone**, over **90,000 Russian soldiers** surrendered alongside vital rifles and guns Russia's weak factories struggled to replace.",
+          "link": "Losing experienced troops and equipment crippled eastern fighting power for years."
+        }
+      ],
+      [
+        {
+          "title": "Brusilov Offensive",
+          "detail": "In **June 1916**, General Aleksei Brusilov smashed Austro-Hungarian lines with shock teams, yet the victory cost **one million Russians**.",
+          "link": "Even Russia's boldest success drained exhausted armies past breaking point."
+        },
+        {
+          "title": "Rifle & food shortages",
+          "detail": "Conscripts fought without **rifles, boots, or shells**, while broken trains stopped **bread and coal** reaching freezing Russian cities.",
+          "link": "Widespread shortages turned factory workers and unarmed soldiers angrily against leaders."
+        },
+        {
+          "title": "1.7m Russians dead",
+          "detail": "With **1.7 million dead** and **Tsar Nicholas II** commanding personally, anger at Empress Alexandra and Rasputin destroyed royal loyalty.",
+          "link": "Direct blame linked every battlefield disaster straight to Russia's ruling monarchy."
+        }
+      ],
+      [
+        {
+          "title": "1917 Russian Revolution",
+          "detail": "In **March 1917**, striking women textile workers and mutinying **Petrograd soldiers** toppled Nicholas II, forming a fragile Provisional Government.",
+          "link": "Keeping Russia inside the war swiftly ruined support for moderate leaders."
+        },
+        {
+          "title": "Lenin seized power",
+          "detail": "Promising **'Peace, Bread, and Land'**, Vladimir Lenin's **Bolsheviks** overthrew the Provisional Government in November 1917 to quit fighting.",
+          "link": "Bolshevik takeover immediately ended Russia's partnership with Britain and France."
+        },
+        {
+          "title": "Brest-Litovsk (1918)",
+          "detail": "On **3 March 1918**, Russia signed **Brest-Litovsk**, surrendering Ukrainian farmland, coal mines, and one-third of its population to Germany.",
+          "link": "Peace freed roughly one million German troops for spring attacks westwards."
+        }
+      ]
+    ],
+    "lesson_5": [
+      [
+        {
+          "title": "Anzac Cove landings",
+          "detail": "After mines sank battleships, **April 1915** landings put **Australian and New Zealand** troops on steep, overlooked beaches at Anzac Cove.",
+          "link": "Wrong landing spots trapped troops beneath deadly towering Ottoman cliff positions."
+        },
+        {
+          "title": "Ottoman cliff defence",
+          "detail": "Determined commander **Mustafa Kemal** ordered **Ottoman soldiers** to hold high ridges against scorching heat, flies, and failed Suvla landings.",
+          "link": "Strong local defence turned Gallipoli into another cramped coastal trench stalemate."
+        },
+        {
+          "title": "250,000+ Allied losses",
+          "detail": "Before Britain's quiet **January 1916 evacuation**, over **250,000 Allied casualties** fell without opening sea supply lanes towards Russia.",
+          "link": "Heavy losses failed strategically yet forged enduring national pride across Australia."
+        }
+      ],
+      [
+        {
+          "title": "1916 Arab Revolt",
+          "detail": "Encouraged by British promises beside **Emir Faisal**, Arab forces rose against **Ottoman rule** across the Middle East in 1916.",
+          "link": "Internal rebellion divided Ottoman armies facing advancing British and Indian columns."
+        },
+        {
+          "title": "T. E. Lawrence raids",
+          "detail": "British officer **T. E. Lawrence** guided fast camel raids smashing the **Hejaz railway**, helping capture Jerusalem and Damascus.",
+          "link": "Fast desert strikes tied down Ottoman defenders and collapsed imperial control."
+        },
+        {
+          "title": "1m African porters",
+          "detail": "During East Africa's guerrilla war against **Lettow-Vorbeck**, over **one million African porters** hauled cannons and food through roadless terrain.",
+          "link": "Global campaigns exacted huge hidden civilian deaths from malaria and exhaustion."
+        }
+      ],
+      [
+        {
+          "title": "1.3m Indian soldiers",
+          "detail": "Over **1.3 million Indian soldiers** served across France, Africa, and the Middle East, earning **eleven Victoria Crosses** for frontline bravery.",
+          "link": "Indian divisions filled desperate gaps long before Britain introduced conscription."
+        },
+        {
+          "title": "Canadian & ANZAC corps",
+          "detail": "Skilled **Canadian and ANZAC corps** spearheaded major Allied victories including **Vimy Ridge**, Passchendaele, and Amiens during 1917 and 1918.",
+          "link": "Dominion soldiers became vital assault forces breaking tough German defences."
+        },
+        {
+          "title": "15,000 Caribbean troops",
+          "detail": "Around **15,000 Caribbean volunteers** and nearly **100,000 Chinese workers** hauled shells, dug trenches, and repaired tracks behind European frontlines.",
+          "link": "Imperial labour carried Britain's supply lines despite unequal pay afterwards."
+        }
+      ]
+    ],
+    "lesson_6": [
+      [
+        {
+          "title": "Cut food & fuel imports",
+          "detail": "Britain's **Grand Fleet** sealed North Sea exits, stopping even **neutral ships** carrying wheat, meat, oil, and coffee towards Germany.",
+          "link": "Blocking overseas shipping steadily emptied German shops and military fuel tanks."
+        },
+        {
+          "title": "Raw materials starved",
+          "detail": "Cutting **nitrates, rubber, and cotton** destroyed German farm fertiliser harvests while leaving factory machines and army uniforms wearing thin.",
+          "link": "Economic strangulation weakened both industrial output and civilian health nationwide."
+        },
+        {
+          "title": "Grand Fleet mastery",
+          "detail": "Stationed safely in **northern Scottish harbours**, Britain's superior **Grand Fleet** maintained unbroken surface dominance right through four wartime years.",
+          "link": "Quiet naval mastery tightened pressure continuously without risking huge trench losses."
+        }
+      ],
+      [
+        {
+          "title": "14 British ships lost",
+          "detail": "On **31 May 1916**, Admiral Jellicoe's fleet lost **fourteen ships** and 6,094 sailors during Jutland's deadly battleship shelling duel.",
+          "link": "Heavier British losses let Berlin boast loudly of a tactical victory."
+        },
+        {
+          "title": "11 German ships lost",
+          "detail": "Admiral Scheer's **High Seas Fleet** lost eleven ships and **2,551 men**, escaping southwards under darkness before facing destruction.",
+          "link": "Stronger German hull armour saved ships yet failed to break encirclement."
+        },
+        {
+          "title": "Strategic sea control",
+          "detail": "Germany's surface fleet **never sailed out again** after Jutland, leaving Britain firmly holding **complete North Sea control** until 1918.",
+          "link": "Keeping sea dominance ensured Germany stayed starved right until surrender."
+        }
+      ],
+      [
+        {
+          "title": "Lusitania (May 1915)",
+          "detail": "German submarine **U-20** sank the liner **Lusitania** without warning in eighteen minutes, killing 1,198 civilians including 128 Americans.",
+          "link": "Furious American reaction forced Berlin to pause unrestricted liner attacks temporarily."
+        },
+        {
+          "title": "Unrestricted U-boats",
+          "detail": "Resumed in **February 1917**, unrestricted attacks sank **860,000 tons** in April, leaving Britain holding barely six weeks of flour.",
+          "link": "Germany's sea gamble brought Britain frighteningly close to national starvation."
+        },
+        {
+          "title": "Allied convoy system",
+          "detail": "Adopted in **May 1917**, guarded **convoys of twenty ships** with destroyers and aircraft cut sinkings sharply across Atlantic lanes.",
+          "link": "Protected routes fed Britain and delivered two million American troops safely."
+        }
+      ]
+    ],
+    "lesson_7": [
+      [
+        {
+          "title": "DORA controls (1914)",
+          "detail": "Under **DORA**, passed in **August 1914**, ministers seized factories, shortened pub hours, enforced blackouts, and censored gloomy newspapers.",
+          "link": "Wartime laws gave government unprecedented authority over everyday British society."
+        },
+        {
+          "title": "Rationing & food queues",
+          "detail": "After U-boat losses created angry **bakery queues**, early **1918 coupon books** rationed butter, sugar, meat, and jam fairly nationwide.",
+          "link": "Equal shares calmed working-class anger and prevented severe German-style starvation."
+        },
+        {
+          "title": "Zeppelin raids killed",
+          "detail": "German **Zeppelin and Gotha bombers** struck London and coastal towns, killing over **1,400 British civilians** inside darkened family homes.",
+          "link": "Air raids blurred the old boundary separating safe homes from battlefronts."
+        }
+      ],
+      [
+        {
+          "title": "Local Pals battalions",
+          "detail": "Voluntary enlistment grouped **hometown friends and workmates** into **Pals battalions**, letting whole streets serve and suffer tragic losses together.",
+          "link": "Devastating hometown casualty lists slowed fresh voluntary recruitment sharply by 1915."
+        },
+        {
+          "title": "1915 shell crisis",
+          "detail": "Newspapers revealed frontline artillery ran out of **high-explosive shells**, prompting **David Lloyd George** to run massive state factories.",
+          "link": "Standardised production supplied British guns reliably throughout intense 1916–18 offensives."
+        },
+        {
+          "title": "1916 conscription",
+          "detail": "In **January 1916**, the **Military Service Act** called up single and soon married men aged 18 to 41 compulsorily.",
+          "link": "Total war proved voluntary patriotism alone could not replace trench losses."
+        }
+      ],
+      [
+        {
+          "title": "1m in munitions work",
+          "detail": "Nearly **one million women** filled shells in dangerous **munitions factories**, facing explosions and yellow TNT skin nicknamed canaries.",
+          "link": "Women's dangerous factory labour kept Britain's artillery firing day and night."
+        },
+        {
+          "title": "Transport & farming",
+          "detail": "Women drove **buses and trams**, worked the **Women's Land Army** ploughing fields, and nursed thousands of wounded soldiers near fronts.",
+          "link": "Keeping daily services running shattered traditional doubts over women's abilities."
+        },
+        {
+          "title": "1918 vote (aged 30+)",
+          "detail": "The **February 1918** Representation of the People Act granted voting rights to **property-holding women** aged thirty and older nationwide.",
+          "link": "Though unequal for younger women, partial suffrage marked a political breakthrough."
+        }
+      ]
+    ],
+    "lesson_8": [
+      [
+        {
+          "title": "Allied naval blockade",
+          "detail": "Before 1914 Germany imported **one-third of its food**, so Britain's **North Sea blockade** crippled farms and city markets nationwide.",
+          "link": "Losing steady maritime trade left home-front families trapped inside shrinking shortages."
+        },
+        {
+          "title": "No food or fertiliser",
+          "detail": "Blocked **nitrate fertiliser** ruined grain yields while generals took first meat and flour shares, starving **ordinary German towns** badly.",
+          "link": "Priority army feeding pushed urban workers sharply closer towards exhaustion."
+        },
+        {
+          "title": "Black markets soared",
+          "detail": "Official rationing collapsed without enough goods, letting wealthy buyers use **black markets** while poor families queued outside **empty shops**.",
+          "link": "Stark inequality turned bitter hunger into angry hostility against ruling elites."
+        }
+      ],
+      [
+        {
+          "title": "Turnip Winter (1916–17)",
+          "detail": "Blight ruined Germany's **1916 potato crop** before freezing winter hit, forcing families to eat **boiled cattle turnips** and soggy bread.",
+          "link": "Eating animal feed convinced civilians their government could not protect them."
+        },
+        {
+          "title": "Ersatz food substitutes",
+          "detail": "Shops sold **ersatz substitutes** mixing sawdust into flour and acorns into coffee as city rations fell near **1,000 daily calories**.",
+          "link": "Severe malnutrition left heavy factory workers weak and vulnerable to illness."
+        },
+        {
+          "title": "Coal shortages froze",
+          "detail": "Seized trains and conscripted miners brought **freezing apartments** and closed schools, causing **420,000 to 760,000** excess civilian deaths.",
+          "link": "Cold, pneumonia, and rickets turned Germany's children and elderly into victims."
+        }
+      ],
+      [
+        {
+          "title": "1m workers struck (1918)",
+          "detail": "In **January 1918**, roughly **one million munitions workers** walked out demanding immediate peace without conquest, bread, and voting rights.",
+          "link": "Mass strikes halted weapons output and exposed crumbling home-front discipline."
+        },
+        {
+          "title": "1918 Spanish flu hit",
+          "detail": "During **summer 1918**, lethal **Spanish flu** swept crowded factories and trenches, hitting half-starved German civilians with deadly speed.",
+          "link": "Disease deepened exhaustion across towns already broken by four hungry years."
+        },
+        {
+          "title": "Kaiser trust crumbled",
+          "detail": "While **Hindenburg and Ludendorff** sidelined parliament, censored victory boasts clashed starkly with grim soldiers' letters and **rich war profiteers**.",
+          "link": "Lost faith left Kaiser Wilhelm II isolated when autumn revolution erupted."
+        }
+      ]
+    ],
+    "lesson_9": [
+      [
+        {
+          "title": "Posters & war films",
+          "detail": "Colourful **recruitment posters** demonised Germany over Belgium while daily newspapers printed **patriotic stories** rallying civilians before radio existed.",
+          "link": "Persistent imagery kept public morale focused on duty and enemy threats."
+        },
+        {
+          "title": "20m saw Somme film",
+          "detail": "Around **twenty million viewers** watched **Battle of the Somme** in 1916, blending authentic trench footage with staged scenes.",
+          "link": "Cinemas strengthened wartime pride while softening the brutal reality of deaths."
+        },
+        {
+          "title": "Casualties censored",
+          "detail": "Under **DORA**, officials delayed loss lists, blurred grim corpse photographs, and **inked out details** inside soldiers' letters sent home.",
+          "link": "Hiding setbacks slowed panic, though returning wounded men leaked painful truths."
+        }
+      ],
+      [
+        {
+          "title": "White feathers handed",
+          "detail": "Some women handed **white feathers** marking cowardice to men out of uniform, accidentally shaming **wounded veterans** and munitions workers.",
+          "link": "Social pressure drove anxious young men to enlist despite family fears."
+        },
+        {
+          "title": "Anti-German hostility",
+          "detail": "Angry mobs smashed **German-named shops** and bakeries nationwide while officials interned **innocent German residents** inside guarded wartime camps.",
+          "link": "Fear and propaganda turned trusted neighbours into targets across British towns."
+        },
+        {
+          "title": "Royal name Windsor",
+          "detail": "Facing suspicion over German roots, Britain's **royal family** dropped **Saxe-Coburg-Gotha** in 1917 and adopted the surname Windsor instead.",
+          "link": "Even monarchs adapted publicly to reassure tense, suspicious wartime crowds."
+        }
+      ],
+      [
+        {
+          "title": "16,000 objectors",
+          "detail": "Roughly **16,000 men** registered as **conscientious objectors**, refusing fighting for religious faith, moral horror, or political opposition to war.",
+          "link": "Conscience divided society sharply between pacifist principles and patriotic expectations."
+        },
+        {
+          "title": "Harsh local tribunals",
+          "detail": "Local **tribunals** questioned objectors harshly, mocking faith as cowardice. Alternativists drove ambulances, while **absolutists** refused all war work.",
+          "link": "Biased panels rejected many genuine claims, sending resolute men towards punishment."
+        },
+        {
+          "title": "6,000 sent to prison",
+          "detail": "Over **6,000 objectors** endured silent hard-labour jails; thirty-five including the **Richmond Sixteen** faced death sentences before late reprieves.",
+          "link": "Brutal treatment failed to break dissent and inspired later human-rights laws."
+        }
+      ]
+    ],
+    "lesson_10": [
+      [
+        {
+          "title": "Lusitania (128 US dead)",
+          "detail": "Torpedoing the **Lusitania** in **May 1915** killed 128 Americans without warning, steadily shifting neutral public opinion against German militarism.",
+          "link": "Civilian deaths lingered in American memory long after Germany paused attacks."
+        },
+        {
+          "title": "Unrestricted U-boats",
+          "detail": "In **February 1917**, Germany resumed **unrestricted submarine warfare**, sinking American merchant vessels freely and killing neutral sailors at sea.",
+          "link": "Breaking past pledges pushed President Wilson directly into ending diplomatic ties."
+        },
+        {
+          "title": "Billions in US trade",
+          "detail": "American banks lent **billions to Allies** while shipping steel, grain, and shells, tying **US economic health** closely to Allied victory.",
+          "link": "Strong commercial links meant Germany's defeat protected vital American investments."
+        }
+      ],
+      [
+        {
+          "title": "Coded note to Mexico",
+          "detail": "In **January 1917**, Foreign Minister **Arthur Zimmermann** wired Mexico secretly, urging invasion if America joined Europe's war against Germany.",
+          "link": "Plotting beside America's border turned distant conflict into an immediate threat."
+        },
+        {
+          "title": "Promised US borderland",
+          "detail": "Berlin offered Mexico lost territories across **Texas and New Mexico** plus **Arizona** in return for tying down American forces southwards.",
+          "link": "Ambitious promises looked reckless and openly hostile to peaceful neutral states."
+        },
+        {
+          "title": "Outraged US public",
+          "detail": "British decoders passed the message to **President Wilson**, who published it in **March 1917**, sparking nationwide demands for war.",
+          "link": "Anger unified hesitant voters behind Congress declaring war on 6 April."
+        }
+      ],
+      [
+        {
+          "title": "2m fresh US troops",
+          "detail": "By **autumn 1918**, over **two million Doughboys** reached France, arriving at roughly 250,000 healthy, well-equipped soldiers every single month.",
+          "link": "Fresh manpower replaced Allied gaps left wide after Russia quit fighting."
+        },
+        {
+          "title": "Emergency Allied loans",
+          "detail": "Even before armies fought, massive **US emergency loans** rescued exhausted **Britain and France** from looming wartime financial bankruptcy.",
+          "link": "American credit paid for vital steel, food, oil, and artillery shells."
+        },
+        {
+          "title": "Escorted convoy ships",
+          "detail": "American warships immediately joined **Royal Navy destroyers**, escorting Atlantic convoys and laying mines to defeat **German U-boat wolfpacks**.",
+          "link": "Safe crossings delivered supplies steadily and destroyed Germany's last attrition hopes."
+        }
+      ]
+    ],
+    "lesson_11": [
+      [
+        {
+          "title": "1m eastern troops west",
+          "detail": "After **Brest-Litovsk**, nearly **one million eastern troops** raced west by train, giving Ludendorff a brief final attacking advantage.",
+          "link": "Germany raced to strike decisively before millions of fresh Americans arrived."
+        },
+        {
+          "title": "Operation Michael",
+          "detail": "On **21 March 1918**, fast **stormtroopers** attacked through dense morning fog behind brief shock barrages, bypassing tough Allied bunkers.",
+          "link": "Surprise speed smashed open western trenches for the first time since 1914."
+        },
+        {
+          "title": "40-mile breakthroughs",
+          "detail": "Advancing divisions surged **forty miles** across France, retaking the **1916 Somme** and shelling Paris with giant long-range railway guns.",
+          "link": "Rapid gains alarmed Allies yet stretched exhausted German lines dangerously thin."
+        }
+      ],
+      [
+        {
+          "title": "Exhausted food & gear",
+          "detail": "Overrunning **Allied depots** filled with wine, chocolate, and sturdy boots, hungry **German troops stopped** attacking simply to loot supplies.",
+          "link": "Supply collapse drained momentum and exposed harsh lies inside German propaganda."
+        },
+        {
+          "title": "US stopped 2nd Marne",
+          "detail": "Unified under **General Ferdinand Foch**, fresh **American divisions** halted Germany's final push during July's Second Battle of the Marne.",
+          "link": "Stopping the Marne advance permanently swung strategic initiative towards the Allies."
+        },
+        {
+          "title": "Heavy stormtrooper loss",
+          "detail": "Leading reckless daylight assaults killed **elite stormtroopers** Germany could never replace, leaving battered trenches manned by **exhausted young conscripts**.",
+          "link": "Losing irreplaceable veterans doomed German defences when Allied counter-attacks struck."
+        }
+      ],
+      [
+        {
+          "title": "Amiens (8 Aug 1918)",
+          "detail": "On **8 August 1918**, Ludendorff's 'Black Day', Allies struck at **Amiens**, opening continuous advances across France's battered frontlines.",
+          "link": "Record German surrenders showed tired soldiers no longer believed victory possible."
+        },
+        {
+          "title": "Tanks, air & artillery",
+          "detail": "Short pinpointed **artillery strikes**, faster **tanks**, and low-flying aircraft cooperated tightly with Canadian, ANZAC, British, French, and US troops.",
+          "link": "Combined-arms teamwork smashed wire and ended bloody 1916-style deadlock permanently."
+        },
+        {
+          "title": "Broke Hindenburg Line",
+          "detail": "Backed by **Chinese Labour Corps** haulers, Allies blasted across concrete bunkers and canals of the **Hindenburg Line** by September.",
+          "link": "Losing Germany's strongest barrier forced Ludendorff to advise seeking an armistice."
+        }
+      ]
+    ],
+    "lesson_12": [
+      [
+        {
+          "title": "Bulgaria (Sept 1918)",
+          "detail": "Exhausted **Bulgaria** surrendered first in **late September 1918**, tearing open vital southern borders supporting Germany's overstretched wartime coalition.",
+          "link": "Losing its first ally began a rapid domino collapse across Europe."
+        },
+        {
+          "title": "Ottomans (Oct 1918)",
+          "detail": "Defeated across **Palestine and Mesopotamia**, the **Ottoman Empire** signed an armistice on 30 October as Allied fleets approached.",
+          "link": "Ottoman defeat freed Allied armies and isolated Berlin even more sharply."
+        },
+        {
+          "title": "Austria (Nov 1918)",
+          "detail": "Splintering into independent nations, **Austria-Hungary** quit on **3 November 1918**, leaving southern German borders exposed near the Alps.",
+          "link": "Standing completely alone ended Germany's ability to keep fighting defensively."
+        }
+      ],
+      [
+        {
+          "title": "Kiel Mutiny (Nov 1918)",
+          "detail": "Admirals ordered a hopeless suicide clash against **Britain's fleet**, so sailors at **Wilhelmshaven and Kiel** mutinied in early November.",
+          "link": "Naval defiance quickly triggered nationwide rebellion against failing imperial leadership."
+        },
+        {
+          "title": "Nationwide revolution",
+          "detail": "Red flags rose over **Hamburg, Munich, and Berlin** as workers' and soldiers' councils seized town halls demanding **bread and peace**.",
+          "link": "Generals warned exhausted regiments would not shoot fellow German citizens anymore."
+        },
+        {
+          "title": "Kaiser left (Nov 1918)",
+          "detail": "Stripped of army backing on **9 November 1918**, **Wilhelm II abdicated** into Dutch exile while Scheidemann declared a republic.",
+          "link": "New civilian ministers inherited defeat and signed the unpopular ceasefire deal."
+        }
+      ],
+      [
+        {
+          "title": "11 Nov 1918 ceasefire",
+          "detail": "Inside Marshal Foch's **Compiègne railway carriage**, delegates signed peace terms shortly after 5 a.m., silencing guns at **eleven o'clock**.",
+          "link": "Ceasefire ended four brutal years costing ten million soldiers' lives globally."
+        },
+        {
+          "title": "5,000 guns surrendered",
+          "detail": "Strict terms forced Germany to evacuate France and Belgium, handing over **5,000 guns**, aircraft, lorries, and submarines under **continued blockade**.",
+          "link": "Allied troops occupied the Rhineland while keeping Germany powerless to restart war."
+        },
+        {
+          "title": "4 empires fell in ruins",
+          "detail": "The German, Austro-Hungarian, Russian, and **Ottoman empires** vanished completely, while undefeated troops abroad fuelled the false **stab-in-the-back myth**.",
+          "link": "Nationalist myths later blamed democratic politicians and poisoned Weimar Germany's future."
+        }
+      ]
+    ]
+  }
+}

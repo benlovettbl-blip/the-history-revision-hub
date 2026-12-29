@@ -467,6 +467,78 @@ const UNIT_PACK_META = {
       'KT 4': "The Actium Campaign & 30 BC, 32–⁠30 BC",
     },
   },
+  cie_20c_core: {
+    slug: "cambridge-igcse-20th-century-core-1919-1989",
+    shortTitle: "The Twentieth Century: International Relations, 1919–89",
+    coverImage: "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
+    coverCaption: "Opening of the Berlin Wall at the Brandenburg Gate, 1989",
+    accentHex: "#1e3a5f",
+    expectedPages: 16,
+    ktNames: {
+      'KT 1': "Treaty of Versailles, 1919–⁠23",
+      'KT 2': "League of Nations, 1920–⁠36",
+      'KT 3': "Road to War, 1933–⁠39",
+      'KT 4': "Origins of the Cold War, 1945–⁠49",
+      'KT 5': "US Containment, 1950–⁠75",
+      'KT 6': "Soviet Control & Collapse, 1948–⁠89",
+    },
+  },
+  cie_germany: {
+    slug: "cambridge-igcse-germany-1918-1945",
+    shortTitle: "Germany, 1918–45",
+    coverImage: "/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg",
+    coverCaption: "Pro-government demonstration in Berlin, January 1919 ('For Ebert–Scheidemann, against terror')",
+    accentHex: "#1f2937",
+    expectedPages: 16,
+    ktNames: {
+      'KT 1': "Weimar Republic, 1918–⁠29",
+      'KT 2': "Hitler’s Rise to Power, 1919–⁠34",
+      'KT 3': "Nazi Control & Terror, 1933–⁠45",
+      'KT 4': "Life in Nazi Germany, 1933–⁠45",
+    },
+  },
+  cie_russia: {
+    slug: "cambridge-igcse-russia-1905-1941",
+    shortTitle: "Russia, 1905–41",
+    coverImage: "/images/russia_soviet_union/unit_cover_russia_wide.jpg",
+    coverCaption: "Demonstrators marching in snow during the Russian Revolution, 1917",
+    accentHex: "#7f1d1d",
+    expectedPages: 16,
+    ktNames: {
+      'KT 1': "Collapse of Tsarism, 1905–⁠17",
+      'KT 2': "Bolshevik Rule & Civil War, 1917–⁠24",
+      'KT 3': "Stalin’s Rise & Terror, 1924–⁠41",
+      'KT 4': "Economic Policies & Life, 1928–⁠41",
+    },
+  },
+  cie_usa: {
+    slug: "cambridge-igcse-usa-1919-1941",
+    shortTitle: "The United States, 1919–41",
+    coverImage: "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
+    coverCaption: "Workers on the Ford moving assembly line in the 1920s",
+    accentHex: "#1d4e89",
+    expectedPages: 16,
+    ktNames: {
+      'KT 1': "1920s Economic Boom, 1919–⁠29",
+      'KT 2': "Society & Intolerance, 1919–⁠29",
+      'KT 3': "Wall Street Crash & Depression, 1929–⁠33",
+      'KT 4': "FDR & the New Deal, 1933–⁠41",
+    },
+  },
+  cie_ww1: {
+    slug: "cambridge-igcse-first-world-war-1914-1918",
+    shortTitle: "The First World War, 1914–18",
+    coverImage: "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
+    coverCaption: "British troops advancing across shell-torn ground near Ginchy, 1916",
+    accentHex: "#3f3a34",
+    expectedPages: 16,
+    ktNames: {
+      'KT 1': "Western Front Stalemate, 1914–⁠17",
+      'KT 2': "Other Fronts & War at Sea, 1914–⁠18",
+      'KT 3': "The Home Fronts, 1914–⁠18",
+      'KT 4': "US Entry & Armistice, 1917–⁠18",
+    },
+  },
 
 };
 
@@ -874,9 +946,10 @@ function renderRetestPage({ meta, pageNo, totalPages }) {
 
 function renderBigPicturePage({ meta, ktSummary, pageNo, totalPages, includeRetest }) {
   const side = pageNo % 2 === 1 ? 'recto' : 'verso';
-  const isFiveKt = ktSummary.length >= 5;
+  const isSixKt = ktSummary.length >= 6;
+  const isFiveKt = ktSummary.length === 5;
   const isCompactFourKt = includeRetest && ktSummary.length === 4;
-  const lineCount = isFiveKt || isCompactFourKt ? 2 : 3;
+  const lineCount = isSixKt ? 3 : isFiveKt || isCompactFourKt ? 2 : 3;
   const retestRowCount = isCompactFourKt ? 7 : 8;
   const boxes = ktSummary
     .map(
@@ -931,7 +1004,7 @@ function renderBigPicturePage({ meta, ktSummary, pageNo, totalPages, includeRete
       <h1>${includeRetest ? 'Connecting the Key Topics &amp; Fixing Gaps' : 'Connecting the Key Topics'}</h1>
       <p>Use this page after finishing the unit to tie each Key Topic into one clear story before timed practice.</p>
     </div>
-    <div class="bp-grid${isFiveKt ? ' is-five-kt' : ''}">${boxes}${bottomBox}</div>
+    <div class="bp-grid${isSixKt ? ' is-six-kt' : isFiveKt ? ' is-five-kt' : ''}">${boxes}${bottomBox}</div>
     <footer class="footer">
       ${brandSpan()}
       <span>Big Picture &middot; historystep.co.uk &middot; Page ${pageNo} of ${totalPages}</span>
@@ -1724,6 +1797,10 @@ function buildHtml({ data, meta, coverUri }) {
     .bp-grid.is-five-kt { gap: 2.2mm; }
     .bp-grid.is-five-kt .bp-box { padding: 2mm 3.2mm 2.2mm; }
     .bp-grid.is-five-kt .bp-head { padding-bottom: 1mm; margin-bottom: 0.8mm; }
+    .bp-grid.is-six-kt { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: auto; gap: 2.8mm; align-content: start; }
+    .bp-grid.is-six-kt .bp-box { padding: 2.4mm 3mm 2.8mm; }
+    .bp-grid.is-six-kt .bp-name { font-size: 9.8pt; }
+    .bp-grid.is-six-kt .bp-retest, .bp-grid.is-six-kt .bp-thread { grid-column: 1 / -1; }
     .bp-retest { flex: 1.55; }
     .bp-thread { flex: 0.92; border-width: 1.3pt; }
 

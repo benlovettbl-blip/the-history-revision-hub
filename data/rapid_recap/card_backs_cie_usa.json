@@ -1,0 +1,642 @@
+{
+  "unitId": "cie_usa",
+  "schemaVersion": "v1-card-backs-1to1",
+  "lessons": {
+    "lesson_1": [
+      [
+        {
+          "title": "First World War boost",
+          "detail": "Selling **food, steel, and munitions** to Britain and France earned huge wartime profits, turning **New York** into the world's top lending city.",
+          "link": "European rivals owed billions while undamaged American factories raced ahead globally."
+        },
+        {
+          "title": "Rich raw materials",
+          "detail": "America held vast domestic reserves of **coal, iron, oil**, and timber within its borders, avoiding expensive foreign shipping during rapid industrial expansion.",
+          "link": "Cheap home supplies kept factory costs low whenever consumer orders surged."
+        },
+        {
+          "title": "Electric power surge",
+          "detail": "Rapid **electric power lines** ran modern machines faster and cheaper than Europe's older steam plants, lowering unit prices across booming northern factories.",
+          "link": "Wired cities quickly created fresh household demand for modern electric appliances."
+        }
+      ],
+      [
+        {
+          "title": "Laissez-faire tax cuts",
+          "detail": "Presidents Harding, Coolidge, and Hoover pursued **laissez-faire rules**, slashing **income tax rates** so wealthy owners poured spare cash into new factories.",
+          "link": "Light federal regulation raised corporate confidence and encouraged bold industrial expansion."
+        },
+        {
+          "title": "Fordney-McCumber 1922",
+          "detail": "The **1922 Fordney-McCumber tariff** slapped steep duties on foreign imports, shielding domestic American manufacturers from cheaper competing goods shipped from Europe.",
+          "link": "Home factories sold easily, though angry rivals later blocked American exports."
+        },
+        {
+          "title": "Rugged individualism",
+          "detail": "Republicans championed **rugged individualism**, insisting citizens prosper through hard work rather than federal handouts while weakening strikes and protecting big trusts.",
+          "link": "Business confidence soared, even though poorer workers saw far smaller rewards."
+        }
+      ],
+      [
+        {
+          "title": "Mass advertising boom",
+          "detail": "Companies filled magazines, **billboards, and radio shows** with psychology-driven adverts turning luxury gadgets into urgent household needs promising status and happiness.",
+          "link": "Persuasive slogans kept factories running extra shifts meeting rising consumer wants."
+        },
+        {
+          "title": "Hire purchase credit",
+          "detail": "Easy **monthly instalment plans** let families buy expensive goods immediately. By 1929, credit funded nearly **three-quarters of cars** and radios sold.",
+          "link": "Borrowing powered rapid growth yet piled up dangerous hidden family debt."
+        },
+        {
+          "title": "Mail-order catalogues",
+          "detail": "Giant **Sears, Roebuck catalogues** shipped clothing, tools, radios, and flat-pack timber houses straight to rural doorsteps across America by railway.",
+          "link": "Isolated farming towns joined the booming national consumer wave effortlessly."
+        }
+      ]
+    ],
+    "lesson_2": [
+      [
+        {
+          "title": "Henry Ford's Model T car",
+          "detail": "Ford dreamed of one sturdy vehicle ordinary families could afford. By 1927, factories sold over **fifteen million Model Ts**, under **$300 each**.",
+          "link": "Affordable pricing transformed motoring from a millionaire toy into everyday transport."
+        },
+        {
+          "title": "Moving assembly line",
+          "detail": "At **Highland Park, Michigan**, electric belts moved car frames past standing workers. Build time plunged from twelve hours down to **ninety-three minutes**.",
+          "link": "Peak output delivered one finished car every ten seconds across America."
+        },
+        {
+          "title": "Strict standardisation",
+          "detail": "Every Model T used **identical replaceable parts** painted black to cut drying time, keeping both factory costs and owner repair bills remarkably low.",
+          "link": "Fridge, radio, and food-canning factories quickly copied Ford's mass production methods."
+        }
+      ],
+      [
+        {
+          "title": "Steel, rubber & oil boom",
+          "detail": "Building millions of cars soaked up huge shares of national **steel, rubber, and glass**, fuelling booming plants plus Texas and California oil towns.",
+          "link": "Roughly one in five American workers relied on motoring for wages."
+        },
+        {
+          "title": "Federal road building",
+          "detail": "Heavy cars needed paved highways instead of muddy tracks. Federally aided **road building** laid thousands of miles linking remote farms with city shops.",
+          "link": "Highway crews earned steady pay while boosting garages, motels, and diners."
+        },
+        {
+          "title": "Fast-growing suburbs",
+          "detail": "Affordable cars freed families from cramped smoky flats beside factories. Commuters moved into **green suburbs** lined with lawns, private garages, and diners.",
+          "link": "Suburban building created steady work for brickmakers, carpenters, and furniture stores."
+        }
+      ],
+      [
+        {
+          "title": "Five-dollar day wages",
+          "detail": "Exhausted men kept quitting the endless belt. In 1914, Ford shocked rivals by **doubling daily pay** to the famous **five-dollar day**.",
+          "link": "Staff turnover fell sharply and workers bought the cars they assembled."
+        },
+        {
+          "title": "Repetitive belt work",
+          "detail": "Standing workers repeated **one tiny bolt task** endlessly while strict foremen banned talking, sitting down, or smoking anywhere along moving assembly lines.",
+          "link": "High factory speeds wore bodies out and destroyed old craft satisfaction."
+        },
+        {
+          "title": "Anti-union control",
+          "detail": "Ford employed **company spies and guards** to monitor workers, firing or beating union organisers trying to represent exhausted men inside Detroit plants.",
+          "link": "Workers received strong pay only by sacrificing free speech and unions."
+        }
+      ]
+    ],
+    "lesson_3": [
+      [
+        {
+          "title": "Crop overproduction",
+          "detail": "Petrol tractors and **combine harvesters** produced vast grain and cotton surpluses that shrinking post-war markets could never buy, slashing **farm incomes sharply**.",
+          "link": "Unsold grain piled inside barns while steep mortgage bills stayed high."
+        },
+        {
+          "title": "European competition",
+          "detail": "Once peace returned in 1918, **French and German farms** recovered quickly while high US tariffs provoked foreign duties blocking American wheat exports.",
+          "link": "Vanishing overseas orders trapped farmers inside deep overproduction throughout the twenties."
+        },
+        {
+          "title": "600k farm bankruptcies",
+          "detail": "Over **600,000 farm families** went bankrupt unable to repay wartime loans, folding small rural banks and sending **six million people** moving north.",
+          "link": "Rural collapse struck the Midwest years before Wall Street's 1929 crash."
+        }
+      ],
+      [
+        {
+          "title": "Coal & textiles decline",
+          "detail": "Cleaner **oil, gas, and electricity** squeezed coal mines across Appalachia, while **synthetic rayon** and low-wage southern mills hurt older New England textiles.",
+          "link": "Pit closures and pay cuts triggered bitter strikes across older towns."
+        },
+        {
+          "title": "Railways lost freight",
+          "detail": "Growing fleets of **private cars and lorries** stole profitable passenger and freight business from railways across America during the rapid motor boom.",
+          "link": "Shrinking rail profits forced cutbacks across smaller towns and junction depots."
+        },
+        {
+          "title": "Shipbuilding slump",
+          "detail": "Reduced **peacetime cargo trade** hit coastal shipbuilding yards hard after wartime orders dried up in 1919, leaving skilled marine workers struggling badly.",
+          "link": "Headline boom adverts masked bleak unemployment across older industrial coastal hubs."
+        }
+      ],
+      [
+        {
+          "title": "Deep unequal wealth",
+          "detail": "By 1929, the **richest five per cent** claimed one-third of national income, while **two-fifths of families** survived near poverty on barely $2,000 yearly.",
+          "link": "Wide income gaps stopped millions from joining America's consumer buying wave."
+        },
+        {
+          "title": "Low Black & migrant pay",
+          "detail": "Racism and language barriers locked **Black and immigrant workers** into harsh low-paid jobs, fired first during slumps and barred from booming suburbs.",
+          "link": "Unequal wages deepened social divides behind glossy city magazine prosperity."
+        },
+        {
+          "title": "Native American poverty",
+          "detail": "Despite **1924 US citizenship**, most Native Americans endured poor remote reservations lacking clean water or schools, while **boarding schools** punished tribal languages.",
+          "link": "Lost treaty lands and neglect kept reservation communities outside 1920s growth."
+        }
+      ]
+    ],
+    "lesson_4": [
+      [
+        {
+          "title": "Jazz Age & radio boom",
+          "detail": "Black musicians like **Bessie Smith** and Louis Armstrong energised northern clubs, while over **ten million radios** spread jazz nationwide by 1929.",
+          "link": "Shared broadcasts built America's first national culture across town and country."
+        },
+        {
+          "title": "Hollywood & talkies",
+          "detail": "By 1929, Americans bought **ninety million tickets** weekly for Charlie Chaplin and Clara Bow. **The Jazz Singer (1927)** launched synchronised sound talkies.",
+          "link": "Glittering cinema palaces spread city fashions and modern ideas into towns."
+        },
+        {
+          "title": "Sport hero Babe Ruth",
+          "detail": "Radio and newsreels turned baseball slugger **Babe Ruth** and boxer **Jack Dempsey** into household legends packing stadiums with record-breaking roaring crowds.",
+          "link": "Mass sport offered exciting shared leisure far beyond old church socials."
+        }
+      ],
+      [
+        {
+          "title": "1920 vote & flappers",
+          "detail": "The **1920 Nineteenth Amendment** won women the federal vote. Bold urban **flappers** wore knee-length dresses, bobbed hair, and smoked publicly in cafes.",
+          "link": "Visible rebellion shocked elders, though flappers stayed mainly wealthy city youth."
+        },
+        {
+          "title": "Jobs & more freedom",
+          "detail": "Growing **offices, stores, and exchanges** offered single women independent pay, while easier divorce laws let some escape unhappy marriages more freely.",
+          "link": "Own wages let young city women enjoy cinemas without strict chaperones."
+        },
+        {
+          "title": "Household appliances",
+          "detail": "Electric **irons, washers, and vacuums** dramatically cut heavy daily housework inside wealthier wired city homes, freeing spare afternoon hours for leisure.",
+          "link": "Labour-saving tools transformed urban domestic life yet missed unwired rural farms."
+        }
+      ],
+      [
+        {
+          "title": "Traditional rural views",
+          "detail": "Millions outside big cities held **traditional rural views**, attacking jazz halls, short skirts, and late dancing as serious threats against family morals.",
+          "link": "Deep religious divisions separated small-town values from bold city nightlife."
+        },
+        {
+          "title": "Lower wages for women",
+          "detail": "Working women earned **far lower wages** than men doing identical tasks, faced bans from senior management, and felt pressure to quit after marriage.",
+          "link": "Formal voting rights never brought equal pay or real political authority."
+        },
+        {
+          "title": "No electric farm homes",
+          "detail": "Most rural farm wives lacked **electricity or indoor plumbing**, hauling water, baking bread, and feeding animals through exhausting dawn-to-dusk chores every day.",
+          "link": "Glossy city freedom stayed far beyond millions of ordinary farming mothers."
+        }
+      ]
+    ],
+    "lesson_5": [
+      [
+        {
+          "title": "Eighteenth Amendment",
+          "detail": "Passed in 1919, the **Eighteenth Amendment** outlawed making, selling, or transporting intoxicating liquor nationwide, hailed optimistically by rural supporters as a moral triumph.",
+          "link": "Writing prohibition into the Constitution made later repeal slow and difficult."
+        },
+        {
+          "title": "Volstead Act (1920)",
+          "detail": "Enforced from **January 1920**, the **Volstead Act** defined illegal drinks and set penalties, launching America's famous 'Noble Experiment' against city saloons.",
+          "link": "Dry laws collided immediately with millions of ordinary citizens wanting drinks."
+        },
+        {
+          "title": "Temperance groups",
+          "detail": "The **Anti-Saloon League** and **WCTU** blamed drink for poverty and violence, aided by wartime anti-German feeling against breweries and patriotic grain-saving drives.",
+          "link": "Organised rural campaigning pushed national bans past reluctant big-city voters."
+        }
+      ],
+      [
+        {
+          "title": "Bootleggers & moonshine",
+          "detail": "Smugglers called **bootleggers** hauled Canadian whisky across borders, while backwoods stills brewed toxic **moonshine** mixed with industrial spirits that blinded drinkers.",
+          "link": "Demand stayed so huge that dangerous drinks sold rapidly inside cities."
+        },
+        {
+          "title": "30k NYC speakeasies",
+          "detail": "Hidden behind locked doors requiring whispered passwords, secret **speakeasies** flourished everywhere. By 1929, **New York City** hosted over 30,000 illegal bars.",
+          "link": "Respectable shoppers broke federal law nightly, turning dry bans into mockery."
+        },
+        {
+          "title": "Corrupt police & agents",
+          "detail": "Barely **1,500 to 3,000 agents** patrolled 18,000 border miles on low pay. Massive bribes bought **corrupt police and mayors**, shielding speakeasies.",
+          "link": "Honest officers like Eliot Ness remained rare exceptions against gang money."
+        }
+      ],
+      [
+        {
+          "title": "Al Capone gang warfare",
+          "detail": "Chicago boss **Al Capone** ran a **$60 million empire** of illegal breweries and gambling, fighting rival Italian and Irish gangs over street territory.",
+          "link": "Bribed city officials looked away while gun battles terrified ordinary residents."
+        },
+        {
+          "title": "St Valentine's Massacre",
+          "detail": "In **February 1929**, gunmen disguised as police shot dead **seven unarmed rival members** against a Chicago garage wall during broad daylight.",
+          "link": "Public disgust soared, shattering claims that Prohibition reduced violent street crime."
+        },
+        {
+          "title": "1933 repeal of ban",
+          "detail": "Jailed for **tax evasion in 1931**, Capone saw Roosevelt sign the **Twenty-First Amendment** in December 1933, ending Prohibition to revive jobs and taxes.",
+          "link": "Legal sales redirected millions from mobsters back into struggling federal coffers."
+        }
+      ]
+    ],
+    "lesson_6": [
+      [
+        {
+          "title": "Red Scare & Palmer Raids",
+          "detail": "Following Russia's 1917 revolution and 1919 bombings, Attorney General **Mitchell Palmer** launched warrantless **Palmer Raids**, arresting thousands and deporting suspected radicals abroad.",
+          "link": "Fear of communism trampled legal rights across scared American industrial cities."
+        },
+        {
+          "title": "Sacco & Vanzetti trial",
+          "detail": "Two Italian anarchists faced **murder charges** on weak evidence before a biased judge. Despite loud global protests, both men died in **1927**.",
+          "link": "Their execution symbolised fierce anti-immigrant prejudice reaching American courtrooms."
+        },
+        {
+          "title": "1921–24 quotas",
+          "detail": "The **1921–24 Quota Acts** capped entry at two per cent of 1890 figures, favouring **northern Europeans** while halting most Asian migration.",
+          "link": "Strict rules shut out Jewish, Italian, and Eastern European refugees legally."
+        }
+      ],
+      [
+        {
+          "title": "Ku Klux Klan revival",
+          "detail": "Boosted by The **Birth of a Nation**, the Klan topped **four million members** by 1925, targeting Black, Catholic, Jewish, and immigrant citizens openly.",
+          "link": "Membership fell only after leader D. C. Stephenson's 1925 murder conviction."
+        },
+        {
+          "title": "Jim Crow & lynching",
+          "detail": "Southern states enforced **Jim Crow segregation** in schools, buses, and voting booths while **mob lynchings** killed hundreds unpunished under sympathetic local officials.",
+          "link": "Everyday terror stripped Black southerners of legal safety and voting rights."
+        },
+        {
+          "title": "Great Migration north",
+          "detail": "Over **one million Black Americans** moved north seeking safety and factory pay, sparking the **Harlem Renaissance**, NAACP campaigning, and Marcus Garvey's movement.",
+          "link": "Still, northern ghettos imposed harsh housing bans and bitter job rivalry."
+        }
+      ],
+      [
+        {
+          "title": "Monkey Trial (Scopes)",
+          "detail": "Teacher **John Scopes** deliberately broke Tennessee's ban on teaching **Darwin's evolution** in 1925, sparking a famous live-radio trial gripping listeners nationwide.",
+          "link": "The courtroom battle exposed America's widening gap between cities and countryside."
+        },
+        {
+          "title": "Traditional religion",
+          "detail": "Rural **Christian fundamentalists** read the Bible word for word, backing **William Jennings Bryan** to defend traditional scripture against changing classroom science lessons.",
+          "link": "Small-town faith stayed powerful enough to win Scopes' $100 guilty fine."
+        },
+        {
+          "title": "Modern science clash",
+          "detail": "Lawyer **Clarence Darrow** grilled Bryan over literal Bible stories, convincing urban radio listeners that **modern science** needed freedom inside public schools.",
+          "link": "City mockery deepened rural distrust, hardening America's bitter cultural divide."
+        }
+      ]
+    ],
+    "lesson_7": [
+      [
+        {
+          "title": "Long-term overproduction",
+          "detail": "Factories churned out more **cars, radios, and fridges** than wages could buy, piling **unsold stock** inside warehouses as sales slipped by 1928.",
+          "link": "Slowing demand undercut real factory profits behind glittering rising share prices."
+        },
+        {
+          "title": "Falling farm incomes",
+          "detail": "Millions of rural families faced **falling crop prices** and crushing bank debts throughout the 1920s, leaving them unable to buy urban factory goods.",
+          "link": "Weak countryside spending left America's boom resting on narrow city buyers."
+        },
+        {
+          "title": "European tariff walls",
+          "detail": "Angry European nations answered US import duties with **retaliatory tariff walls**, blocking American grain and steel exports and squeezing real company earnings.",
+          "link": "Shrinking foreign sales exposed weak industrial foundations ahead of October 1929."
+        }
+      ],
+      [
+        {
+          "title": "Speculation fever",
+          "detail": "Clerks, barbers, and savers caught **speculation fever**, buying shares solely to resell quickly for fast cash while newspapers praised easy overnight riches.",
+          "link": "Greedy gambling replaced careful saving across millions of ordinary American homes."
+        },
+        {
+          "title": "Buying on the margin",
+          "detail": "Reckless buyers paid just **ten per cent cash** upfront and borrowed ninety per cent from brokers. Rising prices hid dangerous growing personal debts.",
+          "link": "Any sudden share drop instantly wiped deposits out and demanded repayment."
+        },
+        {
+          "title": "Easy loans inflated",
+          "detail": "Commercial banks chased interest by handing **easy loans** to brokers and gambling depositors' savings, pushing **inflated share prices** far past real profits.",
+          "link": "Banking risk linked Wall Street's bubble directly to ordinary family savings."
+        }
+      ],
+      [
+        {
+          "title": "Black Thursday panic",
+          "detail": "On **24 October 1929**, panicked traders dumped nearly **thirteen million shares**. Top bankers pooled cash briefly to steady nerves before the weekend.",
+          "link": "Short-lived calm failed to restore buyer trust once Monday arrived."
+        },
+        {
+          "title": "Black Tuesday selling",
+          "detail": "On **29 October 1929**, unstoppable **panic selling** buried the exchange as sixteen million shares collapsed, leaving frantic ticker tapes hours behind reality.",
+          "link": "Vanishing buyers sent share prices crashing downwards without any visible floor."
+        },
+        {
+          "title": "Collapse of fortunes",
+          "detail": "Inside weeks, **thirty billion dollars** vanished in paper value. Margin borrowers owed huge broker debts on worthless shares, losing homes and savings.",
+          "link": "Panicked queues emptied vaults, tipping America straight into the Great Depression."
+        }
+      ]
+    ],
+    "lesson_8": [
+      [
+        {
+          "title": "Bank collapses hit cash",
+          "detail": "Over **five thousand banks** folded between 1929 and 1933 after gambling deposits. Terrified customers stopped spending, starving shops and factories of orders.",
+          "link": "Frozen credit rapidly turned Wall Street's crash into nationwide industrial paralysis."
+        },
+        {
+          "title": "Wiped-out life savings",
+          "detail": "With **no government deposit insurance**, failing vaults erased cautious workers' and pensioners' lifetime savings overnight, destroying confidence across ordinary American towns.",
+          "link": "Penniless families slashed buying sharply, triggering deeper rounds of shop closures."
+        },
+        {
+          "title": "12m unemployed (1933)",
+          "detail": "Car output plunged three-quarters. By early 1933, **twelve million Americans** stood jobless—one worker in four—with **Black unemployment** double the white rate.",
+          "link": "Married women also faced anger to yield jobs despite family hunger."
+        }
+      ],
+      [
+        {
+          "title": "Breadlines, shanty towns",
+          "detail": "Without federal welfare, churches ran **freezing breadlines** for hungry queues, while evicted families threw together scrap-wood shacks outside major American cities.",
+          "link": "Exhausted charities ran out of funds as unemployment kept rising relentlessly."
+        },
+        {
+          "title": "Called Hoovervilles",
+          "detail": "Tin-roofed cardboard shanty towns were mockingly named **Hoovervilles** after President Hoover, blaming Washington openly for refusing direct cash relief to starving families.",
+          "link": "Bitter nicknames damaged Hoover's standing across every northern and western city."
+        },
+        {
+          "title": "Hobos & family poverty",
+          "detail": "Two million homeless **hobos** hopped freight trains seeking seasonal farm labour, while **deep family poverty** pulled children from school and split households.",
+          "link": "Shame and hunger left millions losing faith in traditional American self-reliance."
+        }
+      ],
+      [
+        {
+          "title": "Dust Bowl drought (1931)",
+          "detail": "Reckless 1920s deep ploughing stripped prairie grass roots holding fertile earth. From **1931**, scorching drought whipped soil into choking **black blizzards**.",
+          "link": "Dead livestock and buried tractors wiped out livelihoods across ruined plains."
+        },
+        {
+          "title": "Across the Great Plains",
+          "detail": "Severe winds darkened midday skies across **Oklahoma, Kansas, and Texas**, ruining harvest after harvest until banks foreclosed on ancestral family farms.",
+          "link": "Ecological disaster compounded economic depression across America's agricultural heartland."
+        },
+        {
+          "title": "Okie migration west",
+          "detail": "Nearly **three million** ruined residents—nicknamed **Okies**—drove Route 66 towards California orchards, facing leaky tents, hostile police, and starvation picking wages.",
+          "link": "Dorothea Lange's photos and Steinbeck's novel shocked cities into backing relief."
+        }
+      ]
+    ],
+    "lesson_9": [
+      [
+        {
+          "title": "Rugged individualism",
+          "detail": "Hoover believed **direct federal handouts** destroyed self-reliance and character, insisting recovery sat **'just around the corner'** while breadlines lengthened across winter cities.",
+          "link": "Optimistic speeches made him seem blind to desperate real-world family hunger."
+        },
+        {
+          "title": "Voluntary relief failed",
+          "detail": "He urged **charities, cities, and bosses** to hold wages steady and feed neighbours, yet private funds ran empty under twelve million jobless.",
+          "link": "Voluntary aid lacked scale needed during an unprecedented national economic slump."
+        },
+        {
+          "title": "Too-little-too-late",
+          "detail": "Critics mocked Hoover's delayed actions as **too-little-too-late**, draping empty pockets out as 'Hoover flags' and sleeping under 'Hoover blanket' newspapers.",
+          "link": "Growing public contempt doomed his reputation well ahead of 1932 voting."
+        }
+      ],
+      [
+        {
+          "title": "Smoot-Hawley backlash",
+          "detail": "Ignoring warnings from **one thousand economists**, Hoover signed the **1930 Smoot-Hawley tariff**, sparking fierce foreign penalty duties against American wheat and cars.",
+          "link": "Collapsing world trade shut even more factories inside export-dependent towns."
+        },
+        {
+          "title": "RFC loans to big banks",
+          "detail": "The **1932 Reconstruction Finance Corporation** lent **$2 billion** rescuing failing banks, railroads, and insurers, hoping stability would trickle downwards towards workers.",
+          "link": "Voters raged that Washington rescued rich bankers while starving families waited."
+        },
+        {
+          "title": "Hoover Dam jobs",
+          "detail": "Major federal building launched the mighty **Hoover Dam** on the Colorado River, employing thousands on harsh desert concrete construction through summer heat.",
+          "link": "Impressive public works offered welcome wages yet arrived far too late."
+        }
+      ],
+      [
+        {
+          "title": "Bonus Army march (1932)",
+          "detail": "In summer 1932, **20,000 war veterans** staged the Bonus Army march on Washington seeking early bonuses promised for 1945 after Congress refused.",
+          "link": "Families camped peacefully in tents demanding respect for First World War service."
+        },
+        {
+          "title": "MacArthur crackdown",
+          "detail": "Exceeding orders, General **Douglas MacArthur** sent tanks, cavalry, and tear gas burning Anacostia's tents. **Two veterans died** and babies gasped from fumes.",
+          "link": "Haunting photos of soldiers attacking heroes ruined Hoover's moral authority overnight."
+        },
+        {
+          "title": "FDR landslide victory",
+          "detail": "Promising a bold **'New Deal'**, Democrat Franklin D. Roosevelt campaigned warmly despite polio, crushing Hoover across **forty-two of forty-eight states** in 1932.",
+          "link": "Huge Democrat majorities unlocked America's biggest peacetime shift in federal power."
+        }
+      ]
+    ],
+    "lesson_10": [
+      [
+        {
+          "title": "FDR fireside chats",
+          "detail": "Broadcasting warm **Sunday fireside chats** into family living rooms, Roosevelt explained banking rescues plainly, reassuring frightened citizens that government stood beside them.",
+          "link": "Calm direct leadership bypassed critics and rebuilt national morale almost immediately."
+        },
+        {
+          "title": "Bank Holiday & Act",
+          "detail": "Closing every bank for a **four-day Bank Holiday**, Congress passed the **Emergency Banking Act** so inspectors reopened only sound federally backed banks.",
+          "link": "Glass-Steagall, FDIC deposit insurance, and SEC trading rules guarded savings long-term."
+        },
+        {
+          "title": "Restored public trust",
+          "detail": "Within weeks, relieved savers returned over **one billion dollars** into reopened vaults, ending frantic cash queues that had crippled American shops.",
+          "link": "Renewed banking confidence formed the essential base for every later agency."
+        }
+      ],
+      [
+        {
+          "title": "CCC & AAA rescue",
+          "detail": "The **CCC** paid three million young men $30 monthly planting trees. The **AAA** ploughed crops to lift scarcity prices, doubling farm incomes.",
+          "link": "Critics slammed destroying food while hungry families waited outside soup kitchens."
+        },
+        {
+          "title": "NRA & PWA building",
+          "detail": "Over two million firms signed **NRA Blue Eagle codes** setting fair wages, while the **PWA** hired skilled crews building schools, bridges, and hospitals.",
+          "link": "Shared fair standards lifted morale despite patchy compliance from reluctant bosses."
+        },
+        {
+          "title": "Tennessee Valley (TVA)",
+          "detail": "Spanning seven poor states, the **Tennessee Valley Authority** built **twenty-one hydroelectric dams**, halting deadly floods and bringing cheap electricity into rural cabins.",
+          "link": "Affordable power drew aluminium factories, lifting thousands out of bare survival."
+        }
+      ],
+      [
+        {
+          "title": "Urgent relief & jobs",
+          "detail": "Through **FERA soup grants** and **HOLC mortgage rescues**, First New Deal relief fed starving citizens and halted countless family home evictions swiftly.",
+          "link": "Immediate practical action kept desperation from exploding into wider social unrest."
+        },
+        {
+          "title": "Economic recovery aims",
+          "detail": "Roosevelt pumped federal wages directly into **shops, farms, and factories**, aiming for recovery where paid workers bought goods and restarted hiring.",
+          "link": "Still, private investment lagged cautiously behind booming government-backed spending projects."
+        },
+        {
+          "title": "Lasting reform & limits",
+          "detail": "Reforms guarded banks and stock markets permanently. Yet **ten million Americans** stayed idle late in 1934, proving initial agencies remained too small.",
+          "link": "Continuing unemployment pushed Roosevelt towards an even bolder Second New Deal."
+        }
+      ]
+    ],
+    "lesson_11": [
+      [
+        {
+          "title": "WPA hired 8m workers",
+          "detail": "From 1935, the **Works Progress Administration** hired **eight million workers** building roads, schools, and murals, while NYA grants kept teenagers studying.",
+          "link": "Broad federal jobs preserved dignity while leaving useful public facilities nationwide."
+        },
+        {
+          "title": "Wagner Act union rights",
+          "detail": "The **1935 Wagner Act** protected collective bargaining, lifting unions past eight million. Flint's **44-day sit-down strike** forced General Motors to recognise workers.",
+          "link": "Strong legal rights gave factory staff lasting power over unfair bosses."
+        },
+        {
+          "title": "1935 Social Security",
+          "detail": "America's first federal **old-age pensions** and unemployment insurance began in 1935, though early rules unfairly excluded **farmhands and domestic maids** anyway.",
+          "link": "Even with gaps, permanent federal welfare reshaped expectations across American society."
+        }
+      ],
+      [
+        {
+          "title": "Republicans & business",
+          "detail": "Wealthy executives in the **American Liberty League** accused Roosevelt of ruining self-reliance and taxing success, branding him a **'traitor to his class'**.",
+          "link": "Lavish anti-FDR press campaigns failed against his crushing 1936 election landslide."
+        },
+        {
+          "title": "Huey Long Share Wealth",
+          "detail": "Senator **Huey Long** urged taxing millionaires to give families **$5,000 grants** until an assassin shot him dead inside Louisiana in September 1935.",
+          "link": "Long's roaring support pressured Roosevelt sharply leftwards towards bolder welfare reforms."
+        },
+        {
+          "title": "Father Coughlin radio",
+          "detail": "Fiery priest **Father Coughlin** reached thirty million radio listeners, turning harshly antisemitic, while **Francis Townsend** demanded $200 monthly over-sixty pensions.",
+          "link": "Mass radical pressure pushed Social Security directly onto Roosevelt's 1935 desk."
+        }
+      ],
+      [
+        {
+          "title": "Supreme Court clashes",
+          "detail": "Conservative **Supreme Court justices** attacked federal overreach across state lines, striking down major First New Deal agencies including the **AAA** too.",
+          "link": "Unelected judges threatened to dismantle Roosevelt's entire economic recovery strategy quickly."
+        },
+        {
+          "title": "Schechter NRA struck",
+          "detail": "In May 1935's **Schechter 'Sick Chicken' case**, judges ruled NRA federal codes unconstitutional for interfering with local intrastate poultry selling inside Brooklyn.",
+          "link": "Losing the NRA forced Roosevelt to build stronger laws in 1935."
+        },
+        {
+          "title": "Failed court-packing",
+          "detail": "In 1937, FDR proposed adding **six younger judges** for justices over seventy. Congress rejected tampering, yet **frightened judges** stopped blocking laws.",
+          "link": "Roosevelt lost public backing while quietly securing Social Security and Wagner."
+        }
+      ]
+    ],
+    "lesson_12": [
+      [
+        {
+          "title": "Job gains vs jobless",
+          "detail": "Unemployment fell from **twelve million** in 1933 to **seven million** by early 1937, showing real relief yet failing to restore full prosperity.",
+          "link": "Nine million Americans still lacked steady work as late as 1939."
+        },
+        {
+          "title": "1937 recession hit",
+          "detail": "When Roosevelt cut federal spending chasing a balanced budget, the sharp **1937 recession** instantly threw **two million workers** back onto breadlines.",
+          "link": "Sudden contraction proved private business still depended heavily on government demand."
+        },
+        {
+          "title": "Slow farm recovery",
+          "detail": "Big commercial owners cashed **AAA subsidies**, yet poor **sharecroppers and tenants** endured deep poverty long after droughts eased slowly.",
+          "link": "Uneven aid helped wealthy farms survive far better than struggling tenants."
+        }
+      ],
+      [
+        {
+          "title": "Women & African groups",
+          "detail": "**Frances Perkins** led Labour and **Mary McLeod Bethune** advised the 'Black Cabinet'. Still, segregated camps, lower women's pay, and blocked anti-lynching persisted.",
+          "link": "Fearing white southern Democrats, Roosevelt refused direct attacks on Jim Crow."
+        },
+        {
+          "title": "Native Americans Act",
+          "detail": "John Collier's **1934 Indian Reorganisation Act** ended forced land allotment and revived **tribal councils and languages**, though reservation poverty stayed severe.",
+          "link": "Cultural respect grew significantly without delivering full funding or economic equality."
+        },
+        {
+          "title": "Industrial unions won",
+          "detail": "Protected by the **Wagner Act** and sit-down strikes, union rolls surpassed **eight million**, winning higher wages and safer shifts in heavy industry.",
+          "link": "Organised white male factory workers gained stronger lasting progress than minorities."
+        }
+      ],
+      [
+        {
+          "title": "1941 Lend-Lease Act",
+          "detail": "After Europe entered war in 1939, March 1941's **Lend-Lease Act** shipped billions in **tanks, ships, and food** to Allies fighting Nazi Germany.",
+          "link": "Vast foreign war orders reopened idle steel mills and aircraft lines."
+        },
+        {
+          "title": "Massive war production",
+          "detail": "Total **war production** pumped far more cash into industry than every New Deal agency combined, sending **unemployment plummeting** during 1940 and 1941.",
+          "link": "Round-the-clock shifts hired millions of men, women, and Black factory staff."
+        },
+        {
+          "title": "War ended Depression",
+          "detail": "Japan's **7 December 1941** attack on Pearl Harbor pulled America into the **Second World War**, absorbing every remaining idle worker immediately.",
+          "link": "War ended mass joblessness, while New Deal pensions reshaped America permanently."
+        }
+      ]
+    ]
+  }
+}

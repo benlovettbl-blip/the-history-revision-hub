@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-29T21:24:48.442Z",
+  "updatedAt": "2026-12-29T23:36:04.525Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -19161,6 +19161,76 @@
       "bytes": 1571011,
       "mtimeMs": 1798567869957,
       "uploadedAt": "2026-12-29T18:13:18.424Z"
+    },
+    "pdfs/cie_usa_1min_revision_pack.pdf": {
+      "sha256": "e66d67c742220f63124f6ed4ff0fa41d9259ce545dcefd713ee017f887f18835",
+      "md5": "221439c97521d614a9d0bb08ea70fc6c",
+      "bytes": 1566583,
+      "mtimeMs": 1798585076976,
+      "uploadedAt": "2026-12-29T23:36:04.138Z"
+    },
+    "pdfs/cie_20c_core_1min_revision_pack.pdf": {
+      "sha256": "31ee9abe60b0e2369e8a6e57ed5f0db2dc5ee17f569a7a3b8522c4f8202d1b9a",
+      "md5": "f43a035d713e6c535f60c2b7d7aa8e04",
+      "bytes": 1672720,
+      "mtimeMs": 1798585122743,
+      "uploadedAt": "2026-12-29T23:36:04.153Z"
+    },
+    "pdfs/cie_germany_1min_revision_pack.pdf": {
+      "sha256": "bddb3406bb89b6e28f72293011cc43f963c1be1457b9e6c59daa4f476ba57842",
+      "md5": "192a80e6805b0e9d0133de22a333153e",
+      "bytes": 1714637,
+      "mtimeMs": 1798585051578,
+      "uploadedAt": "2026-12-29T23:36:04.184Z"
+    },
+    "pdfs/cie_usa_1min_revision_cards.pdf": {
+      "sha256": "2686b384ea4b2be01a07952ef8ce9c67cd05988f0f81b94fa8b7c8534e3bc8e2",
+      "md5": "0aa7ce6e3d35c0824046bcc6bace9193",
+      "bytes": 2040683,
+      "mtimeMs": 1798585084280,
+      "uploadedAt": "2026-12-29T23:36:04.184Z"
+    },
+    "pdfs/cie_germany_1min_revision_cards.pdf": {
+      "sha256": "5807d980a99317776401a5b52eea19810580ae4bd29169d9d5eef0a7034b4b51",
+      "md5": "4f12092372dfadb8d15066eaa16d2e72",
+      "bytes": 2217878,
+      "mtimeMs": 1798585058676,
+      "uploadedAt": "2026-12-29T23:36:04.193Z"
+    },
+    "pdfs/cie_20c_core_1min_revision_cards.pdf": {
+      "sha256": "12388df2dd10b10fdfedeb64c569d1761d9267d85420e21e89f25a57d5b0374f",
+      "md5": "041676674e0586fa729176f8bd810f71",
+      "bytes": 2165618,
+      "mtimeMs": 1798585106115,
+      "uploadedAt": "2026-12-29T23:36:04.199Z"
+    },
+    "pdfs/cie_russia_1min_revision_pack.pdf": {
+      "sha256": "bdd674da472fb6941809b81da858ace367e3e34a0af16513bf60e571ea71ffbd",
+      "md5": "5b2b2b5b1dc5d3537bab2a6151750222",
+      "bytes": 1480111,
+      "mtimeMs": 1798585064038,
+      "uploadedAt": "2026-12-29T23:36:04.224Z"
+    },
+    "pdfs/cie_russia_1min_revision_cards.pdf": {
+      "sha256": "6691b51931ee8e2e5f0e7166221dbf35ee60f564873f4aaaed821f9a490d766c",
+      "md5": "f281cc02b651c1d31ccc6f9f69e3f357",
+      "bytes": 1972397,
+      "mtimeMs": 1798585071194,
+      "uploadedAt": "2026-12-29T23:36:04.234Z"
+    },
+    "pdfs/cie_ww1_1min_revision_pack.pdf": {
+      "sha256": "1a35d52c1301afac040e8490d13166466cadcbd5f66d5604d9d402c11c351c7a",
+      "md5": "eac6ac0bccc1e2d24babc73c92fff8d8",
+      "bytes": 1640062,
+      "mtimeMs": 1798585090568,
+      "uploadedAt": "2026-12-29T23:36:04.428Z"
+    },
+    "pdfs/cie_ww1_1min_revision_cards.pdf": {
+      "sha256": "f94d4607b3a99cdecbcfca4d4b207b88dd820219e8922fb72af27bb8cf31ea5f",
+      "md5": "cc7e77a7d0799d9684f2a81e8a53f49b",
+      "bytes": 2129024,
+      "mtimeMs": 1798585098102,
+      "uploadedAt": "2026-12-29T23:36:04.525Z"
     }
   }
 }

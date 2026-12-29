@@ -16,7 +16,7 @@
 import { resolveAudioUrl, resolvePdfUrl } from './engine/assets.js';
 import { canAccessUnitPdfs } from './data/unit_resources_catalog.js';
 
-export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new', 'edexcel_medicine', 'eee', 'gcse_cold_war', 'american_west', 'spain_new_world', 'british_america', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'usa', 'russia_soviet_union', 'maos_china', 'crime_punishment', 'migrants_britain', 'warfare_british_society', 'aqa_he_elizabeth_2027_spanish_armada', 'aqa_he_norman_2027_battle_of_hastings', 'aqa_germany', 'aqa_elizabethan_england', 'aqa_norman_england', 'aqa_health_people', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_america_opportunity', 'aqa_conflict_ww1', 'aqa_conflict_asia', 'aqa_power_people', 'aqa_migration_empires', 'ocr_persian_empire', 'ocr_alexander', 'ocr_foundations_of_rome', 'ocr_cleopatra']);
+export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new', 'edexcel_medicine', 'eee', 'gcse_cold_war', 'american_west', 'spain_new_world', 'british_america', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'usa', 'russia_soviet_union', 'maos_china', 'crime_punishment', 'migrants_britain', 'warfare_british_society', 'aqa_he_elizabeth_2027_spanish_armada', 'aqa_he_norman_2027_battle_of_hastings', 'aqa_germany', 'aqa_elizabethan_england', 'aqa_norman_england', 'aqa_health_people', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_america_opportunity', 'aqa_conflict_ww1', 'aqa_conflict_asia', 'aqa_power_people', 'aqa_migration_empires', 'ocr_persian_empire', 'ocr_alexander', 'ocr_foundations_of_rome', 'ocr_cleopatra', 'cie_20c_core', 'cie_germany', 'cie_russia', 'cie_usa', 'cie_ww1']);
 export const RAPID_MAP_COUNTS = {
   weimar_nazi_germany: 23,
   cme_new: 16,
@@ -52,6 +52,11 @@ export const RAPID_MAP_COUNTS = {
   ocr_alexander: 12,
   ocr_foundations_of_rome: 12,
   ocr_cleopatra: 12,
+  cie_20c_core: 12,
+  cie_germany: 12,
+  cie_russia: 12,
+  cie_usa: 12,
+  cie_ww1: 12,
 };
 export const RAPID_REVISION_PACK_PDFS = {
   weimar_nazi_germany: '/pdfs/weimar_nazi_germany_1min_revision_pack.pdf',
@@ -86,6 +91,11 @@ export const RAPID_REVISION_PACK_PDFS = {
   ocr_alexander: '/pdfs/ocr_alexander_1min_revision_pack.pdf',
   ocr_foundations_of_rome: '/pdfs/ocr_foundations_of_rome_1min_revision_pack.pdf',
   ocr_cleopatra: '/pdfs/ocr_cleopatra_1min_revision_pack.pdf',
+  cie_20c_core: '/pdfs/cie_20c_core_1min_revision_pack.pdf',
+  cie_germany: '/pdfs/cie_germany_1min_revision_pack.pdf',
+  cie_russia: '/pdfs/cie_russia_1min_revision_pack.pdf',
+  cie_usa: '/pdfs/cie_usa_1min_revision_pack.pdf',
+  cie_ww1: '/pdfs/cie_ww1_1min_revision_pack.pdf',
 };
 export const RAPID_REVISION_CARDS_PDFS = {
   weimar_nazi_germany: '/pdfs/weimar_nazi_germany_1min_revision_cards.pdf',
@@ -120,6 +130,11 @@ export const RAPID_REVISION_CARDS_PDFS = {
   ocr_alexander: '/pdfs/ocr_alexander_1min_revision_cards.pdf',
   ocr_foundations_of_rome: '/pdfs/ocr_foundations_of_rome_1min_revision_cards.pdf',
   ocr_cleopatra: '/pdfs/ocr_cleopatra_1min_revision_cards.pdf',
+  cie_20c_core: '/pdfs/cie_20c_core_1min_revision_cards.pdf',
+  cie_germany: '/pdfs/cie_germany_1min_revision_cards.pdf',
+  cie_russia: '/pdfs/cie_russia_1min_revision_cards.pdf',
+  cie_usa: '/pdfs/cie_usa_1min_revision_cards.pdf',
+  cie_ww1: '/pdfs/cie_ww1_1min_revision_cards.pdf',
 };
 
 export function getRapidMapCount(unitId, fallback = 16) {
